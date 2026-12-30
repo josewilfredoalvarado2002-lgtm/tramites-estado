@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "042-2012"
 titulo: "ACUERDO NÚMERO 042-2012"
-emisor: "Instituto Nacional de Áreas Protegidas y Vida Silvestre"
+emisor: "INSTITUTO NACIONAL DE CONS E RVA C I Ó N Y D E S A R R O L L O FORESTAL, ÁREAS PRTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 32936
 gaceta_fecha: "2012-09-28"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32936 (2012-09-28)|La Gaceta 32936]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32936 (2012-09-28) - Suspensión Ley Carrera Adm. Municipal +2|La Gaceta 32936]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 042-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120928-32936/download"
-extraido: "2026-11-15"
-huella: "73c45fe12f8434a0"
+extraido: "2026-12-28"
+huella: "86a1d90cb29a57e0"
 ---
 <!-- portal:inicio -->
 # ACUERDO NÚMERO 042-2012
@@ -20,8 +20,8 @@ huella: "73c45fe12f8434a0"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 042-2012 |
-| Emisor | Instituto Nacional de Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32936 (2012-09-28)\|La Gaceta 32936]] del 2012-09-28 |
+| Emisor | INSTITUTO NACIONAL DE CONS E RVA C I Ó N Y D E S A R R O L L O FORESTAL, ÁREAS PRTEGIDAS Y VIDA SILVESTRE |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32936 (2012-09-28) - Suspensión Ley Carrera Adm. Municipal +2\|La Gaceta 32936]] del 2012-09-28 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 042-2012 |
 
@@ -33,7 +33,7 @@ CONSIDERANDO: Que el Decreto 98-2007, crea el Instituto Nacional de Conservació
 
 CONSIDERANDO: Que es necesario simplificar y racionalizar los procedimientos administrativos que se realizan en los diferentes Departamentos de la Institución, procurando que éstos se desarrollen con apego a los principios de economía, celeridad y eficacia.
 
-CONSIDERANDO: Que dentro de las atribuciones que le concede la ley, se encuentra la de Administrar al Instituto de Conservación Forestal y ejercer la Conservación Forestal, Áreas Protegidas y Vida Silvestre.
+CONSIDERANDO: Que dentro de las atribuciones que le concede la ley, se encuentra la de Administrar al Instituto de Conservación Forestal y ejercer la representación legal del mismo, así como la de crear y modificar la organización interna del Instituto de Conservación Forestal, Áreas Protegidas y Vida Silvestre.
 
 CONSIDERANDO: Que en aras de lograr un mejoramiento de la actividad administrativa la cual está presidida por los principios de economía, simplicidad, celeridad y eficacia, se hace necesario unificar los departamentos internos que tanto orgánicamente como funcionalmente tienen íntima relación con el impulso procesal administrativo de las peticiones formuladas por los administrados.
 

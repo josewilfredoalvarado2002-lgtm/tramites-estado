@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 013-2017"
 emisor: "PRESIDENCIA DE LA REPÚBLICA"
 gaceta_numero: 34523
 gaceta_fecha: "2017-12-21"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34523 (2017-12-21)|La Gaceta 34523]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34523 (2017-12-21) - Gastos de representación 2017 +1|La Gaceta 34523]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo Ejecutivo Número 058-2017; SECRETARÍA DE ENERGÍA RECURSOS NATURALES, AMBIENTE Y MINAS: Acuerdo Ejecutivo No. 013-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171221-34523/download"
@@ -21,7 +21,7 @@ huella: "0595b04a6f9b3db2"
 | Tipo de acto | Acuerdo |
 | Número | 013-2017 |
 | Emisor | PRESIDENCIA DE LA REPÚBLICA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34523 (2017-12-21)\|La Gaceta 34523]] del 2017-12-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34523 (2017-12-21) - Gastos de representación 2017 +1\|La Gaceta 34523]] del 2017-12-21 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 058-2017; SECRETARÍA DE ENERGÍA RECURSOS NATURALES, AMBIENTE Y MINAS: Acuerdo Ejecutivo No. 013-2017 |
 

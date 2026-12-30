@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 632-2014"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33578
 gaceta_fecha: "2014-11-11"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33578 (2014-11-11)|La Gaceta 33578]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33578 (2014-11-11) - Fideicomiso en BANHPROVI +6|La Gaceta 33578]]"
 paginas: "A. 22 - 25"
 sumario: "Acuerdo Ejecutivo No. 632-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141111-33578/download"
@@ -21,7 +21,7 @@ huella: "653392c60dd92b17"
 | Tipo de acto | Acuerdo |
 | Número | 632-2014 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33578 (2014-11-11)\|La Gaceta 33578]] del 2014-11-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33578 (2014-11-11) - Fideicomiso en BANHPROVI +6\|La Gaceta 33578]] del 2014-11-11 |
 | Páginas | A. 22 - 25 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 632-2014. |
 

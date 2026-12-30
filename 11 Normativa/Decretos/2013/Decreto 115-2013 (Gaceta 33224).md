@@ -6,7 +6,7 @@ titulo: "DECRETO No. 115-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33224
 gaceta_fecha: "2013-09-09"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33224 (2013-09-09)|La Gaceta 33224]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33224 (2013-09-09) - Anulación Acuerdo Ejecutivo 372-2013 +4|La Gaceta 33224]]"
 paginas: "A. 16 - 19"
 sumario: "115-2013 Decreta: Aprobar en todas y cada una de suspartes la “Contrata de Aprovechamiento deAguas Nacionales para la Generación deEnergía Geotérmica."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130909-33224/download"
@@ -21,7 +21,7 @@ huella: "294c1f727fa41629"
 | Tipo de acto | Decreto |
 | Número | 115-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33224 (2013-09-09)\|La Gaceta 33224]] del 2013-09-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33224 (2013-09-09) - Anulación Acuerdo Ejecutivo 372-2013 +4\|La Gaceta 33224]] del 2013-09-09 |
 | Páginas | A. 16 - 19 |
 | Según el sumario de La Gaceta | 115-2013 Decreta: Aprobar en todas y cada una de suspartes la “Contrata de Aprovechamiento deAguas Nacionales para la Generación deEnergía Geotérmica. |
 

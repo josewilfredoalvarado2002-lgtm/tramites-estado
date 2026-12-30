@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 075-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35592
 gaceta_fecha: "2021-05-07"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35592 (2021-05-07)|La Gaceta 35592]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35592 (2021-05-07) - Ampliación Reglamento Estudios en Convenio +2|La Gaceta 35592]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial No. 075-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210507-35592/download"
@@ -21,7 +21,7 @@ huella: "6cf6b98b7ad35505"
 | Tipo de acto | Acuerdo |
 | Número | 075-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35592 (2021-05-07)\|La Gaceta 35592]] del 2021-05-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35592 (2021-05-07) - Ampliación Reglamento Estudios en Convenio +2\|La Gaceta 35592]] del 2021-05-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 075-2021 |
 

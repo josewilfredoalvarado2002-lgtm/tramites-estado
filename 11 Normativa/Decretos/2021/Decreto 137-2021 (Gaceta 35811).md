@@ -6,7 +6,7 @@ titulo: "DECRETO No. 137-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35811
 gaceta_fecha: "2021-12-31"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35811 (2021-12-31)|La Gaceta 35811]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35811 (2021-12-31) - Vigencia de Subsidios de Gas Licuado +9|La Gaceta 35811]]"
 paginas: "A. 30 - 31"
 sumario: "Decretos Nos. 128-2021, 58-2021, 137-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211231-35811/download"
@@ -21,7 +21,7 @@ huella: "6f4136ae61e86f44"
 | Tipo de acto | Decreto |
 | Número | 137-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35811 (2021-12-31)\|La Gaceta 35811]] del 2021-12-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35811 (2021-12-31) - Vigencia de Subsidios de Gas Licuado +9\|La Gaceta 35811]] del 2021-12-31 |
 | Páginas | A. 30 - 31 |
 | Según el sumario de La Gaceta | Decretos Nos. 128-2021, 58-2021, 137-2021 |
 

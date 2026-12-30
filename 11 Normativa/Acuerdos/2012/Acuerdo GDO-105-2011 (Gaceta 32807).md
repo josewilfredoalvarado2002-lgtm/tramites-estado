@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-105-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32807
 gaceta_fecha: "2012-04-28"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32807 (2012-04-28)|La Gaceta 32807]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32807 (2012-04-28) - Dispensas de edictos matrimoniales +6|La Gaceta 32807]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: GDO-103-2011,GDO-104-2011, GDO-105-2011,GDO-106-2011, GDO-107-2011,GDO-108-2011 y GDO-109-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120428-32807/download"
@@ -21,7 +21,7 @@ huella: "63dd99d5faf87e6f"
 | Tipo de acto | Acuerdo |
 | Número | GDO-105-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32807 (2012-04-28)\|La Gaceta 32807]] del 2012-04-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32807 (2012-04-28) - Dispensas de edictos matrimoniales +6\|La Gaceta 32807]] del 2012-04-28 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-103-2011,GDO-104-2011, GDO-105-2011,GDO-106-2011, GDO-107-2011,GDO-108-2011 y GDO-109-2011. |
 

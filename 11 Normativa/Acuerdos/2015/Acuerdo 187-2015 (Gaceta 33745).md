@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 187-2015"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33745
 gaceta_fecha: "2015-06-02"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33745 (2015-06-02)|La Gaceta 33745]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33745 (2015-06-02) - Nombramientos y delegación +3|La Gaceta 33745]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdos Nos.: 187-2015, 215-2015, 230-2015, 233, 236-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150602-33745-2/download"
@@ -21,7 +21,7 @@ huella: "abaf5ff4eaf324a3"
 | Tipo de acto | Acuerdo |
 | Número | 187-2015 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33745 (2015-06-02)\|La Gaceta 33745]] del 2015-06-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33745 (2015-06-02) - Nombramientos y delegación +3\|La Gaceta 33745]] del 2015-06-02 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 187-2015, 215-2015, 230-2015, 233, 236-2015. |
 

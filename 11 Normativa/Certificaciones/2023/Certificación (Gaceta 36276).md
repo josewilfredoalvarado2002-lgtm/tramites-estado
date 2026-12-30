@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 36276
 gaceta_fecha: "2023-07-08"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36276 (2023-07-08)|La Gaceta 36276]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36276 (2023-07-08) - Manual de Identidad Marca, Poder Judicial +2|La Gaceta 36276]]"
 paginas: "A. 5 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230708-36276/download"
@@ -21,7 +21,7 @@ huella: "d11c427dd267d0a5"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36276 (2023-07-08)\|La Gaceta 36276]] del 2023-07-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36276 (2023-07-08) - Manual de Identidad Marca, Poder Judicial +2\|La Gaceta 36276]] del 2023-07-08 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

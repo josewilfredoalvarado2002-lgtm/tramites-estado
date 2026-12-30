@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-010-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32473
 gaceta_fecha: "2011-03-22"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32473 (2011-03-22)|La Gaceta 32473]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32473 (2011-03-22) - Año de la Seguridad Alimentaria 2011 +5|La Gaceta 32473]]"
 paginas: "A. 9 - 11"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110322-32473/download"
@@ -21,7 +21,7 @@ huella: "d537c448d377c5ab"
 | Tipo de acto | Decreto |
 | Número | PCM-010-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32473 (2011-03-22)\|La Gaceta 32473]] del 2011-03-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32473 (2011-03-22) - Año de la Seguridad Alimentaria 2011 +5\|La Gaceta 32473]] del 2011-03-22 |
 | Páginas | A. 9 - 11 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

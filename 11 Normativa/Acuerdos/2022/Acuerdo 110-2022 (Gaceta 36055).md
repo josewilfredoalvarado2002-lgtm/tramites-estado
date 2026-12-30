@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 110-2022"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36055
 gaceta_fecha: "2022-10-19"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36055 (2022-10-19)|La Gaceta 36055]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36055 (2022-10-19) - Sesiones Ordinarias del Congreso Nacional +1|La Gaceta 36055]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo Ministerial No. 110-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221019-36055/download"
@@ -21,7 +21,7 @@ huella: "a45aaa1cd3ab1fe4"
 | Tipo de acto | Acuerdo |
 | Número | 110-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36055 (2022-10-19)\|La Gaceta 36055]] del 2022-10-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36055 (2022-10-19) - Sesiones Ordinarias del Congreso Nacional +1\|La Gaceta 36055]] del 2022-10-19 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 110-2022 |
 

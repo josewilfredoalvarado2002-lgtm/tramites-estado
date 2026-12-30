@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 159-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36351
 gaceta_fecha: "2023-10-05"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36351 (2023-10-05)|La Gaceta 36351]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36351 (2023-10-05) - Personalidad jurídica agua Jocomico|La Gaceta 36351]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 159-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231005-36351/download"
@@ -21,7 +21,7 @@ huella: "88c30e8ad0514a8b"
 | Tipo de acto | Resolución |
 | Número | 159-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36351 (2023-10-05)\|La Gaceta 36351]] del 2023-10-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36351 (2023-10-05) - Personalidad jurídica agua Jocomico\|La Gaceta 36351]] del 2023-10-05 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 159-2023 |
 

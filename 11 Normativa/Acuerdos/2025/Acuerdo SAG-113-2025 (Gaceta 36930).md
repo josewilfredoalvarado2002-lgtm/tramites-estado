@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-113-2025"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36930
 gaceta_fecha: "2025-08-30"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36930 (2025-08-30)|La Gaceta 36930]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36930 (2025-08-30) - Banco de material, Balastrera Veliz +2|La Gaceta 36930]]"
 paginas: "A. 7 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250830-36930/download"
@@ -21,7 +21,7 @@ huella: "e2cf81dbe0391ff4"
 | Tipo de acto | Acuerdo |
 | Número | SAG-113-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36930 (2025-08-30)\|La Gaceta 36930]] del 2025-08-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36930 (2025-08-30) - Banco de material, Balastrera Veliz +2\|La Gaceta 36930]] del 2025-08-30 |
 | Páginas | A. 7 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

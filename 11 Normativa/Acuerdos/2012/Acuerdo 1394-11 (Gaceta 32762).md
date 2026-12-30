@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1394-11"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 32762
 gaceta_fecha: "2012-03-02"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32762 (2012-03-02)|La Gaceta 32762]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32762 (2012-03-02) - Contrato supervisión carretera a Catacamas +1|La Gaceta 32762]]"
 paginas: "A. 10 - 12"
 sumario: "Acdo. No. 1394-11."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120302-32762/download"
@@ -21,7 +21,7 @@ huella: "c618aba7253c7e61"
 | Tipo de acto | Acuerdo |
 | Número | 1394-11 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32762 (2012-03-02)\|La Gaceta 32762]] del 2012-03-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32762 (2012-03-02) - Contrato supervisión carretera a Catacamas +1\|La Gaceta 32762]] del 2012-03-02 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acdo. No. 1394-11. |
 

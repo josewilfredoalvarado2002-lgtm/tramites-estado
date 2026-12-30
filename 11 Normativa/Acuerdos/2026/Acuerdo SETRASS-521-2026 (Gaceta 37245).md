@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. SETRASS-521-2026"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 37245
 gaceta_fecha: "2026-09-12"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37245 (2026-09-12)|La Gaceta 37245]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37245 (2026-09-12) - Rectificación Acuerdo SETRASS-503-2026 +3|La Gaceta 37245]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo No. SETRASS-521-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260912-37245/download"
@@ -21,7 +21,7 @@ huella: "c7e17482f3e9eda8"
 | Tipo de acto | Acuerdo |
 | Número | SETRASS-521-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37245 (2026-09-12)\|La Gaceta 37245]] del 2026-09-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37245 (2026-09-12) - Rectificación Acuerdo SETRASS-503-2026 +3\|La Gaceta 37245]] del 2026-09-12 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. SETRASS-521-2026 |
 

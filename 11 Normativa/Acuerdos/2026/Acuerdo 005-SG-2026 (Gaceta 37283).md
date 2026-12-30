@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 005-SG-2026"
 emisor: "Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 37283
 gaceta_fecha: "2026-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37283 (2026-10-31)|La Gaceta 37283]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37283 (2026-10-31) - Reforma Ley de Privación de Dominio +2|La Gaceta 37283]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. 005-SG-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261031-37283/download"
@@ -21,7 +21,7 @@ huella: "0b4934dc6a2d7569"
 | Tipo de acto | Acuerdo |
 | Número | 005-SG-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37283 (2026-10-31)\|La Gaceta 37283]] del 2026-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37283 (2026-10-31) - Reforma Ley de Privación de Dominio +2\|La Gaceta 37283]] del 2026-10-31 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 005-SG-2026 |
 

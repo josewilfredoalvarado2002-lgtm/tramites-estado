@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 014-SJDH-2013"
 emisor: "Secretaría de Estado en los Despachos de Justicia y Derechos Humanos"
 gaceta_numero: 33087
 gaceta_fecha: "2013-04-01"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33087 (2013-04-01)|La Gaceta 33087]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33087 (2013-04-01) - Indulto|La Gaceta 33087]]"
 paginas: "A. 1 - 4"
 sumario: "Transcripción Acuerdo Ejecutivo Número 014-SJDH-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130401-33087/download"
@@ -21,7 +21,7 @@ huella: "5f83a2cb71fd0396"
 | Tipo de acto | Acuerdo |
 | Número | 014-SJDH-2013 |
 | Emisor | Secretaría de Estado en los Despachos de Justicia y Derechos Humanos |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33087 (2013-04-01)\|La Gaceta 33087]] del 2013-04-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33087 (2013-04-01) - Indulto\|La Gaceta 33087]] del 2013-04-01 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Transcripción Acuerdo Ejecutivo Número 014-SJDH-2013. |
 

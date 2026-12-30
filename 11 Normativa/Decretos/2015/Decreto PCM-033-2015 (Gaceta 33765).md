@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 033-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33765
 gaceta_fecha: "2015-06-25"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33765 (2015-06-25)|La Gaceta 33765]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33765 (2015-06-25) - Traslado de presupuesto del PACTA al INA|La Gaceta 33765]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150625-33765/download"
@@ -21,7 +21,7 @@ huella: "74d6e1b557db251a"
 | Tipo de acto | Decreto |
 | Número | PCM-033-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33765 (2015-06-25)\|La Gaceta 33765]] del 2015-06-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33765 (2015-06-25) - Traslado de presupuesto del PACTA al INA\|La Gaceta 33765]] del 2015-06-25 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

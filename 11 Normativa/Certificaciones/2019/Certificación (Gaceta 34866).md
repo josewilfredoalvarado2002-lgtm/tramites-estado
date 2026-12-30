@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Universidad Nacional Autónoma de Honduras UNAH"
 gaceta_numero: 34866
 gaceta_fecha: "2019-02-08"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34866 (2019-02-08)|La Gaceta 34866]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34866 (2019-02-08) - Ley de Control de Armas de Fuego +5|La Gaceta 34866]]"
 paginas: "A. 46"
 sumario: "Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190208-34866/download"
@@ -21,7 +21,7 @@ huella: "e0b740b1ffcc22c7"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Universidad Nacional Autónoma de Honduras UNAH |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34866 (2019-02-08)\|La Gaceta 34866]] del 2019-02-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34866 (2019-02-08) - Ley de Control de Armas de Fuego +5\|La Gaceta 34866]] del 2019-02-08 |
 | Páginas | A. 46 |
 | Según el sumario de La Gaceta | Certificación |
 

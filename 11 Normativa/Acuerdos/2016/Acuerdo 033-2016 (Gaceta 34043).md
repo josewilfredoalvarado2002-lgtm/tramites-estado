@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 033-2016"
 emisor: "Presidencia de la República"
 gaceta_numero: 34043
 gaceta_fecha: "2016-05-26"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34043 (2016-05-26)|La Gaceta 34043]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34043 (2016-05-26) - Protocolo de Marrakech, OMC +1|La Gaceta 34043]]"
 paginas: "A. 39 - 40"
 sumario: "Acuerdo Ejecutivo No. 033-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160526-34043/download"
@@ -21,7 +21,7 @@ huella: "906fb13cdd1d4d65"
 | Tipo de acto | Acuerdo |
 | Número | 033-2016 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34043 (2016-05-26)\|La Gaceta 34043]] del 2016-05-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34043 (2016-05-26) - Protocolo de Marrakech, OMC +1\|La Gaceta 34043]] del 2016-05-26 |
 | Páginas | A. 39 - 40 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 033-2016 |
 

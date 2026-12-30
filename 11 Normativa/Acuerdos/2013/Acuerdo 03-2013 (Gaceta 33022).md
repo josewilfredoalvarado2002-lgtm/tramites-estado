@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 03-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33022
 gaceta_fecha: "2013-01-11"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33022 (2013-01-11)|La Gaceta 33022]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33022 (2013-01-11) - Visto Bueno presidencial a nombramientos +6|La Gaceta 33022]]"
 paginas: "A. 1"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130111-33022/download"
@@ -21,7 +21,7 @@ huella: "299fb674519271db"
 | Tipo de acto | Acuerdo |
 | Número | 03-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33022 (2013-01-11)\|La Gaceta 33022]] del 2013-01-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33022 (2013-01-11) - Visto Bueno presidencial a nombramientos +6\|La Gaceta 33022]] del 2013-01-11 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

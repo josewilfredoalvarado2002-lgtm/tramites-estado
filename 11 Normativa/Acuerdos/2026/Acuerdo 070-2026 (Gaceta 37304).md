@@ -6,7 +6,7 @@ titulo: "ACUERDO OPCE No. 070-2026"
 emisor: "OFICINA PRESIDENCIAL DE COMERCIO EXTERIOR (OPCE)"
 gaceta_numero: 37304
 gaceta_fecha: "2026-11-25"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37304 (2026-11-25)|La Gaceta 37304]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37304 (2026-11-25) - Licencia de Exportación de Frijol|La Gaceta 37304]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo OPCE No. 070-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261125-37304/download"
@@ -21,7 +21,7 @@ huella: "8c4e780ae83b33be"
 | Tipo de acto | Acuerdo |
 | Número | 070-2026 |
 | Emisor | OFICINA PRESIDENCIAL DE COMERCIO EXTERIOR (OPCE) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37304 (2026-11-25)\|La Gaceta 37304]] del 2026-11-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37304 (2026-11-25) - Licencia de Exportación de Frijol\|La Gaceta 37304]] del 2026-11-25 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo OPCE No. 070-2026 |
 

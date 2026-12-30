@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 285-2010"
 emisor: "Dirección Ejecutiva de Ingresos"
 gaceta_numero: 32443
 gaceta_fecha: "2011-02-15"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32443 (2011-02-15)|La Gaceta 32443]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32443 (2011-02-15) - Reformas constitucionales, Poder Judicial +7|La Gaceta 32443]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo No. 285-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110215-32443/download"
@@ -21,7 +21,7 @@ huella: "1cd029f27bf769fd"
 | Tipo de acto | Acuerdo |
 | Número | 285-2010 |
 | Emisor | Dirección Ejecutiva de Ingresos |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32443 (2011-02-15)\|La Gaceta 32443]] del 2011-02-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32443 (2011-02-15) - Reformas constitucionales, Poder Judicial +7\|La Gaceta 32443]] del 2011-02-15 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 285-2010. |
 

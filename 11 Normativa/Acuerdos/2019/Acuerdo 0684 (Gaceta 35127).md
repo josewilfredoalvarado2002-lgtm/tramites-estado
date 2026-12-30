@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0684"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 35127
 gaceta_fecha: "2019-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35127 (2019-12-18)|La Gaceta 35127]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35127 (2019-12-18) - Traslado presupuestario 2019 +3|La Gaceta 35127]]"
 paginas: "A. 18 - 21"
 sumario: "Acuerdos Nos. 0543, 0550, Acuerdos Ejecutivos 0683, 0684, 0685"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191218-35127/download"
@@ -21,7 +21,7 @@ huella: "eb71371e392cbb8f"
 | Tipo de acto | Acuerdo |
 | Número | 0684 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35127 (2019-12-18)\|La Gaceta 35127]] del 2019-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35127 (2019-12-18) - Traslado presupuestario 2019 +3\|La Gaceta 35127]] del 2019-12-18 |
 | Páginas | A. 18 - 21 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 0543, 0550, Acuerdos Ejecutivos 0683, 0684, 0685 |
 

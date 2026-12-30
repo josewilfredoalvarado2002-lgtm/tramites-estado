@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 056-2018"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34672
 gaceta_fecha: "2018-06-21"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34672 (2018-06-21)|La Gaceta 34672]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34672 (2018-06-21) - Prórroga Reglamento Transitorio de ARSA +2|La Gaceta 34672]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ministerial No. 056-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180621-34672/download"
@@ -21,7 +21,7 @@ huella: "051d118400bcacc1"
 | Tipo de acto | Acuerdo |
 | Número | 056-2018 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34672 (2018-06-21)\|La Gaceta 34672]] del 2018-06-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34672 (2018-06-21) - Prórroga Reglamento Transitorio de ARSA +2\|La Gaceta 34672]] del 2018-06-21 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 056-2018 |
 

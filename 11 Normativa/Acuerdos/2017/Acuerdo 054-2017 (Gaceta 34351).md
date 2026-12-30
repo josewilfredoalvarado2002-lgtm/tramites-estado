@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 054-2017"
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 34351
 gaceta_fecha: "2017-05-30"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34351 (2017-05-30)|La Gaceta 34351]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34351 (2017-05-30) - Reforma Decreto PCM-02-2007, combustibles|La Gaceta 34351]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 054-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170530-34351-2/download"
@@ -21,7 +21,7 @@ huella: "a82797bc011dd5e6"
 | Tipo de acto | Acuerdo |
 | Número | 054-2017 |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34351 (2017-05-30)\|La Gaceta 34351]] del 2017-05-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34351 (2017-05-30) - Reforma Decreto PCM-02-2007, combustibles\|La Gaceta 34351]] del 2017-05-30 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 054-2017 |
 

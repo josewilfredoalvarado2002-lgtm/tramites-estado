@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 096-2026"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería SAG"
 gaceta_numero: 37133
 gaceta_fecha: "2026-05-05"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37133 (2026-05-05)|La Gaceta 37133]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37133 (2026-05-05) - Convenio de Granos Básicos +1|La Gaceta 37133]]"
 paginas: "A. 17 - 36"
 sumario: "Acuerdo SAG-108-2026,Acuerdo Ejecutivo Número 096-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260505-37133/download"
@@ -21,7 +21,7 @@ huella: "b1fb7e88bf75af90"
 | Tipo de acto | Acuerdo |
 | Número | 096-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería SAG |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37133 (2026-05-05)\|La Gaceta 37133]] del 2026-05-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37133 (2026-05-05) - Convenio de Granos Básicos +1\|La Gaceta 37133]] del 2026-05-05 |
 | Páginas | A. 17 - 36 |
 | Según el sumario de La Gaceta | Acuerdo SAG-108-2026,Acuerdo Ejecutivo Número 096-2026 |
 

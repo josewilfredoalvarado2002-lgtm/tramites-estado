@@ -6,12 +6,12 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 82-SJDDHH-2011"
 emisor: "Secretaría de Estado en los Despachos de Justicia y Derechos Humanos"
 gaceta_numero: 32808
 gaceta_fecha: "2012-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32808 (2012-04-30)|La Gaceta 32808]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32808 (2012-04-30) - Indultos +4|La Gaceta 32808]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos Números82-SJDDHH-2011, 085-SJDDHH-2011,088-SJDDHH-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120430-32808/download"
-extraido: "2026-11-15"
-huella: "84e04cb4be82e3b0"
+extraido: "2026-12-28"
+huella: "85a4e28ad9f4dd34"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO NÚMERO 82-SJDDHH-2011
@@ -21,13 +21,15 @@ huella: "84e04cb4be82e3b0"
 | Tipo de acto | Acuerdo |
 | Número | 82-SJDDHH-2011 |
 | Emisor | Secretaría de Estado en los Despachos de Justicia y Derechos Humanos |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32808 (2012-04-30)\|La Gaceta 32808]] del 2012-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32808 (2012-04-30) - Indultos +4\|La Gaceta 32808]] del 2012-04-30 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números82-SJDDHH-2011, 085-SJDDHH-2011,088-SJDDHH-2011. |
 
 ## Texto
 
-Tentativa en perjuicio del Señor Encarnación Guardado Borjas, haciendo una pena principal de reclusión Acumulada de veinte
+EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+
+CONSIDERANDO: Que consta en el expediente número SG-SJDDHH-VI-13122007-072, la solicitud de Indulto presentada ante la Secretaría de Estado en los Despachos de Justicia y Derechos Humanos, por el señor José Gómez, conocido también como Eucebio Gómez, quien fue condenado por el Juzgado de Letras Primero de lo Criminal de San Pedro Sula, Cortés, a una pena principal de doce (12) años de reclusión y las accesorias de Inhabilitación Absoluta e Interdicción Civil impuestas por el término que dure la condena principal, así como también a trabajar por el tiempo de la condena en obras públicas o en labores dentro del establecimiento penitenciario de conformidad con la Ley que regula el Sistema Penitenciario Nacional, por encontrársele culpable por el delito de Homicidio Simple en perjuicio del Señor Pedro Darío Mena, y a la pena de ocho (08) años de reclusión y las accesorias de Inhabilitación Absoluta e Interdicción Civil impuesta por el término que dure la condena, así como también a trabajar por el tiempo de la condena en obras públicas o en labores dentro del establecimiento penitenciario de conformidad con la Ley que regula el Sistema Penitenciario Nacional, por encontrársele culpable del delito de Homicidio en su Grado de Ejecución Tentativa en perjuicio del Señor Encarnación Guardado Borjas, haciendo una pena principal de reclusión Acumulada de veinte
 
 (20) años, con las accesorias de Inhabilitación Absoluta e Interdicción Civil.
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 426-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 36064
 gaceta_fecha: "2022-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36064 (2022-10-31)|La Gaceta 36064]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36064 (2022-10-31) - Reforma Ley del FHIS +5|La Gaceta 36064]]"
 paginas: "A. 2"
 sumario: "Acuerdo Ejecutivo No. 425-2022, 426-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221031-36064/download"
@@ -21,7 +21,7 @@ huella: "2595613de9874c98"
 | Tipo de acto | Acuerdo |
 | Número | 426-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36064 (2022-10-31)\|La Gaceta 36064]] del 2022-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36064 (2022-10-31) - Reforma Ley del FHIS +5\|La Gaceta 36064]] del 2022-10-31 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 425-2022, 426-2022 |
 

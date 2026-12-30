@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0451-SE-2021"
 emisor: "SECRETARÍA DE EDUCACIÓN"
 gaceta_numero: 35669
 gaceta_fecha: "2021-07-27"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35669 (2021-07-27)|La Gaceta 35669]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35669 (2021-07-27) - Plan de Estudios de Bachillerato Agrícola|La Gaceta 35669]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. 0451-SE-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210727-35669/download"
@@ -21,7 +21,7 @@ huella: "d00ca26bbda91900"
 | Tipo de acto | Acuerdo |
 | Número | 0451-SE-2021 |
 | Emisor | SECRETARÍA DE EDUCACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35669 (2021-07-27)\|La Gaceta 35669]] del 2021-07-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35669 (2021-07-27) - Plan de Estudios de Bachillerato Agrícola\|La Gaceta 35669]] del 2021-07-27 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 0451-SE-2021 |
 

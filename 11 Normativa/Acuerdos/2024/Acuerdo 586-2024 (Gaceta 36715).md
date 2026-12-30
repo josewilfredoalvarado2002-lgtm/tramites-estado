@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 586-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36715
 gaceta_fecha: "2024-12-14"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36715 (2024-12-14)|La Gaceta 36715]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36715 (2024-12-14) - Autorización de viaje +7|La Gaceta 36715]]"
 paginas: "A. 6"
 sumario: "Acuerdos Ejecutivos Nos. 211-2024, 228-2024Acuerdos Nos. 569-2024, 585-2024, 586-2024, 587-2024, 600-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241214-36715/download"
@@ -21,7 +21,7 @@ huella: "9ecba1c2ce0bebe4"
 | Tipo de acto | Acuerdo |
 | Número | 586-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36715 (2024-12-14)\|La Gaceta 36715]] del 2024-12-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36715 (2024-12-14) - Autorización de viaje +7\|La Gaceta 36715]] del 2024-12-14 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 211-2024, 228-2024Acuerdos Nos. 569-2024, 585-2024, 586-2024, 587-2024, 600-2024 |
 

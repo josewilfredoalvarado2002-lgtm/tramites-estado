@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33158
 gaceta_fecha: "2013-06-24"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33158 (2013-06-24)|La Gaceta 33158]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33158 (2013-06-24) - Personalidad Tabernáculo de Adoración|La Gaceta 33158]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación. Resolución No. 1338-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130624-33158/download"
@@ -21,7 +21,7 @@ huella: "bab29cda1a93b3a5"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33158 (2013-06-24)\|La Gaceta 33158]] del 2013-06-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33158 (2013-06-24) - Personalidad Tabernáculo de Adoración\|La Gaceta 33158]] del 2013-06-24 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación. Resolución No. 1338-2012. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 045-2011"
 emisor: "Secretaría de Estado en"
 gaceta_numero: 32705
 gaceta_fecha: "2011-12-27"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32705 (2011-12-27)|La Gaceta 32705]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32705 (2011-12-27) - Precios de los combustibles +7|La Gaceta 32705]]"
 paginas: "A. 6"
 sumario: "Acuerdos Nos. 719-2011, 727-2011, 731-2011 y 738-2011. SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR YPOBLACIÓN: Acuerdos Nos. 045-2011, 046-2011, 047-2011 y 048-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111227-32705/download"
@@ -21,7 +21,7 @@ huella: "3cd826184e57660e"
 | Tipo de acto | Acuerdo |
 | Número | 045-2011 |
 | Emisor | Secretaría de Estado en |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32705 (2011-12-27)\|La Gaceta 32705]] del 2011-12-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32705 (2011-12-27) - Precios de los combustibles +7\|La Gaceta 32705]] del 2011-12-27 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 719-2011, 727-2011, 731-2011 y 738-2011. SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR YPOBLACIÓN: Acuerdos Nos. 045-2011, 046-2011, 047-2011 y 048-2011. |
 

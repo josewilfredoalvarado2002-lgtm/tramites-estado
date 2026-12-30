@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 061-2017"
 emisor: "Instituto Hondureño de Turismo"
 gaceta_numero: 34442
 gaceta_fecha: "2017-09-13"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34442 (2017-09-13)|La Gaceta 34442]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34442 (2017-09-13) - Contingentes de importación devueltos +1|La Gaceta 34442]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. 061-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170913-34442/download"
@@ -21,7 +21,7 @@ huella: "5a9e4966e4752c9c"
 | Tipo de acto | Acuerdo |
 | Número | 061-2017 |
 | Emisor | Instituto Hondureño de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34442 (2017-09-13)\|La Gaceta 34442]] del 2017-09-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34442 (2017-09-13) - Contingentes de importación devueltos +1\|La Gaceta 34442]] del 2017-09-13 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 061-2017 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SETRASS 138-2023"
 emisor: "No consta en la fuente"
 gaceta_numero: 36209
 gaceta_fecha: "2023-04-21"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36209 (2023-04-21)|La Gaceta 36209]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36209 (2023-04-21) - Cuotas de licencias sanitarias +1|La Gaceta 36209]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230421-36209/download"
@@ -21,7 +21,7 @@ huella: "3a9239c3fd3a99de"
 | Tipo de acto | Acuerdo |
 | Número | SETRASS-138-2023 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36209 (2023-04-21)\|La Gaceta 36209]] del 2023-04-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36209 (2023-04-21) - Cuotas de licencias sanitarias +1\|La Gaceta 36209]] del 2023-04-21 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

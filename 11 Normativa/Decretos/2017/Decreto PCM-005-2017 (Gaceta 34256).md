@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-005-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34256
 gaceta_fecha: "2017-02-03"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34256 (2017-02-03)|La Gaceta 34256]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34256 (2017-02-03) - Intervención del INPREUNAH +1|La Gaceta 34256]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número PCM-005-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170203-34256/download"
@@ -21,7 +21,7 @@ huella: "0dd1bc30259a2bb7"
 | Tipo de acto | Decreto |
 | Número | PCM-005-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34256 (2017-02-03)\|La Gaceta 34256]] del 2017-02-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34256 (2017-02-03) - Intervención del INPREUNAH +1\|La Gaceta 34256]] del 2017-02-03 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-005-2017 |
 

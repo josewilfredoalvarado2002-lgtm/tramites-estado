@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 125-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 36069
 gaceta_fecha: "2022-11-05"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36069 (2022-11-05)|La Gaceta 36069]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36069 (2022-11-05) - Plataforma de firmas electrónicas|La Gaceta 36069]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial No. 125-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221105-36069/download"
@@ -21,7 +21,7 @@ huella: "d68bd6d73009a927"
 | Tipo de acto | Acuerdo |
 | Número | 125-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36069 (2022-11-05)\|La Gaceta 36069]] del 2022-11-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36069 (2022-11-05) - Plataforma de firmas electrónicas\|La Gaceta 36069]] del 2022-11-05 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 125-2022 |
 

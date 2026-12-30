@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 00554"
 emisor: "Secretaría de Estado en el Despacho de Obras Públicas, Transporte y Vivienda “SOPTRAVI”"
 gaceta_numero: 32524
 gaceta_fecha: "2011-05-25"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32524 (2011-05-25)|La Gaceta 32524]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32524 (2011-05-25) - Ley Fortalecimiento de la Educación Pública +5|La Gaceta 32524]]"
 paginas: "A. 15 - 17"
 sumario: "SECRETARÍA DE OBRAS PÚBLICAS,TRANSPORTE Y VIVIENDA “SOPTRAVI”Acuerdo No. 00554."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110525-32524/download"
@@ -21,7 +21,7 @@ huella: "fa79e9f5c4c42908"
 | Tipo de acto | Acuerdo |
 | Número | 00554 |
 | Emisor | Secretaría de Estado en el Despacho de Obras Públicas, Transporte y Vivienda “SOPTRAVI” |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32524 (2011-05-25)\|La Gaceta 32524]] del 2011-05-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32524 (2011-05-25) - Ley Fortalecimiento de la Educación Pública +5\|La Gaceta 32524]] del 2011-05-25 |
 | Páginas | A. 15 - 17 |
 | Según el sumario de La Gaceta | SECRETARÍA DE OBRAS PÚBLICAS,TRANSPORTE Y VIVIENDA “SOPTRAVI”Acuerdo No. 00554. |
 

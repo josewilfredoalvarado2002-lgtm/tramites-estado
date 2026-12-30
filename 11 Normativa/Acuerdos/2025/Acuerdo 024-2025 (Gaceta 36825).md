@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 024-2025"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36825
 gaceta_fecha: "2025-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36825 (2025-04-29)|La Gaceta 36825]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36825 (2025-04-29) - Resoluciones de integración centroamericana (4)|La Gaceta 36825]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdos Ministeriales Nos. 022-2025, 023-2025, 024-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250429-36825/download"
@@ -21,7 +21,7 @@ huella: "e13ed869d2440116"
 | Tipo de acto | Acuerdo |
 | Número | 024-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36825 (2025-04-29)\|La Gaceta 36825]] del 2025-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36825 (2025-04-29) - Resoluciones de integración centroamericana (4)\|La Gaceta 36825]] del 2025-04-29 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 022-2025, 023-2025, 024-2025 |
 

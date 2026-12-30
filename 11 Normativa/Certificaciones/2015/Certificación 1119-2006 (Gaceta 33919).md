@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN No. 1119-2006"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33919
 gaceta_fecha: "2015-12-28"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33919 (2015-12-28)|La Gaceta 33919]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33919 (2015-12-28) - Personalidad agua Los Murillos, Yoro|La Gaceta 33919]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación No. 1119-2006."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151228-33919/download"
@@ -21,7 +21,7 @@ huella: "a141753e72aeff51"
 | Tipo de acto | Certificación |
 | Número | 1119-2006 |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33919 (2015-12-28)\|La Gaceta 33919]] del 2015-12-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33919 (2015-12-28) - Personalidad agua Los Murillos, Yoro\|La Gaceta 33919]] del 2015-12-28 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación No. 1119-2006. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 571-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35095
 gaceta_fecha: "2019-11-11"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35095 (2019-11-11)|La Gaceta 35095]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35095 (2019-11-11) - Contratos de donación con Bancomext +1|La Gaceta 35095]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo número 571-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191111-35095/download"
@@ -21,7 +21,7 @@ huella: "8b98c06e9558b3d4"
 | Tipo de acto | Acuerdo |
 | Número | 571-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35095 (2019-11-11)\|La Gaceta 35095]] del 2019-11-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35095 (2019-11-11) - Contratos de donación con Bancomext +1\|La Gaceta 35095]] del 2019-11-11 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 571-2019 |
 

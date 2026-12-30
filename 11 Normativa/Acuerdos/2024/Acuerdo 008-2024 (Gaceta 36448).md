@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 008-2024"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36448
 gaceta_fecha: "2024-01-31"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36448 (2024-01-31)|La Gaceta 36448]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36448 (2024-01-31) - Gobernadores ante organismos financieros +5|La Gaceta 36448]]"
 paginas: "A. 5"
 sumario: "Acuerdos Números 005-2024, 006-2024, 007-2024, 008-2024, 009-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240131-36448/download"
@@ -21,7 +21,7 @@ huella: "4c72f1d538d151ff"
 | Tipo de acto | Acuerdo |
 | Número | 008-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36448 (2024-01-31)\|La Gaceta 36448]] del 2024-01-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36448 (2024-01-31) - Gobernadores ante organismos financieros +5\|La Gaceta 36448]] del 2024-01-31 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos Números 005-2024, 006-2024, 007-2024, 008-2024, 009-2024 |
 

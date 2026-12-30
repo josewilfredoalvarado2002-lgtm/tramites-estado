@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 310-F-2015"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33773
 gaceta_fecha: "2015-07-04"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33773 (2015-07-04)|La Gaceta 33773]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33773 (2015-07-04) - Nombramientos de bomberos (7)|La Gaceta 33773]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Nos.: 310-C-2015, 310-D-2015, 310-E-2015, 310-F-2015, 310-G-2015, 310-H-2015 y 310-I-2015,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150704-33773/download"
@@ -21,7 +21,7 @@ huella: "7328adaee43f73e0"
 | Tipo de acto | Acuerdo |
 | Número | 310-F-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33773 (2015-07-04)\|La Gaceta 33773]] del 2015-07-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33773 (2015-07-04) - Nombramientos de bomberos (7)\|La Gaceta 33773]] del 2015-07-04 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 310-C-2015, 310-D-2015, 310-E-2015, 310-F-2015, 310-G-2015, 310-H-2015 y 310-I-2015, |
 

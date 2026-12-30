@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 0407-SE-2014"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33391
 gaceta_fecha: "2014-03-28"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33391 (2014-03-28)|La Gaceta 33391]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33391 (2014-03-28) - Asueto de Semana Santa 2014 +2|La Gaceta 33391]]"
 paginas: "A. 3 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140328-33391/download"
@@ -21,7 +21,7 @@ huella: "74c6be51ea419cab"
 | Tipo de acto | Acuerdo |
 | Número | 0407-SE-2014 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33391 (2014-03-28)\|La Gaceta 33391]] del 2014-03-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33391 (2014-03-28) - Asueto de Semana Santa 2014 +2\|La Gaceta 33391]] del 2014-03-28 |
 | Páginas | A. 3 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

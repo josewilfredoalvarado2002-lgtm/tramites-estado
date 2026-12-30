@@ -6,7 +6,7 @@ titulo: "DECRETO No. 146-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 34043
 gaceta_fecha: "2016-05-26"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34043 (2016-05-26)|La Gaceta 34043]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34043 (2016-05-26) - Protocolo de Marrakech, OMC +1|La Gaceta 34043]]"
 paginas: "A. 1 - 38"
 sumario: "Decreto No. 146-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160526-34043/download"
@@ -21,7 +21,7 @@ huella: "6c21bfff8817cccc"
 | Tipo de acto | Decreto |
 | Número | 146-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34043 (2016-05-26)\|La Gaceta 34043]] del 2016-05-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34043 (2016-05-26) - Protocolo de Marrakech, OMC +1\|La Gaceta 34043]] del 2016-05-26 |
 | Páginas | A. 1 - 38 |
 | Según el sumario de La Gaceta | Decreto No. 146-2015 |
 

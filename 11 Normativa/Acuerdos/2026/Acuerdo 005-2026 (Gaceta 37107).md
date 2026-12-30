@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 005-2026"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE NIÑEZ, ADOLESCENCIA Y FAMILIA (SENAF)"
 gaceta_numero: 37107
 gaceta_fecha: "2026-03-30"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37107 (2026-03-30)|La Gaceta 37107]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37107 (2026-03-30) - Asignación a Fundación y Asilo de Ancianos +22|La Gaceta 37107]]"
 paginas: "A. 27 - 32"
 sumario: "Acuerdo No. 005-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260330-37107/download"
@@ -21,7 +21,7 @@ huella: "25e542590aa5c1ed"
 | Tipo de acto | Acuerdo |
 | Número | 005-2026 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE NIÑEZ, ADOLESCENCIA Y FAMILIA (SENAF) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37107 (2026-03-30)\|La Gaceta 37107]] del 2026-03-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37107 (2026-03-30) - Asignación a Fundación y Asilo de Ancianos +22\|La Gaceta 37107]] del 2026-03-30 |
 | Páginas | A. 27 - 32 |
 | Según el sumario de La Gaceta | Acuerdo No. 005-2026 |
 

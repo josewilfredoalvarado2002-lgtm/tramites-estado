@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 027-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37270
 gaceta_fecha: "2026-10-15"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37270 (2026-10-15)|La Gaceta 37270]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37270 (2026-10-15) - Reglamento pasaportes diplomáticos +3|La Gaceta 37270]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número 027-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261015-37270/download"
@@ -21,7 +21,7 @@ huella: "7b063ad659d72b1d"
 | Tipo de acto | Decreto |
 | Número | 027-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37270 (2026-10-15)\|La Gaceta 37270]] del 2026-10-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37270 (2026-10-15) - Reglamento pasaportes diplomáticos +3\|La Gaceta 37270]] del 2026-10-15 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 027-2026 |
 

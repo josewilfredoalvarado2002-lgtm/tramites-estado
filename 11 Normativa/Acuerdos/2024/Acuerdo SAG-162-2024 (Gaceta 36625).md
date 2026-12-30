@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-162-2024"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería SAG"
 gaceta_numero: 36625
 gaceta_fecha: "2024-08-29"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36625 (2024-08-29)|La Gaceta 36625]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36625 (2024-08-29) - Contingente por Desabasto de Arroz Granza|La Gaceta 36625]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. SAG-162-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240829-36625/download"
@@ -21,7 +21,7 @@ huella: "e5e74c82fc4638cc"
 | Tipo de acto | Acuerdo |
 | Número | SAG-162-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería SAG |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36625 (2024-08-29)\|La Gaceta 36625]] del 2024-08-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36625 (2024-08-29) - Contingente por Desabasto de Arroz Granza\|La Gaceta 36625]] del 2024-08-29 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-162-2024 |
 

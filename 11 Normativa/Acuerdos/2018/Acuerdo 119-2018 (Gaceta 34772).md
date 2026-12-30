@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 119-2018"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34772
 gaceta_fecha: "2018-10-19"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34772 (2018-10-19)|La Gaceta 34772]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34772 (2018-10-19) - Modificación presupuestaria de la UNA +1|La Gaceta 34772]]"
 paginas: "A. 6 - 8"
 sumario: "Decreto No. 107-2018; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo Ministerial No. 119-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181019-34772/download"
@@ -21,7 +21,7 @@ huella: "874a5c861474a1c9"
 | Tipo de acto | Acuerdo |
 | Número | 119-2018 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34772 (2018-10-19)\|La Gaceta 34772]] del 2018-10-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34772 (2018-10-19) - Modificación presupuestaria de la UNA +1\|La Gaceta 34772]] del 2018-10-19 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 107-2018; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo Ministerial No. 119-2018. |
 

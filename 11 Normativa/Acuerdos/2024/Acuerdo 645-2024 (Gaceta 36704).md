@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 645-2024"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36704
 gaceta_fecha: "2024-12-02"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36704 (2024-12-02)|La Gaceta 36704]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36704 (2024-12-02) - Reglamento Comité de Ejecución y Caja +4|La Gaceta 36704]]"
 paginas: "A. 6 - 10"
 sumario: "Acuerdo No. 645-2024, Acuerdo Ejecutivo Número 673-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241202-36704/download"
@@ -21,7 +21,7 @@ huella: "b170e8a47a3fd586"
 | Tipo de acto | Acuerdo |
 | Número | 645-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36704 (2024-12-02)\|La Gaceta 36704]] del 2024-12-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36704 (2024-12-02) - Reglamento Comité de Ejecución y Caja +4\|La Gaceta 36704]] del 2024-12-02 |
 | Páginas | A. 6 - 10 |
 | Según el sumario de La Gaceta | Acuerdo No. 645-2024, Acuerdo Ejecutivo Número 673-2024 |
 

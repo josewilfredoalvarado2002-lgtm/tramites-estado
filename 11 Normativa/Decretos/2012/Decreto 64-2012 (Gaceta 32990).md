@@ -6,7 +6,7 @@ titulo: "DECRETO No. 64-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32990
 gaceta_fecha: "2012-12-03"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32990 (2012-12-03)|La Gaceta 32990]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32990 (2012-12-03) - Ley del Sistema Penitenciario|La Gaceta 32990]]"
 paginas: "A. 1 - 28"
 sumario: "Decreto No. 64-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121203-32990/download"
@@ -21,7 +21,7 @@ huella: "044694ff511536cb"
 | Tipo de acto | Decreto |
 | Número | 64-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32990 (2012-12-03)\|La Gaceta 32990]] del 2012-12-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32990 (2012-12-03) - Ley del Sistema Penitenciario\|La Gaceta 32990]] del 2012-12-03 |
 | Páginas | A. 1 - 28 |
 | Según el sumario de La Gaceta | Decreto No. 64-2012 |
 

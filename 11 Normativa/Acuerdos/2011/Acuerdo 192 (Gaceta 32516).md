@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 192"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32516
 gaceta_fecha: "2011-05-16"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32516 (2011-05-16)|La Gaceta 32516]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32516 (2011-05-16) - Precios de los combustibles +11|La Gaceta 32516]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No.: 192-2010"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110516-32516/download"
@@ -21,7 +21,7 @@ huella: "adee2cd931b86e4e"
 | Tipo de acto | Acuerdo |
 | Número | 192 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32516 (2011-05-16)\|La Gaceta 32516]] del 2011-05-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32516 (2011-05-16) - Precios de los combustibles +11\|La Gaceta 32516]] del 2011-05-16 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No.: 192-2010 |
 

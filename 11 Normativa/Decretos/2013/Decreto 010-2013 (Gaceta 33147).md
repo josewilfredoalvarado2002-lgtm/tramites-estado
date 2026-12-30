@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 010-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33147
 gaceta_fecha: "2013-06-11"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33147 (2013-06-11)|La Gaceta 33147]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33147 (2013-06-11) - Gastos de representación +3|La Gaceta 33147]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdos Ejecutivos Números: 005-2013. 006-A-2013, 007-2013 y Decreto Ejecutivo Número: 010-2013.CORTE SUPREMA DE JUSTICIA: Transcripción de Auto Acordado."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130611-33147/download"
@@ -21,7 +21,7 @@ huella: "f1060258408d1566"
 | Tipo de acto | Decreto |
 | Número | 010-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33147 (2013-06-11)\|La Gaceta 33147]] del 2013-06-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33147 (2013-06-11) - Gastos de representación +3\|La Gaceta 33147]] del 2013-06-11 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números: 005-2013. 006-A-2013, 007-2013 y Decreto Ejecutivo Número: 010-2013.CORTE SUPREMA DE JUSTICIA: Transcripción de Auto Acordado. |
 

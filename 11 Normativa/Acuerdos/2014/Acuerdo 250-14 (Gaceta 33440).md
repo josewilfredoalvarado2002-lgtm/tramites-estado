@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 250-14"
 emisor: "Secretaría de Estado Agricultura y Ganadería"
 gaceta_numero: 33440
 gaceta_fecha: "2014-05-30"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33440 (2014-05-30)|La Gaceta 33440]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33440 (2014-05-30) - Creación del IDECOAS +4|La Gaceta 33440]]"
 paginas: "A. 15 - 17"
 sumario: "Acuerdos Nos. 250-14 y 251-14"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140530-33440/download"
@@ -21,7 +21,7 @@ huella: "d9eacb5833acfcd3"
 | Tipo de acto | Acuerdo |
 | Número | 250-14 |
 | Emisor | Secretaría de Estado Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33440 (2014-05-30)\|La Gaceta 33440]] del 2014-05-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33440 (2014-05-30) - Creación del IDECOAS +4\|La Gaceta 33440]] del 2014-05-30 |
 | Páginas | A. 15 - 17 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 250-14 y 251-14 |
 

@@ -6,12 +6,12 @@ titulo: "ACUERDO No. 772-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32844
 gaceta_fecha: "2012-06-12"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32844 (2012-06-12)|La Gaceta 32844]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32844 (2012-06-12) - Dispensas de edictos matrimoniales (2)|La Gaceta 32844]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 772-2011 y 3776-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120612-32844/download"
-extraido: "2026-11-15"
-huella: "32ca30f0b7ac7c5c"
+extraido: "2026-12-28"
+huella: "2d630f20a235f621"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 772-2011
@@ -21,13 +21,19 @@ huella: "32ca30f0b7ac7c5c"
 | Tipo de acto | Acuerdo |
 | Número | 772-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32844 (2012-06-12)\|La Gaceta 32844]] del 2012-06-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32844 (2012-06-12) - Dispensas de edictos matrimoniales (2)\|La Gaceta 32844]] del 2012-06-12 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 772-2011 y 3776-2011. |
 
 ## Texto
 
-HART, como Secretario de Estado en los Despachos de Gobernación y Justicia y se modificó mediante Acuerdo No. 271-2010 de fecha 7 de octubre de 2010.
+Tegucigalpa, M.D.C., 04 de abril del 2011 EL SEÑOR SECRETARIO DE ESTADO EN EL DESPACHO DEL INTERIOR Y POBLACIÓN
+
+CONSIDERANDO: Que mediante Decreto Ejecutivo No. 002-2002, el Presidente de la República delegó en el Secretario de Estado en los Despachos de Gobernación y Justicia, emitir los acuerdos dispensando la publicación de los edictos para contraer matrimonio.
+
+CONSIDERANDO: Que en uso de las facultades de que está investido y en aplicación a los artículos 245 atribución 11) de la Constitución de la República; 119 de la Ley General de la Administración Pública, 44 numeral 5) del Reglamento de Organización, Funcionamiento y Competencia del Poder Ejecutivo.
+
+CONSIDERANDO: Que mediante Acuerdo Ejecutivo No. 02-2010 de fecha 27 de enero de 2010, se nombró al ciudadano CARLOS ÁFRICO MADRID HART, como Secretario de Estado en los Despachos de Gobernación y Justicia y se modificó mediante Acuerdo No. 271-2010 de fecha 7 de octubre de 2010.
 
 CONSIDERANDO: Que mediante Acuerdo Ministerial No. 474-A-2010 de fecha 10 de febrero de 2010, el Secretario de Estado del Ramo CARLOS ÁFRICO MADRID HART, delegó en la Subsecretaria de Gobernación y Territorio, Ciudadana CARMEN ESPERANZA RIVERA PAGOAGA, la facultad de firmar los Acuerdos Dispensando la publicación de edictos para contraer Matrimonio.
 

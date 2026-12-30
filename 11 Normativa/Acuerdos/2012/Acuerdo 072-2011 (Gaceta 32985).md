@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 072-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32985
 gaceta_fecha: "2012-11-27"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32985 (2012-11-27)|La Gaceta 32985]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32985 (2012-11-27) - Dispensas de edictos matrimoniales (5)|La Gaceta 32985]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: 071-2011, 072-2011, 073- 2011, 074-2011 y 075-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121127-32985/download"
@@ -21,7 +21,7 @@ huella: "23d13b1592ed64ac"
 | Tipo de acto | Acuerdo |
 | Número | 072-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32985 (2012-11-27)\|La Gaceta 32985]] del 2012-11-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32985 (2012-11-27) - Dispensas de edictos matrimoniales (5)\|La Gaceta 32985]] del 2012-11-27 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 071-2011, 072-2011, 073- 2011, 074-2011 y 075-2011. |
 

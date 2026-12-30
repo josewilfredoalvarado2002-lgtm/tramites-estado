@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 518-2015"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33872
 gaceta_fecha: "2015-11-02"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33872 (2015-11-02)|La Gaceta 33872]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33872 (2015-11-02) - Ampliación presupuestaria 2015 +2|La Gaceta 33872]]"
 paginas: "A. 10 - 16"
 sumario: "Acuerdo Ejecutivo 518-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151102-33872/download"
@@ -21,7 +21,7 @@ huella: "c2be45ff2365210a"
 | Tipo de acto | Acuerdo |
 | Número | 518-2015 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33872 (2015-11-02)\|La Gaceta 33872]] del 2015-11-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33872 (2015-11-02) - Ampliación presupuestaria 2015 +2\|La Gaceta 33872]] del 2015-11-02 |
 | Páginas | A. 10 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 518-2015. |
 

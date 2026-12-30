@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO-010-2018"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34653
 gaceta_fecha: "2018-05-30"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34653 (2018-05-30)|La Gaceta 34653]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34653 (2018-05-30) - Fideicomiso de INVEST-Honduras +2|La Gaceta 34653]]"
 paginas: "A. 10 - 11"
 sumario: "Acuerdo número-010-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180530-34653/download"
@@ -21,7 +21,7 @@ huella: "a25b8cc92a1226ac"
 | Tipo de acto | Acuerdo |
 | Número | 010-2018 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34653 (2018-05-30)\|La Gaceta 34653]] del 2018-05-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34653 (2018-05-30) - Fideicomiso de INVEST-Honduras +2\|La Gaceta 34653]] del 2018-05-30 |
 | Páginas | A. 10 - 11 |
 | Según el sumario de La Gaceta | Acuerdo número-010-2018 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 121-2015."
 emisor: "Poder Legislativo"
 gaceta_numero: 33918
 gaceta_fecha: "2015-12-26"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33918 (2015-12-26)|La Gaceta 33918]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33918 (2015-12-26) - Contrato de minicentrales hidroeléctricas|La Gaceta 33918]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 121-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151226-33918/download"
@@ -21,7 +21,7 @@ huella: "999466c3bbabea26"
 | Tipo de acto | Decreto |
 | Número | 121-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33918 (2015-12-26)\|La Gaceta 33918]] del 2015-12-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33918 (2015-12-26) - Contrato de minicentrales hidroeléctricas\|La Gaceta 33918]] del 2015-12-26 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 121-2015. |
 

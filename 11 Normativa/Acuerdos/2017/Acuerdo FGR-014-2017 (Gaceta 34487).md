@@ -5,12 +5,12 @@ numero: "FGR-014-2017"
 titulo: "ACUERDO No. FGR-014-2017"
 emisor: "Ministerio Público Fiscalía General de la República"
 gaceta_numero: 34487
-gaceta_fecha: "2017-10-09"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34487 (2017-10-09)|La Gaceta 34487]]"
+gaceta_fecha: "2017-11-09"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34487 (2017-11-09) - Reforma Reglamento de Medicina Forense +4|La Gaceta 34487]]"
 paginas: "A. 4 - 10"
 sumario: "Decretos Nos. 108-2017, 116-2017; SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 61-B-2017; MINISTERIO PÚBLICOFISCALÍA GENERAL DE LA REPÚBLICA: Acuerdos Nos. FGR-014-2017, FGR-015-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171009-34487/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "db88ec4fb2118864"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "db88ec4fb2118864"
 | Tipo de acto | Acuerdo |
 | Número | FGR-014-2017 |
 | Emisor | Ministerio Público Fiscalía General de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34487 (2017-10-09)\|La Gaceta 34487]] del 2017-10-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34487 (2017-11-09) - Reforma Reglamento de Medicina Forense +4\|La Gaceta 34487]] del 2017-11-09 |
 | Páginas | A. 4 - 10 |
 | Según el sumario de La Gaceta | Decretos Nos. 108-2017, 116-2017; SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 61-B-2017; MINISTERIO PÚBLICOFISCALÍA GENERAL DE LA REPÚBLICA: Acuerdos Nos. FGR-014-2017, FGR-015-2017 |
 
@@ -395,7 +395,7 @@ OSCAR FERNANDO CHINCHILLA BANEGAS FISCAL GENERAL DE LA REPÚBLICA
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34487 del 2017-10-09, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171009-34487/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34487 del 2017-11-09, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171009-34487/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

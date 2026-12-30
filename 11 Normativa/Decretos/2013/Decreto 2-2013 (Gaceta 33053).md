@@ -6,7 +6,7 @@ titulo: "DECRETO No. 2-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33053
 gaceta_fecha: "2013-02-16"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33053 (2013-02-16)|La Gaceta 33053]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33053 (2013-02-16) - Templo de Suyapa, Santuario Nacional|La Gaceta 33053]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130216-33053/download"
@@ -21,7 +21,7 @@ huella: "bc455cd74e47dd0d"
 | Tipo de acto | Decreto |
 | Número | 2-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33053 (2013-02-16)\|La Gaceta 33053]] del 2013-02-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33053 (2013-02-16) - Templo de Suyapa, Santuario Nacional\|La Gaceta 33053]] del 2013-02-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

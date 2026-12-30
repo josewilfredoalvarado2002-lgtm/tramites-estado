@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 022-2019"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34859
 gaceta_fecha: "2019-01-31"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34859 (2019-01-31)|La Gaceta 34859]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34859 (2019-01-31) - Derogación Decreto 221-2009, Escuela Normal +12|La Gaceta 34859]]"
 paginas: "A. 27 - 32"
 sumario: "Acuerdo No. 022-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190131-34859/download"
@@ -21,7 +21,7 @@ huella: "4b4f4c27df6e9d13"
 | Tipo de acto | Acuerdo |
 | Número | 022-2019 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34859 (2019-01-31)\|La Gaceta 34859]] del 2019-01-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34859 (2019-01-31) - Derogación Decreto 221-2009, Escuela Normal +12\|La Gaceta 34859]] del 2019-01-31 |
 | Páginas | A. 27 - 32 |
 | Según el sumario de La Gaceta | Acuerdo No. 022-2019 |
 

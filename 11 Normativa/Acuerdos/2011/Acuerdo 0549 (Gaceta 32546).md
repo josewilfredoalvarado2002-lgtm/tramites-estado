@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0549"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32546
 gaceta_fecha: "2011-06-20"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32546 (2011-06-20)|La Gaceta 32546]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32546 (2011-06-20) - Asignaciones presupuestarias 2011 +8|La Gaceta 32546]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 0550, 588, 0549, 0768,769, 0793, 0802, 0840, 0869-2011 y 0870"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110620-32546/download"
@@ -21,7 +21,7 @@ huella: "3cfc68ae3c4b9036"
 | Tipo de acto | Acuerdo |
 | Número | 0549 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32546 (2011-06-20)\|La Gaceta 32546]] del 2011-06-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32546 (2011-06-20) - Asignaciones presupuestarias 2011 +8\|La Gaceta 32546]] del 2011-06-20 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 0550, 588, 0549, 0768,769, 0793, 0802, 0840, 0869-2011 y 0870 |
 

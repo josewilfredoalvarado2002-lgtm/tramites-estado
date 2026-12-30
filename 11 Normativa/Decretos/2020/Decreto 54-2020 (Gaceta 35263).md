@@ -6,7 +6,7 @@ titulo: "DECRETO No. 54-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35263
 gaceta_fecha: "2020-05-25"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35263 (2020-05-25)|La Gaceta 35263]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35263 (2020-05-25) - Ley Soberanía del Espacio Aéreo +1|La Gaceta 35263]]"
 paginas: "A. 1 - 6"
 sumario: "Decreto No. 54-2020; SECRETARÍA DE EDUCACIÓN: Acuerdo No. 0049-SE-2020; COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA-CREE: Acuerdo CREE-051"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200525-35263-2/download"
@@ -21,7 +21,7 @@ huella: "a4c6b9982da80856"
 | Tipo de acto | Decreto |
 | Número | 54-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35263 (2020-05-25)\|La Gaceta 35263]] del 2020-05-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35263 (2020-05-25) - Ley Soberanía del Espacio Aéreo +1\|La Gaceta 35263]] del 2020-05-25 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decreto No. 54-2020; SECRETARÍA DE EDUCACIÓN: Acuerdo No. 0049-SE-2020; COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA-CREE: Acuerdo CREE-051 |
 

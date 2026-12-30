@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0234"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 33802
 gaceta_fecha: "2015-08-07"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33802 (2015-08-07)|La Gaceta 33802]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33802 (2015-08-07) - Traspaso con Inmobiliaria Kafie|La Gaceta 33802]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 0234."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150807-33802/download"
@@ -21,7 +21,7 @@ huella: "ab30ea0d94cd8da0"
 | Tipo de acto | Acuerdo |
 | Número | 0234 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33802 (2015-08-07)\|La Gaceta 33802]] del 2015-08-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33802 (2015-08-07) - Traspaso con Inmobiliaria Kafie\|La Gaceta 33802]] del 2015-08-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 0234. |
 

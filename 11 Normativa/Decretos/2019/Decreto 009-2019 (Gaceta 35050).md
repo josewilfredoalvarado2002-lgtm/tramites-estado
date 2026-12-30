@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 009-2019"
 emisor: "Presidencia de la República"
 gaceta_numero: 35050
 gaceta_fecha: "2019-09-16"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35050 (2019-09-16)|La Gaceta 35050]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35050 (2019-09-16) - Reforma Decreto Ejecutivo 007-2019 +5|La Gaceta 35050]]"
 paginas: "A. 10 - 12"
 sumario: "Decreto Ejecutivo número 009-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190916-35050/download"
@@ -21,7 +21,7 @@ huella: "e92a68261eda94ae"
 | Tipo de acto | Decreto |
 | Número | 009-2019 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35050 (2019-09-16)\|La Gaceta 35050]] del 2019-09-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35050 (2019-09-16) - Reforma Decreto Ejecutivo 007-2019 +5\|La Gaceta 35050]] del 2019-09-16 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número 009-2019 |
 

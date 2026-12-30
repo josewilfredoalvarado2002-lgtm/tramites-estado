@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DGR-145-2018"
 emisor: "Dirección General de Registros"
 gaceta_numero: 34754
 gaceta_fecha: "2018-09-26"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34754 (2018-09-26)|La Gaceta 34754]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34754 (2018-09-26) - Reglamento Comité de Análisis de Riesgo +3|La Gaceta 34754]]"
 paginas: "A. 58 - 60"
 sumario: "Acuerdo No. DGR-145-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180926-34754/download"
@@ -21,7 +21,7 @@ huella: "ee56225feb76dc42"
 | Tipo de acto | Acuerdo |
 | Número | DGR-145-2018 |
 | Emisor | Dirección General de Registros |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34754 (2018-09-26)\|La Gaceta 34754]] del 2018-09-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34754 (2018-09-26) - Reglamento Comité de Análisis de Riesgo +3\|La Gaceta 34754]] del 2018-09-26 |
 | Páginas | A. 58 - 60 |
 | Según el sumario de La Gaceta | Acuerdo No. DGR-145-2018 |
 

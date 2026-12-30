@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-016-2026"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 37052
 gaceta_fecha: "2026-01-24"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37052 (2026-01-24)|La Gaceta 37052]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37052 (2026-01-24) - Reforma Reglamento Gastos, Misión OMC +25|La Gaceta 37052]]"
 paginas: "A. 30 - 32"
 sumario: "Acuerdos Nos. SAG-015-2026, SAG-016-2026, SAG-017-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260124-37052/download"
@@ -21,7 +21,7 @@ huella: "cdb582d58f7c6d6b"
 | Tipo de acto | Acuerdo |
 | Número | SAG-016-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37052 (2026-01-24)\|La Gaceta 37052]] del 2026-01-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37052 (2026-01-24) - Reforma Reglamento Gastos, Misión OMC +25\|La Gaceta 37052]] del 2026-01-24 |
 | Páginas | A. 30 - 32 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SAG-015-2026, SAG-016-2026, SAG-017-2026 |
 

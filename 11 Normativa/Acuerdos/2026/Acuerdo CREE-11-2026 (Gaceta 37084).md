@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-11-2026"
 emisor: "Comisión Reguladora de Energía Eléctrica (CREE)"
 gaceta_numero: 37084
 gaceta_fecha: "2026-03-03"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37084 (2026-03-03)|La Gaceta 37084]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37084 (2026-03-03) - Ajuste tarifario de la ENEE|La Gaceta 37084]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo CREE-11-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260303-37084/download"
@@ -21,7 +21,7 @@ huella: "b11739623717f558"
 | Tipo de acto | Acuerdo |
 | Número | CREE-11-2026 |
 | Emisor | Comisión Reguladora de Energía Eléctrica (CREE) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37084 (2026-03-03)\|La Gaceta 37084]] del 2026-03-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37084 (2026-03-03) - Ajuste tarifario de la ENEE\|La Gaceta 37084]] del 2026-03-03 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo CREE-11-2026 |
 

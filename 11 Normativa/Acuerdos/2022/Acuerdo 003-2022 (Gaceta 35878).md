@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 003-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35878
 gaceta_fecha: "2022-03-21"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35878 (2022-03-21)|La Gaceta 35878]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35878 (2022-03-21) - Nombramiento de Gerenta Administrativa +5|La Gaceta 35878]]"
 paginas: "A. 1"
 sumario: "Acuerdos Ejecutivos Nos. 003-2022, 010-SEP-2022, 182-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220321-35878/download"
@@ -21,7 +21,7 @@ huella: "babbca305d2b73c0"
 | Tipo de acto | Acuerdo |
 | Número | 003-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35878 (2022-03-21)\|La Gaceta 35878]] del 2022-03-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35878 (2022-03-21) - Nombramiento de Gerenta Administrativa +5\|La Gaceta 35878]] del 2022-03-21 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 003-2022, 010-SEP-2022, 182-2022 |
 

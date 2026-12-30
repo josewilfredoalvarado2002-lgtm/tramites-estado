@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NUMERO 226-2015"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33789
 gaceta_fecha: "2015-07-23"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33789 (2015-07-23)|La Gaceta 33789]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33789 (2015-07-23) - Ampliación presupuestaria 2015 +1|La Gaceta 33789]]"
 paginas: "A. 6 - 48"
 sumario: "Acuerdo Ejecutivo Número 226-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150723-33789/download"
@@ -21,7 +21,7 @@ huella: "abd836a8737e80fc"
 | Tipo de acto | Acuerdo |
 | Número | 226-2015 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33789 (2015-07-23)\|La Gaceta 33789]] del 2015-07-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33789 (2015-07-23) - Ampliación presupuestaria 2015 +1\|La Gaceta 33789]] del 2015-07-23 |
 | Páginas | A. 6 - 48 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 226-2015 |
 

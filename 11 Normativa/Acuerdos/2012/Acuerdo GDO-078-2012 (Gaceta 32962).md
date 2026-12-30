@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-078-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32962
 gaceta_fecha: "2012-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32962 (2012-10-31)|La Gaceta 32962]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32962 (2012-10-31) - Dispensas de edictos matrimoniales (3)|La Gaceta 32962]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: GDO-078-2012, GDO079-2012, GDO-080-2012, GDO-081-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121031-32962/download"
@@ -21,7 +21,7 @@ huella: "597b70a3477e5aee"
 | Tipo de acto | Acuerdo |
 | Número | GDO-078-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32962 (2012-10-31)\|La Gaceta 32962]] del 2012-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32962 (2012-10-31) - Dispensas de edictos matrimoniales (3)\|La Gaceta 32962]] del 2012-10-31 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-078-2012, GDO079-2012, GDO-080-2012, GDO-081-2012. |
 

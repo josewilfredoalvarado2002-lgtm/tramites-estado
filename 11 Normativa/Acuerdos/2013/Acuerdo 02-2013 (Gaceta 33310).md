@@ -6,7 +6,7 @@ titulo: "ACUERDO CONAMARH Nº. 02-2013"
 emisor: "Administración Marítima de Honduras (CONAMARH)"
 gaceta_numero: 33310
 gaceta_fecha: "2013-12-21"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33310 (2013-12-21)|La Gaceta 33310]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33310 (2013-12-21) - Reglamento del CONAMARH +1|La Gaceta 33310]]"
 paginas: "A. 1 - 8"
 sumario: "COMITÉ NACIONAL DE ADMINISTRACIÓN MARÍTIMA DE HONDURAS (CONAMARH)02-2013 Acuerda: REGLAMENTO DEL COMITÉ NACIONAL DE LA ADMINISTRACIÓN MARÍTIMA DE HONDURAS (CONAMARH)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131221-33310/download"
@@ -21,7 +21,7 @@ huella: "9555abe9e43c40d0"
 | Tipo de acto | Acuerdo |
 | Número | 02-2013 |
 | Emisor | Administración Marítima de Honduras (CONAMARH) |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33310 (2013-12-21)\|La Gaceta 33310]] del 2013-12-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33310 (2013-12-21) - Reglamento del CONAMARH +1\|La Gaceta 33310]] del 2013-12-21 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | COMITÉ NACIONAL DE ADMINISTRACIÓN MARÍTIMA DE HONDURAS (CONAMARH)02-2013 Acuerda: REGLAMENTO DEL COMITÉ NACIONAL DE LA ADMINISTRACIÓN MARÍTIMA DE HONDURAS (CONAMARH). |
 

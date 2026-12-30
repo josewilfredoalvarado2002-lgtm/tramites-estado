@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 401-2026"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 37188
 gaceta_fecha: "2026-07-08"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37188 (2026-07-08)|La Gaceta 37188]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37188 (2026-07-08) - Reglamento de Viáticos del Poder Judicial +3|La Gaceta 37188]]"
 paginas: "A. 10 - 22"
 sumario: "Acuerdo No. 401-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260708-37188/download"
@@ -21,7 +21,7 @@ huella: "3297615caddd55a8"
 | Tipo de acto | Acuerdo |
 | Número | 401-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37188 (2026-07-08)\|La Gaceta 37188]] del 2026-07-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37188 (2026-07-08) - Reglamento de Viáticos del Poder Judicial +3\|La Gaceta 37188]] del 2026-07-08 |
 | Páginas | A. 10 - 22 |
 | Según el sumario de La Gaceta | Acuerdo No. 401-2026 |
 

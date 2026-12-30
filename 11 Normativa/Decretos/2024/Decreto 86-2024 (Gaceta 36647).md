@@ -6,7 +6,7 @@ titulo: "DECRETO No. 86-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36647
 gaceta_fecha: "2024-09-23"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36647 (2024-09-23)|La Gaceta 36647]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36647 (2024-09-23) - Exoneración de equipo tecnológico|La Gaceta 36647]]"
 paginas: "A. 1 - 16"
 sumario: "Decreto No. 86-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240923-36647/download"
@@ -21,7 +21,7 @@ huella: "af1080bac30fdf7a"
 | Tipo de acto | Decreto |
 | Número | 86-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36647 (2024-09-23)\|La Gaceta 36647]] del 2024-09-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36647 (2024-09-23) - Exoneración de equipo tecnológico\|La Gaceta 36647]] del 2024-09-23 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 86-2024 |
 

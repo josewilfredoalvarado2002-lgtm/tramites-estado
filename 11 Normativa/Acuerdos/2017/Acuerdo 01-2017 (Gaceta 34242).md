@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01-2017"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34242
 gaceta_fecha: "2017-01-18"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34242 (2017-01-18)|La Gaceta 34242]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34242 (2017-01-18) - Ley de Financiamiento de Partidos +1|La Gaceta 34242]]"
 paginas: "A. 23 - 28"
 sumario: "Acuerdo No. 01-2017 y 526"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170118-34242/download"
@@ -21,7 +21,7 @@ huella: "54643a7037d4887e"
 | Tipo de acto | Acuerdo |
 | Número | 01-2017 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34242 (2017-01-18)\|La Gaceta 34242]] del 2017-01-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34242 (2017-01-18) - Ley de Financiamiento de Partidos +1\|La Gaceta 34242]] del 2017-01-18 |
 | Páginas | A. 23 - 28 |
 | Según el sumario de La Gaceta | Acuerdo No. 01-2017 y 526 |
 

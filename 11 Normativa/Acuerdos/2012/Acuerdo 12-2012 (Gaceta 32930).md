@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 12-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32930
 gaceta_fecha: "2012-09-21"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32930 (2012-09-21)|La Gaceta 32930]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32930 (2012-09-21) - Dispensas de edictos matrimoniales +2|La Gaceta 32930]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos. 4092-2011, 12-2012 y 009. 22-2012 (B-28)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120921-32930/download"
@@ -21,7 +21,7 @@ huella: "12356b870ed82f3e"
 | Tipo de acto | Acuerdo |
 | Número | 12-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32930 (2012-09-21)\|La Gaceta 32930]] del 2012-09-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32930 (2012-09-21) - Dispensas de edictos matrimoniales +2\|La Gaceta 32930]] del 2012-09-21 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 4092-2011, 12-2012 y 009. 22-2012 (B-28). |
 

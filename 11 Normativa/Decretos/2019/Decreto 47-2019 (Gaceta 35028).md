@@ -6,7 +6,7 @@ titulo: "DECRETO No. 47-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35028
 gaceta_fecha: "2019-08-21"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35028 (2019-08-21)|La Gaceta 35028]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35028 (2019-08-21) - Reforma Reglamento del SINEIA +1|La Gaceta 35028]]"
 paginas: "A. 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190821-35028/download"
@@ -21,7 +21,7 @@ huella: "04c46fb2f5c2058d"
 | Tipo de acto | Decreto |
 | Número | 47-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35028 (2019-08-21)\|La Gaceta 35028]] del 2019-08-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35028 (2019-08-21) - Reforma Reglamento del SINEIA +1\|La Gaceta 35028]] del 2019-08-21 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

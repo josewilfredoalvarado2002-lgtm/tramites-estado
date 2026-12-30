@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDFM 20-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32916
 gaceta_fecha: "2012-09-04"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32916 (2012-09-04)|La Gaceta 32916]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32916 (2012-09-04) - Dispensas de edictos matrimoniales (3)|La Gaceta 32916]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120904-32916/download"
@@ -21,7 +21,7 @@ huella: "62c947d8e6c7f320"
 | Tipo de acto | Acuerdo |
 | Número | GDFM-20-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32916 (2012-09-04)\|La Gaceta 32916]] del 2012-09-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32916 (2012-09-04) - Dispensas de edictos matrimoniales (3)\|La Gaceta 32916]] del 2012-09-04 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

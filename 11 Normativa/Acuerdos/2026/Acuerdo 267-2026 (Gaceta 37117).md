@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 267-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37117
 gaceta_fecha: "2026-04-15"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37117 (2026-04-15)|La Gaceta 37117]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37117 (2026-04-15) - Nombramientos y cancelaciones (17)|La Gaceta 37117]]"
 paginas: "A. 8 - 9"
 sumario: "Acuerdos Ejecutivos Nos. 111-2026, 212-2026, 233-2026, 259-2026, 261-2026, 264-2026, 265-2026, 266-2026, 267-2026, 268-2026, 269-2026, 270-2026, 271-2026, 272-2026, 273-2026, 274-2026, 275-2026."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260415-37117/download"
@@ -21,7 +21,7 @@ huella: "46a94d91889703b3"
 | Tipo de acto | Acuerdo |
 | Número | 267-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37117 (2026-04-15)\|La Gaceta 37117]] del 2026-04-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37117 (2026-04-15) - Nombramientos y cancelaciones (17)\|La Gaceta 37117]] del 2026-04-15 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 111-2026, 212-2026, 233-2026, 259-2026, 261-2026, 264-2026, 265-2026, 266-2026, 267-2026, 268-2026, 269-2026, 270-2026, 271-2026, 272-2026, 273-2026, 274-2026, 275-2026. |
 

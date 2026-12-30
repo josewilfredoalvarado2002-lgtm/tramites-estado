@@ -6,7 +6,7 @@ titulo: "ACUERDO DE DELEGACIÓN No. 306-DINAF-2023"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA"
 gaceta_numero: 36390
 gaceta_fecha: "2023-11-22"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36390 (2023-11-22)|La Gaceta 36390]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36390 (2023-11-22) - Ratificación Resolución 312-8-2023 del BCH +7|La Gaceta 36390]]"
 paginas: "A. 12 - 14"
 sumario: "Acuerdos Nos. 302-2023, 303-2023, 306-DINAF-2023, 310-DINAF-2023, 311-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231122-36390/download"
@@ -21,7 +21,7 @@ huella: "752b8729848886f6"
 | Tipo de acto | Acuerdo |
 | Número | 306-DINAF-2023 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36390 (2023-11-22)\|La Gaceta 36390]] del 2023-11-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36390 (2023-11-22) - Ratificación Resolución 312-8-2023 del BCH +7\|La Gaceta 36390]] del 2023-11-22 |
 | Páginas | A. 12 - 14 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 302-2023, 303-2023, 306-DINAF-2023, 310-DINAF-2023, 311-2023 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 02-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33063
 gaceta_fecha: "2013-02-28"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33063 (2013-02-28)|La Gaceta 33063]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33063 (2013-02-28) - Reglamento Impuesto a Telecomunicaciones +7|La Gaceta 33063]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130228-33063/download"
@@ -21,7 +21,7 @@ huella: "3b3804627c1cf481"
 | Tipo de acto | Acuerdo |
 | Número | 02-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33063 (2013-02-28)\|La Gaceta 33063]] del 2013-02-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33063 (2013-02-28) - Reglamento Impuesto a Telecomunicaciones +7\|La Gaceta 33063]] del 2013-02-28 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

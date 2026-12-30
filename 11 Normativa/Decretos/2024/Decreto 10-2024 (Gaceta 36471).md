@@ -6,7 +6,7 @@ titulo: "DECRETO No. 10-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36471
 gaceta_fecha: "2024-02-27"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36471 (2024-02-27)|La Gaceta 36471]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36471 (2024-02-27) - Préstamo BCIE 2329|La Gaceta 36471]]"
 paginas: "A. 1 - 72"
 sumario: "Decreto No. 10-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240227-36471/download"
@@ -21,7 +21,7 @@ huella: "d982a70373e663a2"
 | Tipo de acto | Decreto |
 | Número | 10-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36471 (2024-02-27)\|La Gaceta 36471]] del 2024-02-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36471 (2024-02-27) - Préstamo BCIE 2329\|La Gaceta 36471]] del 2024-02-27 |
 | Páginas | A. 1 - 72 |
 | Según el sumario de La Gaceta | Decreto No. 10-2024 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-056-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33834
 gaceta_fecha: "2015-09-14"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33834 (2015-09-14)|La Gaceta 33834]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33834 (2015-09-14) - Ley de Sistemas de Pago y Liquidación +8|La Gaceta 33834]]"
 paginas: "A. 23 - 26"
 sumario: "Decretos Ejecutivos Números:PCM-040-2015, PCM-047-2015,PCM-053-2015, PCM-056-2015,PCM-058-2015 y PCM-065-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150914-33834/download"
@@ -21,7 +21,7 @@ huella: "6c6ede225e97481a"
 | Tipo de acto | Decreto |
 | Número | PCM-056-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33834 (2015-09-14)\|La Gaceta 33834]] del 2015-09-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33834 (2015-09-14) - Ley de Sistemas de Pago y Liquidación +8\|La Gaceta 33834]] del 2015-09-14 |
 | Páginas | A. 23 - 26 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números:PCM-040-2015, PCM-047-2015,PCM-053-2015, PCM-056-2015,PCM-058-2015 y PCM-065-2015. |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Servicio Autónomo Nacional de Acueductos y Alcantarillados"
 gaceta_numero: 35548
 gaceta_fecha: "2021-03-19"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35548 (2021-03-19)|La Gaceta 35548]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35548 (2021-03-19) - Reforma Reglamento de Cajas Chicas +3|La Gaceta 35548]]"
 paginas: "A. 11 - 12"
 sumario: "Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210319-35548/download"
@@ -21,7 +21,7 @@ huella: "ae6c5bc1bd471db8"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Servicio Autónomo Nacional de Acueductos y Alcantarillados |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35548 (2021-03-19)\|La Gaceta 35548]] del 2021-03-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35548 (2021-03-19) - Reforma Reglamento de Cajas Chicas +3\|La Gaceta 35548]] del 2021-03-19 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Certificación |
 

@@ -6,12 +6,12 @@ titulo: "ACUERDO No. 044-2013"
 emisor: "Dirección General de la Marina Mercante República de Honduras"
 gaceta_numero: 33292
 gaceta_fecha: "2013-11-30"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33292 (2013-11-30)|La Gaceta 33292]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33292 (2013-11-30) - Convenio Defensa, Fuerzas Armadas e IPM +3|La Gaceta 33292]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Nos.: 044-2013, 045-2013 y 046-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131130-33292/download"
-extraido: "2026-11-15"
-huella: "1d69d123f45d1caa"
+extraido: "2026-12-28"
+huella: "de33696950e688cd"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 044-2013
@@ -21,13 +21,23 @@ huella: "1d69d123f45d1caa"
 | Tipo de acto | Acuerdo |
 | Número | 044-2013 |
 | Emisor | Dirección General de la Marina Mercante República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33292 (2013-11-30)\|La Gaceta 33292]] del 2013-11-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33292 (2013-11-30) - Convenio Defensa, Fuerzas Armadas e IPM +3\|La Gaceta 33292]] del 2013-11-30 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 044-2013, 045-2013 y 046-2013. |
 
 ## Texto
 
-aprobó la publicación del Código Internacional para la Protección del Buque y de las Instalaciones Portuarias (PBIP), adoptado el 12 de diciembre del 2002 por la Conferencia de los Gobiernos contratantes del Convenio Internacional para la Seguridad de la Vida Humana en el Mar (SOLAS, 1974), celebrada en Londres del 09 al 13 de diciembre del 2002.
+Tegucigalpa, M.D.C., 19 de noviembre de 2013 La Dirección General de la Marina Mercante:
+
+CONSIDERANDO: Que mediante Decreto NO. 167-94 del cuatro de noviembre de mil novecientos noventa y cuatro, se creó la Dirección General de la Marina Mercante.
+
+CONSIDERANDO: Que la Ley Orgánica de la Marina Mercante Nacional tiene por objeto establecer el marco normativo de la Institución, y en general de las actividades marítimas, así como la de regular la administración a la cual está sujeta.
+
+CONSIDERANDO: Que la Ley Orgánica de la Marina Mercante establece que la Dirección General de la Marina Mercante tendrá como atribución cumplir y hacer cumplir la Constitución de la República, los Convenios Internacionales de los que Honduras forme parte, la Ley y demás disposiciones legales Reglamentarias que guarden relación con sus cometidos.
+
+CONSIDERANDO: Que la Dirección General de la Marina Mercante está a cargo de la administración, control y coordinación de todas las actividades relacionadas con la Marina Mercante y el transporte marítimo, la seguridad marítima y la protección del medio ambiente marino.
+
+CONSIDERANDO: Que el Estado de Honduras mediante Acuerdo N°. 09-DT, publicado el 03 de mayo del año 2005, aprobó la publicación del Código Internacional para la Protección del Buque y de las Instalaciones Portuarias (PBIP), adoptado el 12 de diciembre del 2002 por la Conferencia de los Gobiernos contratantes del Convenio Internacional para la Seguridad de la Vida Humana en el Mar (SOLAS, 1974), celebrada en Londres del 09 al 13 de diciembre del 2002.
 
 CONSIDERANDO: Que la Dirección General de la Marina Mercante, es la autoridad Marítima de Honduras, certificada y autorizada por la Organización Marítima Internacional (OMI) para formar marinos mercantes a través de sus centros de formación.
 

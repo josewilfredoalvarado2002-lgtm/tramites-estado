@@ -6,12 +6,12 @@ titulo: "ACUERDO FGR-011-2017"
 emisor: "Ministerio Público"
 gaceta_numero: 34403
 gaceta_fecha: "2017-07-29"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34403 (2017-07-29)|La Gaceta 34403]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34403 (2017-07-29) - Reglamento Dirección contra el Narcotráfico +4|La Gaceta 34403]]"
 paginas: "A. 33 - 64"
 sumario: "Acuerdos Nos. 1802-2017, 1805-2017; MINISTERIO PÚBLICO: Acuerdos Nos. FGR-009-2017, FGR-010-2017, FGR-011-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170729-34403/download"
-extraido: "2026-11-15"
-huella: "c3b689a25f4be815"
+extraido: "2026-12-28"
+huella: "70d50a92540c5546"
 ---
 <!-- portal:inicio -->
 # ACUERDO FGR-011-2017
@@ -21,7 +21,7 @@ huella: "c3b689a25f4be815"
 | Tipo de acto | Acuerdo |
 | Número | FGR-011-2017 |
 | Emisor | Ministerio Público |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34403 (2017-07-29)\|La Gaceta 34403]] del 2017-07-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34403 (2017-07-29) - Reglamento Dirección contra el Narcotráfico +4\|La Gaceta 34403]] del 2017-07-29 |
 | Páginas | A. 33 - 64 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 1802-2017, 1805-2017; MINISTERIO PÚBLICO: Acuerdos Nos. FGR-009-2017, FGR-010-2017, FGR-011-2017 |
 
@@ -2783,11 +2783,19 @@ OSCAR FERNANDO CHINCHILLA BANEGAS FISCAL GENERAL DE LA REPÚBLICA Avance Próxim
 
 CENTROS DE DISTRIBUCIÓN:
 
-SAN PEDRO SULA
+SAN PEDRO SULA LA CEIBA CHOLUTECA
 
 Salida a Puerto Cortés, Centro Comercial, “Los Castaños”. Teléfono: 25519910.
 
-La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus clientes el servicio en versión digital a nivel nacional e internacional en su página web www.lagaceta.hn Para mayor información llamar al Tel.: 2230-1339 o al correo: gacetadigitalhn@gmail.com Contamos con:
+La Ceiba, Atlántida, barrio Solares Nuevos, Ave.
+
+Colón, edificio Pina, 2a. planta, Aptos. A-8 y A-9, Tel.: 443-4484 Choluteca, Choluteca, barrio La Esperanza, calle, barrio La Esperanza, calle, principal, costado Oeste, del Campo AGACH, Tel.: 782-0881 La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus clientes el servicio en versión digital a nivel nacional e internacional en su página web www.lagaceta.hn Para mayor información llamar al Tel.: 2230-1339 o al correo: gacetadigitalhn@gmail.com Contamos con:
+
+1. Suscripción por seis meses Lps. 1,000.00
+
+2. Suscripción por 1 año Lps. 2,000.00
+
+3. Servicio de consulta en línea.
 
 ## Fuente
 

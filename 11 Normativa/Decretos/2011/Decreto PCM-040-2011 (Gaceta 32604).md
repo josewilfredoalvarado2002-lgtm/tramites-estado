@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-040-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32604
 gaceta_fecha: "2011-08-26"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32604 (2011-08-26)|La Gaceta 32604]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32604 (2011-08-26) - Expropiaciones de asentamientos humanos (5)|La Gaceta 32604]]"
 paginas: "A. 3 - 5"
 sumario: "Decretos Nos.: PCM-039-2011, PCM-040-2011, PCM-041-2011, PCM-042-2011 y PCM-051-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110826-32604/download"
@@ -21,7 +21,7 @@ huella: "c274f668a098d9cc"
 | Tipo de acto | Decreto |
 | Número | PCM-040-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32604 (2011-08-26)\|La Gaceta 32604]] del 2011-08-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32604 (2011-08-26) - Expropiaciones de asentamientos humanos (5)\|La Gaceta 32604]] del 2011-08-26 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | Decretos Nos.: PCM-039-2011, PCM-040-2011, PCM-041-2011, PCM-042-2011 y PCM-051-2011. |
 

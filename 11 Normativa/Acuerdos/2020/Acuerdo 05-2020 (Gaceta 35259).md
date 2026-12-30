@@ -6,7 +6,7 @@ titulo: "ACUERDO No.05/2020.- Sesión No.3835 del 15 de mayo"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35259
 gaceta_fecha: "2020-05-21"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35259 (2020-05-21)|La Gaceta 35259]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35259 (2020-05-21) - Suspensión de Reglas Fiscales +6|La Gaceta 35259]]"
 paginas: "A. 113 - 114"
 sumario: "Decretos Nos. 48-2020, 49-2020, 52-2020, 55-2020; BANCO CENTRAL DE HONDURAS: Acuerdos Nos. 04/2020, 05/2020, 06/2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200521-35259-2/download"
@@ -21,7 +21,7 @@ huella: "cdf63cabce8cf831"
 | Tipo de acto | Acuerdo |
 | Número | 05/2020 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35259 (2020-05-21)\|La Gaceta 35259]] del 2020-05-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35259 (2020-05-21) - Suspensión de Reglas Fiscales +6\|La Gaceta 35259]] del 2020-05-21 |
 | Páginas | A. 113 - 114 |
 | Según el sumario de La Gaceta | Decretos Nos. 48-2020, 49-2020, 52-2020, 55-2020; BANCO CENTRAL DE HONDURAS: Acuerdos Nos. 04/2020, 05/2020, 06/2020 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE 47-2024"
 emisor: "Comisión Reguladora de Energía Eléctrica (CREE)"
 gaceta_numero: 36607
 gaceta_fecha: "2024-08-08"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36607 (2024-08-08)|La Gaceta 36607]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36607 (2024-08-08) - Informe CREE-CP-04-2023, Norma Técnica|La Gaceta 36607]]"
 paginas: "A. 1 - 36"
 sumario: "Acuerdo CREE 47-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240808-36607/download"
@@ -21,7 +21,7 @@ huella: "759160b34be5e8e8"
 | Tipo de acto | Acuerdo |
 | Número | 47-2024 |
 | Emisor | Comisión Reguladora de Energía Eléctrica (CREE) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36607 (2024-08-08)\|La Gaceta 36607]] del 2024-08-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36607 (2024-08-08) - Informe CREE-CP-04-2023, Norma Técnica\|La Gaceta 36607]] del 2024-08-08 |
 | Páginas | A. 1 - 36 |
 | Según el sumario de La Gaceta | Acuerdo CREE 47-2024 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34140
 gaceta_fecha: "2016-09-16"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34140 (2016-09-16)|La Gaceta 34140]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34140 (2016-09-16) - Programa para personal de riesgo, IPM +2|La Gaceta 34140]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160916-34140/download"
@@ -21,7 +21,7 @@ huella: "ca55bcec7488de20"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34140 (2016-09-16)\|La Gaceta 34140]] del 2016-09-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34140 (2016-09-16) - Programa para personal de riesgo, IPM +2\|La Gaceta 34140]] del 2016-09-16 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

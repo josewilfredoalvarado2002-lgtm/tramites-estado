@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-056-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33301
 gaceta_fecha: "2013-12-11"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33301 (2013-12-11)|La Gaceta 33301]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33301 (2013-12-11) - Ley Orgánica Profesionales Aeronáuticos +12|La Gaceta 33301]]"
 paginas: "A. 34 - 36"
 sumario: "Decretos Ejecutivos Números:PCM-055-2013 y PCM-056-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131211-33301/download"
@@ -21,7 +21,7 @@ huella: "11bf37e2340bf5cd"
 | Tipo de acto | Decreto |
 | Número | PCM-056-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33301 (2013-12-11)\|La Gaceta 33301]] del 2013-12-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33301 (2013-12-11) - Ley Orgánica Profesionales Aeronáuticos +12\|La Gaceta 33301]] del 2013-12-11 |
 | Páginas | A. 34 - 36 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números:PCM-055-2013 y PCM-056-2013. |
 

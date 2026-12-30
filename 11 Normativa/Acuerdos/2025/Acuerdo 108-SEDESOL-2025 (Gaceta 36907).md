@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 108-SEDESOL-2025"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Social"
 gaceta_numero: 36907
 gaceta_fecha: "2025-08-04"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36907 (2025-08-04)|La Gaceta 36907]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36907 (2025-08-04) - Reglamento Interno del Bono Centenario +3|La Gaceta 36907]]"
 paginas: "A. 5 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250804-36907-2/download"
@@ -21,7 +21,7 @@ huella: "ec6423f3c0ce432a"
 | Tipo de acto | Acuerdo |
 | Número | 108-SEDESOL-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Social |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36907 (2025-08-04)\|La Gaceta 36907]] del 2025-08-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36907 (2025-08-04) - Reglamento Interno del Bono Centenario +3\|La Gaceta 36907]] del 2025-08-04 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

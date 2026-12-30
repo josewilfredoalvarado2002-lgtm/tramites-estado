@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 606-2022"
 emisor: "Secretaría de Estado en los Despachos de Recursos Naturales y Ambiente"
 gaceta_numero: 35917
 gaceta_fecha: "2022-05-07"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35917 (2022-05-07)|La Gaceta 35917]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35917 (2022-05-07) - Cancelación de Secretaria General, Finanzas +2|La Gaceta 35917]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ministerial No. 606-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220507-35917/download"
@@ -21,7 +21,7 @@ huella: "8c8b5df85424dd32"
 | Tipo de acto | Acuerdo |
 | Número | 606-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35917 (2022-05-07)\|La Gaceta 35917]] del 2022-05-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35917 (2022-05-07) - Cancelación de Secretaria General, Finanzas +2\|La Gaceta 35917]] del 2022-05-07 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 606-2022 |
 

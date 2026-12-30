@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 00462"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34234
 gaceta_fecha: "2017-01-09"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34234 (2017-01-09)|La Gaceta 34234]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34234 (2017-01-09) - Formularios de concesiones mineras +3|La Gaceta 34234]]"
 paginas: "A. 58 - 61"
 sumario: "Acuerdo No. 00462"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170109-34234/download"
@@ -21,7 +21,7 @@ huella: "9138cd8fb6f1a893"
 | Tipo de acto | Acuerdo |
 | Número | 00462 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34234 (2017-01-09)\|La Gaceta 34234]] del 2017-01-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34234 (2017-01-09) - Formularios de concesiones mineras +3\|La Gaceta 34234]] del 2017-01-09 |
 | Páginas | A. 58 - 61 |
 | Según el sumario de La Gaceta | Acuerdo No. 00462 |
 

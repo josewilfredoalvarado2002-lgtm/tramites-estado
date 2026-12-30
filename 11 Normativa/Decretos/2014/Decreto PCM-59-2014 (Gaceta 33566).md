@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 59-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33566
 gaceta_fecha: "2014-10-28"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33566 (2014-10-28)|La Gaceta 33566]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33566 (2014-10-28) - Reglamento Ley de Compras Eficientes +5|La Gaceta 33566]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141028-33566/download"
@@ -21,7 +21,7 @@ huella: "0708b4e6f1003323"
 | Tipo de acto | Decreto |
 | Número | PCM-59-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33566 (2014-10-28)\|La Gaceta 33566]] del 2014-10-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33566 (2014-10-28) - Reglamento Ley de Compras Eficientes +5\|La Gaceta 33566]] del 2014-10-28 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

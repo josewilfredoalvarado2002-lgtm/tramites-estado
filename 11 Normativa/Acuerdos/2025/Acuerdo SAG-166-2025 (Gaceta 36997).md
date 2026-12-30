@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. SAG-166-2025"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36997
 gaceta_fecha: "2025-11-19"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36997 (2025-11-19)|La Gaceta 36997]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36997 (2025-11-19) - Pesca de pepino de mar 2025-2026|La Gaceta 36997]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo No. SAG-166-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251119-36997/download"
@@ -21,7 +21,7 @@ huella: "1b3aacf11cda329d"
 | Tipo de acto | Acuerdo |
 | Número | SAG-166-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36997 (2025-11-19)\|La Gaceta 36997]] del 2025-11-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36997 (2025-11-19) - Pesca de pepino de mar 2025-2026\|La Gaceta 36997]] del 2025-11-19 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-166-2025 |
 

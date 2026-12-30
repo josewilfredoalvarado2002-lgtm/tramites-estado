@@ -6,7 +6,7 @@ titulo: "ACUERDO - 021-2016"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34212
 gaceta_fecha: "2016-12-14"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34212 (2016-12-14)|La Gaceta 34212]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34212 (2016-12-14) - Reforma Presupuesto General 2016 +5|La Gaceta 34212]]"
 paginas: "A. 7 - 16"
 sumario: "Acuerdo -021-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161214-34212/download"
@@ -21,7 +21,7 @@ huella: "2c978f95e10489a4"
 | Tipo de acto | Acuerdo |
 | Número | 021-2016 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34212 (2016-12-14)\|La Gaceta 34212]] del 2016-12-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34212 (2016-12-14) - Reforma Presupuesto General 2016 +5\|La Gaceta 34212]] del 2016-12-14 |
 | Páginas | A. 7 - 16 |
 | Según el sumario de La Gaceta | Acuerdo -021-2016 |
 

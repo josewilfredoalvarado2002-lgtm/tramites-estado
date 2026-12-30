@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 1-2023"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36248
 gaceta_fecha: "2023-06-07"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36248 (2023-06-07)|La Gaceta 36248]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36248 (2023-06-07) - Permiso para Cónsul Honorario|La Gaceta 36248]]"
 paginas: "A. 1 - 4"
 sumario: "Resolución No. 1-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230607-36248/download"
@@ -21,7 +21,7 @@ huella: "9a3be31cea3da1a7"
 | Tipo de acto | Resolución |
 | Número | 1-2023 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36248 (2023-06-07)\|La Gaceta 36248]] del 2023-06-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36248 (2023-06-07) - Permiso para Cónsul Honorario\|La Gaceta 36248]] del 2023-06-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Resolución No. 1-2023 |
 

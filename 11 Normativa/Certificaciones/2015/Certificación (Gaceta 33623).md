@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33623
 gaceta_fecha: "2015-01-05"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33623 (2015-01-05)|La Gaceta 33623]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33623 (2015-01-05) - Personalidad Un Brazo de Amor|La Gaceta 33623]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150105-33623/download"
@@ -21,7 +21,7 @@ huella: "ac4b415b12dba0b6"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33623 (2015-01-05)\|La Gaceta 33623]] del 2015-01-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33623 (2015-01-05) - Personalidad Un Brazo de Amor\|La Gaceta 33623]] del 2015-01-05 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

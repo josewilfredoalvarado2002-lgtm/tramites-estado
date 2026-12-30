@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 33276
 gaceta_fecha: "2013-11-12"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33276 (2013-11-12)|La Gaceta 33276]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33276 (2013-11-12) - Cancelación de registro de marca +2|La Gaceta 33276]]"
 paginas: "A. 1 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131112-33276/download"
@@ -21,7 +21,7 @@ huella: "7ad65e0545229724"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33276 (2013-11-12)\|La Gaceta 33276]] del 2013-11-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33276 (2013-11-12) - Cancelación de registro de marca +2\|La Gaceta 33276]] del 2013-11-12 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL N°. 514-2026"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE RECURSOS NATURALES Y AMBIENTE (SERNA)"
 gaceta_numero: 37233
 gaceta_fecha: "2026-08-29"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37233 (2026-08-29)|La Gaceta 37233]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37233 (2026-08-29) - Fe de erratas +1|La Gaceta 37233]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ministerial No. 514-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260829-37233/download"
@@ -21,7 +21,7 @@ huella: "86acbc3d69b39199"
 | Tipo de acto | Acuerdo |
 | Número | 514-2026 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE RECURSOS NATURALES Y AMBIENTE (SERNA) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37233 (2026-08-29)\|La Gaceta 37233]] del 2026-08-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37233 (2026-08-29) - Fe de erratas +1\|La Gaceta 37233]] del 2026-08-29 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 514-2026 |
 

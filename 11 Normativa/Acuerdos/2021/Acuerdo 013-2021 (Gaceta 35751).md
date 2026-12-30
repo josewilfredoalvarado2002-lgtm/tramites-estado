@@ -6,7 +6,7 @@ titulo: "ACUERDO SETUR No. 013-2021"
 emisor: "Secretaría de Estado en el Despacho de Turismo"
 gaceta_numero: 35751
 gaceta_fecha: "2021-10-20"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35751 (2021-10-20)|La Gaceta 35751]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35751 (2021-10-20) - Renovación de Contratos de Usufructo +4|La Gaceta 35751]]"
 paginas: "A. 3 - 6"
 sumario: "Acuerdo SETUR No. 012-2021, 013-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211020-35751/download"
@@ -21,7 +21,7 @@ huella: "cd6ddade516ff83d"
 | Tipo de acto | Acuerdo |
 | Número | 013-2021 |
 | Emisor | Secretaría de Estado en el Despacho de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35751 (2021-10-20)\|La Gaceta 35751]] del 2021-10-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35751 (2021-10-20) - Renovación de Contratos de Usufructo +4\|La Gaceta 35751]] del 2021-10-20 |
 | Páginas | A. 3 - 6 |
 | Según el sumario de La Gaceta | Acuerdo SETUR No. 012-2021, 013-2021 |
 

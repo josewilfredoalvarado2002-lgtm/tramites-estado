@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 36359
 gaceta_fecha: "2023-10-16"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36359 (2023-10-16)|La Gaceta 36359]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36359 (2023-10-16) - Reforma Estatuto de la Carrera de la DNII +1|La Gaceta 36359]]"
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231016-36359/download"
-extraido: "2026-11-14"
-huella: "3a3673d9ede45ef2"
+extraido: "2026-12-28"
+huella: "dd74b91371ebf2e1"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,13 +21,13 @@ huella: "3a3673d9ede45ef2"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36359 (2023-10-16)\|La Gaceta 36359]] del 2023-10-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36359 (2023-10-16) - Reforma Estatuto de la Carrera de la DNII +1\|La Gaceta 36359]] del 2023-10-16 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
 
-de Investigación e Inteligencia ACUERDO DNII-No. 323-2023 Tegucigalpa, M.D.C., 28 de septiembre de 2023 EL DIRECTOR NACIONAL DE INVESTIGACION E INTELIGENCIA
+Dirección Nacional de Investigación e Inteligencia ACUERDO DNII-No. 323-2023 Tegucigalpa, M.D.C., 28 de septiembre de 2023 EL DIRECTOR NACIONAL DE INVESTIGACION E INTELIGENCIA
 
 CONSIDERANDO: Que en aplicación del Artículo 287 de la Constitución de la República, se creó el Consejo Nacional de Defensa y Seguridad, ordenando al mismo tiempo que se emitiera una Ley Especial que regulara su funcionamiento, misma que fue creada por el Congreso Nacional mediante el Decreto No. 239-2011.
 

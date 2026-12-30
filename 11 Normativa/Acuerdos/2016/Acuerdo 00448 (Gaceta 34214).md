@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 00448"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34214
 gaceta_fecha: "2016-12-16"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34214 (2016-12-16)|La Gaceta 34214]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34214 (2016-12-16) - Ley de Conservación del Recurso Hídrico +2|La Gaceta 34214]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo No. 00448"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161216-34214/download"
@@ -21,7 +21,7 @@ huella: "a34b4b8d0489f31d"
 | Tipo de acto | Acuerdo |
 | Número | 00448 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34214 (2016-12-16)\|La Gaceta 34214]] del 2016-12-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34214 (2016-12-16) - Ley de Conservación del Recurso Hídrico +2\|La Gaceta 34214]] del 2016-12-16 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 00448 |
 

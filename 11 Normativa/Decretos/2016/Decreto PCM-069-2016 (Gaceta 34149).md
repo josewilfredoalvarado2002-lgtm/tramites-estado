@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-069-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34149
 gaceta_fecha: "2016-09-28"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34149 (2016-09-28)|La Gaceta 34149]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34149 (2016-09-28) - Fondos por Emergencia Nacional Forestal +3|La Gaceta 34149]]"
 paginas: "A. 5 - 9"
 sumario: "Decretos Ejecutivos Nos.: PCM-068-2016 y PCM-069-2016.AVANCESECRETARÍA DE DERECHOSHUMANOS, JUSTICIA, GOBERNACIÓNY DESCENTRALIZACIÓN: Resolución No. 48-2016, 800-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160928-34149-2/download"
@@ -21,7 +21,7 @@ huella: "121466e54afbcbbb"
 | Tipo de acto | Decreto |
 | Número | PCM-069-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34149 (2016-09-28)\|La Gaceta 34149]] del 2016-09-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34149 (2016-09-28) - Fondos por Emergencia Nacional Forestal +3\|La Gaceta 34149]] del 2016-09-28 |
 | Páginas | A. 5 - 9 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.: PCM-068-2016 y PCM-069-2016.AVANCESECRETARÍA DE DERECHOSHUMANOS, JUSTICIA, GOBERNACIÓNY DESCENTRALIZACIÓN: Resolución No. 48-2016, 800-2016 |
 

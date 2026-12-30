@@ -6,7 +6,7 @@ titulo: "DECRETO No. 72-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32598
 gaceta_fecha: "2011-08-19"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32598 (2011-08-19)|La Gaceta 32598]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32598 (2011-08-19) - Contrato de consultoría para puentes|La Gaceta 32598]]"
 paginas: "A. 1 - 32"
 sumario: "Decreto No. 72-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110819-32598/download"
@@ -21,7 +21,7 @@ huella: "4982dd72d129814c"
 | Tipo de acto | Decreto |
 | Número | 72-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32598 (2011-08-19)\|La Gaceta 32598]] del 2011-08-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32598 (2011-08-19) - Contrato de consultoría para puentes\|La Gaceta 32598]] del 2011-08-19 |
 | Páginas | A. 1 - 32 |
 | Según el sumario de La Gaceta | Decreto No. 72-2011. |
 

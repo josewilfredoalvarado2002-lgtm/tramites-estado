@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "499-2013"
 titulo: "ACUERDO MINISTERIAL No. 499-2013"
-emisor: "Secretaría de Estado Interior y Población"
+emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33169
 gaceta_fecha: "2013-07-06"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33169 (2013-07-06)|La Gaceta 33169]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33169 (2013-07-06) - Reglamento Condecoraciones de Bomberos +4|La Gaceta 33169]]"
 paginas: "A. 20 - 27"
 sumario: "Acuerdos Ministeriales Nos.: 498-2013,499-2013 y 500-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130706-33169/download"
-extraido: "2026-11-15"
-huella: "aae7f9840bbd4560"
+extraido: "2026-12-28"
+huella: "094c058efd90ee9c"
 ---
 <!-- portal:inicio -->
 # ACUERDO MINISTERIAL No. 499-2013
@@ -20,8 +20,8 @@ huella: "aae7f9840bbd4560"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 499-2013 |
-| Emisor | Secretaría de Estado Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33169 (2013-07-06)\|La Gaceta 33169]] del 2013-07-06 |
+| Emisor | Secretaría de Estado en los Despachos del Interior y Población |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33169 (2013-07-06) - Reglamento Condecoraciones de Bomberos +4\|La Gaceta 33169]] del 2013-07-06 |
 | Páginas | A. 20 - 27 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos.: 498-2013,499-2013 y 500-2013. |
 
@@ -35,7 +35,9 @@ CONSIDERANDO: Que el Heroico y Benemérito Cuerpo de Bomberos de Honduras, se cr
 
 CONSIDERANDO: Que el Artículo 59 del mencionado Decreto preceptúa que el Poder Ejecutivo a través de la Secretaría de Estado en los Despachos de Gobernación y Justicia, ahora Secretaría de Estado en los Despachos del Interior y Población; emitirá los reglamentos relativos a la Ley.
 
-CONSIDERANDO: Que se hace necesario expedir el Reglamento de Uniformes, atendiendo las necesidades actuales Por tanto en uso de las facultades
+CONSIDERANDO: Que se hace necesario expedir el Reglamento de Uniformes, atendiendo las necesidades actuales del personal, en términos de comodidad, funcionalidad y seguridad para la prestación del servicio, y con el objeto de fortalecer la imagen institucional, el mejor desempeño y porte de sus miembros que permitan armonizar la uniformidad en sentido integral, la cual se constituye en uno de los lineamientos más importantes a considerar en el direccionamiento institucional.
+
+Por tanto en uso de las facultades
 
 ACUERDA:
 

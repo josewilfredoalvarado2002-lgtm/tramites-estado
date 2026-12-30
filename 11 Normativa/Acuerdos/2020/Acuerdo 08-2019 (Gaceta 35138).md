@@ -6,7 +6,7 @@ titulo: "ACUERDO No.08/2019.- Sesión No.3811 del 23 de"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35138
 gaceta_fecha: "2020-01-02"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35138 (2020-01-02)|La Gaceta 35138]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35138 (2020-01-02) - Reforma Reglamento del Mercado de Divisas +1|La Gaceta 35138]]"
 paginas: "A. 29 - 40"
 sumario: "Acuerdo No. 08/2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200102-35138/download"
@@ -21,7 +21,7 @@ huella: "a0b6a85d0e21a8f6"
 | Tipo de acto | Acuerdo |
 | Número | 08/2019 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35138 (2020-01-02)\|La Gaceta 35138]] del 2020-01-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35138 (2020-01-02) - Reforma Reglamento del Mercado de Divisas +1\|La Gaceta 35138]] del 2020-01-02 |
 | Páginas | A. 29 - 40 |
 | Según el sumario de La Gaceta | Acuerdo No. 08/2019 |
 

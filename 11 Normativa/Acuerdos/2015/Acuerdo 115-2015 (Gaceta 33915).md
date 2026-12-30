@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 115-2015"
 emisor: "Instituto Hondureño de Turismo"
 gaceta_numero: 33915
 gaceta_fecha: "2015-12-22"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33915 (2015-12-22)|La Gaceta 33915]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33915 (2015-12-22) - Préstamo BID 3590-BL-HO +3|La Gaceta 33915]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 115-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151222-33915/download"
@@ -21,7 +21,7 @@ huella: "816f9190a989151b"
 | Tipo de acto | Acuerdo |
 | Número | 115-2015 |
 | Emisor | Instituto Hondureño de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33915 (2015-12-22)\|La Gaceta 33915]] del 2015-12-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33915 (2015-12-22) - Préstamo BID 3590-BL-HO +3\|La Gaceta 33915]] del 2015-12-22 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 115-2015. |
 

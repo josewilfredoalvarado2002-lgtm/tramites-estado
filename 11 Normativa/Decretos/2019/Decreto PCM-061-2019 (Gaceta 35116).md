@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-061-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35116
 gaceta_fecha: "2019-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35116 (2019-12-05)|La Gaceta 35116]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35116 (2019-12-05) - Reforma Ley del FONAC +49|La Gaceta 35116]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-061-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191205-35116/download"
@@ -21,7 +21,7 @@ huella: "f38038d66aee31f2"
 | Tipo de acto | Decreto |
 | Número | PCM-061-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35116 (2019-12-05)\|La Gaceta 35116]] del 2019-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35116 (2019-12-05) - Reforma Ley del FONAC +49\|La Gaceta 35116]] del 2019-12-05 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-061-2019 |
 

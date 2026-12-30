@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 051-2020"
 emisor: "Presidencia"
 gaceta_numero: 35700
 gaceta_fecha: "2021-08-27"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35700 (2021-08-27)|La Gaceta 35700]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35700 (2021-08-27) - Terreno para la Guardia de Honor +2|La Gaceta 35700]]"
 paginas: "A. 4 - 6"
 sumario: "Acuerdo Ejecutivo número 051-2020, Acuerdo Ejecutivo número 024-SP-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210827-35700/download"
@@ -21,7 +21,7 @@ huella: "7e2dfafd900afdb5"
 | Tipo de acto | Acuerdo |
 | Número | 051-2020 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35700 (2021-08-27)\|La Gaceta 35700]] del 2021-08-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35700 (2021-08-27) - Terreno para la Guardia de Honor +2\|La Gaceta 35700]] del 2021-08-27 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 051-2020, Acuerdo Ejecutivo número 024-SP-2021 |
 

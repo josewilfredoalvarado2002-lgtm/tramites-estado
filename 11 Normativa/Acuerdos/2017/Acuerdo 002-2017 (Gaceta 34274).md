@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 002-2017"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 34274
 gaceta_fecha: "2017-02-24"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34274 (2017-02-24)|La Gaceta 34274]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34274 (2017-02-24) - Reglamento Bienes Incautados, OABI +4|La Gaceta 34274]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Ejecutivos 001-2017 y 002-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170224-34274/download"
@@ -21,7 +21,7 @@ huella: "d76a6e2dd2cb5c51"
 | Tipo de acto | Acuerdo |
 | Número | 002-2017 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34274 (2017-02-24)\|La Gaceta 34274]] del 2017-02-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34274 (2017-02-24) - Reglamento Bienes Incautados, OABI +4\|La Gaceta 34274]] del 2017-02-24 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos 001-2017 y 002-2017 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 579-2009"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 32611
 gaceta_fecha: "2011-09-03"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32611 (2011-09-03)|La Gaceta 32611]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32611 (2011-09-03) - Renovación de contrato, Agricultura +6|La Gaceta 32611]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 579-2009."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110903-32611/download"
@@ -21,7 +21,7 @@ huella: "e098f1d7dc7c9fd6"
 | Tipo de acto | Acuerdo |
 | Número | 579-2009 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32611 (2011-09-03)\|La Gaceta 32611]] del 2011-09-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32611 (2011-09-03) - Renovación de contrato, Agricultura +6\|La Gaceta 32611]] del 2011-09-03 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 579-2009. |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACION"
 emisor: "Dirección General de Cinematografía"
 gaceta_numero: 36469
 gaceta_fecha: "2024-02-24"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36469 (2024-02-24)|La Gaceta 36469]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36469 (2024-02-24) - Manual Básico de Solicitudes Administrativas +5|La Gaceta 36469]]"
 paginas: "A. 78 - 106"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240224-36469/download"
@@ -21,7 +21,7 @@ huella: "7116e5d0465853c7"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Dirección General de Cinematografía |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36469 (2024-02-24)\|La Gaceta 36469]] del 2024-02-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36469 (2024-02-24) - Manual Básico de Solicitudes Administrativas +5\|La Gaceta 36469]] del 2024-02-24 |
 | Páginas | A. 78 - 106 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

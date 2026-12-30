@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1323-SE-2023"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE EDUCACIÓN"
 gaceta_numero: 36372
 gaceta_fecha: "2023-11-01"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36372 (2023-11-01)|La Gaceta 36372]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36372 (2023-11-01) - Año de Refundación del Sistema Educativo +1|La Gaceta 36372]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo No. 1323-SE-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231101-36372/download"
@@ -21,7 +21,7 @@ huella: "0839f8add52e79c0"
 | Tipo de acto | Acuerdo |
 | Número | 1323-SE-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE EDUCACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36372 (2023-11-01)\|La Gaceta 36372]] del 2023-11-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36372 (2023-11-01) - Año de Refundación del Sistema Educativo +1\|La Gaceta 36372]] del 2023-11-01 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo No. 1323-SE-2023 |
 

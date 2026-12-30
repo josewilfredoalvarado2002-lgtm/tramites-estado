@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33547
 gaceta_fecha: "2014-10-04"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33547 (2014-10-04)|La Gaceta 33547]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33547 (2014-10-04) - Bancos de materiales, PRODECON +1|La Gaceta 33547]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141004-33547/download"
@@ -21,7 +21,7 @@ huella: "e257e7d5606c452d"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33547 (2014-10-04)\|La Gaceta 33547]] del 2014-10-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33547 (2014-10-04) - Bancos de materiales, PRODECON +1\|La Gaceta 33547]] del 2014-10-04 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

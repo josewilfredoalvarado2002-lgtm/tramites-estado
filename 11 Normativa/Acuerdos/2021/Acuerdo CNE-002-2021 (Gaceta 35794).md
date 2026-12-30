@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. CNE-002-2021"
 emisor: "Consejo Nacional de Educación"
 gaceta_numero: 35794
 gaceta_fecha: "2021-12-10"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35794 (2021-12-10)|La Gaceta 35794]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35794 (2021-12-10) - Reglamento Sistema Información Educativa +1|La Gaceta 35794]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo Ejecutivo No. CNE-002-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211210-35794/download"
@@ -21,7 +21,7 @@ huella: "8be9c920f84f8a88"
 | Tipo de acto | Acuerdo |
 | Número | CNE-002-2021 |
 | Emisor | Consejo Nacional de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35794 (2021-12-10)\|La Gaceta 35794]] del 2021-12-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35794 (2021-12-10) - Reglamento Sistema Información Educativa +1\|La Gaceta 35794]] del 2021-12-10 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. CNE-002-2021 |
 

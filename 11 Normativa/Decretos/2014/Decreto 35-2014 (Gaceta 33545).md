@@ -6,7 +6,7 @@ titulo: "DECRETO No. 35-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33545
 gaceta_fecha: "2014-10-01"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33545 (2014-10-01)|La Gaceta 33545]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33545 (2014-10-01) - Reforma Ley de Contratación del Estado +2|La Gaceta 33545]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 35-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141001-33545/download"
@@ -21,7 +21,7 @@ huella: "8f39e3d992dccebb"
 | Tipo de acto | Decreto |
 | Número | 35-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33545 (2014-10-01)\|La Gaceta 33545]] del 2014-10-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33545 (2014-10-01) - Reforma Ley de Contratación del Estado +2\|La Gaceta 33545]] del 2014-10-01 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 35-2014. |
 

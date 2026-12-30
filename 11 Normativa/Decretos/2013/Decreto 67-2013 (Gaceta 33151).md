@@ -6,7 +6,7 @@ titulo: "DECRETO No. 67-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33151
 gaceta_fecha: "2013-06-15"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33151 (2013-06-15)|La Gaceta 33151]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33151 (2013-06-15) - Reforma Decreto 215-2012 +1|La Gaceta 33151]]"
 paginas: "A. 1 - 2"
 sumario: "PODER LEGISLATIVO67-2013 Decreta: Reformar el Artículo 1 del DecretoNo. 215-2012 de fecha 18 de enero de 2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130615-33151/download"
@@ -21,7 +21,7 @@ huella: "e8c5f555510a707e"
 | Tipo de acto | Decreto |
 | Número | 67-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33151 (2013-06-15)\|La Gaceta 33151]] del 2013-06-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33151 (2013-06-15) - Reforma Decreto 215-2012 +1\|La Gaceta 33151]] del 2013-06-15 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO67-2013 Decreta: Reformar el Artículo 1 del DecretoNo. 215-2012 de fecha 18 de enero de 2013. |
 

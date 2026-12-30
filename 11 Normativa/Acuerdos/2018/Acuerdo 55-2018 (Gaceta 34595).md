@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 55-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34595
 gaceta_fecha: "2018-03-17"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34595 (2018-03-17)|La Gaceta 34595]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34595 (2018-03-17) - Nombramientos y cancelaciones (5)|La Gaceta 34595]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos. 50-2018, 55-2018, 55-A-2018, 56-2018, 56-A-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180317-34595/download"
@@ -21,7 +21,7 @@ huella: "241768ebca6ad271"
 | Tipo de acto | Acuerdo |
 | Número | 55-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34595 (2018-03-17)\|La Gaceta 34595]] del 2018-03-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34595 (2018-03-17) - Nombramientos y cancelaciones (5)\|La Gaceta 34595]] del 2018-03-17 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 50-2018, 55-2018, 55-A-2018, 56-2018, 56-A-2018 |
 

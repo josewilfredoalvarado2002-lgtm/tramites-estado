@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Ejecutivo No. 15 DGAJT; Acuerdo
 emisor: "SECRETARÍA DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL"
 gaceta_numero: 34240
 gaceta_fecha: "2017-01-16"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34240 (2017-01-16)|La Gaceta 34240]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34240 (2017-01-16) - Equiparación de Estudios, convenio cultural|La Gaceta 34240]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ejecutivo No. 15 DGAJT; Acuerdo 00470"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170116-34240/download"
@@ -21,7 +21,7 @@ huella: "faebdc7858be14f2"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34240 (2017-01-16)\|La Gaceta 34240]] del 2017-01-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34240 (2017-01-16) - Equiparación de Estudios, convenio cultural\|La Gaceta 34240]] del 2017-01-16 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 15 DGAJT; Acuerdo 00470 |
 

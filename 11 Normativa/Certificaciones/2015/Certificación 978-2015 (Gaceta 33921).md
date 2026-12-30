@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN No. 978-2015"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33921
 gaceta_fecha: "2015-12-30"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33921 (2015-12-30)|La Gaceta 33921]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33921 (2015-12-30) - Reforma Acuerdo 053, Acta 017 +1|La Gaceta 33921]]"
 paginas: "A. 9 - 12"
 sumario: "Certificación No. 978-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151230-33921/download"
@@ -21,7 +21,7 @@ huella: "02ed93b2960cdc63"
 | Tipo de acto | Certificación |
 | Número | 978-2015 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33921 (2015-12-30)\|La Gaceta 33921]] del 2015-12-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33921 (2015-12-30) - Reforma Acuerdo 053, Acta 017 +1\|La Gaceta 33921]] del 2015-12-30 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Certificación No. 978-2015 |
 

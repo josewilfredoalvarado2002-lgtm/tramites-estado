@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33667
 gaceta_fecha: "2015-02-25"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33667 (2015-02-25)|La Gaceta 33667]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33667 (2015-02-25) - Delegación en asambleas de accionistas +1|La Gaceta 33667]]"
 paginas: "A. 2 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150225-33667/download"
@@ -21,7 +21,7 @@ huella: "255215dcf1555c1d"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33667 (2015-02-25)\|La Gaceta 33667]] del 2015-02-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33667 (2015-02-25) - Delegación en asambleas de accionistas +1\|La Gaceta 33667]] del 2015-02-25 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 298-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33402
 gaceta_fecha: "2014-04-11"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33402 (2014-04-11)|La Gaceta 33402]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33402 (2014-04-11) - Ley de Camaricultura +4|La Gaceta 33402]]"
 paginas: "A. 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140411-33402/download"
@@ -21,7 +21,7 @@ huella: "4779e45ba2981211"
 | Tipo de acto | Decreto |
 | Número | 298-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33402 (2014-04-11)\|La Gaceta 33402]] del 2014-04-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33402 (2014-04-11) - Ley de Camaricultura +4\|La Gaceta 33402]] del 2014-04-11 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

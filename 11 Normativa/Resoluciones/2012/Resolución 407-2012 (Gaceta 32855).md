@@ -6,12 +6,12 @@ titulo: "RESOLUCIÓN No. 407-2012"
 emisor: "Secretaría de Estado en los Despachos de Industria y Comercio"
 gaceta_numero: 32855
 gaceta_fecha: "2012-06-25"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32855 (2012-06-25)|La Gaceta 32855]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32855 (2012-06-25) - Reforma Manual Fitocuarentenario +2|La Gaceta 32855]]"
 paginas: "A. 4 - 8"
 sumario: "Resolución No. 406-2012 y 407-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120625-32855/download"
-extraido: "2026-11-15"
-huella: "7348d3d1ad2eab47"
+extraido: "2026-12-28"
+huella: "bb4da4227073b929"
 ---
 <!-- portal:inicio -->
 # RESOLUCIÓN No. 407-2012
@@ -21,15 +21,15 @@ huella: "7348d3d1ad2eab47"
 | Tipo de acto | Resolución |
 | Número | 407-2012 |
 | Emisor | Secretaría de Estado en los Despachos de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32855 (2012-06-25)\|La Gaceta 32855]] del 2012-06-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32855 (2012-06-25) - Reforma Manual Fitocuarentenario +2\|La Gaceta 32855]] del 2012-06-25 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Resolución No. 406-2012 y 407-2012. |
 
 ## Texto
 
-RESOLUCIÓN No. 407-2012. SECRETARÍA DE
+RESOLUCIÓN No. 407-2012
 
-ESTADO EN LOS DESPACHOS DE INDUSTRIA Y COMERCIO.- TEGUCIGALPA, MUNICIPIO DEL DISTRITO CENTRAL, OCHO DE MAYO DEL DOS MIL DOCE.
+SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INDUSTRIA Y COMERCIO.- TEGUCIGALPA, MUNICIPIO DEL DISTRITO CENTRAL, OCHO DE MAYO DEL DOS MIL DOCE.
 
 VISTO: Para modificar la Resolución No. 989-2011 del 19 de diciembre del 2011, correspondiente a la asignación de contingentes de importación de arroz pilado, maíz amarillo, maíz blanco y carne de cerdo para el año 2012, en el marco del Tratado de Libre Comercio entre República Dominicana, Centroamérica y los Estados Unidos.
 
@@ -57,15 +57,15 @@ PRIMERO: Modificar los certificados de importación con número de RTN correcto,
 
 ASIGNACIONES ARROZ PILADO NUEVOS 2012 CANTIDAD ASIGNADA EN CANTIDAD ASIGNADA EN No.
 
-CERTIFICADO RTN NOMBRE DE LA EMPRESA NATURAL O KGS
+CERTIFICADO RTN NOMBRE DE LA EMPRESA NATURAL O JURIDICA KGS
 
-1 7620004002012 15011965004492 Edin Orlando Guerrero (Agropecuaria Edin) 12.47 12,470.00 2 2290003892012 05011980030340 Heber Iván Calix Angelino (Inversiones KIDH) 12.47 12,470.00 TOTAL ARROZ PILADO NUEVOS 24.94 24,940.00
+1 7620004002012 15011965004492 Edin Orlando Guerrero (Agropecuaria Edin) 12.47 12,470.00 TM 2 2290003892012 05011980030340 Heber Iván Calix Angelino (Inversiones KIDH) 12.47 12,470.00 TOTAL ARROZ PILADO NUEVOS 24.94 24,940.00
 
 SEGUNDO: Modificar el certificado de importación de contingente con número de RTN correcto, asignando una cuota bajo la categoría de importador histórico de arroz pilado (línea arancelaria 1006.20.00; 1006.30.10; 1006.30.90; 1006.40.00) a la siguiente persona natural:
 
 ASIGNACIONES ARROZ PILADO HISTORICO 2012 CANTIDAD ASIGNADA EN CANTIDAD ASIGNADA EN No.
 
-CERTIFICADO RTN NOMBRE DE LA EMPRESA NATURAL O
+CERTIFICADO RTN NOMBRE DE LA EMPRESA NATURAL O JURIDICA
 
 TM
 
@@ -77,7 +77,7 @@ TERCERO: Modificar el certificado de importación de contingente con número de 
 
 ASIGNACIONES MAIZ AMARILLO NUEVO 2012 CANTIDAD ASIGNADA EN CANTIDAD ASIGNADA EN No.
 
-CERTIFICADO RTN NOMBRE DE LA EMPRESA NATURAL O
+CERTIFICADO RTN NOMBRE DE LA EMPRESA NATURAL O JURIDICA
 
 TM
 
@@ -95,7 +95,7 @@ TM
 
 KGS
 
-1 8060005352012 05061984003876 Gustavo Adolfo Menjivar Colindres (Beneficio Menjivar Colindres) 193.98 193,980.00 TOTAL MAIZ BLANCO HISTORICO 193.98 193,980.00
+1 8060005352012 05061984003876 Gustavo Adolfo Menjivar Colindres (Beneficio Menjivar Colindres) 193.98 193,980.00
 
 QUINTO: Dejar sin valor ni efecto el Certificado No. 2190002192012 otorgado a la empresa LK. CO. S.A DE C.V.
 
@@ -103,7 +103,15 @@ QUINTO: Dejar sin valor ni efecto el Certificado No. 2190002192012 otorgado a la
 
 SEXTO: Otorgar a la empresa Nelly Suyapa Torres Mejía (Inversiones Torres), certificado de importación bajo la categoría de importador histórico por la cantidad de 35,840.00 kgs restantes de la asignación que para el año 2012 le corresponde.
 
-SÉPTIMO: Remitir la Presente Resolución a la Dirección Ejecutiva de Ingresos (DEI) para que se realice el respectivo JOSÉ ADONIS LAVAIRE Secretario de Estado en los Despachos de Industria y Comercio LUISA AMANDA MENDIETA LINARES Secretaria General JUZGADO SEGUNDO DE LETRAS SECCIONAL DE COPÁN REPÚBLICA DE HONDURAS, C.A.
+SÉPTIMO: Remitir la Presente Resolución a la Dirección Ejecutiva de Ingresos (DEI) para que se realice el respectivo TOTAL MAIZ BLANCO HISTORICO 193.98 193,980.00 registro de importador en el Sistema Automatizado de Rentas Aduaneras de Honduras (SARAH).
+
+OCTAVO: La presente Resolución entrará en vigencia al día siguiente de su notificación.
+
+Dada en la ciudad de Tegucigalpa, M.D.C., a los 08 días del mes de mayo del año 2012.
+
+JOSÉ ADONIS LAVAIRE
+
+Secretario de Estado en los Despachos de Industria y Comercio LUISA AMANDA MENDIETA LINARES Secretaria General JUZGADO SEGUNDO DE LETRAS SECCIONAL DE COPÁN REPÚBLICA DE HONDURAS, C.A.
 
 AVISO DE TÍTULO SUPLETORIO
 

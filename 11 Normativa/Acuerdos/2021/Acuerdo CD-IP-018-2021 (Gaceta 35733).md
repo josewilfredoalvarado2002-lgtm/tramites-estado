@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. CD-IP-018-2021"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 35733
 gaceta_fecha: "2021-09-30"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35733 (2021-09-30)|La Gaceta 35733]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35733 (2021-09-30) - Reforma Reglamento de Tasas del SENASA +2|La Gaceta 35733]]"
 paginas: "A. 4"
 sumario: "Certificación, Acuerdo No. CD-IP-018-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210930-35733/download"
@@ -21,7 +21,7 @@ huella: "40b9faaff2911a0f"
 | Tipo de acto | Acuerdo |
 | Número | CD-IP-018-2021 |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35733 (2021-09-30)\|La Gaceta 35733]] del 2021-09-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35733 (2021-09-30) - Reforma Reglamento de Tasas del SENASA +2\|La Gaceta 35733]] del 2021-09-30 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo No. CD-IP-018-2021 |
 

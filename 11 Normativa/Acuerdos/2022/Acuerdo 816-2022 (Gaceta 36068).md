@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 816-2022"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36068
 gaceta_fecha: "2022-11-04"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36068 (2022-11-04)|La Gaceta 36068]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36068 (2022-11-04) - Ampliación Acuerdo 724-2022, delegación +1|La Gaceta 36068]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 816-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221104-36068/download"
@@ -21,7 +21,7 @@ huella: "73afa8d58b3fee36"
 | Tipo de acto | Acuerdo |
 | Número | 816-2022 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36068 (2022-11-04)\|La Gaceta 36068]] del 2022-11-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36068 (2022-11-04) - Ampliación Acuerdo 724-2022, delegación +1\|La Gaceta 36068]] del 2022-11-04 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 816-2022 |
 

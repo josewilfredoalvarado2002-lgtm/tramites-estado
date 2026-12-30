@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-070-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32662
 gaceta_fecha: "2011-11-07"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32662 (2011-11-07)|La Gaceta 32662]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32662 (2011-11-07) - Reglamento de la OABI|La Gaceta 32662]]"
 paginas: "A. 1 - 12"
 sumario: "PODER EJECUTIVOPCM-070-2011 Decreta: REGLAMENTO DE ORGANIZACIÓN, FUNCIONAMIENTO YATRIBUCIONES DE LA OFICINA ADMINISTRADORA DE BIENES INCAUTADOS (OABI)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111107-32662/download"
@@ -21,7 +21,7 @@ huella: "e5530d501fcfb537"
 | Tipo de acto | Decreto |
 | Número | PCM-070-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32662 (2011-11-07)\|La Gaceta 32662]] del 2011-11-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32662 (2011-11-07) - Reglamento de la OABI\|La Gaceta 32662]] del 2011-11-07 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | PODER EJECUTIVOPCM-070-2011 Decreta: REGLAMENTO DE ORGANIZACIÓN, FUNCIONAMIENTO YATRIBUCIONES DE LA OFICINA ADMINISTRADORA DE BIENES INCAUTADOS (OABI) |
 

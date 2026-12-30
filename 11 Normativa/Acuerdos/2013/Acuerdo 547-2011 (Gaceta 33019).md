@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 547-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33019
 gaceta_fecha: "2013-01-08"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33019 (2013-01-08)|La Gaceta 33019]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33019 (2013-01-08) - Dispensas de edictos matrimoniales (6)|La Gaceta 33019]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 547-2011, 554-2011,761-2011, 764-2011, 765-2011 y 768-2011. (770-2011 y 975-2011 B-20-21)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130108-33019/download"
@@ -21,7 +21,7 @@ huella: "8308c830c47f29ca"
 | Tipo de acto | Acuerdo |
 | Número | 547-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33019 (2013-01-08)\|La Gaceta 33019]] del 2013-01-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33019 (2013-01-08) - Dispensas de edictos matrimoniales (6)\|La Gaceta 33019]] del 2013-01-08 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 547-2011, 554-2011,761-2011, 764-2011, 765-2011 y 768-2011. (770-2011 y 975-2011 B-20-21). |
 

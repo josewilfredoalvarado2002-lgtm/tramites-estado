@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 425-2022"
 emisor: "Secretaría de Estado en los Despachos de Recursos Naturales y Ambiente"
 gaceta_numero: 35878
 gaceta_fecha: "2022-03-21"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35878 (2022-03-21)|La Gaceta 35878]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35878 (2022-03-21) - Nombramiento de Gerenta Administrativa +5|La Gaceta 35878]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdo Ministerial No. 425-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220321-35878/download"
@@ -21,7 +21,7 @@ huella: "f765c521ced0add1"
 | Tipo de acto | Acuerdo |
 | Número | 425-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35878 (2022-03-21)\|La Gaceta 35878]] del 2022-03-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35878 (2022-03-21) - Nombramiento de Gerenta Administrativa +5\|La Gaceta 35878]] del 2022-03-21 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 425-2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL 043-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35252
 gaceta_fecha: "2020-05-14"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35252 (2020-05-14)|La Gaceta 35252]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35252 (2020-05-14) - Precios máximos de venta al consumidor +2|La Gaceta 35252]]"
 paginas: "A. 4 - 7"
 sumario: "Acuerdos Ministeriales Nos. 040-2020, 043-2020, 044-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200514-35252-2/download"
@@ -21,7 +21,7 @@ huella: "92bcefd758b3049c"
 | Tipo de acto | Acuerdo |
 | Número | 043-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35252 (2020-05-14)\|La Gaceta 35252]] del 2020-05-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35252 (2020-05-14) - Precios máximos de venta al consumidor +2\|La Gaceta 35252]] del 2020-05-14 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 040-2020, 043-2020, 044-2020 |
 

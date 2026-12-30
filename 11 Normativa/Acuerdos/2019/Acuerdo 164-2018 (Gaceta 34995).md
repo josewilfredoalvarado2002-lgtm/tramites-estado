@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 164-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34995
 gaceta_fecha: "2019-07-13"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34995 (2019-07-13)|La Gaceta 34995]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34995 (2019-07-13) - Renovación Acuerdo 001-2015, proyectos +12|La Gaceta 34995]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdos Nos. 22-2018, 24-2018, 26-2018, 153-2018, 155-2018, 156-2018, 164-2018, 169-2018, 170-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190713-34995/download"
@@ -21,7 +21,7 @@ huella: "5af205836dc3458d"
 | Tipo de acto | Acuerdo |
 | Número | 164-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34995 (2019-07-13)\|La Gaceta 34995]] del 2019-07-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34995 (2019-07-13) - Renovación Acuerdo 001-2015, proyectos +12\|La Gaceta 34995]] del 2019-07-13 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 22-2018, 24-2018, 26-2018, 153-2018, 155-2018, 156-2018, 164-2018, 169-2018, 170-2018 |
 

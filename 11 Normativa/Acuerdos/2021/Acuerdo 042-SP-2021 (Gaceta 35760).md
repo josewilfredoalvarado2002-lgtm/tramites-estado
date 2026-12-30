@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 042-SP-2021"
 emisor: "Secretaría de Estado de la Presidencia"
 gaceta_numero: 35760
 gaceta_fecha: "2021-11-01"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35760 (2021-11-01)|La Gaceta 35760]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35760 (2021-11-01) - Reforma Código Penal +3|La Gaceta 35760]]"
 paginas: "A. 20 - 21"
 sumario: "Acuerdo número 042-SP-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211101-35760/download"
@@ -21,7 +21,7 @@ huella: "7f545373bd76dc6c"
 | Tipo de acto | Acuerdo |
 | Número | 042-SP-2021 |
 | Emisor | Secretaría de Estado de la Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35760 (2021-11-01)\|La Gaceta 35760]] del 2021-11-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35760 (2021-11-01) - Reforma Código Penal +3\|La Gaceta 35760]] del 2021-11-01 |
 | Páginas | A. 20 - 21 |
 | Según el sumario de La Gaceta | Acuerdo número 042-SP-2021 |
 

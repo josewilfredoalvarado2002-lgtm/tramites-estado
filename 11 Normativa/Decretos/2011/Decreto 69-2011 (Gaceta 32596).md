@@ -6,7 +6,7 @@ titulo: "DECRETO No. 69-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32596
 gaceta_fecha: "2011-08-17"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32596 (2011-08-17)|La Gaceta 32596]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32596 (2011-08-17) - Contrato construcción CA-5 Norte, Comayagua +8|La Gaceta 32596]]"
 paginas: "A. 1 - 13"
 sumario: "Decreto No. 69-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110817-32596/download"
@@ -21,7 +21,7 @@ huella: "ff9a9ef9a6de9974"
 | Tipo de acto | Decreto |
 | Número | 69-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32596 (2011-08-17)\|La Gaceta 32596]] del 2011-08-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32596 (2011-08-17) - Contrato construcción CA-5 Norte, Comayagua +8\|La Gaceta 32596]] del 2011-08-17 |
 | Páginas | A. 1 - 13 |
 | Según el sumario de La Gaceta | Decreto No. 69-2011. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 129-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37183
 gaceta_fecha: "2026-07-02"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37183 (2026-07-02)|La Gaceta 37183]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37183 (2026-07-02) - Régimen Excepcional para armas de fuego +2|La Gaceta 37183]]"
 paginas: "A. 1 - 5"
 sumario: "Decretos Nos. 129-2026, 135-2026Resolución No. 7-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260702-37183/download"
@@ -21,7 +21,7 @@ huella: "cd6e2f8bf5b0d22f"
 | Tipo de acto | Decreto |
 | Número | 129-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37183 (2026-07-02)\|La Gaceta 37183]] del 2026-07-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37183 (2026-07-02) - Régimen Excepcional para armas de fuego +2\|La Gaceta 37183]] del 2026-07-02 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decretos Nos. 129-2026, 135-2026Resolución No. 7-2026 |
 

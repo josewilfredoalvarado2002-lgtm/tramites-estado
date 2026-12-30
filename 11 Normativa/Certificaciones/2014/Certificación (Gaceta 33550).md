@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33550
 gaceta_fecha: "2014-10-08"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33550 (2014-10-08)|La Gaceta 33550]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33550 (2014-10-08) - Personalidad jurídica agua El Reventón|La Gaceta 33550]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141008-33550/download"
@@ -21,7 +21,7 @@ huella: "a71c7e0e020dc096"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33550 (2014-10-08)\|La Gaceta 33550]] del 2014-10-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33550 (2014-10-08) - Personalidad jurídica agua El Reventón\|La Gaceta 33550]] del 2014-10-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No.119-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33320
 gaceta_fecha: "2014-01-04"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33320 (2014-01-04)|La Gaceta 33320]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33320 (2014-01-04) - Asueto para empleados públicos +1|La Gaceta 33320]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 119-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140104-33320/download"
@@ -21,7 +21,7 @@ huella: "0d97feb41b940233"
 | Tipo de acto | Acuerdo |
 | Número | 119-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33320 (2014-01-04)\|La Gaceta 33320]] del 2014-01-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33320 (2014-01-04) - Asueto para empleados públicos +1\|La Gaceta 33320]] del 2014-01-04 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 119-2013. |
 

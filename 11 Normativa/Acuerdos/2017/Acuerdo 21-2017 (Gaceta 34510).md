@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 21-2017"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 34510
 gaceta_fecha: "2017-12-06"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34510 (2017-12-06)|La Gaceta 34510]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34510 (2017-12-06) - Reforma Reglamento de Nulidad Electoral +2|La Gaceta 34510]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo 0341; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo número 117-2017; TRIBUNAL SUPREMO ELECTORAL: Acuerdo No. 21-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171206-34510/download"
@@ -21,7 +21,7 @@ huella: "8c4d2274df55b69c"
 | Tipo de acto | Acuerdo |
 | Número | 21-2017 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34510 (2017-12-06)\|La Gaceta 34510]] del 2017-12-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34510 (2017-12-06) - Reforma Reglamento de Nulidad Electoral +2\|La Gaceta 34510]] del 2017-12-06 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo 0341; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo número 117-2017; TRIBUNAL SUPREMO ELECTORAL: Acuerdo No. 21-2017 |
 

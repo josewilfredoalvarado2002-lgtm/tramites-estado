@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35898
 gaceta_fecha: "2022-04-13"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35898 (2022-04-13)|La Gaceta 35898]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35898 (2022-04-13) - Personalidad jurídica agua Taucerique|La Gaceta 35898]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220413-35898/download"
@@ -21,7 +21,7 @@ huella: "087173aba7e896d0"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35898 (2022-04-13)\|La Gaceta 35898]] del 2022-04-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35898 (2022-04-13) - Personalidad jurídica agua Taucerique\|La Gaceta 35898]] del 2022-04-13 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 33527
 gaceta_fecha: "2014-09-09"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33527 (2014-09-09)|La Gaceta 33527]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33527 (2014-09-09) - Reforma Ley Electoral, artículo 113 +4|La Gaceta 33527]]"
 paginas: "A. 4 - 5"
 sumario: "Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140909-33527/download"
@@ -21,7 +21,7 @@ huella: "e080ec059247092a"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33527 (2014-09-09)\|La Gaceta 33527]] del 2014-09-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33527 (2014-09-09) - Reforma Ley Electoral, artículo 113 +4\|La Gaceta 33527]] del 2014-09-09 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Certificación |
 

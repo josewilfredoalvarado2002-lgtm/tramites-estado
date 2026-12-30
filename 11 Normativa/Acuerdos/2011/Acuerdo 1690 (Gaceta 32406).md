@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 1690"
 emisor: "Presidencia de la República"
 gaceta_numero: 32406
 gaceta_fecha: "2011-01-03"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32406 (2011-01-03)|La Gaceta 32406]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32406 (2011-01-03) - Reglamento de permuta de bonos +20|La Gaceta 32406]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 1690."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110103-32406/download"
@@ -21,7 +21,7 @@ huella: "2a5cf1732c1641b6"
 | Tipo de acto | Acuerdo |
 | Número | 1690 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32406 (2011-01-03)\|La Gaceta 32406]] del 2011-01-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32406 (2011-01-03) - Reglamento de permuta de bonos +20\|La Gaceta 32406]] del 2011-01-03 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 1690. |
 

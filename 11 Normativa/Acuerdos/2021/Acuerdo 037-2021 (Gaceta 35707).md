@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 037-2021"
 emisor: "Presidencia de la República"
 gaceta_numero: 35707
 gaceta_fecha: "2021-09-03"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35707 (2021-09-03)|La Gaceta 35707]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35707 (2021-09-03) - Licitación privada de Aduanas +2|La Gaceta 35707]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdo Ejecutivo número 037-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210903-35707/download"
@@ -21,7 +21,7 @@ huella: "c877a61cbff9e487"
 | Tipo de acto | Acuerdo |
 | Número | 037-2021 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35707 (2021-09-03)\|La Gaceta 35707]] del 2021-09-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35707 (2021-09-03) - Licitación privada de Aduanas +2\|La Gaceta 35707]] del 2021-09-03 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 037-2021 |
 

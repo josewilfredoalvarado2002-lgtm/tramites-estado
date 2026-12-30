@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAR 18-2019"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 34848
 gaceta_fecha: "2019-01-18"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34848 (2019-01-18)|La Gaceta 34848]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34848 (2019-01-18) - Reforma Reglamento Industria Militar +2|La Gaceta 34848]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190118-34848/download"
@@ -21,7 +21,7 @@ huella: "9ebc9b926b5e36c8"
 | Tipo de acto | Acuerdo |
 | Número | SAR-18-2019 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34848 (2019-01-18)\|La Gaceta 34848]] del 2019-01-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34848 (2019-01-18) - Reforma Reglamento Industria Militar +2\|La Gaceta 34848]] del 2019-01-18 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

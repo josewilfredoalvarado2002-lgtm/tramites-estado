@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-63-2026"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 37213
 gaceta_fecha: "2026-08-06"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37213 (2026-08-06)|La Gaceta 37213]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37213 (2026-08-06) - Nulidad del Acuerdo CREE-160-2025|La Gaceta 37213]]"
 paginas: "A. 1 - 24"
 sumario: "Acuerdo CREE-63-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260806-37213/download"
@@ -21,7 +21,7 @@ huella: "0b2038e7f761e5d5"
 | Tipo de acto | Acuerdo |
 | Número | CREE-63-2026 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37213 (2026-08-06)\|La Gaceta 37213]] del 2026-08-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37213 (2026-08-06) - Nulidad del Acuerdo CREE-160-2025\|La Gaceta 37213]] del 2026-08-06 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Acuerdo CREE-63-2026 |
 

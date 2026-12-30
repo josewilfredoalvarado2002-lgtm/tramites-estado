@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 02"
 emisor: "Poder Judicial"
 gaceta_numero: 33446
 gaceta_fecha: "2014-06-06"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33446 (2014-06-06)|La Gaceta 33446]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33446 (2014-06-06) - Reforma Reglamento de Viáticos Judicial +8|La Gaceta 33446]]"
 paginas: "A. 40"
 sumario: "Decretos Ejecutivos Nos.PCM-014-2014, PCM-017-2014, PCM-018-2014, PCM-020-2014,PCM-022-2014, PCM-023-2014, PCM-026-2014 y PCM-027-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140606-33446/download"
@@ -21,7 +21,7 @@ huella: "b881708c5aded941"
 | Tipo de acto | Acuerdo |
 | Número | 02 |
 | Emisor | Poder Judicial |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33446 (2014-06-06)\|La Gaceta 33446]] del 2014-06-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33446 (2014-06-06) - Reforma Reglamento de Viáticos Judicial +8\|La Gaceta 33446]] del 2014-06-06 |
 | Páginas | A. 40 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.PCM-014-2014, PCM-017-2014, PCM-018-2014, PCM-020-2014,PCM-022-2014, PCM-023-2014, PCM-026-2014 y PCM-027-2014. |
 

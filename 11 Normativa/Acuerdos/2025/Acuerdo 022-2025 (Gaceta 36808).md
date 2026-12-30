@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 022-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF"
 gaceta_numero: 36808
 gaceta_fecha: "2025-04-04"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36808 (2025-04-04)|La Gaceta 36808]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36808 (2025-04-04) - Enseñanza de inglés y francés +1|La Gaceta 36808]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdo No. 022-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250404-36808/download"
@@ -21,7 +21,7 @@ huella: "e1471e5ca3d2c61a"
 | Tipo de acto | Acuerdo |
 | Número | 022-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36808 (2025-04-04)\|La Gaceta 36808]] del 2025-04-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36808 (2025-04-04) - Enseñanza de inglés y francés +1\|La Gaceta 36808]] del 2025-04-04 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 022-2025 |
 

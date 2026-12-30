@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1483-2021"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 37009
 gaceta_fecha: "2025-12-03"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37009 (2025-12-03)|La Gaceta 37009]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37009 (2025-12-03) - Personalidad jurídica agua Pineda Número 2 +1|La Gaceta 37009]]"
 paginas: "A. 1 - 9"
 sumario: "Certificaciones, Resoluciones Nos. 1483-2021, 1414-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251203-37009/download"
@@ -21,7 +21,7 @@ huella: "b9d283d6d2ce7f47"
 | Tipo de acto | Resolución |
 | Número | 1483-2021 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37009 (2025-12-03)\|La Gaceta 37009]] del 2025-12-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37009 (2025-12-03) - Personalidad jurídica agua Pineda Número 2 +1\|La Gaceta 37009]] del 2025-12-03 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Certificaciones, Resoluciones Nos. 1483-2021, 1414-2024 |
 

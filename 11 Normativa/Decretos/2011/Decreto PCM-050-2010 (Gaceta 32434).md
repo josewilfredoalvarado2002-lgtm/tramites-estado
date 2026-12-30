@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-050-2010"
 emisor: "Presidencia de la República"
 gaceta_numero: 32434
 gaceta_fecha: "2011-02-04"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32434 (2011-02-04)|La Gaceta 32434]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32434 (2011-02-04) - Acta con asociaciones de taxistas +1|La Gaceta 32434]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Ejecutivos Nos.: PCM-050-2010y PCM-002-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110204-32434/download"
@@ -21,7 +21,7 @@ huella: "c00947c0bccf6230"
 | Tipo de acto | Decreto |
 | Número | PCM-050-2010 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32434 (2011-02-04)\|La Gaceta 32434]] del 2011-02-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32434 (2011-02-04) - Acta con asociaciones de taxistas +1\|La Gaceta 32434]] del 2011-02-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.: PCM-050-2010y PCM-002-2011. |
 

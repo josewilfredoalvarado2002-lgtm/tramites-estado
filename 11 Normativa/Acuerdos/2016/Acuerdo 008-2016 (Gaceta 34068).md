@@ -6,7 +6,7 @@ titulo: "ACUERDO DGMM No. 008-2016"
 emisor: "Dirección General de La Marina Mercante"
 gaceta_numero: 34068
 gaceta_fecha: "2016-06-24"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34068 (2016-06-24)|La Gaceta 34068]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34068 (2016-06-24) - Unidad de Proyección Social Presidencial +4|La Gaceta 34068]]"
 paginas: "A. 74 - 80"
 sumario: "Acuerdo DGMM No. 008-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160624-34068/download"
@@ -21,7 +21,7 @@ huella: "fa521e48d07db10b"
 | Tipo de acto | Acuerdo |
 | Número | 008-2016 |
 | Emisor | Dirección General de La Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34068 (2016-06-24)\|La Gaceta 34068]] del 2016-06-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34068 (2016-06-24) - Unidad de Proyección Social Presidencial +4\|La Gaceta 34068]] del 2016-06-24 |
 | Páginas | A. 74 - 80 |
 | Según el sumario de La Gaceta | Acuerdo DGMM No. 008-2016 |
 

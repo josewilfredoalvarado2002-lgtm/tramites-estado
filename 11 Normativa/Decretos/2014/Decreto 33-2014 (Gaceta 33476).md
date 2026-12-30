@@ -6,12 +6,12 @@ titulo: "DECRETO EJECUTIVO PCM 33-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33476
 gaceta_fecha: "2014-07-11"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33476 (2014-07-11)|La Gaceta 33476]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33476 (2014-07-11) - Reforma Decreto 176-2013 +18|La Gaceta 33476]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdos Nos.: 77-2014, 78-2014, 79-2014, 81-2014, 81-A-2014, 82-2014, 82-A-2014, 113-2014,14-2014, 131-2014, 223-2014, 224-2014, 225-2014, 226-2014, 227-2014 y 228-2014.PODER EJECUTIVO: Decretos Ejecutivos Nos.: PCM-33-2014 y PCM 35-2014.PODER LEGISLATIVO: Decreto No. 348-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140711-33476/download"
-extraido: "2026-11-15"
-huella: "9aaad90b13e2a3db"
+extraido: "2026-12-28"
+huella: "1ccbd5b060ba2adf"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO PCM 33-2014
@@ -21,7 +21,7 @@ huella: "9aaad90b13e2a3db"
 | Tipo de acto | Decreto |
 | Número | 33-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33476 (2014-07-11)\|La Gaceta 33476]] del 2014-07-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33476 (2014-07-11) - Reforma Decreto 176-2013 +18\|La Gaceta 33476]] del 2014-07-11 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 77-2014, 78-2014, 79-2014, 81-2014, 81-A-2014, 82-2014, 82-A-2014, 113-2014,14-2014, 131-2014, 223-2014, 224-2014, 225-2014, 226-2014, 227-2014 y 228-2014.PODER EJECUTIVO: Decretos Ejecutivos Nos.: PCM-33-2014 y PCM 35-2014.PODER LEGISLATIVO: Decreto No. 348-2013 |
 
@@ -37,7 +37,9 @@ CONSIDERANDO: Que el Estado de Honduras ratificó mediante Decreto No. 75-90 la 
 
 CONSIDERANDO: Que en atención a las obligaciones contraídas a través de la Convención sobre los Derechos del Niño, los Tratados Internacionales sobre Derechos Humanos y la normativa nacional en materia de derechos de la Niñez y de Familia, el Gobierno de la República ha iniciado una estrategia de investigación, información, conocimiento profundo y abordaje integral al fenómeno de los niños y niñas migrantes no acompañados procedentes de Honduras hacia los Estados Unidos.
 
-CONSIDERANDO: Que entre estas acciones debe destacarse que de la investigación in situ desarrollada por la Fuerza de Tarea del Niño Migrante en el Estado de Texas, Estados Unidos, se ha determinado que diariamente ingresan a Estados Unidos un promedio 90 niños y niñas no acompañados y 240 unidades familiares. la Fuerza de Tarea también evidencian que en comparación con el año 2013 en el 2014 se ha incrementado en 1,670% el ingreso de niñas y niños menores de 18 años no acompañados provenientes de Honduras. Al 30 de septiembre de 2013 ingresaron 2,700 niños no acompañados, y en lo que va del 2014 por la zona del Valle del Río Grande ingresaron aproximadamente 13,000.
+CONSIDERANDO: Que entre estas acciones debe destacarse que de la investigación in situ desarrollada por la Fuerza de Tarea del Niño Migrante en el Estado de Texas, Estados Unidos, se ha determinado que diariamente ingresan a Estados Unidos un promedio 90 niños y niñas no acompañados y 240 unidades familiares.
+
+CONSIDERANDO: Que las informaciones recabadas por la Fuerza de Tarea también evidencian que en comparación con el año 2013 en el 2014 se ha incrementado en 1,670% el ingreso de niñas y niños menores de 18 años no acompañados provenientes de Honduras. Al 30 de septiembre de 2013 ingresaron 2,700 niños no acompañados, y en lo que va del 2014 por la zona del Valle del Río Grande ingresaron aproximadamente 13,000.
 
 CONSIDERANDO: Que el inevitable retorno de niños, niñas y las unidades familiares a Honduras en grandes cantidades tanto vía aérea procedentes de Estados Unidos y vía terrestre procedentes de México, hace necesario que el Estado de Honduras lo atienda desde la dimensión humanitaria que implicará medidas inmediatas de atención por parte de toda la institucionalidad pública y de la sociedad en general. Dicha atención deberá garantizar los principios de humanidad, imparcialidad y neutralidad, en consonancia con los Principios Rectores para la Coordinación de la Asistencia en Emergencia Humanitaria emitidos por la Asamblea General de Naciones Unidas en 1991.
 

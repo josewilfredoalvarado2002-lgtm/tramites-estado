@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 158-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36587
 gaceta_fecha: "2024-07-16"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36587 (2024-07-16)|La Gaceta 36587]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36587 (2024-07-16) - Prórroga Comisión Sistema Penitenciario +9|La Gaceta 36587]]"
 paginas: "A. 6"
 sumario: "Acuerdos Ejecutivos Nos. 24-2024, 143-2024, 144-2024, 145-2024, 153-2024,157-2024, 158-2024, 159-2024, 160-2024, 165-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240716-36587/download"
@@ -21,7 +21,7 @@ huella: "2c8af72adb058bff"
 | Tipo de acto | Acuerdo |
 | Número | 158-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36587 (2024-07-16)\|La Gaceta 36587]] del 2024-07-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36587 (2024-07-16) - Prórroga Comisión Sistema Penitenciario +9\|La Gaceta 36587]] del 2024-07-16 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 24-2024, 143-2024, 144-2024, 145-2024, 153-2024,157-2024, 158-2024, 159-2024, 160-2024, 165-2024 |
 

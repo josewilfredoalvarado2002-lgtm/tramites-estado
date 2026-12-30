@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 131-2023"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO"
 gaceta_numero: 36413
 gaceta_fecha: "2023-12-19"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36413 (2023-12-19)|La Gaceta 36413]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36413 (2023-12-19) - Resolución de integración centroamericana +1|La Gaceta 36413]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial No. 131-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231219-36413/download"
@@ -21,7 +21,7 @@ huella: "b5f88dd2934ea768"
 | Tipo de acto | Acuerdo |
 | Número | 131-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36413 (2023-12-19)\|La Gaceta 36413]] del 2023-12-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36413 (2023-12-19) - Resolución de integración centroamericana +1\|La Gaceta 36413]] del 2023-12-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 131-2023 |
 

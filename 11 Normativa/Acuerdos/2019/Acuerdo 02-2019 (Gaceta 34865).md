@@ -6,7 +6,7 @@ titulo: "ACUERDO No.02/2019.- Sesión No.3764 del 24 de enero"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 34865
 gaceta_fecha: "2019-02-07"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34865 (2019-02-07)|La Gaceta 34865]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34865 (2019-02-07) - Reglamento del Directorio del BCH +1|La Gaceta 34865]]"
 paginas: "A. 2 - 8"
 sumario: "Acuerdo No. 02/2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190207-34865/download"
@@ -21,7 +21,7 @@ huella: "25822ea90f4883c0"
 | Tipo de acto | Acuerdo |
 | Número | 02/2019 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34865 (2019-02-07)\|La Gaceta 34865]] del 2019-02-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34865 (2019-02-07) - Reglamento del Directorio del BCH +1\|La Gaceta 34865]] del 2019-02-07 |
 | Páginas | A. 2 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 02/2019 |
 

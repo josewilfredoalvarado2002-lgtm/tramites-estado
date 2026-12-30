@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 12-2013"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 33302
 gaceta_fecha: "2013-12-12"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33302 (2013-12-12)|La Gaceta 33302]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33302 (2013-12-12) - Ley de Lactancia Materna +1|La Gaceta 33302]]"
 paginas: "A. 9 - 12"
 sumario: "TRIBUNAL SUPREMO ELECTORAL12-2013 Acuerda: Emitir la Declaratoria al cargo de Presidente y Designados a la Presidencia como resultado de las Elecciones Generales realizadas el 24 de noviembre de 2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131212-33302/download"
@@ -21,7 +21,7 @@ huella: "229aaf0e111eb518"
 | Tipo de acto | Acuerdo |
 | Número | 12-2013 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33302 (2013-12-12)\|La Gaceta 33302]] del 2013-12-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33302 (2013-12-12) - Ley de Lactancia Materna +1\|La Gaceta 33302]] del 2013-12-12 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | TRIBUNAL SUPREMO ELECTORAL12-2013 Acuerda: Emitir la Declaratoria al cargo de Presidente y Designados a la Presidencia como resultado de las Elecciones Generales realizadas el 24 de noviembre de 2013. |
 

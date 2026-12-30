@@ -6,7 +6,7 @@ titulo: "DECRETO No. 4-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35038
 gaceta_fecha: "2019-09-02"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35038 (2019-09-02)|La Gaceta 35038]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35038 (2019-09-02) - Contratos de energía 228 y 137-2014 (2)|La Gaceta 35038]]"
 paginas: "A. 1 - 60"
 sumario: "Decretos Nos. 4-2017 y 51-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190902-35038/download"
@@ -21,7 +21,7 @@ huella: "05628996d14bde97"
 | Tipo de acto | Decreto |
 | Número | 4-2017 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35038 (2019-09-02)\|La Gaceta 35038]] del 2019-09-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35038 (2019-09-02) - Contratos de energía 228 y 137-2014 (2)\|La Gaceta 35038]] del 2019-09-02 |
 | Páginas | A. 1 - 60 |
 | Según el sumario de La Gaceta | Decretos Nos. 4-2017 y 51-2017. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO SEN-071-2022"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 36003
 gaceta_fecha: "2022-08-16"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36003 (2022-08-16)|La Gaceta 36003]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36003 (2022-08-16) - Procedimiento Pago Subsidio de Energía|La Gaceta 36003]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo SEN-071-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220816-36003/download"
@@ -21,7 +21,7 @@ huella: "6ef98c3e333d3494"
 | Tipo de acto | Acuerdo |
 | Número | SEN-071-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36003 (2022-08-16)\|La Gaceta 36003]] del 2022-08-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36003 (2022-08-16) - Procedimiento Pago Subsidio de Energía\|La Gaceta 36003]] del 2022-08-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo SEN-071-2022 |
 

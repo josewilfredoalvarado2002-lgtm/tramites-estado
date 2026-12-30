@@ -6,7 +6,7 @@ titulo: "DECRETO No. 204-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33070
 gaceta_fecha: "2013-03-08"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33070 (2013-03-08)|La Gaceta 33070]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33070 (2013-03-08) - Contrato de concesión Corredor Logístico|La Gaceta 33070]]"
 paginas: "A. 1 - 556"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130308-33070/download"
@@ -21,7 +21,7 @@ huella: "e8eacf3df25e6b36"
 | Tipo de acto | Decreto |
 | Número | 204-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33070 (2013-03-08)\|La Gaceta 33070]] del 2013-03-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33070 (2013-03-08) - Contrato de concesión Corredor Logístico\|La Gaceta 33070]] del 2013-03-08 |
 | Páginas | A. 1 - 556 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 33108
 gaceta_fecha: "2013-04-25"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33108 (2013-04-25)|La Gaceta 33108]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33108 (2013-04-25) - Emergencia en el Hotel Escuela +1|La Gaceta 33108]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130425-33108/download"
@@ -21,7 +21,7 @@ huella: "9420163f3c80a7ef"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33108 (2013-04-25)\|La Gaceta 33108]] del 2013-04-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33108 (2013-04-25) - Emergencia en el Hotel Escuela +1\|La Gaceta 33108]] del 2013-04-25 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

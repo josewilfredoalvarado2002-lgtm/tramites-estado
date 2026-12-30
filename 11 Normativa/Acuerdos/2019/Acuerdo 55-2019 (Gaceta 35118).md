@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 55-2019"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 35118
 gaceta_fecha: "2019-12-07"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35118 (2019-12-07)|La Gaceta 35118]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35118 (2019-12-07) - Funciones de la Secretaría de Turismo +5|La Gaceta 35118]]"
 paginas: "A. 6"
 sumario: "Acuerdo número 55-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191207-35118/download"
@@ -21,7 +21,7 @@ huella: "7efdd2459df79407"
 | Tipo de acto | Acuerdo |
 | Número | 55-2019 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35118 (2019-12-07)\|La Gaceta 35118]] del 2019-12-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35118 (2019-12-07) - Funciones de la Secretaría de Turismo +5\|La Gaceta 35118]] del 2019-12-07 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Acuerdo número 55-2019 |
 

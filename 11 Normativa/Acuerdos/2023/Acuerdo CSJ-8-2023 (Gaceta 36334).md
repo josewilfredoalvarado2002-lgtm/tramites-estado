@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "CSJ-8-2023"
 titulo: "ACUERDO No. CSJ-8-2023"
-emisor: "PODER JUDICIAL"
+emisor: "Poder Judicial"
 gaceta_numero: 36334
 gaceta_fecha: "2023-09-14"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36334 (2023-09-14)|La Gaceta 36334]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36334 (2023-09-14) - Órganos Jurisdiccionales Penales +1|La Gaceta 36334]]"
 paginas: "A. 1 - 9"
 sumario: "Acuerdo No. CSJ-8-2023, CSJ-9-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230914-36334/download"
-extraido: "2026-11-14"
+extraido: "2026-12-28"
 huella: "47486a646e9b1bdf"
 ---
 <!-- portal:inicio -->
@@ -20,8 +20,8 @@ huella: "47486a646e9b1bdf"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | CSJ-8-2023 |
-| Emisor | PODER JUDICIAL |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36334 (2023-09-14)\|La Gaceta 36334]] del 2023-09-14 |
+| Emisor | Poder Judicial |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36334 (2023-09-14) - Órganos Jurisdiccionales Penales +1\|La Gaceta 36334]] del 2023-09-14 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Acuerdo No. CSJ-8-2023, CSJ-9-2023 |
 

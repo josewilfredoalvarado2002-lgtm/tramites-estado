@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 00163"
 emisor: "SECRETARÍA DE COORDINACIÓN GENERAL DE GOBIERNO"
 gaceta_numero: 34632
 gaceta_fecha: "2018-05-05"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34632 (2018-05-05)|La Gaceta 34632]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34632 (2018-05-05) - Normativa de Planes Municipales|La Gaceta 34632]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. 00163"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180505-34632/download"
@@ -21,7 +21,7 @@ huella: "486c37d81cd6e6f6"
 | Tipo de acto | Acuerdo |
 | Número | 00163 |
 | Emisor | SECRETARÍA DE COORDINACIÓN GENERAL DE GOBIERNO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34632 (2018-05-05)\|La Gaceta 34632]] del 2018-05-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34632 (2018-05-05) - Normativa de Planes Municipales\|La Gaceta 34632]] del 2018-05-05 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 00163 |
 

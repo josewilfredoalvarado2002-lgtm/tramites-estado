@@ -6,7 +6,7 @@ titulo: "DECRETO No. 174-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34841
 gaceta_fecha: "2019-01-10"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34841 (2019-01-10)|La Gaceta 34841]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34841 (2019-01-10) - Ley Especial de Adopciones +4|La Gaceta 34841]]"
 paginas: "A. 36 - 38"
 sumario: "Decretos Nos. 76-2018, 102-2018, 174-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190110-34841/download"
@@ -21,7 +21,7 @@ huella: "6887ec5749c7765b"
 | Tipo de acto | Decreto |
 | Número | 174-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34841 (2019-01-10)\|La Gaceta 34841]] del 2019-01-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34841 (2019-01-10) - Ley Especial de Adopciones +4\|La Gaceta 34841]] del 2019-01-10 |
 | Páginas | A. 36 - 38 |
 | Según el sumario de La Gaceta | Decretos Nos. 76-2018, 102-2018, 174-2018 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0804-SE-2018"
 emisor: "Secretaría de Educación"
 gaceta_numero: 34773
 gaceta_fecha: "2018-10-20"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34773 (2018-10-20)|La Gaceta 34773]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34773 (2018-10-20) - Derogación Acuerdo 0699-SE-13 +1|La Gaceta 34773]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 0804-SE-2018; SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Resolución No. 1404-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181020-34773/download"
@@ -21,7 +21,7 @@ huella: "6af2f2f7ef9662a3"
 | Tipo de acto | Acuerdo |
 | Número | 0804-SE-2018 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34773 (2018-10-20)\|La Gaceta 34773]] del 2018-10-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34773 (2018-10-20) - Derogación Acuerdo 0699-SE-13 +1\|La Gaceta 34773]] del 2018-10-20 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 0804-SE-2018; SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Resolución No. 1404-2018 |
 

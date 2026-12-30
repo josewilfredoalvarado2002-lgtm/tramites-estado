@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 786-14"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33585
 gaceta_fecha: "2014-11-19"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33585 (2014-11-19)|La Gaceta 33585]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33585 (2014-11-19) - Manuales oficiales aprobados +5|La Gaceta 33585]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdos Nos.: A-226-14, 594-14, 770-14,786-14,793-14 y 813-14."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141119-33585/download"
@@ -21,7 +21,7 @@ huella: "ff70e7fa70e0f354"
 | Tipo de acto | Acuerdo |
 | Número | 786-14 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33585 (2014-11-19)\|La Gaceta 33585]] del 2014-11-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33585 (2014-11-19) - Manuales oficiales aprobados +5\|La Gaceta 33585]] del 2014-11-19 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: A-226-14, 594-14, 770-14,786-14,793-14 y 813-14. |
 

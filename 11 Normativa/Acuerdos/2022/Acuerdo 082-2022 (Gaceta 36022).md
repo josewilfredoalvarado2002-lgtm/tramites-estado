@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 082-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 36022
 gaceta_fecha: "2022-09-07"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36022 (2022-09-07)|La Gaceta 36022]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36022 (2022-09-07) - Licencias de importación de cebolla|La Gaceta 36022]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial número 082-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220907-36022/download"
@@ -21,7 +21,7 @@ huella: "a40d32d7c28d5608"
 | Tipo de acto | Acuerdo |
 | Número | 082-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36022 (2022-09-07)\|La Gaceta 36022]] del 2022-09-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36022 (2022-09-07) - Licencias de importación de cebolla\|La Gaceta 36022]] del 2022-09-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número 082-2022 |
 

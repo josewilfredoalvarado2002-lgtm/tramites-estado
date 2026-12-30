@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01420"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 33792
 gaceta_fecha: "2015-07-27"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33792 (2015-07-27)|La Gaceta 33792]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33792 (2015-07-27) - Interpretación Reglamento de la Judicatura +2|La Gaceta 33792]]"
 paginas: "A. 16 - 23"
 sumario: "Acuerdo No. 01420."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150727-33792/download"
@@ -21,7 +21,7 @@ huella: "17fe7046b4efade9"
 | Tipo de acto | Acuerdo |
 | Número | 01420 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33792 (2015-07-27)\|La Gaceta 33792]] del 2015-07-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33792 (2015-07-27) - Interpretación Reglamento de la Judicatura +2\|La Gaceta 33792]] del 2015-07-27 |
 | Páginas | A. 16 - 23 |
 | Según el sumario de La Gaceta | Acuerdo No. 01420. |
 

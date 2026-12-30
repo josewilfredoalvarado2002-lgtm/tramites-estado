@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-014-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33724
 gaceta_fecha: "2015-05-08"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33724 (2015-05-08)|La Gaceta 33724]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33724 (2015-05-08) - Contrato vial San Juan-Gracias-Celaque +1|La Gaceta 33724]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto Ejecutivo Número PCM-014-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150508-33724/download"
@@ -21,7 +21,7 @@ huella: "d8b3f944df3974dc"
 | Tipo de acto | Decreto |
 | Número | PCM-014-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33724 (2015-05-08)\|La Gaceta 33724]] del 2015-05-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33724 (2015-05-08) - Contrato vial San Juan-Gracias-Celaque +1\|La Gaceta 33724]] del 2015-05-08 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-014-2015. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SE-037-2013"
 emisor: "Instituto de Acceso a la Información Pública"
 gaceta_numero: 33210
 gaceta_fecha: "2013-08-23"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33210 (2013-08-23)|La Gaceta 33210]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33210 (2013-08-23) - Licencia sin goce de sueldo +2|La Gaceta 33210]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdos Nos.: 394 y 395.INSTITUTO DE ACCESO A LA INFORMACIÓN PÚBLICA: Acuerdo Número: SE-037-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130823-33210/download"
@@ -21,7 +21,7 @@ huella: "7a8d9d88460f67c1"
 | Tipo de acto | Acuerdo |
 | Número | SE-037-2013 |
 | Emisor | Instituto de Acceso a la Información Pública |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33210 (2013-08-23)\|La Gaceta 33210]] del 2013-08-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33210 (2013-08-23) - Licencia sin goce de sueldo +2\|La Gaceta 33210]] del 2013-08-23 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 394 y 395.INSTITUTO DE ACCESO A LA INFORMACIÓN PÚBLICA: Acuerdo Número: SE-037-2013. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 110-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36546
 gaceta_fecha: "2024-05-29"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36546 (2024-05-29)|La Gaceta 36546]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36546 (2024-05-29) - Nombramiento de Gobernador Departamental +19|La Gaceta 36546]]"
 paginas: "A. 14"
 sumario: "Acuerdos Ejecutivos Nos. 94-2024, 95-2024, 99-2024, 107-2024, 110-2024, 114-2024, 119-2024, Acuerdo No. 235-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240529-36546/download"
@@ -21,7 +21,7 @@ huella: "c374c9f4495de63c"
 | Tipo de acto | Acuerdo |
 | Número | 110-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36546 (2024-05-29)\|La Gaceta 36546]] del 2024-05-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36546 (2024-05-29) - Nombramiento de Gobernador Departamental +19\|La Gaceta 36546]] del 2024-05-29 |
 | Páginas | A. 14 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 94-2024, 95-2024, 99-2024, 107-2024, 110-2024, 114-2024, 119-2024, Acuerdo No. 235-2024 |
 

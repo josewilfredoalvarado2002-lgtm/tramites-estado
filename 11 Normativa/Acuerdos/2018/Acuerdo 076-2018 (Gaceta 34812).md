@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 076-2018"
 emisor: "PRESIDENCIA DE LA REPÚBLICA"
 gaceta_numero: 34812
 gaceta_fecha: "2018-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34812 (2018-12-05)|La Gaceta 34812]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34812 (2018-12-05) - Transferencia de la COPRISAO +3|La Gaceta 34812]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo número 076-2018; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Resolución 914-2014; SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdo No. 210-2018; SECRETARÍA RECURSOS NATURALES Y AMBIENTE: Acuerdo No. 1507-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181205-34812/download"
@@ -21,7 +21,7 @@ huella: "75b187bc48b261c4"
 | Tipo de acto | Acuerdo |
 | Número | 076-2018 |
 | Emisor | PRESIDENCIA DE LA REPÚBLICA |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34812 (2018-12-05)\|La Gaceta 34812]] del 2018-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34812 (2018-12-05) - Transferencia de la COPRISAO +3\|La Gaceta 34812]] del 2018-12-05 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 076-2018; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Resolución 914-2014; SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdo No. 210-2018; SECRETARÍA RECURSOS NATURALES Y AMBIENTE: Acuerdo No. 1507-2018 |
 

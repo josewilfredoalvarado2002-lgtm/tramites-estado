@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 062-SEDIS-2017"
 emisor: "Secretaría de Desarrollo e Inclusión Social"
 gaceta_numero: 34524
 gaceta_fecha: "2017-12-22"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34524 (2017-12-22)|La Gaceta 34524]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34524 (2017-12-22) - Prórroga Reglamento Transitorio de ARSA +8|La Gaceta 34524]]"
 paginas: "A. 12 - 13"
 sumario: "Acuerdos números 003-2017, 004-2017, 005-2017, 006-2017. (Acuerdo Ejecutivo SCGG-00832-2017 (Págs. 14-15).AGENCIA DE REGULACIÓN SANITARIA: Acuerdo No. 016-2017; SECRETARÍA DE FINANZAS: Acuerdos Ejecutivos Nos. 701-2017 y 687-2017.SECRETARÍA DE DESARROLLO E INCLUSIÓN SOCIAL: Acuerdo Ejecutivo 062-SEDIS-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171222-34524/download"
@@ -21,7 +21,7 @@ huella: "3a1ab004cf3a2de2"
 | Tipo de acto | Acuerdo |
 | Número | 062-SEDIS-2017 |
 | Emisor | Secretaría de Desarrollo e Inclusión Social |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34524 (2017-12-22)\|La Gaceta 34524]] del 2017-12-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34524 (2017-12-22) - Prórroga Reglamento Transitorio de ARSA +8\|La Gaceta 34524]] del 2017-12-22 |
 | Páginas | A. 12 - 13 |
 | Según el sumario de La Gaceta | Acuerdos números 003-2017, 004-2017, 005-2017, 006-2017. (Acuerdo Ejecutivo SCGG-00832-2017 (Págs. 14-15).AGENCIA DE REGULACIÓN SANITARIA: Acuerdo No. 016-2017; SECRETARÍA DE FINANZAS: Acuerdos Ejecutivos Nos. 701-2017 y 687-2017.SECRETARÍA DE DESARROLLO E INCLUSIÓN SOCIAL: Acuerdo Ejecutivo 062-SEDIS-2017 |
 

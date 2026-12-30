@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 067-2017"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34378
 gaceta_fecha: "2017-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30)|La Gaceta 34378]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30) - Ley Cuenta del Desafío del Milenio +11|La Gaceta 34378]]"
 paginas: "A. 3 - 9"
 sumario: "Acuerdo No. 067-2017Acuerdo CICSI-001"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170630-34378/download"
@@ -21,7 +21,7 @@ huella: "0cdf7f72430d7e1e"
 | Tipo de acto | Acuerdo |
 | Número | 067-2017 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30)\|La Gaceta 34378]] del 2017-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30) - Ley Cuenta del Desafío del Milenio +11\|La Gaceta 34378]] del 2017-06-30 |
 | Páginas | A. 3 - 9 |
 | Según el sumario de La Gaceta | Acuerdo No. 067-2017Acuerdo CICSI-001 |
 

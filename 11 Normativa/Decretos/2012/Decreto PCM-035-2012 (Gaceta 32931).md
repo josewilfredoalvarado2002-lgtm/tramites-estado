@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-035-2012"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32931
 gaceta_fecha: "2012-09-22"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32931 (2012-09-22)|La Gaceta 32931]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32931 (2012-09-22) - Proyecto de Presupuesto General 2013|La Gaceta 32931]]"
 paginas: "A. 1 - 4"
 sumario: "PODER EJECUTIVOPCM-035-2012 Decreta: Aprobar el Proyecto de Presupuesto General de Ingresos y Egresos de la República y de las Instituciones Descentralizadas para el Ejercicio Fiscal 2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120922-32931/download"
@@ -21,7 +21,7 @@ huella: "a10a6fc63b04fbda"
 | Tipo de acto | Decreto |
 | Número | PCM-035-2012 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32931 (2012-09-22)\|La Gaceta 32931]] del 2012-09-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32931 (2012-09-22) - Proyecto de Presupuesto General 2013\|La Gaceta 32931]] del 2012-09-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER EJECUTIVOPCM-035-2012 Decreta: Aprobar el Proyecto de Presupuesto General de Ingresos y Egresos de la República y de las Instituciones Descentralizadas para el Ejercicio Fiscal 2013. |
 

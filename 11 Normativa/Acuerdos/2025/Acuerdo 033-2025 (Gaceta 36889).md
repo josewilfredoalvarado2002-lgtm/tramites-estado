@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 033-2025"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE NIÑEZ, ADOLESCENCIA Y FAMILIA (SENAF)"
 gaceta_numero: 36889
 gaceta_fecha: "2025-07-14"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36889 (2025-07-14)|La Gaceta 36889]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36889 (2025-07-14) - Reglamento Operativo de Fondos, Niñez +2|La Gaceta 36889]]"
 paginas: "A. 2 - 12"
 sumario: "Acuerdo Ministerial No. 033-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250714-36889/download"
@@ -21,7 +21,7 @@ huella: "27bbb9a756d42032"
 | Tipo de acto | Acuerdo |
 | Número | 033-2025 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE NIÑEZ, ADOLESCENCIA Y FAMILIA (SENAF) |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36889 (2025-07-14)\|La Gaceta 36889]] del 2025-07-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36889 (2025-07-14) - Reglamento Operativo de Fondos, Niñez +2\|La Gaceta 36889]] del 2025-07-14 |
 | Páginas | A. 2 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 033-2025 |
 

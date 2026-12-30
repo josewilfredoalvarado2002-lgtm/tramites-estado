@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-081-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35672
 gaceta_fecha: "2021-07-30"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35672 (2021-07-30)|La Gaceta 35672]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35672 (2021-07-30) - Beneficio económico por el VACUNATÓN +2|La Gaceta 35672]]"
 paginas: "A. 54 - 58"
 sumario: "Decreto Ejecutivo número PCM-081-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210730-35672/download"
@@ -21,7 +21,7 @@ huella: "39ec9dace6bbc07f"
 | Tipo de acto | Decreto |
 | Número | PCM-081-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35672 (2021-07-30)\|La Gaceta 35672]] del 2021-07-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35672 (2021-07-30) - Beneficio económico por el VACUNATÓN +2\|La Gaceta 35672]] del 2021-07-30 |
 | Páginas | A. 54 - 58 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-081-2021 |
 

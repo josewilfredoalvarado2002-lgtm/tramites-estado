@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33139
 gaceta_fecha: "2013-06-01"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33139 (2013-06-01)|La Gaceta 33139]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33139 (2013-06-01) - Reforma Ley del Cuerpo de Bomberos +3|La Gaceta 33139]]"
 paginas: "A. 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130601-33139/download"
@@ -21,7 +21,7 @@ huella: "a45fd8b85bc52128"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33139 (2013-06-01)\|La Gaceta 33139]] del 2013-06-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33139 (2013-06-01) - Reforma Ley del Cuerpo de Bomberos +3\|La Gaceta 33139]] del 2013-06-01 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

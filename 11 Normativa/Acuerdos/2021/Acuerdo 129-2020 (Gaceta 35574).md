@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 129-2020."
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 35574
 gaceta_fecha: "2021-04-17"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35574 (2021-04-17)|La Gaceta 35574]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35574 (2021-04-17) - Clasificación de información reservada +2|La Gaceta 35574]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdo No. 129-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210417-35574/download"
@@ -21,7 +21,7 @@ huella: "f5cc8e287e052b8d"
 | Tipo de acto | Acuerdo |
 | Número | 129-2020 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35574 (2021-04-17)\|La Gaceta 35574]] del 2021-04-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35574 (2021-04-17) - Clasificación de información reservada +2\|La Gaceta 35574]] del 2021-04-17 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdo No. 129-2020 |
 

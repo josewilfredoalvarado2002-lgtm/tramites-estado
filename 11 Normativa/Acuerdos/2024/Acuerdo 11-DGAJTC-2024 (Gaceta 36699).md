@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No.11-DGAJTC-2024"
 emisor: "No consta en la fuente"
 gaceta_numero: 36699
 gaceta_fecha: "2024-11-26"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36699 (2024-11-26)|La Gaceta 36699]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36699 (2024-11-26) - Acuerdo de Transporte Aéreo con España +1|La Gaceta 36699]]"
 paginas: "A. 2 - 20"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241126-36699/download"
@@ -21,7 +21,7 @@ huella: "610b8d78cbc2e9f1"
 | Tipo de acto | Acuerdo |
 | Número | 11-DGAJTC-2024 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36699 (2024-11-26)\|La Gaceta 36699]] del 2024-11-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36699 (2024-11-26) - Acuerdo de Transporte Aéreo con España +1\|La Gaceta 36699]] del 2024-11-26 |
 | Páginas | A. 2 - 20 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

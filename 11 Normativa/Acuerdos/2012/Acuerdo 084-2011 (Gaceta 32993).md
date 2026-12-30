@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 084-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32993
 gaceta_fecha: "2012-12-06"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32993 (2012-12-06)|La Gaceta 32993]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32993 (2012-12-06) - Préstamo del BCIE +3|La Gaceta 32993]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 083-2011 y 084-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121206-32993/download"
@@ -21,7 +21,7 @@ huella: "97f122ae76511fc2"
 | Tipo de acto | Acuerdo |
 | Número | 084-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32993 (2012-12-06)\|La Gaceta 32993]] del 2012-12-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32993 (2012-12-06) - Préstamo del BCIE +3\|La Gaceta 32993]] del 2012-12-06 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 083-2011 y 084-2011. |
 

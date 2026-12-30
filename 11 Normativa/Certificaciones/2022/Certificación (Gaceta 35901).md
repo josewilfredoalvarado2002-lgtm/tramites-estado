@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35901
 gaceta_fecha: "2022-04-20"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35901 (2022-04-20)|La Gaceta 35901]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35901 (2022-04-20) - Personalidad jurídica agua Pueblo Viejo|La Gaceta 35901]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220420-35901/download"
@@ -21,7 +21,7 @@ huella: "ef57c3ab2e2ce110"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35901 (2022-04-20)\|La Gaceta 35901]] del 2022-04-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35901 (2022-04-20) - Personalidad jurídica agua Pueblo Viejo\|La Gaceta 35901]] del 2022-04-20 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

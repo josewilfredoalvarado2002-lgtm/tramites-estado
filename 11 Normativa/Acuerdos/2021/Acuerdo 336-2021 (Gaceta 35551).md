@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 336-2021"
 emisor: "Secretaría de Recursos Naturales y Ambiente"
 gaceta_numero: 35551
 gaceta_fecha: "2021-03-22"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35551 (2021-03-22)|La Gaceta 35551]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35551 (2021-03-22) - Donación a la Comisión de Vivienda +1|La Gaceta 35551]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. 336-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210322-35551/download"
@@ -21,7 +21,7 @@ huella: "ad65d76b720627d7"
 | Tipo de acto | Acuerdo |
 | Número | 336-2021 |
 | Emisor | Secretaría de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35551 (2021-03-22)\|La Gaceta 35551]] del 2021-03-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35551 (2021-03-22) - Donación a la Comisión de Vivienda +1\|La Gaceta 35551]] del 2021-03-22 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 336-2021 |
 

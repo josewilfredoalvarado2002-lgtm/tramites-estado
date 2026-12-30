@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 487-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35117
 gaceta_fecha: "2019-12-06"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35117 (2019-12-06)|La Gaceta 35117]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35117 (2019-12-06) - Ley de Cinematografía +5|La Gaceta 35117]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo Ministerial No. 487-2019, 592-2019, 594-2019, 566-A-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191206-35117/download"
@@ -21,7 +21,7 @@ huella: "8802f80b32d2f41f"
 | Tipo de acto | Acuerdo |
 | Número | 487-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35117 (2019-12-06)\|La Gaceta 35117]] del 2019-12-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35117 (2019-12-06) - Ley de Cinematografía +5\|La Gaceta 35117]] del 2019-12-06 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 487-2019, 592-2019, 594-2019, 566-A-2019 |
 

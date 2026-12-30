@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33810
 gaceta_fecha: "2015-08-17"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33810 (2015-08-17)|La Gaceta 33810]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33810 (2015-08-17) - Reglamento de la Junta de Comandantes +5|La Gaceta 33810]]"
 paginas: "A. 7 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150817-33810/download"
@@ -21,7 +21,7 @@ huella: "6c0fd26811109f98"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33810 (2015-08-17)\|La Gaceta 33810]] del 2015-08-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33810 (2015-08-17) - Reglamento de la Junta de Comandantes +5\|La Gaceta 33810]] del 2015-08-17 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

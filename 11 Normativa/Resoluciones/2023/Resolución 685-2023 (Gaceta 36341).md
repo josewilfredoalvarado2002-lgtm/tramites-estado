@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 685-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36341
 gaceta_fecha: "2023-09-23"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36341 (2023-09-23)|La Gaceta 36341]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36341 (2023-09-23) - Personalidad jurídica agua San Ramón|La Gaceta 36341]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 685-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230923-36341/download"
@@ -21,7 +21,7 @@ huella: "8a8b495c60fd97e0"
 | Tipo de acto | Resolución |
 | Número | 685-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36341 (2023-09-23)\|La Gaceta 36341]] del 2023-09-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36341 (2023-09-23) - Personalidad jurídica agua San Ramón\|La Gaceta 36341]] del 2023-09-23 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 685-2023 |
 

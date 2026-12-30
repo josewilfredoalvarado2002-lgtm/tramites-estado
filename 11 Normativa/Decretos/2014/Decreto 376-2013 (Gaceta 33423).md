@@ -6,7 +6,7 @@ titulo: "DECRETO No. 376-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33423
 gaceta_fecha: "2014-05-10"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33423 (2014-05-10)|La Gaceta 33423]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33423 (2014-05-10) - Contratos de energía renovable, SERNA|La Gaceta 33423]]"
 paginas: "A. 1 - 597"
 sumario: "PODER LEGISLATIVO376-2013 Decreta: Aprobar en todas y cada una de sus partes LOS CONTRATOS DE OPERACIÓN SUSCRITOS ENTRE LA SECRETARÍA DE ESTADO EN LOS DESPACHOS DE RECURSOS NATURALES Y AMBIENTE (SERNA) CON DIFERENTES COMPAÑIAS."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140510-33423/download"
@@ -21,7 +21,7 @@ huella: "dc9df8bcaf0ea2d9"
 | Tipo de acto | Decreto |
 | Número | 376-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33423 (2014-05-10)\|La Gaceta 33423]] del 2014-05-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33423 (2014-05-10) - Contratos de energía renovable, SERNA\|La Gaceta 33423]] del 2014-05-10 |
 | Páginas | A. 1 - 597 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO376-2013 Decreta: Aprobar en todas y cada una de sus partes LOS CONTRATOS DE OPERACIÓN SUSCRITOS ENTRE LA SECRETARÍA DE ESTADO EN LOS DESPACHOS DE RECURSOS NATURALES Y AMBIENTE (SERNA) CON DIFERENTES COMPAÑIAS. |
 

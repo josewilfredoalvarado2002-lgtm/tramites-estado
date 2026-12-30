@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 067-2018"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34679
 gaceta_fecha: "2018-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34679 (2018-06-29)|La Gaceta 34679]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34679 (2018-06-29) - Gabinete de Simplificación Administrativa +3|La Gaceta 34679]]"
 paginas: "A. 8 - 10"
 sumario: "Acuerdo No. 067-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180629-34679/download"
@@ -21,7 +21,7 @@ huella: "6b98a75749f5d536"
 | Tipo de acto | Acuerdo |
 | Número | 067-2018 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34679 (2018-06-29)\|La Gaceta 34679]] del 2018-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34679 (2018-06-29) - Gabinete de Simplificación Administrativa +3\|La Gaceta 34679]] del 2018-06-29 |
 | Páginas | A. 8 - 10 |
 | Según el sumario de La Gaceta | Acuerdo No. 067-2018 |
 

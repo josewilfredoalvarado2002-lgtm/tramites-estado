@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 017-2010"
 emisor: "SECRETARÍA DE ESTADO EN LOSDESPACHOS DE GOBERNACIÓN Y JUSTICIA"
 gaceta_numero: 32590
 gaceta_fecha: "2011-08-10"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32590 (2011-08-10)|La Gaceta 32590]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32590 (2011-08-10) - Dispensas de edictos matrimoniales (6)|La Gaceta 32590]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 016-2010, 017-2010,012-2010, 018-2010, 019-2010, y 020-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110810-32590/download"
@@ -21,7 +21,7 @@ huella: "c8c1a5ca2c402a6f"
 | Tipo de acto | Acuerdo |
 | Número | 017-2010 |
 | Emisor | SECRETARÍA DE ESTADO EN LOSDESPACHOS DE GOBERNACIÓN Y JUSTICIA |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32590 (2011-08-10)\|La Gaceta 32590]] del 2011-08-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32590 (2011-08-10) - Dispensas de edictos matrimoniales (6)\|La Gaceta 32590]] del 2011-08-10 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 016-2010, 017-2010,012-2010, 018-2010, 019-2010, y 020-2010. |
 

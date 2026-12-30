@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 2-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35840
 gaceta_fecha: "2022-02-04"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35840 (2022-02-04)|La Gaceta 35840]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35840 (2022-02-04) - Ley Reconstrucción del Estado de Derecho +4|La Gaceta 35840]]"
 paginas: "A. 7"
 sumario: "Acuerdos Ejecutivos Nos. 1-2022, 2-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220204-35840/download"
@@ -21,7 +21,7 @@ huella: "64bfd01056b1b1f5"
 | Tipo de acto | Acuerdo |
 | Número | 2-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35840 (2022-02-04)\|La Gaceta 35840]] del 2022-02-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35840 (2022-02-04) - Ley Reconstrucción del Estado de Derecho +4\|La Gaceta 35840]] del 2022-02-04 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 1-2022, 2-2022 |
 

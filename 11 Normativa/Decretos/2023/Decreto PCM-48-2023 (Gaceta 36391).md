@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 48-2023"
 emisor: "No consta en la fuente"
 gaceta_numero: 36391
 gaceta_fecha: "2023-11-23"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36391 (2023-11-23)|La Gaceta 36391]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36391 (2023-11-23) - Emergencia Sanitaria 2023 +1|La Gaceta 36391]]"
 paginas: "A. 1 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231123-36391/download"
@@ -21,7 +21,7 @@ huella: "b63632e525ab81c9"
 | Tipo de acto | Decreto |
 | Número | PCM-48-2023 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36391 (2023-11-23)\|La Gaceta 36391]] del 2023-11-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36391 (2023-11-23) - Emergencia Sanitaria 2023 +1\|La Gaceta 36391]] del 2023-11-23 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

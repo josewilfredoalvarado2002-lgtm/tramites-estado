@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 005-2025"
 emisor: "Secretaría de Estado en el Despacho de Defensa Nacional"
 gaceta_numero: 37042
 gaceta_fecha: "2026-01-13"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37042 (2026-01-13)|La Gaceta 37042]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37042 (2026-01-13) - Ascensos en la Policía Nacional|La Gaceta 37042]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo Ejecutivo 005-2025, Acuerdos C.G. Nos. 012-2025, 014-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260113-37042/download"
@@ -21,7 +21,7 @@ huella: "74f5c9c1460036d5"
 | Tipo de acto | Acuerdo |
 | Número | 005-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37042 (2026-01-13)\|La Gaceta 37042]] del 2026-01-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37042 (2026-01-13) - Ascensos en la Policía Nacional\|La Gaceta 37042]] del 2026-01-13 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 005-2025, Acuerdos C.G. Nos. 012-2025, 014-2025 |
 

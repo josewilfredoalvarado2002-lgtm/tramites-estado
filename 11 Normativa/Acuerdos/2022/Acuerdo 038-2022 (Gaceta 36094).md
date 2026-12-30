@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO-038-2022"
 emisor: "Instituto Nacional de Conservación Forestal ICF"
 gaceta_numero: 36094
 gaceta_fecha: "2022-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36094 (2022-12-05)|La Gaceta 36094]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36094 (2022-12-05) - Sitio de Vida Silvestre Farallones +1|La Gaceta 36094]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo Número 038-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221205-36094/download"
@@ -21,7 +21,7 @@ huella: "127caecbd2597449"
 | Tipo de acto | Acuerdo |
 | Número | 038-2022 |
 | Emisor | Instituto Nacional de Conservación Forestal ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36094 (2022-12-05)\|La Gaceta 36094]] del 2022-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36094 (2022-12-05) - Sitio de Vida Silvestre Farallones +1\|La Gaceta 36094]] del 2022-12-05 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo Número 038-2022 |
 

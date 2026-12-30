@@ -6,7 +6,7 @@ titulo: "DECRETO No. 78-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32552
 gaceta_fecha: "2011-06-27"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32552 (2011-06-27)|La Gaceta 32552]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32552 (2011-06-27) - Ley de Fomento para las ONGD +6|La Gaceta 32552]]"
 paginas: "A. 7"
 sumario: "78-2011 Decreta: Reformar por adición al DecretoNo. 177-2010 de fecha 30 de septiembre del año 2010, que a su vez reforma los Artículos 28 y 29 de la LEY GENERAL DE LA ADMINISTRACIÓN PÚBLICA."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110627-32552/download"
@@ -21,7 +21,7 @@ huella: "2bcb11cb73ce7cf1"
 | Tipo de acto | Decreto |
 | Número | 78-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32552 (2011-06-27)\|La Gaceta 32552]] del 2011-06-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32552 (2011-06-27) - Ley de Fomento para las ONGD +6\|La Gaceta 32552]] del 2011-06-27 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | 78-2011 Decreta: Reformar por adición al DecretoNo. 177-2010 de fecha 30 de septiembre del año 2010, que a su vez reforma los Artículos 28 y 29 de la LEY GENERAL DE LA ADMINISTRACIÓN PÚBLICA. |
 

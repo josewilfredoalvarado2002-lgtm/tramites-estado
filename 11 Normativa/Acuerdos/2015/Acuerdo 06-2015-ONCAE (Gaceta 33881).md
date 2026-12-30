@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 06-2015/ONCAE"
 emisor: "Secretaría de Coordinación General de Gobierno"
 gaceta_numero: 33881
 gaceta_fecha: "2015-11-12"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33881 (2015-11-12)|La Gaceta 33881]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33881 (2015-11-12) - Préstamo del Banco Europeo de Inversiones +3|La Gaceta 33881]]"
 paginas: "A. 52"
 sumario: "Acuerdo Número 06-2015/ONCAE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151112-33881/download"
@@ -21,7 +21,7 @@ huella: "48053af8ef5633b7"
 | Tipo de acto | Acuerdo |
 | Número | 06-2015/ONCAE |
 | Emisor | Secretaría de Coordinación General de Gobierno |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33881 (2015-11-12)\|La Gaceta 33881]] del 2015-11-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33881 (2015-11-12) - Préstamo del Banco Europeo de Inversiones +3\|La Gaceta 33881]] del 2015-11-12 |
 | Páginas | A. 52 |
 | Según el sumario de La Gaceta | Acuerdo Número 06-2015/ONCAE |
 

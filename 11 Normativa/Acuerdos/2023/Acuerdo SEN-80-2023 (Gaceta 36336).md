@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-80-2023"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 36336
 gaceta_fecha: "2023-09-18"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36336 (2023-09-18)|La Gaceta 36336]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36336 (2023-09-18) - Derogación Acuerdo SEN-139-2022, delegación +2|La Gaceta 36336]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Nos. SEN-79-2023, SEN-80-2023, SEN-81-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230918-36336/download"
@@ -21,7 +21,7 @@ huella: "297dfcfd45d89f04"
 | Tipo de acto | Acuerdo |
 | Número | SEN-80-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36336 (2023-09-18)\|La Gaceta 36336]] del 2023-09-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36336 (2023-09-18) - Derogación Acuerdo SEN-139-2022, delegación +2\|La Gaceta 36336]] del 2023-09-18 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SEN-79-2023, SEN-80-2023, SEN-81-2023 |
 

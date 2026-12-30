@@ -6,7 +6,7 @@ titulo: "DECRETO No. 253-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33351
 gaceta_fecha: "2014-02-10"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33351 (2014-02-10)|La Gaceta 33351]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33351 (2014-02-10) - Ley de Patronatos +7|La Gaceta 33351]]"
 paginas: "A. 1 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140210-33351/download"
@@ -21,7 +21,7 @@ huella: "6bb3f1e0fedc5088"
 | Tipo de acto | Decreto |
 | Número | 253-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33351 (2014-02-10)\|La Gaceta 33351]] del 2014-02-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33351 (2014-02-10) - Ley de Patronatos +7\|La Gaceta 33351]] del 2014-02-10 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

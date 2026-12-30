@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34354
 gaceta_fecha: "2017-06-02"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34354 (2017-06-02)|La Gaceta 34354]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34354 (2017-06-02) - Nombramiento de Director de la OABI +1|La Gaceta 34354]]"
 paginas: "A. 2 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170602-34354/download"
@@ -21,7 +21,7 @@ huella: "3a38f9eab630b158"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34354 (2017-06-02)\|La Gaceta 34354]] del 2017-06-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34354 (2017-06-02) - Nombramiento de Director de la OABI +1\|La Gaceta 34354]] del 2017-06-02 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

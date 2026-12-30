@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 129-2020"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 35567
 gaceta_fecha: "2021-04-10"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35567 (2021-04-10)|La Gaceta 35567]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35567 (2021-04-10) - Autorización a la PGR, resolución SAG +6|La Gaceta 35567]]"
 paginas: "A. 4 - 6"
 sumario: "Acuerdo No. 129-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210410-35567/download"
@@ -21,7 +21,7 @@ huella: "6c487facd581706d"
 | Tipo de acto | Acuerdo |
 | Número | 129-2020 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35567 (2021-04-10)\|La Gaceta 35567]] del 2021-04-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35567 (2021-04-10) - Autorización a la PGR, resolución SAG +6\|La Gaceta 35567]] del 2021-04-10 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Acuerdo No. 129-2020 |
 

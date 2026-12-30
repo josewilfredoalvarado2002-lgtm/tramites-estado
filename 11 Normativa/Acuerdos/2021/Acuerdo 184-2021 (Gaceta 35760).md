@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 184-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35760
 gaceta_fecha: "2021-11-01"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35760 (2021-11-01)|La Gaceta 35760]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35760 (2021-11-01) - Reforma Código Penal +3|La Gaceta 35760]]"
 paginas: "A. 22 - 24"
 sumario: "Acuerdos números 184-2021, 185-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211101-35760/download"
@@ -21,7 +21,7 @@ huella: "ee41a2eac1630c52"
 | Tipo de acto | Acuerdo |
 | Número | 184-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35760 (2021-11-01)\|La Gaceta 35760]] del 2021-11-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35760 (2021-11-01) - Reforma Código Penal +3\|La Gaceta 35760]] del 2021-11-01 |
 | Páginas | A. 22 - 24 |
 | Según el sumario de La Gaceta | Acuerdos números 184-2021, 185-2021 |
 

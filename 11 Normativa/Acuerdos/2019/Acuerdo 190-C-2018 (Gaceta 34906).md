@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 190-C-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34906
 gaceta_fecha: "2019-03-27"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34906 (2019-03-27)|La Gaceta 34906]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34906 (2019-03-27) - Reglamento de Protección de Funcionarios +4|La Gaceta 34906]]"
 paginas: "A. 1"
 sumario: "Acuerdos Nos. 190-C-2018, 187-2018, 188-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190327-34906/download"
@@ -21,7 +21,7 @@ huella: "6cc5dc05d8b8a97e"
 | Tipo de acto | Acuerdo |
 | Número | 190-C-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34906 (2019-03-27)\|La Gaceta 34906]] del 2019-03-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34906 (2019-03-27) - Reglamento de Protección de Funcionarios +4\|La Gaceta 34906]] del 2019-03-27 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 190-C-2018, 187-2018, 188-2018 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 564-2024"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36639
 gaceta_fecha: "2024-09-13"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36639 (2024-09-13)|La Gaceta 36639]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36639 (2024-09-13) - Préstamo FIDA +1|La Gaceta 36639]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Ejecutivos Números 564-2024, 565-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240913-36639/download"
@@ -21,7 +21,7 @@ huella: "47235d1ccd8039ef"
 | Tipo de acto | Acuerdo |
 | Número | 564-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36639 (2024-09-13)\|La Gaceta 36639]] del 2024-09-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36639 (2024-09-13) - Préstamo FIDA +1\|La Gaceta 36639]] del 2024-09-13 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números 564-2024, 565-2024 |
 

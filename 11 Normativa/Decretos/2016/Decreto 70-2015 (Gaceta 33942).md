@@ -6,12 +6,12 @@ titulo: "DECRETO No. 70-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33942
 gaceta_fecha: "2016-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33942 (2016-01-25)|La Gaceta 33942]]"
-paginas: "A. 1 - 4"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33942 (2016-01-25) - Reforma Código Penal, artículo 332 +1|La Gaceta 33942]]"
+paginas: "A. 1 - 5"
 sumario: "Decreto No. 70-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160125-33942/download"
-extraido: "2026-11-15"
-huella: "d9d2864b09ba5f46"
+extraido: "2026-12-28"
+huella: "73738a7fa0d94263"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 70-2015
@@ -21,8 +21,8 @@ huella: "d9d2864b09ba5f46"
 | Tipo de acto | Decreto |
 | Número | 70-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33942 (2016-01-25)\|La Gaceta 33942]] del 2016-01-25 |
-| Páginas | A. 1 - 4 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33942 (2016-01-25) - Reforma Código Penal, artículo 332 +1\|La Gaceta 33942]] del 2016-01-25 |
+| Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto No. 70-2015. |
 
 ## Texto
@@ -168,6 +168,8 @@ Tegucigalpa, M.D.C., 16 de octubre de 2015.
 JUAN ORLANDO HERNÁNDEZ ALVARADO PRESIDENTE DE LA REPÚBLICA EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN.
 
 RIGOBERTO CHANG CASTILLO
+
+Secretaría de Derechos Humanos, Justicia, Gobernación y Descentralización
 
 ## Fuente
 

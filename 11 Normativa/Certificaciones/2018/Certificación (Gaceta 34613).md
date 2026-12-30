@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34613
 gaceta_fecha: "2018-04-11"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34613 (2018-04-11)|La Gaceta 34613]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34613 (2018-04-11) - Préstamo de la Alcaldía de San Lorenzo +1|La Gaceta 34613]]"
 paginas: "A. 2 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180411-34613/download"
@@ -21,7 +21,7 @@ huella: "194880f3d6d62fee"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34613 (2018-04-11)\|La Gaceta 34613]] del 2018-04-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34613 (2018-04-11) - Préstamo de la Alcaldía de San Lorenzo +1\|La Gaceta 34613]] del 2018-04-11 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

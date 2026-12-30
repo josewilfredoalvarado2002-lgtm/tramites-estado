@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34251
 gaceta_fecha: "2017-01-28"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34251 (2017-01-28)|La Gaceta 34251]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34251 (2017-01-28) - Reforma Reglamento sobre Trabajo Infantil +2|La Gaceta 34251]]"
 paginas: "A. 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170128-34251/download"
@@ -21,7 +21,7 @@ huella: "0e5203bed526cb01"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34251 (2017-01-28)\|La Gaceta 34251]] del 2017-01-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34251 (2017-01-28) - Reforma Reglamento sobre Trabajo Infantil +2\|La Gaceta 34251]] del 2017-01-28 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

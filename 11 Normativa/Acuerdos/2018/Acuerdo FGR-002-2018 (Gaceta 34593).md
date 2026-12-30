@@ -6,7 +6,7 @@ titulo: "ACUERDO No. FGR-002-2018"
 emisor: "Ministerio Público Fiscalía General de la República"
 gaceta_numero: 34593
 gaceta_fecha: "2018-03-15"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34593 (2018-03-15)|La Gaceta 34593]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34593 (2018-03-15) - Derogación de delegación +3|La Gaceta 34593]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdo No. FGR-002-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180315-34593/download"
@@ -21,7 +21,7 @@ huella: "c42398ebee8d8da0"
 | Tipo de acto | Acuerdo |
 | Número | FGR-002-2018 |
 | Emisor | Ministerio Público Fiscalía General de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34593 (2018-03-15)\|La Gaceta 34593]] del 2018-03-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34593 (2018-03-15) - Derogación de delegación +3\|La Gaceta 34593]] del 2018-03-15 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. FGR-002-2018 |
 

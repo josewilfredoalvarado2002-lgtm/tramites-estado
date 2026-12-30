@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO DGMM No. 014-2018"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 34779
 gaceta_fecha: "2018-10-27"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34779 (2018-10-27)|La Gaceta 34779]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34779 (2018-10-27) - Reglamento de Registro de Ultramar +1|La Gaceta 34779]]"
 paginas: "A. 3 - 12"
 sumario: "Acuerdo No. 125-2018; DIRECCIÓN GENERAL DE MARINA MERCANTE: Acuerdo Ejecutivo DGMM-014-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181027-34779/download"
@@ -21,7 +21,7 @@ huella: "544630c07e33fafc"
 | Tipo de acto | Acuerdo |
 | Número | 014-2018 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34779 (2018-10-27)\|La Gaceta 34779]] del 2018-10-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34779 (2018-10-27) - Reglamento de Registro de Ultramar +1\|La Gaceta 34779]] del 2018-10-27 |
 | Páginas | A. 3 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 125-2018; DIRECCIÓN GENERAL DE MARINA MERCANTE: Acuerdo Ejecutivo DGMM-014-2018 |
 

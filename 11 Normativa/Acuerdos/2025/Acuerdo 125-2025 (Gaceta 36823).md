@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 125-2025"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36823
 gaceta_fecha: "2025-04-26"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36823 (2025-04-26)|La Gaceta 36823]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36823 (2025-04-26) - Impuesto de Producción y Consumo 3.88%|La Gaceta 36823]]"
 paginas: "A. 1 - 24"
 sumario: "Acuerdo No. 125-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250426-36823/download"
@@ -21,7 +21,7 @@ huella: "1603bf536202ba7d"
 | Tipo de acto | Acuerdo |
 | Número | 125-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36823 (2025-04-26)\|La Gaceta 36823]] del 2025-04-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36823 (2025-04-26) - Impuesto de Producción y Consumo 3.88%\|La Gaceta 36823]] del 2025-04-26 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Acuerdo No. 125-2025 |
 

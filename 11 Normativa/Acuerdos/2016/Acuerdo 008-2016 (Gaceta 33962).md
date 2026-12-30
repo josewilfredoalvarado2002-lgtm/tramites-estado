@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 008-2016"
 emisor: "Secretaria de Desarrollo Económico"
 gaceta_numero: 33962
 gaceta_fecha: "2016-02-17"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33962 (2016-02-17)|La Gaceta 33962]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33962 (2016-02-17) - Reglamento Ley de Centros de Llamadas +3|La Gaceta 33962]]"
 paginas: "A. 4 - 11"
 sumario: "Acuerdo Ejecutivo No. 008-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160217-33962/download"
@@ -21,7 +21,7 @@ huella: "ed019a896173d5cc"
 | Tipo de acto | Acuerdo |
 | Número | 008-2016 |
 | Emisor | Secretaria de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33962 (2016-02-17)\|La Gaceta 33962]] del 2016-02-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33962 (2016-02-17) - Reglamento Ley de Centros de Llamadas +3\|La Gaceta 33962]] del 2016-02-17 |
 | Páginas | A. 4 - 11 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 008-2016 |
 

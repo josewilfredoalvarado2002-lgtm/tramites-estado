@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 95-2021"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35687
 gaceta_fecha: "2021-08-14"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35687 (2021-08-14)|La Gaceta 35687]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35687 (2021-08-14) - Nombramientos y cancelaciones (4)|La Gaceta 35687]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Nos. 91-2021, 94-2021, 95-2021, 96-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210814-35687/download"
@@ -21,7 +21,7 @@ huella: "5048cdf33d181158"
 | Tipo de acto | Acuerdo |
 | Número | 95-2021 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35687 (2021-08-14)\|La Gaceta 35687]] del 2021-08-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35687 (2021-08-14) - Nombramientos y cancelaciones (4)\|La Gaceta 35687]] del 2021-08-14 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 91-2021, 94-2021, 95-2021, 96-2021 |
 

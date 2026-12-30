@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 107-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37097
 gaceta_fecha: "2026-03-18"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37097 (2026-03-18)|La Gaceta 37097]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37097 (2026-03-18) - Nombramientos y cancelaciones (11)|La Gaceta 37097]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos Nos. 107-2026, 108-2026, 113-2026, 114-2026, 115-2026, 116-2026, 117-2026, 118-2026, 119-2026, 120-2026, 121-2026."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260318-37097/download"
@@ -21,7 +21,7 @@ huella: "5bef8f1b6c0d28dc"
 | Tipo de acto | Acuerdo |
 | Número | 107-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37097 (2026-03-18)\|La Gaceta 37097]] del 2026-03-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37097 (2026-03-18) - Nombramientos y cancelaciones (11)\|La Gaceta 37097]] del 2026-03-18 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 107-2026, 108-2026, 113-2026, 114-2026, 115-2026, 116-2026, 117-2026, 118-2026, 119-2026, 120-2026, 121-2026. |
 

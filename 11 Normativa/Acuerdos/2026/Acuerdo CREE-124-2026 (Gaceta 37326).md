@@ -6,12 +6,12 @@ titulo: "ACUERDO CREE-124-2026"
 emisor: "Comisión Reguladora de Energía Electrica (CREE)"
 gaceta_numero: 37326
 gaceta_fecha: "2026-12-21"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37326 (2026-12-21)|La Gaceta 37326]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37326 (2026-12-21) - Reforma Reglamento de Tarifas, CREE +4|La Gaceta 37326]]"
 paginas: "A. 31 - 38"
 sumario: "Acuerdos CREE-113-2026, CREE-124-2026, CREE-132-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261221-37326/download"
-extraido: "2026-12-23"
-huella: "612e0c2f8ecb6199"
+extraido: "2026-12-28"
+huella: "34c5028a1029600b"
 ---
 <!-- portal:inicio -->
 # ACUERDO CREE-124-2026
@@ -21,7 +21,7 @@ huella: "612e0c2f8ecb6199"
 | Tipo de acto | Acuerdo |
 | Número | CREE-124-2026 |
 | Emisor | Comisión Reguladora de Energía Electrica (CREE) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37326 (2026-12-21)\|La Gaceta 37326]] del 2026-12-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37326 (2026-12-21) - Reforma Reglamento de Tarifas, CREE +4\|La Gaceta 37326]] del 2026-12-21 |
 | Páginas | A. 31 - 38 |
 | Según el sumario de La Gaceta | Acuerdos CREE-113-2026, CREE-124-2026, CREE-132-2026 |
 
@@ -97,15 +97,19 @@ Demanda Máxima Efectiva Mensual (DMEM): Es la demanda mensual de un Agente del 
 
 Artículo 173. Cargos Unitarios de Transmisión.
 
-Los cargos unitarios de transmisión se calcularán por nivel REPÚBLICA DE HONDURAS - TEGUCIGALPA, M.D.C., 21 DE DICIEMBRE DEL 2026 No. 37,326𝑛𝑛𝑛 agentes conectados directamente a ese nivel de tensión, así como aquellos agentes conectados a los niveles inferiores que hacen uso de ese nivel de tensión.
+Los cargos unitarios de transmisión se calcularán por nivel REPÚBLICA DE HONDURAS - TEGUCIGALPA, M.D.C., 21 DE DICIEMBRE DEL 2026 No. 37,326𝑛𝑛𝑛 de tensión y corresponden al valor mensual en dólares por kilowatt de demanda máxima efectiva que deben pagar los agentes conectados directamente a ese nivel de tensión, así como aquellos agentes conectados a los niveles inferiores que hacen uso de ese nivel de tensión.
 
-Para el cómputo de las demandas máximas se tomará el último período anterior disponible de doce meses. La CREE ajustará La actualización de los cargos unitarios mensuales se calcula a fines de diciembre de cada año, en función de los IR e IVT anuales.
+Para el cómputo de las demandas máximas se tomará el último período anterior disponible de doce meses. La CREE ajustará las demandas en forma anual con base en la información suministrada por el ODS.
+
+La actualización de los cargos unitarios mensuales se calcula a fines de diciembre de cada año, en función de los IR e IVT anuales.
 
 Los cargos unitarios se calcularán por nivel de tensión (n) de acuerdo con la siguiente fórmula:
 
-𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑪𝑪𝑪𝑪𝒏𝒏𝒏𝒏;𝒕𝒕𝒕𝒕−𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑪𝑪𝑪𝑪𝒏𝒏𝒏𝒏;𝒕𝒕𝒕𝒕+ 𝑫𝑫𝑫𝑫𝑰𝑰𝑰𝑰𝑫𝑫𝑫𝑫𝑪𝑪𝑪𝑪𝑫𝑫𝑫𝑫𝑪𝑪𝑪𝑪𝒏𝒏𝒏𝒏;𝒕𝒕𝒕𝒕−𝟏𝟏𝟏𝟏 ∑ 𝑷𝑷𝑷𝑷𝒊𝒊𝒊𝒊;𝒕𝒕𝒕𝒕 𝒏𝒏𝒏𝒏 𝒊𝒊𝒊𝒊=𝒏𝒏𝒏𝒏𝒊𝒊𝒊𝒊𝒏𝒏𝒏𝒏𝒏𝒏𝒏𝒏𝒏𝒏𝒏𝒏 𝒊𝒊𝒊𝒊𝒏𝒏𝒏𝒏𝒊𝒊𝒊𝒊𝒏𝒏𝒏𝒏𝒊𝒊𝒊𝒊𝒊𝒊𝒊𝒊𝒊𝒊𝒊𝒊𝒊𝒊𝒊𝒊 𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝒏𝒏𝒏𝒏;𝒕𝒕𝒕𝒕 es el Cargo Unitario de Transmisión mensual correspondiente al uso del sistema de transmisión para el nivel de tensión 𝑛𝑛𝑛𝑛, en dólares/kW-mes, en el año 𝑡𝑡𝑡𝑡.
+𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑪𝑪𝑪𝑪𝒏𝒏𝒏𝒏;𝒕𝒕𝒕𝒕−𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑪𝑪𝑪𝑪𝒏𝒏𝒏𝒏;𝒕𝒕𝒕𝒕+ 𝑫𝑫𝑫𝑫𝑰𝑰𝑰𝑰𝑫𝑫𝑫𝑫𝑪𝑪𝑪𝑪𝑫𝑫𝑫𝑫𝑪𝑪𝑪𝑪𝒏𝒏𝒏𝒏;𝒕𝒕𝒕𝒕−𝟏𝟏𝟏𝟏 𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝒏𝒏𝒏𝒏;𝒕𝒕𝒕𝒕= ∑ 𝑷𝑷𝑷𝑷𝒊𝒊𝒊𝒊;𝒕𝒕𝒕𝒕 𝒏𝒏𝒏𝒏 𝒊𝒊𝒊𝒊=𝒏𝒏𝒏𝒏𝒊𝒊𝒊𝒊𝒏𝒏𝒏𝒏𝒏𝒏𝒏𝒏𝒏𝒏𝒏𝒏 𝒊𝒊𝒊𝒊𝒏𝒏𝒏𝒏𝒊𝒊𝒊𝒊𝒏𝒏𝒏𝒏𝒊𝒊𝒊𝒊𝒊𝒊𝒊𝒊𝒊𝒊𝒊𝒊𝒊𝒊𝒊𝒊 𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝒏𝒏𝒏𝒏;𝒕𝒕𝒕𝒕 es el Cargo Unitario de Transmisión mensual correspondiente al uso del sistema Donde: de transmisión para el nivel de tensión 𝑛𝑛𝑛𝑛, en dólares/kW-mes, en el año 𝑡𝑡𝑡𝑡.
 
-𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑪𝑪𝑪𝑪𝒏𝒏𝒏𝒏;𝒕𝒕𝒕𝒕 es el 𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑪𝑪𝑪𝑪 para el sistema de transmisión para el nivel de tensión 𝑛𝑛𝑛𝑛, en dólares, en 𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑪𝑪𝑪𝑪𝒏𝒏𝒏𝒏;𝒕𝒕𝒕𝒕 es el 𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑪𝑪𝑪𝑪 previsto para el Ciclo Tarifario para instalaciones de líneas para el nivel de tensión 𝑛𝑛𝑛𝑛, considerando los 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼 reales de los 12 meses previos, en dólares, en el año 𝑡𝑡𝑡𝑡.
+𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑪𝑪𝑪𝑪𝒏𝒏𝒏𝒏;𝒕𝒕𝒕𝒕 es el 𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑪𝑪𝑪𝑪 para el sistema de transmisión para el nivel de tensión 𝑛𝑛𝑛𝑛, en dólares, en el año 𝑡𝑡𝑡𝑡.
+
+𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑪𝑪𝑪𝑪𝒏𝒏𝒏𝒏;𝒕𝒕𝒕𝒕 es el 𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑪𝑪𝑪𝑪 previsto para el Ciclo Tarifario para instalaciones de líneas para el nivel de tensión 𝑛𝑛𝑛𝑛, considerando los 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼 reales de los 12 meses previos, en dólares, en el año 𝑡𝑡𝑡𝑡.
 
 𝑷𝑷𝑷𝑷𝒊𝒊𝒊𝒊,𝒕𝒕𝒕𝒕 es la suma de las demandas máximas efectivas mensuales previstas para los Agentes del Mercado conectados al nivel de tensión 𝑛𝑛𝑛𝑛, en los distintos puntos de retiro donde 𝑖𝑖𝑖𝑖= 𝑛𝑛𝑛𝑛𝑖𝑖𝑖𝑖𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛 𝑑𝑑𝑑𝑑𝑛𝑛𝑛𝑛 𝑡𝑡𝑡𝑡𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑡𝑡𝑡𝑡𝑖𝑖𝑖𝑖ó𝑛𝑛𝑛𝑛 𝑖𝑖𝑖𝑖𝑛𝑛𝑛𝑛𝑖𝑖𝑖𝑖𝑛𝑛𝑛𝑛𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖 𝑑𝑑𝑑𝑑𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛 𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝐼𝐼𝐼𝐼 hasta el nivel 𝑛𝑛𝑛𝑛, en kW, en el año 𝑡𝑡𝑡𝑡. Dentro de esta suma se debe descontar la potencia de carga en horario punta de los SAE de transmisión conectados en los distintos niveles de tensión del SPT. Para la determinación de las demandas máximas efectivas mensuales se aplicarán los siguientes criterios:
 
@@ -127,19 +131,27 @@ Para el Cálculo Tarifario, los peajes de transmisión para líneas de tensión 
 
 𝑷𝑷𝑷𝑷𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐 es el peaje unitario de transmisión mensual correspondiente al uso del sistema de transmisión en 230 kV, en dólares/kW-mes.
 
+Donde:
+
 Los peajes de transmisión para líneas de tensión de 138 kV se calculan de acuerdo con la siguiente fórmula:
 
 𝑷𝑷𝑷𝑷𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝟏𝟏𝟏𝟏𝟐𝟐𝟐𝟐𝟏𝟏𝟏𝟏= 𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐+ 𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝟏𝟏𝟏𝟏𝟐𝟐𝟐𝟐𝟏𝟏𝟏𝟏 𝑷𝑷𝑷𝑷𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝟏𝟏𝟏𝟏𝟐𝟐𝟐𝟐𝟏𝟏𝟏𝟏 es el peaje unitario de transmisión mensual correspondiente al uso del sistema de transmisión en 138 kV, en dólares/kW-mes.
 
+Donde:
+
 Los peajes de transmisión para líneas de tensión de 69 kV se calculan de acuerdo con la siguiente fórmula:
 
 𝑷𝑷𝑷𝑷𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝟔𝟔𝟔𝟔𝟔𝟔𝟔𝟔= 𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐+ 𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝟏𝟏𝟏𝟏𝟐𝟐𝟐𝟐𝟏𝟏𝟏𝟏+ 𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝟔𝟔𝟔𝟔𝟔𝟔𝟔𝟔 𝑷𝑷𝑷𝑷𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝟔𝟔𝟔𝟔𝟔𝟔𝟔𝟔 es el peaje unitario de transmisión mensual correspondiente al uso del sistema de transmisión en 69 kV, en dólares/kW-mes.
+
+Donde:
 
 El ODS liquidará mensualmente a cada Agente los peajes de transmisión aplicando los cargos según su nivel de tensión por su demanda máxima efectiva mensual.
 
 Estos cargos serán incluidos en el Informe de Transacciones Comerciales y calculados según la formula siguiente:
 
 𝑪𝑪𝑪𝑪𝑷𝑷𝑷𝑷𝒊𝒊𝒊𝒊,𝒊𝒊𝒊𝒊,𝒏𝒏𝒏𝒏,𝒎𝒎𝒎𝒎= 𝑷𝑷𝑷𝑷𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝒏𝒏𝒏𝒏× 𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝒊𝒊𝒊𝒊,𝒊𝒊𝒊𝒊,𝒏𝒏𝒏𝒏,𝒎𝒎𝒎𝒎 𝑪𝑪𝑪𝑪𝑷𝑷𝑷𝑷𝒊𝒊𝒊𝒊,𝒊𝒊𝒊𝒊,𝒏𝒏𝒏𝒏,𝒎𝒎𝒎𝒎 es el cargo por peaje para el Agente 𝑖𝑖𝑖𝑖 por punto de retiro 𝑖𝑖𝑖𝑖, conectado al nivel de tensión 𝑛𝑛𝑛𝑛, para el mes 𝑚𝑚𝑚𝑚.
+
+Donde:
 
 𝑷𝑷𝑷𝑷𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝒏𝒏𝒏𝒏 es el peaje unitario de transmisión mensual correspondiente al uso del sistema de transmisión en el nivel de tensión 𝑛𝑛𝑛𝑛.
 
@@ -161,15 +173,15 @@ b) La demanda utilizada para determinar el Requerimiento de Potencia Firme corre
 
 Dicha demanda se ajustará mediante un factor que permita reflejar las pérdidas de potencia en la red, según su punto de conexión.
 
-𝐷𝐷𝐷𝐷𝑖𝑖𝑖𝑖,𝑚𝑚𝑚𝑚 𝐻𝐻𝐻𝐻𝐻𝐻𝐻𝐻: Demanda máxima registrada en períodos de integración de una (1) hora por el Consumidor Calificado 𝑖𝑖𝑖𝑖 durante el bloque horario punta correspondiente al mes 𝑚𝑚𝑚𝑚.
+𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝑖𝑖𝑖𝑖,𝑚𝑚𝑚𝑚= 𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚൫𝐷𝐷𝐷𝐷𝑖𝑖𝑖𝑖,𝑚𝑚𝑚𝑚 𝐷𝐷𝐷𝐷𝑖𝑖𝑖𝑖,𝑚𝑚𝑚𝑚 𝐻𝐻𝐻𝐻𝑃𝑃𝑃𝑃൯÷ 𝐹𝐹𝐹𝐹𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎 𝐻𝐻𝐻𝐻𝐻𝐻𝐻𝐻,𝐷𝐷𝐷𝐷𝑖𝑖𝑖𝑖,𝑚𝑚𝑚𝑚 𝐻𝐻𝐻𝐻𝐻𝐻𝐻𝐻: Demanda máxima registrada en períodos de integración de una (1) hora por el Consumidor Calificado 𝑖𝑖𝑖𝑖 durante el bloque horario punta correspondiente al mes 𝑚𝑚𝑚𝑚.
 
-37 𝐷𝐷𝐷𝐷𝑖𝑖𝑖𝑖,𝑚𝑚𝑚𝑚 𝐻𝐻𝐻𝐻𝑃𝑃𝑃𝑃: Demanda utilizada para determinar el Requerimiento de Potencia Firme mensual, sin incremento por pérdidas ni margen de reserva del Consumidor Cali- 𝐹𝐹𝐹𝐹𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎: Factor de ajuste para reflejar las pérdidas en la red.
+𝐷𝐷𝐷𝐷𝑖𝑖𝑖𝑖,𝑚𝑚𝑚𝑚 𝐻𝐻𝐻𝐻𝑃𝑃𝑃𝑃: Demanda utilizada para determinar el Requerimiento de Potencia Firme ficado 𝑖𝑖𝑖𝑖 en el mes 𝑚𝑚𝑚𝑚. mensual, sin incremento por pérdidas ni margen de reserva del Consumidor Cali- 𝐹𝐹𝐹𝐹𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎: Factor de ajuste para reflejar las pérdidas en la red.
 
 El factor de ajuste 𝐹𝐹𝐹𝐹𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎 es utilizado para reflejar las pérdidas de conexión a la red atribuibles a la demanda del Agente en cada punto de retiro y se selecciona según los valores establecidos en la Norma Técnica de Potencia Firme.
 
 La DMEM de Consumidores Calificados será utilizada como base para la liquidación de los peajes de transmisión del SPT correspondientes a su demanda.
 
-• Para Empresas Distribuidoras, la DMEM será la Demanda Máxima en Punta correspondiente a la carga bajo su responsabilidad de suministro considerando ajustes por
+• Para Empresas Distribuidoras, la DMEM será la Demanda Máxima en Punta correspondiente a la carga bajo su responsabilidad de suministro considerando ajustes por pérdidas aplicables.
 
 SEGUNDO: Confirmar en todas y cada una de sus demás partes no modificadas el Reglamento de Tarifas y sus reformas.
 

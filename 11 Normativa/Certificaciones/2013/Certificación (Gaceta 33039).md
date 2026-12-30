@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33039
 gaceta_fecha: "2013-01-31"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33039 (2013-01-31)|La Gaceta 33039]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33039 (2013-01-31) - Contrato de energía, Platanares +1|La Gaceta 33039]]"
 paginas: "A. 11 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130131-33039/download"
@@ -21,7 +21,7 @@ huella: "b9a9c2e1e8bde397"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33039 (2013-01-31)\|La Gaceta 33039]] del 2013-01-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33039 (2013-01-31) - Contrato de energía, Platanares +1\|La Gaceta 33039]] del 2013-01-31 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

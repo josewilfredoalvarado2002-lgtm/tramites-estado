@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-084-2021"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 35596
 gaceta_fecha: "2021-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35596 (2021-05-11)|La Gaceta 35596]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35596 (2021-05-11) - Derogación Acuerdo 072-2021, delegación +3|La Gaceta 35596]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo número SAR-084-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210511-35596/download"
@@ -21,7 +21,7 @@ huella: "e54d19fbd7d53169"
 | Tipo de acto | Acuerdo |
 | Número | SAR-084-2021 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35596 (2021-05-11)\|La Gaceta 35596]] del 2021-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35596 (2021-05-11) - Derogación Acuerdo 072-2021, delegación +3\|La Gaceta 35596]] del 2021-05-11 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo número SAR-084-2021 |
 

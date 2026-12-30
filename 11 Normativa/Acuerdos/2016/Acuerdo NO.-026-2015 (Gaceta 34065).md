@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NO.- 026-2015"
 emisor: "No consta en la fuente"
 gaceta_numero: 34065
 gaceta_fecha: "2016-06-21"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34065 (2016-06-21)|La Gaceta 34065]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34065 (2016-06-21) - Reforma Reglamento Ley de Camaricultura +2|La Gaceta 34065]]"
 paginas: "A. 3 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160621-34065/download"
@@ -21,7 +21,7 @@ huella: "d8a804cd654e0d1e"
 | Tipo de acto | Acuerdo |
 | Número | NO.-026-2015 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34065 (2016-06-21)\|La Gaceta 34065]] del 2016-06-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34065 (2016-06-21) - Reforma Reglamento Ley de Camaricultura +2\|La Gaceta 34065]] del 2016-06-21 |
 | Páginas | A. 3 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

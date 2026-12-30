@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-026-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34973
 gaceta_fecha: "2019-06-18"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34973 (2019-06-18)|La Gaceta 34973]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34973 (2019-06-18) - Fideicomiso del Centro Cívico|La Gaceta 34973]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-026-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190618-34973/download"
@@ -21,7 +21,7 @@ huella: "49106133f1b34526"
 | Tipo de acto | Decreto |
 | Número | PCM-026-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34973 (2019-06-18)\|La Gaceta 34973]] del 2019-06-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34973 (2019-06-18) - Fideicomiso del Centro Cívico\|La Gaceta 34973]] del 2019-06-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-026-2019 |
 

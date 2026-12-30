@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-071-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34170
 gaceta_fecha: "2016-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34170 (2016-10-26)|La Gaceta 34170]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34170 (2016-10-26) - Reglamento de Compensación Electrónica +3|La Gaceta 34170]]"
 paginas: "A. 3 - 5"
 sumario: "Decreto Ejecutivo Número PCM-071-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161026-34170/download"
@@ -21,7 +21,7 @@ huella: "1a9d8b25530d10ca"
 | Tipo de acto | Decreto |
 | Número | PCM-071-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34170 (2016-10-26)\|La Gaceta 34170]] del 2016-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34170 (2016-10-26) - Reglamento de Compensación Electrónica +3\|La Gaceta 34170]] del 2016-10-26 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-071-2016 |
 

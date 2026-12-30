@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-2025"
 emisor: "Instituto Nacional de Migración"
 gaceta_numero: 36788
 gaceta_fecha: "2025-03-12"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36788 (2025-03-12)|La Gaceta 36788]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36788 (2025-03-12) - Delegaciones (3)|La Gaceta 36788]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. 001-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250312-36788/download"
@@ -21,7 +21,7 @@ huella: "d8b1717f2a73af74"
 | Tipo de acto | Acuerdo |
 | Número | 001-2025 |
 | Emisor | Instituto Nacional de Migración |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36788 (2025-03-12)\|La Gaceta 36788]] del 2025-03-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36788 (2025-03-12) - Delegaciones (3)\|La Gaceta 36788]] del 2025-03-12 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 001-2025 |
 

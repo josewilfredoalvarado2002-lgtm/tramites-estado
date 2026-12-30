@@ -6,12 +6,12 @@ titulo: "ACUERDO EJECUTIVO No. 332-2012"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32813
 gaceta_fecha: "2012-05-07"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32813 (2012-05-07)|La Gaceta 32813]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32813 (2012-05-07) - Reforma Acuerdo Ejecutivo 1770-2011 +3|La Gaceta 32813]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos Números332-2012, 0384 y 0437."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120507-32813/download"
-extraido: "2026-11-15"
-huella: "bcdfe59082c3412f"
+extraido: "2026-12-28"
+huella: "65d9cd6a21f6b554"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO No. 332-2012
@@ -21,13 +21,21 @@ huella: "bcdfe59082c3412f"
 | Tipo de acto | Acuerdo |
 | Número | 332-2012 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32813 (2012-05-07)\|La Gaceta 32813]] del 2012-05-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32813 (2012-05-07) - Reforma Acuerdo Ejecutivo 1770-2011 +3\|La Gaceta 32813]] del 2012-05-07 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números332-2012, 0384 y 0437. |
 
 ## Texto
 
-General de la Administración Pública; 121, párrafo tercero, y 124 de la Ley de Procedimiento Administrativo.
+EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+
+CONSIDERANDO: Que con fecha 7 de diciembre del 2011 se emitió el Acuerdo No. 1770-2011, mediante el cual se aprobó el suministro de 80,000 placas para vehículos automotores terrestres y hasta 110,000 para motocicletas mediante el procedimiento de contratación directa.
+
+CONSIDERANDO: Que el suministro de placas PP corresponde a placas provisionales y que en la actualidad la mora para la entrega de las placas, está concentrada en vehículos y motocicletas particulares cuyos números ya están asignados y registrados en el sistema informático de la Dirección Ejecutiva de Ingresos (DEI) y en la boleta de revisión del propietario.
+
+CONSIDERANDO: Que la administración y asignación de placas le corresponde a la Dirección Ejecutiva de Ingresos, la cual de conformidad con el Decreto No. 17-2010, al convertirse en un órgano desconcentrado tiene facultades suficientes para contratar bienes y servicios.
+
+POR TANTO, En aplicación de los Artículos 245, numeral 11, de la Constitución de la República, 116, 118 y 122 de la Ley General de la Administración Pública; 121, párrafo tercero, y 124 de la Ley de Procedimiento Administrativo.
 
 ACUERDA:
 

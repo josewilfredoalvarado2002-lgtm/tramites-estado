@@ -6,7 +6,7 @@ titulo: "ACUERDO OPCE No. 068-2026"
 emisor: "No consta en la fuente"
 gaceta_numero: 37303
 gaceta_fecha: "2026-11-24"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37303 (2026-11-24)|La Gaceta 37303]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37303 (2026-11-24) - Licencia de Importación de Carne de Pollo +1|La Gaceta 37303]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261124-37303/download"
@@ -21,7 +21,7 @@ huella: "5b2f654094480a73"
 | Tipo de acto | Acuerdo |
 | Número | 068-2026 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37303 (2026-11-24)\|La Gaceta 37303]] del 2026-11-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37303 (2026-11-24) - Licencia de Importación de Carne de Pollo +1\|La Gaceta 37303]] del 2026-11-24 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

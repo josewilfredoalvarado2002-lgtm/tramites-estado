@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 017-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35212
 gaceta_fecha: "2020-03-27"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35212 (2020-03-27)|La Gaceta 35212]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35212 (2020-03-27) - Operación Honduras Solidaria +4|La Gaceta 35212]]"
 paginas: "A. 13 - 14"
 sumario: "Decretos Ejecutivos números PCM-025-2020, 026-2020; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdos Ministeriales Nos. 017-2020, 024-2020, 027-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200327-35212/download"
@@ -21,7 +21,7 @@ huella: "61cd580657b377b7"
 | Tipo de acto | Acuerdo |
 | Número | 017-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35212 (2020-03-27)\|La Gaceta 35212]] del 2020-03-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35212 (2020-03-27) - Operación Honduras Solidaria +4\|La Gaceta 35212]] del 2020-03-27 |
 | Páginas | A. 13 - 14 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-025-2020, 026-2020; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdos Ministeriales Nos. 017-2020, 024-2020, 027-2020 |
 

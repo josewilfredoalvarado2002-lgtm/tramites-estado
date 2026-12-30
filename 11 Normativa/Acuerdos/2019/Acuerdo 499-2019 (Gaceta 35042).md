@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 499-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35042
 gaceta_fecha: "2019-09-06"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35042 (2019-09-06)|La Gaceta 35042]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35042 (2019-09-06) - Contrato 152-2014 de energía +2|La Gaceta 35042]]"
 paginas: "A. 67"
 sumario: "Acuerdo Ejecutivo número 499-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190906-35042/download"
@@ -21,7 +21,7 @@ huella: "95868e8f4744d293"
 | Tipo de acto | Acuerdo |
 | Número | 499-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35042 (2019-09-06)\|La Gaceta 35042]] del 2019-09-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35042 (2019-09-06) - Contrato 152-2014 de energía +2\|La Gaceta 35042]] del 2019-09-06 |
 | Páginas | A. 67 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 499-2019 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Comisión Nacional de Bancos y Seguros"
 gaceta_numero: 34253
 gaceta_fecha: "2017-01-31"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34253 (2017-01-31)|La Gaceta 34253]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34253 (2017-01-31) - Aumento de capital de COFISA +1|La Gaceta 34253]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170131-34253/download"
@@ -21,7 +21,7 @@ huella: "1d2799229acad57a"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Comisión Nacional de Bancos y Seguros |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34253 (2017-01-31)\|La Gaceta 34253]] del 2017-01-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34253 (2017-01-31) - Aumento de capital de COFISA +1\|La Gaceta 34253]] del 2017-01-31 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación |
 

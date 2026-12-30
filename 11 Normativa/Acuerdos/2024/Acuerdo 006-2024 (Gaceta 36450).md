@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 006-2024"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO"
 gaceta_numero: 36450
 gaceta_fecha: "2024-02-02"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36450 (2024-02-02)|La Gaceta 36450]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36450 (2024-02-02) - Instalación de la Tercera Legislatura +1|La Gaceta 36450]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ministerial No. 006-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240202-36450/download"
@@ -21,7 +21,7 @@ huella: "343ed959454931fb"
 | Tipo de acto | Acuerdo |
 | Número | 006-2024 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36450 (2024-02-02)\|La Gaceta 36450]] del 2024-02-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36450 (2024-02-02) - Instalación de la Tercera Legislatura +1\|La Gaceta 36450]] del 2024-02-02 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 006-2024 |
 

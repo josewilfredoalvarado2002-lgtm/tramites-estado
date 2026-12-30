@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 011-2016"
 emisor: "SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS"
 gaceta_numero: 34245
 gaceta_fecha: "2017-01-21"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34245 (2017-01-21)|La Gaceta 34245]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34245 (2017-01-21) - Reforma Reglamento Evaluación Ambiental +3|La Gaceta 34245]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ejecutivo No. 011-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170121-34245/download"
@@ -21,7 +21,7 @@ huella: "f29e87459396887f"
 | Tipo de acto | Acuerdo |
 | Número | 011-2016 |
 | Emisor | SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34245 (2017-01-21)\|La Gaceta 34245]] del 2017-01-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34245 (2017-01-21) - Reforma Reglamento Evaluación Ambiental +3\|La Gaceta 34245]] del 2017-01-21 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 011-2016 |
 

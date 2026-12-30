@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 041-2019"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34882
 gaceta_fecha: "2019-02-27"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34882 (2019-02-27)|La Gaceta 34882]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34882 (2019-02-27) - Autorización a Municipalidad de Gracias +9|La Gaceta 34882]]"
 paginas: "A. 26 - 28"
 sumario: "Acuerdo No. 041-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190227-34882/download"
@@ -21,7 +21,7 @@ huella: "46567a722702f904"
 | Tipo de acto | Acuerdo |
 | Número | 041-2019 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34882 (2019-02-27)\|La Gaceta 34882]] del 2019-02-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34882 (2019-02-27) - Autorización a Municipalidad de Gracias +9\|La Gaceta 34882]] del 2019-02-27 |
 | Páginas | A. 26 - 28 |
 | Según el sumario de La Gaceta | Acuerdo No. 041-2019 |
 

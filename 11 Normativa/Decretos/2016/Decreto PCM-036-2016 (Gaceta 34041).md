@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-036-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34041
 gaceta_fecha: "2016-05-24"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34041 (2016-05-24)|La Gaceta 34041]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34041 (2016-05-24) - Pago a proveedores, Bono de Solidaridad|La Gaceta 34041]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número PCM-036-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160524-34041/download"
@@ -21,7 +21,7 @@ huella: "6cf934d36d80f033"
 | Tipo de acto | Decreto |
 | Número | PCM-036-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34041 (2016-05-24)\|La Gaceta 34041]] del 2016-05-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34041 (2016-05-24) - Pago a proveedores, Bono de Solidaridad\|La Gaceta 34041]] del 2016-05-24 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-036-2016 |
 

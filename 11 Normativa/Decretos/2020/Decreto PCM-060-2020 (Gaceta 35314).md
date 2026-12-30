@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-060-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35314
 gaceta_fecha: "2020-07-15"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35314 (2020-07-15)|La Gaceta 35314]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35314 (2020-07-15) - Dispensación del tratamiento MAIZ +2|La Gaceta 35314]]"
 paginas: "A. 1 - 5"
 sumario: "Decretos Ejecutivos números PCM-060- 2020, PCM-064-2020, PCM-065-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200715-35314/download"
@@ -21,7 +21,7 @@ huella: "4384c49b6e7a4b26"
 | Tipo de acto | Decreto |
 | Número | PCM-060-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35314 (2020-07-15)\|La Gaceta 35314]] del 2020-07-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35314 (2020-07-15) - Dispensación del tratamiento MAIZ +2\|La Gaceta 35314]] del 2020-07-15 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-060- 2020, PCM-064-2020, PCM-065-2020 |
 

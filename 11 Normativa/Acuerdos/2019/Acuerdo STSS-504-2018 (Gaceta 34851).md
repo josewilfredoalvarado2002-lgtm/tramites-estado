@@ -6,7 +6,7 @@ titulo: "ACUERDO N. STSS-504-2018"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 34851
 gaceta_fecha: "2019-01-22"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34851 (2019-01-22)|La Gaceta 34851]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34851 (2019-01-22) - Reforma Presupuesto 2019, artículo 191 +4|La Gaceta 34851]]"
 paginas: "A. 7"
 sumario: "Acuerdo N. STSS-504-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190122-34851/download"
@@ -21,7 +21,7 @@ huella: "7ee9d7e30f4c9c77"
 | Tipo de acto | Acuerdo |
 | Número | STSS-504-2018 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34851 (2019-01-22)\|La Gaceta 34851]] del 2019-01-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34851 (2019-01-22) - Reforma Presupuesto 2019, artículo 191 +4\|La Gaceta 34851]] del 2019-01-22 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdo N. STSS-504-2018 |
 

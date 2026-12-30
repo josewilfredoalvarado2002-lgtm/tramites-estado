@@ -6,7 +6,7 @@ titulo: "DECRETO No. 162-2020"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35452
 gaceta_fecha: "2020-12-07"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35452 (2020-12-07)|La Gaceta 35452]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35452 (2020-12-07) - Ley de Vacuna contra COVID-19|La Gaceta 35452]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 162-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201207-35452/download"
@@ -21,7 +21,7 @@ huella: "2c06e24ed98fe2f6"
 | Tipo de acto | Decreto |
 | Número | 162-2020 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35452 (2020-12-07)\|La Gaceta 35452]] del 2020-12-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35452 (2020-12-07) - Ley de Vacuna contra COVID-19\|La Gaceta 35452]] del 2020-12-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 162-2020 |
 

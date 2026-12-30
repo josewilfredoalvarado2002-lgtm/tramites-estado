@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 33921
 gaceta_fecha: "2015-12-30"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33921 (2015-12-30)|La Gaceta 33921]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33921 (2015-12-30) - Reforma Acuerdo 053, Acta 017 +1|La Gaceta 33921]]"
 paginas: "A. 1 - 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151230-33921/download"
@@ -21,7 +21,7 @@ huella: "2af8922f0e997ecf"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33921 (2015-12-30)\|La Gaceta 33921]] del 2015-12-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33921 (2015-12-30) - Reforma Acuerdo 053, Acta 017 +1\|La Gaceta 33921]] del 2015-12-30 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

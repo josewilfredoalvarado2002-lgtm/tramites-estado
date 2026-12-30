@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: COLEGIO DE PROFECIONALES DE ENFERMERIA 
 emisor: "No consta en la fuente"
 gaceta_numero: 36835
 gaceta_fecha: "2025-05-12"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36835 (2025-05-12)|La Gaceta 36835]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36835 (2025-05-12) - Arancel del Profesional de Enfermería|La Gaceta 36835]]"
 paginas: "A. 1 - 8"
 sumario: "COLEGIO DE PROFECIONALES DE ENFERMERIA DE HONDURASCERTIFICACIÓN DE PUNTO DE ACTA ASAMBLEA GENERAL ORDINARIA DELCOLEGIO DE PROFESIONALES DE ENFERMERÍA DE HONDURAS."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250512-36835/download"
-extraido: "2026-11-14"
-huella: "8d9b3077de9e4179"
+extraido: "2026-12-28"
+huella: "7ec689d95fb8e403"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: COLEGIO DE PROFECIONALES DE ENFERMERIA DE HONDURASCERTIFICACIÓN DE PUNTO DE ACTA ASAMBLEA GENERAL ORDINARIA DELCOLEGIO DE PROFESIONALES DE ENFERMERÍA DE HONDURAS.
@@ -21,7 +21,7 @@ huella: "8d9b3077de9e4179"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36835 (2025-05-12)\|La Gaceta 36835]] del 2025-05-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36835 (2025-05-12) - Arancel del Profesional de Enfermería\|La Gaceta 36835]] del 2025-05-12 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | COLEGIO DE PROFECIONALES DE ENFERMERIA DE HONDURASCERTIFICACIÓN DE PUNTO DE ACTA ASAMBLEA GENERAL ORDINARIA DELCOLEGIO DE PROFESIONALES DE ENFERMERÍA DE HONDURAS. |
 
@@ -33,7 +33,7 @@ CERTIFICACIÓN DE PUNTO DE ACTA ASAMBLEA GENERAL ORDINARIA DEL COLEGIO DE PROFES
 
 La suscrita Secretaría de Actas y Correspondencia de la Junta Directiva periodo 2023-2025 del Colegio de Profesionales de Enfermería de Honduras Lic. Gloria Marina Turcios Valladares con DNI 0801197522133, CERTIFICA: Que en la Asamblea General Ordinaria celebrada el uno (01) de noviembre de dos mil veinticuatro (2024) en las instalaciones del Colegio de Profesionales de Enfermería de Honduras de la ciudad de Tegucigalpa, municipio del Distrito Central; la Lic. Dinora Danibeth Ruiz presentó ante la Magna Asamblea el documento “Arancel del Profesional de Enfermería para el ejercicio Privado o Individual de la Profesión”; mismo que fué aprobado por mayoría, con cuatrocientos cincuenta votos (450) de los asambleístas presentes y que será vigente hasta su publicación en el Diario Oficial La Gaceta, el que literalmente establece:
 
-AVANCE ÍNDICE INTRODUCCIÓN .................................................................................................................. 1 FINALIDAD .......................................................................................................................... 2 ARANCEL DEL PROFESIONAL DE ENFERMERIA DE HONDURAS ........................... 2
+ÍNDICE INTRODUCCIÓN .................................................................................................................. 1 FINALIDAD .......................................................................................................................... 2 ARANCEL DEL PROFESIONAL DE ENFERMERIA DE HONDURAS ........................... 2
 
 CAPITULO I .......................................................................................................................... 3 DISPOSICIONES GENERALES ....................................................................................... 3
 
@@ -161,7 +161,7 @@ ARTÍCULO 13.- Para la prestación de cuidados y/o procedimientos indicados en l
 
 N° Procedimientos Precios Lempiras 1 Canalización de vía periférica 800.00 2 Administración de medicamentos Intravenosos 800.00 3 Administración de líquidos Intravenosos (4 horas) 1,500.00 4 Administración de medicamentos intramusculares 400.00 5 Administración de medicamentos subcutáneos 500.00 6 Administración de medicamentos intradérmicos 500.00 7 Curación de heridas 800.00 8 Curación de herida contaminada 800.00 9 Curación de sistemas intravenosos 1,000.00 9 Sutura de heridas dependiendo de la valoración 1,000.00 10 Retiro de puntos 500.00 11 Aplicación de oxigeno 500.00 12 Extracción de muestras sanguíneas 800.00 13 Extracción de gases arteriales 1000.00 14 Nebulizaciones 300.00 15 Terapia Respiratoria 1,300.00 16 Toma de glucometría 300.00 17 Colocación de sonda nasogástrica 1,500.00 18 Retiro de sonda nasogástrica 700.00 19 Alimentación enteral por sonda nasogástrica o gastrostomía 1 hora.
 
-20 Colocación de sonda vesical 1,500.00 21 Retiro de sonda vesical 700.00 22 Irrigación por sonda vesical 1,000 23 Cambio de sonda por cistostomía 1,500 24 Enema evacuante 900 25 Limpieza y cambio de bolsa de colostomía 1,000.00 26 Aspiración por traqueostomía 1,000.00 27 Aspiración por boca 800 28 Alimentación parenteral 1,000.00 29 Hemodiálisis en 4 horas 4,000 30 Cuidados Pos Morten 3,800.00 31 Toma de citología 500 32 Planificación Familiar 500 33 Cuidados puerperales 500 34 Cuidados del recién nacido y asesoría en Lactancia materna 1,000
+800.00 20 Colocación de sonda vesical 1,500.00 21 Retiro de sonda vesical 700.00 22 Irrigación por sonda vesical 1,000 23 Cambio de sonda por cistostomía 1,500 24 Enema evacuante 900 25 Limpieza y cambio de bolsa de colostomía 1,000.00 26 Aspiración por traqueostomía 1,000.00 27 Aspiración por boca 800 28 Alimentación parenteral 1,000.00 29 Hemodiálisis en 4 horas 4,000 30 Cuidados Pos Morten 3,800.00 31 Toma de citología 500 32 Planificación Familiar 500 33 Cuidados puerperales 500 34 Cuidados del recién nacido y asesoría en Lactancia materna 1,000
 
 #### Artículo 14
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 218-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34956
 gaceta_fecha: "2019-05-29"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34956 (2019-05-29)|La Gaceta 34956]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34956 (2019-05-29) - Reglamento Normas de Presupuesto 2019 +4|La Gaceta 34956]]"
 paginas: "A. 7"
 sumario: "Acuerdos Nos. 217-2018, 218-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190529-34956/download"
@@ -21,7 +21,7 @@ huella: "35dfae9c97462ef6"
 | Tipo de acto | Acuerdo |
 | Número | 218-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34956 (2019-05-29)\|La Gaceta 34956]] del 2019-05-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34956 (2019-05-29) - Reglamento Normas de Presupuesto 2019 +4\|La Gaceta 34956]] del 2019-05-29 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 217-2018, 218-2018 |
 

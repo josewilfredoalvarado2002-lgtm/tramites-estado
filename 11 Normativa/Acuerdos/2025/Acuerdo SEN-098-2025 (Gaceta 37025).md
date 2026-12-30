@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-098-2025"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 37025
 gaceta_fecha: "2025-12-22"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37025 (2025-12-22)|La Gaceta 37025]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37025 (2025-12-22) - Obra vial San Nicolás-San Vicente +4|La Gaceta 37025]]"
 paginas: "A. 23 - 64"
 sumario: "Acuerdo No. SEN-098-2025Acuerdo Ministerial SEN-100-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251222-37025/download"
@@ -21,7 +21,7 @@ huella: "0f7403f1f6ca7f8b"
 | Tipo de acto | Acuerdo |
 | Número | SEN-098-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37025 (2025-12-22)\|La Gaceta 37025]] del 2025-12-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37025 (2025-12-22) - Obra vial San Nicolás-San Vicente +4\|La Gaceta 37025]] del 2025-12-22 |
 | Páginas | A. 23 - 64 |
 | Según el sumario de La Gaceta | Acuerdo No. SEN-098-2025Acuerdo Ministerial SEN-100-2025 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 091-2018"
 emisor: "AGENCIA DE REGULACIÓN SANITARIA (ARSA)"
 gaceta_numero: 34980
 gaceta_fecha: "2019-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34980 (2019-06-26)|La Gaceta 34980]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34980 (2019-06-26) - Programa de Autorizaciones Sanitarias|La Gaceta 34980]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 091-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190626-34980/download"
@@ -21,7 +21,7 @@ huella: "32b41458d8bd1462"
 | Tipo de acto | Acuerdo |
 | Número | 091-2018 |
 | Emisor | AGENCIA DE REGULACIÓN SANITARIA (ARSA) |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34980 (2019-06-26)\|La Gaceta 34980]] del 2019-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34980 (2019-06-26) - Programa de Autorizaciones Sanitarias\|La Gaceta 34980]] del 2019-06-26 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 091-2018 |
 

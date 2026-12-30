@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1056-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 37058
 gaceta_fecha: "2026-01-31"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37058 (2026-01-31)|La Gaceta 37058]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37058 (2026-01-31) - Personalidad jurídica agua Tomatin|La Gaceta 37058]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 1056-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260131-37058/download"
@@ -21,7 +21,7 @@ huella: "0249617da03db5ad"
 | Tipo de acto | Resolución |
 | Número | 1056-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37058 (2026-01-31)\|La Gaceta 37058]] del 2026-01-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37058 (2026-01-31) - Personalidad jurídica agua Tomatin\|La Gaceta 37058]] del 2026-01-31 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1056-2025 |
 

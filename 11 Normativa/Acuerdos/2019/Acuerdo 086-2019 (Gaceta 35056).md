@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 086-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35056
 gaceta_fecha: "2019-09-23"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35056 (2019-09-23)|La Gaceta 35056]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35056 (2019-09-23) - Elección de Magistrados +7|La Gaceta 35056]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdo número 086-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190923-35056/download"
@@ -21,7 +21,7 @@ huella: "81810178c1b200a4"
 | Tipo de acto | Acuerdo |
 | Número | 086-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35056 (2019-09-23)\|La Gaceta 35056]] del 2019-09-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35056 (2019-09-23) - Elección de Magistrados +7\|La Gaceta 35056]] del 2019-09-23 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdo número 086-2019 |
 

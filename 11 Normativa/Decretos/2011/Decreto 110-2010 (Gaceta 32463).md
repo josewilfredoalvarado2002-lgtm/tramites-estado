@@ -6,7 +6,7 @@ titulo: "DECRETO No. 110-2010"
 emisor: "Poder Legislativo"
 gaceta_numero: 32463
 gaceta_fecha: "2011-03-10"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32463 (2011-03-10)|La Gaceta 32463]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32463 (2011-03-10) - Reforma Acuerdo 105-93 +1|La Gaceta 32463]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 110-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110310-32463/download"
@@ -21,7 +21,7 @@ huella: "73f6a68a109fc9fd"
 | Tipo de acto | Decreto |
 | Número | 110-2010 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32463 (2011-03-10)\|La Gaceta 32463]] del 2011-03-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32463 (2011-03-10) - Reforma Acuerdo 105-93 +1\|La Gaceta 32463]] del 2011-03-10 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 110-2010. |
 

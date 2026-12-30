@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-114-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35795
 gaceta_fecha: "2021-12-11"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35795 (2021-12-11)|La Gaceta 35795]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35795 (2021-12-11) - Plan de Incentivos del Bicentenario +1|La Gaceta 35795]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-114-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211211-35795/download"
@@ -21,7 +21,7 @@ huella: "877bedcded01b693"
 | Tipo de acto | Decreto |
 | Número | PCM-114-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35795 (2021-12-11)\|La Gaceta 35795]] del 2021-12-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35795 (2021-12-11) - Plan de Incentivos del Bicentenario +1\|La Gaceta 35795]] del 2021-12-11 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-114-2021 |
 

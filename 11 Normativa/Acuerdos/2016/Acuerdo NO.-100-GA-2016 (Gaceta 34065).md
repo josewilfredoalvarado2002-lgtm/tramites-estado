@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NO.- 100-GA-2016"
 emisor: "Secretaría de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 34065
 gaceta_fecha: "2016-06-21"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34065 (2016-06-21)|La Gaceta 34065]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34065 (2016-06-21) - Reforma Reglamento Ley de Camaricultura +2|La Gaceta 34065]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160621-34065/download"
@@ -21,7 +21,7 @@ huella: "efdd4e586b67e3dc"
 | Tipo de acto | Acuerdo |
 | Número | NO.-100-GA-2016 |
 | Emisor | Secretaría de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34065 (2016-06-21)\|La Gaceta 34065]] del 2016-06-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34065 (2016-06-21) - Reforma Reglamento Ley de Camaricultura +2\|La Gaceta 34065]] del 2016-06-21 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

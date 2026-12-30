@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 690"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33720
 gaceta_fecha: "2015-05-04"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33720 (2015-05-04)|La Gaceta 33720]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33720 (2015-05-04) - Financiamiento del BID +2|La Gaceta 33720]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdos Ejecutivos Números: 046-A,069-2015 y 690."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150504-33720/download"
@@ -21,7 +21,7 @@ huella: "fa79536ca5333e70"
 | Tipo de acto | Acuerdo |
 | Número | 690 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33720 (2015-05-04)\|La Gaceta 33720]] del 2015-05-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33720 (2015-05-04) - Financiamiento del BID +2\|La Gaceta 33720]] del 2015-05-04 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números: 046-A,069-2015 y 690. |
 

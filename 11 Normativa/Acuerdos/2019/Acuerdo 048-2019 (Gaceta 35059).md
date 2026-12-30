@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 048-2019"
 emisor: "PRESIDENCIA DE LA REPÚBLICA"
 gaceta_numero: 35059
 gaceta_fecha: "2019-09-26"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35059 (2019-09-26)|La Gaceta 35059]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35059 (2019-09-26) - Contratación directa del SAR +2|La Gaceta 35059]]"
 paginas: "A. 2 - 5"
 sumario: "Acuerdos Ejecutivos números 047-2019, 048-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190926-35059/download"
@@ -21,7 +21,7 @@ huella: "44e4eff4a0f7d93b"
 | Tipo de acto | Acuerdo |
 | Número | 048-2019 |
 | Emisor | PRESIDENCIA DE LA REPÚBLICA |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35059 (2019-09-26)\|La Gaceta 35059]] del 2019-09-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35059 (2019-09-26) - Contratación directa del SAR +2\|La Gaceta 35059]] del 2019-09-26 |
 | Páginas | A. 2 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 047-2019, 048-2019 |
 

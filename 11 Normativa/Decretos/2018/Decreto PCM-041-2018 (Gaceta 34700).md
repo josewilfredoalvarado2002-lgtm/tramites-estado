@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-041-2018"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34700
 gaceta_fecha: "2018-07-24"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34700 (2018-07-24)|La Gaceta 34700]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34700 (2018-07-24) - Distrito Turístico del Sol +1|La Gaceta 34700]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto Ejecutivo número PCM-041-2018; INSTITUTO HONDUREÑO DE GEOLOGÍA Y MINAS INHGEOMIN: Acuerdo INHGEOMIN No. 024/05/2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180724-34700/download"
@@ -21,7 +21,7 @@ huella: "80d84fa23f0645f4"
 | Tipo de acto | Decreto |
 | Número | PCM-041-2018 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34700 (2018-07-24)\|La Gaceta 34700]] del 2018-07-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34700 (2018-07-24) - Distrito Turístico del Sol +1\|La Gaceta 34700]] del 2018-07-24 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-041-2018; INSTITUTO HONDUREÑO DE GEOLOGÍA Y MINAS INHGEOMIN: Acuerdo INHGEOMIN No. 024/05/2018 |
 

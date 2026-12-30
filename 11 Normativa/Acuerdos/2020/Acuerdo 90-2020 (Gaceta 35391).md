@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 90-2020"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35391
 gaceta_fecha: "2020-10-05"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35391 (2020-10-05)|La Gaceta 35391]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35391 (2020-10-05) - Reforma Decreto 121-2018, inmueble +7|La Gaceta 35391]]"
 paginas: "A. 3"
 sumario: "Decreto No. 109-2020; SECRETARIA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdo No. 90-2020; SECRETARIA DE DESARROLLO ECONÓMICO: Acuerdo Ministerial número 201-2020; AGENCIA DE REGULACIÓN SANITARIA ARSA: Acuerdos Nos. 005-2020, 006-2020, 013-2020, 021-2020, 030-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201005-35391/download"
@@ -21,7 +21,7 @@ huella: "0c18a316ae39aad3"
 | Tipo de acto | Acuerdo |
 | Número | 90-2020 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35391 (2020-10-05)\|La Gaceta 35391]] del 2020-10-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35391 (2020-10-05) - Reforma Decreto 121-2018, inmueble +7\|La Gaceta 35391]] del 2020-10-05 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Decreto No. 109-2020; SECRETARIA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdo No. 90-2020; SECRETARIA DE DESARROLLO ECONÓMICO: Acuerdo Ministerial número 201-2020; AGENCIA DE REGULACIÓN SANITARIA ARSA: Acuerdos Nos. 005-2020, 006-2020, 013-2020, 021-2020, 030-2020 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 676-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36405
 gaceta_fecha: "2023-12-09"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36405 (2023-12-09)|La Gaceta 36405]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36405 (2023-12-09) - Personalidad jurídica agua Nuevo Tulián|La Gaceta 36405]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 676-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231209-36405/download"
@@ -21,7 +21,7 @@ huella: "a0ee3dc239808ef3"
 | Tipo de acto | Resolución |
 | Número | 676-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36405 (2023-12-09)\|La Gaceta 36405]] del 2023-12-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36405 (2023-12-09) - Personalidad jurídica agua Nuevo Tulián\|La Gaceta 36405]] del 2023-12-09 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 676-2023 |
 

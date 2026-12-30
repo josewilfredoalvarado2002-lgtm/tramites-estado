@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 156-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34880
 gaceta_fecha: "2019-02-25"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34880 (2019-02-25)|La Gaceta 34880]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34880 (2019-02-25) - Emisión de Bonos y Letras GDH +1|La Gaceta 34880]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos números 156-2019, 161, 162"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190225-34880/download"
@@ -21,7 +21,7 @@ huella: "e797fcc1397aaee1"
 | Tipo de acto | Acuerdo |
 | Número | 156-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34880 (2019-02-25)\|La Gaceta 34880]] del 2019-02-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34880 (2019-02-25) - Emisión de Bonos y Letras GDH +1\|La Gaceta 34880]] del 2019-02-25 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos números 156-2019, 161, 162 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 67-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34097
 gaceta_fecha: "2016-07-28"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34097 (2016-07-28)|La Gaceta 34097]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34097 (2016-07-28) - Supervisión carretera La Esperanza-Camasca +1|La Gaceta 34097]]"
 paginas: "A. 1 - 6"
 sumario: "Decreto Legislativo No. 67-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160728-34097/download"
@@ -21,7 +21,7 @@ huella: "3885716890506a99"
 | Tipo de acto | Decreto |
 | Número | 67-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34097 (2016-07-28)\|La Gaceta 34097]] del 2016-07-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34097 (2016-07-28) - Supervisión carretera La Esperanza-Camasca +1\|La Gaceta 34097]] del 2016-07-28 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decreto Legislativo No. 67-2016 |
 

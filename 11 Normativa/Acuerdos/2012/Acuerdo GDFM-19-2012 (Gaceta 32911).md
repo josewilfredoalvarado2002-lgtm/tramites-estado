@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDFM 19-2012"
 emisor: "No consta en la fuente"
 gaceta_numero: 32911
 gaceta_fecha: "2012-08-29"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32911 (2012-08-29)|La Gaceta 32911]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32911 (2012-08-29) - Pagos a la Comisión de Reforma a la Seguridad +3|La Gaceta 32911]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120829-32911/download"
@@ -21,7 +21,7 @@ huella: "945520df0482093d"
 | Tipo de acto | Acuerdo |
 | Número | GDFM-19-2012 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32911 (2012-08-29)\|La Gaceta 32911]] del 2012-08-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32911 (2012-08-29) - Pagos a la Comisión de Reforma a la Seguridad +3\|La Gaceta 32911]] del 2012-08-29 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

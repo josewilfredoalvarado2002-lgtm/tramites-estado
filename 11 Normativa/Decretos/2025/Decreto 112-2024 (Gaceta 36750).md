@@ -6,7 +6,7 @@ titulo: "DECRETO No. 112-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36750
 gaceta_fecha: "2025-01-27"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36750 (2025-01-27)|La Gaceta 36750]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36750 (2025-01-27) - Día Nacional de la Poesía Hondureña +6|La Gaceta 36750]]"
 paginas: "A. 27 - 28"
 sumario: "Decretos Nos. 97-2024, 100-2024, 101-2024, 111-2024, 112-2024, 113-2024, 115-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250127-36750/download"
@@ -21,7 +21,7 @@ huella: "00439de23dcb91b6"
 | Tipo de acto | Decreto |
 | Número | 112-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36750 (2025-01-27)\|La Gaceta 36750]] del 2025-01-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36750 (2025-01-27) - Día Nacional de la Poesía Hondureña +6\|La Gaceta 36750]] del 2025-01-27 |
 | Páginas | A. 27 - 28 |
 | Según el sumario de La Gaceta | Decretos Nos. 97-2024, 100-2024, 101-2024, 111-2024, 112-2024, 113-2024, 115-2024 |
 

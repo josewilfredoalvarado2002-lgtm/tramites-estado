@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 062-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33774
 gaceta_fecha: "2015-07-06"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33774 (2015-07-06)|La Gaceta 33774]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33774 (2015-07-06) - Auditoría de campo a beneficiarios|La Gaceta 33774]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ministerial No. 062-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150706-33774/download"
@@ -21,7 +21,7 @@ huella: "1131426531d4949b"
 | Tipo de acto | Acuerdo |
 | Número | 062-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33774 (2015-07-06)\|La Gaceta 33774]] del 2015-07-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33774 (2015-07-06) - Auditoría de campo a beneficiarios\|La Gaceta 33774]] del 2015-07-06 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 062-2015 |
 

@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Resolución NR015 / 13.; AVANCE"
 emisor: "COMISIÓN NACIONAL DE TELECOMUNICACIONES"
 gaceta_numero: 33223
 gaceta_fecha: "2013-09-07"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33223 (2013-09-07)|La Gaceta 33223]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33223 (2013-09-07) - Tasa por permisos de radio comunitaria|La Gaceta 33223]]"
 paginas: "A. 1 - 4"
 sumario: "Resolución NR015 / 13.; AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130907-33223/download"
-extraido: "2026-11-15"
-huella: "69d84a71e0708547"
+extraido: "2026-12-28"
+huella: "1465604f9577bb1b"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Resolución NR015 / 13.; AVANCE
@@ -21,7 +21,7 @@ huella: "69d84a71e0708547"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | COMISIÓN NACIONAL DE TELECOMUNICACIONES |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33223 (2013-09-07)\|La Gaceta 33223]] del 2013-09-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33223 (2013-09-07) - Tasa por permisos de radio comunitaria\|La Gaceta 33223]] del 2013-09-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Resolución NR015 / 13.; AVANCE |
 
@@ -29,9 +29,31 @@ huella: "69d84a71e0708547"
 
 Comisión Nacional de Telecomunicaciones
 
-RESOLUCIÓN NR015 / 13
+RESOLUCIÓN NR015 / 13 COMISIÓN NACIONAL DE TELECOMUNICOMISIÓN NACIONAL DE TELECOMUNICOMISIÓN NACIONAL DE TELECOMUNICOMISIÓN NACIONAL DE TELECOMUNICOMISIÓN NACIONAL DE TELECOMUNICA CA CA CA CACIONES (CON CIONES (CON CIONES (CON CIONES (CON CIONES (CONATEL)- TEL)- TEL)- TEL)- TEL)- Comayagüela, municipio del Distrito Central, a los treinta días del mes de agosto de dos mil trece.
 
-8 de la Resolución NR009/13, son servicios con Fines Comunitarios en señal abierta de libre recepción y cuya autorización se realiza mediante el otorgamiento de Permiso y Licencia asociada como títulos habilitantes y los permisionarios de estos servicios se nombrarán de manera general como Operadores del Servicio de Difusión con Fines Comunitarios y en forma específica según el servicio que explotan se nombrarán como Operadores de Radiodifusión Sonora con Fines Comunitarios u Operadores de Radiodifusión de Televisión con Fines Comunitarios.
+CONSIDERANDO:
+
+CONSIDERANDO:
+
+CONSIDERANDO:
+
+CONSIDERANDO:
+
+CONSIDERANDO:
+
+Que mediante la Resolución NR009/13, emitida el 26 de julio de 2013, por esta Comisión, y publicada en el Diario Oficial La Gaceta en fecha 3 de agosto de 2013, CONATEL aprobó el Reglamento que regula la operación y prestación de los Servicios de Difusión con Fines Comunitarios dentro de un Régimen Especial, específicamente el Servicio de Radiodifusión Sonora con Fines Comunitarios y el Servicio de Radiodifusión de Televisión con Fines Comunitarios, en señal abierta de libre recepción.
+
+CONSIDERANDO:
+
+CONSIDERANDO:
+
+CONSIDERANDO:
+
+CONSIDERANDO:
+
+CONSIDERANDO:
+
+Que la operación y prestación del Servicio de Radiodifusión Sonora con Fines Comunitarios así como la operación y prestación del Servicio de Radiodifusión de Televisión con Fines Comunitarios, se ajusta a lo estipulado en las definiciones para los Servicios de Difusión en los Artículos 42 y 43 literales a) y b) del Reglamento General de la Ley Marco del Sector de Telecomunicaciones; por consiguiente, la estructura de clasificación general corresponde a los Servicios de Difusión y por naturaleza del servicio conforme se establece en el Artículo 8 de la Resolución NR009/13, son servicios con Fines Comunitarios en señal abierta de libre recepción y cuya autorización se realiza mediante el otorgamiento de Permiso y Licencia asociada como títulos habilitantes y los permisionarios de estos servicios se nombrarán de manera general como Operadores del Servicio de Difusión con Fines Comunitarios y en forma específica según el servicio que explotan se nombrarán como Operadores de Radiodifusión Sonora con Fines Comunitarios u Operadores de Radiodifusión de Televisión con Fines Comunitarios.
 
 CONSIDERANDO:
 

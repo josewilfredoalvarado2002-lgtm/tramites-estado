@@ -6,7 +6,7 @@ titulo: "DECRETO No. 28-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34047
 gaceta_fecha: "2016-05-31"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34047 (2016-05-31)|La Gaceta 34047]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34047 (2016-05-31) - Modificación presupuestaria de Salud +3|La Gaceta 34047]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 28-2016, 49-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160531-34047/download"
@@ -21,7 +21,7 @@ huella: "1643896d4db6b1fd"
 | Tipo de acto | Decreto |
 | Número | 28-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34047 (2016-05-31)\|La Gaceta 34047]] del 2016-05-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34047 (2016-05-31) - Modificación presupuestaria de Salud +3\|La Gaceta 34047]] del 2016-05-31 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 28-2016, 49-2016 |
 

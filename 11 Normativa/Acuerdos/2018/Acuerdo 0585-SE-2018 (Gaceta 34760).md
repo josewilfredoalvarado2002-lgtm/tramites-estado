@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0585-SE-2018"
 emisor: "Secretaría de Educación"
 gaceta_numero: 34760
 gaceta_fecha: "2018-10-04"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34760 (2018-10-04)|La Gaceta 34760]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34760 (2018-10-04) - Reglamento de Bibliotecas Escolares|La Gaceta 34760]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 0585-SE-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181004-34760/download"
@@ -21,7 +21,7 @@ huella: "91f59818a5d88039"
 | Tipo de acto | Acuerdo |
 | Número | 0585-SE-2018 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34760 (2018-10-04)\|La Gaceta 34760]] del 2018-10-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34760 (2018-10-04) - Reglamento de Bibliotecas Escolares\|La Gaceta 34760]] del 2018-10-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 0585-SE-2018 |
 

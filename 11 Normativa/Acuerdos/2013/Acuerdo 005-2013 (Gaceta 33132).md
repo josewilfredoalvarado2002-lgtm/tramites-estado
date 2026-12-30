@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 005-2013"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 33132
 gaceta_fecha: "2013-05-24"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33132 (2013-05-24)|La Gaceta 33132]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33132 (2013-05-24) - Convocatoria a elecciones generales 2013 +1|La Gaceta 33132]]"
 paginas: "A. 1 - 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130524-33132/download"
@@ -21,7 +21,7 @@ huella: "87b73b7f48d4bd76"
 | Tipo de acto | Acuerdo |
 | Número | 005-2013 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33132 (2013-05-24)\|La Gaceta 33132]] del 2013-05-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33132 (2013-05-24) - Convocatoria a elecciones generales 2013 +1\|La Gaceta 33132]] del 2013-05-24 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 032-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37306
 gaceta_fecha: "2026-11-27"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37306 (2026-11-27)|La Gaceta 37306]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37306 (2026-11-27) - Gabinete del Sector Social|La Gaceta 37306]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número 032-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261127-37306/download"
@@ -21,7 +21,7 @@ huella: "439d4ecbae85cf82"
 | Tipo de acto | Decreto |
 | Número | 032-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37306 (2026-11-27)\|La Gaceta 37306]] del 2026-11-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37306 (2026-11-27) - Gabinete del Sector Social\|La Gaceta 37306]] del 2026-11-27 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 032-2026 |
 

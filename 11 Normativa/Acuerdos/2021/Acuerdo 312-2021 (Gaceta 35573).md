@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 312-2021"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 35573
 gaceta_fecha: "2021-04-16"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35573 (2021-04-16)|La Gaceta 35573]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35573 (2021-04-16) - Norma Técnica de Fideicomisos Públicos +2|La Gaceta 35573]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo No. 312-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210416-35573/download"
@@ -21,7 +21,7 @@ huella: "b572282e38784935"
 | Tipo de acto | Acuerdo |
 | Número | 312-2021 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35573 (2021-04-16)\|La Gaceta 35573]] del 2021-04-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35573 (2021-04-16) - Norma Técnica de Fideicomisos Públicos +2\|La Gaceta 35573]] del 2021-04-16 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 312-2021 |
 

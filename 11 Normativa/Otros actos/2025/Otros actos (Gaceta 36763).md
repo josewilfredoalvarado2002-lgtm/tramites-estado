@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Certificación, Acuerdo"
 emisor: "MUNICIPALIDAD DE LA CEIBA"
 gaceta_numero: 36763
 gaceta_fecha: "2025-02-11"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36763 (2025-02-11)|La Gaceta 36763]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36763 (2025-02-11) - Plan de Arbitrios 2025|La Gaceta 36763]]"
 paginas: "A. 1 - 108"
 sumario: "Certificación, Acuerdo"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250211-36763/download"
-extraido: "2026-11-14"
-huella: "4738fbda8247c6db"
+extraido: "2026-12-28"
+huella: "e029edd2840ac706"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Certificación, Acuerdo
@@ -21,7 +21,7 @@ huella: "4738fbda8247c6db"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | MUNICIPALIDAD DE LA CEIBA |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36763 (2025-02-11)\|La Gaceta 36763]] del 2025-02-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36763 (2025-02-11) - Plan de Arbitrios 2025\|La Gaceta 36763]] del 2025-02-11 |
 | Páginas | A. 1 - 108 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo |
 
@@ -61,7 +61,7 @@ CAPITULO DESCRIPCION
 
 ARTICULOS PAGINAS
 
-I Impuestos sobre Bienes Inmuebles II Impuesto Personal Municipal 16 –32 10-13 III Impuesto sobre Industria, Comercio y Servicios V Impuesto Selectivo a los Servicios de Telecomunicaciones
+I Impuestos sobre Bienes Inmuebles 5 – 15 7-10 II Impuesto Personal Municipal 16 –32 10-13 III Impuesto sobre Industria, Comercio y Servicios IV Impuesto sobre Extracción y Explotación de Recursos 33– 52 13-22 53 – 59 22-24 V Impuesto Selectivo a los Servicios de Telecomunicaciones 60 24-25
 
 TITULO III TASAS Y DERECHOS POR SERVICIOS MUNICIPALES
 
@@ -70,6 +70,8 @@ CAPITULO DESCRIPCION
 ARTICULOS PAGINAS
 
 I II
+
+Disposiciones Generales Contribución por Mejoras 61-129 130 – 136 25–101 101-102
 
 TITULO IV DEL PAGO
 
@@ -145,11 +147,11 @@ Artículo 76 Reformado Sección Primera, del artículo 77 al 92 del Reglamento P
 
 Artículo 77 Reformado Sección Segunda, del artículo 93 al 108 del Reglamento Industria, Comercio y
 
-Artículo 78 Reformado Sección Tercera, del artículo 109 al 126 del Reglamento Extracción o Explotación de
+Artículo 78 Reformado Sección Tercera, del artículo 109 al 126 del Reglamento Extracción o Explotación de Servicios
 
-Artículo 80 Reformado Sección Cuarta, del artículo127 al 133 del Reglamento Selectivo a los Servicios de
+Artículo 80 Reformado Sección Cuarta, del artículo127 al 133 del Reglamento Selectivo a los Servicios de recursos
 
-Artículo 81 Reformado
+Artículo 81 Reformado Telecomunicaciones
 
 #### Artículo 4
 
@@ -415,7 +417,7 @@ L. 0.15 El monto de los ingresos obtenidos en el año anterior servirá de base 
 
 Artículo 36: Los siguientes contribuyentes tributarán así:
 
-a) Los Billares Concepto Tarifa Código Por cada mesa pagarán mensualmente el equivalente a un Salario Mínimo diario Para una mejor aplicación de este Impuesto, se debe entender que el Salario Mínimo aplicable es el valor menor que corresponde al salario de la actividad de comercio al por mayor y al por menor, de conformidad con la respectiva zona geográfica aprobado por el Poder Ejecutivo y publicado en el Diario Oficial “La Gaceta”.
+a) Los Billares Concepto Tarifa Código Por cada mesa pagarán mensualmente el equivalente a un Salario Mínimo diario Salario mínimo vigente 113-30 Para una mejor aplicación de este Impuesto, se debe entender que el Salario Mínimo aplicable es el valor menor que corresponde al salario de la actividad de comercio al por mayor y al por menor, de conformidad con la respectiva zona geográfica aprobado por el Poder Ejecutivo y publicado en el Diario Oficial “La Gaceta”.
 
 b) Las Empresas que se dediquen a la fabricación y venta de productos controlados por el Estado, en el cálculo del Impuesto a pagar, se les aplicará la siguiente Tarifa:
 
@@ -847,7 +849,7 @@ Artículo 63: Dentro de los servicios que la Municipalidad de La Ceiba ofrece al
 
 SERVICIOS DIRECTOS
 
-Código Tren de Aseo (Por propiedad en el casco urbano) 118-04 Alcantarillado Sanitario 118-02 Relleno Sanitario (Servicio de disposición final de desechos sólidos) Aseo y ornato de parques, áreas verdes y Zona Turística.
+Código Tren de Aseo (Por propiedad en el casco urbano) 118-04 Alcantarillado Sanitario 118-02 Relleno Sanitario (Servicio de disposición final de desechos sólidos) 118-20 Aseo y ornato de parques, áreas verdes y Zona Turística.
 
 118-11 Bomberos 118-06 Otros servicios indirectos 118-99 Los servicios de tren de aseo (limpieza, recolección y disposición final de residuos sólidos), alcantarillado sanitario, bomberos, mantenimiento de servicios indirectos, así como también tratamiento final de residuos líquidos; se cobrarán únicamente a quienes reciban el servicio y se clasifican en:
 
@@ -857,7 +859,7 @@ Este servicio se cobrará mensualmente de acuerdo a la actividad económica seg�
 
 CUADRO No. 1 TASAS DE SERVICIOS PUBLICOS NO DOMICILIARIOS TREN DE ASEO (RECOLECCION DE DESECHOS) ALCANTARILAD0.
 
-OTROS SERVICIOS INDIRECTOS ASEO DE MANEJO DE PERMISO DE SANITARIO BOMBEROS 0.01 15,000.00 42.19 16.88 6.00 13.50 4.73 52.74 50.00 187.04 15,000.01 25,000.00 59.06 21.94 7.50 20.25 8.27 73.83 75.00 265.85 25,000.01 35,000.00 75.94 38.81 7.50 27.00 14.47 94.93 100.00 358.65 35,000.01 50,000.00 84.38 50.63 15.00 27.00 25.32 105.48 150.00 457.81 50,000.01 75,000.00 101.25 67.50 15.00 40.50 37.98 126.56 175.00 563.79 75,000.01 100,000.00 126.56 75.94 30.00 47.25 47.44 158.20 200.00 685.39 100,000.01 150,000.00 143.44 84.38 30.00 54.00 57.18 179.30 225.00 773.30 150,000.01 200,000.00 160.31 92.81 45.00 81.00 67.15 200.39 275.00 921.66 200,000.01 250,000.00 194.06 101.25 45.00 87.75 73.10 242.58 300.00 1043.74 250,000.01 300,000.00 253.13 109.69 45.00 135.00 86.30 316.41 400.00 1,345.53 300,000.01 500,000.00 421.88 118.13 67.50 148.50 96.76 527.35 500.00 1,880.12 500,000.01 750,000.00 590.63 126.56 67.50 148.50 106.45 738.29 600.00 2,377.93 750,000.01 1,000,000.00 632.81 261.56 67.50 195.75 136.98 791.01 700.00 2,785.61 1,000,000.01 2,000,000.00 675.00 278.44 82.50 249.75 146.50 843.75 1,000.00 3,275.94 2,000,000.01 5,000,000.00 759.38 379.69 210.00 290.25 189.00 949.23 1,200.00 3,977.55 5,000,000.01 Con producción o venta que excede de L. 5,000.000.00 pagará adicionalmente por servicios públicos que se prestan, la cantidad de L.60.00 por cada millón que serán distribuidos en forma porcentual así:
+OTROS SERVICIOS INDIRECTOS ASEO DE MANEJO DE PERMISO DE SANITARIO BOMBEROS DESDE HASTA CALLE Y DESECHOS OPERACIÓN TOTAL SOLIDOS ZONA TURISTICA 0.01 15,000.00 42.19 16.88 6.00 13.50 4.73 52.74 50.00 187.04 15,000.01 25,000.00 59.06 21.94 7.50 20.25 8.27 73.83 75.00 265.85 25,000.01 35,000.00 75.94 38.81 7.50 27.00 14.47 94.93 100.00 358.65 35,000.01 50,000.00 84.38 50.63 15.00 27.00 25.32 105.48 150.00 457.81 50,000.01 75,000.00 101.25 67.50 15.00 40.50 37.98 126.56 175.00 563.79 75,000.01 100,000.00 126.56 75.94 30.00 47.25 47.44 158.20 200.00 685.39 100,000.01 150,000.00 143.44 84.38 30.00 54.00 57.18 179.30 225.00 773.30 150,000.01 200,000.00 160.31 92.81 45.00 81.00 67.15 200.39 275.00 921.66 200,000.01 250,000.00 194.06 101.25 45.00 87.75 73.10 242.58 300.00 1043.74 250,000.01 300,000.00 253.13 109.69 45.00 135.00 86.30 316.41 400.00 1,345.53 300,000.01 500,000.00 421.88 118.13 67.50 148.50 96.76 527.35 500.00 1,880.12 500,000.01 750,000.00 590.63 126.56 67.50 148.50 106.45 738.29 600.00 2,377.93 750,000.01 1,000,000.00 632.81 261.56 67.50 195.75 136.98 791.01 700.00 2,785.61 1,000,000.01 2,000,000.00 675.00 278.44 82.50 249.75 146.50 843.75 1,000.00 3,275.94 2,000,000.01 5,000,000.00 759.38 379.69 210.00 290.25 189.00 949.23 1,200.00 3,977.55 5,000,000.01 Con producción o venta que excede de L. 5,000.000.00 pagará adicionalmente por servicios públicos que se prestan, la cantidad de L.60.00 por cada millón que serán distribuidos en forma porcentual así:
 
 • El 40.54% para el servicio de Tren de Aseo,
 
@@ -873,13 +875,13 @@ Los negocios que por alguna razón el servicio de tren de aseo sea manejado a tr
 
 El contribuyente debe definir forma para realizar el pago de las tasas de servicios públicos y municipales en caso de propiedad horizontal y será el departamento de Control Tributario quien autorizará.
 
-CUADRO No. 2 NEGOCIOS CONSIDERADOS DE ACTIVIDAD FORMA ESPECIAL ACTIVIDADES TREN DE ASEO ALCANTARILLADO ASEO DE OTROS SERVICIOS INDIRECTO MANEJO DE CALLE Y SANITARIO BOMBEROS Billares 41.50 13.70 10.00 20.00 12.24 Por volumen de Moteles 76.00 25.50 10.00 32.00 11.70 155.20 Bodega de Almacenamiento 197.00 66.00 50.00 98.00 59.40 470.40 TREN DE ASEO (RECOLECCION DE DESECHOS) HOTELES DE PRIMERA CLASE ALCANTARILLADO OTROS SERVICIOS INDIRECTOS MANEJO DE CALLE Y SANITARIO BOMBEROS SOLIDOS T 01-15 HABITACIONES 815.36 350.00 55.00 160.00 27.49 1,407.85 16-30 HABITACIONES 860.16 560.00 85.00 205.00 76.50 1,786.66 31-75 HABITACIONES 940.80 640.00 140.00 260.00 126.00 2,106.80 DE 76 EN ADELANTE 1,209.60 950.00 240.00 400.00 216.00 3,015.60 TREN DE ASEO (RECOLECCION DE DESECHOS) ASEO DE OTROS SERVICIOS INDIRECTOS MANEJO DE ALCANTARILLADO SANITARIO BOMBEROS SOLIDOS 01-15 HABITACIONES 815.36 252.00 40.00 70.00 36.00 1,213.36 16-30 HABITACIONES 860.16 364.00 40.00 70.00 36.00 1,370.16 31-75 HABITACIONES 940.80 560.00 85.00 205.00 76.50 1,867.30 DE 76 EN ADELANTE 1,209.60 640.00 140.00 260.00 126.00 2,375.60 TREN DE ASEO (RECOLECCION DE DESECHOS) ASEO DE OTROS SERVICIOS INDIRECTOS MANEJO DE ALCANTARILLADO SANITARIO BOMBEROS SOLIDOS 01-15 HABITACIONES 219.52 84.00 40.00 60.00 36.00 Por volumen de 439.52 16-30 HABITACIONES 501.76 238.00 40.00 65.00 36.00 880.76 DE 31 EN ADELANTE 725.76 350.00 40.00 70.00 36.00 1,221.76 CUADRO No. 3 TASA DE SEGURIDAD CIUDADANA COMERCIAL Desde Hasta Valor 0.01 100,000.00 5.00 100,000.01 200,000.00 10.00 200,000.01 300,000.00 15.00 300,000.01 500,000.00 25.00 500,000.01 1,000,000.00 60.00 1,000,000.01 2,000,000.00 120.00 2,000,000.01 5,000,000.00 300.00 5,000,000.01 10,000,000.00 500.00 10,000,000.01 50,000,000.00 800.00 50,000,000.01 100,000,000.00 1,500.00 100,000,000.01 en adelante 2,000.00
+CUADRO No. 2 NEGOCIOS CONSIDERADOS DE ACTIVIDAD FORMA ESPECIAL ACTIVIDADES TREN DE ASEO ALCANTARILLADO ASEO DE OTROS SERVICIOS INDIRECTO MANEJO DE CALLE Y SANITARIO BOMBEROS DESECHOS TOTAL ZONA TURISTICA SOLIDOS Billares 41.50 13.70 10.00 20.00 12.24 Por volumen de 97.44 Moteles 76.00 25.50 10.00 32.00 11.70 155.20 Bodega de Almacenamiento 197.00 66.00 50.00 98.00 59.40 470.40 TREN DE ASEO (RECOLECCION DE DESECHOS) HOTELES DE PRIMERA CLASE ALCANTARILLADO Ventas ASEO DE OTROS SERVICIOS INDIRECTOS MANEJO DE CALLE Y SANITARIO BOMBEROS DESECHOS ZONA TURISTICA SOLIDOS T 01-15 HABITACIONES 815.36 350.00 55.00 160.00 27.49 1,407.85 16-30 HABITACIONES 860.16 560.00 85.00 205.00 76.50 1,786.66 31-75 HABITACIONES 940.80 640.00 140.00 260.00 126.00 2,106.80 DE 76 EN ADELANTE 1,209.60 950.00 240.00 400.00 216.00 3,015.60 TREN DE ASEO (RECOLECCION DE DESECHOS) Por volumen de Ventas ASEO DE OTROS SERVICIOS INDIRECTOS MANEJO DE ALCANTARILLADO SANITARIO BOMBEROS HOTELES DE SEGUNDA CLASE CALLE Y DESECHOS ZONA TURISTICA SOLIDOS 01-15 HABITACIONES 815.36 252.00 40.00 70.00 36.00 1,213.36 16-30 HABITACIONES 860.16 364.00 40.00 70.00 36.00 1,370.16 31-75 HABITACIONES 940.80 560.00 85.00 205.00 76.50 1,867.30 DE 76 EN ADELANTE 1,209.60 640.00 140.00 260.00 126.00 2,375.60 TREN DE ASEO (RECOLECCION DE DESECHOS) Por volumen de Ventas ASEO DE OTROS SERVICIOS INDIRECTOS MANEJO DE ALCANTARILLADO SANITARIO BOMBEROS HOTELES DE TERCERA CLASE CALLE Y DESECHOS ZONA TURISTICA SOLIDOS 01-15 HABITACIONES 219.52 84.00 40.00 60.00 36.00 Por volumen de 439.52 16-30 HABITACIONES 501.76 238.00 40.00 65.00 36.00 880.76 DE 31 EN ADELANTE 725.76 350.00 40.00 70.00 36.00 1,221.76 Ventas CUADRO No. 3 TASA DE SEGURIDAD CIUDADANA COMERCIAL Desde Hasta Valor 0.01 100,000.00 5.00 100,000.01 200,000.00 10.00 200,000.01 300,000.00 15.00 300,000.01 500,000.00 25.00 500,000.01 1,000,000.00 60.00 1,000,000.01 2,000,000.00 120.00 2,000,000.01 5,000,000.00 300.00 5,000,000.01 10,000,000.00 500.00 10,000,000.01 50,000,000.00 800.00 50,000,000.01 100,000,000.00 1,500.00 100,000,000.01 en adelante 2,000.00
 
 b) Domiciliarios o habitacionales: los que se cobrarán de acuerdo al valor del inmueble (casa de habitación).
 
 Este servicio se cobrará mensualmente de acuerdo al valor del inmueble o casa de habitación y para efectos de cobro para el tren de aseo y alcantarillado sanitario según se describen en el cuadro No. 4 siguiente, y el resto de los servicios conforme al Rango Catastral que forman parte del Plan de Arbitrios.
 
-CUADRO No. 4 TASAS DE SERVICIOS PUBLICOS DOMICILIARIOS TOTAL DESDE HASTA SOLIDOS 0.01 100,000.00 7.97 6.75 13.50 2.70 3.50 2.70 37.12 100,000.01 200,000.00 35.85 30.38 20.25 3.38 4.00 3.38 97.24 200,000.01 300,000.00 37.07 31.38 21.25 3.38 4.00 3.38 99.46 300,000.01 500,000.00 51.78 43.88 27.00 3.38 4.00 3.38 133.42 500,000.01 750,000.00 79.65 67.50 33.75 6.75 5.00 6.75 199.40 750,000.01 1,000,000.00 111.51 94.50 40.50 13.50 6.50 13.50 280.01 1,000,000.01 1,500,000.00 125.08 95.40 41.50 13.50 6.50 13.50 295.58 1,500,000.01 2,000,000.00 139.39 118.13 54.00 13.50 6.50 13.50 345.02 2,000,000.01 en adelante 159.30 135.00 81.00 13.50 6.50 13.50 408.80 Con Servicios Individuales 5.06 2.03 4.05 1.35 1.00 1.35 14.84 Con Servicios Múltiples 4.05 2.03 2.70 0.68 1.00 1.35 11.81 Los contribuyentes que residan en colonias que el servicio de tren de aseo sea manejado a través de empresas privadas debidamente regularizadas, están en la obligación de pagar a la Municipalidad la tarifa de Manejo de Desechos Sólidos Relleno Sanitario.
+CUADRO No. 4 TASAS DE SERVICIOS PUBLICOS DOMICILIARIOS VALOR CATASTRAL TREN DE ASEO RELLENO SANITARIO ALCANTARILLADO OTROS SERVICIOS INDIRECTOS BOMBERO ASEO DE TOTAL DESDE HASTA RECOLECCIÓ N DE DESECHOS SOLIDOS CALLE Y ZONA TURISTICA 0.01 100,000.00 7.97 6.75 13.50 2.70 3.50 2.70 37.12 100,000.01 200,000.00 35.85 30.38 20.25 3.38 4.00 3.38 97.24 200,000.01 300,000.00 37.07 31.38 21.25 3.38 4.00 3.38 99.46 300,000.01 500,000.00 51.78 43.88 27.00 3.38 4.00 3.38 133.42 500,000.01 750,000.00 79.65 67.50 33.75 6.75 5.00 6.75 199.40 750,000.01 1,000,000.00 111.51 94.50 40.50 13.50 6.50 13.50 280.01 1,000,000.01 1,500,000.00 125.08 95.40 41.50 13.50 6.50 13.50 295.58 1,500,000.01 2,000,000.00 139.39 118.13 54.00 13.50 6.50 13.50 345.02 159.30 135.00 81.00 13.50 6.50 13.50 408.80 2,000,000.01 en adelante Con Servicios Individuales 5.06 2.03 4.05 1.35 1.00 1.35 14.84 Con Servicios Múltiples 4.05 2.03 2.70 0.68 1.00 1.35 11.81 Los contribuyentes que residan en colonias que el servicio de tren de aseo sea manejado a través de empresas privadas debidamente regularizadas, están en la obligación de pagar a la Municipalidad la tarifa de Manejo de Desechos Sólidos Relleno Sanitario.
 
 En las casas de habitación que posean cuartos extras que no son parte de la misma edificación y no son de uso comercial, se cobrará de acuerdo al valor catastral de la propiedad, más la tarifa por cada uno de los cuartos que cuenten con los servicios públicos, se exceptúan bodegas de uso doméstico.
 
@@ -925,7 +927,9 @@ VALOR DE OBRA VALOR TRABAJOS A REALIZAR
 
 Código 1 Metro Lineal
 
-L. 2,860.00 Los accesorios a utilizarse se comprarán por el abonado según especificaciones de esta oficina.
+L. 2,860.00 118-05 Incluye Corte de Calle, demolición de concreto, excavación, instalación de tubería, compactación del suelo y fundición.
+
+Los accesorios a utilizarse se comprarán por el abonado según especificaciones de esta oficina.
 
 #### Artículo 66
 
@@ -1227,7 +1231,9 @@ Servicios Indirectos Tasa en lempiras Código
 
 5. Ordenamiento, señalamiento, equipamiento de vías públicas y parquímetros.
 
-6. Mantenimiento y conservación del medio ambiente
+6. Mantenimiento y conservación del medio ambiente 118-11 Se cobrará tasa por Contribución por Mejoras según convenios con las Comunidades beneficiadas, con el objetivo de recuperar costos invertidos.
+
+118-16 118-21
 
 SECCIÓN II.- TASAS POR UTILIZACIÓN, SERVICIOS Y ARRENDAMIENTO DE PROPIEDADES Y BIENES MUNICIPALES
 
@@ -1321,7 +1327,9 @@ Artículo 85: INSTALACIONES DEPORTIVAS GIMNASIO JOSÉ SIMÓN AZCONA ARRENDAMIENT
 
 L. 250.00 por Hora Actividades Deportivas Interna (Diurna)
 
-L. 200.00 por Hora Actividades Deportivas Externa (Diurnas y Cancha de Grama gratis, exceptuando eventos Eventos extradeportivos (Diurno)
+L. 200.00 por Hora Actividades Deportivas Externa (Diurnas y Nocturnas) Gratis Cancha de Grama gratis, exceptuando eventos para fines de lucro
+
+L. 150.00 por Hora Eventos extradeportivos (Diurno)
 
 L. 10,000.00 Eventos extradeportivos (Nocturno)
 
@@ -1349,27 +1357,33 @@ Artículo 86: Uso de Cementerios: Corresponde a la Secretaría Municipal y a la 
 
 El uso de lotes en los cementerios públicos es gratis para la población, sin embargo, cuando se desee efectuar algún tipo de construcción se hace necesario adquirir derecho de propiedad.
 
-Cementerios Públicos Tasa en lempiras Código Derechos de propiedad en cementerios públicos: Lotes de 4 x 8 pies Lotes de 6 x 8 pies Permiso de construcción de losas o planchas de acuerdo con diseño aprobado.
+Cementerios Públicos Tasa en lempiras Código Derechos de propiedad en cementerios públicos: Lotes de 4 x 8 pies Lotes de 6 x 8 pies
 
-Permisos para construcción de nichos o depósitos según diseño aprobado y hasta un máximo de (6) seis nichos sobre el nivel del suelo.
+L. 600.00 L.1,000.00 220-03
+
+L. 100.00 Permiso de construcción de losas o planchas de acuerdo con diseño aprobado.
+
+L. 400.00 Permisos para construcción de nichos o depósitos según diseño aprobado y hasta un máximo de (6) seis nichos sobre el nivel del suelo.
 
 Permisos para construcción de mausoleos o capillas.
 
 L. 300.00 Por cada exhumación y cumpliendo las disposiciones del Ministerio de Salud.
 
-Por cada Inhumación (terraje)
+L. 650.00 220-03 Por cada Inhumación (terraje)
 
 L. 100.00 Permiso para pegado de Cerámica L.150.00 Permiso para construir muro o línea de bloques
 
-L. 150.00 c/d línea de bloque Cualquier tipo de Constancia que extienda la secretaria Municipal o la Administración del Cementerio Exhumaciones ordenadas por autoridad Judicial Libre
+L. 150.00 c/d línea de bloque Cualquier tipo de Constancia que extienda la secretaria Municipal o la Administración del Cementerio
+
+L. 200.00 Exhumaciones ordenadas por autoridad Judicial Libre
 
 2. Cementerios Privados: Los Cementerios Privados, quedan supeditados a las normas municipales aplicables a las Urbanizaciones.
 
 Cementerios Privados Tasa en lempiras Código Permisos para construcción de fosas (por persona).
 
-220-03 Por cada exhumación y cumpliendo las disposiciones del Ministerio de Salud.
+L. 200.00 220-03 Por cada exhumación y cumpliendo las disposiciones del Ministerio de Salud.
 
-Por cada Inhumación (terraje)
+L. 1,000.00 Por cada Inhumación (terraje)
 
 L. 300.00 Exhumaciones ordenadas por autoridad Judicial Libre
 
@@ -1391,9 +1405,11 @@ SECCIÓN III TASAS POR DERECHOS MUNICIPALES
 
 Artículo 87: Dentro de los derechos que la Municipalidad de La Ceiba puede ejercer para su cobro están:
 
-Concepto Valor Código Tramitación y Celebración de matrimonios Por cada autorización de matrimonio civil a domicilio dentro del Perímetro Urbano (M s estipendio del Secretario Municipal y el Alcalde o Regidor que asistan a la ceremonia civil L. 1,500.00).
+Concepto Valor Código Tramitación y Celebración de matrimonios Por cada autorización de matrimonio civil a domicilio dentro del Perímetro Urbano (M s estipendio del Secretario Municipal y el Alcalde L.1,500.00 o Regidor que asistan a la ceremonia civil L. 1,500.00).
 
 119-01 Por cada autorización de matrimonio civil fuera del perímetro urbano Municipal (M s estipendio del Secretario Municipal y el Alcalde o Regidor que asistan a la ceremonia civil L. 2,500.00).
+
+L. 2,000.00
 
 L. 500.00 Por cada autorización de matrimonio civil en la Municipalidad.
 
@@ -1403,11 +1419,13 @@ L. 200.00 Por certificaciones en general.
 
 L. 200.00 Nota: Los intersados en contraer matrimonio civil a domicilio deberán de pagar los gastos de estadía y transporte del Alcalde(a) Municipal y Secretario(a) Municipal, los cuales no serán inferiores a L. 1,500.00.
 
-2. Extensión de certificación, constancias y transcripciones de los actos propios de la alcaldía Certificación de dominio pleno.
+2. Extensión de certificación, constancias y transcripciones de los actos propios de la alcaldía 220-04 Certificación de dominio pleno.
 
-10% valor catastral Por cada autorización de fallos de expedientes de tierras que se concedan en dominio pleno.
+10% valor catastral
 
-L. 200.00 Certificaciones varias del año en curso y de años anteriores emitidas por el Departamento de Justicia Municipal
+L. 200.00 Por cada autorización de fallos de expedientes de tierras que se concedan en dominio pleno.
+
+L. 200.00 Certificaciones varias del año en curso y de años anteriores emitidas por el Departamento de Justicia Municipal 119-03
 
 L. 200.00 Constancias (solvencias, permisos de trámites, de vecindada, de poseer o no negocios, renovaciones etc.).
 
@@ -1425,11 +1443,13 @@ L. 1.00 Autorización de libros contables u otros Libro Contable se pagará cada
 
 L.1.00 Autorización de hoja de libros recetarios de farmacias y Recetas médicas.
 
-Autorización de cada libro Mercantil de Accionista se pagará por cada folio.
+L. 0.25
 
-Autorización de cada Libro de actas de educación se pagará por cada folio.
+L. 2.00 Autorización de cada libro Mercantil de Accionista se pagará por cada folio.
 
-Autorización de cartas de venta para ganado.
+119-04 Autorización de cada Libro de actas de educación se pagará por cada folio.
+
+L. 1.00 Autorización de cartas de venta para ganado.
 
 L. 200.00 Extensión de licencias para buhoneros Extranjeros
 
@@ -1441,9 +1461,13 @@ L. 800.00 Naturales pequeña escala
 
 L. 300.00 Permisos Varios Concepto Valor Código Permisos para bingos eventuales (carácter benéfico) / por cada montaje.
 
-119-25 Loterías de cartón (permitidas por la Ley) L.10.00 Rifas (de acuerdo a la importancia)
+L. 200.00 119-25 Loterías de cartón (permitidas por la Ley) L.10.00 Rifas (de acuerdo a la importancia)
 
-L. 25.00 Guía de traslado de ganado (por cabeza): Ganado mayor Ganado menor Permisos para construcción de antenas (celulares) Derechos de permanencia de antenas 119-37 Utilización de fibra óptica 119-41 Utilización de cable de televisión y teléfono 119-43 Matrícula de Vehículos automotores:
+L. 25.00 Guía de traslado de ganado (por cabeza): Ganado mayor Ganado menor
+
+L. 70.00
+
+L. 50.00 119-31 119-36 Permisos para construcción de antenas (celulares) 1.5% del valor del Proyecto Derechos de permanencia de antenas 119-37 Utilización de fibra óptica 119-41 Utilización de cable de televisión y teléfono 119-43 Matrícula de Vehículos automotores:
 
 L. 400.00
 
@@ -1457,17 +1481,45 @@ L. 300.00 Autobuses, volquetas, rastras y remolques
 
 L. 1,600.00 Matrícula de naves marítimas, lacustres, o pluviales:
 
-6.1 Embarcaciones menores Cayucos y pangas de madera (motor fuera borda) Lanchas de fibra de vidrio con motor fuera de borda Motos de agua Yates, Catamarán, Veleros (privados) Botes o Yates de pasajeros Botes de pesca y carga Barcazas Permiso de mantenimiento del muelle de cabotaje
+6.1 Embarcaciones menores Cayucos y pangas de madera (motor fuera borda) Lanchas de fibra de vidrio con motor fuera de borda De 0 a 1400 cc De 1401 a 2000 cc De 2001 a 2500 cc De 2501 - 99999 cc
 
-6.2 Matrícula de aeronaves Aviones y aviones livianos (hasta 6 plazas) Aviones medianos de 7 a 30 (pasajeros) Aviones mayores tamaño (más de 30 pasajeros) Las aeronaves que se encuentren en tránsito pagarán una tarifa anual de
+L. 50.00
+
+L. 300.00
+
+L. 200.00
+
+L. 500.00
+
+L. 1,200.00
+
+L. 1,500.00 119-10-01 Motos de agua Yates, Catamarán, Veleros (privados) Botes o Yates de pasajeros Botes de pesca y carga Barcazas Permiso de mantenimiento del muelle de cabotaje
+
+L. 2,000.00 según GAM
+
+6.2 Matrícula de aeronaves Aviones y aviones livianos (hasta 6 plazas) Aviones medianos de 7 a 30 (pasajeros) Aviones mayores tamaño (más de 30 pasajeros)
+
+L. 700.00
+
+L. 900.00
+
+L. 1,200.00 119-10-02 Las aeronaves que se encuentren en tránsito pagarán una tarifa anual de
 
 L. 3,000.00, por aeronave.
 
 Otros Derechos N.C.
 
-Licencia por venta en carros repartidores con o sin parlantes dentro y fuera del casco urbano Licencias para bailes, serenatas y otras
+Licencia por venta en carros repartidores con o sin parlantes dentro y fuera del casco urbano
 
-L. 600.00 119-05 Licencias para máquinas eléctricas para venta de refrescos embotellados (mensual) Equipos de sonido, discomóviles y rockolas
+L. 500.00 119-30 Licencias para bailes, serenatas y otras
+
+L. 600.00 119-05 Licencias para máquinas eléctricas para venta de refrescos embotellados (mensual) Licencias máquinas eléctricas para juegos de salón mecánicos infantiles (por mes).
+
+Equipos de sonido, discomóviles y rockolas
+
+L. 50.00 119-99
+
+L. 50.00 119-06
 
 • Comerciales
 
@@ -1477,9 +1529,9 @@ L. 500.00 119-15
 
 L. 600.00 Licencias para canchas de gallo (mediante subasta pública).
 
-Carros repartidores y de distribuidoras de productos (por cada vez que entren al municipio) Camiones Carros Pick Up
+L. 5,000.00 (precio base) 119-05 Carros repartidores y de distribuidoras de productos (por cada vez que entren al municipio) Camiones Carros Pick Up
 
-L. 200.00 Rastras y remolques
+L. 200.00 119-27 Rastras y remolques
 
 L. 200.00
 
@@ -1487,11 +1539,21 @@ L. 200.00 Tasas por servicios servidumbre (bienes públicos)
 
 • Por cada poste que haya colocado o que en el futuro se coloque en el área Municipal, urbana o rural para tendido de cable de cualquier índole se pagará mensualmente.
 
-119-30
+L. 115.00 119-30
 
 • Por el tendido de cable de todo tipo ya sea eléctrico, cable visión, teléfono, etc. que ocupe el espectro municipal se pagará mensualmente.
 
-L. 0.05 por metro lineal Baratillos o Ventas de Carpa Por cada fracción de 15 días para baratillos o ventas tales como: liquidaciones, con publicaciones o no de rebajas de precios y sin perjuicios de los demás Impuestos correspondientes al mes en curso; se cobrará los servicios públicos que la Municipalidad brinde de acuerdo a las siguientes categorías Espectáculos Públicos y Ambulantes Las funciones o diversiones ocasionales de representaciones escénicas al aire libre o cualquier otro espectáculo público fuera de la temporada de día del Amor y la Amistad, Semana Santa, Carnaval, Aniversario de La Ceiba y del Plan de Promoción Turística de La Ceiba, pagarán el impuesto conforme Capitulo III del Impuesto Sobre Industria, Comercio y Servicios del Plan de Arbitrios, además se cobrarán los Servicios Públicos que la Municipalidad brinda de acuerdo a las siguientes categorías:
+L. 0.05 por metro lineal Baratillos o Ventas de Carpa Por cada fracción de 15 días para baratillos o ventas tales como: liquidaciones, con publicaciones o no de rebajas de precios y sin perjuicios de los demás Impuestos correspondientes al mes en curso; se cobrará los servicios públicos que la Municipalidad brinde de acuerdo a las siguientes categorías
+
+• 1ra. Categoría.
+
+• 2da. Categoría.
+
+Espectáculos Públicos y Ambulantes 119-40
+
+L. 500.00
+
+L. 250.00 Las funciones o diversiones ocasionales de representaciones escénicas al aire libre o cualquier otro espectáculo público fuera de la temporada de día del Amor y la Amistad, Semana Santa, Carnaval, Aniversario de La Ceiba y del Plan de Promoción Turística de La Ceiba, pagarán el impuesto conforme Capitulo III del Impuesto Sobre Industria, Comercio y Servicios del Plan de Arbitrios, además se cobrarán los Servicios Públicos que la Municipalidad brinda de acuerdo a las siguientes categorías:
 
 1ra. Categoría (por cada función).
 
@@ -1511,13 +1573,13 @@ L. 200.00 Registro de sus propiedades Constancia para SANAA, Hondutel y ENEE
 
 L. 200.00 Avalúo propiedades, incluyendo constancia
 
-L. 600.00 Constancia de Medidas y Colindancias
+L. 600.00 119-19 Constancia de Medidas y Colindancias
 
 L. 300.00 Plano de Acuerdo a Escritura.
 
 L. 300.00 Tarifas por Servicios de Medición de Terrenos dentro del Perímetro Urbano.
 
-Desde Hasta 0.01 250 L.
+Tabla (Extensión en M2) Desde Hasta 0.01 250 L.
 
 300.00 250.01 500 L.
 
@@ -1555,7 +1617,9 @@ L. 2,000.00 Impresión de información geográfica, (cada hoja)
 
 L. 60.00
 
-L. 500.00 Revisión de plano, elaborado, firmado y calculado por un Profesional para ser certificado por el Departamento Revisión de Plano elaborado, firmado y calculado por un profesional para trámites en el SANAA, ENEE, entre otros (Cada Lote) Nota: Todo trámite de solicitud o constancias de cualquier tipo, debe estar el contribuyente solvente en el pago de los impuestos y tasas con la Municipalidad de La Ceiba, por lo cual debe acompañar su solvencia Municipal junto a su petición.
+L. 500.00 Revisión de plano, elaborado, firmado y calculado por un Profesional para ser certificado por el Departamento
+
+L. 300.00 Revisión de Plano elaborado, firmado y calculado por un profesional para trámites en el SANAA, ENEE, entre otros (Cada Lote) Nota: Todo trámite de solicitud o constancias de cualquier tipo, debe estar el contribuyente solvente en el pago de los impuestos y tasas con la Municipalidad de La Ceiba, por lo cual debe acompañar su solvencia Municipal junto a su petición.
 
 Las constancias tendrán una vigencia de 6 meses a partir de su emisión.
 
@@ -1739,7 +1803,15 @@ L. 1,100.00
 
 L. 2,200.00 Mapa del Departamento de Atlántida 1:200,000
 
-L. 200.00 Mapa por Tema 1:15,000
+L. 200.00
+
+VALOR
+
+(Copias) (Fotocopia)
+
+CONCEPTO DESCRIPCION
+
+Mapa por Tema 1:15,000
 
 L. 500.00
 
@@ -1755,15 +1827,21 @@ L. 2,200.00 Información estadística por Tema Por Hoja impresa
 
 L. 20.00 Información estadística por Tema Por Hoja electrónica
 
-L. 10.00 Anuario Estadístico (Informe Anual fotocopia blanco y negro) CONCEPTO DESCRIPCION Anuario Estadístico (Informe Anual Impreso a colores) Por Hoja
+L. 10.00 Anuario Estadístico (Informe Anual fotocopia blanco y negro) Anuario Estadístico (Informe Anual Impreso a colores) Por Hoja
 
 L. 20.00 Por Hoja
 
-L. 20.00 Según cobertura (precio sujeto a análisis de tiempo, personal involucrado, costos de alimentación según horarios, transporte equipo y materiales a usar NOTA: A los estudiantes debidamente acreditados que requieran de hojas impresas de información. Todo Servicio y Venta que realice la DIEM, será canalizado a través de los Departamentos COBROS POR LA UNIDAD DE TURISMO MUNICIPAL CÓDIGO 119-40
+L. 20.00 Según cobertura (precio sujeto a análisis de tiempo, personal involucrado, costos de alimentación según Para realizar encuestas, estudios de mercado, estudios de casos horarios, transporte equipo y materiales a usar NOTA: A los estudiantes debidamente acreditados que requieran de hojas impresas de información. Todo Servicio y Venta que realice la DIEM, será canalizado a través de los específicos, etc.
+
+Departamentos
+
+COBROS POR LA UNIDAD DE TURISMO MUNICIPAL CÓDIGO
+
+119-40
 
 #### Artículo 95
 
-Artículo 95: Se otorgan a la Unidad de Turismo Municipal las facultades para ejercer el cobro de tarifas por autorización de la realización de actividades de tipo cultural y recreativo dentro del municipio y bajo su competencia y que se detallan exclusivamente en las siguientes tablas: g PUNTOS DE VENTA TOLDOS AMBULANTES ACHINES EVENTOS DE PROMOCION TURISTCA 1,200.00 550.00 330.00 220.00
+Artículo 95: Se otorgan a la Unidad de Turismo Municipal las facultades para ejercer el cobro de tarifas por autorización de la realización de actividades de tipo cultural y recreativo dentro del municipio y bajo su competencia y que se detallan exclusivamente en las siguientes tablas: g PUNTOS DE VENTA TOLDOS AMBULANTES ACHINES DESCRIPCION OTRAS NEGOCIACIONES EVENTOS DE PROMOCION TURISTCA 1,200.00 550.00 330.00 220.00
 
 110.00 400.00 x Mt²
 
@@ -1773,7 +1851,7 @@ FESTIVAL DEL AMOR
 
 110.00 400.00 x Mt²
 
-SEMANA SANTA
+ACTIVIDAD SEMANA SANTA
 
 4,000.00 2,000.00 550.00 440.00
 
@@ -1789,13 +1867,13 @@ UN DIA FESTIVAL NAVIDEÑO PROYECTO
 
 400.00 x Mt²
 
-ACTIVIDAD/TIEMPO PRECIO BASE L. 250,000.00 CATEGORIA 1ERA.
+TIEMPO/ACTIVIDAD PLAZA JUEGOS MECANICOS LA TEMPORADA UN MES ACTIVIDAD/TIEMPO PRECIO BASE L. 250,000.00 CATEGORIA 1ERA.
 
 2DA
 
 3ERA ACTIVIDAD CIRCOS
 
-44,000.00 27,000.00 11,000.00 No incluye alquiler de terreno ni UN MES 33,000.00 16,500.00 7,010.00 T. B PRIVADOS CARÁCTER BENEFICO OTROS Los valores generados por los cobros aquí establecidos deberán ser pagados por el contribuyente íntegramente en la Tesorería Municipal, bajo el mecanismo de cobro establecido al efecto.
+44,000.00 27,000.00 11,000.00 No incluye alquiler de terreno ni T. A UN MES 33,000.00 16,500.00 7,010.00 T. B TIEMPO PRIVADOS servicios básicos Sujeto a negociación CARÁCTER BENEFICO ACTIVIDAD De acuerdo a negociaciones OTROS Los valores generados por los cobros aquí establecidos deberán ser pagados por el contribuyente íntegramente en la Tesorería Municipal, bajo el mecanismo de cobro establecido al efecto.
 
 DESCRIPCIÓN VALOR CÓDIGO
 
@@ -1871,7 +1949,7 @@ TASAS Y SERVICIOS BASE TARIFARIA TARIFA EN L.
 
 ESTADIAS EN INSTALACIONES DE MUELLE DE CABOTAJE MUNICIPAL
 
-1.1 Hasta 12:00 Horas 1.2 De 12:01 a 24:00 Horas 1.3 de 24:01 Horas en adelante manga/hora 5.70 metro eslora o manga/hora 8.40 metro eslora o manga/hora 9.20 1.4 Abarloado hasta 12:00 horas metro eslora/hora 2.85 1.5 Abarloado de 12:01 a 24:00 horas metro eslora/hora 4.20 1.6 Abarloado de 24:01 horas en adelante metro eslora/hora 4.60 2 ANCLAJES (Todos los Buques Excepto Pesqueros en Veda) 2.1 Hasta 120:00 Horas Hora o Fracción 11.40 2.2 De 120:01 Horas en adelante Hora o Fracción 13.80 2.3 Yates y Otros Buques Pesqueros Hora o Fracción 7.80 Pesqueros en Veda (Exceptuados, siempre y cuando no existan servicios prestados en el Puerto de Cabotaje.) Hora o Fracción 8.45 3 DERECHOS DE PASO 3.1 EN MUELLE DE CABOTAJE MUNICIPAL Por Viaje 575.00 3.2 Pesqueros en Periodos de Vedas Por Viaje 960.00 OTRAS EMBARCACIONES INTERNACIONALES (Según Tabla de Toneladas Registro Bruto (TRB) de la Motonave).
+1.1 Hasta 12:00 Horas 1.2 De 12:01 a 24:00 Horas 1.3 de 24:01 Horas en adelante metro eslora o manga/hora 5.70 metro eslora o manga/hora 8.40 metro eslora o manga/hora 9.20 1.4 Abarloado hasta 12:00 horas metro eslora/hora 2.85 1.5 Abarloado de 12:01 a 24:00 horas metro eslora/hora 4.20 1.6 Abarloado de 24:01 horas en adelante metro eslora/hora 4.60 2 ANCLAJES (Todos los Buques Excepto Pesqueros en Veda) 2.1 Hasta 120:00 Horas Hora o Fracción 11.40 2.2 De 120:01 Horas en adelante Hora o Fracción 13.80 2.3 Yates y Otros Buques Pesqueros Hora o Fracción 7.80 Pesqueros en Veda (Exceptuados, siempre y cuando no existan servicios prestados en el Puerto de Cabotaje.) Hora o Fracción 8.45 3 DERECHOS DE PASO 3.1 EN MUELLE DE CABOTAJE MUNICIPAL Por Viaje 575.00 3.2 Pesqueros en Periodos de Vedas Por Viaje 960.00 OTRAS EMBARCACIONES INTERNACIONALES (Según Tabla de Toneladas Registro Bruto (TRB) de la Motonave).
 
 3.3.1 De 1-60 Toneladas Registro Bruto (TBR) Por Viaje 3,700.00 3.3.2 De 61-80 T.R.B.
 
@@ -1951,7 +2029,7 @@ TROCOS MANUALES PEQUEÑOS HASTA 3' PIE UNIDAD
 
 120.00 5.7.2
 
-TROCOS MANUALES MEDIANO DE 3' PIE HASTA 6' PIE DE LARGO UNIDAD 180.00 REMOLQUES TIPO TROCO, PARA CARGA VEHICULAR (CON ACOPLES O MODIFICADOS, GUIADOS POR OTRO VEHICULO) DE 9' PIE O MAS DE LARGO UNIDAD 350.00 5.7.4 MEZCLADORA (CONCRETERA) EN TROCO UNIDAD 120.00 5.7.5 REMOLQUES TIPO TROCOS O DOLLYS HASTA 3' PIES DE LARGO (CARGA VEHICULAR) UNIDAD 250.00 5.7.6 REMOLQUES TIPO TROCOS O DOLLYS DE 3'A 6' PIES DE LARGO (CARGA VEHICULAR) UNIDAD 280.00 5.7.7 REMOLQUES TIPO TROCOS O DOLLYS DE 6' A 9' PIES DE LARGO (CARGA VEHICULAR) UNIDAD 310.00 5.7.8 CUALQUIER OTRO TIPO DE TROCO NO ESPECIFICADO EN ESTE REGIMEN UNIDAD 310.00 5.8 MODULOS, CONTENEDORES, TRAILERS, PLATAFORMAS, CHASIS, LOWBOY, CISTERNAS Y TANQUETAS (SEGÚN SU TIPOLOGIA) SIN CABEZAL 5.8.1 MODULOS DE 20' PIES DE LARGO (CERRADOS O ABIERTOS) UNIDAD 348.00 5.8.2 TANQUE DE PLASTICO PARA ALMACENAMIENTO DE AGUA HASTA 999 GALONES UNIDAD 100.00 5.8.3 TANQUE DE PLASTICO PARA ALMACENAMIENTO DE AGUA MAYOR 1000 GALONES UNIDAD 150.00 5.8.4 BOMBA SURTIDORA DE COMBUSTIBLE PARA GASOLINERA UNIDAD 600.00 5.8.5 TRANFORMADOR DE ENERGÍA UNIDAD 450.00 5.8.6 PANELES SOLARES MAS DE UN METRO CUADRADO METRO CUADRADO 150.00 5.8.7 GENERADOR MENOR A 6 PIES UNIDAD 80.00 5.8.8 GENERADOR DE 6-9 PIES UNIDAD 300.00 5.8.9 GENERADOR DE 10 PIES EN ADELANTE UNIDAD 500.00 MERCANCIAS PELIGROSA EN CILINDRO (GAS LPG, REFRIGERANTE, INDUSTRIAL, CLINICO Y HOSPITALARIO Y OTROS) 5.8.11 TRAILERS, PLATAFORMAS, CHASIS Y LOWBOY DE 40' PIE DE LARGO PARA CARGA GENERAL UNIDAD 485.00 5.8.12 TRAILERS, PLATAFORMAS, CHASIS Y LOWBOY DE 43' PIE DE LARGO PARA CARGA GENERAL UNIDAD 500.00 5.8.13 TRAILERS, PLATAFORMAS, CHASIS Y LOWBOY DE 45' PIE DE LARGO PARA CARGA GENERAL UNIDAD 545.00 5.8.14 CONTENEDOR TIPO PIPA, CISTERNA HASTA 20'PIES DE LARGO DE CARGA PELIGROSA UNIDAD 558.00 5.8.15 CONTENEDOR TIPO PIPA, CISTERNA MAYOR A 20'PIES DE LARGO DE CARGA PELIGROSA UNIDAD 620.00 CUALQUIER OTRO TIPO DE MODULO DE IGUAL O SIMILAR TAMAÑO O VOLUMEN NO ESPECIFICADO EN ESTE REGIMEN UNIDAD 545.00 5.9 VEHICULOS DE TRANSPORTE MARITIMO (SEGÚN SU TIPOLOGIA):
+TROCOS MANUALES MEDIANO DE 3' PIE HASTA 6' PIE DE LARGO UNIDAD 180.00 REMOLQUES TIPO TROCO, PARA CARGA VEHICULAR (CON ACOPLES O MODIFICADOS, GUIADOS POR OTRO VEHICULO) DE 9' PIE O MAS DE LARGO UNIDAD 350.00 5.7.4 MEZCLADORA (CONCRETERA) EN TROCO UNIDAD 120.00 5.7.3 5.7.5 REMOLQUES TIPO TROCOS O DOLLYS HASTA 3' PIES DE LARGO (CARGA VEHICULAR) UNIDAD 250.00 5.7.6 REMOLQUES TIPO TROCOS O DOLLYS DE 3'A 6' PIES DE LARGO (CARGA VEHICULAR) UNIDAD 280.00 5.7.7 REMOLQUES TIPO TROCOS O DOLLYS DE 6' A 9' PIES DE LARGO (CARGA VEHICULAR) UNIDAD 310.00 5.7.8 CUALQUIER OTRO TIPO DE TROCO NO ESPECIFICADO EN ESTE REGIMEN UNIDAD 310.00 5.8 MODULOS, CONTENEDORES, TRAILERS, PLATAFORMAS, CHASIS, LOWBOY, CISTERNAS Y TANQUETAS (SEGÚN SU TIPOLOGIA) SIN CABEZAL 5.8.1 MODULOS DE 20' PIES DE LARGO (CERRADOS O ABIERTOS) UNIDAD 348.00 5.8.2 TANQUE DE PLASTICO PARA ALMACENAMIENTO DE AGUA HASTA 999 GALONES UNIDAD 100.00 5.8.3 TANQUE DE PLASTICO PARA ALMACENAMIENTO DE AGUA MAYOR 1000 GALONES UNIDAD 150.00 5.8.4 BOMBA SURTIDORA DE COMBUSTIBLE PARA GASOLINERA UNIDAD 600.00 5.8.5 TRANFORMADOR DE ENERGÍA UNIDAD 450.00 5.8.6 PANELES SOLARES MAS DE UN METRO CUADRADO METRO CUADRADO 150.00 5.8.7 GENERADOR MENOR A 6 PIES UNIDAD 80.00 5.8.8 GENERADOR DE 6-9 PIES UNIDAD 300.00 5.8.9 GENERADOR DE 10 PIES EN ADELANTE UNIDAD 500.00 MERCANCIAS PELIGROSA EN CILINDRO (GAS LPG, REFRIGERANTE, INDUSTRIAL, CLINICO Y HOSPITALARIO Y OTROS) 5.8.10 POR CADA LIBRA QUE CONTENGA LA UNIDAD 0.50 5.8.11 TRAILERS, PLATAFORMAS, CHASIS Y LOWBOY DE 40' PIE DE LARGO PARA CARGA GENERAL UNIDAD 485.00 5.8.12 TRAILERS, PLATAFORMAS, CHASIS Y LOWBOY DE 43' PIE DE LARGO PARA CARGA GENERAL UNIDAD 500.00 5.8.13 TRAILERS, PLATAFORMAS, CHASIS Y LOWBOY DE 45' PIE DE LARGO PARA CARGA GENERAL UNIDAD 545.00 5.8.14 CONTENEDOR TIPO PIPA, CISTERNA HASTA 20'PIES DE LARGO DE CARGA PELIGROSA UNIDAD 558.00 5.8.15 CONTENEDOR TIPO PIPA, CISTERNA MAYOR A 20'PIES DE LARGO DE CARGA PELIGROSA UNIDAD 620.00 CUALQUIER OTRO TIPO DE MODULO DE IGUAL O SIMILAR TAMAÑO O VOLUMEN NO ESPECIFICADO EN ESTE REGIMEN UNIDAD 545.00 5.8.16 5.9 VEHICULOS DE TRANSPORTE MARITIMO (SEGÚN SU TIPOLOGIA):
 
 5.9.1
 
@@ -2093,7 +2171,7 @@ EN ALMACEN DE 21 DIAS EN ADELANTE MT² POR DÍA
 
 36.00 8.3
 
-SERVICIOS A IMPORTACION/EXPORTACION (AUTOMOVILES Y VEHICULOS EN GENERAL TODO TIPO) 8.3.1 PARTIDA UNICA DE AUTOMOVIL VEHICULO 2,510.00 8.3.2 AUTOMOVIL DE 0 A 3 DIAS LIBRES VEHICULO - 8.3.3 AUTOMOVIL DE 4 A 10 DIAS VEHICULO 246.00 8.3.4 AUTOMOVIL DE 11 A 20 DIAS VEHICULO 517.00 8.3.5 DE 21 DIAS EN ADELANTE VEHICULO 615.00 8.4 SERVICIOS A IMPORTADORES Y EXPORTADORES (CONTENEDORES) 8.4.1 USO AREA POR REVISION KILOGRAMOS 16.25 8.4.2 SOBRE RUEDAS (DE 1 A 20,40, Y 45 PIE DE LARGO) KILOGRAMOS 20.00 8.4.3 MODULO DE 1 A 5 DIAS UNITARIO 518.00 8.4.4 MODULO DE 6 DIAS EN ADELANTE UNITARIO 640.00 8.4.5 RECEPCION Y DESPACHO UNITARIO 665.00 8.5 SOBRE RUEDAS (DE 45 PIE EN ADELANTE) 8.5.1 MODULO DE 1 A 5 DIAS UNITARIO 665.00 8.5.2 MODULO DE 6 DIAS EN ADELANTE UNITARIO 714.00 8.5.3 RECEPCION Y DESPACHO UNITARIO 763.00 8.6 SERVICIOS DE CABOTAJE (RECEPCION Y DESPACHO DE MODULOS) 8.6.1 MODULOS DE CARGA GENERAL DE CABOTAJE 8.6.1.1 RECEPCION Y DESPACHO DE MODULO O CONTENEDOR TIPO CAJA CERRADA UNITARIO 782.00 8.6.1.2 ESTADIA DE MODULO DE 1 A 5 DIAS (POR DIAS Y POR TEUS) UNITARIO 351.00 8.6.1.3 ESTADIA DE MODULO DE 6 DIAS EN ADELANTE (POR DIA Y POR TEUS) UNITARIO 370.00 8.7 SERVICIOS DE CABOTAJE (MERCANCIAS EN ALMACEN GENERAL Y PATIOS PORTUARIOS) 8.7.1 MANEJO DE MERCANCIAS EN ALMACEN GENERAL (MERCADERIAS DE CABOTAJE) 8.7.1.2 EN ALMACEN GENERAL DE 5 A 9 DIAS (MERCADERIA DE CABOTAJE) 8.7.1.3 EN ALMACEN GENERAL DE 10 A 15 DIAS (MERCADERIA DE CABOTAJE) FRACCION 60.00 M³ POR DÍA O FRACCION 66.00 M³ POR DÍA O FRACCION 76.00 8.7.1.4 EN ALMACEN GENERAL DE 16 DIAS EN ADELANTE (MERCADERIA DE CABOTAJE) 8.7.1.5 EN PREDIO NO PAVIMENTADO O (EN PATIO) NO TECHADO (MERCADERIAS DE CABOTAJE) FRACCION 20.00 8.7.1.6 VALOR PALLET UNIDAD 250.00 8.7.1.7 PAQUETERIA (SOBRES, DOCUMENTOS) UNIDAD 10.00 8.7.1.8 CAJA PEQUEÑA (HASTA UN PIE CUADRADO) PIE 15.00 8.7.1.9 CAJA MEDIANA (DE 1 A 2 PIE CUADRADO) PIE 20.00 9 ALQUILER DE EQUIPOS PARA MANEJO DE CARGA EN CABOTAJE Y ADUANA (IMPORTACION/ EXPORTACION).
+SERVICIOS A IMPORTACION/EXPORTACION (AUTOMOVILES Y VEHICULOS EN GENERAL TODO TIPO) 8.3.1 PARTIDA UNICA DE AUTOMOVIL VEHICULO 2,510.00 8.3.2 AUTOMOVIL DE 0 A 3 DIAS LIBRES VEHICULO - 8.3.3 AUTOMOVIL DE 4 A 10 DIAS VEHICULO 246.00 8.3.4 AUTOMOVIL DE 11 A 20 DIAS VEHICULO 517.00 8.3.5 DE 21 DIAS EN ADELANTE VEHICULO 615.00 8.4 SERVICIOS A IMPORTADORES Y EXPORTADORES (CONTENEDORES) 8.4.1 USO AREA POR REVISION KILOGRAMOS 16.25 8.4.2 SOBRE RUEDAS (DE 1 A 20,40, Y 45 PIE DE LARGO) KILOGRAMOS 20.00 8.4.3 MODULO DE 1 A 5 DIAS UNITARIO 518.00 8.4.4 MODULO DE 6 DIAS EN ADELANTE UNITARIO 640.00 8.4.5 RECEPCION Y DESPACHO UNITARIO 665.00 8.5 SOBRE RUEDAS (DE 45 PIE EN ADELANTE) 8.5.1 MODULO DE 1 A 5 DIAS UNITARIO 665.00 8.5.2 MODULO DE 6 DIAS EN ADELANTE UNITARIO 714.00 8.5.3 RECEPCION Y DESPACHO UNITARIO 763.00 8.6 SERVICIOS DE CABOTAJE (RECEPCION Y DESPACHO DE MODULOS) 8.6.1 MODULOS DE CARGA GENERAL DE CABOTAJE 8.6.1.1 RECEPCION Y DESPACHO DE MODULO O CONTENEDOR TIPO CAJA CERRADA UNITARIO 782.00 8.6.1.2 ESTADIA DE MODULO DE 1 A 5 DIAS (POR DIAS Y POR TEUS) UNITARIO 351.00 8.6.1.3 ESTADIA DE MODULO DE 6 DIAS EN ADELANTE (POR DIA Y POR TEUS) UNITARIO 370.00 8.7 SERVICIOS DE CABOTAJE (MERCANCIAS EN ALMACEN GENERAL Y PATIOS PORTUARIOS) 8.7.1 MANEJO DE MERCANCIAS EN ALMACEN GENERAL (MERCADERIAS DE CABOTAJE) 8.7.1.1 EN ALMACEN GENERAL DE 1 A 4 DIAS (MERCADERIA DE CABOTAJE) 8.7.1.2 EN ALMACEN GENERAL DE 5 A 9 DIAS (MERCADERIA DE CABOTAJE) 8.7.1.3 EN ALMACEN GENERAL DE 10 A 15 DIAS (MERCADERIA DE CABOTAJE) MTS³ POR DÍA O FRACCION 60.00 M³ POR DÍA O FRACCION 66.00 M³ POR DÍA O FRACCION 76.00 8.7.1.4 EN ALMACEN GENERAL DE 16 DIAS EN ADELANTE (MERCADERIA DE CABOTAJE) M³ POR DÍA O FRACCION 92.00 8.7.1.5 EN PREDIO NO PAVIMENTADO O (EN PATIO) NO TECHADO (MERCADERIAS DE CABOTAJE) M³ POR DÍA O FRACCION 20.00 8.7.1.6 VALOR PALLET UNIDAD 250.00 8.7.1.7 PAQUETERIA (SOBRES, DOCUMENTOS) UNIDAD 10.00 8.7.1.8 CAJA PEQUEÑA (HASTA UN PIE CUADRADO) PIE 15.00 8.7.1.9 CAJA MEDIANA (DE 1 A 2 PIE CUADRADO) PIE 20.00 9 ALQUILER DE EQUIPOS PARA MANEJO DE CARGA EN CABOTAJE Y ADUANA (IMPORTACION/ EXPORTACION).
 
 9.1
 
@@ -2103,7 +2181,7 @@ RENTA DE EQUIPO DE MONTACARGAS (HYSTER) HORA O FRACCION
 
 RENTA DE PALLET JACK O PALLET TRUCK (TRANSPALETA) HORA O FRACCION 135.00 9.3 RENTA DE TROCO DE USO MANUAL HORA O FRACCION 50.00 10 SUMINISTRO DE ENERGIA ELECTRICA.
 
-SUMINISTRO DE ENERGIA ELECTRICA PRIVADA Y USO DEL GENERADOR ELECTRICO (VENTA POR KILOWAT) SUJETO A CAMBIO POR FLUCTUACIÓN DE PRECIO QUE FIJE LA ENEE 11 LIMPIEZA Y ASEO DE EXPLANADAS Y MUELLES, RETIRO DE BASURA Y DESECHOS EN ZONAS TURISTICAS.
+SUMINISTRO DE ENERGIA ELECTRICA PRIVADA Y USO DEL GENERADOR ELECTRICO (VENTA POR KILOWAT) SUJETO A CAMBIO POR FLUCTUACIÓN DE PRECIO QUE FIJE LA ENEE 10.2 KWT/ HORA 8.00 11 LIMPIEZA Y ASEO DE EXPLANADAS Y MUELLES, RETIRO DE BASURA Y DESECHOS EN ZONAS TURISTICAS.
 
 11.1
 
@@ -2129,17 +2207,39 @@ PAGO DE ESTACIONAMIENTO Y ESTADIAS PARA VEHICULOS Y OTROS EQUIPOS DENTRO DEL REC
 
 13.1
 
-ESTADIA DE VEHICULOS EN AREAS DE ESTACIONAMIENTO DE 121 MIN HASTA 1 DIA DIA O FRACCION 160.00 13.2 ESTADIA DE VEHICULOS EN AREAS DE ESTACIONAMIENTO O CARGA DE 0 A 15 MINS MINUTOS - ESTADIA DE VEHICULOS EN AREAS DE ESTACIONAMIENTO O CARGA DE 16 A 40 MINUTOS MINUTOS 10.00 ESTADIA DE VEHICULOS EN AREAS DE ESTACIONAMIENTO O CARGA DE 41 A 60 MINUTOS MINUTOS 25.00 ESTADIA DE VEHICULOS EN AREAS DE ESTACIONAMIENTO O CARGA DE 61 A 120 MINUTOS MINUTOS 50.00 ESTADIA DE VEHICULOS PEQUEÑOS Y LIVIANOS EN PROCESO DE CARGA O DESCARGA EN EMBARCACIONES DE CABOTAJE NACIONAL, INCLUYEN MOTOCICLETAS TODO TIPO, VEHICULOS ACUATICOS HASTA DE 20 PIE DE LARGO DESCRITOS EN EL PRESENTE REGIMEN TARIFARIO Y DEMAS SIMILARES.
+ESTADIA DE VEHICULOS EN AREAS DE ESTACIONAMIENTO DE 121 MIN HASTA 1 DIA DIA O FRACCION 160.00 13.2 ESTADIA DE VEHICULOS EN AREAS DE ESTACIONAMIENTO O CARGA DE 0 A 15 MINS MINUTOS - ESTADIA DE VEHICULOS EN AREAS DE ESTACIONAMIENTO O CARGA DE 16 A 40 MINUTOS MINUTOS 10.00 13.3 ESTADIA DE VEHICULOS EN AREAS DE ESTACIONAMIENTO O CARGA DE 41 A 60 MINUTOS MINUTOS 25.00 13.4 ESTADIA DE VEHICULOS EN AREAS DE ESTACIONAMIENTO O CARGA DE 61 A 120 MINUTOS MINUTOS 50.00 13.5 ESTADIA DE VEHICULOS PEQUEÑOS Y LIVIANOS EN PROCESO DE CARGA O DESCARGA EN EMBARCACIONES DE CABOTAJE NACIONAL, INCLUYEN MOTOCICLETAS TODO TIPO, VEHICULOS ACUATICOS HASTA DE 20 PIE DE LARGO DESCRITOS EN EL PRESENTE REGIMEN TARIFARIO Y DEMAS SIMILARES.
+
+13.6
+
+DIA O FRACCION
+
+130.00
 
 ESTADIA DE VEHICULOS MEDIANOS, GRANDES Y PESADOS EN PROCESO DE CARGA O DESCARGA EN EMBARCACIONES DE CABOTAJE NACIONAL, INCLUYEN VEHICULOS ACUATICOS MAYORES A 20 PIE DE LARGO, VEHICULOS DE GRAN DIMENSION Y OTROS, DESCRITOS EN EL PRESENTE REGIMEN TARIFARIO.
 
+13.7
+
+DIA O FRACCION
+
+150.00
+
 MODULOS Y SIMILARES EN PATIO DE HASTA 20 PIE DE LARGO DESPUES DE 2 HORAS O MAS, EN LA INSTALACION PORTUARIA O EN PROCESO DE CARGA O DESCARGA EN EMBARCACIONES DE CABOTAJE NACIONAL.
+
+13.8
+
+DIA O FRACCION
+
+225.00
 
 ESTADIA DE MODULOS Y SIMILARES EN PATIO MAYORES A 20 PIE DE LARGO DESPUES DE 2 HORAS O MAS, EN LA INSTALACION PORTUARIA O EN PROCESO DE CARGA O DESCARGA EN EMBARCACIONES DE CABOTAJE NACIONAL.
 
-14
+13.9
 
-TARIFAS POR ARRENDAMIENTO DE TERRENOS CON Y SIN MEJORAS, (ZONA TURISTICA Y AREAS OPERACIONALES) 14.1 ZONAS DE ARRENDAMIENTO, EN AREAS OPERATIVAS PORTUARIAS 14.1.1 AREA (TERRENO) CON LAS MEJORAS YA INCLUIDAS (PROPIEDAD DEL PUERTO) MT² / MES 113.16 14.1.2 AREA (TERRENO) SIN MEJORAS (SOLO CON LOS SERVICIOS BASICOS) MT² / MES 95.50 14.2 ZONA DE ARRENADAMIENTO, EN EL AREA TURISTICA PORTUARIA 14.2.1 AREA (TERRENO) CON LAS MEJORAS YA INCLUIDAS (PROPIEDAD DEL PUERTO) MT² / MES 73.80 14.2.2 AREA (TERRENO) SIN MEJORAS (SOLO CON LOS SERVICIOS BASICOS) MT² / MES 90.00 14.2.3 AREA (TERRENO) CON LAS MEJORAS YA INCLUIDAS (EXCLUSIVO) MT² / MES 450.00 15 TASA POR MULTAS Y RECARGOS PARA EL CONTROL DE ACCESO, PARQUEO, DESECHOS Y RECARGOS 15.1 MULTA A VEHICULOS PEQUEÑOS, MEDIANOS Y GRANDES POR MAL ESTACIONAMIENTO POR INFRACCIÓN 500.00 15.2 MULTA A VEHICULOS PESADOS POR MAL ESTACIONAMIENTO POR INFRACCIÓN 700.00 15.3 MULTA A MOTOCICLETAS POR MAL ESTACIONAMIENTO POR INFRACCIÓN 300.00 15.4 MULTA A PARTICULARES POR DESECHO DE BASURA EN LUGARES NO APTOS POR INFRACCIÓN 500.00 MULTA A EMBARCACIONES POR DESECHO DE BASURA O DERRAME DE ACEITE, COMBUSTIBLE, ETC. EN LUGARES NO APTOS POR INFRACCIÓN 10,000.00 15.6 MULTA POR PERDIDA DE BOLETA DE PARQUEO POR INFRACCIÓN 300.00 15.7 POR HURTO DE ENERGIA ELECTRICA 15.8 POR HURTO DE AGUA A UN ARRENDATARIO
+DIA O FRACCION
+
+385.56 14
+
+TARIFAS POR ARRENDAMIENTO DE TERRENOS CON Y SIN MEJORAS, (ZONA TURISTICA Y AREAS OPERACIONALES) 14.1 ZONAS DE ARRENDAMIENTO, EN AREAS OPERATIVAS PORTUARIAS 14.1.1 AREA (TERRENO) CON LAS MEJORAS YA INCLUIDAS (PROPIEDAD DEL PUERTO) MT² / MES 113.16 14.1.2 AREA (TERRENO) SIN MEJORAS (SOLO CON LOS SERVICIOS BASICOS) MT² / MES 95.50 14.2 ZONA DE ARRENADAMIENTO, EN EL AREA TURISTICA PORTUARIA 14.2.1 AREA (TERRENO) CON LAS MEJORAS YA INCLUIDAS (PROPIEDAD DEL PUERTO) MT² / MES 73.80 14.2.2 AREA (TERRENO) SIN MEJORAS (SOLO CON LOS SERVICIOS BASICOS) MT² / MES 90.00 14.2.3 AREA (TERRENO) CON LAS MEJORAS YA INCLUIDAS (EXCLUSIVO) MT² / MES 450.00 15 TASA POR MULTAS Y RECARGOS PARA EL CONTROL DE ACCESO, PARQUEO, DESECHOS Y RECARGOS 15.1 MULTA A VEHICULOS PEQUEÑOS, MEDIANOS Y GRANDES POR MAL ESTACIONAMIENTO POR INFRACCIÓN 500.00 15.2 MULTA A VEHICULOS PESADOS POR MAL ESTACIONAMIENTO POR INFRACCIÓN 700.00 15.3 MULTA A MOTOCICLETAS POR MAL ESTACIONAMIENTO POR INFRACCIÓN 300.00 15.4 MULTA A PARTICULARES POR DESECHO DE BASURA EN LUGARES NO APTOS POR INFRACCIÓN 500.00 MULTA A EMBARCACIONES POR DESECHO DE BASURA O DERRAME DE ACEITE, COMBUSTIBLE, ETC. EN LUGARES NO APTOS POR INFRACCIÓN 10,000.00 15.6 MULTA POR PERDIDA DE BOLETA DE PARQUEO POR INFRACCIÓN 300.00 15.5 15.7 POR HURTO DE ENERGIA ELECTRICA Se calculará un promedio y se le sumará un recargo del 30% 15.8 POR HURTO DE AGUA A UN ARRENDATARIO
 
 500.00 más un recargo del 30% 15.9
 
@@ -2155,19 +2255,23 @@ TASA DE PESAJE PARA VEHICULOS, REMOLQUES Y CAMIONES POR LIBRA 0.01 NOTAS:
 
 Toda empresa que haga uso de los predios, espejo de agua, canal de acceso del Puerto de Cabotaje o se le otorgue cualquier tipo de servicio por parte de este, al terminar el año fiscal deberá estar al día, con los saldos adeudados, en caso contrario el Departamento de Tributación Municipal, no le extenderá el permiso de operación o su renovación, por lo tanto, el finiquito extendido por el Puerto de Cabotaje, es requisito indispensable para tal efecto.
 
-Todo usuario, que se atrase en el pago de cualquier servicio, uso o arrendamiento se le aplicara un recargo del dos punto cinco por ciento (2.5%), en concepto de daños y perjuicio por mora.
+1.- Todo usuario, que se atrase en el pago de cualquier servicio, uso o arrendamiento se le aplicara un recargo del dos punto cinco por ciento (2.5%), en concepto de daños y perjuicio por mora.
 
-Todo arrendatario ya sea en área turística u operativa, que abandone el predio rentado por un lapso de tres meses consecutivos, sin efectuar ningún pago, previo a dos requerimientos de cobro por medios telefónico, electrónico, escrito, publicitario, tabla de avisos de la Municipalidad de La Ceiba, etc. sin tener respuesta, los bienes o mejoras que se encuentren en el predio, quedaran a favor de la Comisión Interinstitucional de Transición del Muelle de Cabotaje (C.I.T.M.C.), se iniciara el proceso administrativo y legal correspondiente.
+2.- Todo arrendatario ya sea en área turística u operativa, que abandone el predio rentado por un lapso de tres meses consecutivos, sin efectuar ningún pago, previo a dos requerimientos de cobro por medios telefónico, electrónico, escrito, publicitario, tabla de avisos de la Municipalidad de La Ceiba, etc. sin tener respuesta, los bienes o mejoras que se encuentren en el predio, quedaran a favor de la Comisión Interinstitucional de Transición del Muelle de Cabotaje (C.I.T.M.C.), se iniciara el proceso administrativo y legal correspondiente.
 
-Toda embarcación que haga uso de las instalaciones Portuarias o se le otorgue cualquier tipo de servicio por parte del Muelle de Cabotaje, que zarpe de las instalaciones propias o de cualquier Muelle o Dique particular, sin haber pagado lo adeudado por los servicios ofrecidos, se le aplicara sin distinción alguna un 30% de recargo sobre el saldo adeudado.
+3.- Toda embarcación que haga uso de las instalaciones Portuarias o se le otorgue cualquier tipo de servicio por parte del Muelle de Cabotaje, que zarpe de las instalaciones propias o de cualquier Muelle o Dique particular, sin haber pagado lo adeudado por los servicios ofrecidos, se le aplicara sin distinción alguna un 30% de recargo sobre el saldo adeudado.
 
-Todo tramite de requerimientos, emplazamientos, citaciones y notificaciones, que resulte de cualquier acto que afecten los intereses del Muelle de Cabotaje, se efectuara por medio de la Secretaría de la Comisión Interinstitucional de Transición del Muelle de Cabotaje.
+4.- Todo tramite de requerimientos, emplazamientos, citaciones y notificaciones, que resulte de cualquier acto que afecten los intereses del Muelle de Cabotaje, se efectuara por medio de la Secretaría de la Comisión Interinstitucional de Transición del Muelle de Cabotaje.
+
+5.-
 
 MUELLE PARTICULAR:
 
 N°
 
 SERVICIOS BASE TARIFARIA TARIFA EN L.
+
+1 DERECHOS DE PASO
 
 1.1 EN MUELLES PARTICULARES DE 0-24 m.
 
@@ -2189,7 +2293,7 @@ Por Viaje 4,500.00 1.4 EN MUELLES PARTICULARES DE 42.01 m en adelante Por Viaje 
 
 Por Viaje 7,400.00
 
-2.3 De 81 T.B.R. En Adelante Por Viaje 13,300.00 2.4 EMBARCACIONES DE CABOTAJE E INTERNACIONALES M³ 117.00 3.1 MERCANCIAS GENERALES EN ENTREGA MUELLE PARTICULAR TM/FR 30.50 PERMISOS DE OPERACIÓN CÓDIGO 119-21
+2.3 De 81 T.B.R. En Adelante Por Viaje 13,300.00 2.4 EMBARCACIONES DE CABOTAJE E INTERNACIONALES M³ 117.00 3 TONELADAS METRICAS 3.1 MERCANCIAS GENERALES EN ENTREGA MUELLE PARTICULAR TM/FR 30.50 PERMISOS DE OPERACIÓN CÓDIGO 119-21
 
 #### Artículo 97
 
@@ -2205,7 +2309,7 @@ Permiso de Operación para nuevos negocios Mensualidad 0.01 15,000.00 10.00 15,0
 
 0.25 por millar Nota: Para años anteriores, se aplicará la Tabla del Artículo 63.
 
-La Municipalidad se reservará el derecho de otorgar o denegar el permiso de operación, cuando así convenga a sus intereses y a los de la población del municipio de La Ceiba. Así mismo también podrá cancelar o no renovar el permiso de operación que haya sido otorgado a un contribuyente, debiendo guardarse las medidas legales que apliquen.
+Por declaración La Municipalidad se reservará el derecho de otorgar o denegar el permiso de operación, cuando así convenga a sus intereses y a los de la población del municipio de La Ceiba. Así mismo también podrá cancelar o no renovar el permiso de operación que haya sido otorgado a un contribuyente, debiendo guardarse las medidas legales que apliquen.
 
 PERMISOS DE OPERACIÓN ESPECIALES CÓDIGO 119-21
 
@@ -2229,7 +2333,13 @@ L. 100.00 Ruleta (por cada juego)
 
 L. 300.00 Black Jack (por cada mesa)
 
-L. 1,700.00 Máquinas tragamonedas no usadas en casino y que el premio es moneda (0.20 y 0,50 ctvs.) Máquinas tragamonedas usadas en casa de juegos de niños y adolescentes TASAS IMPUESTAS POR EL DEPARTAMENTO DE JUSTICIA MUNICIPAL
+L. 1,700.00 Máquinas tragamonedas no usadas en casino y que el premio es moneda (0.20 y 0,50 ctvs.) ´ ´
+
+L. 400.00 Máquinas tragamonedas usadas en casa de juegos de niños y adolescentes
+
+L. 50.00
+
+TASAS IMPUESTAS POR EL DEPARTAMENTO DE JUSTICIA MUNICIPAL
 
 #### Artículo 99
 
@@ -2241,7 +2351,7 @@ No Concepto Valor Requisito Código L1,000.00
 
 • Copia del Documento Nacional de Identificación (DNI)
 
-• Solvencia municipal No Concepto Valor Requisito Código 2 Registro de Armas y Renovación 119-12
+• Solvencia municipal 1 Matriculas de fierros 119-07 No Concepto Valor Requisito Código 2 Registro de Armas y Renovación 119-12
 
 L. 200.00
 
@@ -2285,13 +2395,13 @@ L. 200.00 119-44
 
 • Copia del Documento Nacional de Identificación
 
-(DNI) del comprador
+(DNI) del comprador Desde L.240.00 dependiendo de ubicación 5 Permisos provisionales 119-45
 
 • Solicitud por escrito original y una copia suficientemente detallada.
 
 • Copia del Documento Nacional de Identificación (DNI)
 
-• Solvencia municipal
+• Solvencia municipal 6 Permisos para eventos 119-40
 
 L. 200.00
 
@@ -2305,6 +2415,8 @@ Eventos en colonias.
 
 • Traer permiso del patronato.
 
+7 Permisos para carpas Desde L.250.00 dependiendo de la ubicación 119-40
+
 • Solicitud por escrito 2 copias suficientemente detallado.
 
 • Copia del Documento Nacional de Identificación (DNI)
@@ -2312,6 +2424,8 @@ Eventos en colonias.
 • Solvencia municipal o constancia de tributación.
 
 Permiso de operación para empresa.
+
+8 Registro de contratos de arrendamiento 119-47
 
 L. 200.00
 
@@ -2399,7 +2513,13 @@ Artículo 103: Constancia Ambiental para Trámite de Permisos de Construcción: 
 
 APERTURA Y RENOVACIÓN DE NEGOCIO OBSERVACIONES VALOR TASA AMBIENTAL L.500.00 – L. 2,000.00 Por emisión de Constancia Ambiental emitida posterior a la inspección.
 
-Proyectos No Categorizables #2 (Mediana Magnitud a Punto de Partida de Tabla de Categorización) Constancia para permiso de demolición, los contribuyentes que soliciten permisos de demolición de estructuras de concreto, deberán pagar un valor de cinco (5) lempiras por M2 de demolición y todo el material excedente será depositado en los sitios u obras sociales que determine la Gerencia Ambiental Municipal.
+Proyectos No Categorizables #2 (Mediana Magnitud a Punto de Partida de Tabla de Categorización) Proyectos No Categorizables #1:
+
+(Baja a Mediana Magnitud)
+
+L. 2,500.00 Por emisión de constancia Ambiental.
+
+Constancia para permiso de demolición, los contribuyentes que soliciten permisos de demolición de estructuras de concreto, deberán pagar un valor de cinco (5) lempiras por M2 de demolición y todo el material excedente será depositado en los sitios u obras sociales que determine la Gerencia Ambiental Municipal.
 
 #### Artículo 104
 
@@ -2407,7 +2527,7 @@ Artículo 104: Socialización de Proyectos para la Obtención de la Licencia Amb
 
 CONCEPTO VALOR OBSERVACIONES
 
-1 Proyectos categoría III
+No 1 Proyectos categoría III
 
 L. 30,000.00 Para la realización del respectivo cabildo abierto, además incluye emisión de Certificación de Punto de Acta de Corporación Municipal.
 
@@ -2667,11 +2787,25 @@ L. 6,000.00 Muerto 1-12 pulgadas de diámetro
 
 L. 600.00 Muerto mayor 12 pulgadas diámetro
 
-L. 1,200.00 Maderables No Tradicionales:
+L. 1,200.00 Caoba, Redondo, Cedro, Cedrillo, Huesito, Varillo y otros Maderables No Tradicionales:
 
 ESPECIES ESPECIFICACIONES VALOR
 
-1 a 2 pulgadas de diámetro 13 a 25 pulgadas de diámetro 26 a 40 pulgadas de diámetro 41 a 60 pulgadas de diámetro Mayor a 60 pulgadas de diámetro Muerto 1-12 pulgadas de diámetro Muerto mayor 12 pulgadas diámetro Ornamentales Entre 1 a 12 pulgadas Mayor 12 Pulg. (especie en veda)
+1 a 2 pulgadas de diámetro 13 a 25 pulgadas de diámetro 26 a 40 pulgadas de diámetro 41 a 60 pulgadas de diámetro Mayor a 60 pulgadas de diámetro Muerto 1-12 pulgadas de diámetro Muerto San Juan, Guayabilla y otras especies
+
+L. 400.00
+
+L. 800.00
+
+L. 1,000.00
+
+L. 1,200.00
+
+L. 1,400.00
+
+L. 400.00
+
+L. 600.00 mayor 12 pulgadas diámetro Ornamentales Entre 1 a 12 pulgadas Mayor 12 Pulg. (especie en veda)
 
 L. 100.00
 
@@ -2685,7 +2819,13 @@ L. 600.00 Maderables (especies en veda)
 
 L. 3,500.00
 
-L. 5,500.00 Otras especies nativas y exóticas Menor de 25 años (1-12 Pulg. DAP) Menor de 25 años (mayor 12 Pulg.) Entre 1 a 12 pulgadas de diámetro Entre 13 y 20 pulgadas de diámetro Más de 20 pulgadas de diámetro Los permisos otorgados en la zona rural tendrán un incremento del 30% del valor del permiso por corte cuando no estén comprendidos dentro de un plan de manejo forestal otorgado por el ICF.
+L. 5,500.00 Otras especies nativas y exóticas Menor de 25 años (1-12 Pulg. DAP) Menor de 25 años (mayor 12 Pulg.) Entre 1 a 12 pulgadas de diámetro Entre 13 y 20 pulgadas de diámetro Más de 20 pulgadas de diámetro
+
+L. 100.00
+
+L. 300.00
+
+L. 1,000.00 Los permisos otorgados en la zona rural tendrán un incremento del 30% del valor del permiso por corte cuando no estén comprendidos dentro de un plan de manejo forestal otorgado por el ICF.
 
 Tarifa por aprovechamiento No Comercial Para especies de Redondo, caoba y cedro se valoran en: L. 660.00 el m³ y otras especies L. 230.00 por m³. y para el cálculo del volumen en metros cúbicos se aplicará la formula.
 
@@ -2729,7 +2869,7 @@ Desmonte y descapote de terreno
 
 L. 5.00 / por MT2 y
 
-L. 5,000.00 por hectárea Corte, relleno y nivelación de LICENCIAS DE APROVECHAMIENTO Y TASAS DE EXTRACCIÓN DE AGUA CÓDIGO 119-38
+L. 5,000.00 por hectárea Corte, relleno y nivelación de terreno LICENCIAS DE APROVECHAMIENTO Y TASAS DE EXTRACCIÓN DE AGUA CÓDIGO 119-38
 
 #### Artículo 106
 
@@ -2747,7 +2887,9 @@ Quien proyecte la perforación, ya sea para uso comercial e industrial, debe rea
 
 3. Declaración Jurada del proponente, mediante la cual asegure que toda la información presentada es verdadera.
 
-4. Dictamen Técnico de la Oficina Municipal de Agua y Saneamiento (OMASAN). La Licencia de Aprovechamiento de Aguas Subterráneas tendrá un valor de L. 3,000.00 a L.10,000.00 (Tres Mil Lempiras a Diez Mil Lempiras) para el sector Comercial-Urbanístico y L. 15,000.00 (Quince Mil Lempiras) para el sector industrial.
+4. Dictamen Técnico de la Oficina Municipal de Agua y Saneamiento (OMASAN). La Licencia de Aprovechamiento de Aguas Subterráneas tendrá
+
+L. 5.00 / por metro cubico ´ un valor de L. 3,000.00 a L.10,000.00 (Tres Mil Lempiras a Diez Mil Lempiras) para el sector Comercial-Urbanístico y L. 15,000.00 (Quince Mil Lempiras) para el sector industrial.
 
 #### Artículo 108
 
@@ -2789,17 +2931,23 @@ Artículo 110: La Gerencia Ambiental Municipal (GAM), aplicará medida compensat
 
 Categoría Descripción de Proyecto Arancel Categoría 1 Proyectos Obras o actividades consideradas de bajo impacto ambiental potencial o bajo riesgo ambiental.
 
-Categoría 2 Proyectos Obras o actividades consideradas de moderado impacto ambiental potencial o moderado riesgo ambiental.
+L. 10,000.00 Categoría 2 Proyectos Obras o actividades consideradas de moderado impacto ambiental potencial o moderado riesgo ambiental.
 
-Categoría 3 Proyectos Obras o actividades consideradas de alto impacto ambiental potencial o alto riesgo ambiental.
+L. 20,000.00 Categoría 3 Proyectos Obras o actividades consideradas de alto impacto ambiental potencial o alto riesgo ambiental.
 
-Categoría 4 Proyectos Obras o actividades consideradas de muy alto impacto ambiental potencial o muy alto riesgo ambiental El incumplimiento de la Medida de Compensación Ambiental Anual, será asignado en su valor monetario al permiso de operación del siguiente periodo fiscal.
+L. 30,000.00 Categoría 4 Proyectos Obras o actividades consideradas de muy alto impacto ambiental potencial o muy alto riesgo ambiental
+
+L. 40,000.00 El incumplimiento de la Medida de Compensación Ambiental Anual, será asignado en su valor monetario al permiso de operación del siguiente periodo fiscal.
 
 Sanciones por corte y poda de árboles sin la Autorización de la Gerencia Ambiental Municipal.
 
 CÓDIGO 120-05 ESPECIES ESPECIFICACIONES VALOR
 
 Maderables No Comerciales Menor o igual a 15 centímetros Mayor a 15 centímetros Árbol Muerto
+
+L. 600.00
+
+L. 2,000.00
 
 L. 400.00 Comercial Menor o igual a 15 centímetros Mayor a 15 centímetros Árbol Muerto
 
@@ -2815,9 +2963,21 @@ L. 1,000.00
 
 L. 1,000.00 Maderables (especies en veda) Menor o igual a 30 centímetros Mayor de 30 centímetros Muerto o de alto riesgo
 
+L. 5,000.00
+
+L. 10,000.00
+
 L. 5,000.00 Históricos Histórica especie en veda Árbol Muerto
 
-L. 5,000.00 Otras especies nativas y exóticas Menor o igual a 15 centímetros Mayor a 15 centímetros Árbol Muerto Sanción por Poda sin el Respectivo Permiso CÓDIGO 120-05 ESPECIE VALOR Frutal
+L. 25,000.00
+
+L. 5,000.00 Otras especies nativas y exóticas Menor o igual a 15 centímetros Mayor a 15 centímetros Árbol Muerto
+
+L. 1,500.00
+
+L. 5,000.00
+
+L. 1,000.00 Sanción por Poda sin el Respectivo Permiso CÓDIGO 120-05 ESPECIE VALOR Frutal
 
 L. 1,000.00 Maderables
 
@@ -2863,15 +3023,23 @@ Se determina aplicar un rango entre un mínimo
 
 9. Realizar actividades contempladas en la Tabla de Categorización de la SERNA, sin contar con la CONSTANCIA AMBIENTAL de la Gerencia Ambiental Municipal, como principal requisito en el término municipal.
 
-10. Transporte de material pétreo no metálico (tierra, grava, arena, cascajo, piedra), se aplicará de forma individual por volqueta.
+10. Transporte de material pétreo no metálico (tierra, LEVES de:
+
+Un mil Lempiras (L.1,000.00) y un máximo de Setenta Mil Lempiras (L.70, 000.00). grava, arena, cascajo, piedra), se aplicará de forma individual por volqueta.
 
 TIPO DESCRIPCION SANCION
 
-Se define aplicar un rango entre
+´ ´ Se define aplicar un rango entre
 
-a) La reincidencia en la Comisión de una infracción leve, constituirá unas infracciones graves.
+a) La reincidencia en la Comisión de una infracción leve, un minino de: constituirá unas infracciones graves.
 
-b) Operar sin Licencia Ambiental, o que la misma se Doscientos Mil Lempiras (L.200,000.00 Conforme a la naturaleza del caso.
+INFRACCIONES GRAVES
+
+Setenta Mil
+
+b) Operar sin Licencia Ambiental, o que la misma se encuentre vencida.
+
+Lempiras (L.70,000.00 y un máximo de Doscientos Mil Lempiras (L.200,000.00 Conforme a la naturaleza del caso.
 
 ´ ´
 
@@ -2881,15 +3049,15 @@ a) Instalar antenas de telefonía móvil, fija, de radiodifusión, de televisió
 
 b) No acatar las resoluciones, dictámenes y disposiciones emitidas por Gerencia Ambiental Municipal.
 
-c) Descargar aguas residuales industriales, negras y servidas, a drenajes naturales, ríos, calles, solares baldíos, áreas verdes, derechos de vías, carreteras y otros lugares prohibidos, sin que cumpla con los parámetros de calidad que exige la Norma Técnica Nacional para la Descarga de Aguas Residuales a cuerpo receptores y alcantarillado sanitario.
+c) Descargar aguas residuales industriales, negras y INFRACCIONES Se establece aplicar un rango entre un mínimo servidas, a drenajes naturales, ríos, calles, solares baldíos, áreas verdes, derechos de vías, carreteras y otros lugares prohibidos, sin que cumpla con los parámetros de calidad que exige la Norma Técnica Nacional para la Descarga de Aguas Residuales a cuerpo receptores y alcantarillado sanitario.
 
-d) Extraer o transportar tierra, arena, piedra y otros materiales pétreos no metálicos, sin el debido permiso de la Gerencia Ambiental Municipal.
+d) Extraer o transportar tierra, arena, piedra y otros MUY GRAVES Doscientos Mil Lempiras (L.200,000.00) y un máximo de Un Millón de Lempiras (L.1,000,000.00), materiales pétreos no metálicos, sin el debido permiso de la Gerencia Ambiental Municipal.
 
 e) Quemar y arrojar desechos sólidos, residuos de construcción u otro tipo de material por parte de las empresas industriales en calles, solares baldíos, áreas verdes, ríos, lagunas, mares, derechos de vías, carreteras y otros lugares prohibidos.
 
-f) Realizar remoción de tierra y aperturas de calles en terrenos públicos y privados, sin la respectiva autorización de la Gerencia Ambiental Municipal.
+f) Realizar remoción de tierra y aperturas de calles en Considerando la naturaleza del caso. terrenos públicos y privados, sin la respectiva autorización de la Gerencia Ambiental Municipal.
 
-g) Arrojar y descargar desechos sólidos e hidrocarburos
+g) Arrojar y descargar desechos sólidos e hidrocarburos al mar.
 
 #### Artículo 112
 
@@ -2903,7 +3071,7 @@ Grado de Efecto de Humanos Zona Rango en Ruido dB (A) Moderado Ruido Común Come
 
 7:00 p.m. a 7:00 a.m.
 
-Menor 70 Mayor 60 Mayor Alto Molestia Moderada a Grave Comercial Industrial Residencial 1 Todas 70 a 85 60 a 75 55 a 70 Muy Alto Molestia Grave con riesgo Multa deL.500.00 y decomiso de equipo o cese de actividades hasta solucionar el problema.
+Menor 70 Mayor 60 Mayor Alto Molestia Moderada a Grave Comercial Industrial Residencial 1 Todas 70 a 85 60 a 75 55 a 70 Muy Alto Molestia Grave con riesgo Nivel Aceptable Multa deL.500.00 y decomiso de equipo o cese de actividades hasta solucionar el problema.
 
 7:00 a.m. a 7:00 p.m.
 
@@ -2917,7 +3085,13 @@ Multa L.
 
 1,000.00 y decomiso de equipo o cese de actividades hasta solucionar el problema.
 
-Todas Niveles que sobrepase n los límites superiores en B Todas 95 a 140 Basada exposición de 8 horas ambiente laboral, permitido nivel ambiente externo CASOS ESPECIALES En caso de actividades ocasionales, familiares o sociales Promedio de 70 y picos de 75 7:00 a.m. a 12:00 m.
+Todas Niveles que sobrepase n los límites superiores en B Todas 95 a 140 Basada exposición de 8 horas ambiente laboral, permitido nivel ambiente externo Ensordecedor Riesgo grave de pérdida de audición Cese inmediato de actividades y/o decomiso equipo hasta solucionar el problema más multa de L.
+
+3,000.00
+
+CASOS ESPECIALES
+
+En caso de actividades ocasionales, familiares o sociales Promedio de 70 y picos de 75 7:00 a.m. a 12:00 m.
 
 Si excede los rangos establecidos multa L.
 
@@ -2929,7 +3103,7 @@ Hasta 95 Db A) a1:00 m desde la fuente en el área laboral trabajadores con prot
 
 Los niveles de ruido cuando el equipo este en uso no sobrepasaran 80 DB(A) a 1:00 m, fuera del área laboral considerando que son actividades Temporales En los demás casos y en horas nocturnas está sujeto a lo establecido en A, B, C y D.
 
-Nota: Las mediciones de los decibeles se harán a una distancia de 5 pies de la puerta principal de acceso de la vivienda o edificio de donde se origina la fuente de sonido.
+Equipo de construcción de Obras Públicas y Privadas ´ Nota: Las mediciones de los decibeles se harán a una distancia de 5 pies de la puerta principal de acceso de la vivienda o edificio de donde se origina la fuente de sonido.
 
 Descripción Valor/día Unidad Costo mensual /unidad Costo año / Unidad Parlantes fijos móviles
 
@@ -2955,7 +3129,15 @@ L. 800.00
 
 PERSONA JURÍDICA
 
-Motosierras modelos menores a 051 Motosierras modelos mayores de 051 EXTRACCIÓN Y APROVECHAMIENTO DE MATERIAL PÉTREO NO METÁLICO (Arena, piedra, grava, cascajo y pizarra):
+Motosierras modelos menores a 051 Motosierras modelos mayores de 051
+
+L. 1,000.00
+
+L. 1,300.00
+
+EXTRACCIÓN Y APROVECHAMIENTO DE MATERIAL PÉTREO NO METÁLICO
+
+(Arena, piedra, grava, cascajo y pizarra):
 
 CÓDIGO 119-28
 
@@ -3043,7 +3225,7 @@ CUADRO TABLA DE COSTOS DE OBRA
 
 No.
 
-Descripción Unidad Costo Base Tasa
+Descripción Unidad Costo Base Tasa ´
 
 EDIFICIOS DE UN O MAS NIVELES
 
@@ -3061,7 +3243,7 @@ Nivel para estacionamiento de vehículos.
 
 M2
 
-L. 6,000.00 1% Sótano para estacionamiento de vehículos.
+L. 6,000.00 1% 3 Sótano para estacionamiento de vehículos.
 
 M2
 
@@ -3069,11 +3251,13 @@ L. 8,500.00 1%
 
 VIVIENDA UNIFAMILIAR
 
-Vivienda de Interés Social (De acuerdo a área de 65.00 M2 Vivienda de área hasta 65.00 M2.
+Vivienda de Interés Social (De acuerdo a decreto de CONVIVIENDA) hasta un área de 65.00 M2
+
+L. 1.00 Vivienda de área hasta 65.00 M2.
 
 M2
 
-L. 8,500.00 1% Vivienda de 65.01 M2 hasta 100.00 M2.
+L. 8,500.00 1% 4 Vivienda de 65.01 M2 hasta 100.00 M2.
 
 M2
 
@@ -3091,7 +3275,7 @@ EDIFICIOS DE BODEGAS / INSTALACIONES INDUSTRIALES
 
 Cualquier edificio con este uso M2
 
-L. 7,000.00 1.5% Cualquier edificio con este uso (Con Mezanine) M2
+L. 7,000.00 1.5% 5 Cualquier edificio con este uso (Con Mezanine) M2
 
 L. 7,500.00 1.5% 6
 
@@ -3111,7 +3295,7 @@ L. 600.00 1% Cerco permanente (Material Indistinto), con una altura de 3.01 M2 o
 
 M2
 
-L. 650.00 1% Muro de Contención.
+L. 650.00 1% 7 Muro de Contención.
 
 M2
 
@@ -3165,11 +3349,11 @@ Valor según metro cuadrado construido de la presente tabla.
 
 Uso residencial.
 
-M2 10 Valor según metro cuadrado construido de la presente tabla.
+M2 10 1% Valor según metro cuadrado construido de la presente tabla.
 
 Uso no residencial.
 
-M2 La regularización está sujeta al pago de la tasa y multa correspondiente.
+M2 La regularización está sujeta al pago de 1% la tasa y multa correspondiente.
 
 2% del presupuesto total del proyecto.
 
@@ -3179,9 +3363,13 @@ Constancias de Zonificación/Compatibilidad
 
 L. 300.00 Constancia de Directrices de Diseño
 
-L. 300.00 Constancia para desmembrar lotes, seria para autorizar el desemembramiento conforme a las medidas minimas ya establecidas en el Plan ´ 12 REVISION DE ANTEPROYECTOS Para todos los usos, obra nueva. Aplica a aplicaciones y remodelaciones mayores a 100 M2. No aplica a vivienda unifamiliar, obras complementarias y modificaciones de proyecto.
+L. 300.00 11 Constancia para desmembrar lotes, seria para autorizar el desemembramiento conforme a las medidas minimas ya establecidas en el Plan Regulador ´ L.1,000.00 12 REVISION DE ANTEPROYECTOS Para todos los usos, obra nueva. Aplica a aplicaciones y remodelaciones mayores a 100 De 1.00 M2 a 1500 M2.
 
-De 1500.01 M2 a De 3,000.01 M2 en adelante.
+L 1,500.00 M2. No aplica a vivienda unifamiliar, obras complementarias y modificaciones de proyecto.
+
+De 1500.01 M2 a 3000 M2.
+
+L 2,000.00 De 3,000.01 M2 en adelante.
 
 L 2,500.00 Nota: * 1.5% aplica cuando la construccion exceda de más de 2 modulos habitacionales en un mismo lote.
 
@@ -3455,7 +3643,9 @@ Constancias Valor L.
 
 L. 300.00 2 Constancia de directrices de diseño
 
-L. 300.00 3 Constancia de directrices de diseño más Plano 4 Revisión de anteproyectos urbanísticos
+L. 300.00 3 Constancia de directrices de diseño más Plano
+
+L. 1,000.00 4 Revisión de anteproyectos urbanísticos
 
 L. 1,000.00
 
@@ -3553,9 +3743,27 @@ C. INVENTARIO DE RÓTULOS: Para la renovación de la autorización de instalaci�
 
 Los rótulos, vallas, carteles, avisos y propaganda de cualquier tipo pagarán por una sola vez y por anticipado el permiso de instalación y anualmente por el derecho de permanencia de acuerdo a la siguiente tabla:
 
-´ No. TIPO DE ROTULO, VALLA O PUBLICIDAD Permiso de Instalación Permiso de Permanencia 1 Dibujados o pintados al edificio mayor a 3 mts2 (Anual) 2 Rótulos luminosos ornamentales ubicados en cualquier parte autorizada de la ciudad 3 Rótulos NO luminosos menores a 3 metros (Anual por mt2) 4 Rótulos NO luminosos mayores a 3 metros (Anual por mt2) 5 Vallas publicitarias, unipolares, carteles y avisos colocados en lugares diferentes al que ocupa el establecimiento anunciante (mt2) No aplica
+´ No. TIPO DE ROTULO, VALLA O PUBLICIDAD Permiso de Instalación Permiso de Permanencia 1 Dibujados o pintados al edificio mayor a 3 mts2 (Anual)
 
-L. 100.00 por unidad 7 Pantallas digitales, electrónicas o eléctricas (Anual por mt2 o fracción) 9 Rótulos micro perforados (Anual por Mt2) L.200.00 M2
+L. 10 M2
+
+L. 600.00 M2 2 Rótulos luminosos ornamentales ubicados en cualquier parte autorizada de la ciudad L.400.00 M2
+
+L. 800.00 M2 3 Rótulos NO luminosos menores a 3 metros (Anual por mt2) L.200.00 Menores de 3M2 por unidad
+
+L. 200.00 M2 4 Rótulos NO luminosos mayores a 3 metros (Anual por mt2) L.400.00 M2
+
+L. 800.00 M2 5 Vallas publicitarias, unipolares, carteles y avisos colocados en lugares diferentes al que ocupa el establecimiento anunciante (mt2) 6 Permanencia por estructura del rotulo en espacio público (Mensualmente)
+
+L. 400.00 M2
+
+L. 400.00 M2 No aplica
+
+L. 100.00 por unidad 7 Pantallas digitales, electrónicas o eléctricas (Anual por mt2 o fracción) ´ 8 La propaganda colocada sobre las marquesinas, toldos y sombrillitas de edificaciones (Anual por Mt2 o fracción) L1,000.00 M2 L1,000.00 M2
+
+L. 600.00 M2
+
+L. 600.00 M2 9 Rótulos micro perforados (Anual por Mt2) L.200.00 M2
 
 L. 200.00 M2 10 Rótulos Móviles (vehículos) No paga
 
@@ -3567,13 +3775,17 @@ L. 400.00 por unidad 13 Publicidad de cualquier otro material (Anual)
 
 L. 200.00 M2
 
-L. 200.00 M2 14 Por la distribución de hojas volantes (Por cada cien volantes) 15 Por publicidad en mobiliario urbano y todo aquello que sea autorizable en el espacio público (Anual por Mt2)
+L. 200.00 M2 14 Por la distribución de hojas volantes (Por cada cien volantes) No paga
+
+L. 20.00 15 Por publicidad en mobiliario urbano y todo aquello que sea autorizable en el espacio público (Anual por Mt2) 16 Conjunto de paraderos con dos Mupis No paga
+
+L. 300.00 M2
 
 L. 3,000 M2 L.2,000.00 tasa única 17 Mupi individual
 
 L. 1,000 M2
 
-L. 500.00 m2 18 Mantas o pancartas publicitarias dos semanas Por día L. 300, 19 Mantas o pancartas publicitarias un mes Por día L.500 por mes L.100 Toda Publicidad que se pretenda instalar dentro del Centro Histórico deben de cumplir con la normativa del IHAH.
+L. 500.00 m2 18 Mantas o pancartas publicitarias dos semanas Por día L. 300, No paga por dos semanas L.100 19 Mantas o pancartas publicitarias un mes Por día L.500 por mes L.100 No paga Toda Publicidad que se pretenda instalar dentro del Centro Histórico deben de cumplir con la normativa del IHAH.
 
 #### Artículo 127
 
@@ -3689,7 +3901,7 @@ L. 3,000.00
 
 L. 2,500.00
 
-L. 3,000.00
+L. 3,000.00 Inspección y Constancia
 
 CAPÍTULO II CONTRIBUCIÓN POR MEJORAS
 
@@ -3833,7 +4045,7 @@ Detalle Tipo de Vehículo Sanción Por estacionar en zona no Liviano
 
 L. 500.00 1 Pesado
 
-L. 800.00
+L. 800.00 autorizada (línea amarilla), doble fila, en sentido contrario y todas las establecidas en la ley de transito
 
 #### Artículo 154
 

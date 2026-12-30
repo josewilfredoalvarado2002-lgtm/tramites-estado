@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34631
 gaceta_fecha: "2018-05-04"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34631 (2018-05-04)|La Gaceta 34631]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34631 (2018-05-04) - Refugio Marino Bahía de Tela +1|La Gaceta 34631]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180504-34631/download"
-extraido: "2026-11-15"
-huella: "36a815ef7252d8e7"
+extraido: "2026-12-28"
+huella: "4cfb51134251ca78"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,11 +21,13 @@ huella: "36a815ef7252d8e7"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34631 (2018-05-04)\|La Gaceta 34631]] del 2018-05-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34631 (2018-05-04) - Refugio Marino Bahía de Tela +1\|La Gaceta 34631]] del 2018-05-04 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
+
+Secretaría de Finanzas
 
 ACUERDO NÚMERO: 433
 

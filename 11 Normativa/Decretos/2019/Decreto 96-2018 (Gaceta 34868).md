@@ -6,7 +6,7 @@ titulo: "DECRETO No. 96-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34868
 gaceta_fecha: "2019-02-11"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34868 (2019-02-11)|La Gaceta 34868]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34868 (2019-02-11) - Reforma Decreto 65-2015, Puerto Cortés +11|La Gaceta 34868]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Nos. 96-2018, 118-2018, 165-2018,184-2018, 60-2018, 100-2018, 117-2018, 138-2018, 198-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190211-34868/download"
@@ -21,7 +21,7 @@ huella: "10740208e99e5d6b"
 | Tipo de acto | Decreto |
 | Número | 96-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34868 (2019-02-11)\|La Gaceta 34868]] del 2019-02-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34868 (2019-02-11) - Reforma Decreto 65-2015, Puerto Cortés +11\|La Gaceta 34868]] del 2019-02-11 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos. 96-2018, 118-2018, 165-2018,184-2018, 60-2018, 100-2018, 117-2018, 138-2018, 198-2018 |
 

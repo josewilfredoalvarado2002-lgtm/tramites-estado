@@ -6,7 +6,7 @@ titulo: "DECRETO No. 6-2021"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35539
 gaceta_fecha: "2021-03-09"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35539 (2021-03-09)|La Gaceta 35539]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35539 (2021-03-09) - Reforma Ley del RNP|La Gaceta 35539]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 6-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210309-35539/download"
@@ -21,7 +21,7 @@ huella: "6052a15ed2bd2912"
 | Tipo de acto | Decreto |
 | Número | 6-2021 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35539 (2021-03-09)\|La Gaceta 35539]] del 2021-03-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35539 (2021-03-09) - Reforma Ley del RNP\|La Gaceta 35539]] del 2021-03-09 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 6-2021 |
 

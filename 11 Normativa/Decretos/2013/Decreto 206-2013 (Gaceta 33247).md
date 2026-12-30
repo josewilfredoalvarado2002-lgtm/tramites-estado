@@ -6,7 +6,7 @@ titulo: "DECRETO No. 206-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33247
 gaceta_fecha: "2013-10-07"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33247 (2013-10-07)|La Gaceta 33247]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33247 (2013-10-07) - Reglamento de Bonos del Fideicomiso ENEE +6|La Gaceta 33247]]"
 paginas: "A. 5 - 19"
 sumario: "Decreto No. 206-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131007-33247/download"
@@ -21,7 +21,7 @@ huella: "b35044b82000cafb"
 | Tipo de acto | Decreto |
 | Número | 206-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33247 (2013-10-07)\|La Gaceta 33247]] del 2013-10-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33247 (2013-10-07) - Reglamento de Bonos del Fideicomiso ENEE +6\|La Gaceta 33247]] del 2013-10-07 |
 | Páginas | A. 5 - 19 |
 | Según el sumario de La Gaceta | Decreto No. 206-2013. |
 

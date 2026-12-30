@@ -6,7 +6,7 @@ titulo: "DECRETO No.190-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33074
 gaceta_fecha: "2013-03-13"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33074 (2013-03-13)|La Gaceta 33074]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33074 (2013-03-13) - Ley de Mecanismos de Participación +4|La Gaceta 33074]]"
 paginas: "A. 2 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130313-33074/download"
@@ -21,7 +21,7 @@ huella: "764dac94eabe924c"
 | Tipo de acto | Decreto |
 | Número | 190-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33074 (2013-03-13)\|La Gaceta 33074]] del 2013-03-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33074 (2013-03-13) - Ley de Mecanismos de Participación +4\|La Gaceta 33074]] del 2013-03-13 |
 | Páginas | A. 2 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

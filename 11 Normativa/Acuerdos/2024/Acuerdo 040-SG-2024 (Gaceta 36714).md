@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL STLCC No. 040-SG-2024"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE TRANSPARENCIA Y LUCHA CONTRA LA CORRUPCIÓN (STLCC)"
 gaceta_numero: 36714
 gaceta_fecha: "2024-12-13"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36714 (2024-12-13)|La Gaceta 36714]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36714 (2024-12-13) - Reglamento Interno de Transparencia +2|La Gaceta 36714]]"
 paginas: "A. 1 - 21"
 sumario: "Acuerdo Ministerial STLCC No. 040-SG-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241213-36714/download"
@@ -21,7 +21,7 @@ huella: "b2413aa6172d25bd"
 | Tipo de acto | Acuerdo |
 | Número | 040-SG-2024 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE TRANSPARENCIA Y LUCHA CONTRA LA CORRUPCIÓN (STLCC) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36714 (2024-12-13)\|La Gaceta 36714]] del 2024-12-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36714 (2024-12-13) - Reglamento Interno de Transparencia +2\|La Gaceta 36714]] del 2024-12-13 |
 | Páginas | A. 1 - 21 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial STLCC No. 040-SG-2024 |
 

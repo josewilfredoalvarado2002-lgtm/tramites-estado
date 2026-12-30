@@ -6,7 +6,7 @@ titulo: "ACUERDO No.04/2019.- Sesión No.3775 del 4 de abril"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 34914
 gaceta_fecha: "2019-04-05"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34914 (2019-04-05)|La Gaceta 34914]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34914 (2019-04-05) - Reforma Reglamento Depositaria de Valores +2|La Gaceta 34914]]"
 paginas: "A. 4 - 20"
 sumario: "Acuerdo No. 04/2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190405-34914/download"
@@ -21,7 +21,7 @@ huella: "8e1c3a2336490a57"
 | Tipo de acto | Acuerdo |
 | Número | 04/2019 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34914 (2019-04-05)\|La Gaceta 34914]] del 2019-04-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34914 (2019-04-05) - Reforma Reglamento Depositaria de Valores +2\|La Gaceta 34914]] del 2019-04-05 |
 | Páginas | A. 4 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 04/2019 |
 

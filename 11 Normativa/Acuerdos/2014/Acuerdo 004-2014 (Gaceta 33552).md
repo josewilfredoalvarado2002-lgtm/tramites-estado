@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 004-2014"
 emisor: "SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS"
 gaceta_numero: 33552
 gaceta_fecha: "2014-10-10"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33552 (2014-10-10)|La Gaceta 33552]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33552 (2014-10-10) - Reglamento de Instalaciones Radiactivas +2|La Gaceta 33552]]"
 paginas: "A. 10 - 28"
 sumario: "Acuerdos Ejecutivos Nos.: 003-2014 y 004-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141010-33552/download"
@@ -21,7 +21,7 @@ huella: "69a01457224dfc49"
 | Tipo de acto | Acuerdo |
 | Número | 004-2014 |
 | Emisor | SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33552 (2014-10-10)\|La Gaceta 33552]] del 2014-10-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33552 (2014-10-10) - Reglamento de Instalaciones Radiactivas +2\|La Gaceta 33552]] del 2014-10-10 |
 | Páginas | A. 10 - 28 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 003-2014 y 004-2014. |
 

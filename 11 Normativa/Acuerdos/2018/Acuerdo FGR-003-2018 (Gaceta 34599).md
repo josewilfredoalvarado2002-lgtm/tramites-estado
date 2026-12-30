@@ -6,7 +6,7 @@ titulo: "ACUERDO No. FGR-003-2018"
 emisor: "MINISTERIO PÚBLICO"
 gaceta_numero: 34599
 gaceta_fecha: "2018-03-22"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34599 (2018-03-22)|La Gaceta 34599]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34599 (2018-03-22) - Prórroga Reglamento Transitorio de ARSA +4|La Gaceta 34599]]"
 paginas: "A. 1 - 3"
 sumario: "Fiscalía General de la República Acuerdos Nos. FGR-003-2018, FGR-004-2018, FGR-005-2018, FGR-006-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180322-34599/download"
@@ -21,7 +21,7 @@ huella: "a48b6a17b1465e06"
 | Tipo de acto | Acuerdo |
 | Número | FGR-003-2018 |
 | Emisor | MINISTERIO PÚBLICO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34599 (2018-03-22)\|La Gaceta 34599]] del 2018-03-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34599 (2018-03-22) - Prórroga Reglamento Transitorio de ARSA +4\|La Gaceta 34599]] del 2018-03-22 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Fiscalía General de la República Acuerdos Nos. FGR-003-2018, FGR-004-2018, FGR-005-2018, FGR-006-2018 |
 

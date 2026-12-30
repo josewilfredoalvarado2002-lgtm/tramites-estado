@@ -6,12 +6,12 @@ titulo: "RESOLUCIÓN No. 298-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33996
 gaceta_fecha: "2016-03-31"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33996 (2016-03-31)|La Gaceta 33996]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33996 (2016-03-31) - Reforma Acuerdo Ministerial 1169-2015 +1|La Gaceta 33996]]"
 paginas: "A. 3 - 8"
 sumario: "Resolución No. 298-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160331-33996/download"
-extraido: "2026-11-15"
-huella: "02735aafc33651e8"
+extraido: "2026-12-28"
+huella: "51847034282863f2"
 ---
 <!-- portal:inicio -->
 # RESOLUCIÓN No. 298-2011
@@ -21,7 +21,7 @@ huella: "02735aafc33651e8"
 | Tipo de acto | Resolución |
 | Número | 298-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33996 (2016-03-31)\|La Gaceta 33996]] del 2016-03-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33996 (2016-03-31) - Reforma Acuerdo Ministerial 1169-2015 +1\|La Gaceta 33996]] del 2016-03-31 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Resolución No. 298-2011 |
 
@@ -250,6 +250,12 @@ LA CEIBA SAN PEDRO SULA CHOLUTECA
 La Ceiba, Atlántida, Salida a Puerto Cortés, Centro Comercial Choluteca, Choluteca, barrio Solares Nuevos, Ave. Colón, “Los Castaños”. barrio La Esperanza, calle edificio Pina, 2a. planta, Aptos.
 
 Teléfono: 25519910. principal, costado Oeste A-8 y A-9 del Campo AGACH Tel.: 443-4484 Tel.: 782-0881 La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus clientes el servicio en versión digital a nivel nacional e internacional en su página web www.lagaceta.hn Para mayor información llamar al Tel.: 2230-1339 o al correo: gacetadigitalhn@gmail.com Contamos con:
+
+1. Suscripción por seis meses Lps. 1,000.00
+
+2. Suscripción por 1 año Lps. 2,000.00
+
+3. Servicio de consulta en línea.
 
 ## Fuente
 

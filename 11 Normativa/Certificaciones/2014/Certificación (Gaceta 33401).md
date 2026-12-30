@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33401
 gaceta_fecha: "2014-04-09"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33401 (2014-04-09)|La Gaceta 33401]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33401 (2014-04-09) - Delegación en Control de Franquicias|La Gaceta 33401]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140409-33401/download"
@@ -21,7 +21,7 @@ huella: "a6c8d288d9ad1c74"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33401 (2014-04-09)\|La Gaceta 33401]] del 2014-04-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33401 (2014-04-09) - Delegación en Control de Franquicias\|La Gaceta 33401]] del 2014-04-09 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

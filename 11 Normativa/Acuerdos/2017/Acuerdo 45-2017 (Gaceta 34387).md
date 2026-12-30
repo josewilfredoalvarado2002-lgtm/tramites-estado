@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 45-2017"
 emisor: "DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA"
 gaceta_numero: 34387
 gaceta_fecha: "2017-07-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34387 (2017-07-11)|La Gaceta 34387]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34387 (2017-07-11) - Delegaciones (2)|La Gaceta 34387]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 45-2017Acuerdo No. 46-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170711-34387/download"
@@ -21,7 +21,7 @@ huella: "f3711b24bf6be56e"
 | Tipo de acto | Acuerdo |
 | Número | 45-2017 |
 | Emisor | DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34387 (2017-07-11)\|La Gaceta 34387]] del 2017-07-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34387 (2017-07-11) - Delegaciones (2)\|La Gaceta 34387]] del 2017-07-11 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 45-2017Acuerdo No. 46-2017 |
 

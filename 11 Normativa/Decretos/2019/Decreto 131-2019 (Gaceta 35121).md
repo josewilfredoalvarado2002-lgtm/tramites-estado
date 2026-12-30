@@ -6,7 +6,7 @@ titulo: "DECRETO No. 131-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35121
 gaceta_fecha: "2019-12-11"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35121 (2019-12-11)|La Gaceta 35121]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35121 (2019-12-11) - Modificación presupuestaria del ICF +5|La Gaceta 35121]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 131-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191211-35121/download"
@@ -21,7 +21,7 @@ huella: "534f5e9c07803a68"
 | Tipo de acto | Decreto |
 | Número | 131-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35121 (2019-12-11)\|La Gaceta 35121]] del 2019-12-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35121 (2019-12-11) - Modificación presupuestaria del ICF +5\|La Gaceta 35121]] del 2019-12-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 131-2019 |
 

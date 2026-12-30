@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "16-2012"
 titulo: "ACUERDO No. 16-2012"
-emisor: "Secretaría de Estado Interior y Población"
+emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32774
 gaceta_fecha: "2012-03-16"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32774 (2012-03-16)|La Gaceta 32774]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32774 (2012-03-16) - Bono compensatorio al transporte +15|La Gaceta 32774]]"
 paginas: "A. 6"
 sumario: "Acuerdos Nos.: 08-2012, 09-2012, 11- 2012, 12-2012, 14-2012, 15-2012, 16-2012, 17-2012, 18-2012, 20-2012, 21- 2012, 22-2012 y 23-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120316-32774/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "39f6b5be57e23176"
 ---
 <!-- portal:inicio -->
@@ -20,8 +20,8 @@ huella: "39f6b5be57e23176"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 16-2012 |
-| Emisor | Secretaría de Estado Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32774 (2012-03-16)\|La Gaceta 32774]] del 2012-03-16 |
+| Emisor | Secretaría de Estado en los Despachos del Interior y Población |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32774 (2012-03-16) - Bono compensatorio al transporte +15\|La Gaceta 32774]] del 2012-03-16 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 08-2012, 09-2012, 11- 2012, 12-2012, 14-2012, 15-2012, 16-2012, 17-2012, 18-2012, 20-2012, 21- 2012, 22-2012 y 23-2012. |
 

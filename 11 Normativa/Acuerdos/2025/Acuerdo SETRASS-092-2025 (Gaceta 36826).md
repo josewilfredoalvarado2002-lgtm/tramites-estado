@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. SETRASS-092-2025"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 36826
 gaceta_fecha: "2025-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36826 (2025-04-30)|La Gaceta 36826]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36826 (2025-04-30) - Marco Macro Fiscal 2026-2029 +4|La Gaceta 36826]]"
 paginas: "A. 7 - 9"
 sumario: "Acuerdo Ejecutivo No. SETRASS-092-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250430-36826/download"
@@ -21,7 +21,7 @@ huella: "2a1a353c912a30cc"
 | Tipo de acto | Acuerdo |
 | Número | SETRASS-092-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36826 (2025-04-30)\|La Gaceta 36826]] del 2025-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36826 (2025-04-30) - Marco Macro Fiscal 2026-2029 +4\|La Gaceta 36826]] del 2025-04-30 |
 | Páginas | A. 7 - 9 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. SETRASS-092-2025 |
 

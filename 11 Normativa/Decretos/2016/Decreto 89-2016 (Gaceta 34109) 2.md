@@ -6,7 +6,7 @@ titulo: "DECRETO No. 89-2016"
 emisor: "BANCO HONDUREÑO PARA LAPRODUCCIÓN Y LA VIVIENDA(BANHPROVI)"
 gaceta_numero: 34109
 gaceta_fecha: "2016-08-11"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34109 (2016-08-11)|La Gaceta 34109]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34109 (2016-08-11) - Reforma Ley de Órganos Jurisdiccionales +2|La Gaceta 34109]]"
 paginas: "A. 51 - 52"
 sumario: "Resoluciones Nos. CD-049-08/2016, CD-066-11/2016; PODER LEGISLATIVODECRETO No. 89-2016 (LEY ESPECIAL DE ÓRGANOS JURISDICCIONALES CON COMPETENCIATERRITORIAL NACIONAL EN MATERIA PENAL)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160811-34109/download"
@@ -21,7 +21,7 @@ huella: "9ede2718b68f5d27"
 | Tipo de acto | Decreto |
 | Número | 89-2016 |
 | Emisor | BANCO HONDUREÑO PARA LAPRODUCCIÓN Y LA VIVIENDA(BANHPROVI) |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34109 (2016-08-11)\|La Gaceta 34109]] del 2016-08-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34109 (2016-08-11) - Reforma Ley de Órganos Jurisdiccionales +2\|La Gaceta 34109]] del 2016-08-11 |
 | Páginas | A. 51 - 52 |
 | Según el sumario de La Gaceta | Resoluciones Nos. CD-049-08/2016, CD-066-11/2016; PODER LEGISLATIVODECRETO No. 89-2016 (LEY ESPECIAL DE ÓRGANOS JURISDICCIONALES CON COMPETENCIATERRITORIAL NACIONAL EN MATERIA PENAL) |
 

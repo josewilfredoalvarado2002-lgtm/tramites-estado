@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SE-040-2014"
 emisor: "Instituto de Acceso a la Información Pública"
 gaceta_numero: 33561
 gaceta_fecha: "2014-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33561 (2014-10-22)|La Gaceta 33561]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33561 (2014-10-22) - Publicación de solicitud a costa de parte +2|La Gaceta 33561]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. SE-040-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141022-33561/download"
@@ -21,7 +21,7 @@ huella: "551ddb49278d9ec5"
 | Tipo de acto | Acuerdo |
 | Número | SE-040-2014 |
 | Emisor | Instituto de Acceso a la Información Pública |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33561 (2014-10-22)\|La Gaceta 33561]] del 2014-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33561 (2014-10-22) - Publicación de solicitud a costa de parte +2\|La Gaceta 33561]] del 2014-10-22 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. SE-040-2014. |
 

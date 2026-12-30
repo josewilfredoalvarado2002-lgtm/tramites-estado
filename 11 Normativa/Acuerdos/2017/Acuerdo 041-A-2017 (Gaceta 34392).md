@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 041-A-2017"
 emisor: "PRESIDENCIA DE LA REPÚBLICA"
 gaceta_numero: 34392
 gaceta_fecha: "2017-07-17"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34392 (2017-07-17)|La Gaceta 34392]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34392 (2017-07-17) - Delegación en Secretario de la Presidencia|La Gaceta 34392]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo Número 041-A-2017; SECRETARÍA DE FINANZAS: Acuerdo Número: 500"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170717-34392/download"
@@ -21,7 +21,7 @@ huella: "aa87a200ddbfd033"
 | Tipo de acto | Acuerdo |
 | Número | 041-A-2017 |
 | Emisor | PRESIDENCIA DE LA REPÚBLICA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34392 (2017-07-17)\|La Gaceta 34392]] del 2017-07-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34392 (2017-07-17) - Delegación en Secretario de la Presidencia\|La Gaceta 34392]] del 2017-07-17 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 041-A-2017; SECRETARÍA DE FINANZAS: Acuerdo Número: 500 |
 

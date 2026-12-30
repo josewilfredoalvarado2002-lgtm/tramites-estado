@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO PCM 041-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33525
 gaceta_fecha: "2014-09-06"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33525 (2014-09-06)|La Gaceta 33525]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33525 (2014-09-06) - Reforma Decreto PCM-03-2014 +1|La Gaceta 33525]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140906-33525/download"
@@ -21,7 +21,7 @@ huella: "9f905269215bdff6"
 | Tipo de acto | Decreto |
 | Número | 041-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33525 (2014-09-06)\|La Gaceta 33525]] del 2014-09-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33525 (2014-09-06) - Reforma Decreto PCM-03-2014 +1\|La Gaceta 33525]] del 2014-09-06 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

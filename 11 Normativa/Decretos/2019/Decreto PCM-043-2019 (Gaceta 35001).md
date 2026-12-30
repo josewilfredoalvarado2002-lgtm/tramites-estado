@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-043-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35001
 gaceta_fecha: "2019-07-20"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35001 (2019-07-20)|La Gaceta 35001]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35001 (2019-07-20) - Subasta de chatarra del Estado +9|La Gaceta 35001]]"
 paginas: "A. 12 - 14"
 sumario: "PODER EJECUTIVODECRETO EJECUTIVO NÚMERO PCM-043-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190720-35001/download"
@@ -21,7 +21,7 @@ huella: "a0e8e49003323bfe"
 | Tipo de acto | Decreto |
 | Número | PCM-043-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35001 (2019-07-20)\|La Gaceta 35001]] del 2019-07-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35001 (2019-07-20) - Subasta de chatarra del Estado +9\|La Gaceta 35001]] del 2019-07-20 |
 | Páginas | A. 12 - 14 |
 | Según el sumario de La Gaceta | PODER EJECUTIVODECRETO EJECUTIVO NÚMERO PCM-043-2019 |
 

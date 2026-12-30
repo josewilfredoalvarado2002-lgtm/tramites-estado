@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-135-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35466
 gaceta_fecha: "2020-12-21"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35466 (2020-12-21)|La Gaceta 35466]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35466 (2020-12-21) - Reforma Ley Micro y Pequeña Empresa +4|La Gaceta 35466]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-135-2020,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201221-35466/download"
@@ -21,7 +21,7 @@ huella: "e971b375813251be"
 | Tipo de acto | Decreto |
 | Número | PCM-135-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35466 (2020-12-21)\|La Gaceta 35466]] del 2020-12-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35466 (2020-12-21) - Reforma Ley Micro y Pequeña Empresa +4\|La Gaceta 35466]] del 2020-12-21 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-135-2020, |
 

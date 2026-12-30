@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 976-16"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34136
 gaceta_fecha: "2016-09-12"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34136 (2016-09-12)|La Gaceta 34136]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34136 (2016-09-12) - Reglamento Código Protección de Buques +1|La Gaceta 34136]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 976-16; SECRETARÍA DE INFRAESTRUCTURAY SERVICIOS PÚBLICOS"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160912-34136/download"
@@ -21,7 +21,7 @@ huella: "c9c1fc5599700b34"
 | Tipo de acto | Acuerdo |
 | Número | 976-16 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34136 (2016-09-12)\|La Gaceta 34136]] del 2016-09-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34136 (2016-09-12) - Reglamento Código Protección de Buques +1\|La Gaceta 34136]] del 2016-09-12 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 976-16; SECRETARÍA DE INFRAESTRUCTURAY SERVICIOS PÚBLICOS |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 54-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32820
 gaceta_fecha: "2012-05-15"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32820 (2012-05-15)|La Gaceta 32820]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32820 (2012-05-15) - Reforma Ley Electoral +8|La Gaceta 32820]]"
 paginas: "A. 1 - 3"
 sumario: "PODER LEGISLATIVO54-2012 Decreta: Reformar el DECRETO No. 44-2004 de fecha 1 de abril del 2004, contentivo de la LEY ELECTORAL Y DE LAS ORGANIZACIONES POLÍTICASy sus reformas, mediante modificación y agregado al Artículo 105, incorporación por adición del Artículo 105-A, como la modificación del párrafo segundo del Artículo 116."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120515-32820/download"
@@ -21,7 +21,7 @@ huella: "fdc8cbce8c8c4acb"
 | Tipo de acto | Decreto |
 | Número | 54-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32820 (2012-05-15)\|La Gaceta 32820]] del 2012-05-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32820 (2012-05-15) - Reforma Ley Electoral +8\|La Gaceta 32820]] del 2012-05-15 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO54-2012 Decreta: Reformar el DECRETO No. 44-2004 de fecha 1 de abril del 2004, contentivo de la LEY ELECTORAL Y DE LAS ORGANIZACIONES POLÍTICASy sus reformas, mediante modificación y agregado al Artículo 105, incorporación por adición del Artículo 105-A, como la modificación del párrafo segundo del Artículo 116. |
 

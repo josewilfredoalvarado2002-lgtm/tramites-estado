@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 165-2025"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36893
 gaceta_fecha: "2025-07-18"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36893 (2025-07-18)|La Gaceta 36893]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36893 (2025-07-18) - Comité Técnico de Bonos Temáticos|La Gaceta 36893]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo Número 165-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250718-36893/download"
@@ -21,7 +21,7 @@ huella: "b0f23633af0aa853"
 | Tipo de acto | Acuerdo |
 | Número | 165-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36893 (2025-07-18)\|La Gaceta 36893]] del 2025-07-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36893 (2025-07-18) - Comité Técnico de Bonos Temáticos\|La Gaceta 36893]] del 2025-07-18 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Número 165-2025 |
 

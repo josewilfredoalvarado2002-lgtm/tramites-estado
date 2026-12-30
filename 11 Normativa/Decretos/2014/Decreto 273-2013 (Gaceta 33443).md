@@ -6,7 +6,7 @@ titulo: "DECRETO No. 273-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33443
 gaceta_fecha: "2014-06-03"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33443 (2014-06-03)|La Gaceta 33443]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33443 (2014-06-03) - Supervisión Boulevard Fuerzas Armadas +2|La Gaceta 33443]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto No. 273-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140603-33443/download"
@@ -21,7 +21,7 @@ huella: "09e34774107ef3be"
 | Tipo de acto | Decreto |
 | Número | 273-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33443 (2014-06-03)\|La Gaceta 33443]] del 2014-06-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33443 (2014-06-03) - Supervisión Boulevard Fuerzas Armadas +2\|La Gaceta 33443]] del 2014-06-03 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto No. 273-2013 |
 

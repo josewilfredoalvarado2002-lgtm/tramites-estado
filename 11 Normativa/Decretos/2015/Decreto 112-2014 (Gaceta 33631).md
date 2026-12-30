@@ -6,7 +6,7 @@ titulo: "DECRETO No. 112-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33631
 gaceta_fecha: "2015-01-14"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33631 (2015-01-14)|La Gaceta 33631]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33631 (2015-01-14) - Contrato de energía El Molo|La Gaceta 33631]]"
 paginas: "A. 1 - 48"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150114-33631/download"
@@ -21,7 +21,7 @@ huella: "400d5d4351820977"
 | Tipo de acto | Decreto |
 | Número | 112-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33631 (2015-01-14)\|La Gaceta 33631]] del 2015-01-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33631 (2015-01-14) - Contrato de energía El Molo\|La Gaceta 33631]] del 2015-01-14 |
 | Páginas | A. 1 - 48 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

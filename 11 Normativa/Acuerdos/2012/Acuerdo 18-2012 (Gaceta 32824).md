@@ -6,7 +6,7 @@ titulo: "ACUERDO Nº. 18-2012"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 32824
 gaceta_fecha: "2012-05-19"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32824 (2012-05-19)|La Gaceta 32824]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32824 (2012-05-19) - Enmienda sobre Anexos del Convenio MARPOL +4|La Gaceta 32824]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 016-2012, 017-2012, 18-2012,20-2012 y 21-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120519-32824/download"
@@ -21,7 +21,7 @@ huella: "6fc046deaf590ef5"
 | Tipo de acto | Acuerdo |
 | Número | 18-2012 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32824 (2012-05-19)\|La Gaceta 32824]] del 2012-05-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32824 (2012-05-19) - Enmienda sobre Anexos del Convenio MARPOL +4\|La Gaceta 32824]] del 2012-05-19 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 016-2012, 017-2012, 18-2012,20-2012 y 21-2012. |
 

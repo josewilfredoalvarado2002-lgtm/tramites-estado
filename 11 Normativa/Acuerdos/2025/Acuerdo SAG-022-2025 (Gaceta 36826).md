@@ -6,7 +6,7 @@ titulo: "ACUERDO DE DELEGACIÓN NO. SAG-022-2025"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 36826
 gaceta_fecha: "2025-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36826 (2025-04-30)|La Gaceta 36826]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36826 (2025-04-30) - Marco Macro Fiscal 2026-2029 +4|La Gaceta 36826]]"
 paginas: "A. 11"
 sumario: "Acuerdos Nos. SAG-020-2025, SAG-022-2025, SAG-044-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250430-36826/download"
@@ -21,7 +21,7 @@ huella: "611b7a76dea67408"
 | Tipo de acto | Acuerdo |
 | Número | SAG-022-2025 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36826 (2025-04-30)\|La Gaceta 36826]] del 2025-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36826 (2025-04-30) - Marco Macro Fiscal 2026-2029 +4\|La Gaceta 36826]] del 2025-04-30 |
 | Páginas | A. 11 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SAG-020-2025, SAG-022-2025, SAG-044-2025 |
 

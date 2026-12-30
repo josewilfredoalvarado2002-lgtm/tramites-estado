@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-189-2010"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32483
 gaceta_fecha: "2011-04-02"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32483 (2011-04-02)|La Gaceta 32483]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32483 (2011-04-02) - Dispensas de edictos matrimoniales (4)|La Gaceta 32483]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: GDO-186-2010, GDO187-2010, GDO-188-2010, GDO-189-2010, y 242-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110402-32483/download"
@@ -21,7 +21,7 @@ huella: "d26adc4c0d6927fd"
 | Tipo de acto | Acuerdo |
 | Número | GDO-189-2010 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32483 (2011-04-02)\|La Gaceta 32483]] del 2011-04-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32483 (2011-04-02) - Dispensas de edictos matrimoniales (4)\|La Gaceta 32483]] del 2011-04-02 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-186-2010, GDO187-2010, GDO-188-2010, GDO-189-2010, y 242-2011. |
 

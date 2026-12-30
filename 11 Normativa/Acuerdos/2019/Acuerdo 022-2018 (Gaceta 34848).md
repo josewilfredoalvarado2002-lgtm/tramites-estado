@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 022-2018"
 emisor: "SECRETARÍA DE DEFENSA NACIONAL"
 gaceta_numero: 34848
 gaceta_fecha: "2019-01-18"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34848 (2019-01-18)|La Gaceta 34848]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34848 (2019-01-18) - Reforma Reglamento Industria Militar +2|La Gaceta 34848]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo S.D.N. No. 022-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190118-34848/download"
@@ -21,7 +21,7 @@ huella: "d3fabd6fdec87d84"
 | Tipo de acto | Acuerdo |
 | Número | 022-2018 |
 | Emisor | SECRETARÍA DE DEFENSA NACIONAL |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34848 (2019-01-18)\|La Gaceta 34848]] del 2019-01-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34848 (2019-01-18) - Reforma Reglamento Industria Militar +2\|La Gaceta 34848]] del 2019-01-18 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 022-2018 |
 

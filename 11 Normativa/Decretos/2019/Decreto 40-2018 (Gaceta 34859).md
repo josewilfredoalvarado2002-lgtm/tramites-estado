@@ -6,7 +6,7 @@ titulo: "DECRETO No. 40-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34859
 gaceta_fecha: "2019-01-31"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34859 (2019-01-31)|La Gaceta 34859]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34859 (2019-01-31) - Derogación Decreto 221-2009, Escuela Normal +12|La Gaceta 34859]]"
 paginas: "A. 4 - 5"
 sumario: "Decretos Nos. 91-2018, 40-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190131-34859/download"
@@ -21,7 +21,7 @@ huella: "22e88a9a556832be"
 | Tipo de acto | Decreto |
 | Número | 40-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34859 (2019-01-31)\|La Gaceta 34859]] del 2019-01-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34859 (2019-01-31) - Derogación Decreto 221-2009, Escuela Normal +12\|La Gaceta 34859]] del 2019-01-31 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Decretos Nos. 91-2018, 40-2018 |
 

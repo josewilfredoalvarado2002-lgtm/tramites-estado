@@ -6,7 +6,7 @@ titulo: "DECRETO No. 211-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33516
 gaceta_fecha: "2014-08-27"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33516 (2014-08-27)|La Gaceta 33516]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33516 (2014-08-27) - Reforma Reglamento Ley de Migración +1|La Gaceta 33516]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140827-33516/download"
@@ -21,7 +21,7 @@ huella: "a2679fbcb048f60a"
 | Tipo de acto | Decreto |
 | Número | 211-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33516 (2014-08-27)\|La Gaceta 33516]] del 2014-08-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33516 (2014-08-27) - Reforma Reglamento Ley de Migración +1\|La Gaceta 33516]] del 2014-08-27 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

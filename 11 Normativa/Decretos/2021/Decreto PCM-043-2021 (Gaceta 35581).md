@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-043-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35581
 gaceta_fecha: "2021-04-24"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35581 (2021-04-24)|La Gaceta 35581]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35581 (2021-04-24) - Intervención del INPREMA +1|La Gaceta 35581]]"
 paginas: "A. 1 - 5"
 sumario: "Decretos Ejecutivos números PCM-043-2021, 044-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210424-35581/download"
@@ -21,7 +21,7 @@ huella: "a87f81df04a836ae"
 | Tipo de acto | Decreto |
 | Número | PCM-043-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35581 (2021-04-24)\|La Gaceta 35581]] del 2021-04-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35581 (2021-04-24) - Intervención del INPREMA +1\|La Gaceta 35581]] del 2021-04-24 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-043-2021, 044-2021 |
 

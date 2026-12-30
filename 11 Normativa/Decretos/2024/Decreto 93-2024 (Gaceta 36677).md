@@ -6,7 +6,7 @@ titulo: "DECRETO No. 93-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36677
 gaceta_fecha: "2024-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36677 (2024-10-31)|La Gaceta 36677]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36677 (2024-10-31) - Acuerdo Marco de Cooperación con Corea +2|La Gaceta 36677]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 93-2024; SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO: Acuerdo Ministerial No. 121-2024; INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREA PROTEGIDAS Y VIDA SILVESTRE Acuerdo No. 047-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241031-36677/download"
@@ -21,7 +21,7 @@ huella: "731bd0bd578b5eb6"
 | Tipo de acto | Decreto |
 | Número | 93-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36677 (2024-10-31)\|La Gaceta 36677]] del 2024-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36677 (2024-10-31) - Acuerdo Marco de Cooperación con Corea +2\|La Gaceta 36677]] del 2024-10-31 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 93-2024; SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO: Acuerdo Ministerial No. 121-2024; INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREA PROTEGIDAS Y VIDA SILVESTRE Acuerdo No. 047-2024 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01/2011.- Sesión No. 3349 del 3 de"
 emisor: "BANCO CENTRAL DE HONDURAS"
 gaceta_numero: 32457
 gaceta_fecha: "2011-03-03"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32457 (2011-03-03)|La Gaceta 32457]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32457 (2011-03-03) - Préstamo Export-Import Bank de China +4|La Gaceta 32457]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo No. 01/2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110303-32457/download"
@@ -21,7 +21,7 @@ huella: "966f338d8b87ae49"
 | Tipo de acto | Acuerdo |
 | Número | 01/2011 |
 | Emisor | BANCO CENTRAL DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32457 (2011-03-03)\|La Gaceta 32457]] del 2011-03-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32457 (2011-03-03) - Préstamo Export-Import Bank de China +4\|La Gaceta 32457]] del 2011-03-03 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 01/2011. |
 

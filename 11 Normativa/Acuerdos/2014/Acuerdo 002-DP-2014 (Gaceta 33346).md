@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 002-DP-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33346
 gaceta_fecha: "2014-02-04"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33346 (2014-02-04)|La Gaceta 33346]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33346 (2014-02-04) - Reforma artículo 274 de la Constitución +2|La Gaceta 33346]]"
 paginas: "A. 8 - 9"
 sumario: "Acuerdo Ejecutivo No. 002-DP-2014.Decreto No. 283-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140204-33346/download"
@@ -21,7 +21,7 @@ huella: "0a0ebabe1bc9afce"
 | Tipo de acto | Acuerdo |
 | Número | 002-DP-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33346 (2014-02-04)\|La Gaceta 33346]] del 2014-02-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33346 (2014-02-04) - Reforma artículo 274 de la Constitución +2\|La Gaceta 33346]] del 2014-02-04 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 002-DP-2014.Decreto No. 283-2013. |
 

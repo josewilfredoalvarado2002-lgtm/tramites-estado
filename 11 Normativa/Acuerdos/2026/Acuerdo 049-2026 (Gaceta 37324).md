@@ -6,7 +6,7 @@ titulo: "ACUERDO DGMM 049-2026"
 emisor: "Dirección General de la Marina Mercante DGMM"
 gaceta_numero: 37324
 gaceta_fecha: "2026-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37324 (2026-12-18)|La Gaceta 37324]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37324 (2026-12-18) - Reforma Presupuesto General 2026 +2|La Gaceta 37324]]"
 paginas: "A. 7 - 11"
 sumario: "Acuerdo DGMM 049-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261218-37324/download"
@@ -21,7 +21,7 @@ huella: "06a630c93dc415cd"
 | Tipo de acto | Acuerdo |
 | Número | 049-2026 |
 | Emisor | Dirección General de la Marina Mercante DGMM |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37324 (2026-12-18)\|La Gaceta 37324]] del 2026-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37324 (2026-12-18) - Reforma Presupuesto General 2026 +2\|La Gaceta 37324]] del 2026-12-18 |
 | Páginas | A. 7 - 11 |
 | Según el sumario de La Gaceta | Acuerdo DGMM 049-2026 |
 

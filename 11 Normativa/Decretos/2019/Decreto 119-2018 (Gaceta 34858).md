@@ -6,7 +6,7 @@ titulo: "DECRETO No. 119-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34858
 gaceta_fecha: "2019-01-30"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34858 (2019-01-30)|La Gaceta 34858]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34858 (2019-01-30) - Ley Seguridad de Aviación Civil +3|La Gaceta 34858]]"
 paginas: "A. 11 - 30"
 sumario: "Decretos Nos. 119-2018, 139-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190130-34858/download"
@@ -21,7 +21,7 @@ huella: "3f679721a7c6d1dc"
 | Tipo de acto | Decreto |
 | Número | 119-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34858 (2019-01-30)\|La Gaceta 34858]] del 2019-01-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34858 (2019-01-30) - Ley Seguridad de Aviación Civil +3\|La Gaceta 34858]] del 2019-01-30 |
 | Páginas | A. 11 - 30 |
 | Según el sumario de La Gaceta | Decretos Nos. 119-2018, 139-2018 |
 

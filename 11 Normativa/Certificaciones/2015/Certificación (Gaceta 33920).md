@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33920
 gaceta_fecha: "2015-12-29"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33920 (2015-12-29)|La Gaceta 33920]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33920 (2015-12-29) - Reglamento de la Carrera Penitenciaria +2|La Gaceta 33920]]"
 paginas: "A. 59 - 64"
 sumario: "Certificación No. 965-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151229-33920/download"
@@ -21,7 +21,7 @@ huella: "f422b31ef9b45aac"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33920 (2015-12-29)\|La Gaceta 33920]] del 2015-12-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33920 (2015-12-29) - Reglamento de la Carrera Penitenciaria +2\|La Gaceta 33920]] del 2015-12-29 |
 | Páginas | A. 59 - 64 |
 | Según el sumario de La Gaceta | Certificación No. 965-2015. |
 

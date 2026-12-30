@@ -6,7 +6,7 @@ titulo: "DECRETO No. 16-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32479
 gaceta_fecha: "2011-03-29"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32479 (2011-03-29)|La Gaceta 32479]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32479 (2011-03-29) - Reforma Disposiciones del Presupuesto +5|La Gaceta 32479]]"
 paginas: "A. 10"
 sumario: "Decretos Nos.: 260-2009, 7-2011 y 16-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110329-32479/download"
@@ -21,7 +21,7 @@ huella: "1950f1d9bb963ce8"
 | Tipo de acto | Decreto |
 | Número | 16-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32479 (2011-03-29)\|La Gaceta 32479]] del 2011-03-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32479 (2011-03-29) - Reforma Disposiciones del Presupuesto +5\|La Gaceta 32479]] del 2011-03-29 |
 | Páginas | A. 10 |
 | Según el sumario de La Gaceta | Decretos Nos.: 260-2009, 7-2011 y 16-2011. |
 

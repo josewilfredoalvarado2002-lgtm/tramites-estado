@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 033-2012"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 32928
 gaceta_fecha: "2012-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32928 (2012-09-19)|La Gaceta 32928]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32928 (2012-09-19) - Reglamento Inversiones de Aseguradoras +5|La Gaceta 32928]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo No. 033-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120919-32928/download"
@@ -21,7 +21,7 @@ huella: "afcf5627b9ac9c3e"
 | Tipo de acto | Acuerdo |
 | Número | 033-2012 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32928 (2012-09-19)\|La Gaceta 32928]] del 2012-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32928 (2012-09-19) - Reglamento Inversiones de Aseguradoras +5\|La Gaceta 32928]] del 2012-09-19 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 033-2012. |
 

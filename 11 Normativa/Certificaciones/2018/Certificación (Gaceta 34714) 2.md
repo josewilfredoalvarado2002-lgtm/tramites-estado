@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34714
 gaceta_fecha: "2018-08-09"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34714 (2018-08-09)|La Gaceta 34714]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34714 (2018-08-09) - Reglamento de Posgrados de la UNAH +3|La Gaceta 34714]]"
 paginas: "A. 14 - 16"
 sumario: "Certificación del Acuerdo No.CU-O-157-10-2017.PODER EJECUTIVO: Decreto Ejecutivo No. 010-2018; SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Resolución 4-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180809-34714/download"
@@ -21,7 +21,7 @@ huella: "15609f4bd7293cef"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34714 (2018-08-09)\|La Gaceta 34714]] del 2018-08-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34714 (2018-08-09) - Reglamento de Posgrados de la UNAH +3\|La Gaceta 34714]] del 2018-08-09 |
 | Páginas | A. 14 - 16 |
 | Según el sumario de La Gaceta | Certificación del Acuerdo No.CU-O-157-10-2017.PODER EJECUTIVO: Decreto Ejecutivo No. 010-2018; SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Resolución 4-2018. |
 

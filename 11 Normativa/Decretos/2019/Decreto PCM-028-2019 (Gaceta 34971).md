@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-028-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34971
 gaceta_fecha: "2019-06-15"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34971 (2019-06-15)|La Gaceta 34971]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34971 (2019-06-15) - Emergencia en el Sistema Sanitario +2|La Gaceta 34971]]"
 paginas: "A. 100 - 104"
 sumario: "Decreto Ejecutivo número PCM-028-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190615-34971/download"
@@ -21,7 +21,7 @@ huella: "79018c9cb222b980"
 | Tipo de acto | Decreto |
 | Número | PCM-028-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34971 (2019-06-15)\|La Gaceta 34971]] del 2019-06-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34971 (2019-06-15) - Emergencia en el Sistema Sanitario +2\|La Gaceta 34971]] del 2019-06-15 |
 | Páginas | A. 100 - 104 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-028-2019 |
 

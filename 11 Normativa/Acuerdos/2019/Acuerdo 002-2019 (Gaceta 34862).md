@@ -6,7 +6,7 @@ titulo: "ACUERDO C.D. SENASA 002-2019"
 emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria"
 gaceta_numero: 34862
 gaceta_fecha: "2019-02-04"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34862 (2019-02-04)|La Gaceta 34862]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34862 (2019-02-04) - Licitación privada de la Industria Militar +2|La Gaceta 34862]]"
 paginas: "A. 7 - 24"
 sumario: "Acuerdo C.D. SENASA 002-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190204-34862/download"
@@ -21,7 +21,7 @@ huella: "049dab264b6208f3"
 | Tipo de acto | Acuerdo |
 | Número | 002-2019 |
 | Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34862 (2019-02-04)\|La Gaceta 34862]] del 2019-02-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34862 (2019-02-04) - Licitación privada de la Industria Militar +2\|La Gaceta 34862]] del 2019-02-04 |
 | Páginas | A. 7 - 24 |
 | Según el sumario de La Gaceta | Acuerdo C.D. SENASA 002-2019 |
 

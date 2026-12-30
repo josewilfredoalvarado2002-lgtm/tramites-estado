@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 501"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33592
 gaceta_fecha: "2014-11-27"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33592 (2014-11-27)|La Gaceta 33592]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33592 (2014-11-27) - Financiamiento con Credit Suisse +5|La Gaceta 33592]]"
 paginas: "A. 1"
 sumario: "Acuerdos Ejecutivos Números: 501, 670-2014,671-2014, 677-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141127-33592/download"
@@ -21,7 +21,7 @@ huella: "35f57678b1bd0e76"
 | Tipo de acto | Acuerdo |
 | Número | 501 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33592 (2014-11-27)\|La Gaceta 33592]] del 2014-11-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33592 (2014-11-27) - Financiamiento con Credit Suisse +5\|La Gaceta 33592]] del 2014-11-27 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números: 501, 670-2014,671-2014, 677-2014. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-121-2020"
 emisor: "No consta en la fuente"
 gaceta_numero: 35453
 gaceta_fecha: "2020-12-08"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35453 (2020-12-08)|La Gaceta 35453]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35453 (2020-12-08) - Reforma Decreto PCM-044-2020, Prioridades +2|La Gaceta 35453]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201208-35453/download"
@@ -21,7 +21,7 @@ huella: "3bbcfed7f2c0e302"
 | Tipo de acto | Decreto |
 | Número | PCM-121-2020 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35453 (2020-12-08)\|La Gaceta 35453]] del 2020-12-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35453 (2020-12-08) - Reforma Decreto PCM-044-2020, Prioridades +2\|La Gaceta 35453]] del 2020-12-08 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0109-SE-2013"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33044
 gaceta_fecha: "2013-02-06"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33044 (2013-02-06)|La Gaceta 33044]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33044 (2013-02-06) - Presupuesto General 2013 +3|La Gaceta 33044]]"
 paginas: "A. 67 - 68"
 sumario: "Acuerdo No. 0109-SE-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130206-33044/download"
@@ -21,7 +21,7 @@ huella: "252f79d27c3a7011"
 | Tipo de acto | Acuerdo |
 | Número | 0109-SE-2013 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33044 (2013-02-06)\|La Gaceta 33044]] del 2013-02-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33044 (2013-02-06) - Presupuesto General 2013 +3\|La Gaceta 33044]] del 2013-02-06 |
 | Páginas | A. 67 - 68 |
 | Según el sumario de La Gaceta | Acuerdo No. 0109-SE-2013 |
 

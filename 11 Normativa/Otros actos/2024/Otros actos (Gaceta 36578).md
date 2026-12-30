@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos de Declaratoria DE-DCHA-004-20
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF)"
 gaceta_numero: 36578
 gaceta_fecha: "2024-07-05"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36578 (2024-07-05)|La Gaceta 36578]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36578 (2024-07-05) - Zona de Protección, El Chagüite|La Gaceta 36578]]"
 paginas: "A. 1 - 36"
 sumario: "Acuerdos de Declaratoria DE-DCHA-004-2024, DE-DCHA-006-2024, DE-DCHA-007-2024, DE-DCHA-008-2024, DE-DCHA-010-2024, DE-DCHA-011-2024, DE-DCHA-012-2024, DE-DCHA-013-2024, DE-DCHA-017-2024, DE-DCHA-023-2024, DE-DCHA-025-2024, DE-DCHA-026-2024, DE-DCHA-028-2024, DE-DCHA-029-2024, DE-DCHA-030-2024, DE-DCHA-033-2024, DE-DCHA-034-2024, DE-DCHA-035-2024, DE-DCHA-037-2024, DE-DCHA-038-2024, DE-DCHA-039-2024, DE-DCHA-040-2024, DE-DCHA-042-2024, DE-DCHA-045-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240705-36578/download"
@@ -21,7 +21,7 @@ huella: "510cf5901be8218e"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36578 (2024-07-05)\|La Gaceta 36578]] del 2024-07-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36578 (2024-07-05) - Zona de Protección, El Chagüite\|La Gaceta 36578]] del 2024-07-05 |
 | Páginas | A. 1 - 36 |
 | Según el sumario de La Gaceta | Acuerdos de Declaratoria DE-DCHA-004-2024, DE-DCHA-006-2024, DE-DCHA-007-2024, DE-DCHA-008-2024, DE-DCHA-010-2024, DE-DCHA-011-2024, DE-DCHA-012-2024, DE-DCHA-013-2024, DE-DCHA-017-2024, DE-DCHA-023-2024, DE-DCHA-025-2024, DE-DCHA-026-2024, DE-DCHA-028-2024, DE-DCHA-029-2024, DE-DCHA-030-2024, DE-DCHA-033-2024, DE-DCHA-034-2024, DE-DCHA-035-2024, DE-DCHA-037-2024, DE-DCHA-038-2024, DE-DCHA-039-2024, DE-DCHA-040-2024, DE-DCHA-042-2024, DE-DCHA-045-2024 |
 

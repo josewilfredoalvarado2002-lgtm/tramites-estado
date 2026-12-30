@@ -6,7 +6,7 @@ titulo: "DECRETO No. 33-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36513
 gaceta_fecha: "2024-04-19"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36513 (2024-04-19)|La Gaceta 36513]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36513 (2024-04-19) - Tratado de Límites con Nicaragua|La Gaceta 36513]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 33-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240419-36513/download"
@@ -21,7 +21,7 @@ huella: "7b5d14cfcf7c39fe"
 | Tipo de acto | Decreto |
 | Número | 33-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36513 (2024-04-19)\|La Gaceta 36513]] del 2024-04-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36513 (2024-04-19) - Tratado de Límites con Nicaragua\|La Gaceta 36513]] del 2024-04-19 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 33-2024 |
 

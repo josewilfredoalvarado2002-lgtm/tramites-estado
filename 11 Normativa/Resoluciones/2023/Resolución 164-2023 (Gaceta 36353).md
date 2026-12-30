@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 164-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36353
 gaceta_fecha: "2023-10-07"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36353 (2023-10-07)|La Gaceta 36353]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36353 (2023-10-07) - Personalidad jurídica agua Laure Arriba|La Gaceta 36353]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 164-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231007-36353/download"
@@ -21,7 +21,7 @@ huella: "868da5105035c81c"
 | Tipo de acto | Resolución |
 | Número | 164-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36353 (2023-10-07)\|La Gaceta 36353]] del 2023-10-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36353 (2023-10-07) - Personalidad jurídica agua Laure Arriba\|La Gaceta 36353]] del 2023-10-07 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 164-2023 |
 

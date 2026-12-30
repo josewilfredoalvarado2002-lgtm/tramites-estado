@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 188-2021"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 35799
 gaceta_fecha: "2021-12-16"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35799 (2021-12-16)|La Gaceta 35799]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35799 (2021-12-16) - Derogación Acuerdo INHGEOMIN 23-10-2021 +4|La Gaceta 35799]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. 188-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211216-35799/download"
@@ -21,7 +21,7 @@ huella: "45fbd7b943da6c67"
 | Tipo de acto | Acuerdo |
 | Número | 188-2021 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35799 (2021-12-16)\|La Gaceta 35799]] del 2021-12-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35799 (2021-12-16) - Derogación Acuerdo INHGEOMIN 23-10-2021 +4\|La Gaceta 35799]] del 2021-12-16 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 188-2021 |
 

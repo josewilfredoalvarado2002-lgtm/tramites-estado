@@ -6,7 +6,7 @@ titulo: "DECRETO N. 181-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34833
 gaceta_fecha: "2018-12-30"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34833 (2018-12-30)|La Gaceta 34833]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34833 (2018-12-30) - Reforma Decreto 97-2018, infraestructura vial +3|La Gaceta 34833]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdo Ejecutivo No. 314-2018; PODER EJECUTIVO: Decreto Ejecutivo Número PCM-088-2018; PODER LEGISLATIVO: Decreto No. 181-2018; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo No. 091-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181230-34833/download"
@@ -21,7 +21,7 @@ huella: "cea2c624d7a567ca"
 | Tipo de acto | Decreto |
 | Número | 181-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34833 (2018-12-30)\|La Gaceta 34833]] del 2018-12-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34833 (2018-12-30) - Reforma Decreto 97-2018, infraestructura vial +3\|La Gaceta 34833]] del 2018-12-30 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 314-2018; PODER EJECUTIVO: Decreto Ejecutivo Número PCM-088-2018; PODER LEGISLATIVO: Decreto No. 181-2018; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo No. 091-2018 |
 

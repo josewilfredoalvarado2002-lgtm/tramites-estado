@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 010-B-2019"
 emisor: "Presidencia de la República"
 gaceta_numero: 35099
 gaceta_fecha: "2019-11-15"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35099 (2019-11-15)|La Gaceta 35099]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35099 (2019-11-15) - Emisión de Bonos Soberanos +17|La Gaceta 35099]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo Ejecutivo número 010-B-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191115-35099/download"
@@ -21,7 +21,7 @@ huella: "0d213f020a21875c"
 | Tipo de acto | Acuerdo |
 | Número | 010-B-2019 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35099 (2019-11-15)\|La Gaceta 35099]] del 2019-11-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35099 (2019-11-15) - Emisión de Bonos Soberanos +17\|La Gaceta 35099]] del 2019-11-15 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 010-B-2019 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO ADMINISTRATIVO N°. 007-2018-TSC"
 emisor: "No consta en la fuente"
 gaceta_numero: 35053
 gaceta_fecha: "2019-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35053 (2019-09-19)|La Gaceta 35053]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35053 (2019-09-19) - Acuerdos del Tribunal Superior de Cuentas (2)|La Gaceta 35053]]"
 paginas: "A. 1 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190919-35053/download"
@@ -21,7 +21,7 @@ huella: "1cb130f9d5f2cacd"
 | Tipo de acto | Acuerdo |
 | Número | 007-2018-TSC |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35053 (2019-09-19)\|La Gaceta 35053]] del 2019-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35053 (2019-09-19) - Acuerdos del Tribunal Superior de Cuentas (2)\|La Gaceta 35053]] del 2019-09-19 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

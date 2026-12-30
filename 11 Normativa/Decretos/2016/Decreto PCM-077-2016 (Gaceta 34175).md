@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 077-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34175
 gaceta_fecha: "2016-11-01"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34175 (2016-11-01)|La Gaceta 34175]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34175 (2016-11-01) - Oficina de Cambio Climático Clima Plus +4|La Gaceta 34175]]"
 paginas: "A. 29 - 33"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161101-34175/download"
@@ -21,7 +21,7 @@ huella: "da94e72515eb9ab0"
 | Tipo de acto | Decreto |
 | Número | PCM-077-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34175 (2016-11-01)\|La Gaceta 34175]] del 2016-11-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34175 (2016-11-01) - Oficina de Cambio Climático Clima Plus +4\|La Gaceta 34175]] del 2016-11-01 |
 | Páginas | A. 29 - 33 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

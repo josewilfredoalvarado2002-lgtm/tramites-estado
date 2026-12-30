@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Estado en el Despacho de Gobernación y Justicia"
 gaceta_numero: 34507
 gaceta_fecha: "2017-12-02"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34507 (2017-12-02)|La Gaceta 34507]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34507 (2017-12-02) - Contrato de desechos sólidos para energía +2|La Gaceta 34507]]"
 paginas: "A. 78 - 80"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171202-34507/download"
@@ -21,7 +21,7 @@ huella: "e576d193b9cc27de"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Estado en el Despacho de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34507 (2017-12-02)\|La Gaceta 34507]] del 2017-12-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34507 (2017-12-02) - Contrato de desechos sólidos para energía +2\|La Gaceta 34507]] del 2017-12-02 |
 | Páginas | A. 78 - 80 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

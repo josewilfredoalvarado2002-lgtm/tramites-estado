@@ -6,7 +6,7 @@ titulo: "DECRETO No. 262-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37311
 gaceta_fecha: "2026-12-03"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37311 (2026-12-03)|La Gaceta 37311]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37311 (2026-12-03) - Pavimentación de Tramo Carretero, SIT +3|La Gaceta 37311]]"
 paginas: "A. 3 - 5"
 sumario: "Decretos Nos. 262-2026, 264-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261203-37311/download"
@@ -21,7 +21,7 @@ huella: "3ea2b4de9d5c1a59"
 | Tipo de acto | Decreto |
 | Número | 262-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37311 (2026-12-03)\|La Gaceta 37311]] del 2026-12-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37311 (2026-12-03) - Pavimentación de Tramo Carretero, SIT +3\|La Gaceta 37311]] del 2026-12-03 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | Decretos Nos. 262-2026, 264-2026 |
 

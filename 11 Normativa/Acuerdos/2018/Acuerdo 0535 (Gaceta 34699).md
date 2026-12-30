@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0535"
 emisor: "SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 gaceta_numero: 34699
 gaceta_fecha: "2018-07-23"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34699 (2018-07-23)|La Gaceta 34699]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34699 (2018-07-23) - Bancos de materiales, Hidalgo e Hidalgo|La Gaceta 34699]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 0535."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180723-34699/download"
@@ -21,7 +21,7 @@ huella: "b5bb37b6451da038"
 | Tipo de acto | Acuerdo |
 | Número | 0535 |
 | Emisor | SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34699 (2018-07-23)\|La Gaceta 34699]] del 2018-07-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34699 (2018-07-23) - Bancos de materiales, Hidalgo e Hidalgo\|La Gaceta 34699]] del 2018-07-23 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 0535. |
 

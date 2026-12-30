@@ -6,12 +6,12 @@ titulo: "DECRETO No. 72-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36063
 gaceta_fecha: "2022-10-29"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36063 (2022-10-29)|La Gaceta 36063]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36063 (2022-10-29) - Contrato CI-04-IDA6460-HNAMDC-2021|La Gaceta 36063]]"
 paginas: "A. 1 - 936"
 sumario: "Decreto No. 72-2022Contratos Nos. CI-04-IDA 6460-HN-AMDC-2021, 05-2021, 06-2021, 07-2021, 08-2021, 09-2021, 10-2021, CF-001-IDA 6460-HN/AMDC/2020, CF-001-IDA6460-HN/MDC/2021AB-001-2021-1DA 6460-HN/MDC/2020CF-002-IDA 6460-HN AMDC 20210007/GLA/AMDC/20200847/GLA/AMDC/20200849/GLA/AMDC/20200848/GLA/AMDC/20200850/GLA/AMDC/20201324/GLA/AMDC/20200738/GLA/AMDC/ECA/2021; AMDC-UEP-BID-OFID-CC-02-20; AMDC-UEP-BID-OFID-CO-03-20"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221029-36063/download"
-extraido: "2026-11-14"
-huella: "be60ed863d4c0306"
+extraido: "2026-12-28"
+huella: "b55dc33e7e09eb16"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 72-2022
@@ -21,7 +21,7 @@ huella: "be60ed863d4c0306"
 | Tipo de acto | Decreto |
 | Número | 72-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36063 (2022-10-29)\|La Gaceta 36063]] del 2022-10-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36063 (2022-10-29) - Contrato CI-04-IDA6460-HNAMDC-2021\|La Gaceta 36063]] del 2022-10-29 |
 | Páginas | A. 1 - 936 |
 | Según el sumario de La Gaceta | Decreto No. 72-2022Contratos Nos. CI-04-IDA 6460-HN-AMDC-2021, 05-2021, 06-2021, 07-2021, 08-2021, 09-2021, 10-2021, CF-001-IDA 6460-HN/AMDC/2020, CF-001-IDA6460-HN/MDC/2021AB-001-2021-1DA 6460-HN/MDC/2020CF-002-IDA 6460-HN AMDC 20210007/GLA/AMDC/20200847/GLA/AMDC/20200849/GLA/AMDC/20200848/GLA/AMDC/20200850/GLA/AMDC/20201324/GLA/AMDC/20200738/GLA/AMDC/ECA/2021; AMDC-UEP-BID-OFID-CC-02-20; AMDC-UEP-BID-OFID-CO-03-20 |
 
@@ -73,7 +73,7 @@ B Informes Los informes enumerados en el Anexo A, “Obligación del Consultor d
 
 3. 5.
 
-Calidad de los El Consultor se compromete a prestar los Servicios de acuerdo Servicos las normas más elevadas de competencia e integridad ética y profesional.
+Calidad de los El Consultor se compromete a prestar los Servicios de acuerdo con Servicos las normas más elevadas de competencia e integridad ética y profesional.
 
 El Consultor deberá reemplazar sin demora a cualquier empleado que haya sido asignado a su trabajo en virtud de este Contrato cuyo desempeño sea considerada insatisfactorio por el Contratante.
 
@@ -101,7 +101,7 @@ Regirá el Contrato
 
 ² Si hubiera alguna restricción con respecto al uso de estos documentos y programas de computación en el futuro, ésta se deberá indicar al final del párrafo 8
 
-(a) Si el Consultor no subsanara el incumplimiento de de otro plazo mayor que el Contratante pudiera haber aceptado posteriormente por escrito;
+(a) Si el Consultor no subsanara el incumplimiento de sus obligaciones en virtud de este Contrato, dentro de los siete (7) días siguientes de haber sido notificado o dentro de otro plazo mayor que el Contratante pudiera haber aceptado posteriormente por escrito;
 
 (b) Si el Consultor llegara a declararse insolvente o fuera declarado en quiebra;
 
@@ -317,7 +317,9 @@ Los pagos se efectuarán a la cuenta de banco del Consultor Cuenta de ahorro No1
 
 .
 
-Coordinador El Contratante designa al Sr. Ricardo Mairena Ramírez, Coordinar UCP como Coordinador(a) del Contratante, quien será responsable de la coordinación de las actividades contempladas en este Contrato, la aceptación y aprobación por parte del Contratante de los informes u otros elementos que deban proporcionarse, y la recepción y aprobación de las facturas para cursar los pagos.
+Coordinador
+
+4. Administración del Proyecto El Contratante designa al Sr. Ricardo Mairena Ramírez, Coordinar UCP como Coordinador(a) del Contratante, quien será responsable de la coordinación de las actividades contempladas en este Contrato, la aceptación y aprobación por parte del Contratante de los informes u otros elementos que deban proporcionarse, y la recepción y aprobación de las facturas para cursar los pagos.
 
 1 Modificar el calendario a fin de indicar los elementos que se describen en el Anexo C.
 
@@ -503,7 +505,9 @@ Condiciones de pago Los pagos se efectuarán en Lempiras a la tasa de cambio est
 
 Los pagos se efectuarán a la cuenta de banco del Consultor Cuenta de ahorro No. 21-409-108178-8 del Banco de Occidente.
 
-Coordinador El Contratante designa a la Sra. Cristina María Elvir Fontecha, Coordinadora de la UCP como Supervisora del Contratante, quien será responsable de la coordinación de las actividades contempladas en este Contrato, la aceptación y aprobación por parte del Contratante de los informes u otros elementos que deban proporcionarse, y la recepción y aprobación de las facturas para cursar los pagos.
+Coordinador
+
+4. Administración del Proyecto El Contratante designa a la Sra. Cristina María Elvir Fontecha, Coordinadora de la UCP como Supervisora del Contratante, quien será responsable de la coordinación de las actividades contempladas en este Contrato, la aceptación y aprobación por parte del Contratante de los informes u otros elementos que deban proporcionarse, y la recepción y aprobación de las facturas para cursar los pagos.
 
 Informes
 
@@ -514,6 +518,8 @@ El Consultor se compromete a prestar los Servicios de acuerdo con las normas má
 El Consultor deberá reemplazar sin demora a cualquier empleado que haya sido asignado a un trabajo en virtud de este Contrato cuyo desempeño sea considerado insatisfactorio por el Contratante.
 
 6. Inspecciones y Audtorias El Consultor permitirá, y deberá realizar las gestiones necesarias para que sus Subconsultores permitan, que el Banco y/o las personas designadas por el Banco inspeccionen las cuentas y registros contables relacionados con el proceso de selección y la ejecución del contrato y realice auditorías por medio de auditores designados por el Banco, si así lo requiere el Banco. El Consultor deberá prestar atención a lo estipulado en la subcláusula 3.32 según la cual las actuaciones dirigidas a obstaculizar significativamente el ejercicio por parte del Banco de los derechos de inspección y auditoría consignados en la Subcláusula 3.8 constituye una práctica prohibida que podrá resultar en la terminación del contrato (al igual que en la declaración de inelegibilidad de acuerdo con los procedimientos vigentes).
+
+Auditorías
 
 6. Confidencialidad Durante la vigencia de este Contrato y dentro de los dos años siguientes a su término, el Consultor no podrá revelar ninguna información confidencial o de propiedad del Contratante relacionada con los Servicios, este Contrato o las actividades u operaciones del Contratante sin el consentimiento previo por escrito de este último.
 
@@ -783,7 +789,9 @@ Condiciones de pago Los pagos se efectuarán en Lempiras a la tasa de cambio est
 
 Los pagos se efectuarán a la cuenta de banco de la Consultora Cuenta de ahorro No. 740551421 de BAC CREDOMATIC.
 
-Coordinador El Contratante designa al Sra. Cristina María Elvir Fontecha, Coordinadora de la UCP como Supervisora de la Consultora, quien será responsable de la coordinación de las actividades contempladas en este Contrato, la aceptación y aprobación por parte del Contratante de los informes u otros elementos que deban proporcionarse, y la recepción y aprobación de las facturas para cursar los pagos.
+Coordinador
+
+4. Administración del Proyecto El Contratante designa al Sra. Cristina María Elvir Fontecha, Coordinadora de la UCP como Supervisora de la Consultora, quien será responsable de la coordinación de las actividades contempladas en este Contrato, la aceptación y aprobación por parte del Contratante de los informes u otros elementos que deban proporcionarse, y la recepción y aprobación de las facturas para cursar los pagos.
 
 Informes
 
@@ -791,7 +799,7 @@ Informes
 
 La Consultora se compromete a prestar los Servicios de acuerdo con las normas más elevadas de competencia e integridad ética y profesional. La Consultora deberá reemplazar sin demora a cualquier empleado que haya sido asignado a un trabajo en virtud de este Contrato cuyo desempeño sea considerado insatisfactorio por el Contratante.
 
-6. Inspecciones y Auditorias La Consultora permitirá, y deberá realizar las gestiones necesarias para que sus Subconsultores permitan, que el Banco y/o las personas designadas por el Banco inspeccionen las cuentas y registros contables relacionados con el proceso de selección y la ejecución del
+6. Inspecciones y Auditorias La Consultora permitirá, y deberá realizar las gestiones necesarias para que sus Subconsultores permitan, que el Banco y/o las personas designadas por el Banco inspeccionen las cuentas y registros contables relacionados con el proceso de selección y la ejecución del ´
 
 6. Confidencialidad
 
@@ -827,7 +835,7 @@ Toda controversia que surja de este Contrato y que las Partes no puedan solucion
 
 (d) Si el Contratante o la Consultora, a su sola discreción y por cualquier razón, decidiera rescindir este Contrato.
 
-POR EL CONTRATANTE POR LA CONSULTORA _________F Y S_________________ Firmado por Nasry Juan Asfura Zablah Cargo: Alcalde Municipal Lista de Anexos Anexo A:
+POR EL CONTRATANTE POR LA CONSULTORA _________F Y S_________________ _________F_______________ Firmado por Nasry Juan Asfura Zablah Cargo: Alcalde Municipal Firmado por Enid Paola Servellón Rivera Cargo: Especialista Financiero Lista de Anexos Anexo A:
 
 Términos de referencia contiene: objeto de la consultoría, alcance de los Servicios y Obligación de la Consultora de presentar informes Anexo B:
 
@@ -1085,7 +1093,7 @@ La Consultora conviene en que, tanto durante la vigencia de este Contrato como d
 
 (d) Si el Contratante o la Consultora, a su sola discreción y por cualquier razón, decidiera rescindir este Contrato.
 
-POR EL CONTRATANTE POR LA CONTRATANTE ________F_Y S________________ Firmado por Nasry Juan Asfura Zablah Cargo: Alcalde Municipal Lista de Anexos Anexo A:
+POR EL CONTRATANTE POR LA CONTRATANTE ________F_Y S________________ _________F_______________ Firmado por Nasry Juan Asfura Zablah Cargo: Alcalde Municipal Firmado por Milena del Carmen Castro Nuñez Cargo: Especialista en Adquisiciones Lista de Anexos Anexo A:
 
 Términos de referencia contiene: objeto de la consultoría, alcance de los Servicios y Obligación de la Consultora de presentar informes Anexo B:
 
@@ -1309,7 +1317,9 @@ Condiciones de pago Los pagos se efectuarán en Lempiras a la Tasa de Cambio del
 
 Los pagos se efectuarán a la cuenta de banco de la consultora Cuenta de ahorro No. 001202422307 Banco Atlántida.
 
-Coordinadora de Proyectos de la AMDC El Contratante designa a la Sra. María Luisa Pardo, Coordinadora de Proyectos de la AMDC, quien será responsable de la supervisión de las actividades contempladas en este Contrato, la recepción y aprobación por parte del Contratante de los informes u otros elementos que deban proporcionarse, y la recepción y aprobación de las facturas para cursar los pagos.
+Coordinadora de Proyectos de la AMDC
+
+4. Administración del Proyecto El Contratante designa a la Sra. María Luisa Pardo, Coordinadora de Proyectos de la AMDC, quien será responsable de la supervisión de las actividades contempladas en este Contrato, la recepción y aprobación por parte del Contratante de los informes u otros elementos que deban proporcionarse, y la recepción y aprobación de las facturas para cursar los pagos.
 
 Informes
 
@@ -1345,7 +1355,7 @@ La Consultora se compromete a prestar los Servicios de acuerdo con las normas m�
 
 (d) Si el Contratante o la Consultora, a su sola discreción y por cualquier razón, decidiera rescindir este Contrato.
 
-POR EL CONTRATANTE POR LA CONSULTORA _________F Y S_________________ Firmado por Nasry Juan Asfura Zablah Cargo: Alcalde Municipal Cargo: Especialista Coordinador de Proyecto Lista de Anexos Anexo A:
+POR EL CONTRATANTE POR LA CONSULTORA _________F Y S_________________ ___ F ____________________ Firmado por Nasry Juan Asfura Zablah Cargo: Alcalde Municipal Firmado por Cristina Maria Olivia M Elvir Fontecha Cargo: Especialista Coordinador de Proyecto Lista de Anexos Anexo A:
 
 Términos de referencia contiene: objeto de la consultoría, alcance de los Servicios y Obligación de la consultora de presentar informes Anexo B:
 
@@ -1593,7 +1603,9 @@ CONTRATO No. CI-10-IDA6460-HN-AMDC-2021 Proyecto para fortalecer la prestación 
 
 CONSIDERANDO QUE el Consultor está dispuesto a prestar dichos servicios, POR LO TANTO, LAS PARTES convienen en lo siguiente:
 
-1. Servicios (i) El Consultor prestará los servicios como “Especialista en ii) (ii) El Consultor presentará los informes al Contratante en la forma y dentro de los plazos indicados en el Anexo A, “Obligación del Consultor de presentar informes”.
+1. Servicios (i) El Consultor prestará los servicios como “Especialista en ) ii) Monitoreo y Evaluación” que se especifican en el Anexo A, “Términos de referencia y alcance de los Servicios”, que forma parte integral de este Contrato.
+
+(ii) El Consultor presentará los informes al Contratante en la forma y dentro de los plazos indicados en el Anexo A, “Obligación del Consultor de presentar informes”.
 
 2. Plazo El Consultor prestará los Servicios durante el período que se iniciará el 23 de noviembre de 2021 hasta el 22 de noviembre de 2022, o durante cualquier otro período en que las Partes pudieran convenir posteriormente por escrito.
 
@@ -1611,7 +1623,9 @@ Condiciones de pago Los pagos se efectuarán en Lempiras a la tasa de cambio est
 
 Los pagos se efectuarán a la cuenta de banco del Consultor Cuenta de ahorro No 721040921 del Banco BAC Credomatic.
 
-Coordinador El Contratante designa al Coordinador(a) de la UCP/AMDC, quien será responsable de las actividades contempladas en este Contrato, la aceptación y aprobación por parte del Contratante de los informes u otros elementos que deban proporcionarse, y la recepción y aprobación de las facturas para cursar los pagos.
+Coordinador
+
+4. Administración del Proyecto El Contratante designa al Coordinador(a) de la UCP/AMDC, quien será responsable de las actividades contempladas en este Contrato, la aceptación y aprobación por parte del Contratante de los informes u otros elementos que deban proporcionarse, y la recepción y aprobación de las facturas para cursar los pagos.
 
 Informes
 
@@ -1643,9 +1657,11 @@ Participar en Ciertas Actividades entidad afiliada a éste podrá suministrar bi
 
 (10) días de anticipación a la fecha de terminación:
 
-(a) Si el Consultor no subsanara el incumplimiento de sus
+(a) Si el Consultor no subsanara el incumplimiento de sus obligaciones en virtud de este Contrato, dentro de los siete (7) días siguientes de haber sido notificado o dentro de otro plazo mayor que el Contratante pudiera haber aceptado posteriormente por escrito;
 
-(b) Si el Consultor llegara a declararse insolvente o fuera declarado (c) Si el Contratante determina que el Consultor ha participado en prácticas corruptas, fraudulentas, coercitivas, de colusión u Obstructiva durante la competencia o la ejecución del contrato.
+(b) Si el Consultor llegara a declararse insolvente o fuera declarado en quiebra.
+
+(c) Si el Contratante determina que el Consultor ha participado en prácticas corruptas, fraudulentas, coercitivas, de colusión u Obstructiva durante la competencia o la ejecución del contrato.
 
 (d) Si el Contratante, a su sola discreción y por cualquier razón, decidiera rescindir este Contrato.
 
@@ -1703,11 +1719,11 @@ El costo total del Proyecto es de US$126.0 millones, de los cuales US$ 50.0 mill
 
 Los fondos del Gobierno Central están comprendidos de la siguiente forma: BID No. 4878/KL-HO “Programa de Reforma de los Servicios de Agua y Saneamiento en el Distrito Central”, suscrito entre el Banco Interamericano de Desarrollo (BID) y el Gobierno de la República de Honduras bajo la modalidad de apoyo presupuestario hasta por un monto de US$ 30.0 millones de dólares. La contraparte adicional (saldo remanente) US$ 12.5 millones de dólares dependerán de los acuerdos/condiciones establecidos entre el SANAA y los empleados a ser cesanteados.
 
-Costos Indicativos del Proyecto y su Financiamiento (en Millones de US Dólares) Fondos de Contraparte Componentes del Projecto Costos del Gobierno Central AMDC Componente 1. Operacionalización de la UMAPS 89,00 18,00 42,50 28,50 Componente 2. Mejora de la capacidad de producción de agua y eficiencia de la red de distribución.
+Costos Indicativos del Proyecto y su Financiamiento (en Millones de US Dólares) Fondos de Contraparte Componentes del Projecto Costos del Crédito del Banco Proyecto Mundial Gobierno Central AMDC Componente 1. Operacionalización de la UMAPS 89,00 18,00 42,50 28,50 Componente 2. Mejora de la capacidad de producción de agua y eficiencia de la red de distribución.
 
 31,00 27,00 0,00 4,00 Subcomponente 2.1. Mejorar la disponibilidad de agua para aumentar la frecuencia de los servicios de suministro de agua a los hogares en el área del Proyecto 24,00 20,00 0,00 4,00 Subcomponente 2.2. Fortalecimiento de la seguridad de las represas de Los Laureles y La Concepción.
 
-5,00 5,00 0,00 0,00 2,00 2,00 0,00 0,00 Componente 3. Administración del Proyecto y Asistencia Técnica 6,00 5,00 0,00 1,00 Componente 4. Respuesta de emergencia contingente 0,00 0,00 0,00 0,00 Costos Totales 126,00 50,00 42,50 33,50 Nota. La contraparte del Gobierno Central incluye USD 30 Millones de un Préstamo del BID Administración, Ejecución y Coordinación del Proyecto El Proyecto será ejecutado bajo la coordinación de la Alcaldía Municipal del Distrito Municipal (AMDC), quien alojará la Unidad Coordinadora del Proyecto (AMDC/UCP) adscrita a la Dirección de Control y Seguimiento (DCS). Esta última fungirá como el enlace institucional entre la AMDC y la UCP, responsable de supervisar todos los aspectos técnicos, admin­ istrativos y fiduciarios. Asimismo, asegurará el cumplimiento de los estándares ambientales y sociales que gobiernan el Proyecto y será responsable del monitoreo y evaluación (M&E) del avance del Proyecto.
+5,00 5,00 0,00 0,00 Subcomponente 2.3. Desarrollo de herramientas para mejorar la gestión de cuencas hidrográficas y la resiliencia climática 2,00 2,00 0,00 0,00 Componente 3. Administración del Proyecto y Asistencia Técnica 6,00 5,00 0,00 1,00 Componente 4. Respuesta de emergencia contingente 0,00 0,00 0,00 0,00 Costos Totales 126,00 50,00 42,50 33,50 Nota. La contraparte del Gobierno Central incluye USD 30 Millones de un Préstamo del BID Administración, Ejecución y Coordinación del Proyecto El Proyecto será ejecutado bajo la coordinación de la Alcaldía Municipal del Distrito Municipal (AMDC), quien alojará la Unidad Coordinadora del Proyecto (AMDC/UCP) adscrita a la Dirección de Control y Seguimiento (DCS). Esta última fungirá como el enlace institucional entre la AMDC y la UCP, responsable de supervisar todos los aspectos técnicos, admin­ istrativos y fiduciarios. Asimismo, asegurará el cumplimiento de los estándares ambientales y sociales que gobiernan el Proyecto y será responsable del monitoreo y evaluación (M&E) del avance del Proyecto.
 
 El AMDC/UCP trabajará en estrecha coordinación con la AMDC y la UMAPS. Las diferentes unidades municipales, que forman parte de la estructura municipal actual, proporcionarán asesoría y apoyo técnico en diferentes áreas según se considere necesario.
 
@@ -1953,7 +1969,9 @@ A. DISPOSICIONES GENERALES
 
 (j) Por “moneda extranjera” se entiende cualquier moneda que no sea la del país del Contratante.
 
-(k) Por “CGC” se entiende estas Condiciones Generales del (l) Por “Gobierno” se entiende el Gobierno del país del Contratante.
+(k) Por “CGC” se entiende estas Condiciones Generales del Contrato.
+
+(l) Por “Gobierno” se entiende el Gobierno del país del Contratante.
 
 (m) Por “APCA” se entiende una asociación con o sin personería jurídica distinta de la de sus integrantes, conformada por más de una entidad, en la que un integrante tiene la facultad para realizar todas las actividades comerciales de uno o de todos los demás miembros de la asociación y en nombre de ellos, y cuyos integrantes son solidariamente responsables ante el Contratante por el cumplimiento del Contrato.
 
@@ -2007,7 +2025,9 @@ Si el Consultor es una APCA, los integrantes autorizan al integrante indicado en
 
 9.1.
 
-Los funcionarios indicados en las CEC podrán adoptar cualquier medida que el Contratante o el Consultor deba o pueda adoptar en virtud de este Contrato, y podrán diligenciar en nombre de estos cualquier documento que deba o pueda diligenciarse en dicho marco.
+Los funcionarios indicados en las CEC podrán adoptar cualquier medida que el Contratante o el Consultor deba o pueda adoptar en virtud de este Contrato, y podrán diligenciar en nombre de
+
+9. Representantes Autorizados estos cualquier documento que deba o pueda diligenciarse en dicho marco.
 
 10. Fraude y corrupción
 
@@ -2237,7 +2257,9 @@ E. OBLIGACIONES DEL CONTRATANTE
 
 (g) proporcionar al Consultor cualquier otro tipo de asistencia que
 
-33. Acceso al emplazamiento del Proyecto 33.1 El Contratante garantiza que el Consultor tendrá acceso libre y gratuito a todo el emplazamiento del Proyecto cuando así lo requiera la prestación de los Servicios. El Contratante será responsable de los daños que el mencionado acceso pueda ocasionar al emplazamiento o a cualquier bien allí ubicado, y eximirá de responsabilidad por dichos daños al Consultor y a todos los Expertos, a menos que esos daños sean causados por el incumplimiento intencional de las obligaciones o por negligencia del Consultor, de un Subconsultor o de los Expertos de cualquiera de ellos.
+33. Acceso al emplazamiento del Proyecto se indique en las CEC.
+
+33.1 El Contratante garantiza que el Consultor tendrá acceso libre y gratuito a todo el emplazamiento del Proyecto cuando así lo requiera la prestación de los Servicios. El Contratante será responsable de los daños que el mencionado acceso pueda ocasionar al emplazamiento o a cualquier bien allí ubicado, y eximirá de responsabilidad por dichos daños al Consultor y a todos los Expertos, a menos que esos daños sean causados por el incumplimiento intencional de las obligaciones o por negligencia del Consultor, de un Subconsultor o de los Expertos de cualquiera de ellos.
 
 34. Modificación de la Legislación Aplicable en relación con los impuestos y derechos 34.1 Si con posterioridad a la fecha de este Contrato se produjeran cambios en la Legislación Aplicable del país del Contratante en relación con los impuestos y los derechos que den lugar al aumento o la reducción de los gastos en los que incurrirá el Consultor en la prestación de los Servicios, por acuerdo entre las Partes, se aumentarán o disminuirán la remuneración y los gastos reembolsables pagaderos al Consultor en virtud de este Contrato, según corresponda, y se efectuarán ajustes en el monto del precio del Contrato estipulado en la cláusula 38.1 de estas CGC.
 
@@ -2249,9 +2271,11 @@ E. OBLIGACIONES DEL CONTRATANTE
 
 37. Obligación de pago 37.1 Como contraprestación por los Servicios prestados por el Consultor en virtud de este Contrato, el Contratante efectivizará los pagos al Consultor por las prestaciones especificadas en el Apéndice A y en la forma indicada en la cláusula F de estas CGC.
 
+38. Precio del Contrato
+
 F. PAGOS AL CONSULTOR
 
-38. Precio del Contrato 38.1 El precio del presente Contrato es fijo y se encuentra establecido en las CEC. En el Apéndice C se presenta el desglose correspondiente.
+38.1 El precio del presente Contrato es fijo y se encuentra establecido en las CEC. En el Apéndice C se presenta el desglose correspondiente.
 
 38.2 El precio del Contrato al que se refiere la cláusula 38.1 de las CGC solo podrá modificarse cuando las Partes hayan acordado el alcance revisado de los Servicios conforme a la cláusula 16 de las CGC y hayan modificado por escrito los Términos de Referencia que figuran en el Apéndice A.
 
@@ -2305,13 +2329,13 @@ II. Condiciones Generales Anexo 1 Fraude y Corrupción
 
 2.2 A tal fin, el Banco:
 
-a. Define de la siguiente manera, a los efectos de esta disposición, las expresiones que
+a. Define de la siguiente manera, a los efectos de esta disposición, las expresiones que se indican a continuación:
 
 i. por “práctica corrupta” se entiende el ofrecimiento, entrega, aceptación o solicitud directa o indirecta de cualquier cosa de valor con el fin de influir indebidamente en el accionar de otra parte; ii. por “práctica fraudulenta” se entiende cualquier acto u omisión, incluida la tergiversación de información, con el que se engañe o se intente engañar en forma deliberada o imprudente a una parte con el fin de obtener un beneficio financiero o de otra índole, o para evadir una obligación; iii. por “práctica colusoria” se entiende todo arreglo entre dos o más partes realizado con la intención de alcanzar un propósito ilícito, como el de influir de forma indebida en el accionar de otra parte; iv. por “práctica coercitiva” se entiende el perjuicio o daño o la amenaza de causar perjuicio o daño directa o indirectamente a cualquiera de las partes o a sus bienes para influir de forma indebida en su accionar;
 
 v. por “práctica obstructiva” se entiende:
 
-a) la destrucción, falsificación, alteración u ocultamiento deliberado de
+a) la destrucción, falsificación, alteración u ocultamiento deliberado de pruebas materiales referidas a una investigación o el acto de dar falsos testimonios a los investigadores para impedir materialmente que el Banco investigue denuncias de prácticas corruptas, fraudulentas, coercitivas o colusorias, o la amenaza, persecución o intimidación de otra parte para evitar que revele lo que conoce sobre asuntos relacionados con una investigación o lleve a cabo la investigación, o
 
 b) los actos destinados a impedir materialmente que el Banco ejerza sus derechos de inspección y auditoría establecidos en el párrafo 2.2 e), que figura a continuación.
 
@@ -2319,15 +2343,21 @@ b. Rechazará toda propuesta de adjudicación si determina que la empresa o pers
 
 c. Además de utilizar los recursos legales establecidos en el convenio legal pertinente, podrá adoptar otras medidas adecuadas, entre ellas, declarar que las adquisiciones están viciadas, si determina en cualquier momento que los representantes del prestatario o de un receptor de una parte de los fondos del préstamo participaron en prácticas corruptas, fraudulentas, colusorias, coercitivas u obstructivas durante el proceso de adquisición, o la selección o ejecución del contrato en cuestión, y que el prestatario no tomó medidas oportunas y adecuadas, satisfactorias para el Banco, para abordar dichas prácticas cuando estas ocurrieron, como informar en tiempo y forma a este último al tomar conocimiento de los hechos.
 
-d. Sancionará, conforme a lo establecido en sus Directrices Contra la Corrupción y a sus políticas y procedimientos de sanciones vigentes, en forma indefinida o por un período determinado, a cualquier empresa o persona, declarándola públicamente inelegible para (i) recibir la adjudicación de un contrato financiado por el Banco u obtener beneficios financieros o de otro tipo a través de dicho contrato2; (ii) ser designada3 subcontratista, consultor, fabricante o proveedor, o prestador de servicios nominado de una empresa habilitada para ser adjudicataria de un contrato financiado por el Banco, y (iii) recibir los fondos de un contrato otorgado por el Banco o seguir participando en la preparación o ejecución de un proyecto
+d. Sancionará, conforme a lo establecido en sus Directrices Contra la Corrupción y a sus políticas y procedimientos de sanciones vigentes, en forma indefinida o por un período determinado, a cualquier empresa o persona, declarándola públicamente inelegible para (i) recibir la adjudicación de un contrato financiado por el Banco u obtener beneficios financieros o de otro tipo a través de dicho contrato2; (ii) ser designada3 subcontratista, consultor, fabricante o proveedor, o prestador de servicios nominado de una empresa habilitada para ser adjudicataria de un contrato financiado por el Banco, y (iii) recibir los fondos de un contrato otorgado por el Banco o seguir participando en la preparación o ejecución de un proyecto financiado por este.
 
-e. Exigirá que en los documentos de Solicitud de Ofertas/SDP y en los contratos financiados con préstamos del Banco se incluya una cláusula en la que se exija que los licitantes (postulantes / proponentes), consultores, contratistas y proveedores, así como sus subcontratistas, subconsultores, agentes, empleados, consultores, prestadores de servicios o proveedores, permitan al Banco inspeccionar4 todas las cuentas, registros y otros documentos presentación de propuestas y el cumplimiento de los contratos, y someterlos a la auditoría de profesionales 2 Para disipar cualquier duda, la inelegibilidad de una parte para recibir la adjudicación de un contrato incluirá, entre otras cosas, i) solicitar la precalificación, expresar interés en la prestación de servicios de consultoría y presentar ofertas/propuestas, en forma directa o en calidad de subcontratista, fabricante o proveedor, o prestador de servicios nominado, en relación con dicho contrato, y (ii) suscribir una enmienda o modificación en la que introduzcan cambios 3 Un subcontratista, consultor, fabricante o proveedor, o prestador de servicios nominado (el nombre dependerá del documento de licitación de que se trate) es aquel que (i) figura en la solicitud de precalificación u oferta/propuesta del Licitante (postulante / proponente) debido a que aporta la experiencia y los conocimientos especializados esenciales que le permiten cumplir los requisitos de calificación para una oferta/propuesta en particular, o (ii) ha sido designado por el 4 Las inspecciones que se llevan a cabo en este contexto suelen ser de carácter investigativo (es decir, forense).
+e. Exigirá que en los documentos de Solicitud de Ofertas/SDP y en los contratos financiados con préstamos del Banco se incluya una cláusula en la que se exija que los licitantes (postulantes / proponentes), consultores, contratistas y proveedores, así como sus subcontratistas, subconsultores, agentes, empleados, consultores, prestadores de servicios o proveedores, permitan al Banco inspeccionar4 todas las cuentas, registros y otros documentos presentación de propuestas y el cumplimiento de los contratos, y someterlos a la auditoría de profesionales nombrados por este.
+
+2 Para disipar cualquier duda, la inelegibilidad de una parte para recibir la adjudicación de un contrato incluirá, entre otras cosas, i) solicitar la precalificación, expresar interés en la prestación de servicios de consultoría y presentar ofertas/propuestas, en forma directa o en calidad de subcontratista, fabricante o proveedor, o prestador de servicios nominado, en relación con dicho contrato, y (ii) suscribir una enmienda o modificación en la que introduzcan cambios sustanciales a un contrato existente.
+
+3 Un subcontratista, consultor, fabricante o proveedor, o prestador de servicios nominado (el nombre dependerá del documento de licitación de que se trate) es aquel que (i) figura en la solicitud de precalificación u oferta/propuesta del Licitante (postulante / proponente) debido a que aporta la experiencia y los conocimientos especializados esenciales que le permiten cumplir los requisitos de calificación para una oferta/propuesta en particular, o (ii) ha sido designado por el Prestador.
+
+4 Las inspecciones que se llevan a cabo en este contexto suelen ser de carácter investigativo (es decir, forense).
 
 Consisten en actividades de constatación realizadas por el Banco o por personas nombradas por este para abordar asuntos específicos relativos a las investigaciones/auditorías, como determinar la veracidad de una denuncia de fraude y corrupción a través de los mecanismos adecuados. Dicha actividad incluye, entre otras cosas, acceder a la información y los registros financieros de una empresa o persona, examinarlos y hacer las copias que corresponda; acceder a cualquier otro tipo de documentos, datos o información (ya sea en formato impreso o electrónico) que se considere pertinente para la investigación/auditoría, examinarlos y hacer las copias que corresponda; entrevistar al personal y otras personas; realizar inspecciones físicas y visitas al emplazamiento, y someter la información a la verificación de terceros.
 
 III.
 
-Condiciones Especiales del Contrato Modificaciones y complementos de las cláusulas de las Condiciones Generales del de las CGC
+Condiciones Especiales del Contrato Modificaciones y complementos de las cláusulas de las Condiciones Generales del Número de cláusula de las CGC Contrato
 
 1.1 (a) El Contrato se interpretará de acuerdo con la ley de la República de Honduras.
 
@@ -2403,9 +2433,9 @@ Tiempo Estimado de
 
 AÑO TRIMESTRE PAGO
 
-Productos Porcentaje 1 1 1 1 1 2 Cronograma y plan de trabajo:
+Productos Porcentaje 1 1 1 1 1 2 Entrega Cronograma y plan de trabajo:
 
-15 días a partir de la 10% fecha de firma del contrato Informe trimestral No. 1 Conforme al cronograma 5% de trabajo aprobado 1 2 3 Informes de Verificación DLI (1) 10% 30/12/2020 2 1 4 5% de trabajo aprobado 2 2 5 Informes de Verificación DLI (2) 10% 30/6/2021 2 3 6 5% de trabajo aprobado 2 4 7 Informes de Verificación DLI (3) 10% 30/12/2020 3 1 8 5% de trabajo aprobado 3 2 9 Informes de Verificación DLI (4) 10% 30/6/2022 3 3 10 5% de trabajo aprobado 3 4 11 Informes de Verificación DLI (5) 10% 30/12/2022 4 1 12 5% de trabajo aprobado 4 2 13 Informes de Verificación DLI (6-7) 10% 30/6/2023 NOTA: Las fechas de los informes de verificación los DLI podrán adelantarse a solicitud de la AMDC.
+15 días a partir de la 10% fecha de firma del contrato Informe trimestral No. 1 Conforme al cronograma 5% de trabajo aprobado 1 2 3 Informes de Verificación DLI (1) 10% 30/12/2020 2 1 4 Informe trimestral No. 2 Conforme al cronograma 5% de trabajo aprobado 2 2 5 Informes de Verificación DLI (2) 10% 30/6/2021 2 3 6 Informe trimestral No. 3 Conforme al cronograma 5% de trabajo aprobado 2 4 7 Informes de Verificación DLI (3) 10% 30/12/2020 3 1 8 Informe trimestral No. 4 Conforme al cronograma 5% de trabajo aprobado 3 2 9 Informes de Verificación DLI (4) 10% 30/6/2022 3 3 10 Informe trimestral No. 5 Conforme al cronograma 5% de trabajo aprobado 3 4 11 Informes de Verificación DLI (5) 10% 30/12/2022 4 1 12 Informe trimestral No. 6 Conforme al cronograma 5% de trabajo aprobado 4 2 13 Informes de Verificación DLI (6-7) 10% 30/6/2023 NOTA: Las fechas de los informes de verificación los DLI podrán adelantarse a solicitud de la AMDC.
 
 El cronograma será presentado por el consultor luego de la firma del contrato, 15 días contados a partir de la fecha firma del contrato. Los pagos para los informes de verificación estarán sujetos a las fechas aprobadas en el cronograma de trabajo aprobado.
 
@@ -2643,23 +2673,17 @@ Año 1 Año 2 Año 3
 
 DLI
 
-1 Acuerdos de Gobernanza y Política de Género Nueva estructura de gobernanza de la UMAPS implementada, estructura organizativa aprobada, Equipo Directivo designado y una política de Género implementada (US DLI 2 Administración y 5.0 Función Finanzas que actualmen te realiza el SANAA Función realizada por la UMAPS y contribución mínima del GdH y AMDC a las compensaciones por despido de US$ 58.5 M (US $
+1 Acuerdos de Gobernanza y Política de Género Nueva estructura de 3.0 Disposicio gobernanza de la nes de gobernan UMAPS implementada, za inadecuad estructura organizativa aprobada, Equipo Directivo designado as de la UMAPS y una política de Género implementada (US $ 3.0 M) DLI 2 Administración y 5.0 Función Finanzas que actualmen te realiza el SANAA Función realizada por la UMAPS y contribución mínima del GdH y AMDC a las compensaciones por despido de US$ 58.5 M (US $
 
-5.0 M) DLI 3 Comercial 5.0 Función realizada AMDC a las compensaciones por despido de US$ 58.5 M (US $
+5.0 M) DLI 3 Comercial 5.0 Función realizada por la y contribución mínima del GdH y AMDC a las compensaciones por despido de US$ 58.5 M (US $
 
-5.0 M) 1.0 Subsistema operado por GdH y AMDC a las compensaciones por despido de US$ 58.5 M (US $ 1.0 M) DLI 5 subsistema de Los 1.5 Subsistema operado por GdH y AMDC a las compensaciones por despido de US$ 58.5 M (US $ 1.5 M) DLI 6 subsistema de La 1.5 Subsistema operado por GdH y AMDC a las compensaciones por despido de US$ 58.5 M (US $ 1.5 M) DLI 7 Saneamiento 1.0 Sistema operado por la mínima del GdH y AMDC a las compensaciones por despido de US$ 58.5 M (US $ 1.0 M) ANEXO 2. DLI PROTOCOLOS DE VERIFICACIÓN Protocolo para Evaluar el Logro del DLI y la Verificación de Datos / Resultados Escalabilidad Datos/ Agencia Entidad Procedimiento El AVI revisará los documentos de gobernanza, incluido el SPM (Acuerdo de Desempeño de Servicios) e informará si son satisfactorios para crear el ambiente de gobernanza y administración esperado para la prestación de servicios profesionales, eficientes y sostenibles.
+5.0 M) 1.0 Subsistema operado por DLI 4 subsistema de El Picacho la UMAPS y contribución mínima del GdH y AMDC a las compensaciones por despido de US$ 58.5 M (US $ 1.0 M) DLI 5 subsistema de Los 1.5 Subsistema operado por Laureles la UMAPS y contribución mínima del GdH y AMDC a las compensaciones por despido de US$ 58.5 M (US $ 1.5 M) DLI 6 subsistema de La 1.5 Subsistema operado por Concepción la UMAPS y contribución mínima del GdH y AMDC a las compensaciones por despido de US$ 58.5 M (US $ 1.5 M) DLI 7 Saneamiento 1.0 Sistema operado por la UMAPS y contribución mínima del GdH y AMDC a las compensaciones por despido de US$ 58.5 M (US $ 1.0 M) ANEXO 2. DLI PROTOCOLOS DE VERIFICACIÓN Protocolo para Evaluar el Logro del DLI y la Verificación de Datos / Resultados Escalabilidad Fuente de DLI Verificación de los Desembolsos Datos/ Agencia Entidad Procedimiento (Sí / No) El AVI revisará los documentos de gobernanza, incluido el SPM (Acuerdo de Desempeño de Servicios) e informará si son satisfactorios para crear el ambiente de gobernanza y administración esperado para la prestación de servicios profesionales, eficientes y sostenibles.
 
 El AVI revisará los registros de personal y la estructura organizativa de la UMAPS y confirmará los logros reportados por la UMAPS 2 Administración y Finanzas.
 
-No
+AMDC /
 
-UMAPS SANAA
-
-Secretaría
-
-AVI
-
-5 Subsistema Los Laureles No de Trabajo 6 Subsistema La Concepción No 7 Saneamiento No define la Ley Marco ……………………………………………………………………………………………… APÉNDICE B: EXPERTOS PRINCIPALES …………………………………………………………………………………………………… P-2 Especialista en Hidráulica/ Servicio de Agua Potable y Saneamientos Urbanos P-3 Especialista en Aspectos Regulatorios e Institucionales P-4 Héctor Villa Especialista en Administración, Contabilidad y Aspectos Comerciales P-5 Delia Mondragón Especialista en Políticas de Género Expertos Secundarios S-1 Dayana Figueroa Especialista Calidad S-2 Cecilia Domizi Sistema Informático S-3 Alexis Mayo Sede 1,80 Campo 0,00 Sede 1,75 Campo 0,00 Sede 2,75 Campo 0,00 Sede 1,80 Campo 0,00 Total 184.725,00 USD 1.000,00 USD 1.800,00 USD 1.000,00 USD 1.750,00 USD Apoyo Economía 1.200,00 USD 3.300,00 USD S-4 Julián De Abreu Administración de Contratos 1.800,00 USD APÉNDICE C: DESGLOSE DEL PRECIO DEL CONTRATO Ítem Dólares de los Estados Unidos de Costo de la Propuesta Financiera
+1 Arreglos de Gobernanza y Política de Género No UMAPS ERSAPS AVI No 3 Comercial No 4 Subsistema El Picacho AMDC / No UMAPS SANAA Secretaría AVI 5 Subsistema Los Laureles No de Trabajo 6 Subsistema La Concepción No 7 Saneamiento No El AVI recibirá informes del SANAA y la Secretaría del Trabajo sobre los empleados despedidos y las compensaciones por despido efectuados, y de la UMAPS sobre los instrumentos operativos y de gestión desarrollados e implementados, evaluará el desempeño satisfactorio de cada función e informará sobre los logros Establecer verificación de las tareas de carácter legal que define la Ley Marco ……………………………………………………………………………………………… APÉNDICE B: EXPERTOS PRINCIPALES Nº Nombre Cargo Expertos Principales Tarifa persona-mes Remuneración Mensual Dólares de los Estados Unidos de Norteamérica Tarifa persona-mes (en USD) …………………………………………………………………………………………………… P-1 Andrés Pfander Jefe de Equipo P-2 Sede 8,00 Campo 1,00 Sede 9,80 Campo 0,00 Sede 8,80 Campo 0,00 Sede 8,25 Campo 0,75 Sede 2,15 Campo 0,60 45.000,00 USD 5.000,00 USD Especialista en Hidráulica/ Servicio de Agua Potable y Saneamientos Urbanos Alejandro Potel P-3 44.100,00 USD 4.500,00 USD Especialista en Aspectos Regulatorios e Institucionales Max Velásquez P-4 39.600,00 USD 4.500,00 USD Héctor Villa Especialista en Administración, Contabilidad y Aspectos Comerciales P-5 4.500,00 USD 40.500,00 USD Delia Mondragón Especialista en Políticas de Género Expertos Secundarios S-1 Dayana Figueroa Especialista Calidad S-2 Cecilia Domizi Sistema Informático S-3 Alexis Mayo 2.500,00 USD 6.875,00 USD Sede 1,80 Campo 0,00 Sede 1,75 Campo 0,00 Sede 2,75 Campo 0,00 Sede 1,80 Campo 0,00 Total 184.725,00 USD 1.000,00 USD 1.800,00 USD 1.000,00 USD 1.750,00 USD Apoyo Economía 1.200,00 USD 3.300,00 USD S-4 Julián De Abreu Administración de Contratos 1.800,00 USD 1.000,00 USD APÉNDICE C: DESGLOSE DEL PRECIO DEL CONTRATO Ítem Dólares de los Estados Unidos de Costo de la Propuesta Financiera Norteamérica
 
 \1) Remuneración
 
@@ -2747,21 +2771,23 @@ CONDICIONES GENERALES DEL CONTRATO A. DISPOSICIONES GENERALES
 
 1.1 A menos que el contexto exija otra cosa, cuando se utilicen en este Contrato, los siguientes términos tendrán los significados que se indican a continuación:
 
-(a) Por “Legislación Aplicable” se entiende las leyes y otros
+(a) Por “Legislación Aplicable” se entiende las leyes y otros instrumentos que tengan fuerza de ley en el país del Contratante o en otro país especificado en las CEC, que se dicten y entren en vigor oportunamente.
 
 (b) Por “Banco” se entiende el Banco Internacional de Reconstrucción y Fomento (BIRF) o la Asociación Internacional de Fomento (AIF).
 
-(c) Por “Prestatario” se entiende el Gobierno, el organismo
+(c) Por “Prestatario” se entiende el Gobierno, el organismo gubernamental u otra entidad que firme el convenio de financiamiento con el Banco.
 
-(d) Por “Contratante” se entiende el organismo de ejecución que
+(d) Por “Contratante” se entiende el organismo de ejecución que firma el Contrato con el Consultor seleccionado para la prestación de los Servicios.
 
-(e) Por “Consultor” se entiende una empresa de consultoría
+(e) Por “Consultor” se entiende una empresa de consultoría profesional legalmente establecida o una entidad seleccionada por el Contratante que brinde los servicios estipulados en el Contrato.
 
-(f) Por “Contrato” se entiende el convenio escrito legalmente
+(f) Por “Contrato” se entiende el convenio escrito legalmente vinculante firmado por el Contratante y el Consultor y que incluye todos los documentos adjuntos enumerados en el párrafo 1 del modelo de contrato (las Condiciones Generales del Contrato, las Condiciones Especiales del Contrato y los Apéndices).
 
-(g) Por “día” se entiende un día hábil, a menos que se indique
+(g) Por “día” se entiende un día hábil, a menos que se indique lo contrario.
 
-(h) Por “fecha de entrada en vigor” se entiende la fecha en la que el (i) Por “Expertos” se entiende, colectivamente, los Expertos Principales, los Expertos Secundarios o cualquier otro integrante del personal del Consultor, el Subconsultor o los miembros de la APCA asignados por el Consultor para realizar los Servicios o parte de ellos en virtud del Contrato.
+(h) Por “fecha de entrada en vigor” se entiende la fecha en la que el presente Contrato comience a regir y tenga efecto conforme a la cláusula 11 de las CGC.
+
+(i) Por “Expertos” se entiende, colectivamente, los Expertos Principales, los Expertos Secundarios o cualquier otro integrante del personal del Consultor, el Subconsultor o los miembros de la APCA asignados por el Consultor para realizar los Servicios o parte de ellos en virtud del Contrato.
 
 (j) Por “moneda extranjera” se entiende cualquier moneda que no sea la del país del Contratante.
 
@@ -2871,11 +2897,11 @@ a. Definición
 
 b. Casos que no
 
-17.4. El incumplimiento por una de las Partes de alguna de sus obligaciones en virtud del Contrato no se considerará violación ni incumplimiento de este cuando se deba a un evento de fuerza mayor y siempre que la Parte afectada por tal evento haya tomado todas las precauciones razonables, puesto debida atención y adoptado medidas alternativas procedentes con el fin de cumplir con los términos y condiciones del Contrato.
+17.4. El incumplimiento por una de las Partes de alguna de sus obligaciones en virtud del Contrato no se considerará violación ni incumplimiento de este cuando se deba a un evento de fuerza mayor y siempre que la Parte afectada por tal evento haya tomado todas las precauciones razonables, puesto debida atención y adoptado medidas alternativas procedentes con el fin de cumplir con los términos y condiciones del Contrato. constituyen violación del Contrato
 
 c. Medidas que
 
-17.5. La Parte afectada por un evento de fuerza mayor deberá continuar cumpliendo sus obligaciones en virtud del presente Contrato siempre que sea posible y deberá tomar todas las medidas que sean razonables para atenuar las consecuencias de cualquier evento de fuerza mayor.
+17.5. La Parte afectada por un evento de fuerza mayor deberá continuar cumpliendo sus obligaciones en virtud del presente Contrato siempre que sea posible y deberá tomar todas las medidas que sean razonables para atenuar las consecuencias de cualquier evento de fuerza mayor. deberán adoptarse
 
 17.6. La Parte afectada por un evento de fuerza mayor notificará de dicho evento a la otra Parte con la mayor brevedad posible y, en todo caso, a más tardar catorce (14) días corridos después de ocurrido el hecho, proporcionando pruebas de su naturaleza y origen; asimismo, notificará por escrito sobre la normalización de la situación tan pronto como sea posible.
 
@@ -2899,7 +2925,11 @@ c. Medidas que
 
 a. Por el 19.1.1.
 
-El Contratante podrá dar por terminado este Contrato si se produce cualquiera de los eventos especificados en los párrafos a) a f) de esta cláusula. En dichas circunstancias, el Contratante enviará una notificación de rescisión por escrito al Consultor con al menos treinta (30) días corridos de anticipación a la fecha de terminación en el caso de los eventos mencionados en los párrafos a) a d), con al menos sesenta (60) días corridos de anticipación en el caso referido en la cláusula e) y con al menos cinco (5) días corridos de anticipación en el caso referido en la cláusula f): obligaciones en virtud de este Contrato, según lo estipulado en la notificación de suspensión emitida conforme a la cláusula 18 de estas CGC;
+El Contratante podrá dar por terminado este Contrato si se produce cualquiera de los eventos especificados en los párrafos a) a f) de esta cláusula. En dichas circunstancias, el Contratante enviará una notificación de rescisión por escrito al Consultor con al menos treinta (30) días corridos de anticipación a la fecha de terminación en el caso de los eventos mencionados en los párrafos a) a d), con al menos sesenta (60) días corridos de anticipación en el caso referido en la cláusula e) y con al menos cinco (5) días corridos de anticipación en el caso referido en la cláusula f):
+
+Contratante
+
+(a) si el Consultor no subsanara el incumplimiento de sus obligaciones en virtud de este Contrato, según lo estipulado en la notificación de suspensión emitida conforme a la cláusula 18 de estas CGC;
 
 (b) si el Consultor (o, en el caso de que el Consultor fuera más de una entidad, cualquiera de sus integrantes) llegara a declararse insolvente o fuera declarado en quiebra, o celebrara algún acuerdo con sus acreedores a fin de lograr el alivio de sus deudas, o se acogiera a alguna ley que beneficia a los deudores, o entrara en liquidación o administración judicial, ya sea de carácter forzoso o voluntario;
 
@@ -2929,13 +2959,13 @@ El Consultor podrá rescindir este Contrato, mediante notificación escrita al C
 
 c. Cese de los 19.1.4.
 
-Al rescindirse el presente Contrato conforme a lo dispuesto en las cláusulas 12 o 19 de estas CGC, o al vencer este Contrato conforme a lo dispuesto en la cláusula 14 de estas CGC, todos los derechos y obligaciones de las Partes en virtud del Contrato cesarán, a excepción de i) los derechos y obligaciones que pudieran haberse generado hasta la fecha de rescisión o de vencimiento; ii) la obligación de confidencialidad estipulada en la cláusula 22 de estas CGC; iii) la obligación del Consultor de permitir la inspección, copia y auditoria de sus cuentas y registros según lo estipulado en la cláusula 25 de estas CGC, y iv) cualquier derecho que las Partes pudieran tener de conformidad con la Legislación Aplicable.
+Al rescindirse el presente Contrato conforme a lo dispuesto en las cláusulas 12 o 19 de estas CGC, o al vencer este Contrato conforme a lo dispuesto en la cláusula 14 de estas CGC, todos los derechos y obligaciones de las Partes en virtud del Contrato cesarán, a excepción de i) los derechos y obligaciones que pudieran haberse generado hasta la fecha de rescisión o de vencimiento; ii) la obligación de confidencialidad estipulada en la cláusula 22 de estas CGC; iii) la obligación del Consultor de permitir la inspección, copia y auditoria de sus cuentas y registros según lo estipulado en la cláusula 25 de estas CGC, y iv) cualquier derecho que las Partes pudieran tener de conformidad con la Legislación Aplicable. derechos y obligaciones ´
 
 d. Cese de los 19.1.5.
 
 Una vez rescindido este Contrato mediante la notificación de una Parte a la otra, de conformidad con lo dispuesto en las cláusulas 19 a) o 19 b) de estas CGC, inmediatamente después del envío o de la recepción de dicha notificación, el Consultor adoptará las medidas necesarias para suspender los Servicios de forma rápida y ordenada, y procurará que los gastos para este propósito sean mínimos. Respecto de los documentos preparados por el Consultor y de los equipos y materiales suministrados por el Contratante, el Consultor procederá conforme a lo estipulado en las cláusulas 27 o 28 de las CGC, respectivamente.
 
-e. Pagos al rescindirse el Contrato 19.1.6.
+e. Pagos al rescindirse el Contrato servicios ´ 19.1.6.
 
 Al rescindirse este Contrato, el Contratante efectuará los siguientes pagos al Consultor:
 
@@ -3107,9 +3137,9 @@ i. por “práctica corrupta” se entiende el ofrecimiento, entrega, aceptació
 
 v. por “práctica obstructiva” se entiende:
 
-a) la destrucción, falsificación, alteración u ocultamiento
+a) la destrucción, falsificación, alteración u ocultamiento deliberado de pruebas materiales referidas a una investigación o el acto de dar falsos testimonios a los investigadores para impedir materialmente que el Banco investigue denuncias de prácticas corruptas, fraudulentas, coercitivas o colusorias, o la amenaza, persecución o intimidación de otra parte para evitar que revele lo que conoce sobre asuntos relacionados con una investigación o lleve a cabo la investigación, o
 
-b) los actos destinados a impedir materialmente que el Banco
+b) los actos destinados a impedir materialmente que el Banco ejerza sus derechos de inspección y auditoría establecidos en el párrafo 2.2 e), que figura a continuación.
 
 b. Rechazará toda propuesta de adjudicación si determina que la empresa o persona recomendada para la adjudicación, los miembros de su personal, sus agentes, subconsultores, subcontratistas, prestadores de servicios, proveedores o empleados han participado, directa o indirectamente, en prácticas corruptas, fraudulentas, colusorias, coercitivas u obstructivas para competir por el contrato en cuestión.
 
@@ -3125,7 +3155,7 @@ e. Exigirá que en los documentos de Solicitud de Ofertas/SDP y en los contratos
 
 III.
 
-Condiciones Especiales del Contrato Modificaciones y complementos de las cláusulas de las Condiciones CGC
+Condiciones Especiales del Contrato Modificaciones y complementos de las cláusulas de las Condiciones Número de cláusula de las CGC Generales del Contrato
 
 1.1 (a) El Contrato se interpretará de acuerdo con la ley de la República de Honduras.
 
@@ -3139,7 +3169,9 @@ Atención:
 
 FERNANDO B. CHIRIBOGA
 
-Correo electrónico: fchiriboga@hazenandsawyer.com 8.1 El integrante principal de la APCA es Consorcio Hazen and Sawyer D.P.C.
+Correo electrónico: fchiriboga@hazenandsawyer.com
+
+6.1 y 6.2 8.1 El integrante principal de la APCA es Consorcio Hazen and Sawyer D.P.C.
 
 Los representantes autorizados son:
 
@@ -3149,7 +3181,7 @@ En el caso del Consultor: Fernando B. Chiriboga en su condición de Representant
 
 11.1 La entrada en vigor del contrato es a partir de la emisión de orden de inicio.
 
-3 Las inspecciones que se llevan a cabo en este contexto suelen ser de carácter investigativo (es decir, forense). Consisten en actividades de constatación realizadas por el Banco o por personas nombradas por este para abordar asuntos específicos relativos a las investigaciones/auditorías, como determinar la veracidad de una denuncia de fraude y corrupción a través de los mecanismos adecuados. Dicha actividad incluye, entre otras cosas, acceder a la información y los registros financieros de una empresa o persona, examinarlos y hacer las copias que corresponda; acceder a cualquier otro tipo de documentos, datos o información (ya sea en formato impreso o electrónico) que se considere pertinente para la investigación/auditoría, examinarlos y hacer las copias que corresponda; entrevistar al personal y otras personas; realizar inspecciones físicas y visitas al emplazamiento, y someter la información a la verificación de terceros.
+9.1 3 Las inspecciones que se llevan a cabo en este contexto suelen ser de carácter investigativo (es decir, forense). Consisten en actividades de constatación realizadas por el Banco o por personas nombradas por este para abordar asuntos específicos relativos a las investigaciones/auditorías, como determinar la veracidad de una denuncia de fraude y corrupción a través de los mecanismos adecuados. Dicha actividad incluye, entre otras cosas, acceder a la información y los registros financieros de una empresa o persona, examinarlos y hacer las copias que corresponda; acceder a cualquier otro tipo de documentos, datos o información (ya sea en formato impreso o electrónico) que se considere pertinente para la investigación/auditoría, examinarlos y hacer las copias que corresponda; entrevistar al personal y otras personas; realizar inspecciones físicas y visitas al emplazamiento, y someter la información a la verificación de terceros.
 
 12.1 Rescisión del Contrato por no haber entrado en vigor: El plazo será dos meses.
 
@@ -3195,27 +3227,27 @@ Resultando en un gran total de contrato de US$410,485.83 incluyendo impuestos.
 
 PRODUCTO
 
-Porcenta je de Pago
+Porcenta je de Pago Plazo de entrega
 
-1. Informe de Inicio y Evaluación del estado de las instalaciones, aprobado 10%
+1. Informe de Inicio y Evaluación del estado de las instalaciones, aprobado 10% 20 días posteriores a la entrega de la orden de inicio
 
-2. Estudio y diseño de mejoras de la línea de conducción de Jutiapa para el tramo Hatillo – Picacho, aprobado
+2. Estudio y diseño de mejoras de la línea de conducción de Jutiapa para el tramo Hatillo – Picacho, aprobado 20% 120 días posteriores a la firma del contrato
 
-3. Estudio y diseño de mejoras en la planta del Picacho y documentos técnicos de licitación, aprobados
+3. Estudio y diseño de mejoras en la planta del Picacho y documentos técnicos de licitación, aprobados 20% 130 días posteriores a la firma del contrato
 
-4. Estudio y diseño de mejoras de las plantas de tratamiento y trasvase los Laureles y Concepción, aprobado
+4. Estudio y diseño de mejoras de las plantas de tratamiento y trasvase los Laureles y Concepción, aprobado 40% 210 días posteriores a la firma del contrato8
 
 5. Asistencia en los procesos de contratación.
 
-Nota: Las fechas de entrega de los productos descritos en los numerales del 1 al 5 se serán las fechas establecidas en el plan de trabajo actualizado y aprobado por la UCP.
+10% 300 días posteriores a la firma del contrato9 Nota: Las fechas de entrega de los productos descritos en los numerales del 1 al 5 se serán las fechas establecidas en el plan de trabajo actualizado y aprobado por la UCP.
 
-41.2.1 N/A El número de cuenta es: titular de la cuenta: Hazen and Sawyer DPC número de identificación de beneficiario tributario: 13-2904652 número de cuenta: 114-700621 SWIFT: CHASUS33 banco beneficiario: JP Morgan Chase Bank ciudad, país: New York, USA dirección: 270 Park Avenue, New York, NY 10017-USA 42.1 La tasa de interés es: La tasa promedio correspondiente al mes en que se efectúe el pago para operaciones activas del sistema bancario nacional publicada por el BCH.
+41.2.1 N/A El número de cuenta es: titular de la cuenta: Hazen and Sawyer DPC número de identificación de beneficiario tributario: 13-2904652 número de cuenta: 114-700621 SWIFT: CHASUS33 banco beneficiario: JP Morgan Chase Bank ciudad, país: New York, USA dirección: 270 Park Avenue, New York, NY 10017-USA 41.2.4 42.1 La tasa de interés es: La tasa promedio correspondiente al mes en que se efectúe el pago para operaciones activas del sistema bancario nacional publicada por el BCH.
 
 Las controversias deberán solucionarse mediante arbitraje de conformidad con las siguientes disposiciones:
 
 1. Selección de árbitros. Toda controversia que una de las Partes someta a arbitraje será resulta por un árbitro único o por un tribunal de arbitraje compuesto por tres (3) árbitros, de acuerdo con las siguientes disposiciones:
 
-8 Esto de entenderá como entrega de los Estudios y diseños y mejoras aprobados 9 Estos últimos 90 días se entenderá como el acompañamiento en el Proceso de Licitación (todo tipo de consultas técnicas durante todo el proceso), como a la hora de la elaboración del informe de evaluación, tomando en cuenta que este tiempo podría no ser continuo.
+45.1 8 Esto de entenderá como entrega de los Estudios y diseños y mejoras aprobados 9 Estos últimos 90 días se entenderá como el acompañamiento en el Proceso de Licitación (todo tipo de consultas técnicas durante todo el proceso), como a la hora de la elaboración del informe de evaluación, tomando en cuenta que este tiempo podría no ser continuo.
 
 (a) Cuando las Partes convengan en que la controversia se refiere a un asunto técnico, podrán acordar la designación de un árbitro único o, si no llegan a un acuerdo sobre la identidad de dicho árbitro dentro de los treinta (30) días posteriores a la fecha en que la otra Parte reciba la propuesta de un nombre para el cargo formulada por la Parte que inició el proceso, cualquiera de las Partes podrá solicitar a la Cámara de Comercio e Industrias de Tegucigalpa una lista de por lo menos cinco candidatos; al recibir dicha lista, las Partes suprimirán de ella los nombres en forma alternada y el último candidato que quede será el árbitro de la controversia. Si dentro de los sesenta (60) días posteriores a la fecha de la lista no logra definirse de ese modo el último candidato, La Cámara de Comercio e Industrias de Tegucigalpa designará, a solicitud de cualquiera de las Partes y de entre los candidatos de esa lista o de otro modo, a un árbitro único para que resuelva el asunto de la controversia.
 
@@ -3531,9 +3563,13 @@ En Representación del Comprador Firma y Sello:
 
 Nasry Juan Asfura Zablah En calidad de Alcalde Municipal del Distrito Central En Representación del Proveedor Firma:
 
-Alessandra Isabel Rietti Bendaña En calidad de Representante Legal Condiciones Especiales del Contrato Con sujeción al orden de precedencia establecido en el Convenio de Contrato los siguientes documentos adicionales son parte del contrato: Ninguno Si el Proveedor es una Asociación en Participación, Consorcio o Asociación ("APCA"), un consorcio o una asociación, todas las partes que lo conf01man serán solidariamente responsables frente al Comprador por el cumplimiento de las disposiciones del Contrato y deberán designar a una de ellas para que actúe como representante con facultades para obligar jurídicamente a la APCA, el consorcio o la asociación.
+Alessandra Isabel Rietti Bendaña En calidad de Representante Legal Condiciones Especiales del Contrato Con sujeción al orden de precedencia establecido en el Convenio de Contrato los siguientes documentos adicionales son parte del contrato: Ninguno
 
-El destino final del emplazamiento del proyecto es: Tegucigalpa.
+1. Documentos del Contrato Si el Proveedor es una Asociación en Participación, Consorcio o Asociación ("APCA"), un consorcio o una asociación, todas las partes que lo conf01man serán solidariamente responsables frente al Comprador por el cumplimiento de las disposiciones del Contrato y deberán designar a una de ellas para que actúe como representante con facultades para obligar jurídicamente a la APCA, el consorcio o la asociación.
+
+2. Asociación en Participación, Consorcio o Asociación El destino final del emplazamiento del proyecto es: Tegucigalpa.
+
+3. Destino final del proyecto
 
 4. Idioma del Contrato El idioma será el Español.
 
@@ -3549,21 +3585,25 @@ Atención: Alessandra Isabel Rietti Bendaña Dirección: Edificio Plaza Azul, te
 
 Todo desacuerdo o controversia surgida entre el Proveedor y el Comprador en relación con el Contrato que no haya podido ser resuelta amigablemente mediante negociaciones directas inf01nales, será dirimida a través de arbitraje de acuerdo con la ley del País del Comprador.
 
-Los precios que cobre el Proveedor por los Bienes proporcionados y los Servicios Conexos prestados en virtud del Contrato no podrán ser diferentes de los cotizados por el Proveedor en su Oferta.
+7, Solución de controversias Los precios que cobre el Proveedor por los Bienes proporcionados y los Servicios Conexos prestados en virtud del Contrato no podrán ser diferentes de los cotizados por el Proveedor en su Oferta.
 
-El precio del contrato es: L, 1,091,770.99 (Un millón noventa y un mil setecientos Los precios de los bienes suministrados y servicios conexos prestados no serán ajustables.
+8, Precio del Contrato El precio del contrato es: L, 1,091,770.99 (Un millón noventa y un mil setecientos setenta Lempiras con 99/100) Los precios de los bienes suministrados y servicios conexos prestados no serán ajustables.
 
-En el momento de la recepción y prueba de los bienes, el Proveedor deberá entregar los siguientes documentos: o Factura por el valor de la compra. o Manuales de operación y de mantenimiento. o Certificados de garantía de los bienes.
+En el momento de la recepción y prueba de los bienes, el Proveedor deberá entregar los siguientes documentos:
+
+9. Entrega y documentos o Factura por el valor de la compra. o Manuales de operación y de mantenimiento. o Certificados de garantía de los bienes.
 
 El pago total se efectuará en Lempiras luego de la entrega de los bienes adquiridos y la presentación de la documentación correspondiente.
 
 En caso de que el proveedor requiera de un anticipo, éste no deberá exceder al 20% del monto del contrato, y se efectivizará previa presentación de una boleta bancaria de correcta inversión del anticipo por el monto equivalente, la que deberá tener una validez hasta la fecha de conclusión del contrato.
 
-Si se presentara alguna demora en la cancelación del anticipo, ésta de ninguna manera podrá afectar el cumplimiento del cronograma de entregas propuesto.
+10, Condiciones de pago Si se presentara alguna demora en la cancelación del anticipo, ésta de ninguna manera podrá afectar el cumplimiento del cronograma de entregas propuesto.
 
 El Proveedor será totalmente responsable por todos los impuestos, timbres, comisiones por licencias y otros cargos similares impuestos fuera y dentro del país el Comprador.
 
-Se requerirá una boleta bancaria (garantía bancaria) o póliza de seguro de caución (fianza), la que deberá tener una validez hasta la fecha de conclusión del contrato, El monto de la Garantía de Cumplimiento de contrato deberá ser:
+Se requerirá una boleta bancaria (garantía bancaria) o póliza de seguro de caución (fianza), la que deberá tener una validez hasta la fecha de conclusión del contrato,
+
+11. Garantía de cumplimiento El monto de la Garantía de Cumplimiento de contrato deberá ser:
 
 7% del precio del contrato si es una boleta bancaria (garantía bancaria), o 30% del precio del contrato, si es una póliza de seguro de caución (fianza), La Garantía de Cumplimiento de contrato deberá ser emitida en Lempiras.
 
@@ -3571,35 +3611,41 @@ La liberación de la Garantía de Cumplimiento de contrato tendrá lugar una vez
 
 El Proveedor embalará los Bienes en la forma necesaria para impedir que se dañen o deterioren durante el transporte al lugar de destino final indicado en el Contrato. El embalaje deberá ser adecuado para resistir, entre otras cosas, la manipulación descuidada, la exposición a temperaturas extremas, la sal y las precipitaciones, y el almacenamiento en espacios abiertos. En el tamaño y peso de los embalajes se tendrá en cuenta, cuando corresponda, la lejanía del lugar de destino final de los bienes y la carencia de equipos para la carga y descarga de materiales pesados en todos los puntos en que los bienes deban transbordarse.
 
-El Proveedor está obligado en virtud de los términos del Contrato a transportar los Bienes al lugar de destino final dentro del país del comprador, definido como el emplazamiento del proyecto; el transporte a dicho lugar, incluyendo seguro y almacenamiento, será dispuesto por el Proveedor, y todos los gastos relacionados estarán incluidos en el Precio del Contrato, El Proveedor realizará por su cuenta y sin costo alguno para el Comprador, todas las pruebas o inspecciones de los bienes.
+12. Embalaje El Proveedor está obligado en virtud de los términos del Contrato a transportar los Bienes al lugar de destino final dentro del país del comprador, definido como el emplazamiento del proyecto; el transporte a dicho lugar, incluyendo seguro y almacenamiento, será dispuesto por el Proveedor, y todos los gastos relacionados estarán incluidos en el Precio del Contrato,
+
+13. Transporte y servicios conexos El Proveedor realizará por su cuenta y sin costo alguno para el Comprador, todas las pruebas o inspecciones de los bienes.
 
 Las inspecciones y pruebas se realizarán en la ciudad de Tegucigalpa. La inspección, que consistirá en una verificación del cumplimiento de las especificaciones técnicas solicitadas estará a cargo de un representante del Proveedor y de una comisión de recepción nombrada por el Comprador.
 
-En caso de que la verificación de especificaciones técnicas resulte satisfactoria, se procederá a la instalación y prueba de funcionamiento de los bienes adquiridos.
+14, Inspecciones y pruebas En caso de que la verificación de especificaciones técnicas resulte satisfactoria, se procederá a la instalación y prueba de funcionamiento de los bienes adquiridos.
 
 15. Plazo de entrega El plazo de entrega de los bienes será de Sesenta (60) días calendario contados a partir de la fecha de firma del contrato.
 
 El Proveedor realizará, por su cuenta y sin costo alguno para el Comprador, todas las pruebas o inspecciones de los Bienes y Servicios Conexos que se detallan a continuación:
 
-Pruebas de encendido y operación normal del equipo.
+16. Inspecciones Y Pruebas Pruebas de encendido y operación normal del equipo.
 
 El valor de la liquidación por daños y perjuicios será del 0.05% del monto de contrato por día calendario de retraso en la entrega de los bienes.
 
-El monto máximo de la liquidación por daños y perjuicios será del 5%.
+17. Liquidación por daños y perjuicios El monto máximo de la liquidación por daños y perjuicios será del 5%.
 
 El Proveedor garantiza que todos los Bienes suministrados en virtud del Contrato son nuevos, no tienen uso previo y corresponden al modelo más reciente o actual, y que incorporan todas las mejoras recientes en cuanto a diseño y materiales.
 
 El período de validez de la garantía de los bienes adquiridos será de 12 meses a partir de la fecha en que los Bienes, o cualquier parte de ellos, según el caso, hayan sido entregados y aceptados en el punto final de destino indicado en las Condiciones del Contrato.
 
-El Comprador notificará al Proveedor consignando la naturaleza de los defectos y proporcionará toda la evidencia disponible inmediatamente después de haberlos descubierto. El plazo para reparar o reemplazar los bienes defectuosos será de 15 días calendario a partir de la notificación.
+18. Garantía de los bienes El Comprador notificará al Proveedor consignando la naturaleza de los defectos y proporcionará toda la evidencia disponible inmediatamente después de haberlos descubierto. El plazo para reparar o reemplazar los bienes defectuosos será de 15 días calendario a partir de la notificación.
 
 Excepto en casos de negligencia grave o conducta dolosa,
 
 a) el Proveedor no tendrá ninguna responsabilidad contractual, extracontractual o de otra índole frente al Comprador por pérdidas o daños indirectos o eventuales, pérdidas de uso, pérdidas de producción, o pérdidas de ganancias o por costo de intereses; esta exclusión no se aplicará a ninguna de las obligaciones del Proveedor de pagar al Comprador los daños y perjuicios previstos en el Contrato; y
 
+19. Limitación de responsabilidad
+
 b) la responsabilidad total del Proveedor frente al Comprador, ya sea contractual, extracontractual o de otra índole, no podrá exceder el Precio del Contrato; tal limitación de responsabilidad no se aplicará a los costos provenientes de la reparación o reemplazo de equipos defectuosos ni afecta la obligación del Proveedor de eximir de responsabilidad al Comprador por transgresiones de derechos de patentes.
 
-El Proveedor no estará sujeto a la ejecución de su Garantía de Cumplimiento, liquidación por daños y perjuicios o terminación por incumplimiento en la medida en que la demora o el incumplimiento de sus obligaciones en virtud del Contrato sea el resultado de un evento de Fuerza Mayor.
+El Proveedor no estará sujeto a la ejecución de su Garantía de Cumplimiento, liquidación por daños y perjuicios o terminación por incumplimiento en la medida en que la demora o el incumplimiento
+
+20. Fuerza Mayor de sus obligaciones en virtud del Contrato sea el resultado de un evento de Fuerza Mayor.
 
 A los fines de esta cláusula, por "Fuerza Mayor" se entiende un evento o situación fuera del control del Proveedor que es imprevisible, inevitable y no se origina por descuido o negligencia del Proveedor. Tales eventos pueden incluir, entre otros, actos del Comprador en su capacidad soberana, guerras o revoluciones, incendios, inundaciones, epidemias, restricciones de cuarentena y embargos de cargamentos.
 
@@ -3607,11 +3653,15 @@ Si se produce un hecho de Fuerza Mayor, el Proveedor notificará al Comprador, p
 
 Si cualquiera de estos cambios causara un aumento o disminución en el costo o en el tiempo necesario para que el Proveedor cumpla cualquiera de las disposiciones del Contrato, se realizará un ajuste equitativo al Precio del Contrato o al Cronograma de Entregas y de Cumplimiento, o a ambas cosas, y el Contrato se modificará según corresponda. El Proveedor deberá presentar la solicitud de ajuste conforme a lo establecido en esta cláusula dentro de los 14 (catorce) días contados a partir de la fecha en que reciba la solicitud de la orden de cambio del Comprador.
 
+21. Enmiendas al Contrato.
+
 Los precios que cobrará el Proveedor por Servicios Conexos que pudieran ser necesarios, pero que no fueron incluidos en el Contrato, deberán convenirse previamente entre las partes y no excederán los precios que el Proveedor cobra habitualmente a terceros por servicios similares.
 
 Con sujeción a lo anterior, no se introducirá ningún cambio o modificación al Contrato excepto mediante enmienda por escrito firmada por ambas partes.
 
-Si en cualquier momento durante la ejecución del Contrato el Proveedor encontrase condiciones que impidiesen la entrega oportuna de los Bienes o la finalización de los Servicios Conexos, informará de inmediato y por escrito al Comprador sobre la demora, la posible duración la causa. Tan pronto como sea posible después de recibir. la comunicación del Proveedor, el Comprador evaluará la situación y, a su discreción, podrá prorrogar el plazo de cumplimiento del Proveedor. En tal caso, ambas Partes ratificarán la prórroga mediante una enmienda al Contrato.
+Si en cualquier momento durante la ejecución del Contrato el Proveedor encontrase condiciones que impidiesen la entrega oportuna de los Bienes o la finalización de los Servicios Conexos, informará de inmediato y por escrito al Comprador sobre la demora, la posible duración la causa. Tan pronto como sea posible después de recibir.
+
+22. Prórroga del plazo la comunicación del Proveedor, el Comprador evaluará la situación y, a su discreción, podrá prorrogar el plazo de cumplimiento del Proveedor. En tal caso, ambas Partes ratificarán la prórroga mediante una enmienda al Contrato.
 
 Excepto en caso de Fuerza Mayor, cualquier retraso en el cumplimiento de sus obligaciones de Entrega y Finalización expondrá al Proveedor a la imposición de liquidación por daños y perjuicios.
 
@@ -3623,7 +3673,7 @@ Rescisión por incumplimiento (a) El Comprador, sin perjuicio de otros recursos 
 
 (iii) si el Proveedor, a juicio del Comprador, durante el proceso de Licitación o de ejecución del Contrato, ha participado en actos de fraude y corrupción.
 
-(b) En caso de que el Comprador rescinda el Contrato en su totalidad o en parte, podrá adquirir, en los términos y condiciones que considere apropiados, Bienes o Servicios Conexos similares a los no suministrados o no prestados, y el Proveedor deberá pagar al Comprador los costos adicionales resultantes de dicha adquisición. Sin embargo, el Proveedor seguirá cumpliendo las obligaciones derivadas de la parte del Contrato que no se hubiese rescindido, Rescisión por conveniencia.
+23. Rescisión (b) En caso de que el Comprador rescinda el Contrato en su totalidad o en parte, podrá adquirir, en los términos y condiciones que considere apropiados, Bienes o Servicios Conexos similares a los no suministrados o no prestados, y el Proveedor deberá pagar al Comprador los costos adicionales resultantes de dicha adquisición. Sin embargo, el Proveedor seguirá cumpliendo las obligaciones derivadas de la parte del Contrato que no se hubiese rescindido, Rescisión por conveniencia.
 
 (a) El Comprador, mediante comunicación enviada al Proveedor, podrá rescindir el Contrato total o parcialmente, en cualquier momento, por razones de conveniencia. La comunicación de rescisión deber indicar que esta se debe a la conveniencia del Comprad el alcance de la extinción de las responsabilidades 1 Proveedor en virtud del Contrato y la fecha de entrada en vigencia de dicha rescisión.
 
@@ -3632,6 +3682,8 @@ Rescisión por incumplimiento (a) El Comprador, sin perjuicio de otros recursos 
 (i) que se complete alguna porción y se entregue de acuerdo con las condiciones y precios del Contrato; y/o (ii) que se cancele el resto y se pague al Proveedor una suma convenida por aquellos Bienes o Servicios Conexos que se hubiesen completados parcialmente y por los materiales y repuestos adquiridos previamente por el Proveedor.
 
 El Comprador y Proveedor se abstendrán de ceder total o parcialmente las obligaciones que hubiesen contraído en virtud del Contrato, salvo que cuenten con el consentimiento previo por escrito de la otra parte.
+
+24. Cesión
 
 ANEXO AL CONTRATO
 
@@ -3761,49 +3813,53 @@ A. DISPOSICIONES GENERALES
 
 1, Definiciones 1.1 A menos que el contexto exija otra cosa, cuando se utilicen en este Contrato, los siguientes términos tendrán los significados que se indican a continuación:
 
-(a) Por “Legislación Aplicable” se entiende las leyes y otros
+(a) Por “Legislación Aplicable” se entiende las leyes y otros instrumentos que tengan fuerza de ley en el país del Contratante o en otro país especificado en las CEC, que se dicten y entren en vigor oportunamente.
 
-(b) Por “Banco” se entiende el Banco Internacional de
+(b) Por “Banco” se entiende el Banco Internacional de Reconstrucción y Fomento (BIRF) o la Asociación Internacional de Fomento (AIF).
 
-(c) Por “Prestatario” se entiende el Gobierno, el organismo
+(c) Por “Prestatario” se entiende el Gobierno, el organismo gubernamental u otra entidad que firme el convenio de financiamiento con el Banco.
 
-(d) Por “Contratante” se entiende el organismo de ejecución que
+(d) Por “Contratante” se entiende el organismo de ejecución que firma el Contrato con el Consultor seleccionado para la prestación de los Servicios.
 
-(e) Por “Consultor” se entiende una empresa de consultoría
+(e) Por “Consultor” se entiende una empresa de consultoría profesional legalmente establecida o una entidad seleccionada por el Contratante que brinde los servicios estipulados en el Contrato.
 
-(f) Por “Contrato” se entiende el convenio escrito legalmente
+(f) Por “Contrato” se entiende el convenio escrito legalmente vinculante firmado por el Contratante y el Consultor y que incluye todos los documentos adjuntos enumerados en el párrafo 1 del modelo de contrato (las Condiciones Generales del Contrato, las Condiciones Especiales del Contrato y los Apéndices).
 
-(g) Por “día” se entiende un día hábil, a menos que se indique
+(g) Por “día” se entiende un día hábil, a menos que se indique lo contrario.
 
-(h) Por “fecha de entrada en vigor” se entiende la fecha en la que
+(h) Por “fecha de entrada en vigor” se entiende la fecha en la que el presente Contrato comience a regir y tenga efecto conforme a la cláusula 11 de las CGC.
 
-(i) Por “Expertos” se entiende, colectivamente, los Expertos La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 29 DE OCTUBRE DEL 2022 No. 36,063
+(i) Por “Expertos” se entiende, colectivamente, los Expertos Principales, los Expertos Secundarios o cualquier otro integrante del personal del Consultor, el Subconsultor o los miembros de la APCA asignados por el Consultor para realizar los Servicios o parte de ellos en virtud del Contrato.
 
-(j) Por “moneda extranjera” se entiende cualquier moneda que no
+La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 29 DE OCTUBRE DEL 2022 No. 36,063
 
-(k) Por “CGC” se entiende estas Condiciones Generales del
+(j) Por “moneda extranjera” se entiende cualquier moneda que no sea la del país del Contratante.
 
-(l) Por “Gobierno” se entiende el Gobierno del país del
+(k) Por “CGC” se entiende estas Condiciones Generales del Contrato.
 
-(m) Por “APCA” se entiende una asociación con o sin personería
+(l) Por “Gobierno” se entiende el Gobierno del país del Contratante.
 
-(n) Por “Experto Principal” se entiende un profesional individual
+(m) Por “APCA” se entiende una asociación con o sin personería jurídica distinta de la de sus integrantes, conformada por más de una entidad, en la que un integrante tiene la facultad para realizar todas las actividades comerciales de uno o de todos los demás miembros de la asociación y en nombre de ellos, y cuyos integrantes son solidariamente responsables ante el Contratante por el cumplimiento del Contrato.
 
-(o) Por “moneda local” se entiende la moneda del país del
+(n) Por “Experto Principal” se entiende un profesional individual con capacidades, calificaciones, conocimientos y experiencia esenciales para la prestación de los Servicios estipulados en el Contrato y cuyo currículum se toma en cuenta en la evaluación técnica de la propuesta del Consultor.
 
-(p) Por “Experto Secundario” se entiende un profesional individual
+(o) Por “moneda local” se entiende la moneda del país del Contratante.
 
-(q) Por “Parte” se entiende el Contratante o el Consultor, según el
+(p) Por “Experto Secundario” se entiende un profesional individual presentado por el Consultor o por su Subconsultor y al que se asigna la tarea de brindar los Servicios o una parte de ellos conforme al Contrato.
 
-(r) Por “CEC” se entiende las Condiciones Especiales del
+(q) Por “Parte” se entiende el Contratante o el Consultor, según el caso, y por “Partes” se entiende el Contratante y el Consultor.
 
-(s) Por “Servicios” se entiende el trabajo que habrá de realizar el
+(r) Por “CEC” se entiende las Condiciones Especiales del Contrato, mediante las cuales podrán modificarse o complementarse las CGC, pero nunca sustituirse.
 
-(t) Por “Subconsultor” se entiende una entidad o persona a la que
+(s) Por “Servicios” se entiende el trabajo que habrá de realizar el Consultor de acuerdo con este Contrato, como se describe en el Apéndice A del presente.
+
+(t) Por “Subconsultor” se entiende una entidad o persona a la que el Consultor subcontrata para que brinde alguna parte de los Servicios, sin por ello dejar de ser el único responsable de la ejecución del Contrato.
 
 (u) Por “tercero” se entiende cualquier persona o entidad que no
 
-2. Relación entre las Partes 2.2.
+2. Relación entre las Partes sea el Gobierno, el Contratante, el Consultor o un Subconsultor.
+
+2.2.
 
 Nada de lo dispuesto en el presente Contrato podrá interpretarse en el sentido de que entre el Contratante y el Consultor existe una relación de empleador y empleado o de mandante y mandatario. Conforme a este Contrato, los Expertos y los Subconsultores, si los hubiere, que presten los Servicios estarán exclusivamente a cargo del Consultor, quien será plenamente responsable de los Servicios prestados por ellos o en su nombre.
 
@@ -3839,6 +3895,8 @@ Si el Consultor es una APCA, los integrantes autorizan al integrante indicado en
 
 Los funcionarios indicados en las CEC podrán adoptar cualquier medida que el Contratante o el Consultor deba o pueda adoptar en virtud de este Contrato, y podrán diligenciar en nombre de estos cualquier documento que deba o pueda diligenciarse en dicho marco.
 
+9. Representante s Autorizados
+
 10. Fraude y corrupción
 
 10.3. El Banco exige el cumplimiento de sus directrices de lucha contra la corrupción y sus políticas y procedimientos de sanciones La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 29 DE OCTUBRE DEL 2022 No. 36,063 vigentes, especificados en el marco de Sanciones del GBM, tal como se indica en el Anexo 1 de las CGC.
@@ -3848,6 +3906,8 @@ a. Comisiones y honorarios
 10.4. El Contratante exige al Consultor que proporcione información sobre comisiones, gratificaciones u honorarios, si los hubiere, pagados o pagaderos a agentes o terceros en relación con el proceso de selección o la ejecución del Contrato. La información suministrada deberá incluir por lo menos el nombre y la dirección del agente o tercero, la cantidad y moneda, y el propósito de la comisión, la gratificación o los honorarios. El incumplimiento de este requisito podrá dar lugar a la rescisión del Contrato o a sanciones impuestas por el Banco.
 
 B. INICIO, CUMPLIMIENTO, MODIFICACIÓN Y RESCISIÓN DEL CONTRATO
+
+11. Entrada en vigor del Contrato
 
 11.2. El presente Contrato entrará en vigor y tendrá efecto desde la fecha (la “fecha de entrada en vigor”) de la notificación en que el Contratante instruya al Consultor para que comience a prestar los Servicios. En dicha notificación deberá confirmarse que se han cumplido todas las condiciones para la entrada en vigor del Contrato, si las hubiera, indicadas en las CEC.
 
@@ -3897,9 +3957,9 @@ c. Medidas que deberán adoptarse
 
 17.17. Durante el período de incapacidad para prestar los Servicios como consecuencia de un evento de fuerza mayor, el Consultor, con instrucciones del Contratante, deberá:
 
-(a) retirarse, en cuyo caso el Consultor recibirá un reembolso
+(a) retirarse, en cuyo caso el Consultor recibirá un reembolso por los costos adicionales razonables y necesarios en los que haya incurrido, y si lo requiriera el Contratante, por reactivar los servicios posteriormente, o
 
-(b) continuar prestando los Servicios dentro de lo posible, en los términos de este Contrato y reembolsado por los costos adicionales razonables y necesarios en que haya incurrido.
+(b) continuar prestando los Servicios dentro de lo posible, en cuyo caso el Consultor será remunerado de acuerdo con los términos de este Contrato y reembolsado por los costos adicionales razonables y necesarios en que haya incurrido.
 
 17.18. Cuando haya discrepancias entre las Partes sobre la existencia o magnitud del evento de fuerza mayor, estas deberán solucionarse siguiendo lo estipulado en las cláusulas 44 y 45 de las CGC.
 
@@ -3933,7 +3993,13 @@ b. Por el Consultor 19.1.3. El Consultor podrá rescindir este Contrato, mediant
 
 (a) si el Contratante no pagara una suma adeudada al Consultor en virtud de este Contrato, y dicha suma no es objeto de controversia conforme a la cláusula 45.1 de estas CGC, dentro de los cuarenta y cinco (45) días de haber recibido la notificación escrita del Consultor con respecto de la mora en el pago;
 
-(b) si el Consultor, como consecuencia de un evento de fuerza mayor, no pudiera prestar una parte importante de (c) si el Contratante no cumpliera cualquier resolución definitiva adoptada como resultado de un arbitraje (d) si el Contratante incurriera en una violación sustancial de sus obligaciones en virtud de este Contrato y no la
+(b) si el Consultor, como consecuencia de un evento de fuerza mayor, no pudiera prestar una parte importante de los Servicios durante un período de no menos de sesenta
+
+(60) días;
+
+(c) si el Contratante no cumpliera cualquier resolución definitiva adoptada como resultado de un arbitraje conforme a la cláusula 45.1 de las CGC;
+
+(d) si el Contratante incurriera en una violación sustancial de sus obligaciones en virtud de este Contrato y no la
 
 c. Cese de los derechos y obligaciones subsanara dentro de los cuarenta y cinco (45) días (u otro plazo mayor que el Consultor pudiera haber aceptado posteriormente por escrito) siguientes a la recepción de la notificación del Consultor en la que se especifica respecto de dicha violación.
 
@@ -3947,9 +4013,11 @@ e. Pagos al rescindirse el Contrato 19.1.6. Al rescindirse este Contrato, el Con
 
 (a) el pago por concepto de Servicios prestados satisfactoriamente antes de la fecha efectiva de la rescisión;
 
-(b) en el caso de rescisión conforme a los párrafos (d) y (e) de La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 29 DE OCTUBRE DEL 2022 No. 36,063 y ordenada del Contrato, incluidos los gastos del viaje de regreso de los Expertos.
+(b) en el caso de rescisión conforme a los párrafos (d) y (e) de la cláusula 19.1.1 de estas CGC, el reembolso de cualquier gasto razonable inherente a la rescisión rápida La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 29 DE OCTUBRE DEL 2022 No. 36,063 y ordenada del Contrato, incluidos los gastos del viaje de regreso de los Expertos.
 
 C. OBLIGACIONES DEL CONSULTOR
+
+20. Generalidades
 
 a. Calidad de los Servicios
 
@@ -3967,7 +4035,7 @@ b. Ley que rige los Servicios
 
 (a) debido a leyes o normas oficiales, el país del Prestatario prohíba relaciones comerciales con ese país, o
 
-(b) en cumplimiento de una decisión del Consejo de Capítulo VII de la Carta de dicho organismo, el país del Prestatario prohíba la importación de productos de ese país o los pagos a un país, o a una persona o entidad de ese país.
+(b) en cumplimiento de una decisión del Consejo de Seguridad de las Naciones Unidas adoptada en virtud del Capítulo VII de la Carta de dicho organismo, el país del Prestatario prohíba la importación de productos de ese país o los pagos a un país, o a una persona o entidad de ese país.
 
 20.6. El Contratante informará por escrito al Consultor sobre los usos y costumbres relevantes del lugar, y el Consultor, una vez notificado, deberá respetarlos.
 
@@ -3985,7 +4053,7 @@ Cualquier descuento o comisión que obtenga el Consultor en el ejercicio de esa 
 
 La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 29 DE OCTUBRE DEL 2022 No. 36,063
 
-b. Prohibición al Consultor y a sus afiliados de participar en ciertas actividades 21.1.3 El Consultor conviene en que, tanto durante la vigencia de este Contrato como después de su terminación, ni el Consultor ni ninguno de sus afiliados, como tampoco ningún Subconsultor ni afiliado de este, podrá suministrar bienes, construir obras o prestar servicios distintos de los de consultoría que deriven de los Servicios del Consultor para la preparación o ejecución del proyecto, o estén directamente relacionados con
+b. Prohibición al Consultor y a sus afiliados de participar en ciertas actividades 21.1.3 El Consultor conviene en que, tanto durante la vigencia de este Contrato como después de su terminación, ni el Consultor ni ninguno de sus afiliados, como tampoco ningún Subconsultor ni afiliado de este, podrá suministrar bienes, construir obras o prestar servicios distintos de los de consultoría que deriven de los Servicios del Consultor para la preparación o ejecución del proyecto, o estén directamente relacionados con ellos.
 
 c. Prohibición de desarrollar actividades incompatibles 21.1.4 El Consultor no podrá participar, directa ni indirectamente, en ningún negocio o actividad profesional que entre en conflicto con las actividades que le fueron asignadas en virtud de este Contrato, ni podrá solicitar a sus Expertos o sus Subconsultores que lo hagan.
 
@@ -3997,25 +4065,27 @@ d. Estricto deber de divulgar actividades incompatibles 21.1.5 El Consultor tien
 
 23. Responsabilidad
 
-23.1 Con sujeción a las disposiciones adicionales establecidas en las CEC, si las hubiera, la responsabilidad del Consultor en virtud de este Contrato estará determinada por la Legislación Aplicable.
+23.1 Con sujeción a las disposiciones adicionales establecidas en del Consultor las CEC, si las hubiera, la responsabilidad del Consultor en virtud de este Contrato estará determinada por la Legislación Aplicable.
 
 24. Seguros que deberá contratar
 
-24.1 El Consultor i) contratará y mantendrá seguros contra los riesgos y por las coberturas que se indican en las CEC, en los términos y condiciones aprobados por el Contratante, con sus propios recursos (o los del Subconsultor, según el caso), y exigirá a todos sus Subconsultores que hagan lo propio, y ii) a petición del Contratante, presentará pruebas que demuestren que dichos seguros se contrataron y se mantienen vigentes y que se han pagado las primas actuales. El Consultor garantizará que se haya obtenido dicho seguro antes de iniciar los Servicios, según se indica en la cláusula 13 de las
+24.1 El Consultor i) contratará y mantendrá seguros contra los riesgos y por las coberturas que se indican en las CEC, en los el Consultor términos y condiciones aprobados por el Contratante, con sus propios recursos (o los del Subconsultor, según el caso), y exigirá a todos sus Subconsultores que hagan lo propio, y ii) a petición del Contratante, presentará pruebas que demuestren que dichos seguros se contrataron y se mantienen vigentes y que se han pagado las primas actuales. El Consultor garantizará que se haya obtenido dicho seguro antes de iniciar los Servicios, según se indica en la cláusula 13 de las CGC.
 
 25. Contabilidad,
 
-25.1 El Consultor mantendrá cuentas y registros exactos y sistemáticos en relación con los Servicios, con un formato y detalle que permita identificar claramente los cambios pertinentes sobre tiempo y los costos, y hará todo lo posible para que sus Subconsultores hagan lo mismo.
+25.1 El Consultor mantendrá cuentas y registros exactos y inspección y sistemáticos en relación con los Servicios, con un formato y detalle auditoría que permita identificar claramente los cambios pertinentes sobre tiempo y los costos, y hará todo lo posible para que sus Subconsultores hagan lo mismo.
 
-25.2 De conformidad con el párrafo 2.2 e) del Apéndice a las Condiciones Generales, el Consultor permitirá que el Banco o las personas designadas por este inspeccionen el emplazamiento o las cuentas y registros contables relacionados con el cumplimiento del Contrato y la presentación de la Propuesta, y realicen auditorías de dichas cuentas y registros por medio de auditores designados por el Banco, si así lo requiere esta entidad, y exigirá a sus subcontratistas y Subconsultores que hagan lo propio. El Consultor y sus Subcontratistas y Subconsultores deberán prestar atención a lo estipulado en la subcláusula 10.1 de las CGC, según la cual, entre otras cosas, las actuaciones dirigidas a obstaculizar significativamente el ejercicio por parte del Banco de los derechos de inspección y auditoría constituye una práctica prohibida que podrá resultar en la terminación del Contrato (al igual que en la declaración de inelegibilidad, de acuerdo con los procedimientos vigentes del
+25.2 De conformidad con el párrafo 2.2 e) del Apéndice a las Condiciones Generales, el Consultor permitirá que el Banco o las personas designadas por este inspeccionen el emplazamiento o las cuentas y registros contables relacionados con el cumplimiento del Contrato y la presentación de la Propuesta, y realicen auditorías de dichas cuentas y registros por medio de auditores designados por el Banco, si así lo requiere esta entidad, y exigirá a sus subcontratistas y Subconsultores que hagan lo propio. El Consultor y sus Subcontratistas y Subconsultores deberán prestar atención a lo estipulado en la subcláusula 10.1 de las CGC, según la cual, entre otras cosas, las actuaciones dirigidas a obstaculizar significativamente el ejercicio por parte del Banco de los derechos de inspección y auditoría constituye una práctica prohibida que podrá resultar en la terminación del Contrato (al igual que en la declaración de inelegibilidad, de acuerdo con los procedimientos vigentes del Banco).
 
 26. Obligación de
 
-26.1 El Consultor presentará al Contratante los informes y documentos que se especifican en el Apéndice A, en la forma, la cantidad y los plazos establecidos en dicho apéndice.
+26.1 El Consultor presentará al Contratante los informes y presentar documentos que se especifican en el Apéndice A, en la forma, la informes cantidad y los plazos establecidos en dicho apéndice.
 
 La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 29 DE OCTUBRE DEL 2022 No. 36,063
 
-27.1 Salvo que se disponga otra cosa en las CEC, todos los informes y datos relevantes e información tales como mapas, diagramas, planos, bases de datos, otros documentos y software, registros/archivos de respaldo o material recopilado o elaborado por el Consultor para el Contratante durante la prestación de los Servicios tendrán carácter confidencial y pasarán a ser de propiedad absoluta del Contratante. A más tardar al momento de la rescisión o el vencimiento de este Contrato, el Consultor deberá entregar al Contratante la totalidad de dichos documentos, junto con un inventario detallado de ellos. Podrá conservar una copia de tales documentos, datos o software, pero no los podrá utilizar para propósitos que no tengan relación con este Contrato sin la previa aprobación escrita del Contratante.
+27.1 Salvo que se disponga otra cosa en las CEC, todos los
+
+27. Derechos de propiedad del informes y datos relevantes e información tales como mapas, Contratante sobre diagramas, planos, bases de datos, otros documentos y software, informes y registros/archivos de respaldo o material recopilado o elaborado por registros el Consultor para el Contratante durante la prestación de los Servicios tendrán carácter confidencial y pasarán a ser de propiedad absoluta del Contratante. A más tardar al momento de la rescisión o el vencimiento de este Contrato, el Consultor deberá entregar al Contratante la totalidad de dichos documentos, junto con un inventario detallado de ellos. Podrá conservar una copia de tales documentos, datos o software, pero no los podrá utilizar para propósitos que no tengan relación con este Contrato sin la previa aprobación escrita del Contratante.
 
 27.2 Si fuera necesario o apropiado establecer acuerdos de licencias entre el Consultor y terceros a los fines de la preparación de los planes, dibujos, especificaciones, diseños, bases de datos, otros documentos y software, el Consultor deberá obtener del Contratante una aprobación previa por escrito para dichos acuerdos, y el Contratante, a su discreción, tendrá derecho a exigir la recuperación de los gastos relacionados con la preparación de los programas en cuestión. Cualquier otra restricción acerca del futuro uso de dichos documentos y software, si la hubiera, se indicará en las CEC.
 
@@ -4026,6 +4096,8 @@ La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 29 DE OCTUBRE DEL 2022
 28.2 El equipo o los materiales introducidos en el país del Contratante por el Consultor o sus Expertos, ya sea para uso del proyecto o uso personal, continuarán siendo propiedad del Consultor o de los Expertos, según corresponda.
 
 D. EXPERTOS DEL CONSULTOR Y SUBCONSULTORES
+
+29. Descripción de los Expertos Principales
 
 29.1 En el Apéndice B se describen los cargos, las funciones convenidas y las calificaciones mínimas de cada uno de los Expertos Principales del Consultor, así como el tiempo estimado durante el que prestarán los Servicios.
 
@@ -4049,6 +4121,8 @@ La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 29 DE OCTUBRE DEL 2022
 
 E. OBLIGACIONES DEL CONTRATANTE
 
+32. Colaboración y exenciones
+
 32.1 Salvo que en las CEC se especifique otra cosa, el Contratante hará todo lo posible a fin de:
 
 (a) ayudar al Consultor a obtener los permisos de trabajo y demás documentos necesarios para que pueda prestar los Servicios;
@@ -4065,7 +4139,7 @@ E. OBLIGACIONES DEL CONTRATANTE
 
 (g) proporcionar al Consultor cualquier otro tipo de asistencia que se indique en las CEC.
 
-33. Acceso al emplazamiento del Proyecto 33.1 El Contratante garantiza que el Consultor tendrá acceso libre y gratuito a todo el emplazamiento del Proyecto cuando así lo requiera la prestación de los Servicios. El Contratante será responsable de los daños que el mencionado acceso pueda ocasionar al emplazamiento o a cualquier bien allí ubicado, y eximirá de responsabilidad por dichos daños al Consultor y a todos los Expertos, a menos que esos daños sean causados por el incumplimiento intencional de las obligaciones o por negligencia del Consultor, de un Subconsultor o de los Expertos de cualquiera de
+33. Acceso al emplazamiento del Proyecto 33.1 El Contratante garantiza que el Consultor tendrá acceso libre y gratuito a todo el emplazamiento del Proyecto cuando así lo requiera la prestación de los Servicios. El Contratante será responsable de los daños que el mencionado acceso pueda ocasionar al emplazamiento o a cualquier bien allí ubicado, y eximirá de responsabilidad por dichos daños al Consultor y a todos los Expertos, a menos que esos daños sean causados por el incumplimiento intencional de las obligaciones o por negligencia del Consultor, de un Subconsultor o de los Expertos de cualquiera de ellos.
 
 34. Modificación de la Legislación Aplicable en relación con los impuestos y derechos 34.1 Si con posterioridad a la fecha de este Contrato se produjeran cambios en la Legislación Aplicable del país del Contratante en relación con los impuestos y los derechos que den lugar al aumento o la reducción de los gastos en los que incurrirá el Consultor en la prestación de los Servicios, por acuerdo entre las Partes, se aumentarán o disminuirán la remuneración y los gastos reembolsables pagaderos al Consultor en virtud de este Contrato, según corresponda, y se efectuarán ajustes en el monto del precio del Contrato estipulado en la cláusula 38.1 de estas CGC.
 
@@ -4077,17 +4151,17 @@ La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 29 DE OCTUBRE DEL 2022
 
 36. Personal de
 
-36.1 El Contratante facilitará al Consultor, sin costo alguno, el personal profesional y de apoyo de contrapartida, seleccionado por él mismo con el asesoramiento del Consultor, si así se dispone en el Apéndice A.
+36.1 El Contratante facilitará al Consultor, sin costo alguno, el contrapartida personal profesional y de apoyo de contrapartida, seleccionado por él mismo con el asesoramiento del Consultor, si así se dispone en el Apéndice A.
 
 36.2 El personal profesional y de apoyo de contrapartida, excepto el personal de enlace del Contratante, trabajará bajo la dirección exclusiva del Consultor. En caso de que un integrante del personal de contrapartida no cumpliera satisfactoriamente el trabajo inherente a las funciones que le hubiera asignado el Consultor, este podrá pedir su reemplazo y el Contratante no podrá negarse sin razón a tomar las medidas pertinentes frente a tal petición.
 
 37. Obligación
 
-37.1 Como contraprestación por los Servicios prestados por el Consultor en virtud de este Contrato, el Contratante efectivizará los pagos al Consultor por las prestaciones especificadas en el Apéndice A y en la forma indicada en la cláusula F de estas CGC.
+37.1 Como contraprestación por los Servicios prestados por el de pago Consultor en virtud de este Contrato, el Contratante efectivizará los pagos al Consultor por las prestaciones especificadas en el Apéndice A y en la forma indicada en la cláusula F de estas CGC.
 
 F. PAGOS AL CONSULTOR
 
-38. Precio del 38.1 El precio del presente Contrato es fijo y se encuentra establecido en las CEC. En el Apéndice C se presenta el desglose correspondiente.
+38. Precio del 38.1 El precio del presente Contrato es fijo y se encuentra establecido Contrato en las CEC. En el Apéndice C se presenta el desglose correspondiente.
 
 38.2 El precio del Contrato al que se refiere la cláusula 38.1 de las CGC solo podrá modificarse cuando las Partes hayan acordado el alcance revisado de los Servicios conforme a la cláusula 16 de las CGC y hayan modificado por escrito los Términos de Referencia que figuran en el Apéndice A.
 
@@ -4099,11 +4173,11 @@ F. PAGOS AL CONSULTOR
 
 40. Moneda
 
-40.1 Todo pago previsto en el presente Contrato se efectuará en la(s) moneda(s) del Contrato.
+40.1 Todo pago previsto en el presente Contrato se efectuará en de pago la(s) moneda(s) del Contrato.
 
 41. Modalidad de
 
-41.1 Los pagos totales que se realicen en el marco de este Contrato no deberán superar el precio del Contrato al que se refiere la cláusula 38.1 de las CGC.
+41.1 Los pagos totales que se realicen en el marco de este facturación y pago Contrato no deberán superar el precio del Contrato al que se refiere la cláusula 38.1 de las CGC.
 
 41.2 Los pagos previstos en este Contrato se realizarán en cuotas contra el cumplimiento de las prestaciones que se especifican en el Apéndice A. Los pagos de realizarán de acuerdo con el cronograma que figura en las CEC.
 
@@ -4115,11 +4189,13 @@ El Contratante pagará al Consultor dentro de los sesenta (60) días posteriores
 
 (60) días. El Consultor efectuará entonces sin demora las correcciones necesarias, tras lo cual se repetirá el procedimiento antes indicado.
 
-41.2.3 Pago final. El pago final dispuesto en esta cláusula se informe final y este sea aprobado y considerado satisfactorio por el Contratante. Se considerará entonces que los Servicios han sido completados y aceptados en forma definitiva por el Contratante. El pago de la última cuota correspondiente a la suma global se considerará aprobado por el Contratante dentro de los noventa (90) días corridos posteriores a la fecha en que este haya recibido el informe final, a menos que dentro de ese período el Contratante envíe al Consultor una notificación escrita en la que especifique en detalle las deficiencias que hubiera encontrado en los Servicios o en el informe final. El Consultor efectuará entonces sin demora las correcciones necesarias, tras lo cual se repetirá el procedimiento antes indicado.
+41.2.3 Pago final. El pago final dispuesto en esta cláusula se efectuará solamente después de que el Consultor presente el informe final y este sea aprobado y considerado satisfactorio por el Contratante. Se considerará entonces que los Servicios han sido completados y aceptados en forma definitiva por el Contratante. El pago de la última cuota correspondiente a la suma global se considerará aprobado por el Contratante dentro de los noventa (90) días corridos posteriores a la fecha en que este haya recibido el informe final, a menos que dentro de ese período el Contratante envíe al Consultor una notificación escrita en la que especifique en detalle las deficiencias que hubiera encontrado en los Servicios o en el informe final. El Consultor efectuará entonces sin demora las correcciones necesarias, tras lo cual se repetirá el procedimiento antes indicado.
 
-41.2.4 Todos los pagos previstos en el presente Contrato se 41.2.5 Excepto por el pago final establecido en la cláusula
+41.2.4 Todos los pagos previstos en el presente Contrato se depositarán en la cuenta del Consultor especificada en las CEC.
 
-42. Intereses sobre pagos en mora los Servicios ni eximen al Consultor de ninguna de sus obligaciones en virtud de este Contrato.
+41.2.5 Excepto por el pago final establecido en la cláusula
+
+42. Intereses sobre pagos en mora 41.2.3 anterior, los pagos no constituyen aceptación de todos los Servicios ni eximen al Consultor de ninguna de sus obligaciones en virtud de este Contrato.
 
 42.1 Si el Contratante ha demorado pagos más de quince (15) días después de la fecha de vencimiento que se indica en la cláusula 41.2.2 de las CGC, se pagarán intereses al Consultor sobre cualquier monto adeudado y no pagado en dicha fecha de vencimiento por cada día de mora, a la tasa anual que se indica en las CEC.
 
@@ -4133,13 +4209,13 @@ H. SOLUCIÓN DE CONTROVERSIAS
 
 44. Solución
 
-44.1 Las Partes buscarán resolver cualquier controversia en forma amigable mediante consultas mutuas.
+44.1 Las Partes buscarán resolver cualquier controversia en forma amigable amigable mediante consultas mutuas.
 
 44.2 Si cualquiera de las Partes objeta una acción o falta de acción de la otra Parte, la Parte que objeta puede presentar por escrito una Notificación de Controversia a la otra Parte indicando en detalle el motivo de la controversia. La Parte que recibe la Notificación de Controversia la considerará y responderá dentro de los catorce (14) días a partir de la fecha en que la recibió. Si esa Parte no responde dentro del plazo mencionado, o si la controversia no puede ser resuelta amigablemente dentro de los 14 días siguientes a la respuesta de esa Parte, se aplicará la cláusula 45.1 de las CGC.
 
 45. Solución de
 
-45.1 Toda controversia entre las Partes relativa a cuestiones que surjan en virtud de este Contrato o en relación con él que no haya podido solucionarse en forma amigable podrá someterse a proceso judicial/arbitraje por iniciativa de cualquiera de las Partes, conforme a lo dispuesto en las CEC.
+45.1 Toda controversia entre las Partes relativa a cuestiones que controversias surjan en virtud de este Contrato o en relación con él que no haya podido solucionarse en forma amigable podrá someterse a proceso judicial/arbitraje por iniciativa de cualquiera de las Partes, conforme a lo dispuesto en las CEC.
 
 La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 29 DE OCTUBRE DEL 2022 No. 36,063
 
@@ -4169,7 +4245,7 @@ b) los actos destinados a impedir materialmente que el Banco ejerza sus derechos
 
 III.
 
-Condiciones Especiales del Contrato Número de cláusula de Modificaciones y complementos de las cláusulas de las Condiciones
+Condiciones Especiales del Contrato Número de cláusula de Modificaciones y complementos de las cláusulas de las Condiciones las CGC Generales del Contrato
 
 1.1 (a) El Contrato se interpretará de acuerdo con la ley de la República de Honduras.
 
@@ -4265,7 +4341,7 @@ IV.
 
 Apéndices
 
-APÉNDICE A: TÉRMINOS DE REFERENCIA TERMINOS DE REFERENCIA CONTRATACIÓN DIRECTA DE FIRMA CONSULTORA “ELABORAR PLAN DE MEDIOS Y PAUTA PARA CAMPAÑA PILOTO SOBRE AGUA EN Referencia: HN-AMDC-222635-CS-CDS
+APÉNDICE A: TÉRMINOS DE REFERENCIA TERMINOS DE REFERENCIA CONTRATACIÓN DIRECTA DE FIRMA CONSULTORA “ELABORAR PLAN DE MEDIOS Y PAUTA PARA CAMPAÑA PILOTO SOBRE AGUA EN 2021” Referencia: HN-AMDC-222635-CS-CDS
 
 I. ANTECEDENTES
 
@@ -4289,9 +4365,15 @@ Cuadro No. 2 Alcance y Presupuesto Componentes Proyecto de Fortalecimiento Compo
 
 • Actualizar el marco regulatorio de UMAPS.
 
+1. Operacionalización de la
+
+UMAPS
+
 • Apoyar la transferencia de los servicios y activos correspondientes.
 
 • Mejorar la disponibilidad de agua
+
+2. Mayor capacidad de producción de agua y eficiencia de la red de distribución
 
 • Fortalecer la seguridad de las represas Laureles y Concepción.
 
@@ -4308,6 +4390,8 @@ Cuadro No. 2 Alcance y Presupuesto Componentes Proyecto de Fortalecimiento Compo
 • Asistencia técnica para diseñar e implementar una campaña de comunicación dirigida a los beneficiarios en las áreas de servicios, incluido el apoyo a la participación ciudadana a través de COMAS para promover la transparencia, la responsabilidad y la capacidad de respuesta de UMAPS a su base de clientes.
 
 4. Componente de respuesta de emergencia contingente (CERC)
+
+3. Gestión de proyectos y asistencia técnica
 
 • Proporcionar respuesta inmediata a emergencias elegibles mediante financiamiento de actividades y gastos mediante reasignación de fondos del proyecto.
 
@@ -6581,9 +6665,13 @@ De este se deprenden el análisis de riesgo de inundación, el cual mínimamente
 
 • Identificación de población afectada por la inundación
 
+• Análisis de vulnerabilidad del sitio
+
 • Escenarios de riesgo, esto con información obtenida de amenazas y vulnerabilidad.
 
 • Determinación del riesgo de bienes y población.
+
+• Resultados del análisis de riesgo
 
 • Análisis de resultados y conclusiones
 
@@ -6709,6 +6797,8 @@ Activos de Beneficio Social
 
 • Levantamiento topográfico georreferenciados y con amarres que se ubiquen fácilmente en el sitio (si se realizaron trabajos adicionales)
 
+• Planta General de lo existente
+
 • Planta General del proyecto
 
 • Secciones transversales, que indique terreno natural y a construir cortes, secciones típicas y detalles
@@ -6773,7 +6863,7 @@ I.11. Forma de Pago
 
 • Un 10% por la entrega de la notificación de validación del Diseño Final por parte de la GOC y DCyS, a la UMGIR De cada pago se retendrá el 12.5% sobre el valor de la porción correspondiente a los Honorarios comprendidos en cada pago, retenciones que serán devueltas al librarse el Finiquito a la consultoría. Es entendido que, si la Firma Consultora acredita realizar “Pagos a Cuenta”, no se efectuarán retenciones para efectos del ISR. No se otorgará anticipo.
 
-Apéndice “A” Costos Apéndice “B” Personal Clave Ítem Cargo Asignado Nombre 1 Gerente del proyecto Denis Gerardo Moncada Espinal 2 Ingeniero Calculista y Presupuestos José Israel Zepeda Hernández 3 Especialista en Hidrología / Hidráulica José Rolando Rodríguez Estrada 4 Especialista en Geología / Geotecnia Alex Galindo Mondragón 5 Especialista Ambiental y Social Juan Francisco Castro Moncada 6 Especialista estructural José Gerardo Mendoza Alvarado 7 Jefe de Proyecto (No fue evaluado) Wilfrido Alejandro Carranza Morgan 8 Ingenieros Asistentes No. 1 (No fue 9 Ingenieros Asistentes No. 2 (No fue ANEXO “A” PROTOCOLO DE BIOSEGURIDAD POR MOTIVO DE LA PANDEMIA COVID-19 PARA LOS PROYECTOS DE CONSTRUCCIÓN
+Apéndice “A” Costos Apéndice “B” Personal Clave Ítem Cargo Asignado Nombre 1 Gerente del proyecto Denis Gerardo Moncada Espinal 2 Ingeniero Calculista y Presupuestos José Israel Zepeda Hernández 3 Especialista en Hidrología / Hidráulica José Rolando Rodríguez Estrada 4 Especialista en Geología / Geotecnia Alex Galindo Mondragón 5 Especialista Ambiental y Social Juan Francisco Castro Moncada 6 Especialista estructural José Gerardo Mendoza Alvarado 7 Jefe de Proyecto (No fue evaluado) Wilfrido Alejandro Carranza Morgan 8 Ingenieros Asistentes No. 1 (No fue evaluado) 9 Ingenieros Asistentes No. 2 (No fue evaluado) ANEXO “A” PROTOCOLO DE BIOSEGURIDAD POR MOTIVO DE LA PANDEMIA COVID-19 PARA LOS PROYECTOS DE CONSTRUCCIÓN
 
 #### Artículo 15
 
@@ -7689,6 +7779,8 @@ Tabla de contenido
 
 • Levantamiento topográfico georreferenciados y con amarres que se ubiquen fácilmente en el sitio (si se realizaron trabajos adicionales)
 
+• Planta General de lo existente
+
 • Planta General del proyecto
 
 • Secciones transversales, que indique terreno natural y a construir cortes, secciones típicas y detalles
@@ -7753,7 +7845,7 @@ I.11. Forma de Pago
 
 • Un 10% por la entrega de la notificación de validación del Diseño Final por parte de la GOC y DCyS, a la UMGIR De cada pago se retendrá el 12.5% sobre el valor de la porción correspondiente a los Honorarios comprendidos en cada pago, retenciones que serán devueltas al librarse el Finiquito a la consultoría. Es entendido que, si la Firma Consultora acredita realizar “Pagos a Cuenta”, no se efectuarán retenciones para efectos del ISR. No se otorgará anticipo.
 
-Apéndice “A” Costos Apéndice “B” Personal Clave Ítem Cargo Asignado Nombre 1 Gerente del proyecto Mario Francisco Pineda Siercke 2 Ingeniero Calculista y Presupuestos José Israel Zepeda Hernández 3 Especialista en Hidrología / Hidráulica Eddy Nelson Larios Hernández 4 Especialista en Geología / Geotecnia Alex Galindo Mondragón 5 Especialista Ambiental y Social Juan Francisco Castro Moncada 6 Especialista estructural José Gerardo Mendoza Alvarado 7 Jefe de Proyecto (No fue evaluado) Marco Antonio Blair 8 Ingenieros Asistentes No. 1 (No fue 9 Ingenieros Asistentes No. 2 (No fue
+Apéndice “A” Costos Apéndice “B” Personal Clave Ítem Cargo Asignado Nombre 1 Gerente del proyecto Mario Francisco Pineda Siercke 2 Ingeniero Calculista y Presupuestos José Israel Zepeda Hernández 3 Especialista en Hidrología / Hidráulica Eddy Nelson Larios Hernández 4 Especialista en Geología / Geotecnia Alex Galindo Mondragón 5 Especialista Ambiental y Social Juan Francisco Castro Moncada 6 Especialista estructural José Gerardo Mendoza Alvarado 7 Jefe de Proyecto (No fue evaluado) Marco Antonio Blair 8 Ingenieros Asistentes No. 1 (No fue evaluado) 9 Ingenieros Asistentes No. 2 (No fue evaluado)
 
 #### Artículo 16
 
@@ -8665,7 +8757,9 @@ El personal clave mínimo de la consultoría es el siguiente:
 
 • Jefe de Proyecto (No será evaluado)
 
-• Ingenieros Asistentes (No serán evaluados) I.10. Plazo de la Consultoría La Firma Consultora desarrollará en forma completa y satisfactoria los estudios y diseños asignados, dentro de un plazo de noventa (90) días calendario contados a partir de la fecha de la respectiva Orden de Inicio emitida por la AMDC. Se estimará, posterior a la entrega, un período máximo de quince (15) días calendario para la revisión por parte de las autoridades de la AMDC, y dentro de este tiempo, la Firma Consultora incorporará los ajustes y/o correcciones solicitados por la AMDC y entregue la versión definitiva del Informe Final del I.11. Forma de Pago
+• Ingenieros Asistentes (No serán evaluados) I.10. Plazo de la Consultoría La Firma Consultora desarrollará en forma completa y satisfactoria los estudios y diseños asignados, dentro de un plazo de noventa (90) días calendario contados a partir de la fecha de la respectiva Orden de Inicio emitida por la AMDC. Se estimará, posterior a la entrega, un período máximo de quince (15) días calendario para la revisión por parte de las autoridades de la AMDC, y dentro de este tiempo, la Firma Consultora incorporará los ajustes y/o correcciones solicitados por la AMDC y entregue la versión definitiva del Informe Final del proyecto.
+
+I.11. Forma de Pago
 
 • Un 15% por la presentación del Plan de Trabajo e Informe preliminar del estudio y diseño, una vez aprobado por la AMDC mediante la representación de la UMGIR.
 
@@ -8675,7 +8769,7 @@ El personal clave mínimo de la consultoría es el siguiente:
 
 • Un 35% por la presentación y entrega del Informe de Diseño Final a la UMGIR (Informe Final sin notificación de la validación / Aceptación parcial del producto).
 
-• Un 10% por la entrega de la notificación de validación del Diseño Final por parte de la De cada pago se retendrá el 12.5% sobre el valor de la porción correspondiente a los Honorarios comprendidos en cada pago, retenciones que serán devueltas al librarse el Finiquito a la consultoría. Es entendido que, si la Firma Consultora acredita realizar “Pagos a Cuenta”, no se efectuarán retenciones para efectos del ISR. No se otorgará anticipo.
+• Un 10% por la entrega de la notificación de validación del Diseño Final por parte de la GOC y DCyS, a la UMGIR De cada pago se retendrá el 12.5% sobre el valor de la porción correspondiente a los Honorarios comprendidos en cada pago, retenciones que serán devueltas al librarse el Finiquito a la consultoría. Es entendido que, si la Firma Consultora acredita realizar “Pagos a Cuenta”, no se efectuarán retenciones para efectos del ISR. No se otorgará anticipo.
 
 Apéndice “A” Costos Apéndice “B” Personal Clave Ítem Cargo Asignado Nombre 1 Gerente del proyecto Denis Gerardo Moncada Espinal 2 Jefe del Proyecto Wilfrido Alejandro Carranza Morgan 3 Especialista estructural José Gerardo Mendoza Alvarado 4 Especialista en geotecnia Alex Galindo Mondragón 5 Especialista Ambiental/Social Juan Francisco Castro Moncada 6 Especialista Hidrólogo/Hidráulico José Rolando Rodríguez Estrada 7 Especialista en costos y presupuestos José Israel Zepeda Hernández 8 Ingeniero Asistente ANEXO “A” TOCOLO DE BIOSEGURIDAD POR MOTIVO DE LA PANDEMIA COVID-19 PARA LOS PROYECTOS DE CONSTRUCCIÓN
 
@@ -8867,11 +8961,11 @@ i) Comienzo de la prestación de los Servicios
 
 (i) "Consultor" es la firma, empresa o persona que ha de suministrar los servicios en virtud del Contrato;
 
-(j) "Sub consultor" es la firma o persona contratada por EL Consultor para llevar a cabo
+(j) "Sub consultor" es la firma o persona contratada por EL Consultor para llevar a cabo parte de los servicios de consultoría;
 
 (k) "Servicios" significa el trabajo descrito en los términos de referencia que EL Consultor deberá realizar conforme a este Contrato;
 
-(l) "Personal" significa los empleados contratados por EL Consultor por cualquier Sub consultor para la prestación de los Servicios o de una parte de los mismos; y (m)"Moneda extranjera" significa cualquier moneda que no sea la del país del
+(l) "Personal" significa los empleados contratados por EL Consultor por cualquier Sub consultor para la prestación de los Servicios o de una parte de los mismos; y (m)"Moneda extranjera" significa cualquier moneda que no sea la del país del Contratante.
 
 2. Ley que rige el Contrato
 
@@ -9093,25 +9187,33 @@ EL Consultor cederá al Contratante los derechos de autor, patentes y cualquier 
 
 Las diligencias en relación a movilización e instalación de postes de tendido eléctricos, teléfonos, tuberías de agua potable y aguas negras, ya sea para traslado de estructuras o/y para instalación de otras nuevas según sea el caso, deben ser coordinados con la ENEE, Hondutel, SANAA. EL Consultor junto al contratista será responsable de realizar todas las diligencias del caso.
 
-12. Servicios e Instalaciones (Cláusula 34 de las CGC) No Aplica Forma de Pago:
+12. Servicios e Instalaciones (Cláusula 34 de las CGC) No Aplica
 
-El valor del contrato será pagadero en lempiras con fondos de la AMDC, Item Concepto Entregables Porcentaje del Monto Contractual 1 Pago Inicial Plan de Trabajo e Informe preliminar del estudio y diseño (de Inicio), una vez aprobado por la AMDC
+13. Pagos al Consultor (Cláusula 35 de las CGC) Al consultor se realizarán los siguientes pagos:
+
+Forma de Pago:
+
+El valor del contrato será pagadero en lempiras con fondos de la AMDC, Item Concepto Entregables Porcentaje del Monto Contractual 1 Pago Inicial Plan de Trabajo e Informe preliminar del estudio y diseño (de Inicio), una vez aprobado por la AMDC 10%
 
 a) Entrega validada y aprobada por DCyS y GOC de tres Perfiles de Proyectos para Medidas Pequeñas (Incluye las entregas respectivas previamente realizadas en tiempo y forma, para cada uno de los sitios, de: los informes de inicio, informes de caracterizaciones, Informe de Diseño Preliminar, Informe MPPI, Screening, PGAS, Diseños Finales y demás información contenida en estos términos de referencia, toda ella aprobada por la AMDC a través de las unidades correspondientes).
 
-a) Entrega validada y aprobada por DCyS y GOC de siete Perfiles de Proyectos para Medidas Pequeñas (Incluye las entregas respectivas previamente realizadas en tiempo y forma, para cada uno de los sitios, de: los informes de inicio, informes de caracterizaciones, Informe de Diseño Preliminar, Informe MPPI, Screening, PGAS, Diseños Finales y demás información contenida en estos términos de referencia, toda ella aprobada por la AMDC a través de las unidades correspondientes).
+2 Pago Lote No. 1 10%
+
+a) Entrega validada y aprobada por DCyS y GOC de siete Perfiles de Proyectos para Medidas Pequeñas (Incluye las entregas respectivas previamente realizadas en tiempo y forma, para cada uno de los sitios, de: los informes de inicio, informes de caracterizaciones, Informe de Diseño Preliminar, Informe MPPI, Screening, PGAS, Diseños Finales y demás información contenida en estos términos de 3 Pago Lote No. 2 25% referencia, toda ella aprobada por la AMDC a través de las unidades correspondientes).
 
 4 Pago Lote No. 3
 
 a) Entrega validada y aprobada por DCyS y GOC de ocho Perfiles de Proyectos para Medidas Pequeñas (Incluye las entregas respectivas previamente realizadas en tiempo y forma, para cada uno de los sitios, de: los informes de inicio, informes de caracterizaciones, Informe de Diseño Preliminar, Informe MPPI, Screening, PGAS, Diseños Finales y demás información contenida en estos términos de referencia, toda ella aprobada por la AMDC a través de las unidades correspondientes).
 
+25%
+
 a) Entrega validada y aprobada por DCyS y GOC de cuatro Perfiles de Proyectos para Medidas Pequeñas (Incluye las entregas respectivas previamente realizadas en tiempo y forma, para cada uno de los sitios, de: los informes de inicio, informes de caracterizaciones, Informe de Diseño Preliminar, Informe MPPI, Screening, PGAS, Diseños Finales y demás información contenida en estos términos de referencia, toda ella aprobada por la AMDC a través de las unidades correspondientes).
 
-6 Pago Final Validación del Diseño Final por parte de la GOC y DCyS, a la UMGIR (Esta validación deberá realizarse al momento previo de la entrega de los perfiles por lotes, condición que asegurará a la AMDC proceder a la licitación de las obras.
+5 Pago Lote No. 4 15% 6 Pago Final Validación del Diseño Final por parte de la GOC y DCyS, a la UMGIR (Esta validación deberá realizarse al momento previo de la entrega de los perfiles por lotes, condición que asegurará a la AMDC proceder a la licitación de las obras.
 
 En caso de no contar con la Validación y Aprobación de los perfiles, AMDC se reserva el derecho de proceder a efectuar los pagos, salvo retención equivalente al 15% del valor estimado por este concepto y bajo el compromiso de cumplir con esta tarea en tiempo menor a los veinte días).
 
-De cada pago se retendrá el 12.5% sobre el valor de la porción correspondiente a los Honorarios comprendidos en cada pago, retenciones que serán devueltas al librarse el Finiquito a la consultoría. Es entendido que, si la Firma Consultora acredita realizar “Pagos a Cuenta”, no se efectuarán retenciones para efectos del ISR. No se otorgará anticipo.
+15% De cada pago se retendrá el 12.5% sobre el valor de la porción correspondiente a los Honorarios comprendidos en cada pago, retenciones que serán devueltas al librarse el Finiquito a la consultoría. Es entendido que, si la Firma Consultora acredita realizar “Pagos a Cuenta”, no se efectuarán retenciones para efectos del ISR. No se otorgará anticipo.
 
 Reteniéndose en cada pago el 12.5% sobre el valor de los honorarios por deducción por ley del ISR, al menos que presenten los comprobantes de haber realizado los pagos a cuenta, y el 10% sobre el valor de los honorarios o utilidad por concepto de garantía adicional de cumplimiento de contrato, devolviéndose el valor de este último al obtener el finiquito. Es entendido y convenido que el porcentaje retenido por concepto de ISR sobre el valor de honorarios o utilidad está sujeto a cambio de acuerdo a modificaciones en la Ley Tributaria Nacional.
 
@@ -9649,13 +9751,13 @@ De cada pago se retendrá el 12.5% sobre el valor de la porción correspondiente
 
 APÉNDICE “C” PERSONAL CLAVE
 
-Ítem Nombre Formación Profesional Experiencia mes 1 Pedro Pineda Cobos Ingeniero Civil Maestría en Diseño 2 Julio Chacón Ingeniero Civil 19 Jefe de Proyecto 6 meses 3 Miguel Morazán Ingeniero Civil 39 Jefe de Proyecto 6 meses 4 Rafael Ferrera Boza Ingeniero Civil Doctorado en Estructuras y 5 German Flórez Ingeniero Civil Maestría en Estructuras 6 Evelyn Gómez Ingeniera Civil Master en Ingeniería del Terreno e Ingeniería Sísmica 7 Alex Galindo Ingeniero Civil Master en Mecánica de Suelos e Ingeniería Geotécnica 8 Gerardo Reyes Ingeniero Civil Maestría en Ingeniería de Recursos Hídricos 22 Especialista Estructural 4 meses 12 Especialista en Geología / Geotecnia 4 meses 10 Especialista en Geología / Geotecnia 4 meses 20 Especialista en Hidrología / Hidráulica 4 meses 9 Carlos Abrego Ingeniero Civil 11 Especialista en Hidrología / Hidráulica 4 meses Master en Recursos Hídricos Hidrogeología 10 Gerardo Aceituno Ingeniero Civil Master en Trafico, Transporte y Seguridad Vial 12 Especialista en Costos y Presupuestos 5 meses 11 Oscar Martínez Ingeniero Civil 7 Especialista en Costos y Presupuestos 12 Daniel Edgardo Díaz Ingeniero Ambiental 7 Especialista Ambiental 5 meses 13 Marco Vinicio Mejía Ingeniero Ambiental Especialista en Gestión de Eficiencia Energética 14 Carlos Gerardo Díaz Ingeniero Civil Master en Gestión de Proyectos 11 Especialista en Seguridad Ocupacional / Bioseguridad 6 meses
+Ítem Nombre Formación Profesional Experiencia Cargo asignado en el Lugar de en su área servicio trabajo / mes 1 Pedro Pineda Cobos Ingeniero Civil Maestría en Diseño Estructural (años) 49 Gerente de Proyecto 6 meses 2 Julio Chacón Ingeniero Civil 19 Jefe de Proyecto 6 meses 3 Miguel Morazán Ingeniero Civil 39 Jefe de Proyecto 6 meses 4 Rafael Ferrera Boza Ingeniero Civil Doctorado en Estructuras y Geotecnia 5 German Flórez Ingeniero Civil Maestría en Estructuras 6 Evelyn Gómez Ingeniera Civil Master en Ingeniería del Terreno e Ingeniería Sísmica 7 Alex Galindo Ingeniero Civil Master en Mecánica de Suelos e Ingeniería Geotécnica 8 Gerardo Reyes Ingeniero Civil Maestría en Ingeniería de Recursos Hídricos 49 Especialista Estructural 4 meses 22 Especialista Estructural 4 meses 12 Especialista en Geología / Geotecnia 4 meses 10 Especialista en Geología / Geotecnia 4 meses 20 Especialista en Hidrología / Hidráulica 4 meses 9 Carlos Abrego Ingeniero Civil 11 Especialista en Hidrología / Hidráulica 4 meses Master en Recursos Hídricos con Orientación en Hidrogeología 10 Gerardo Aceituno Ingeniero Civil Master en Trafico, Transporte y Seguridad Vial 12 Especialista en Costos y Presupuestos 5 meses 11 Oscar Martínez Ingeniero Civil 7 Especialista en Costos y Presupuestos 5 meses 12 Daniel Edgardo Díaz Ingeniero Ambiental 7 Especialista Ambiental 5 meses 13 Marco Vinicio Mejía Ingeniero Ambiental Especialista en Gestión de Energía Renovables y Eficiencia Energética 14 Carlos Gerardo Díaz Ingeniero Civil Master en Gestión de Proyectos 5 Especialista Social 5 meses 11 Especialista en Seguridad Ocupacional / Bioseguridad 6 meses
 
 #### Artículo 18
 
 ARTÍCULO 18.- Aprobar en todas y cada una de sus partes el CONTRATO No. 0738/GLA/AMDC/ECA/2021.
 
-SERVICIOS DE CONSULTORÍA PARA “CONSTRUCCIÓN DE MECANISMOS DE MONITOREO Y SEGUIMIENTO PARA EL CUMPLI MI EN TO DE LOS COMPROMISOS GLOBALES A NIVEL LOCAL (ODS, CMNUCC, COP´S, OTRAS INICIATIVAS GLOBALES, ETC.) CÓDIGO N° ECA-C-003, suscrito el 17 de Junio de 2021, entre la Municipalidad del Distrito Central por medio del señor Alcalde NASRY JUAN ASFURA ZABLAH y el señor JUAN CARLOS BENÍTEZ LÓPEZ, el que literalmente dice:
+SERVICIOS DE CONSULTORÍA PARA “CONSTRUCCIÓN DE MECANISMOS DE MONITOREO Y SEGUIMIENTO PARA EL CUMPLIMIEN TO DE LOS COMPROMISOS GLOBALES A NIVEL LOCAL (ODS, CMNUCC, COP´S, OTRAS INICIATIVAS GLOBALES, ETC.) CÓDIGO N° ECA-C-003, suscrito el 17 de Junio de 2021, entre la Municipalidad del Distrito Central por medio del señor Alcalde NASRY JUAN ASFURA ZABLAH y el señor JUAN CARLOS BENÍTEZ LÓPEZ, el que literalmente dice:
 
 CONTRATO No. 0738/GLA/AMDC/ECA/2021 Servicios de consultoría para “Construcción de mecanismos de monitoreo y seguimiento para el cumplimiento de los compromisos globales a nivel local (ODS, CMNUCC, COP´S, otras iniciativas globales, etc.) Código N°. ECA-C-003 Este contrato se celebra entre: NASRY JUAN ASFURA ZABLAH, mayor de edad, casado, empresario, hondureño y de este domicilio, con tarjeta de identidad número 0801-1958-03886, actuando en mi condición de Alcalde Municipal del Distrito Central, nombramiento que acredito con el Acta Especial de Juramentación número GDFM 004-2018 de fecha diecinueve de enero de dos mil dieciocho (2018), quien para los efectos legales de este contrato se denominará “El Contratante” por una parte y el señor JUAN CARLOS BENÍTEZ LÓPEZ, hondureño y de este domicilio, tarjeta de identidad No. 0506-1965-01379, quien en lo sucesivo y para efectos de este contrato se denominará “El Consultor” por la otra parte; por cuanto El Contratante desea que El consultor cumpla con el contrato de servicios de consultoría para “Construcción de mecanismos de monitoreo y seguimiento para el cumplimiento de los compromisos globales a nivel local (ODS, CMNUCC, COP´S, otras iniciativas globales, etc.)”; en adelante denominado “Los Servicios”, y en consecuencia este contrato atestigua lo siguiente:
 
@@ -9695,11 +9797,11 @@ Identificación de Actores y Socios: ¿Quiénes son las partes interesadas y có
 
 5.- El Contratante por este medio se compromete a pagar al Consultor como retribución por la ejecución y terminación de los servicios de consultoría bajo las disposiciones del contrato, el monto del contrato asciende a la cantidad de CUATROCIENTOS CINCUENTA MIL LEMPIRAS CON 00/100 (L.450,000.00), los pagos se realizarán mediante la aprobación de la Coordinación de los productos entregables, los pagos se realizarán en Lempiras. El consultor se obliga a llevar a cabo todos los trabajos de la consultoría y cumplir con todos los objetivos de la misma con el monto establecido en el presente contrato, sin embargo, para efectos de trabajos adicionales que solicite el Contratante se utilizará los costos unitarios establecidos en la tabla del Anexo “A”.
 
-Número de copias impresas, formato y tipo de copias electrónicas editables (CD;
+Número de copias impresas, formato y tipo de Tiempo estimado Entregables/ % Del Monto Total Del Contrato Tiempo Revisión y aprobación Total Presupuesto copias electrónicas editables (CD;
 
-DVD; Word, Excel, etc.) 4 (2 Impresos originales / 2 digital) Honorarios L90,000.00 Documentos digitales e impresos 2 pago II Producto Informe sobre Identificación y analices del marco normativo e institucional nacional y local vigente 4 (2 Impresos originales / 2 digital) III Documento del Levantamiento de un Inventario detallado de programas y proyectos (presentes y futuros) IV Documento Mapeo detallado de los actores Claves Locales y Talleres a la fecha Número de copias impresas, formato y tipo de copias electrónicas editables (CD;
+Pago Producto Productos/ para completar Informes la tarea Recursos Presupuestados DVD; Word, Excel, etc.) 4 (2 Impresos originales / 2 digital) Honorarios L90,000.00 Documentos digitales e impresos 2 pago II Producto Informe sobre Identificación y analices del marco normativo e institucional nacional y local vigente 1 pago I Metodología de Trabajo 5 días Calendario 20% 10 días hábiles 4 (2 Impresos originales / 2 digital) 90 días calendario III Documento del Levantamiento de un Inventario detallado de programas y proyectos (presentes y futuros) IV Documento Mapeo detallado de los actores Claves Locales y Talleres a la fecha 30% 10 días hábiles Honorarios Documentos digitales e impresos Banner y Material publicitario Celular, Internet, Zoom L135,000.00 Número de copias impresas, formato y tipo de Tiempo estimado Entregables/ % Del Monto Total Del Contrato Tiempo Revisión y aprobación Total Presupuesto copias electrónicas editables (CD;
 
-DVD; Word, 3 pago V Informe sobre La Definición de Escenarios que permitan explorar los riesgos futuros posibles 90 días calendario 4 (2 Impresos originales / 2 digital) VI Documento Estrategia de Implementación VII El Sistema de Monitoreo y Seguimiento Institucional de los Indicadores del Plan y talleres a la fecha.
+Pago Producto Productos/ para completar Informes la tarea Recursos Presupuestados DVD; Word, Excel, etc.) 3 pago V Informe sobre La Definición de Escenarios que permitan explorar los riesgos futuros posibles 90 días calendario 4 (2 Impresos originales / 2 digital) VI Documento Estrategia de Implementación VII El Sistema de Monitoreo y Seguimiento Institucional de los Indicadores del Plan y talleres a la fecha.
 
 4 pago VIII Informe Cierre y Reporte sobre la Presentación al Comité del Plan y Documento del proceso de diseño, socialización y validación de los productos y resultados de la presente consultoría y específicamente del Plan Estratégico Institucional, para la socialización y validación del contenido del Plan 90 días calendario 4 (2 Impresos originales / 2 digital) 30% 10 días hábiles Honorarios Documentos digitales e impresos Celular, Internet, Zoom Material didáctico Memorias USB para los participantes.
 
@@ -9779,7 +9881,7 @@ En testimonio de lo cual, las partes firmamos el presente Contrato de conformida
 
 F Y S
 
-Nasry Juan Asfura Zablah Alcalde Municipal EL CONTRATANTE F Juan Carlos Benítez López RTN: 05061965013795 EL CONSULTOR TÉRMINOS DE REFERENCIA DE SERVICIOS DE CONSULTORIA PARA “CONSTRUCCION DE MECANISMOS DE MONITOREO Y SEGUIMIENTO PARA EL CUMPLIMIENTO DE LOS COMPROMISOS GLOBALES A NIVEL LOCAL (ODS, CMNUCC, COP´S, OTRAS INICIATIVAS GLOBALES,
+Nasry Juan Asfura Zablah Alcalde Municipal EL CONTRATANTE F Juan Carlos Benítez López RTN: 05061965013795 EL CONSULTOR TÉRMINOS DE REFERENCIA DE SERVICIOS DE CONSULTORIA PARA “CONSTRUCCION DE MECANISMOS DE MONITOREO Y SEGUIMIENTO PARA EL CUMPLIMIENTO DE LOS COMPROMISOS GLOBALES A NIVEL LOCAL (ODS, CMNUCC, COP´S, OTRAS INICIATIVAS GLOBALES, ETC)”
 
 1. Antecedentes La metodología “Economía para la Adaptación al Cambio Climático” (ECA), es una forma innovadora de identificar y priorizar las medidas de adaptación en los programas integrales de adaptación al cambio climático a nivel local o regional.
 
@@ -9867,7 +9969,9 @@ Las principales actividades que contendrá la metodología serán las siguientes
 
  Taller 4: Establecer los indicadores de línea de base de mayor relevancia para el Monitoreo & Evaluación (M&E) Plan de Territorialización, monitoreo y evaluación del cumplimiento de los Compromisos Globales a Nivel Local. Cabe señalar que algunos indicadores pueden no adaptarse enteramente a la realidad local del municipio, por lo que podría ser necesario realizar una propuesta de Metodología de Indicadores, que sea validada por el INE.
 
- Taller 5: Identificación de Actores y Socios: ¿Quiénes son las partes interesadas y cómo involucrarlas?  Mesa de Trabajo 5: Identificación de posibles alianzas: matriz actor por meta El consultor basará su trabajo en best practice internacionales. Para este fin revisará las publicaciones de entes claves en la temática como entre otros UNHabitat y ICLEI.
+ Taller 5: Identificación de Actores y Socios: ¿Quiénes son las partes interesadas y cómo involucrarlas?  Mesa de Trabajo 5: Identificación de posibles alianzas: matriz actor por meta priorizado.
+
+El consultor basará su trabajo en best practice internacionales. Para este fin revisará las publicaciones de entes claves en la temática como entre otros UNHabitat y ICLEI.
 
 Para la realización de las actividades antes descritas, el consultor deberá conocer y utilizar herramientas y medio tecnológicos (TIC), que faciliten la organización y desarrollo de reuniones, exposiciones, mesas de trabajo virtual y encuestas digitales, previamente descritos y aprobados por la AMDC/UMPEG.
 
@@ -9911,25 +10015,29 @@ Otros requerimientos. Experiencia indispensable en la aplicación de sistemas in
 
 Presentar copia del título profesional ambos lados donde se puedan verificar los sellos correspondientes.
 
-Postgrado o maestría en áreas de Monitoreo y Evaluación de Proyectos, Administración de Proyectos, Gestión de Desarrollo, Cambio Climático y/u Ordenamiento Territorial.
+1.1 Grado Universitario Cumple / No cumple Postgrado o maestría en áreas de Monitoreo y Evaluación de Proyectos, Administración de Proyectos, Gestión de Desarrollo, Cambio Climático y/u Ordenamiento Territorial.
 
 Presentar copia del diploma del master donde se puedan verificar los sellos correspondientes.
 
+1.2 Postgrado o Maestría 10 puntos
+
 2. Experiencia Cumplimiento 75 puntos 2.1 General 20 puntos Experiencia laboral mínima comprobada de 3 años en elaboración de instrumentos de planificación estratégica para el desarrollo, preferiblemente en Honduras.
+
+2.1.1 15 puntos 18 puntos 20puntos Al Menos 3 años Entre 3 y 10 años Más de 10 años
 
 1. Formación Académica Grado 10 puntos 2.2 Específica 55 puntos 2.2.1 Experiencia en procesos de vinculación de la Agenda 2030 preferiblemente en el ámbito de Gobierno Local en Honduras.
 
-Experiencia al menos de 5 años comprobada en la definición, construcción y desarrollo de sistemas de monitoreo y seguimiento de indicadores aplicados en Instituciones Públicas a nivel nacional.
+Al menos 1 Entre 1 y 5 Más de 5 5 puntos 8 puntos 15 puntos Experiencia al menos de 5 años comprobada en la definición, construcción y desarrollo de sistemas de monitoreo y seguimiento de indicadores aplicados en Instituciones Públicas a nivel nacional.
 
-Conocimiento demostrado de las siguientes estrategias: la Convención Marco de las Naciones Unidas sobre Cambio Climático y su Acuerdo de París; Agenda 2030-ODS, COP´s;
+2.2.2 15 puntos 18 puntos 20 puntos Al menos 5 años Entre 5 y 10 años Más de 10 años Conocimiento demostrado de las siguientes estrategias: la Convención Marco de las Naciones Unidas sobre Cambio Climático y su Acuerdo de París; Agenda 2030-ODS, COP´s;
 
 Herramientas elaboradas por la CEPAL en materia de la Agenda 2030; Agenda Nacional 2030 y Legislación Normativa vigente y proyectos vinculantes a los Planes Estratégicos Municipales.
 
-3 Otros requerimientos
+2.2.3 Al menos 3 años Entre 3 y 5 años Más de 5 años 15 puntos 18 puntos 20 puntos 3 Otros requerimientos
 
 10.00 puntos Experiencia indispensable en la aplicación de sistemas informáticos a nivel de usuario: Word, Excel, Power Point, MS Project. Experiencia en programas (software) de administración y gestión de proyectos.
 
-Presentación comprobada de los Recursos mínimos para el desarrollo de la consultoría (Oficina, Mobiliario y Equipo, Transporte, Coffe Break) 4 Entrevista
+3.1 5 puntos Presentación comprobada de los Recursos mínimos para el desarrollo de la consultoría (Oficina, Mobiliario y Equipo, Transporte, Coffe Break) 3.2 5 puntos 4 Entrevista
 
 5.00 puntos 4.1 Conocimiento sobre el proyecto
 
@@ -9955,7 +10063,7 @@ Entregables/Productos/Informes Número de copias impresas, formato y tipo de cop
 
 Word, Excel, etc.) Tiempo estimado para completar la tarea % Del Monto Total Del Contrato Tiempo Revisión y aprobación 4 (2 Impresos originales / 2 digital) 1 pago Producto (Metodología de Trabajo) 5 días Calendario Producto (Informe sobre Identificación y analices del marco normativo e institucional nacional y local vigente; Documento del Levantamiento de un Inventario detallado de programas y proyectos (presentes y futuros); Documento Mapeo detallado de los actores Claves Locales y Talleres a la fecha.
 
-2 pago Producto (Informe sobre La Definición de Escenarios que permitan explorar los riesgos futuros posibles; Documento Estrategia de Implementación; El Sistema de Monitoreo y Seguimiento Institucional de los Indicadores del Plan y talleres a la fecha) 3 pago 4 pago Producto (Informe Cierre y Reporte sobre la Presentación al Comité del 4 (2 Impresos originales / 2 digital) 90 días calendario 30% 10 días hábiles 4 (2 Impresos originales / 2 digital) 90 días calendario 30% 10 días hábiles 90 días calendario 4 (2 Impresos 20% 10 días hábiles PAGO Entregables/Productos/Informes Plan y Documento del proceso de diseño, socialización y validación de los productos y resultados de la presente consultoría y específicamente del Plan Estratégico Institucional, para la socialización y validación del contenido del Plan) Número de copias impresas, formato y tipo de copias electrónicas editables (CD; DVD;
+2 pago Producto (Informe sobre La Definición de Escenarios que permitan explorar los riesgos futuros posibles; Documento Estrategia de Implementación; El Sistema de Monitoreo y Seguimiento Institucional de los Indicadores del Plan y talleres a la fecha) 3 pago 4 pago Producto (Informe Cierre y Reporte sobre la Presentación al Comité del 20% 10 días hábiles 4 (2 Impresos originales / 2 digital) 90 días calendario 30% 10 días hábiles 4 (2 Impresos originales / 2 digital) 90 días calendario 30% 10 días hábiles 90 días calendario 4 (2 Impresos 20% 10 días hábiles PAGO Entregables/Productos/Informes Plan y Documento del proceso de diseño, socialización y validación de los productos y resultados de la presente consultoría y específicamente del Plan Estratégico Institucional, para la socialización y validación del contenido del Plan) Número de copias impresas, formato y tipo de copias electrónicas editables (CD; DVD;
 
 Word, Excel, etc.) Tiempo estimado para completar la tarea % Del Monto Total Del Contrato Tiempo Revisión y aprobación originales / 2 digital)
 
@@ -10003,19 +10111,27 @@ Aceptamos que en caso de que fuéramos incluidos en una lista de sanciones jurí
 
 Tegucigalpa, M. D. C. 17 de junio de 2021 F Juan Carlos Benítez López RTN: 05061965013795 Anexo “A” Precio Unitario No.
 
-Descripción Cantidad/ Unidad de Medida 1 Honorarios profesionales 270 días x 9 productos a entregar (10 meses) 1,500.00 405,000.00 5 talleres 2,000.00 10,000.00 3 Material de oficina para 5 eventos 1 4,600.00 4,600.00 bolígrafos Marcadores 5 colores Papel bond papelógrafo Masking tape 4 Fotocopias a color 1 2,000.00 2,000.00 Material didáctico de apoyo Informes digitales e impresos 5 Fotocopias blanco y negro 1 4,000.00 4,000.00 Material didáctico de apoyo Informes digitales e impresos 6 Encuadernados/anillados 1 2,597.00 2,597.00 Material didáctico de apoyo Informes digitales e impresos 7 Banners con araña 2 901.50 1,803.00 Material promocional 8 Gran Total 450,000.00 Número de copias impresas, formato y Pago Producto Productos/ para completar la electrónicas editables (CD; DVD;
+Descripción Cantidad/ Unidad de Medida Total Lps.
 
-Word, Excel, etc.) Honorarios L90,000.00 Documentos digitales e impresos 2 pago II Producto Informe sobre Identificación y analices del marco normativo e institucional nacional y local vigente III Documento del Levantamiento de un Inventario detallado de programas y proyectos (presentes y futuros) IV Documento Mapeo detallado de los actores Claves Locales y Talleres a la fecha 3 pago V Informe sobre La Definición de Escenarios que permitan explorar los riesgos futuros posibles 90 días calendario 4 (2 Impresos originales / 2 digital) VI Documento Estrategia de Implementación VII El Sistema de Monitoreo y Seguimiento Institucional de los Indicadores del Plan y talleres a la fecha.
+Lps.
+
+1 Honorarios profesionales 270 días x 9 productos a entregar (10 meses) 1,500.00 405,000.00 5 talleres 2,000.00 10,000.00 3 Material de oficina para 5 eventos 1 4,600.00 4,600.00 2 Eventos (talleres) Pliegos de cartulina bolígrafos Marcadores 5 colores Papel bond papelógrafo Masking tape 4 Fotocopias a color 1 2,000.00 2,000.00 Material didáctico de apoyo Informes digitales e impresos 5 Fotocopias blanco y negro 1 4,000.00 4,000.00 Material didáctico de apoyo Informes digitales e impresos 6 Encuadernados/anillados 1 2,597.00 2,597.00 Material didáctico de apoyo Informes digitales e impresos 7 Banners con araña 2 901.50 1,803.00 Material promocional Material y equipo de apoyo:
+
+USB
+
+Cordón porta USB Vehículo, combustible y lubricantes Audio y micrófonos Data show Celular, Internet, Zoom 8 1 20,000.00 20,000.00 Gran Total 450,000.00 Número de copias impresas, formato y Tiempo estimado Entregables/ tipo de copias Pago Producto Productos/ para completar la % Del Monto Total Del Contrato Tiempo Revisión y aprobación Recursos Presupuestados Total Presupuesto electrónicas editables (CD; DVD;
+
+Informes tarea Word, Excel, etc.) Honorarios L90,000.00 Documentos digitales e impresos 2 pago II Producto Informe sobre Identificación y analices del marco normativo e institucional nacional y local vigente 1 pago I Metodología de Trabajo 5 días Calendario 4 (2 Impresos originales / 2 digital) 90 días calendario 4 (2 Impresos originales / 2 digital) III Documento del Levantamiento de un Inventario detallado de programas y proyectos (presentes y futuros) IV Documento Mapeo detallado de los actores Claves Locales y Talleres a la fecha 3 pago V Informe sobre La Definición de Escenarios que permitan explorar los riesgos futuros posibles 90 días calendario 4 (2 Impresos originales / 2 digital) VI Documento Estrategia de Implementación VII El Sistema de Monitoreo y Seguimiento Institucional de los Indicadores del Plan y talleres a la fecha.
 
 4 pago
 
 VIII
 
-Informe Cierre y Reporte sobre la 90 días calendario 30% 10 días hábiles Honorarios Documentos digitales e impresos Celular, Internet, Zoom Material didáctico Memorias USB para los participantes.
+Informe Cierre y Reporte sobre la 90 días calendario 20% 10 días hábiles 30% 10 días hábiles Honorarios Documentos digitales e impresos Banner y Material publicitario Celular, Internet, Zoom L135,000.00 30% 10 días hábiles Honorarios Documentos digitales e impresos Celular, Internet, Zoom Material didáctico Memorias USB para los participantes.
 
-L135,000.00 20% 10 días hábiles Honorarios L90,000.00 Número de copias impresas, formato y Pago Producto Productos/ para completar la electrónicas editables (CD; DVD;
+L135,000.00 20% 10 días hábiles Honorarios L90,000.00 Número de copias impresas, formato y Tiempo estimado Entregables/ tipo de copias Pago Producto Productos/ para completar la % Del Monto Total Del Contrato Tiempo Revisión y aprobación Recursos Presupuestados Total Presupuesto electrónicas editables (CD; DVD;
 
-Word, Excel, etc.) Documentos digitales e impresos Total Lps.450,000.00
+Informes tarea Word, Excel, etc.) Presentación al Comité del Plan y Documento del proceso de diseño, socialización y validación de los productos y resultados de la presente consultoría y específicamente del Plan Estratégico Institucional, para la socialización y validación del contenido del Plan 4 (2 Impresos originales / 2 digital) Documentos digitales e impresos Total Lps.450,000.00
 
 #### Artículo 19
 
@@ -10181,9 +10297,9 @@ a. Definición 5.1 Para efectos de este Contrato, “Fuerza Mayor” significa u
 
 b. Ninguna 5.3 El incumplimiento de una Parte en atender sus obligaciones conforme a este Contrato no se considerará violación o incumplimiento en la medida que dicha incapacidad surja de un evento de Fuerza Mayor, siempre y cuando la Parte afectada por tal evento haya tomado todas las precauciones razonables, debido cuidado y medidas alternativas razonables, todo con el objeto de llevar a cabo los términos y condiciones de este Contrato.
 
-c. Medidas a 5.4 Una Parte afectada por un evento de Fuerza Mayor deberá continuar con el cumplimiento de sus obligaciones según este Contrato en la medida que ello sea razonablemente práctico, y tomará todas las medidas razonables para minimizar las consecuencias de cualquier evento de Fuerza Mayor.
+Violación del Contrato
 
-5.5 Una Parte afectada por un evento de Fuerza Mayor deberá notificar a la otra Parte dicho evento tan pronto como sea posible, y de todas formas, a más tardar 14 días calendario siguientes a que suceda tal evento, entregando pruebas de la naturaleza y causa de dicho evento, e igualmente, dará aviso escrito del restablecimiento de las condiciones normales tan pronto como sea posible.
+c. Medidas a 5.4 Una Parte afectada por un evento de Fuerza Mayor deberá continuar con el cumplimiento de sus obligaciones según este Contrato en la medida que ello sea razonablemente práctico, y tomará todas las medidas razonables para minimizar las consecuencias de cualquier evento de Fuerza Mayor. tomar 5.5 Una Parte afectada por un evento de Fuerza Mayor deberá notificar a la otra Parte dicho evento tan pronto como sea posible, y de todas formas, a más tardar 14 días calendario siguientes a que suceda tal evento, entregando pruebas de la naturaleza y causa de dicho evento, e igualmente, dará aviso escrito del restablecimiento de las condiciones normales tan pronto como sea posible.
 
 5.6 Todo periodo dentro del cual, una Parte, según este Contrato, termine alguna acción o tarea, será prorrogado por un periodo igual al tiempo durante el cual esa Parte no haya podido realizar dicha acción como resultado de un evento de Fuerza Mayor.
 
@@ -10209,19 +10325,19 @@ a. Por el Cliente 7.2 El Cliente podrá terminar este Contrato mediante notifica
 
 b. Por el 7.3 El Consultor deberá notificar rápidamente por escrito al Cliente cualquier situación o evento fuera del control razonable del Consultor que sea imposible para el Consultor cumplir con sus obligaciones según este Contrato.
 
-7.4 Mediante confirmación escrita del Cliente o si el Cliente no responde dicha notificación dentro de catorce (14) días calendario siguientes al recibo de la misma, el Consultor quedará exonerado de toda responsabilidad y podrá entonces terminar el Contrato mediante notificación escrita de terminación al menos con catorce (14) días de antelación.
+Consultor 7.4 Mediante confirmación escrita del Cliente o si el Cliente no responde dicha notificación dentro de catorce (14) días calendario siguientes al recibo de la misma, el Consultor quedará exonerado de toda responsabilidad y podrá entonces terminar el Contrato mediante notificación escrita de terminación al menos con catorce (14) días de antelación.
 
 8. Obligaciones del Consultor
 
 a. Estándar de 8.1 El Consultor prestará los Servicios con debida diligencia y eficiencia, y ejercerá toda la capacidad y cuidado razonables en el desempeño de los Servicios acordes con sólidas prácticas profesionales.
 
-8.2 El Consultor actuará en todo momento de manera que proteja los intereses del Cliente, y tomará todas las medidas razonables para mantener todos los gastos a un mínimo, en concordancia con sólidas prácticas profesionales.
+Desempeño 8.2 El Consultor actuará en todo momento de manera que proteja los intereses del Cliente, y tomará todas las medidas razonables para mantener todos los gastos a un mínimo, en concordancia con sólidas prácticas profesionales.
 
 b. Cumplimiento 8.3 El Consultor prestará los Servicios en concordancia con el Contrato y la Legislación Aplicable y tomará todas las medidas prácticas para garantizar que todos y cada uno de sus Expertos y Subconsultores cumplan con la Legislación Aplicable.
 
 c. Conflicto de 8.4 El Consultor mantendrá los intereses del Cliente por encima de todo, sin ninguna consideración en cuanto a trabajos futuros y evitará estrictamente conflicto con otros trabajos o con los intereses corporativos del mismo.
 
-8.5 El Consultor acuerda que durante la vigencia de este Contrato y luego de su terminación, el Consultor y cualquier entidad afiliada al Consultor, así como cualquier Subconsultor y cualquier entidad afiliada a dicho Subconsultor estarán descalificados de suministrar bienes, trabajos o servicios que no sean de consultoría, que resulten o que tengan relación directa con los Servicios del Consultor para la preparación o ejecución del proyecto.
+Interés 8.5 El Consultor acuerda que durante la vigencia de este Contrato y luego de su terminación, el Consultor y cualquier entidad afiliada al Consultor, así como cualquier Subconsultor y cualquier entidad afiliada a dicho Subconsultor estarán descalificados de suministrar bienes, trabajos o servicios que no sean de consultoría, que resulten o que tengan relación directa con los Servicios del Consultor para la preparación o ejecución del proyecto.
 
 8.6 El Consultor no se ocupará y hará que sus Expertos y sus Subconsultores no se ocupen, directa o indirectamente, en ningún negocio o actividad profesional que pueda entrar en conflicto con las actividades que les sean asignadas según este Contrato.
 
@@ -10244,6 +10360,8 @@ c. Conflicto de 8.4 El Consultor mantendrá los intereses del Cliente por encima
 13. Derechos de Propiedad del Cliente en Informes y Registros 13.1 Todos los informes y datos e información relevantes, tales como mapas, diagramas, planos, bases de datos y demás documentos y software, archivos de soporte o material que el Consultor haya compilado o elaborado para el Cliente en el curso de la prestación de los Servicios serán confidenciales y serán y permanecerán de propiedad absoluta del Cliente salvo que éste acuerde otra cosa por escrito16. A más tardar a la terminación de este Contrato, el Consultor entregará dichos documentos al Cliente junto con un inventario detallado de los mismos El Consultor podrá conservar una copia de dichos documentos, datos y/o software pero no podrá utilizar los mismos para propósitos que no tengan relación con este Contrato sin la previa aprobación escrita del Cliente.
 
 14.1 El Apéndice B describe el cargo, descripción de funciones acordadas, calificación mínima y periodo estimado del compromiso para la prestación de los Servicios por cada uno de los Expertos Clave del Consultor.
+
+14. Descripción de Expertos Clave
 
 15. Reemplazo de Expertos Clave 15.1 Salvo según el Cliente acuerde otra cosa por escrito, no se harán cambios en los Expertos Clave.
 
@@ -10269,7 +10387,7 @@ En tal caso, el Consultor deberá suministrar inmediatamente un reemplazo que se
 
 19.2 Si alguna de las Partes objeta alguna acción o inacción de la otra Parte, la Parte que objeta podrá radicar una Notificación de Conflicto escrita a la otra Parte donde suministre en detalle la base de la discrepancia. La Parte que reciba la Notificación del Conflicto la considerará y la responderá dentro de siete (7) días calendario siguiente a su recibo. Si esa Parte no responde dentro de siete (7) días calendario o si la discrepancia no puede resolverse de manera amigable dentro de siete (7) días siguientes a la respuesta de esa Parte, dicha disputa podrá ser presentada a la jurisdicción o arbitraje de acuerdo con el párrafo 6 del “Formulario de Contrato.” Condiciones Especiales de Contrato No.AMDC-UEP-BID-OFID-CC-02-20 de “Servicios de consultoría para supervisión del Paso Elevado en Tercera Entrada Col.
 
-Kennedy” Número de Modificaciones y Suplementos a las Cláusulas en las Condiciones Generales de Contrato A. Disposiciones Generales CEC 1.1 Se agregan las definiciones a continuación descritas:
+Kennedy” Número de Modificaciones y Suplementos a las Cláusulas en las Condiciones Generales de Contrato Cláusula CGC A. Disposiciones Generales CEC 1.1 Se agregan las definiciones a continuación descritas:
 
 (f) “Asociación en Participación, Consorcio o Asociación (APCA)” significa una asociación con o sin personería jurídica distinta de la de sus integrantes, de más de una entidad, donde un integrante tiene la autoridad para realizar todos los negocios para y en nombre de cualesquiera y todos los integrantes de la APCA, y donde los integrantes del APCA son responsables conjunta y solidariamente para con el Cliente por la ejecución del Contrato.
 
@@ -10363,9 +10481,9 @@ El Cliente pagará al Consultor dentro de sesenta (60) siguientes a que el Clien
 
 Los pagos se harán de acuerdo al siguiente Cronograma de Pagos:
 
-A. Pagos por productos a Requisito, producto y/o actividad
+A. Pagos por productos Pago Equivalente a Requisito, producto y/o actividad Pago 1A 10% de la porción de
 
-• Entrega y aceptación de informe inicial e informe inicial socio-ambiental según el anexo Pago 2A 8% de la porción de
+• Entrega y aceptación de informe inicial e informe inicial socio-ambiental según el anexo precio de contrato L.496,300.47 Pago 2A 8% de la porción de
 
 • Entrega y aceptación de informes semanales según el anexo A, correspondiente al mes No. 1 de ejecución de la obra; precio de
 
@@ -10375,7 +10493,7 @@ A. Pagos por productos a Requisito, producto y/o actividad
 
 • Entrega y aceptación de informes especiales según el anexo A, cuando corresponda.
 
-Pago 3A 8% de la porción de
+Pago 3A 8% de la porción de contrato L.397,040.38
 
 • Entrega y aceptación de informes semanales según el anexo A, correspondiente al mes No. 2 de ejecución de la obra;
 
@@ -10385,7 +10503,7 @@ Pago 3A 8% de la porción de
 
 • Entrega y aceptación de informes especiales según el anexo A, cuando corresponda.
 
-Pago 4A 8% de la porción de
+Pago 4A 8% de la porción de precio de contrato L.397,040.38
 
 • Entrega y aceptación de informes semanales según el anexo A, correspondiente al mes No. 3 de ejecución de la obra;
 
@@ -10395,11 +10513,11 @@ Pago 4A 8% de la porción de
 
 • Entrega y aceptación de informes especiales según el anexo A, cuando corresponda.
 
-Pago 5A 8% de la porción de
+Pago 5A 8% de la porción de precio de contrato L.397,040.38
 
 • Entrega y aceptación de informes semanales según el anexo A, correspondiente al mes No. 4 de ejecución de la obra;
 
-• Entrega y aceptación de informe mensual No. 4 según el anexo A, correspondiente al mes N°. 4 de ejecución de la obra;
+• Entrega y aceptación de informe mensual No. 4 según el anexo A, correspondiente al mes N°. 4 de ejecución de la obra; precio de contrato L.397,040.38
 
 • Entrega y aceptación de informe mensual socioambiental No. 4 según el anexo A, correspondiente al mes N°. 4 de ejecución de la obra; y
 
@@ -10415,7 +10533,7 @@ Pago 6A 8% de la porción de
 
 • Entrega y aceptación de informes especiales cuando corresponda.
 
-Pago 7A 8% de precio de contrato L.397,040.38
+Pago 7A 8% de precio de contrato L.397,040.38 precio de contrato L.397,040.38
 
 • Entrega y aceptación de informes semanales según el anexo A, correspondiente al mes N°. 6 de ejecución de la obra;
 
@@ -10433,25 +10551,19 @@ Pago 8A 10% de la porción de
 
 • Certificación de revisión de los planos tal como construido y de los manuales de operación y mantenimiento.
 
-B. Pagos por avance del Contratista Pago Equivalente a Requisito, producto y/o actividad
+B. Pagos por avance del Contratista precio de contrato L.496,300.47 Pago Equivalente a Requisito, producto y/o actividad Pago 1B 10% de la porción de
 
 • Al 33% de avance físico acumulado del contratista17
 
-• Entrega y aceptación de informes del periodo en el cual se ejecutó la obra.
-
-Pago 2B 10% de la porción de
+• Entrega y aceptación de informes del periodo en el cual se ejecutó la obra. precio de contrato L.496,300.47 Pago 2B 10% de la porción de
 
 • Al 66% de avance físico acumulado del contratista18
 
-• Entrega y aceptación de informes del periodo en el cual se ejecutó la obra.
-
-Pago 3B 12% de la porción de
+• Entrega y aceptación de informes del periodo en el cual se ejecutó la obra. precio de contrato L.496,300.47 Pago 3B 12% de la porción de
 
 • Al 100% de avance físico acumulado del contratista19
 
-• Entrega y aceptación de informes del periodo en el cual se ejecutó la obra.
-
-En el caso de presentación tardía de los informes mensuales, se le penalizará con una multa de L.2,000.00.
+• Entrega y aceptación de informes del periodo en el cual se ejecutó la obra. precio de contrato L.595,560.55 En el caso de presentación tardía de los informes mensuales, se le penalizará con una multa de L.2,000.00.
 
 En el caso del informe final se le penalizará con un valor equivalente al cero punto treinta y seis por ciento (0.36%) del Precio de Contrato por cada día de atraso en la entrega del informe final, según lo estipulado en la Ley de Contratación del Estado y la Disposiciones Generales de Presupuesto 2020 y/o las que estén vigentes durante la ejecución del contrato.
 
@@ -11281,7 +11393,7 @@ El Ingeniero Coordinador de Proyecto será el enlace (vía oficial de comunicaci
 
 A. Pagos por productos Pago Equivalente a Requisito, producto y/o actividad Pago 1A 10% de la porción de
 
-• Entrega y aceptación de informe inicial e informe inicial socioambiental según el anexo A. contrato Pago 2A 8% de la porción de
+• Entrega y aceptación de informe inicial e informe inicial socioambiental según el anexo A. precio de contrato Pago 2A 8% de la porción de
 
 • Entrega y aceptación de informes semanales según el anexo A, correspondiente al mes No. 1 de ejecución de la obra;
 
@@ -11291,7 +11403,7 @@ A. Pagos por productos Pago Equivalente a Requisito, producto y/o actividad Pago
 
 • Entrega y aceptación de informes especiales según el anexo A, cuando corresponda.
 
-Pago 3A 8% de la porción de
+Pago 3A 8% de la porción de precio de contrato
 
 • Entrega y aceptación de informes semanales según el anexo A, correspondiente al mes No. 2 de ejecución de la obra;
 
@@ -11301,7 +11413,7 @@ Pago 3A 8% de la porción de
 
 • Entrega y aceptación de informes especiales según el anexo A, cuando corresponda.
 
-Pago 4A 8% de la porción de
+Pago 4A 8% de la porción de precio de contrato
 
 • Entrega y aceptación de informes semanales según el anexo A, correspondiente al mes No. 3 de ejecución de la obra;
 
@@ -11311,7 +11423,7 @@ Pago 4A 8% de la porción de
 
 • Entrega y aceptación de informes especiales según el anexo A, cuando corresponda.
 
-Pago 5A 8% de la porción de
+Pago 5A 8% de la porción de precio de contrato
 
 • Entrega y aceptación de informes semanales según el anexo A, correspondiente al mes No. 4 de ejecución de la obra;
 
@@ -11321,7 +11433,7 @@ Pago 5A 8% de la porción de
 
 • Entrega y aceptación de informes especiales cuando corresponda.
 
-Pago 6A 8% de la porción de
+Pago 6A 8% de la porción de precio de contrato
 
 • Entrega y aceptación de informes semanales según el anexo A, correspondiente al mes No. 5 de ejecución de la obra;
 
@@ -11331,7 +11443,7 @@ Pago 6A 8% de la porción de
 
 • Entrega y aceptación de informes especiales cuando corresponda.
 
-Pago 7A 8% de precio de contrato
+Pago 7A 8% de precio de contrato precio de contrato
 
 • Entrega y aceptación de informes semanales según el anexo A, correspondiente al mes No. 6 de ejecución de la obra;
 
@@ -11349,25 +11461,19 @@ Pago 9A 10% de la porción de
 
 • Certificación de revisión de los planos tal como construido y de los manuales de operación y mantenimiento.
 
-B. Pagos por avance del Contratista Pago Equivalente a Requisito, producto y/o actividad Pago 1B 10% de la porción de
+B. Pagos por avance del Contratista Pago Equivalente a Requisito, producto y/o actividad Pago 1B 10% de la porción de precio de contrato
 
 • Al 33% de avance físico acumulado del contratista27
 
-• Entrega y aceptación de informes del periodo en el cual se ejecutó la obra.
-
-Pago 2B 10% de la porción de
+• Entrega y aceptación de informes del periodo en el cual se ejecutó la obra. precio de contrato Pago 2B 10% de la porción de
 
 • Al 66% de avance físico acumulado del contratista28
 
-• Entrega y aceptación de informes del periodo en el cual se ejecutó la obra.
-
-Pago 3B 12% de la porción de
+• Entrega y aceptación de informes del periodo en el cual se ejecutó la obra. precio de contrato Pago 3B 12% de la porción de
 
 • Al 100% de avance físico acumulado del contratista29
 
-• Entrega y aceptación de informes del periodo en el cual se ejecutó la obra.
-
-En el caso de presentación tardía de los informes mensuales, se le penalizará con una multa de L.2,000.00.
+• Entrega y aceptación de informes del periodo en el cual se ejecutó la obra. precio de contrato En el caso de presentación tardía de los informes mensuales, se le penalizará con una multa de L.2,000.00.
 
 En el caso del informe final se le penalizará con un valor equivalente al cero punto treinta y seis por ciento (0.36%) del Precio de Contrato por cada día de atraso en la entrega del informe final, según lo estipulado en la Ley de Contratación del Estado y la Disposiciones Generales de Presupuesto 2020 y/o las que estén vigentes durante la ejecución del contrato.
 
@@ -11443,13 +11549,29 @@ e. Observaciones, comentarios y recomendaciones.
 
 g. El álbum fotográfico.
 
+a. Información general de proyecto (construcción y supervisión)
+
+b. Avance general del proyecto: todas las actividades realizadas durante el período reportado y acumulado.
+
+c. Plan de aseguramiento de la calidad que implementará el Consultor (Primer informe mensual únicamente).
+
+d. Estudios realizados por Expertos si correspondiere.
+
+e. Cumplimiento del plan de trabajo y plan de aseguramiento de la calidad y medidas a tomar para su cumplimiento en caso de desviaciones.
+
 Para el primer informe mensual:
 
 Treinta (30) días después de entregar orden de inicio del Contratista.
 
-Para el resto de los informes mensuales: Cinco (5) días del mes siguiente, del mes que se está informando.
+Para el resto de los informes mensuales: Cinco (5) días del mes siguiente, del mes que se está informando. fecha de solicitud del Contratista.
 
-Se presentarán los días martes de cada semana a partir de la orden de inicio del Contratista Para el primer informe mensual:
+Para modificación de plazos, Treinta (30) días antes de su vencimiento.
+
+e. Informes especiales solicitados por el Contratante
+
+f. Informes de los especialistas
+
+DOCUMENTOS QUE DEBE CONTENER EL INFORME FRECUENCIA DE ENTREGA Se presentarán los días martes de cada semana a partir de la orden de inicio del Contratista Para el primer informe mensual:
 
 Treinta (30) días después de entregar orden de inicio del Contratista.
 
@@ -11469,6 +11591,22 @@ e. Descripción de los trabajos más importantes y sus desafíos si los hubiera.
 
 f. Identificación de trabajos adicionales necesarios (si los hubiera) que no fueron
 
+f. Cumplimiento del plan de manejo de tráfico, señalización vial y desvíos temporales.
+
+g. Resultados de todas las pruebas efectuadas a los materiales utilizados.
+
+h. Accidentes en la obra, en caso de ocurrir alguno.
+
+i. Resumen de evaluación semanal.
+
+j. Observaciones, comentarios y recomendaciones.
+
+k. El álbum fotográfico.
+
+Informes Socio Ambientales mensuales
+
+CATEGORÍA DEL INFORME
+
 a. Actividades realizadas durante el período reportado y acumulado
 
 b. Estudios realizados y resultados obtenidos de la evaluación técnica y ambiental
@@ -11481,7 +11619,9 @@ e. Observaciones, comentarios y recomendaciones.
 
 f. Ver apartado de informes para el Informe del primer mes.
 
-Treinta (30) días después de la firma del acta de recepción de obras. final.
+Treinta (30) días después de la firma del acta de recepción de obras.
+
+DOCUMENTOS QUE DEBE CONTENER EL INFORME FRECUENCIA DE ENTREGA final.
 
 Informe de calidad de obra posterior a la finalización de la construcción
 
@@ -11513,7 +11653,13 @@ f. Resultados de la constatación relacionada con la terminación de los trabajo
 
 g. Visto bueno de las empresas de servicios públicos correspondiente, en el caso de obras de redes y
 
-h. Estimado de las cantidades de obra finales ejecutadas con el respectivo monto Treinta (30) días después de la firma del acta de recepción de cada una de las obras.
+h. Estimado de las cantidades de obra finales ejecutadas con el respectivo monto
+
+a. Análisis y evaluación del cumplimiento del PGAS.
+
+b. Justificación de los atrasos en ejecución de algunas medidas y recomendaciones para mitigar impactos de atrasos, si los hubiere
+
+c. Se utilizará la Forma SINEIA 019 “Informe de Cumplimiento Ambiental (ICMA) DOCUMENTOS QUE DEBE CONTENER EL INFORME FRECUENCIA DE ENTREGA Treinta (30) días después de la firma del acta de recepción de cada una de las obras.
 
 Diez (10) días después de finalizadas las obras, las actividades pendientes, si las hay o, si no las hay, después de recibida la notificación del Contratista de haber finalizado las obras.
 
@@ -11755,25 +11901,39 @@ Apéndice B – Expertos Clave N°.
 
 Nombre del experto Ingeniero Civil  Coordinar los trabajos de levantamiento de información, revisión de documentos existentes y preparación de actividades para el inicio de las obras;  Organizar la participación de personal profesional y personal de campo involucrado en las actividades de supervisión;  Revisar con el Gerente de Proyecto, el Plan de actividades de la supervisión, incluyendo las responsabilidades y funciones del personal profesional y del personal de campo;  Velar por el cumplimiento de todas las medidas ambientales específicas que apliquen al proyecto y que se encuentran en el Plan de Gestión Ambiental y Social, las medidas de mitigación que se indican en la Resolución de la Licencia Ambiental de proyecto y cualquier otro documento relacionado con el cumplimiento de medidas y normas ambientales, conforme los mecanismos de coordinación establecidos para tal efecto y considerando las disposiciones y requerimientos nacionales y de las salvaguardas sociales del BID establecidos para este tipo de obras;  Revisar y validar los aspectos de manejo de tráfico y seguridad vial correspondientes, estableciendo para estos planes medidas y su verificación para el respectivo control, monitoreo y seguimiento durante la ejecución de las obras;  Revisar y evaluar los documentos técnicos del proyecto, incluyendo planos de diseño, memorias de cálculo, especificaciones técnicas, presupuestos y demás documentos, identificando vacíos de información (sí hubiere), así como los errores de cálculo de los datos de diseño, proponiendo o realizando las correcciones y enmiendas que correspondan, sobre todo a las cantidades de obra y a la fuente que sirvió de base para su estimación;  Verificar que se apliquen los mecanismos de control de calidad de materiales considerando los ensayos de laboratorio correspondiente, el seguimiento al personal dispuesto por el contratista para ejecución de los trabajos, verificación del estado y disposición de los equipos y logística dispuestos por el contratista en el levantamiento periódico de información de avance de las actividades para el seguimiento adecuado de las mismas;
 
- Coordinar las reuniones de seguimiento semanales a las actividades del proyecto, preparando y presentando la información que detalle el avance del mismo, problemas identificados y las alternativas de solución adecuadas;  Verificar la existencia en el proyecto de los materiales e insumos necesarios para la realización de las actividades conforme lo planificado;  Preparación de informes de avance y de estado del proyecto: preliminares, semanales, mensuales y especiales según sea el caso;  Coordinar con el personal profesional los informes de avance y Ingeniero Civil K-3 Filander Misael Barahona Alvarado N°.
+ Coordinar las reuniones de seguimiento semanales a las actividades del proyecto, preparando y presentando la información que detalle el avance del mismo, problemas identificados y las alternativas de solución adecuadas;  Verificar la existencia en el proyecto de los materiales e insumos necesarios para la realización de las actividades conforme lo planificado;  Preparación de informes de avance y de estado del proyecto: preliminares, semanales, mensuales y especiales según sea el caso;  Coordinar con el personal profesional los informes de avance y Cargo asignado Funciones y responsabilidades asignadas Ingeniero Civil K-3 Filander Misael Barahona Alvarado N°.
 
-Nombre del experto Cargo asignado Funciones y responsabilidades asignadas Ingeniero asistente  Apoyo en la organización, control, seguimiento y supervisión de los trabajos de supervisión del proyecto;  Apoyar las acciones de levantamiento de información, revisión de documentos existentes y preparación de actividades para el inicio de obras;  Apoyar al personal profesional y personal de campo involucrado en las actividades de supervisión en el desempeño de sus actividades;  Apoyar al Ingeniero Residente en la verificación de las intervenciones de personal profesional y del de campo considerando el plan de trabajo de la supervisión;  Verificar el cumplimiento de las medidas ambientales y sociales, así como las de seguridad vial y que fueron dispuestas en la planificación de la intervención;  verificar el cumplimiento de las disposiciones técnicas establecidas en los documentos de diseño y especificaciones considerando la realización de los trabajos, considerando la realización de las acciones de inspección correspondientes;  Levantamiento periódico de la información para la preparación de los informes de avance y de las reuniones semanales para verificar el avance del proyecto;  Llevar a cabo en conjunto con el contratista las acciones de conciliación de obra como parte del proceso de preparación, revisión, validación y aprobación de estimaciones de pago;  Verificar la disposición, calidad y localización de los materiales del proyecto, incluyendo la organización de los ensayos de laboratorio correspondientes;  Aplicación de mecanismos de control para verificación de la disponibilidad, estado y calidad de los equipos dispuestos por el contratista para la ejecución de las actividades;  Asistir al Ing. Residente en la preparación de informes de avance y de estado de proyecto: preliminares, semanales, mensuales y especiales según sea el caso;  Participar en las reuniones de coordinación con actores (SANAA, ENEE, HONDUTEL, etc.) con la ejecución de obras relacionadas K-5 Oscar Moncada Buezo Ingeniero Civil+ Estructuras Ingeniero en Pavimentos  Revisión de los diseños del pavimento de concreto hidráulico, incluyendo memorias de cálculo, especificaciones de diseño y planos;  Revisión y análisis de información adicional relacionada con el área temática de su especialidad;  Evaluar las condiciones existentes en las zonas dónde se construirán las obras como parte de las acciones de evaluación y diagnóstico situacional;  Realizar visitas e inspecciones al sitio del proyecto para verificar el cumplimiento de las disposiciones de diseño considerando la construcción de las obras;  Asistir al Ing. Residente K-4 José Iván Fernández Cole N°.
+Nombre del experto Cargo asignado Funciones y responsabilidades asignadas Ingeniero asistente  Apoyo en la organización, control, seguimiento y supervisión de los trabajos de supervisión del proyecto;  Apoyar las acciones de levantamiento de información, revisión de documentos existentes y preparación de actividades para el inicio de obras;  Apoyar al personal profesional y personal de campo involucrado en las actividades de supervisión en el desempeño de sus actividades;  Apoyar al Ingeniero Residente en la verificación de las intervenciones de personal profesional y del de campo considerando el plan de trabajo de la supervisión;  Verificar el cumplimiento de las medidas ambientales y sociales, así como las de seguridad vial y que fueron dispuestas en la planificación de la intervención;  verificar el cumplimiento de las disposiciones técnicas establecidas en los documentos de diseño y especificaciones considerando la realización de los trabajos, considerando la realización de las acciones de inspección correspondientes;  Levantamiento periódico de la información para la preparación de los informes de avance y de las reuniones semanales para verificar el avance del proyecto;  Llevar a cabo en conjunto con el contratista las acciones de conciliación de obra como parte del proceso de preparación, revisión, validación y aprobación de estimaciones de pago;  Verificar la disposición, calidad y localización de los materiales del proyecto, incluyendo la organización de los ensayos de laboratorio correspondientes;  Aplicación de mecanismos de control para verificación de la disponibilidad, estado y calidad de los equipos dispuestos por el contratista para la ejecución de las actividades;  Asistir al Ing. Residente en la preparación de informes de avance y de estado de proyecto: preliminares, semanales, mensuales y especiales según sea el caso;  Participar en las reuniones de coordinación con actores (SANAA, ENEE, HONDUTEL, etc.) con la ejecución de obras relacionadas evaluación de acuerdo al área de especialización de cada uno;  Coordinar con actores clave (SANAA, ENEE, HONDUTEL, etc.) la ejecución de obras relacionada con infraestructura de servicios básicos y otros de atención pública;  Revisar, consensuar y validar las conciliaciones de obra, certificando el avance físico de cara a los pagos correspondientes solicitados y presentados por el contratista;  Preparación del informe final de obras considerando la realización previa de la recepción de las mismas (provisional y final), incluyendo la revisión de los planos cómo quedó construido el proyecto y los manuales de operación y mantenimiento de la infraestructura.
 
-Nombre del experto Ingeniero estructural Cargo asignado Funciones y responsabilidades asignadas  Revisión de los diseños estructurales del proyecto, incluyendo memorias de cálculo, especificaciones de diseño y planos;  Revisión y análisis de información adicional relacionada con el área temática de su especialidad;  Evaluar las condiciones existentes en las zonas dónde se construirán las obras como parte de las acciones de evaluación y diagnóstico situacional;  Realizar visitas e inspecciones al sitio del proyecto para verificar el cumplimiento de las disposiciones de diseño considerando la construcción de las obras;  Asistir al Ing. Residente en la preparación de informes considerando sus aportes de acuerdo al área temática de su especialidad;  Revisar y comentar acerca de los ensayos y pruebas de laboratorio realizadas a los materiales y a los elementos de concreto considerando su área de especialidad;  Participar en las reuniones periódicas de seguimiento del proyecto considerando el abordaje particular de temas relacionados con su área de especialidad;  Elaboración de reportes e informes de resultados y recomendaciones.
+K-5 Oscar Moncada Buezo Ingeniero Civil+ Estructuras Ingeniero en Pavimentos  Revisión de los diseños del pavimento de concreto hidráulico, incluyendo memorias de cálculo, especificaciones de diseño y planos;  Revisión y análisis de información adicional relacionada con el área temática de su especialidad;  Evaluar las condiciones existentes en las zonas dónde se construirán las obras como parte de las acciones de evaluación y diagnóstico situacional;  Realizar visitas e inspecciones al sitio del proyecto para verificar el cumplimiento de las disposiciones de diseño considerando la construcción de las obras;  Asistir al Ing. Residente K-4 José Iván Fernández Cole N°.
+
+Nombre del experto Ingeniero estructural Cargo asignado Funciones y responsabilidades asignadas  Revisión de los diseños estructurales del proyecto, incluyendo memorias de cálculo, especificaciones de diseño y planos;  Revisión y análisis de información adicional relacionada con el área temática de su especialidad;  Evaluar las condiciones existentes en las zonas dónde se construirán las obras como parte de las acciones de evaluación y diagnóstico situacional;  Realizar visitas e inspecciones al sitio del proyecto para verificar el cumplimiento de las disposiciones de diseño considerando la construcción de las obras;  Asistir al Ing. Residente en la preparación de informes considerando sus aportes de acuerdo al área temática de su especialidad;  Revisar y comentar acerca de los ensayos y pruebas de laboratorio realizadas a los materiales y a los elementos de concreto considerando su área de especialidad;  Participar en las reuniones periódicas de seguimiento del proyecto considerando el abordaje particular de temas relacionados con su área de especialidad;  Elaboración de reportes e informes de resultados y recomendaciones. con infraestructura de servicios básicos y otros de atención pública;  Asistir al Ing. Residente en la organización de las reuniones de seguimiento semanales a las actividades del proyecto, preparando y presentando la información que detalle el avance del mismo, problemas identificados y las alternativas de solución adecuadas;  Asistir al Ing.
+
+Residente en la preparación de informes final de obras considerando la realización de la recepción de las mismas (provisional y final), incluyendo la revisión de los planos cómo quedó construido el proyecto y los manuales de operación y mantenimiento de la infraestructura;  Cualquier otra actividad que el Ing. Residente o Gerente de proyecto tenga a bien asignarle.
 
 K-7 Raúl Velásquez Mazzoni Ingeniero Civil + Sanitario Ingeniero Eléctrico K-6 José Francisco Castellanos Safont-Tria N°.
 
 Nombre del experto Ingeniero Civil + Pavimentos Cargo asignado Funciones y responsabilidades asignadas Ingeniero Sanitario  Revisión de los diseños hidrosanitario (sistemas de agua potable, sanitario y pluvial), cantidades de obra correspondientes, incluyendo memorias de cálculo, especificaciones de diseño y planos;  Revisión y análisis de información adicional relacionada con el área temática de su especialidad;  Evaluar las condiciones existentes en las zonas dónde se construirán las obras como parte de las acciones de evaluación y diagnóstico situacional;  Realizar visitas e inspecciones al sitio del proyecto para verificar el cumplimiento de las disposiciones de diseño considerando la construcción de las obras;  Asistir al Ing. Residente en la preparación de informes considerando sus aportes de acuerdo al área temática de su especialidad;  Aprobación de métodos de instalación y pruebas de tuberías y accesorios;  Participar en las reuniones de coordinación con actores clave relacionados con la temática considerando la ejecución de obras relacionadas con infraestructuras de servicios básicos y otros de atención pública;  Participar en las reuniones periódicas de seguimiento del proyecto considerando el abordaje particular de temas relacionados con su área de especialidad;  Elaboración de reportes e informes de resultados y recomendaciones.
 
+ Revisión del diseño del sistema eléctrico incluyendo cantidades de obra correspondientes, memorias de cálculo, especificaciones de diseño y planos;  Revisión y análisis de información adicional relacionada con el área temática de su especialidad;  Evaluar las condiciones existentes en las zonas dónde se construirán las obras como parte de las acciones de evaluación y diagnóstico situacional;  Realizar visitas e inspecciones al sitio del proyecto para verificar el cumplimiento de las disposiciones de diseño considerando la construcción de las obras;  Asistir al Ing. en la preparación de informes considerando sus aportes de acuerdo al área temática de su especialidad;  Revisar y comentar acerca de los ensayos y pruebas de laboratorio realizadas a los materiales y a los elementos del pavimento de concreto considerando su área de especialidad;  Participar en las reuniones periódicas de seguimiento del proyecto considerando el abordaje particular de temas relacionados con su área de especialidad;
+
+ Elaboración de reportes e informes de resultados y recomendaciones.
+
 Ingeniero ambiental K-8 Oscar Mauricio Soto Rodríguez N°.
 
 Nombre del experto Ingeniero electricista Experto ambiente / seguridad e higiene Cargo asignado Funciones y responsabilidades asignadas  Apoyar al Ing. Residente en la preparación de los mecanismos de coordinación con el contratista, a efecto de revisar en conjunto todas las medidas ambientales especificas que apliquen al proyecto y que se encuentran el el Plan de Gestión Ambiental y Social, las medidas de mitigación que se indican en la resolución de la Licencia Ambiental del proyecto y cualquier otro documento relacionado con el cumplimiento de medidas y normas ambientales, considerando las disposiciones y requerimientos nacionales y de las salvaguardas sociales del BID establecidos para este tipo de obras;  Revisión de las disposiciones establecidas en el plan de seguridad ocupacional y bioseguridad, verificando que estén de acuerdo con las disposiciones y requerimientos nacionales de las salvaguardas sociales del BID establecidos para este tipo de obras;  Revisión y análisis de información adicional relacionada con el área temática de su especialidad;  Evaluar las condiciones existentes en las zonas dónde se construirán las obras como parte de las acciones de evaluación y diagnóstico situacional;  Realizar visitas e inspecciones al sitio del proyecto para verificar el cumplimiento de las disposiciones de diseño considerando la construcción de las obras;  Asistir al Ing. Residente en la preparación de informes considerando sus aportes de acuerdo al área temática de su especialidad;  Participar en las reuniones de coordinación con actores clave relacionados con la temática (SANAA, ENEE, HONDUTEL, etc.) considerando la ejecución de obras relacionadas con infraestructuras de servicios básicos y otros de atención pública;  Participar en las reuniones periódicas de seguimiento del proyecto considerando el abordaje particular de temas relacionados con su área de especialidad;
 
-K-9 Alexis Humberto Cerrato Álvarez Técnico Junior en Salvaguardas Sociales  Apoyar al Ing. Residente, en la preparación de los mecanismos de coordinación actores clave y estratégicos de la zona de intervención del proyecto, incluyendo todas las medidas de comunicación social dispuestas, considerando las disposiciones y requerimientos nacionales y de salvaguardas sociales del BID establecidos para este tipo de obras;  Revisión de las disposiciones establecidas en el Plan de Gestión Ambiental y Social del Proyecto;  Revisión y análisis de información adicional relacionada con el área temática de su espacialidad Evaluar las condiciones existentes en la zona dónde se construirán las obras como parte de las acciones de evaluación y diagnóstico situacional;  Organización de reuniones con vecinos de la zona del proyecto para presentar la iniciativa e iniciar con las acciones de comunicación social correspondientes;  Asistir al Ing. Residente en la preparación de informes considerando sus aportes de acuerdo al área temática de su espacialidad;  Participar en las reuniones de coordinación con actores clave relacionados con la temática (ENEE, HONDUTEL, empresas de cable, internet, etc.) considerando la ejecución de obras relacionadas con infraestructura de servicios básicos y otros de atención pública;  Participar en las reuniones periódicas de seguimiento del proyecto considerando el abordaje particular de temas relacionados con su área de especialidad;  Elaboración de reportes e informes de resultados y recomendaciones.
+Residente en la preparación de informes considerando sus aportes de acuerdo al área temática de su especialidad;
 
-Apéndice C – Desglose del Precio de Contrato1 C.1 Resumen de precios Rubro Precio Total Precio de la Propuesta de Precio Incluye:
+ Aprobación de métodos de instalación y pruebas de tuberías y accesorios;  Participar en las reuniones de coordinación con actores clave relacionados con la temática (ENEE, HONDUTEL, empresas de cable, internet, etc.) considerando la ejecución de obras relacionadas con infraestructuras de servicios básicos y otros de atención pública;  Participar en las reuniones periódicas de seguimiento del proyecto considerando el abordaje particular de temas relacionados con su área de especialidad;  Elaboración de reportes e informes de resultados y recomendaciones.
 
-Total
+K-9 Alexis Humberto Cerrato Álvarez Licenciado en Trabajo Social N°.
+
+Nombre del experto Técnico Junior en Salvaguardas Sociales Cargo asignado Funciones y responsabilidades asignadas  Apoyar al Ing. Residente, en la preparación de los mecanismos de coordinación actores clave y estratégicos de la zona de intervención del proyecto, incluyendo todas las medidas de comunicación social dispuestas, considerando las disposiciones y requerimientos nacionales y de salvaguardas sociales del BID establecidos para este tipo de obras;  Revisión de las disposiciones establecidas en el Plan de Gestión Ambiental y Social del Proyecto;  Revisión y análisis de información adicional relacionada con el área temática de su espacialidad Evaluar las condiciones existentes en la zona dónde se construirán las obras como parte de las acciones de evaluación y diagnóstico situacional;  Organización de reuniones con vecinos de la zona del proyecto para presentar la iniciativa e iniciar con las acciones de comunicación social correspondientes;  Asistir al Ing. Residente en la preparación de informes considerando sus aportes de acuerdo al área temática de su espacialidad;  Participar en las reuniones de coordinación con actores clave relacionados con la temática (ENEE, HONDUTEL, empresas de cable, internet, etc.) considerando la ejecución de obras relacionadas con infraestructura de servicios básicos y otros de atención pública;  Participar en las reuniones periódicas de seguimiento del proyecto considerando el abordaje particular de temas relacionados con su área de especialidad;  Elaboración de reportes e informes de resultados y recomendaciones.
+
+ Elaboración de reportes e informes de resultados y recomendaciones;  Identificar eventuales impactos ambientales no incluidos dentro del Plan de Manejo Ambiental y Social y que puedan presentarse durante la ejecución del proyecto, planteando las medidas correctivas para solucionarlos;  Verificar que el contratista aplique las disposiciones establecidas en el plan correspondiente durante los trabajos nocturnos;  Verificar que el contratista mantenga la seguridad de su personal, el de la supervisión y los visitantes, sin obstrucciones mayores o peligro y con toda la señalización necesaria;  Verificar la aplicación de las medidas de bioseguridad en obra para todos los actores involucrados en la ejecución;  Elaborar informes ambientales inicial, semanal, mensual y final de acuerdo a la forma DECA 019 para el informe de cumplimiento ambiental (ICMA) Apéndice C – Desglose del Precio de Contrato1 C.1 Resumen de precios Rubro Precio Total Precio de la Propuesta de Precio Incluye:
+
+[Lempiras] Total
 
 (1) Remuneración 2,048,469.50
 
@@ -11789,7 +11949,7 @@ Total
 
 Los impuestos indirectos nacionales que se vayan a cobrar con respecto a este Contrato por los Servicios que preste el Consultor, se han identificado cincuenta y nueve mil seiscientos cincuenta y cuatro Lempiras con 02/100 (L. 59,654.02).
 
-C.2 Desglose de las tarifas fijas acordadas en el Contrato del Consultor2 Hemos acordado pagar al personal cuyos nombres se indican a continuación, quienes formarán parte de la prestación de los Servicios, honorarios básicos y viáticos durante el tiempo que se encuentren fuera de la oficina base (según corresponda): [Expresado en Lempiras] Personal 1 2 3 4 5 6 7 Salario Honorarios Tiempo básico Cargas sociales Gastos generales Nombre Cargo Sub-total por mes de trabajo de trabajo ([4]) ([5]) ([6]) Desarraigo Expertos clave Desarraigo José Armando Gerente de proyecto 45,000.00 0.00% 0.00 46.20% 20,700.00 65,700.00 15.00% 9,855.00 0 75,555.00 Sierra Díaz Amado Jesús Ingeniero residente 30,000.00 46.23% 13,869.00 46.20% 20,179.74 64,048.74 15.00% 9,607.31 0 73,656.05 Rivera Reyes Filander Misael Ingeniero Asistente 25,000.00 46.23% 11,557.50 46.20% 16,816.45 53,373.95 15.00% 8,006.09 0 61,380.04 Barahona Alvarado José Iván Ingeniero estructural 32,000.00 0.00% 0.00 46.20% 14,720.00 46,720.00 15.00% 7,008.00 0 53,728.00 Fernández Cole Oscar Ingeniero en pavimentos 32,000.00 0.00% 0.00 46.20% 14,720.00 46,720.00 15.00% 7,008.00 0 53,728.00 Moncada Buezo José Francisco Ingeniero Sanitario 32,000.00 0.00% 0.00 46.20% 14,720.00 46,720.00 15.00% 7,008.00 0 53,728.00 Castellanos Safont- Tria Oscar Mauricio Especialista Ambiental, seguridad e higiene 32,000.00 0.00% 0.00 46.20% 14,720.00 46,720.00 15.00% 7,008.00 0 53,728.00 Soto Rodríguez 18 La información suministrada en este Formulario será utilizada únicamente para demostrar la base del cálculo del monto de tope del Contrato; para calcular impuestos aplicables, y si se requiere, para establecer pagos al Consultor por concepto de posibles servicios adicionales solicitados por el Cliente. Este Formulario no será utilizado como base para pagos bajo contratos de Suma Global.
+C.2 Desglose de las tarifas fijas acordadas en el Contrato del Consultor2 Hemos acordado pagar al personal cuyos nombres se indican a continuación, quienes formarán parte de la prestación de los Servicios, honorarios básicos y viáticos durante el tiempo que se encuentren fuera de la oficina base (según corresponda): [Expresado en Lempiras] Personal 1 2 3 4 5 6 7 Salario Honorarios Tiempo básico Cargas sociales Gastos generales Nombre Cargo extra/ Tarifa fija propuesta Sub-total por mes de trabajo de trabajo ([4]) ([5]) ([6]) Desarraigo por mes de trabajo Expertos clave Desarraigo José Armando Gerente de proyecto 45,000.00 0.00% 0.00 46.20% 20,700.00 65,700.00 15.00% 9,855.00 0 75,555.00 Sierra Díaz Amado Jesús Ingeniero residente 30,000.00 46.23% 13,869.00 46.20% 20,179.74 64,048.74 15.00% 9,607.31 0 73,656.05 Rivera Reyes Filander Misael Ingeniero Asistente 25,000.00 46.23% 11,557.50 46.20% 16,816.45 53,373.95 15.00% 8,006.09 0 61,380.04 Barahona Alvarado José Iván Ingeniero estructural 32,000.00 0.00% 0.00 46.20% 14,720.00 46,720.00 15.00% 7,008.00 0 53,728.00 Fernández Cole Oscar Ingeniero en pavimentos 32,000.00 0.00% 0.00 46.20% 14,720.00 46,720.00 15.00% 7,008.00 0 53,728.00 Moncada Buezo José Francisco Ingeniero Sanitario 32,000.00 0.00% 0.00 46.20% 14,720.00 46,720.00 15.00% 7,008.00 0 53,728.00 Castellanos Safont- Tria Oscar Mauricio Especialista Ambiental, seguridad e higiene 32,000.00 0.00% 0.00 46.20% 14,720.00 46,720.00 15.00% 7,008.00 0 53,728.00 Soto Rodríguez 18 La información suministrada en este Formulario será utilizada únicamente para demostrar la base del cálculo del monto de tope del Contrato; para calcular impuestos aplicables, y si se requiere, para establecer pagos al Consultor por concepto de posibles servicios adicionales solicitados por el Cliente. Este Formulario no será utilizado como base para pagos bajo contratos de Suma Global.
 
 A nombrarse Asistente laboratorista 1 9,500.00 46.23% 4,391.85 46.20% 6,390.25 20,282.10 15.00% 3,042.32 2,375.00 25,699.42 A nombrarse Asistente laboratorista 2 9,500.00 46.23% 4,391.85 46.20% 6,390.25 20,282.10 15.00% 3,042.32 2,375.00 25,699.42 A nombrarse Inspector obra 1 11,500.00 46.23% 5,316.45 46.20% 7,735.57 24,552.02 15.00% 3,682.80 2,875.00 31,109.82 A nombrarse Inspector obra 2 11,500.00 46.23% 5,316.45 46.20% 7,735.57 24,552.02 15.00% 3,682.80 2,875.00 31,109.82 A nombrarse Auxiliar de ingeniería 15,000.00 0.00% 0.00 46.20% 6,900.00 21,900.00 15.00% 3,285.00 0.00 25,185.00 A nombrarse Motorista 9,500.00 46.23% 4,391.85 46.20% 6,390.25 20,282.10 15.00% 3,042.32 0.00 23,324.42 A nombrarse Secretaria 10,000.00 0.00% 0.00 46.20% 4,600.00 14,600.00 15.00% 2,190.00 0.00 16,790.00 A nombrarse Administrador 15,000.00 0.00% 0.00 46.20% 6,900.00 21,900.00 15.00% 3,285.00 0.00 25,185.00 A nombrarse Dibujante AutoCad/calculista 15,000.00 46.23% 6,934.50 46.20% 10,089.87 32,024.37 15.00% 4,803.66 0.00 36,828.03 Raúl Ingeniero Eléctrico 32,000.00 0.00% 0.00 46.20% 14,720.00 46,720.00 15.00% 7,008.00 0 53,728.00 Velásquez Mazzoni Alexis Humberto Técnico junior Social 32,000.00 0.00% 0.00 46.20% 14,720.00 46,720.00 15.00% 7,008.00 0 53,728.00 Cerrato Álvarez Expertos no clave Tiempo extra 25% A nombrarse Laboratorista 15,000.00 46.23% 6,934.50 46.20% 10,089.87 32,024.37 15.00% 4,803.66 3,750.00 40,578.03 Nombre Cargo Personal 1 2 3 4 5 6 7 de trabajo por mes de trabajo Salario básico Cargas sociales Gastos generales ([4]) ([5]) ([6]) Desarraigo Sub-total Honorarios Tiempo extra/ Tarifa fija propuesta por mes de trabajo C.3 Desglose de la remuneración3 No.
 
@@ -11797,17 +11957,19 @@ Nombre Cargo Tarifa remuneración Insumo tiempo Total en Persona- [Lempiras] Per
 
 No.
 
-Nombre Cargo N-1 A nombrarse laboratorista N-2 A nombrarse Asistente de laboratorista 1 N-3 A nombrarse Asistente de laboratorista 2 N-4 A nombrarse Inspector obra 1 N-5 A nombrarse Inspector obra 2 N-6 A nombrarse Auxiliar de ingeniería N-7 A nombrarse Motorista N-8 A nombrarse Secretaria N-9 A nombrarse Administrador N-10 A nombrarse Dibujante Auto Cad/ calculista Tarifa remuneración Insumo tiempo Total en Persona- [Lempiras] Persona-mes mes [Sede] L 15,000.00 0.00 L - [Campo] L 15,000.00 6.50 L 97,500.00 [Sede] L 9,500.00 0.00 L - [Campo] L 9,500.00 6.50 L 61,750.00 [Sede] L 9,500.00 0.00 L - [Campo] L 9,500.00 6.50 L 61,750.00 [Sede] L 11,500.00 0.00 L - [Campo] L 11,500.00 6.00 L 69,000.00 [Sede] L 11,500.00 0.00 L - [Campo] L 11,500.00 6.00 L 69,000.00 [Sede] L 15,000.00 0.00 L - [Campo] L 15,000.00 6.00 L 90,000.00 [Sede] L 9,500.00 8.00 L 76,000.00 [Campo] L 9,500.00 0.00 L - [Sede] L 10,000.00 1.60 L 16,000.00 [Campo] L 10,000.00 0.00 L - [Sede] L 15,000.00 1.60 L 24,000.00 [Campo] L 15,000.00 0.00 L - [Sede] L 15,000.00 6.00 L 90,000.00 [Campo] L 15,000.00 0.00 L - Tiempo extra (25% personal de campo) 25% L 359,000.00 L 89,750.00 L 744,750.00 Beneficios sociales hasta 46.23% sobre sueldos 14avo 46.23% L 965,000.00 L 446,119.50 Precio total por remuneraciones L 2,048,469.50 C.4 Desglose de gastos reembolsables4 Costo Cantidad Total [Lempiras] Unitario No.
+Nombre Cargo N-1 A nombrarse laboratorista N-2 A nombrarse Asistente de laboratorista 1 N-3 A nombrarse Asistente de laboratorista 2 N-4 A nombrarse Inspector obra 1 N-5 A nombrarse Inspector obra 2 N-6 A nombrarse Auxiliar de ingeniería N-7 A nombrarse Motorista N-8 A nombrarse Secretaria N-9 A nombrarse Administrador N-10 A nombrarse Dibujante Auto Cad/ calculista Tarifa remuneración Insumo tiempo Total en Persona- [Lempiras] Persona-mes mes [Sede] L 15,000.00 0.00 L - [Campo] L 15,000.00 6.50 L 97,500.00 [Sede] L 9,500.00 0.00 L - [Campo] L 9,500.00 6.50 L 61,750.00 [Sede] L 9,500.00 0.00 L - [Campo] L 9,500.00 6.50 L 61,750.00 [Sede] L 11,500.00 0.00 L - [Campo] L 11,500.00 6.00 L 69,000.00 [Sede] L 11,500.00 0.00 L - [Campo] L 11,500.00 6.00 L 69,000.00 [Sede] L 15,000.00 0.00 L - [Campo] L 15,000.00 6.00 L 90,000.00 [Sede] L 9,500.00 8.00 L 76,000.00 [Campo] L 9,500.00 0.00 L - [Sede] L 10,000.00 1.60 L 16,000.00 [Campo] L 10,000.00 0.00 L - [Sede] L 15,000.00 1.60 L 24,000.00 [Campo] L 15,000.00 0.00 L - [Sede] L 15,000.00 6.00 L 90,000.00 [Campo] L 15,000.00 0.00 L - Tiempo extra (25% personal de campo) 25% L 359,000.00 L 89,750.00 L 744,750.00 Beneficios sociales hasta 46.23% sobre sueldos 14avo 46.23% L 965,000.00 L 446,119.50 para prestaciones, IHSS, Infop, Fosovi, 13avo, Precio total por remuneraciones L 2,048,469.50 C.4 Desglose de gastos reembolsables4 Costo Cantidad Total [Lempiras] Unitario No.
 
 Descripción Unidad 1 Material de oficina Mes 4,500.00 8 36,000.00 2 Materiales de ingeniería Mes 4,500.00 8 36,000.00 3 Reporte y reproducción Mes 6,000.00 8 48,000.00 4 Alquiler de oficina Mes 5,000.00 8 40,000.00 5 Servicios públicos de oficina Mes 3,500.00 8 28,000.00 6 Comunicaciones Mes 1,500.00 8 12,000.00 7 Subsistencia personal de campo Mes 5,000.00 12.5 62,500.00 8 Equipo de bioseguridad personal de campo Global 180,000.00 1 180,000.00 9 Seguro patronal (3% de sueldos y salarios) Global 1,602,350.00 3% 48,070.50 10 Alquiler de vehículos Mes 20,000.00 16 320,000.00 11 Alquiler equipo de laboratorio Mes 15,000.00 6 90,000.00 12 Servicios de topografía Mes 75,000.00 4 300,000.00 13 Alquiler de equipo de oficina, informática Mes 5,500.00 8 44,000.00 Precio total por gastos reembolsables 1,244,570.50 20 La información suministrada en este Formulario será utilizada únicamente para demostrar la base del cálculo del monto de tope del Contrato; para calcular impuestos aplicables, y si se requiere, para establecer pagos al Consultor por concepto de posibles servicios adicionales solicitados por el Cliente. Este Formulario no será utilizado como base para pagos bajo contratos de Suma Global.
 
-Sección “A”-2 sus partes el CONVENIO No. AMDC-UEP-BID-OFID-CO-03-20 DE CONSTRUCCIÓN PASO ELEVADO TERCERA ENTRADA COL. KENNEDY. PROCESO SP No.BRT-256-LPN-O-AMDC-BIDOFID-2020. PRÉSTAMOS BID No. 2465/BL-HO Y OFID No. 1525/0PHO, suscrito el 4 de Diciembre de 2020, entre la Municipalidad del Distrito Central por medio del Señor Alcalde NASRY JUAN ASFURA ZABLAH y el señor ALLAN FABRICIO FIALLOS WILLIAMS, en su condición de Representante Legal del Consorcio Dynamica, el que literalmente dice:
+Sección “A”-2
+
+#### Artículo 20
+
+ARTÍCULO 20.- Aprobar en todas y cada una de sus partes el CONVENIO No. AMDC-UEP-BID-OFID-CO-03-20 DE CONSTRUCCIÓN PASO ELEVADO TERCERA ENTRADA COL. KENNEDY. PROCESO SP No.BRT-256-LPN-O-AMDC-BIDOFID-2020. PRÉSTAMOS BID No. 2465/BL-HO Y OFID No. 1525/0PHO, suscrito el 4 de Diciembre de 2020, entre la Municipalidad del Distrito Central por medio del Señor Alcalde NASRY JUAN ASFURA ZABLAH y el señor ALLAN FABRICIO FIALLOS WILLIAMS, en su condición de Representante Legal del Consorcio Dynamica, el que literalmente dice:
 
 Convenio No.AMDC-UEP-BID-OFID-CO-03-20 de Construcción paso elevado tercera entrada Col. Kennedy.
 
-Proceso SP No.BRT-256-LPN-O-AMDC-BID-OFID-2020 Préstamos BID No. 2465/BL-HO y OFID No. 1525/0P-HO Este Convenio se celebra el cuatro (04) de diciembre, de 2020 entre la Alcaldía Municipal del Distrito Central, representada por Nasry Juan Asfura Zablah, mayor de edad, empresario, hondureño y de este domicilio, con tarjeta de identidad No.
-
-Municipal del Distrito Central, nombramiento que acredita con la Credencial emitida por la Gobernación Departamental de Francisco Morazán mediante Certificación de Acta No.
+Proceso SP No.BRT-256-LPN-O-AMDC-BID-OFID-2020 Préstamos BID No. 2465/BL-HO y OFID No. 1525/0P-HO Este Convenio se celebra el cuatro (04) de diciembre, de 2020 entre la Alcaldía Municipal del Distrito Central, representada por Nasry Juan Asfura Zablah, mayor de edad, empresario, hondureño y de este domicilio, con tarjeta de identidad No. 0801-1958-03886, actuando en su condición de Alcalde Municipal del Distrito Central, nombramiento que acredita con la Credencial emitida por la Gobernación Departamental de Francisco Morazán mediante Certificación de Acta No.
 
 GDFM – No. 004 - 2018 de fecha 19 de enero de 2018 (en adelante denominado “el Contratante”) por una parte, y Allan Fabricio Fiallos Williams, mayor de edad, con Tarjeta de Identidad número 0605-1982-00708, de este domicilio, en su condición de Representante Legal del Consorcio Dynamica, carácter que acredita en la Escritura Pública No. 96, inscrita con el número 55498, matrícula 2523072/2513531/2532011 del Registro Mercantil de Francisco Morazán en fecha 21 de agosto de 2019, autorizada por la Notaria Rebeca Lizette Ráquel Obando; el consorcio consistente de las siguientes entidades, cada integrante de la cual será conjunta y solidariamente responsable para con el Cliente por todas las obligaciones del Consultor según este Contrato, es decir Geo Construcciones S.A. de C.V., representada por Octavio José Pineda Paredes; Proyecto de Ingeniería Centroamericana, S. de R.L. (PROINCA), representada por Allan Fabricio Fiallos Williams y Empresa en Obras de Construcción, S.A. de C.V. (ENOC,SA), representada por Edduin Enoc García Matute (en adelante denominado “el Contratista”) por la otra parte;
 
@@ -11955,7 +12117,9 @@ La Alcaldía Municipal del Distrito Central F Y S ______________________________
 
 63. Suspensión de Desembolsos del Préstamo del Banco
 
-64. Elegibilidad Condiciones Generales del Contrato 1.1 Las palabras y expresiones definidas aparecen en negrillas
+64. Elegibilidad Condiciones Generales del Contrato 1.1 Las palabras y expresiones definidas aparecen en negrillas A. Disposiciones Generales
+
+1. Definiciones
 
 (a) El Conciliador es la persona nombrada en forma conjunta por el Contratante y el Contratista o en su defecto, por la Autoridad Nominadora de conformidad con la cláusula 26.1 de estas CGC, para resolver en primera instancia cualquier controversia, de conformidad con lo dispuesto en las cláusulas 24 y 25 de estas CGC, (b) La Lista de Cantidades es la lista debidamente preparada por el Oferente, con indicación de las cantidades y precios, que forma parte de la Oferta.
 
@@ -12013,11 +12177,11 @@ La Alcaldía Municipal del Distrito Central F Y S ______________________________
 
 (dd) Las Obras es todo aquello que el Contrato exige al Contratista construir, instalar y entregar al Contratante como se define en las CEC.
 
-(ee) ASSS son las medidas ambientales, sociales, de seguridad sexual y violencia de género) descritas en la Oferta del Contratista aceptada por el Contratante, que el Contratista se obliga a implementar en la ejecución de las Obras, así como los requisitos nacionales en esa materia, y si no existieren, de conformidad con las políticas y procedimientos el BID y con las Especificaciones y Condiciones de Cumplimiento del contrato.
+(ee) ASSS son las medidas ambientales, sociales, de seguridad y salud en el trabajo (incluyendo explotación y abuso sexual y violencia de género) descritas en la Oferta del Contratista aceptada por el Contratante, que el Contratista se obliga a implementar en la ejecución de las Obras, así como los requisitos nacionales en esa materia, y si no existieren, de conformidad con las políticas y procedimientos el BID y con las Especificaciones y Condiciones de Cumplimiento del contrato.
 
 2.1 Para la interpretación de estas CGC, si el contexto así lo requiere, el singular significa también el plural, y el masculino significa también el femenino y viceversa. Los encabezamientos de las cláusulas no tienen relevancia por sí mismos. Las palabras que se usan en el Contrato tienen su significado corriente a menos que se las defina específicamente. El Gerente de Obras proporcionará aclaraciones a las consultas sobre estas CGC.
 
-2.2 Si las CEC estipulan la terminación de las Obras por secciones, las referencias que en las CGC se hacen a las Obras, a la Fecha de Terminación y a la Fecha Prevista de Terminación aplican a cada Sección de las Obras (excepto las referencias específicas a la Fecha de Terminación y de la Fecha Prevista de Terminación de la totalidad de las Obras).
+2. Interpretación 2.2 Si las CEC estipulan la terminación de las Obras por secciones, las referencias que en las CGC se hacen a las Obras, a la Fecha de Terminación y a la Fecha Prevista de Terminación aplican a cada Sección de las Obras (excepto las referencias específicas a la Fecha de Terminación y de la Fecha Prevista de Terminación de la totalidad de las Obras).
 
 2.3 Los documentos que constituyen el Contrato se interpretarán en el siguiente orden de prioridad:
 
@@ -12025,25 +12189,27 @@ La Alcaldía Municipal del Distrito Central F Y S ______________________________
 
 3.1 El idioma del Contrato y la ley que lo regirá se estipulan en las CEC.
 
-4.1 Salvo cuando se especifique otra cosa, el Gerente de Obras, en representación del Contratante, decidirá sobre cuestiones contractuales que se presenten entre el Contratante y el Contratista.
+3. Idioma y Ley Aplicables 4.1 Salvo cuando se especifique otra cosa, el Gerente de Obras, en representación del Contratante, decidirá sobre cuestiones contractuales que se presenten entre el Contratante y el Contratista.
 
-5.1 El Gerente de Obras, después de notificar al Contratista, podrá delegar en otras personas, con excepción del Conciliador, cualquiera de sus deberes y responsabilidades y, asimismo, podrá cancelar cualquier delegación de funciones, después de notificar al Contratista.
+4. Decisiones del Gerente de Obras 5.1 El Gerente de Obras, después de notificar al Contratista, podrá delegar en otras personas, con excepción del Conciliador, cualquiera de sus deberes y responsabilidades y, asimismo, podrá cancelar cualquier delegación de funciones, después de notificar al Contratista.
 
-6.1 Las comunicaciones cursadas entre las partes a las que se hace referencia en las Condiciones del Contrato sólo serán válidas cuando sean formalizadas por escrito. Las notificaciones entrarán en vigor una vez que sean entregadas.
+5. Delegación de funciones 6.1 Las comunicaciones cursadas entre las partes a las que se hace referencia en las Condiciones del Contrato sólo serán válidas cuando sean formalizadas por escrito. Las notificaciones entrarán en vigor una vez que sean entregadas.
 
-7.1 El Contratista podrá subcontratar trabajos si cuenta con la aprobación del Gerente de Obras, pero no podrá ceder el Contrato sin la aprobación por escrito del Contratante. La subcontratación no altera las obligaciones del Contratista.
+6. Comunicaciones 7.1 El Contratista podrá subcontratar trabajos si cuenta con la aprobación del Gerente de Obras, pero no podrá ceder el Contrato sin la aprobación por escrito del Contratante. La subcontratación no altera las obligaciones del Contratista.
 
-8.1 El Contratista deberá cooperar y compartir el Sitio de las Obras con otros contratistas, autoridades, empresas de servicios públicos y el Contratante en las fechas señaladas en la Lista de Otros Contratistas indicada en las CEC. El Contratista también deberá proporcionarles a éstos las instalaciones y servicios que se describen en dicha Lista. El Contratante podrá modificar la Lista de Otros Contratistas y deberá notificar al respecto al Contratista.
+7. Subcontratos 8.1 El Contratista deberá cooperar y compartir el Sitio de las Obras con otros contratistas, autoridades, empresas de servicios públicos y el Contratante en las fechas señaladas en la Lista de Otros Contratistas indicada en las CEC. El Contratista también deberá proporcionarles a éstos las instalaciones y servicios que se describen en dicha Lista. El Contratante podrá modificar la Lista de Otros Contratistas y deberá notificar al respecto al Contratista.
 
-9.1 El Contratista deberá emplear el personal clave enumerado en la Lista de Personal Clave, de conformidad con lo indicado en las CEC, para llevar a cabo las funciones especificadas en la Lista, u otro personal aprobado por el Gerente de Obras. El Gerente de Obras aprobará cualquier reemplazo de personal clave solo si las calificaciones, habilidades, preparación, capacidad y experiencia del personal propuesto son iguales o superiores a las del personal que figura en la Lista.
+8. Otros Contratistas 9.1 El Contratista deberá emplear el personal clave enumerado en la Lista de Personal Clave, de conformidad con lo indicado en las CEC, para llevar a cabo las funciones especificadas en la Lista, u otro personal aprobado por el Gerente de Obras. El Gerente de Obras aprobará cualquier reemplazo de personal clave solo si las calificaciones, habilidades, preparación, capacidad y experiencia del personal propuesto son iguales o superiores a las del personal que figura en la Lista.
 
-9.2 Si el Gerente de Obras solicita al Contratista la remoción de un integrante de la fuerza laboral del Contratista, indicando las causas que motivan el pedido, el Contratista se asegurará que dicha persona se retire del Sitio de las Obras dentro de los siete días siguientes y no tenga ninguna otra participación en los trabajos relacionados con el Contrato.
+9. Personal 9.2 Si el Gerente de Obras solicita al Contratista la remoción de un integrante de la fuerza laboral del Contratista, indicando las causas que motivan el pedido, el Contratista se asegurará que dicha persona se retire del Sitio de las Obras dentro de los siete días siguientes y no tenga ninguna otra participación en los trabajos relacionados con el Contrato.
 
 10.1 Son riesgos del Contratante los que en este Contrato se estipulen que corresponden al Contratante, y son riesgos del Contratista los que en este Contrato se estipulen que corresponden al Contratista.
 
+10. Riesgos del Contratante y del Contratista
+
 11.1 Desde la Fecha de Inicio de las Obras hasta la fecha de emisión del Certificado de Corrección de Defectos, son riesgos del Contratante:
 
-(a) Los riesgos de lesiones personales, de muerte, o de pérdida o daños a la propiedad (sin incluir las Obras, Planta, Materiales y Equipos) como consecuencia de:
+11. Riesgos del Contratante (a) Los riesgos de lesiones personales, de muerte, o de pérdida o daños a la propiedad (sin incluir las Obras, Planta, Materiales y Equipos) como consecuencia de:
 
 (i) el uso u ocupación del Sitio de las Obras por las Obras, o con el objeto de realizar las Obras, como resultado inevitable de las Obras, o (ii) negligencia, violación de los deberes establecidos por la ley, o interferencia con los derechos legales por parte del Contratante o cualquiera persona empleada por él o contratada por él, excepto el Contratista.
 
@@ -12057,11 +12223,13 @@ La Alcaldía Municipal del Distrito Central F Y S ______________________________
 
 12.1 Desde la Fecha de Inicio de las Obras hasta la fecha de emisión del Certificado de Corrección de Defectos, cuando los riesgos de lesiones personales, de muerte y de pérdida o daño a la propiedad (incluyendo, sin limitación, las Obras, Planta, Materiales y Equipo) no sean riesgos del Contratante, serán riesgos del Contratista.
 
+12. Riesgos del Contratista
+
 12.2 Son riesgos del Contratista el incumplimiento de las obligaciones ambientales, sociales y de seguridad y salud en el trabajo (ASSS) (incluyendo explotación y abuso sexual y violencia de género) establecidas en la ley aplicable y en las Especificaciones y Condiciones de Cumplimiento.
 
 13.1 El Contratista deberá contratar seguros emitidos en el nombre conjunto del Contratista y del Contratante, para cubrir el período comprendido entre la Fecha de Inicio y el vencimiento del Período de Responsabilidad por Defectos, por los montos totales y los montos deducibles estipulados en las CEC, los siguientes eventos constituyen riesgos del Contratista:
 
-(a) pérdida o daños a -- las Obras, Planta y Materiales;
+13. Seguros (a) pérdida o daños a -- las Obras, Planta y Materiales;
 
 (b) pérdida o daños a -- los Equipos;
 
@@ -12077,13 +12245,23 @@ La Alcaldía Municipal del Distrito Central F Y S ______________________________
 
 14.1 El Contratista, al preparar su Oferta, se basará en los informes de investigación del Sitio de las Obras indicados en las CEC, además de cualquier otra información de que disponga el Oferente.
 
+14. Informes de investigación del Sitio de las Obras
+
 15.1 El Gerente de Obras responderá a las consultas sobre las CEC.
+
+15. Consultas acerca de las Condiciones Especiales del Contrato
 
 16.1 El Contratista deberá construir e instalar las Obras de conformidad con las Especificaciones y los Planos.
 
+16. Construcción de las Obras por el Contratista
+
 17.1 El Contratista podrá iniciar la construcción de las Obras en la Fecha de Inicio y deberá ejecutarlas de acuerdo con el Programa que hubiera presentado, con las actualizaciones que el Gerente de Obras hubiera aprobado, y terminarlas en la Fecha Prevista de Terminación.
 
+17. Terminación de las Obras en la fecha prevista
+
 18.1 El Contratista deberá proporcionar al Gerente de Obras las Especificaciones y los Planos que muestren las obras provisionales propuestas, quien deberá aprobarlas si dichas obras cumplen con las Especificaciones y los Planos.
+
+18. Aprobación por el Gerente de Obras
 
 18.2 El Contratista será responsable por el diseño de las obras provisionales.
 
@@ -12095,19 +12273,33 @@ La Alcaldía Municipal del Distrito Central F Y S ______________________________
 
 19.1 El Contratista será responsable por todas las obligaciones relativas al ambiente, sociales, y de seguridad y salud en el trabajo en ASSS (incluyendo explotación y abuso sexual y violencia de género) de todas las actividades en el Sitio de las Obras, de conformidad con las regulaciones del país del Contratante, y si no existieran, de conformidad con las estipulaciones de las condiciones contractuales y las Especificaciones y Condiciones de Cumplimiento.
 
+19. ASSS
+
 20.1 Cualquier elemento de interés histórico o de otra naturaleza o de gran valor que se descubra inesperadamente en la zona de las obras será de propiedad del Contratante. El Contratista deberá notificar al Gerente de Obras acerca del descubrimiento y seguir las instrucciones que éste imparta sobre la manera de proceder.
+
+20. Descubrimientos
 
 21.1 El Contratante traspasará al Contratista la posesión de la totalidad del Sitio de las Obras. Si no se traspasara la posesión de alguna parte en la fecha estipulada en las CEC, se considerará que el Contratante ha demorado el inicio de las actividades pertinentes y que ello constituye un evento compensable.
 
+21. Toma de posesión del Sitio de las Obras
+
 22.1 El Contratista deberá permitir al Gerente de Obras, y a cualquier persona autorizada por éste, el acceso al Sitio de las Obras y a cualquier lugar donde se estén realizando o se prevea realizar trabajos relacionados con el Contrato.
 
+22. Acceso al Sitio de las Obras
+
 23.1 El Contratista deberá cumplir todas las instrucciones del Gerente de Obras que se ajusten a la ley aplicable en el Sitio de las Obras.
+
+23. Instrucciones, Inspecciones y Auditorías
 
 23.2 El Contratista permitirá que el Banco inspeccione las cuentas, registros contables y archivos del Contratista relacionados con la presentación de ofertas y la ejecución del contrato y realice auditorías por medio de auditores designados por el Banco, si así lo requiere el Banco. Para estos efectos, el Contratista deberá conservan todos los documentos y registros relacionados con el proyecto financiado por el Banco, por un período de siete (7) años luego de terminado el trabajo. Igualmente, entregará al Banco todo documento necesario para la investigación pertinente sobre denuncias de prácticas prohibidas y ordenará a los individuos, empleados o agentes del Contratista que tengan conocimiento del proyecto financiado por el Banco a responder a las consultas provenientes de personal del Banco.
 
 24.1 Si el Contratista considera que el Gerente de Obras ha tomado una decisión que está fuera de las facultades que le confiere el Contrato, o que no es acertada, la decisión se someterá a la consideración del Conciliador dentro de los 14 días siguientes a la notificación de la decisión del Gerente de Obras.
 
+24. Controversias
+
 25.1 El Conciliador deberá comunicar su decisión por escrito dentro de los 28 días siguientes a la recepción de la notificación de una controversia.
+
+25. Procedimientos para la solución de controversias
 
 25.2 El Conciliador será compensado por su trabajo, cualquiera que sea su decisión, por hora según los honorarios especificados en los DDL y en las CEC, además de cualquier otro gasto reembolsable indicado en las CEC y el costo será sufragado por partes iguales por el Contratante y el Contratista. Cualquiera de las partes podrá someter la decisión del Conciliador a arbitraje dentro de los 28 días siguientes a la decisión por escrito del Conciliador. Si ninguna de las partes sometiese la controversia a arbitraje dentro del plazo de 28 días mencionado, la decisión del Conciliador será definitiva y obligatoria.
 
@@ -12115,7 +12307,7 @@ La Alcaldía Municipal del Distrito Central F Y S ______________________________
 
 26.1 En caso de renuncia o muerte del Conciliador, o en caso de que el Contratante y el Contratista coincidieran en que el Conciliador no está cumpliendo sus funciones de conformidad con las disposiciones del Contrato, el Contratante y el Contratista nombrarán de común acuerdo un nuevo Conciliador. Si al cabo de 30 días el Contratante y el Contratista no han llegado a un acuerdo, a petición de cualquiera de las partes, el Conciliador será designado por la Autoridad Nominadora estipulada en las CEC dentro de los 14 días siguientes a la recepción de la petición.
 
-B. Control de Plazos 27 Programa 27.1 Dentro del plazo establecido en las CEC y después de la fecha de la Carta de Aceptación, el Contratista presentará al Gerente de Obras, para su aprobación, un Programa en el que consten las metodologías generales, la organización, la secuencia y el calendario de ejecución de todas las actividades relativas a las Obras.
+26. Reemplazo del Conciliador B. Control de Plazos 27 Programa 27.1 Dentro del plazo establecido en las CEC y después de la fecha de la Carta de Aceptación, el Contratista presentará al Gerente de Obras, para su aprobación, un Programa en el que consten las metodologías generales, la organización, la secuencia y el calendario de ejecución de todas las actividades relativas a las Obras.
 
 27.2 El Programa actualizado será aquel que refleje los avances reales logrados en cada actividad y los efectos de tales avances en el calendario de ejecución de las tareas restantes, incluyendo cualquier cambio en la secuencia de las actividades.
 
@@ -12153,21 +12345,31 @@ C. Control de Calidad
 
 33.1 El Gerente de Obras controlará el trabajo del Contratista y le notificará de cualquier defecto que encuentre. Dicho control no modificará de manera alguna las obligaciones del Contratista. El Gerente de Obras podrá ordenar al Contratista que localice un defecto y que ponga al descubierto y someta a prueba cualquier trabajo que el Gerente de Obras considere que pudiera tener algún defecto.
 
+33. Identificación de Defectos
+
 34.1 Si el Gerente de Obras ordena al Contratista realizar alguna prueba que no esté contemplada en las Especificaciones a fin de verificar si algún trabajo tiene defectos y la prueba revela que los tiene, el Contratista pagará el costo de la prueba y de las muestras. Si no se encuentra ningún defecto, la prueba se considerará un Evento Compensable.
 
+34. Pruebas
+
 35.1 El Gerente de Obras notificará al Contratista todos los defectos de que tenga conocimiento antes de que finalice el Período de Responsabilidad por Defectos, que se inicia en la fecha de terminación y se define en las CEC. El Período de Responsabilidad por Defectos se prorrogará mientras queden defectos por corregir.
+
+35. Corrección de Defectos
 
 35.2 Cada vez que se notifique un defecto, el Contratista lo corregirá dentro del plazo especificado en la notificación del Gerente de Obras.
 
 36.1 Si el Contratista no ha corregido un defecto dentro del plazo especificado en la notificación del Gerente de Obras, este último estimará el precio de la corrección del defecto, y el Contratista deberá pagar dicho monto.
 
-D. Control de Costos
+36. Defectos no corregidos D. Control de Costos
 
 37.1 La Lista de cantidades deberá contener los rubros correspondientes a la construcción, el montaje, las pruebas y los trabajos de puesta en servicio que deba ejecutar el Contratista.
+
+37. Lista de Cantidades
 
 37.2 La Lista de Cantidades se usa para calcular el Precio del Contrato. Al Contratista se le paga por la cantidad de trabajo realizado al precio unitario especificado para cada rubro en la Lista de Cantidades.
 
 38.1 Si la cantidad final de los trabajos ejecutados difiere en más de 25% de la especificada en la Lista de Cantidades para un rubro en particular, y siempre que la diferencia exceda el 1% del Precio Inicial del Contrato, el Gerente de Obras ajustará los precios para reflejar el cambio.
+
+38. Modificacione s en las Cantidades
 
 38.2 El Gerente de Obras no ajustará los precios debido a diferencias en las cantidades si con ello se excede el Precio Inicial del Contrato en más del 15%, a menos que cuente con la aprobación previa del Contratante.
 
@@ -12175,9 +12377,13 @@ D. Control de Costos
 
 39.1 Todas las Variaciones deberán incluirse en los Programas actualizados que presente el Contratista.
 
+39. Variaciones
+
 40.1 Cuando el Gerente de Obras la solicite, el Contratista deberá presentarle una cotización para la ejecución de una Variación.
 
 El Contratista deberá proporcionársela dentro de los siete (7) días siguientes a la solicitud, o dentro de un plazo mayor si el Gerente de Obras así lo hubiera determinado. El Gerente de Obras deberá analizar la cotización antes de ordenar la Variación.
+
+40. Pagos de las Variaciones
 
 40.2 Cuando los trabajos correspondientes a la Variación coincidan con un rubro descrito en la Lista de Cantidades y si, a juicio del Gerente de Obras, la cantidad de trabajo o su calendario de ejecución no produce cambios en el costo unitario por encima del límite establecido en la Subcláusula 38.1, para calcular el valor de la Variación se usará el precio indicado en la Lista de Cantidades. Si el costo unitario se modificara, o si la naturaleza o el calendario de ejecución de los trabajos correspondientes a la Variación no coincidiera con los rubros de la Lista de Cantidades, el Contratista deberá proporcionar una cotización con nuevos precios para los rubros pertinentes de los trabajos.
 
@@ -12189,7 +12395,11 @@ El Contratista deberá proporcionársela dentro de los siete (7) días siguiente
 
 41.1 Cuando se actualice el Programa, el Contratista deberá proporcionar al Gerente de Obras una proyección actualizada del flujo de efectivos. Dicha proyección podrá incluir diferentes monedas según se estipulen en el Contrato, convertidas según sea necesario utilizando las tasas de cambio del Contrato.
 
+41. Proyecciones de Flujo de Efectivos
+
 42.1 El Contratista presentará al Gerente de Obras cuentas mensuales por el valor estimado de los trabajos ejecutados menos las sumas acumuladas previamente certificadas por el Gerente de Obras de conformidad con la Subcláusula 42.2.
+
+42. Certificados de Pago
 
 42.2 El Gerente de Obras verificará las cuentas mensuales del Contratista y certificará la suma que deberá pagársele.
 
@@ -12203,6 +12413,8 @@ El Contratista deberá proporcionársela dentro de los siete (7) días siguiente
 
 43.1 Los pagos serán ajustados para deducir los pagos de anticipo y las retenciones. El Contratante pagará al Contratista los montos certificados por el Gerente de Obras dentro de los 28 días siguientes a la fecha de cada certificado. Si el Contratante emite un pago atrasado, en el pago siguiente se deberá pagarle al Contratista interés sobre el pago atrasado. El interés se calculará a partir de la fecha en que el pago atrasado debería haberse emitido hasta la fecha cuando el pago atrasado es emitido, a la tasa de interés vigente para préstamos comerciales para cada una de las monedas en las cuales se hace el pago.
 
+43. Pagos
+
 43.2 Si el monto certificado es incrementado en un certificado posterior o como resultado de un veredicto por el Conciliador o un Arbitro, se le pagará interés al Contratista sobre el pago demorado como se establece en esta cláusula. El interés se calculará a partir de la fecha en que se debería haber certificado dicho incremento si no hubiera habido controversia.
 
 43.3 Salvo que se establezca otra cosa, todos los pagos y deducciones se efectuarán en las proporciones de las monedas en que está expresado el Precio del Contrato.
@@ -12211,7 +12423,7 @@ El Contratista deberá proporcionársela dentro de los siete (7) días siguiente
 
 44.1 Se considerarán eventos compensables los siguientes:
 
-(a) El Contratante no permite acceso a una parte del Sitio de las Obras en la Fecha de Posesión del Sitio de las Obras de acuerdo con la Subcláusula 21.1 de las CGC.
+44. Eventos Compensables (a) El Contratante no permite acceso a una parte del Sitio de las Obras en la Fecha de Posesión del Sitio de las Obras de acuerdo con la Subcláusula 21.1 de las CGC.
 
 (b) El Contratante modifica la Lista de Otros Contratistas de tal manera que afecta el trabajo del Contratista en virtud del Contrato.
 
@@ -12241,7 +12453,11 @@ El Contratista deberá proporcionársela dentro de los siete (7) días siguiente
 
 45.1 El Gerente de Obras deberá ajustar el Precio del Contrato si los impuestos, derechos y otros gravámenes cambian en el período comprendido entre la fecha que sea 28 días anterior a la de presentación de las Ofertas para el Contrato y la fecha del último Certificado de Terminación. El ajuste se hará por el monto de los cambios en los impuestos pagaderos por el Contratista, siempre que dichos cambios no estuvieran ya reflejados en el Precio del Contrato, o sean resultado de la aplicación de la cláusula 47 de las CGC.
 
+45. Impuestos
+
 46.1 Cuando los pagos se deban hacer en monedas diferentes a la del país del Contratante estipulada en las CEC, las tasas de cambio que se utilizarán para calcular las sumas pagaderas serán las estipulados en la Oferta.
+
+46. Monedas
 
 47. Ajustes de Precios 47.1 Los precios se ajustarán para tener en cuenta las fluctuaciones del costo de los insumos, únicamente si así se estipula en las CEC. En tal caso, los montos autorizados en cada certificado de pago, antes de las deducciones por concepto de anticipo, se deberán ajustar aplicando el respectivo factor de ajuste de precios a los montos que deban pagarse en cada moneda. Para cada moneda del Contrato se aplicará por separado una fórmula similar a la siguiente:
 
@@ -12269,11 +12485,17 @@ La suma de los ajustes para cada moneda se agrega al Precio del Contrato.
 
 El Contratante podrá deducir dicha indemnización de los pagos que se adeudaren al Contratista. El pago por daños y perjuicios no afectará las obligaciones del Contratista.
 
+49. Liquidación por daños y perjuicios
+
 49.2 Si después de hecha la liquidación por daños y perjuicios se prorrogara la Fecha Prevista de Terminación, el Gerente de Obras deberá corregir en el siguiente certificado de pago los pagos en exceso que hubiere efectuado el Contratista por concepto de liquidación de daños y perjuicios. Se deberán pagar intereses al Contratista sobre el monto pagado en exceso, calculados para el período entre la fecha de pago hasta la fecha de reembolso, a las tasas especificadas en la Subcláusula 43.1 de las CGC.
 
 50.1 Se pagará al Contratista una bonificación que se calculará a la tasa diaria establecida en las CEC, por cada día (menos los días que se le pague por acelerar las Obras) que la Fecha de Terminación de la totalidad de las Obras sea anterior a la Fecha Prevista de Terminación. El Gerente de Obras deberá certificar que se han terminado las Obras de conformidad con la Subcláusula 55.1 de las CGC aún cuando el plazo para terminarlas no estuviera vencido.
 
+50. Bonificacione s
+
 51.1 El Contratante pagará al Contratista un anticipo por el monto estipulado en las CEC en la fecha también estipulada en las CEC, contra la presentación por el Contratista de una Garantía Bancaria Incondicional emitida en la forma y por un banco aceptables para el Contratante en los mismos montos y monedas del anticipo. La garantía deberá permanecer vigente hasta que el anticipo pagado haya sido reembolsado, pero el monto de la garantía será reducido progresivamente en los montos reembolsados por el Contratista. El anticipo no devengará intereses.
+
+51. Pago de anticipo
 
 51.2 El Contratista deberá usar el anticipo únicamente para pagar equipos, planta, materiales y gastos de movilización que se requieran específicamente para la ejecución del Contrato. El Contratista deberá demostrar que ha utilizado el anticipo para tales fines mediante la presentación de copias de las facturas u otros documentos al Gerente de Obras.
 
@@ -12281,7 +12503,11 @@ El Contratante podrá deducir dicha indemnización de los pagos que se adeudaren
 
 52.1 El Contratista deberá proporcionar al Contratante la Garantía de Cumplimiento a más tardar en la fecha definida en la Carta de Aceptación y por el monto estipulado en las CEC, emitida por un banco o compañía afianzadora aceptables para el Contratante y expresada en los tipos y proporciones de monedas en que deba pagarse el Precio del Contrato. La validez de la Garantía de Cumplimiento excederá en 28 días la fecha de emisión del Certificado de Terminación de las Obras en el caso de una garantía bancaria, y excederá en un año dicha fecha en el caso de una Fianza de Cumplimiento.
 
+52. Garantías
+
 53.1 Cuando corresponda, los precios para trabajos por día indicadas en la Oferta se aplicarán para pequeñas cantidades adicionales de trabajo sólo cuando el Gerente de Obras hubiera impartido instrucciones previamente y por escrito para la ejecución de trabajos adicionales que se han de pagar de esa manera.
+
+53. Trabajos por día
 
 53.2 El Contratista deberá dejar constancia en formularios aprobados por el Gerente de Obras de todo trabajo que deba pagarse como trabajos por día. El Gerente de Obras deberá verificar y firmar dentro de los dos días siguientes después de haberse realizado el trabajo todos los formularios que se llenen para este propósito.
 
@@ -12289,19 +12515,31 @@ El Contratante podrá deducir dicha indemnización de los pagos que se adeudaren
 
 54.1 El Contratista será responsable de reparar y pagar por cuenta propia las pérdidas o daños que sufran las Obras o los Materiales que hayan de incorporarse a ellas entre la Fecha de Inicio de las Obras y el vencimiento del Período de Responsabilidad por Defectos, cuando dichas pérdidas y daños sean ocasionados por sus propios actos u omisiones.
 
+54. Costo de reparaciones
+
 55.1 El Contratista le pedirá al Gerente de Obras que emita un Certificado de Terminación de las Obras y el Gerente de Obras lo emitirá cuando decida que las Obras están terminadas.
+
+E. Finalización del Contrato
 
 55. Terminación de las Obras
 
 56.1 El Contratante tomará posesión del Sitio de las Obras y de las Obras dentro de los siete (7) días siguientes a la fecha en que el Gerente de Obras emita el Certificado de Terminación de las Obras.
 
+56. Recepción de las Obras
+
 57.1 El Contratista deberá proporcionar al Gerente de Obras un estado de cuenta detallado del monto total que el Contratista considere que se le adeuda en virtud del Contrato antes del vencimiento del Período de Responsabilidad por Defectos. El Gerente de Obras emitirá un Certificado de Responsabilidad por Defectos y certificará cualquier pago final que se adeude al Contratista dentro de los 56 días siguientes a haber recibido del Contratista el estado de cuenta detallado y éste estuviera correcto y completo a juicio del Gerente de Obras. De no encontrarse el estado de cuenta correcto y completo, el Gerente de Obras deberá emitir dentro de 56 días una lista que establezca la naturaleza de las correcciones o adiciones que sean necesarias. Si después de que el Contratista volviese a presentar el estado de cuenta final aún no fuera satisfactorio a juicio del Gerente de Obras, éste decidirá el monto que deberá pagarse al Contratista, y emitirá el certificado de pago.
 
+57. Liquidación final
+
 58.1 Si se solicitan planos finales actualizados y/o manuales de operación y mantenimiento actualizados, el Contratista los entregará en las fechas estipuladas en las CEC.
+
+58. Manuales de Operación y de Mantenimiento
 
 58.2 Si el Contratista no proporciona los planos finales actualizados y/o los manuales de operación y mantenimiento a más tardar en las fechas estipuladas en las CEC, o no son aprobados por el Gerente de Obras, éste retendrá la suma estipulada en las CEC de los pagos que se le adeuden al Contratista.
 
 59.1 El Contratante o el Contratista podrán terminar el Contrato si la otra parte incurriese en incumplimiento fundamental del Contrato.
+
+59. Terminación del Contrato
 
 59.2 Los incumplimientos fundamentales del Contrato incluirán, pero no estarán limitados a los siguientes:
 
@@ -12393,15 +12631,21 @@ Si el Oferente, proveedor, contratista, subcontratista, consultor o concesionari
 
 61.1 Si el Contrato se termina por incumplimiento fundamental del Contratista, el Gerente de Obras deberá emitir un certificado en el que conste el valor de los trabajos realizados y de los Materiales ordenados por el Contratista, menos los anticipos recibidos por él hasta la fecha de emisión de dicho certificado, y menos el porcentaje estipulado en las CEC que haya que aplicar al valor de los trabajos que no se hubieran terminado. No corresponderá pagar indemnizaciones adicionales por daños y perjuicios. Si el monto total que se adeuda al Contratante excediera el monto de cualquier pago que debiera efectuarse al Contratista, la diferencia constituirá una deuda a favor del Contratante.
 
+61. Pagos posteriores a la terminación del Contrato
+
 61.2 Si el Contrato se rescinde por conveniencia del Contratante o por incumplimiento fundamental del Contrato por el Contratante, el Gerente de Obras deberá emitir un certificado por el valor de los trabajos realizados, los materiales ordenados, el costo razonable del retiro de los equipos y la repatriación del personal del Contratista ocupado exclusivamente en las Obras, y los costos en que el Contratista hubiera incurrido para el resguardo y seguridad de las Obras, menos los anticipos que hubiera recibido hasta la fecha de emisión de dicho certificado.
 
 62.1 Si el Contrato se termina por incumplimiento del Contratista, todos los Materiales que se encuentren en el Sitio de las Obras, la Planta, los Equipos, las Obras provisionales y las Obras se considerarán de propiedad del Contratante.
 
+62. Derechos de propiedad
+
 63.1 Si el Contrato es frustrado por motivo de una guerra, o por cualquier otro evento que esté totalmente fuera de control del Contratante o del Contratista, el Gerente de Obras deberá certificar la frustración del Contrato. En tal caso, el Contratista deberá disponer las medidas de seguridad necesarias en el Sitio de las Obras y suspender los trabajos a la brevedad posible después de recibir este certificado. En caso de frustración, deberá pagarse al Contratista todos los trabajos realizados antes de la recepción del certificado, así como de cualesquier trabajos realizados posteriormente sobre los cuales se hubieran adquirido compromisos.
+
+63. Liberación de cumplimiento
 
 64.1 En caso de que el Banco suspendiera los desembolsos al Contratante bajo el Préstamo, parte del cual se destinaba a pagar al Contratista:
 
-(a) El Contratante esta obligado a notificar al Contratista sobre dicha suspensión en un plazo no mayor a 7 días contados a partir de la fecha de la recepción por parte del Contratante de la notificación de suspensión del Banco (b) Si el Contratista no ha recibido algunas sumas que se le adeudan dentro del periodo de 28 días para efectuar los pagos, establecido en la Subcláusula 43.1, el Contratista podrá emitir inmediatamente una notificación para terminar el Contrato en el plazo de 14 días.
+64. Suspensión de Desembolsos del Préstamo del Banco (a) El Contratante esta obligado a notificar al Contratista sobre dicha suspensión en un plazo no mayor a 7 días contados a partir de la fecha de la recepción por parte del Contratante de la notificación de suspensión del Banco (b) Si el Contratista no ha recibido algunas sumas que se le adeudan dentro del periodo de 28 días para efectuar los pagos, establecido en la Subcláusula 43.1, el Contratista podrá emitir inmediatamente una notificación para terminar el Contrato en el plazo de 14 días.
 
 65. Elegibilidad
 
@@ -12519,7 +12763,7 @@ CGC 14.1
 
 Los Informes de Investigación del Sitio de las Obras son:
 
-Estudio Geotécnico de Noviembre 2019 Estrategias de Gestión y Planes de Implementación de medidas ASSS El siguiente texto se agrega como una nueva Subcláusula 16.2:
+Estudio Geotécnico de Noviembre 2019 Estrategias de Gestión y Planes de Implementación de medidas ASSS Agrega nueva CGC 16.2 El siguiente texto se agrega como una nueva Subcláusula 16.2:
 
 “16.2 El Contratista no podrá ejecutar las Obras, incluyendo la movilización y/o las actividades previas a la construcción (tales como limpieza de los caminos de acarreo de materiales, acceso a los sitios de los trabajos, realizar investigaciones geológicas o investigaciones para escoger lugares accesorios a las obras, tales como canteras o áreas de préstamos de materiales) a menos que el Gerente de Proyecto exprese satisfacción sobre la adopción de las medidas para reducir los riesgos e impactos en materia ambiental, social, y en seguridad y salud en el trabajo. Para el inicio de esas actividades preliminares, como mínimo, el Contratista debe estar aplicando las Estrategias de Gestión, el Plan de Implementación y las Normas de Conducta ASSS, que fueron presentados en la oferta y acordados como parte del Contrato. El Contratista debe presentar en forma constante, para aprobación previa del Gerente de Proyecto cualquier Estrategia de Gestión y Planes de Implementación suplementarios que sean necesarios en la gestión de los riesgos e impactos de la materia de ASSS durante la ejecución de las Obras. Estas estrategias y planes en conjunto constituyen el Plan de Gestión Social y Ambiental (PGAS del Contratista). El PGAS del Contratista debe ser aprobado antes del inicio de las actividades de construcción (tales como excavaciones, corte y relleno, puentes y estructuras, desvíos de caminos y vías de agua, extracción de materiales, producción de concretos y de asfalto). El PGAS del Contratista aprobado debe ser revisado por el Contratista periódicamente (al menos cada seis meses) y actualizado en forma oportuna cuando necesario a efecto de asegurar que el PGAS del Contratista contiene las disposiciones apropiadas para las actividades de las Obras que se están ejecutando. La actualización del PGAS del Contratista debe ser previamente aprobado por el Gerente de Proyecto.” CGC 21.1 La(s) fecha(s) de Toma de Posesión del Sitio de las Obras será(n) la que se indique en la Orden de Inicio, que no podrá ser establecida antes del pago del anticipo.
 
@@ -12673,7 +12917,9 @@ Si la propuesta de ingeniería de valor es aprobada por el Contratante y redunda
 
 “40.7 Si el Contratante aprueba la propuesta de ingeniería de valor, el monto pagadero al Contratista será el 25% de la reducción del Precio del Contrato.
 
-CGC 41.1
+Se agrega texto a
+
+CEC 40.7 CGC 41.1
 
 El monto que será retenido por la presentación retrasada de la proyección actualizada del flujo de efectivos actualizada será de uno punto cinco por ciento (1.5%) del valor de la estimación mensual.
 
@@ -12733,7 +12979,7 @@ v. El Contratista suministre información falsa sobre soportes, certificados y o
 
 b. Por incumplimiento de las obligaciones ambientales y de gestión social definidas en el Plan de Gestión Ambiental y Social (PGAS), el Contrato de Medidas de Mitigación Ambiental y las Disposiciones de la Resolución anexa al Permiso Ambiental del Proyecto: se establecen las siguientes multas mensuales, las cuales serán reflejadas en las respectivas estimaciones de pago:
 
-i. Por incumplimiento de norma(s) ambiental(es): 0.5% del Precio de ii. Por incumplimiento de norma(s) ambiental(es) + DAC: 0.75% del Precio iii. Por incumplimiento de norma(s) ambiental(es) + DAC + PGAS: 1% del iv. El Contratista, no alcance la calificación de por lo menos el 70% en la lista de chequeo ambiental, según la evaluación presentada por el Gerente de Obras en el informe semanal al Contratante: 0.5% del Precio de Contrato;
+i. Por incumplimiento de norma(s) ambiental(es): 0.5% del Precio de Contrato; ii. Por incumplimiento de norma(s) ambiental(es) + DAC: 0.75% del Precio de Contrato; iii. Por incumplimiento de norma(s) ambiental(es) + DAC + PGAS: 1% del Precio de Contrato; iv. El Contratista, no alcance la calificación de por lo menos el 70% en la lista de chequeo ambiental, según la evaluación presentada por el Gerente de Obras en el informe semanal al Contratante: 0.5% del Precio de Contrato;
 
 v. El incumplimiento en tres (3) o más inspecciones de uno o varios ítems de las listas de chequeo: Hasta de un 1% del Precio de Contrato, en concordancia a la cantidad de incumplimientos durante las inspecciones realizadas vi. El incumplimiento de los requerimientos oficiados por el Gerente de Obras, y/o el Contratante en tres (3) o más ocasiones: Hasta un 1% del Precio de Contrato, en concordancia a la cantidad de incumplimientos durante las inspecciones; vii. El Contratista incumpla alguno de los ítems de estas especificaciones ambientales: 0.5% del Precio de Contrato; viii. El Contratista suministre información falsa sobre soportes, certificados y otros registros solicitados en los informes y documentos pertinentes: 1% del Precio de Contrato. Esta multa no exime al Contratista de su responsabilidad civil o penal que por dicha acción haya lugar.
 
@@ -13315,7 +13561,7 @@ b) El diámetro de los dobleces, salvo indicación especial en los planos, será
 
 En los siguientes cuadros se muestran las dimensiones mínimas de los ganchos, aros y estribos y en la siguiente página se presentan los esquemas con las dimensiones de los mismos.
 
-Dimensiones de Ganchos Estándar (ACI 318-05) Lg mínimo (mm) (mm) # 3 30 115 160 # 4 40 155 210 # 5 50 190 260 # 6 55 230 310 # 7 65 265 360 # 8 75 305 410 Dimensiones de dobleces para Aros y Estribos (ACI 318-05) Aro Rs mínimo Ls mínimo L TOT (mm) (mm) # 2 15 75 100 # 3 20 75 110 # 4 25 75 120 Las barras se fijarán con alambres y como separadores tacos de concreto, de modo que no puedan desplazarse, durante el vaciado del concreto.
+Dimensiones de Ganchos Estándar (ACI 318-05) Lg mínimo Varilla Rg mínimo (mm) (mm) Ltot mínimo (mm) # 3 30 115 160 # 4 40 155 210 # 5 50 190 260 # 6 55 230 310 # 7 65 265 360 # 8 75 305 410 Dimensiones de dobleces para Aros y Estribos (ACI 318-05) Aro Rs mínimo Ls mínimo L TOT (mm) (mm) # 2 15 75 100 # 3 20 75 110 # 4 25 75 120 Las barras se fijarán con alambres y como separadores tacos de concreto, de modo que no puedan desplazarse, durante el vaciado del concreto.
 
 a) La separación mínima entre barras paralelas será igual al diámetro, o 2.5 cm. Usar el mayor.
 
@@ -13353,7 +13599,11 @@ Longitud de traslape.
 
 Barras inferiores (cm).
 
-3 0.95 46.93 61.01 4 1.27 62.74 81.56 5 1.59 78.55 102.11 6 1.91 94.35 122.66 7 2.22 135.64 176.33 8 2.54 155.19 201.75 9 2.87 175.36 227.96 10 3.23 197.35 256.56 11 3.58 218.74 284.36 El recubrimiento y la separación libre, entre las barras, debe ser igual al diámetro de las mismas o mayor.
+Barra No.
+
+Diámetro (cm) Longitud de traslape.
+
+Barras Superiores y Verticales ( cm) 3 0.95 46.93 61.01 4 1.27 62.74 81.56 5 1.59 78.55 102.11 6 1.91 94.35 122.66 7 2.22 135.64 176.33 8 2.54 155.19 201.75 9 2.87 175.36 227.96 10 3.23 197.35 256.56 11 3.58 218.74 284.36 El recubrimiento y la separación libre, entre las barras, debe ser igual al diámetro de las mismas o mayor.
 
 Se consideran barras inferiores (Bar. Inf.): El refuerzo inferior (positivo) de las vigas. El refuerzo de los castillos. El refuerzo de las losas cuyo grosor sea igual o menor de 30 cms.
 
@@ -13551,7 +13801,7 @@ El asfalto será aceptado condicionalmente en su origen de producción. El mater
 
 Las características de calidad de las mezclas se establecen en base a distintos niveles de tránsito, siendo:
 
-Mediano Carpeta y Base Min.
+Mediano Tránsito Liviano Pesado Carpeta y Base Método Marshall Carpeta y Base Carpeta y Base Min.
 
 Máx.
 
@@ -13563,7 +13813,7 @@ Min.
 
 Máx.
 
-35 35 50 50 75 75 Estabilidad, N 3336 (Lb.) (750) ---- 5338 8006 (1200) --- (1800) --- 8 18 8 16 8 14 % de vacíos de aire 3 5 3 5 3 5 % de vacíos del agregado mineral VER TABLA DE VACIOS MINIMOS 70 80 65 78 65 75 Método Hveem Valor estabilómetro 30 --- 35 --- 37 --- Linchamiento, mm.
+35 35 50 50 75 75 Compactación, Número de golpes por cara Estabilidad, N 3336 (Lb.) (750) ---- 5338 8006 (1200) --- (1800) --- 8 18 8 16 8 14 Fluencia, 0.25 mm (0.01 pulg.) % de vacíos de aire 3 5 3 5 3 5 % de vacíos del agregado mineral VER TABLA DE VACIOS MINIMOS 70 80 65 78 65 75 % de vacíos llenados con asfalto Método Hveem Valor estabilómetro 30 --- 35 --- 37 --- Linchamiento, mm.
 
 ---- 0.762 (Pulg.) ---- (0.030) --- 0.762 --- 0.762 --- (0.030) --- (0.030) % de vacíos de aire 4 --- 4 --- 4 --- TABLA DE VACIOS MINIMOS DEL AGREGADO (VMA) EN POR CIENTO Tamaño Máximo Nominal VMA Mínimo, % Vacíos de Aire de Diseño, % Pulg. mm 3.0 4.0 5.0 No. 16 1.18 21.5 22.5 23.5 No. 8 2.36 19.0 20.0 21.0 No. 4 4.75 16.0 17.0 18.0 3/8” 9.5 14.0 15.0 16.0 1/2” 12.5 13.0 14.0 15.0 3/4” 19.0 12.0 13.0 14.0 1.0 25.0 11.0 12.0 13.0 1.5 37.5 10.0 11.0 12.0 2.0 50.0 9.5 10.5 11.5 2.5 63.0 9.0 10.0 11.0 Mediante las Especificaciones Especiales se establecerá para cada obra las características exigidas para la mezcla a utilizar, de acuerdo a las condiciones locales. El dosaje de la fórmula de obra se llevará a cabo mediante el Método Marshall.
 
@@ -13837,9 +14087,13 @@ El pago se hará por metro cúbico (M3) de concreto colocado y terminado de acue
 
 Concreto Hidráulico (C.3, C.6, C.7, C.8, C.9, C.14, C18) A. Descripción Este trabajo consiste en la elaboración de una mezcla, en determinadas proporciones de agua, cemento Portland, agregado fino (arena), y agregado grueso (grava), que dependiendo del sitio donde se colocará puede ser:
 
-Resistencia a la compresión a los 28 días (F’c) Pilotes, Zapatas, pedestales, pilastras Columnas, Capitel, parapetos, Vigas, Estribos, Diafragmas, Pretil o Barreras tipo new jersey.
+Resistencia a la compresión a los 28 días (F’c) Sitio donde se colocará Clas e Pilotes, Zapatas, pedestales, pilastras Columnas, Capitel, parapetos, Vigas, Estribos, Diafragmas, Pretil o Barreras tipo new jersey.
 
-4”- 6” A 280Kg./cm²=4,000Lbs./P ulg.² Losas A 315 Kg./cm²=4,500 Lb./Pulg.² 4”- 6” 46 Kg/cm² = Pavimentos A 406 kg/cm2 =5,800 lb/plg2 Bordillos y Aceras B 210 Kg/cm²= 3000 Lb./Pulg.² 4”- 6” Resistencia a la compresión a los 28 días (F’c) Concreto ciclópeo B 210 Kg/cm²=3000 Lb./Pulg.² 4”- 6” Concreto de limpieza C 140 Kg/cm²=2000 Lb./Pulg.² 4”-6” Elementos prefabricados A 422Kg./cm²= 6028 Lb./Pulg.² 4”- 6” B. Materiales
+Módulo de Ruptura (MR) Revenimient o plg.
+
+4”- 6” A 280Kg./cm²=4,000Lbs./P ulg.² Losas A 315 Kg./cm²=4,500 Lb./Pulg.² 4”- 6” 46 Kg/cm² = Pavimentos A 406 kg/cm2 =5,800 lb/plg2 650Lbs./Pul g² 3”- 5” Bordillos y Aceras B 210 Kg/cm²= 3000 Lb./Pulg.² 4”- 6” Resistencia a la compresión a los 28 días (F’c) Sitio donde se colocará Clas e Módulo de Ruptura (MR) Revenimient o plg.
+
+Concreto ciclópeo B 210 Kg/cm²=3000 Lb./Pulg.² 4”- 6” Concreto de limpieza C 140 Kg/cm²=2000 Lb./Pulg.² 4”-6” Elementos prefabricados A 422Kg./cm²= 6028 Lb./Pulg.² 4”- 6” B. Materiales
 
 a) Agua La calidad del agua empleada en el mezclado del concreto deberá ser limpia y estará libre de aceites, ácidos, álcalis, sales, material orgánico u otras sustancias que puedan ser nocivas al concreto o al acero.
 
@@ -13847,7 +14101,7 @@ b) Cemento El cemento deberá cumplir con las especificaciones para cemento Port
 
 a) Agregado Fino Este agregado fino consiste de arena natural, fabricada o la combinación de ambas, sujeto a la aprobación del Ingeniero, debiendo ser: duro, resistente y debe tener los requisitos que están contemplados en las especificaciones AASHTO M-6-87. Dependiendo de dónde se colocará el concreto, las substancias deletéreas no deben exceder los siguientes porcentajes:
 
-Substancias Deletéreas Clase A Clase B (máximo porcentaje ) Terrones de arcilla y partículas desmenuzables 3.0 3.0 Carbón de piedra y lignito 0.25 1.0 Material fino que pasa el tamiz Nº 200 (0.075mm.):
+Substancias Deletéreas Clase A Clase B (máximo porcentaje ) (máximo porcentaje ) Terrones de arcilla y partículas desmenuzables 3.0 3.0 Carbón de piedra y lignito 0.25 1.0 Material fino que pasa el tamiz Nº 200 (0.075mm.):
 
 (a) En concreto sujeto a superficie de abrasión 2.0 4.0
 
@@ -14109,11 +14363,11 @@ PROPIEDADES FÍSICAS GRADO (DUREZA)
 
 60 70
 
-\1) Propiedades físicas originales Dureza (ASTM D-676) 60+5 70+5 Resistencia a la tracción (ASTM D-412) mínimo (kg/cm²) Alargamiento a la rotura mínimo (%) 300 300
+\1) Propiedades físicas originales Dureza (ASTM D-676) 60+5 70+5 Resistencia a la tracción (ASTM D-412) mínimo (kg/cm²) 175 175 Alargamiento a la rotura mínimo (%) 300 300
 
 \2) Comportamiento bajo envejecimiento acelerado (ASTM D-573): Calentamiento en estufa a 100°C, durante 70 horas Variaciones de la dureza 0 a+15 0 a +15 Variación de la resistencia a la tracción: Máximo % +15 +15 Variación del alargamiento| a la rotura: Máximo (%) -40 -40
 
-\3) Resistencia al ozono (ASTM D-1149):1 ppm en vol. En aire, 20% deformación, 38+10°C, 100 horas
+\3) Resistencia al ozono (ASTM D-1149):1 ppm en vol. En aire, 20% deformación, 38+10°C, 100 horas No se agrietará No se agrietará
 
 \4) Deformación residual por compresión (ASTM D- 395; Método B: 22 horas a 100 °C) Máximo (%) 25 25 C. Procedimiento Constructivo
 
@@ -14433,7 +14687,7 @@ Para que un lote sea aceptado, el número de postes defectuosos encontrados en l
 
 Todos los postes correspondientes a un lote de postes rechazados por cualquier índole serán marcados con pintura, en forma indeleble para su identificación.
 
-TAMAÑO DE CRITERIO DE RECHAZO O ACEPTACION DEL LOTE SEGÚN NUMERO DE POSTES DEFECTUOSOS ENCONTRADOS EN LA MUESTRA DEFECTOS CRITICOS ACEPT ADO RECHAZ O DEFECTOS MAYORES DEFECTOS MENORES ACEPTAD O RECHA ZO ACEPTAD O RECHAZ O 2 a 8 2 0 1 0 1 1 2 9 a 15 3 0 1 0 1 1 2 16 a 25 5 0 1 1 2 2 3 26 a 50 8 1 2 1 2 2 3 51 a 90 13 1 2 2 3 3 4 91 a 150 20 2 3 3 4 4 6 151 a 280 32 3 4 5 6 6 8 281 a 500 50 5 6 7 8 10 11 501 a 1200 80 7 8 10 11 14 15 1201 a 3200 125 10 11 14 15 21 1.6.6 PRUEBA DE FLEXIÓN ESTÁTICA Y DE RUPTURA. SELECCIÓN Y TAMAÑO DE LA MUESTRA. (OPCIONAL) El tamaño de la muestra para verificar si los postes cumplen con la especificación de esfuerzo y flexión, se determinará en función del tamaño del lote a recibir, en las cantidades indicadas en la Tabla 3.
+TAMAÑO DE CRITERIO DE RECHAZO O ACEPTACION DEL TAMAÑO LOTE LOTE SEGÚN NUMERO DE POSTES A RECIBIR LA MUESTRA A DEFECTUOSOS ENCONTRADOS EN LA MUESTRA SELECCION AR DEFECTOS CRITICOS ACEPT ADO RECHAZ O DEFECTOS MAYORES DEFECTOS MENORES ACEPTAD O RECHA ZO ACEPTAD O RECHAZ O 2 a 8 2 0 1 0 1 1 2 9 a 15 3 0 1 0 1 1 2 16 a 25 5 0 1 1 2 2 3 26 a 50 8 1 2 1 2 2 3 51 a 90 13 1 2 2 3 3 4 91 a 150 20 2 3 3 4 4 6 151 a 280 32 3 4 5 6 6 8 281 a 500 50 5 6 7 8 10 11 501 a 1200 80 7 8 10 11 14 15 1201 a 3200 125 10 11 14 15 21 1.6.6 PRUEBA DE FLEXIÓN ESTÁTICA Y DE RUPTURA. SELECCIÓN Y TAMAÑO DE LA MUESTRA. (OPCIONAL) El tamaño de la muestra para verificar si los postes cumplen con la especificación de esfuerzo y flexión, se determinará en función del tamaño del lote a recibir, en las cantidades indicadas en la Tabla 3.
 
 La muestra se tomará de entre los postes que fueron sometidos a la verificación de defectos. Un poste sometido a prueba será considerado defectuoso si TABLA 3 TAMAÑO LOTE A RECIBIR TAMAÑO DE LA MUESTRA A SELECCIONAR la deformación permanente después de aplicado el ciclo de carga de prueba aplicado como se indica en la sección 1.7.3 adelante, es mayor al 10% de la deformación obtenida con el 60% de la carga, y/o cuando la carga de ruptura sea inferior a la carga de diseño para el poste correspondiente.
 
@@ -14599,7 +14853,9 @@ l) Nudo podrido es aquel que es más suave que la madera que lo rodea y que cont
 
 LIMITACIONES ESPECIFICAS PARA MADERA DE FIBRA AISLADA** (PULGADAS)
 
-SECCION DEL CENTRO NUDOS MITAD SUPERIOR
+SECCION DEL CENTRO NUDOS MITAD SUPERIOR MITAD INFERIOR
+
+SECCION FINAL
 
 Diámetro máximo de un solo nudo 1 1-1/4 1-½ Valor máximo de la suma de los diámetros en una sección de 6” Nudos que intercepten agujeros de espiga máximo Distancia mínima de los nudos y cavidades de nudos de ¾” y de un diámetro mayor de los agujeros para espiga 2 2-½ 3 5/8 5/8 1 1 1/2 1/2 NOTA:
 
@@ -15453,6 +15709,8 @@ Al inicio del proyecto y a todo personal de nuevo ingreso al proyecto. (CG).
 
 Recordatorio de las medidas de control de Seguridad y bioseguridad en las Áreas de Trabajo.
 
+Salud e Higiene Personal y en Áreas de Trabajo.
+
 Quincenalmente. (CG).
 
 Uso de Andamios.
@@ -15465,6 +15723,10 @@ Quincenalmente y en Operativos con personal de IHADFA. (CG).
 
 Mensualmente. (CG).
 
+Procedimientos y las medidas correctivas que se deben practicar en caso de accidentes.
+
+(Plan de Contingencias).
+
 Materiales y Residuos Peligrosos. Cuando se requiera impartirla. (CE).
 
 Riesgos Eléctricos en el Proyecto. Cuando se requiera impartirla. (CE).
@@ -15473,7 +15735,9 @@ Riesgos por Trabajos en Caliente (soldadura – esmerilado) Cuando se requiera i
 
 Cuando se requiera impartirla. (CE).
 
-Cuando se requiera impartirla. (CE).
+Riesgos en excavaciones y Zanjas Cuando se requiera impartirla. (CE).
+
+Riesgos por Uso de Equipo pesado y maquinaria en áreas de Construcción.
 
 Riesgo por Trabajos en Altura.
 
@@ -15504,6 +15768,8 @@ Al inicio del proyecto y a todo personal de nuevo ingreso al proyecto. (CG).
 Riesgo de Incendios.
 
 Cuando se requiera impartirla. (CE).
+
+Salud e Higiene Personal y en Áreas de Trabajo.
 
 2. H Fichas de Especificaciones:
 
@@ -16355,19 +16621,27 @@ INSTRUCCIONES:
 
 6. El Supervisor Contratista deberá verificar el llenado de la segunda cara de este formato y su VºBº.
 
-× NA √ 1.-
+× NA √
+
+INCORRECTO CORRECTO
+
+1.-
 
 LISTA DE VERIFICACIÓN:
 
 El personal está entrenado para realizar trabajos en altura 1 El personal cuenta con el EPP adecuado para trabajo en altura 2 Ha inspeccionado su EPP y verificado que se encuentra en buen estado.
 
-3 Verificación Observaciones Se cuenta con una línea de vida para el desplazamiento de los trabajadores Se cuenta con la señalización para realizar este trabajo (cinta amarilla de advertencia, letreros, otros).
+3
+
+NO APLICA
+
+Verificación Observaciones Se cuenta con una línea de vida para el desplazamiento de los trabajadores 4 Se cuenta con la señalización para realizar este trabajo (cinta amarilla de advertencia, letreros, otros).
 
 5 En caso aplique, se ha colocado una lona o red para proteger al personal (que labora en la parte inferior) de la caída de materiales o herramientas.
 
-El punto de anclaje es resistente y soporta la posible caída del trabajador anclado.
+6 El punto de anclaje es resistente y soporta la posible caída del trabajador anclado.
 
-RESPONSABLES DEL TRABAJO: ( * ) Debe indicar quien será el supervisor que permanecerá durante la ejecución de este trabajo NOMBRE FECHA DE ENTRENAMIENTO ( * ) 3.- EQUIPO DE PROTECCIÓN REQUERIDO (EPP Básico: Casco de seguridad, lentes con protección lateral y zapatos de seguridad con punta reforzada).
+7 RESPONSABLES DEL TRABAJO: ( * ) Debe indicar quien será el supervisor que permanecerá durante la ejecución de este trabajo 2.- NOMBRE FECHA DE ENTRENAMIENTO OCUPACIÓN o CARGO ( * ) 3.- EQUIPO DE PROTECCIÓN REQUERIDO (EPP Básico: Casco de seguridad, lentes con protección lateral y zapatos de seguridad con punta reforzada).
 
 EPP Básico Guantes de neopreno / nitrilo Orejeras Lentes Goggles Guantes de cuero / badana Tapón auditivo Careta Guantes dieléctrico Full face Traje (Impermeable / Tyvek) Guante de cuero cromado Respirador Casaca de cuero cromado y escarpines Guante de aluminio Cartucho negro (vapor orgánico) Traje de aluminio (mandil, escarpines) Arnés de seguridad Cartucho blanco (gas ácido) Botas de jebe Línea de anclaje con absorbedor de impacto Cartucho multigas (gas HCN) Zapatos dieléctricos Línea de anclaje sin absorbedor de impacto Filtro para polvo P100 Otros (indique) :
 
@@ -16389,13 +16663,13 @@ EPP Básico Guantes de neopreno / nitrilo Orejeras Lentes Goggles Guantes de cue
 
 HERRAMIENTAS, EQUIPOS Y MATERIALES:
 
-6.- PROCEDIMIENTO: (registrar el nombre y código del procedimiento asociado a la actividad) 7.- AUTORIZACIÓN Y SUPERVISIÓN FIRMA CARGO Ingeniero Seguridad CONTRATISTA Gerente de Proyecto CONTRATISTA Ingeniero Seguridad SUPERVISION Jefe Proyecto SUPERVISION COLOQUE COPIA DE ESTA AUTORIZACION EN UN LUGAR VISIBLE CERCA AL TRABAJO EN ALTURA Código:
+6.- PROCEDIMIENTO: (registrar el nombre y código del procedimiento asociado a la actividad) 7.- AUTORIZACIÓN Y SUPERVISIÓN FIRMA CARGO Ingeniero Seguridad CONTRATISTA Gerente de Proyecto CONTRATISTA Ingeniero Seguridad SUPERVISION Jefe Proyecto SUPERVISION NOMBRES COLOQUE COPIA DE ESTA AUTORIZACION EN UN LUGAR VISIBLE CERCA AL TRABAJO EN ALTURA Código:
 
 Versión:
 
 Fecha de aprobación:
 
-PERMISO ESCRITO PARA TRABAJOS DE ALTO RIESGO (PETAR) - EXCAVACIONES Y TRABAJO:
+PERMISO ESCRITO PARA TRABAJOS DE ALTO RIESGO (PETAR) - EXCAVACIONES Y ZANJAS TRABAJO:
 
 FECHA:
 
@@ -16415,6 +16689,8 @@ INSTRUCCIONES:
 
 2. Las excavaciones con una profundidad mayor a los 2.0 m. deben ser diseñadas y firmadas por un Ingeniero Civil Colegiado.
 
+3. El PETAR original debe permanecer en el área de trabajo.
+
 4. Esta autorización es valida solo para el turno y fecha indicados.
 
 5. En caso de responder N/A a alguno de los requerimientos, deberá sustentarse en la parte de OBSERVACIONES.
@@ -16425,9 +16701,9 @@ OBSERVACIONES
 
 Verificación ¿La excavación requiere de sostenimiento? En caso de responder SI, adjunte el diseño respectivo firmado por el Ingeniero Residente Responsable del Proyecto.
 
-Para aquellas excavaciones de profundidad mayor a 2.0 metros ¿Se cuenta con el estudio de mecánica de suelos refrendado por un Ingeniero Civil Colegiado? ¿Se cuenta con la señalización necesaria (cinta amarilla de advertencia, letreros, cinta reflectiva, otros)? ¿Se ha instalado barreras protectoras en todo el perímetro de la excavación? En caso exista el riesgo de circulación de vehículos u otra fuente de vibración ¿Se ha colocado barreras a una distancia mínima de 3.0 metros desde el borde de la excavación? ¿Si la profundidad de la excavación es mayor a 1.50 m se cuenta escaleras, rampas o escalinatas para el ingreso y salida del personal? ¿Si el ancho de la zanja a nivel del piso mayor a 0.70 m se cuenta con pasarelas para evitar que el personal salte sobre las zanja? ¿Existen instalaciones subterráneas? En caso de responder SI, especifique las medidas de control en OBSERVACIONES ¿El personal es competente para realizar trabajos de Excavaciones y Zanjas? ¿La excavación es considerada como espacio confinado? En caso de responder SI, especifique las medidas de control en OBSERVACIONES ¿Se ha explicado al personal los peligros y riesgos específicos de la tarea? En caso de responder SI, adjunte el formato de Participación en la charla.
+1 Para aquellas excavaciones de profundidad mayor a 2.0 metros ¿Se cuenta con el estudio de mecánica de suelos refrendado por un Ingeniero Civil Colegiado? 2 ¿Se cuenta con la señalización necesaria (cinta amarilla de advertencia, letreros, cinta reflectiva, otros)? 3 ¿Se ha instalado barreras protectoras en todo el perímetro de la excavación? 4 En caso exista el riesgo de circulación de vehículos u otra fuente de vibración ¿Se ha colocado barreras a una distancia mínima de 3.0 metros desde el borde de la excavación? ¿Si la profundidad de la excavación es mayor a 1.50 m se cuenta escaleras, rampas o escalinatas para el ingreso y salida del personal? 5 6 ¿Si el ancho de la zanja a nivel del piso mayor a 0.70 m se cuenta con pasarelas para evitar que el personal salte sobre las zanja? 7 ¿Existen instalaciones subterráneas? En caso de responder SI, especifique las medidas de control en OBSERVACIONES 8 ¿El personal es competente para realizar trabajos de Excavaciones y Zanjas? 9 ¿La excavación es considerada como espacio confinado? En caso de responder SI, especifique las medidas de control en OBSERVACIONES 10 ¿Se ha explicado al personal los peligros y riesgos específicos de la tarea? En caso de responder SI, adjunte el formato de Participación en la charla.
 
-RESPONSABLES DEL TRABAJO: ( * ) Debe indicar quien será el supervisor que permanecerá en durante la ejecución de esta tarea OCUPACIÓN NOMBRES ( * ) FIRMA INICIO FIRMA TÉRMINO 3.- EQUIPO DE PROTECCIÓN REQUERIDO (EPP Básico: Casco de seguridad, lentes con protección lateral y zapatos de seguridad con punta reforzada).
+11 RESPONSABLES DEL TRABAJO: ( * ) Debe indicar quien será el supervisor que permanecerá en durante la ejecución de esta tarea 3.- OCUPACIÓN NOMBRES ( * ) FIRMA INICIO FIRMA TÉRMINO 3.- EQUIPO DE PROTECCIÓN REQUERIDO (EPP Básico: Casco de seguridad, lentes con protección lateral y zapatos de seguridad con punta reforzada).
 
 EPP Básico Guantes de neopreno / nitrilo Orejeras Lentes Goggles Guantes de cuero / badana Tapón auditivo Careta Guantes dieléctrico Full face Traje (Impermeable / Tyvek) Guante de cuero cromado Respirador Casaca de cuero cromado y escarpines Guante de aluminio Cartucho negro (vapor orgánico) Traje de aluminio (mandil, escarpines) Arnés de seguridad Cartucho blanco (gas ácido) Botas de jebe Línea de anclaje con absorbedor de impacto Cartucho multigas (gas HCN) Zapatos dieléctricos Línea de anclaje sin absorbedor de impacto Filtro para polvo P100 Otros (indique) :
 
@@ -16435,7 +16711,7 @@ EPP Básico Guantes de neopreno / nitrilo Orejeras Lentes Goggles Guantes de cue
 
 HERRAMIENTAS, EQUIPOS Y MATERIALES:
 
-6.- PROCEDIMIENTO: (registrar el nombre y código del procedimiento asociado a la actividad) 7.- AUTORIZACIÓN Y SUPERVISIÓN FIRMA CARGO Ingeniero Seguridad CONTRATISTA Gerente de Proyecto CONTRATISTA Ingeniero Seguridad SUPERVISION Jefe de Proyecto SUPERVISION COLOQUE COPIA DE ESTA AUTORIZACION EN UN LUGAR VISIBLE CERCA AL TRABAJO DE EXCAVACIONES Y ZANJAS Código:
+6.- PROCEDIMIENTO: (registrar el nombre y código del procedimiento asociado a la actividad) 7.- AUTORIZACIÓN Y SUPERVISIÓN FIRMA CARGO Ingeniero Seguridad CONTRATISTA Gerente de Proyecto CONTRATISTA Ingeniero Seguridad SUPERVISION Jefe de Proyecto SUPERVISION NOMBRES COLOQUE COPIA DE ESTA AUTORIZACION EN UN LUGAR VISIBLE CERCA AL TRABAJO DE EXCAVACIONES Y ZANJAS Código:
 
 Versión:
 
@@ -16457,29 +16733,33 @@ INSTRUCCIONES
 
 1. Antes de completar este formato, como referencia lea el Procedimiento para Trabajos de Alto Riesgo (sección Trabajos con Equipos de Izaje y Grúas).
 
+2. El PETAR original debe permanecer en el área de trabajo.
+
 3. Esta autorización es valida solo para el turno y fecha de indicados.
 
 4. En caso de responder N/A a alguno de los requerimientos, deberá sustentarse en la parte de OBSERVACIONES.
 
 5. Si alguno de los requerimientos no fuera cumplido, esta autorización NO PROCEDE √ × NA CORRECTO INCORRECTO NO APLICA 1- LISTA DE VERIFICACIÓN:
 
-¿Se ha realizado la Inspección de Pre-Uso de las Grúas (condiciones operativas)? 1 ¿Se han inspeccionado los accesorios (condiciones operativas)? 2 ¿Se cuenta con operador de grúa certificado y autorizado para la maniobra de Izaje? 3 ¿Se cuenta con Rigor certificado y autorizado para la maniobra de Izaje? 4 ¿Se ha verificado que la carga a izar sea menor a la capacidad de carga de la grúa? 6 Observaciones Verificación ¿ Se ha señalizado el perímetro del área por donde se moverá la carga con cinta amarilla de advertencia? ¿Existen líneas eléctricas aéreas? En caso de responder SI, especifique las medidas de control en OBSERVACIONES ¿Se ha verificado que no exista personal ajeno a la maniobra en el área de trabajo? 9 ¿Se ha explicado al personal los peligros y riesgos específicos del Izaje Crítico? En caso de responder SI, adjunte el formato de participación.
+¿Se ha realizado la Inspección de Pre-Uso de las Grúas (condiciones operativas)? 1 ¿Se han inspeccionado los accesorios (condiciones operativas)? 2 ¿Se cuenta con operador de grúa certificado y autorizado para la maniobra de Izaje? 3 ¿Se cuenta con Rigor certificado y autorizado para la maniobra de Izaje? 4 ¿Se ha verificado que la carga a izar sea menor a la capacidad de carga de la grúa? 6 Observaciones Verificación ¿ Se ha señalizado el perímetro del área por donde se moverá la carga con cinta amarilla de advertencia? 7 ¿Existen líneas eléctricas aéreas? En caso de responder SI, especifique las medidas de control en OBSERVACIONES 8 ¿Se ha verificado que no exista personal ajeno a la maniobra en el área de trabajo? 9 ¿Se ha explicado al personal los peligros y riesgos específicos del Izaje Crítico? En caso de responder SI, adjunte el formato de participación.
 
-2.-
+10 2.-
 
 DESCRIPCIÓN DEL TRABAJO:
 
-RESPONSABLES DEL TRABAJO: ( * ) Debe indicar quien será el supervisor que permanecerá durante la ejecución de esta tarea NOMBRES OCUPACIÓN ( * ) FIRMA INICIO FIRMA TÉRMINO 4.- EQUIPO DE PROTECCIÓN PERSONAL REQUERIDO (EPP básico: Casco de seguridad, lentes con protección lateral y zapatos de seguridad con punta reforzada).
+RESPONSABLES DEL TRABAJO: ( * ) Debe indicar quien será el supervisor que permanecerá durante la ejecución de esta tarea 3.- NOMBRES OCUPACIÓN ( * ) FIRMA INICIO FIRMA TÉRMINO 4.- EQUIPO DE PROTECCIÓN PERSONAL REQUERIDO (EPP básico: Casco de seguridad, lentes con protección lateral y zapatos de seguridad con punta reforzada).
 
 EPP Básico Guantes de neopreno / nitrilo Orejeras Lentes Goggles Guantes de cuero / badana Tapón auditivo Careta Guantes dieléctrico Full face Traje (Impermeable / Tyvek) Guante de cuero cromado Respirador Casaca de cuero cromado y escarpines Guante de aluminio Cartucho negro (vapor orgánico) Traje de aluminio (mandil, escarpines) Arnés de seguridad Cartucho blanco (gas ácido) Zapatos dieléctricos Línea de anclaje con absorbedor de impacto Cartucho multigas (gas HCN) Otros (indique) :
 
 Línea de anclaje sin absorbedor de impacto Filtro para polvo P100 5.- HERRAMIENTAS, EQUIPOS Y MATERIALES:
 
-6.- PROCEDIMIENTO: (registrar el nombre y código del procedimiento asociado a la actividad) 7.- AUTORIZACIÓN Y SUPERVISIÓN CARGO NOMBRES Ingeniero Seguridad CONTRATISTA Gerente de Proyecto CONTRATISTA Ingeniero Seguridad SUPERVISION Jefe de Proyecto SUPERVISION COLOQUE COPIA DE ESTA AUTORIZACION EN UN LUGAR VISIBLE CERCA AL TRABAJO DE IZAJE CODIGO:
+6.- PROCEDIMIENTO: (registrar el nombre y código del procedimiento asociado a la actividad) 7.- AUTORIZACIÓN Y SUPERVISIÓN CARGO NOMBRES Ingeniero Seguridad CONTRATISTA Gerente de Proyecto CONTRATISTA Ingeniero Seguridad SUPERVISION Jefe de Proyecto SUPERVISION FIRMA COLOQUE COPIA DE ESTA AUTORIZACION EN UN LUGAR VISIBLE CERCA AL TRABAJO DE IZAJE CODIGO:
 
 VERSION:
 
-PERMISO DE TRABAJO PARA TRAFICO Y SEGURIDAD VIAL TRABAJO:
+PERMISO DE TRABAJO PARA TRAFICO Y SEGURIDAD VIAL FECHA DE APROBACION:
+
+TRABAJO:
 
 VIGENCIA:
 
@@ -16509,7 +16789,7 @@ Se cuenta con rotulación para disminución de velocidad a una distancia de 100,
 
 7 Publicación en medio escrito de rutas alternas cuando aplique.
 
-7 Observaciones Verificación RESPONSABLES DEL TRABAJO: ( * ) Debe indicar quien será el supervisor que permanecerá durante la ejecución de este trabajo OCUPACIÓN o CARGO NOMBRES FECHA DE ENTRENAMIENTO ( * ) 3.- EQUIPO DE PROTECCIÓN REQUERIDO (EPP Básico: Casco de seguridad, lentes con protección lateral y zapatos de seguridad con punta reforzada).
+7 Observaciones Verificación RESPONSABLES DEL TRABAJO: ( * ) Debe indicar quien será el supervisor que permanecerá durante la ejecución de este trabajo 2.- OCUPACIÓN o CARGO NOMBRES FECHA DE ENTRENAMIENTO ( * ) 3.- EQUIPO DE PROTECCIÓN REQUERIDO (EPP Básico: Casco de seguridad, lentes con protección lateral y zapatos de seguridad con punta reforzada).
 
 EPP Básico Guantes de neopreno / nitrilo Orejeras Lentes Goggles Guantes de cuero / badana Tapón auditivo Careta Guantes dieléctrico Full face Traje (Impermeable / Tyvek) Guante de cuero cromado Respirador Casaca de cuero cromado y escarpines Guante de aluminio Cartucho negro (vapor orgánico) Traje de aluminio (mandil, escarpines) Arnés de seguridad Cartucho blanco (gas ácido) Botas de jebe Línea de anclaje con absorbedor de impacto Cartucho multigas (gas HCN) Zapatos dieléctricos Línea de anclaje sin absorbedor de impacto Filtro para polvo P100 Otros (indique) :
 
@@ -16517,7 +16797,7 @@ EPP Básico Guantes de neopreno / nitrilo Orejeras Lentes Goggles Guantes de cue
 
 HERRAMIENTAS, EQUIPOS Y MATERIALES:
 
-5.- PROCEDIMIENTO: (registrar el nombre y código del procedimiento asociado a la actividad) 6.- AUTORIZACIÓN Y SUPERVISIÓN CARGO NOMBRES FIRMA Ing. De Seguridad Contratista Gerente de Proyecto Contratista Ing. de Seguridad SUPERVISION Ing. Jefe de Proyecto SUPERVISION FORMATO PARA REVISION DE EQUIPO DE PROTECCION PERSONAL PROYECTO:__________________________ FECHA: ____________________________________ ______________________________________ INSPECTOR:____________________________________ ESTADO OBSERVACION BUENO MALO REGULAR 1 Protección de la Cabeza Casco de Seguridad Protección Facial y Visual 2 Lentes de Seguridad Transparente Lentes de Seguridad Oscuro Protección Auditiva Tapones de oído desechables Tipo Orejera Protección Respiratoria Mascaras desechables para polvo Macaras para uso químico Protección para las manos Guantes para soldar 5 Guantes de cuero Guantes de nitrilo Guantes de Hule Guantes anti-abrasivos Guantes antideslizantes Protección para los pies 6 Calzado de Seguridad Botas de Hule Para Trabajos en Altura 7 Arnés Completo de seguridad (Eslinga) Eslinga Equipo de Soldador Mascara para soldar Mandil para soldar Guantes para soldar 9 Vestimenta chaleco reflectivo Ingeniero Seguridad CONTRATISTA Ingeniero Seguridad SUPERVISION Gerente de Proyecto CONTRATISTA Gerente de Proyecto SUPERVISION Elaborado por:
+5.- PROCEDIMIENTO: (registrar el nombre y código del procedimiento asociado a la actividad) 6.- AUTORIZACIÓN Y SUPERVISIÓN CARGO NOMBRES FIRMA Ing. De Seguridad Contratista Gerente de Proyecto Contratista Ing. de Seguridad SUPERVISION Ing. Jefe de Proyecto SUPERVISION FORMATO PARA REVISION DE EQUIPO DE PROTECCION PERSONAL PROYECTO:__________________________ FECHA: ____________________________________ ______________________________________ INSPECTOR:____________________________________ ESTADO OBSERVACION BUENO MALO REGULAR ITEM EQUIPO DE SEGURIDAD 1 Protección de la Cabeza Casco de Seguridad Protección Facial y Visual 2 Lentes de Seguridad Transparente Lentes de Seguridad Oscuro Protección Auditiva Tapones de oído desechables 3 Tipo Orejera Protección Respiratoria Mascaras desechables para polvo 4 Macaras para uso químico Protección para las manos Guantes para soldar 5 Guantes de cuero Guantes de nitrilo Guantes de Hule Guantes anti-abrasivos Guantes antideslizantes Protección para los pies 6 Calzado de Seguridad Botas de Hule Para Trabajos en Altura 7 Arnés Completo de seguridad (Eslinga) Eslinga Equipo de Soldador Mascara para soldar 8 Mandil para soldar Guantes para soldar 9 Vestimenta chaleco reflectivo Ingeniero Seguridad CONTRATISTA Ingeniero Seguridad SUPERVISION Gerente de Proyecto CONTRATISTA Gerente de Proyecto SUPERVISION Elaborado por:
 
 LISTADO
 
@@ -16531,6 +16811,8 @@ Aprobado por:
 
 Nombre de la capacitación:
 
+Código:
+
 Edición: 01 Página 1008 de 1131 Fecha: Agosto 2016 Objetivos:
 
 Lugar:
@@ -16541,7 +16823,11 @@ Duración:
 
 Instructor (es):
 
-Firma de instructores Nombre del participante Firma del participante LOGOTIPO DEL SUPERVISOR PROPIETARIO PERMISO DE CONSTRUCCION Proyecto:
+Firma de instructores Nombre del participante Firma del participante No.
+
+LOGOTIPO DEL LOGOTIPO DE SUPERVISOR LOGOTIPO DEL PROPIETARIO PERMISO DE CONSTRUCCION Proyecto:
+
+CONTRATISTA
 
 Sirva la presente para manifestar que yo _________ _______________________________________________ Subcontratista de la empresa ____________________________________________he recibido la Inducción Básica de Seguridad e Higiene, asimismo se ha inspeccionado mi equipo y herramientas para iniciar mis actividades en este proyecto, con el fin de garantizar la seguridad e higiene del personal que labora a través de mi persona.
 
@@ -16729,6 +17015,8 @@ N°. EQUIPO/DISPOSITIVO ESPECIFICACIÓN ILUSTRACIÓN
 
 • Postes de 1.20m de alto, con separación máxima de 2.4m entre ellos.
 
+22. Luminaria (Luz Artificial)
+
 • Sujeto a las especificaciones del plan de iluminación de la obra
 
 23. Andamios Metálicos
@@ -16835,7 +17123,7 @@ N°. EQUIPO/DISPOSITIVO ESPECIFICACIÓN ILUSTRACIÓN
 
 • Al personal de ingeniería presente en la obra, los cuales deberán de usarlo durante su estadía en el predio.
 
-8.3 Formato Tipo de Fichas de Seguridad por Actividad (para Permisos de Trabajo) FICHAS DE SEGURIDAD POR ACTIVIDAD ACCIONES DE SEGURIDAD * Señalizar el área de trabajo adecuadamente (usando cinta amarilla de advertencia, letreros, etc.) * Se debe instalar conos en todo el perímetro.
+8.3 Formato Tipo de Fichas de Seguridad por Actividad (para Permisos de Trabajo) FICHAS DE SEGURIDAD POR ACTIVIDAD ACCIONES DE ACTIVIDADES RIESGO FRECUENTE PERSONAL DE SEGURIDAD REGISTRO SEGURIDAD * Señalizar el área de trabajo adecuadamente (usando cinta amarilla de advertencia, letreros, etc.) * Se debe instalar conos en todo el perímetro.
 
 * Uso de escaleras y/o andamios.
 
@@ -16853,9 +17141,33 @@ Capacitación:
 
 Espacios confinados/ Riesgo en alturas.
 
+* Problemas de Salud por no usar
+
+EPP
+
+* Golpes y Atropellamiento por tráfico vehicular.
+
+* Problemas de derrumbes y aplastamiento.
+
+*Problema en caídas.
+
+* Lesiones y/o cortes en manos y pies * Cuerpos extraños en los ojos.
+
+* Contactos eléctricos directos e indirectos * Condiciones meteorológicas adversas * Trabajos en zonas húmedas o mojadas Trazado y Marcado Permiso de Construcción PETARExcavaciones y Zanjas.
+
+PETAR-
+
+En Alturas Carnet de Identificaciones Checklist de Maquinaria Personal en Seguridad Asistente de Seguridad Agente de tránsito Banderilleros Nota:
+
+Según se requiera será la cantidad de banderilleros/Agentes.
+
 Personal en Seguridad.
 
-* Señalizar el área de trabajo adecuadamente (usando cinta FICHAS DE SEGURIDAD POR ACTIVIDAD ACCIONES DE SEGURIDAD amarilla de advertencia, letreros, etc.) * Se debe instalar polines con malla en todo el perímetro de la excavación ubicada a una distancia no menor a 1 metro del borde de excavación.
+* Señalizar el área de trabajo adecuadamente (usando cinta * Problemas de Salud por no usar EPP (respiratorios) * Golpes y Excavación Común ó Estructural PETARExcavaciones y Zanjas.
+
+Carnet de Asistente de Seguridad
+
+FICHAS DE SEGURIDAD POR ACTIVIDAD ACCIONES DE ACTIVIDADES RIESGO FRECUENTE PERSONAL DE SEGURIDAD REGISTRO SEGURIDAD amarilla de advertencia, letreros, etc.) * Se debe instalar polines con malla en todo el perímetro de la excavación ubicada a una distancia no menor a 1 metro del borde de excavación.
 
 * Uso de escaleras cuando la excavación sea mayor a los 2 metros.
 
@@ -16869,7 +17181,19 @@ Cada 6 metros de largo se debe colocar escalera.
 
 * Limpieza de las zonas de trabajo y de tránsito.
 
-* Plataformas de descarga de material.
+* Plataformas de Atropellamiento por tráfico vehicular.
+
+* Problemas de derrumbes y aplastamiento.
+
+* Problemas de caídas * Golpes en mala manipulación de herramientas.
+
+* Caída de operarios.
+
+* Choques o golpes contra objetos * Lesiones y/o cortes en manos y pies * Sobreesfuerzos * Ruido, contaminación acústica * Vibraciones * Cuerpos extraños en los ojos Agente de tránsito Banderilleros Nota:
+
+Según se requiera será la cantidad de banderilleros/Agentes.
+
+Identificaciones Checklist de Maquinaria descarga de material.
 
 * Evacuación de escombros.
 
@@ -16887,9 +17211,7 @@ Cascos, Chalecos, Zapatos de seguridad, anteojos.
 
 Riesgos en Espacios confinados.
 
-FICHAS DE SEGURIDAD POR ACTIVIDAD ACCIONES DE SEGURIDAD
-
-* Señalizar el área de trabajo adecuadamente (usando cinta amarilla de advertencia, letreros, etc.) * Se debe instalar polines en todo el perímetro de la excavación ubicados a una distancia no menor a 1 metro del borde de excavación.
+FICHAS DE SEGURIDAD POR ACTIVIDAD ACCIONES DE ACTIVIDADES RIESGO FRECUENTE PERSONAL DE SEGURIDAD REGISTRO SEGURIDAD * Señalizar el área de trabajo adecuadamente (usando cinta amarilla de advertencia, letreros, etc.) * Se debe instalar polines en todo el perímetro de la excavación ubicados a una distancia no menor a 1 metro del borde de excavación.
 
 * Línea de vida y uso de arnés.
 
@@ -16903,9 +17225,23 @@ FICHAS DE SEGURIDAD POR ACTIVIDAD ACCIONES DE SEGURIDAD
 
 * Evacuación de escombros.
 
-* No acopiar
+* No acopiar * Problemas de Salud por no usar EPP * Golpes y Atropellamiento por trafico vehicular.
 
-FICHAS DE SEGURIDAD POR ACTIVIDAD ACCIONES DE SEGURIDAD materiales junto borde excavación.
+* Problemas de derrumbes y aplastamiento.
+
+* Caída de operarios.
+
+* Choques o golpes contra objetos * Lesiones y/o cortes en manos y pies * Sobreesfuerzos * Ruido, contaminación acústica * Vibraciones * Cuerpos extraños en los ojos * Condiciones meteorológicas adversas * Trabajos en zonas húmedas o mojadas * Explosiones e incendios Excavación (Perforación) para pilotes de concreto Coordinador de seguridad Asistente de Seguridad Agente de tránsito Banderilleros Nota:
+
+Según se requiera será la cantidad de banderilleros/Agentes.
+
+Permiso de Construcción
+
+PETAR-
+
+Excavaciones y Zanjas.
+
+Carnet de Identificaciones Checklist de Maquinaria FICHAS DE SEGURIDAD POR ACTIVIDAD ACCIONES DE ACTIVIDADES RIESGO FRECUENTE PERSONAL DE SEGURIDAD REGISTRO SEGURIDAD materiales junto borde excavación.
 
 *
 
@@ -16919,11 +17255,17 @@ Riesgos en Espacios confinados.
 
 * Señalizar el área de trabajo adecuadamente (usando cinta amarilla de advertencia, letreros, etc.) * Se debe instalar polines en todo el perímetro de la excavación ubicados a una distancia no menor a 1 metro del borde de excavación.
 
-* Limpieza de desperdicios
+* Limpieza de desperdicios * Problemas de Salud por no usar EPP * Golpes y Atropellamiento por Maquinarias * Derrumbes * Caída de operarios.
 
-FICHAS DE SEGURIDAD POR ACTIVIDAD ACCIONES DE SEGURIDAD
+* Choques o golpes contra objetos * Atrapamientos y aplastamientos por partes móviles de maquinaria * Lesiones y/o cortes en manos y pies Sobreesfuerzos * Ruido, contaminación Relleno Material de Sitio Coordinador de seguridad Asistente de Seguridad Agente de tránsito Banderilleros Nota:
 
-* Achique de aguas.
+Según se requiera será la cantidad de banderilleros/Agentes.
+
+PETAR-
+
+Excavaciones y Zanjas.
+
+Carnet de Identificaciones Checklist de Maquinaria FICHAS DE SEGURIDAD POR ACTIVIDAD ACCIONES DE ACTIVIDADES RIESGO FRECUENTE PERSONAL DE SEGURIDAD REGISTRO SEGURIDAD * Achique de aguas.
 
 * No acopiar materiales junto borde excavación.
 
@@ -16943,9 +17285,9 @@ Cascos, Chalecos, Zapatos de seguridad, anteojos, protectores auditivos.
 
 * Capacitación:
 
-Riesgos en Espacios confinados.
+Riesgos en Espacios confinados. acústica Vibraciones * Cuerpos extraños en los ojos * Condiciones meteorológicas adversas * Trabajos en zonas húmedas o mojadas * Problemas de circulación interna de vehículos y maquinaria.
 
-* Señalizar el área de trabajo adecuadamente (usando cinta amarilla de advertencia ó malla, letreros, etc.) * Se debe instalar polines en todo el perímetro * Limpieza de desperdicios * No permanecer en radio de acción máquinas.
+* Explosiones e incendios * Señalizar el área de trabajo adecuadamente (usando cinta amarilla de advertencia ó malla, letreros, etc.) * Se debe instalar polines en todo el perímetro * Limpieza de desperdicios * No permanecer en radio de acción máquinas.
 
 *
 
@@ -16955,11 +17297,15 @@ Cascos, Chalecos, Zapatos de seguridad, anteojos, protectores auditivos, mascari
 
 * Capacitación:
 
-Seguridad Vial
+Seguridad Vial * Problemas de Salud por no usar EPP (respiratorios) * Golpes y Atropellamiento por Maquinarias.
 
-FICHAS DE SEGURIDAD POR ACTIVIDAD ACCIONES DE SEGURIDAD
+* Caída de operarios.
 
-* Señalizar el área de trabajo adecuadamente (usando cinta amarilla de advertencia, letreros, etc.) * Se debe instalar polines en todo el perímetro de la excavación ubicados a una distancia no menor a 1 metro del borde de excavación.
+* Choques o golpes contra objetos * Atrapamientos y aplastamientos por partes móviles de maquinaria * Lesiones y/o cortes en manos y pies * Sobreesfuerzos * Cuerpos extraños en los ojos * Condiciones meteorológicas adversas Traslado de Material Sobrante Coordinador de seguridad Asistente de Seguridad Agente de tránsito Banderilleros Nota:
+
+Según se requiera será la cantidad de banderilleros/Agentes.
+
+Permiso de Construcción Carnet de Identificaciones Checklist de Maquinaria FICHAS DE SEGURIDAD POR ACTIVIDAD ACCIONES DE ACTIVIDADES RIESGO FRECUENTE PERSONAL DE SEGURIDAD REGISTRO SEGURIDAD * Señalizar el área de trabajo adecuadamente (usando cinta amarilla de advertencia, letreros, etc.) * Se debe instalar polines en todo el perímetro de la excavación ubicados a una distancia no menor a 1 metro del borde de excavación.
 
 * Limpieza de desperdicios * Achique de aguas.
 
@@ -16975,17 +17321,29 @@ Cascos, Chalecos, Zapatos de seguridad, anteojos, protectores auditivos.
 
 * Línea de vida y uso de arnés.
 
-* Capacitación:
-
-Seguridad Vial
-
-FICHAS DE SEGURIDAD POR ACTIVIDAD ACCIONES DE SEGURIDAD
-
 * Problemas de Salud por no usar
 
 EPP
 
-* Caídas en espacio libre.
+* Golpes y Atropellamiento por Maquinarias * Derrumbes * Caída de operarios.
+
+* Choques o golpes contra objetos * Lesiones y/o cortes en manos y pies * Sobreesfuerzos * Ruido, contaminación acústica * Vibraciones * Cuerpos extraños en los ojos.
+
+* Condiciones meteorológicas adversas.
+
+Colocación Sub-Base Personal en Seguridad Asistente de Seguridad Agente de tránsito Banderilleros Nota:
+
+Según se requiera será la cantidad de banderilleros/Agentes.
+
+PETAR-
+
+Excavaciones y Zanjas.
+
+Carnet de Identificaciones Checklist de Maquinaria * Capacitación:
+
+Seguridad Vial
+
+FICHAS DE SEGURIDAD POR ACTIVIDAD ACCIONES DE ACTIVIDADES RIESGO FRECUENTE PERSONAL DE SEGURIDAD REGISTRO SEGURIDAD * Problemas de Salud por no usar EPP * Caídas en espacio libre.
 
 * Golpes y Atropellamiento por trafico vehicular/maquinaria.
 
@@ -17011,7 +17369,11 @@ Cascos, Chalecos, Zapatos de seguridad, anteojos, guantes de hule.
 
 * Iluminación natural o artificial adecuada.
 
-* No permanecer en radio de acción máquinas.
+* No permanecer en radio de acción Colado de Concreto Coordinador de seguridad Asistente de Seguridad Agente de tránsito Banderilleros Nota:
+
+Según se requiera será la cantidad de banderilleros/Agentes.
+
+Permiso de Construcción PETAR-En Alturas Carnet de Identificaciones Checklist de Maquinaria máquinas.
 
 * Capacitación:
 
@@ -17555,7 +17917,7 @@ Diariamente el Gerente de Obras y el Contratista revisarán cada uno de los fren
 
 Las actividades anteriormente mencionadas, al igual que los requerimientos del PLAN DE MANEJO DE TRÁFICO, SEÑALIZACIÓN Y DESVÍOS, serán verificados diariamente por el Gerente de Obras mediante el diligenciamiento de la siguiente lista de chequeo, sin que la gestión del Gerente de Obras se centre sólo en el cumplimiento de la lista de chequeo y se dejen por fuera otros aspectos importantes contenidos en el PLAN DE MANEJO DE TRÁFICO, SEÑALIZACIÓN Y DESVÍOS o en estas Especificaciones.
 
-Lista de chequeo para evaluar el avance del plan de manejo de tráfico, señalización y desvíos temporales durante construcción ÍTEM PARÁMETRO A EVALUAR 100% 50% 0% 1 Los frentes de obra en intervención cuentan con todas las señales preventivas aprobadas 2 Los frentes en obra cuentan con todas las señales reglamentarias aprobadas 3 Los frentes en obra cuentan con todas las señales informativas aprobadas 4 Cada una de las medidas contempladas han sido aprobadas 5 Se encuentra la señalización limpia y en buen estado Todas Falta el 20% Falta más del 6 Los diferentes frentes de obra cuentan con las balizas exigidas 7 Toda la zona de influencia cuenta con su Plan de Manejo de Tráfico, Señalización y Desvíos debidamente aprobados y vigentes 8 Operan en obra los suficientes banderilleros para guiar el tráfico vehicular y peatonal, con los dispositivos manuales e indumentaria propia de su labor 9 Se ha realizado la capacitación de los banderilleros en cuanto al conocimiento de normas básicas de tránsito 10 Los banderilleros trabajan en los horarios exigidos Cumplen N/A No cumplen 11 Las señales instaladas cumplen con las Especificaciones 12 Se cuenta con una adecuada iluminación en jornada nocturna, cumpliendo con las exigencias del Plan 13 Se realiza una adecuada Divulgación del Plan de Manejo de Tráfico, Señalización y Desvíos Temporales 14 Se resuelven oportunamente las quejas presentadas por los ciudadanos y a través de la Oficina de Información 15 Se realiza el mantenimiento de las vías utilizadas para el ingreso 16 Las vías utilizadas como desvíos cuentan con una superficie de rodadura adecuada (pavimento en buen estado) 17 Se cuenta con las barricadas exigidas en el Plan Cumple N/A No cumple 18 Se cumple con los compromisos y observaciones contemplados en el Plan 19 Se ha retirado la señalización de los trabajos que han concluido 20 Se realiza un adecuado manejo de los vehículos pesados inherentes o no al proyecto en construcción 21 Se realiza un adecuado manejo de los vehículos de transporte público colectivo que tienen incidencia directa en la zona de influencia intervenida 22 Se realiza un apropiado manejo del tránsito en general Cumple Cumple parcialmente 23 En las adecuaciones de los desvíos se implementa una señalización adecuada
+Lista de chequeo para evaluar el avance del plan de manejo de tráfico, señalización y desvíos temporales durante construcción ÍTEM PARÁMETRO A EVALUAR 100% 50% 0% 1 Los frentes de obra en intervención cuentan con todas las señales preventivas aprobadas Todas Faltan hasta 2 Faltan más de 2 señales señales 2 Los frentes en obra cuentan con todas las señales reglamentarias aprobadas Todas Faltan hasta 2 Faltan más de 2 señales señales 3 Los frentes en obra cuentan con todas las señales informativas aprobadas Todas Faltan hasta 2 Faltan más de 2 señales señales 4 Cada una de las medidas contempladas han sido aprobadas Todas En un 80% En menos del 80% 5 Se encuentra la señalización limpia y en buen estado Todas Falta el 20% Falta más del 20% 6 Los diferentes frentes de obra cuentan con las balizas exigidas Todas Faltan hasta 2 Faltan más de 2 balizas balizas 7 Toda la zona de influencia cuenta con su Plan de Manejo de Tráfico, Señalización y Desvíos debidamente aprobados y vigentes Todos N/A Más de 1 sector no cuenta con la aprobación 8 Operan en obra los suficientes banderilleros para guiar el tráfico vehicular y peatonal, con los dispositivos manuales e indumentaria propia de su labor Son suficientes Hace falta 1 banderillero Hace falta más de 1 banderillero 9 Se ha realizado la capacitación de los banderilleros en cuanto al conocimiento de normas básicas de tránsito Todos N/A Más de 1, no 10 Los banderilleros trabajan en los horarios exigidos Cumplen N/A No cumplen 11 Las señales instaladas cumplen con las Especificaciones Cumple N/A No cumple 12 Se cuenta con una adecuada iluminación en jornada nocturna, cumpliendo con las exigencias del Plan Cumple N/A No cumple 13 Se realiza una adecuada Divulgación del Plan de Manejo de Tráfico, Señalización y Desvíos Temporales El 100% de lo El 70% de lo Menos del 70% de lo programado programado programado 14 Se resuelven oportunamente las quejas presentadas por los ciudadanos y a través de la Oficina de Información 90% de quejas resueltas 50% de quejas resueltas 0% de quejas resueltas 15 Se realiza el mantenimiento de las vías utilizadas para el ingreso Todas En 1 o 2, no En más de 2, no 16 Las vías utilizadas como desvíos cuentan con una superficie de rodadura adecuada (pavimento en buen estado) Todas En 1 o 2, no En más de 2, no 17 Se cuenta con las barricadas exigidas en el Plan Cumple N/A No cumple 18 Se cumple con los compromisos y observaciones contemplados en el Plan Cumple N/A No cumple 19 Se ha retirado la señalización de los trabajos que han concluido Todas Faltan hasta 3 Faltan más de 3 señales señales 20 Se realiza un adecuado manejo de los vehículos pesados inherentes o no al proyecto en construcción Cumple Cumple parcialmente N/A 21 Se realiza un adecuado manejo de los vehículos de transporte público colectivo que tienen incidencia directa en la zona de influencia intervenida Cumple Cumple parcialmente N/A 22 Se realiza un apropiado manejo del tránsito en general Cumple Cumple parcialmente N/A 23 En las adecuaciones de los desvíos se implementa una señalización adecuada Cumple N/A No cumple
 
 6. Valoración y Formas de Pago del Plan de Manejo de Tráfico, Señalización y Desvíos El pago de las labores del Plan de Manejo de Tráfico, Señalización y Desvíos desarrolladas por el Contratista se fundamentará en el sistema de calificación del cumplimiento del mismo, basado en porcentajes, mediante la calificación de la lista de chequeo anterior.
 
@@ -18757,7 +19119,7 @@ VPGAS:
 
 Valor Plan de Gestión Ambiental y Social a cancelar en el período VMGAS:
 
-Valor total monto global Plan de Gestión Ambiental y Social contractual %PDGAS: % Porcentaje de valoración del desempeño del Plan de Gestión Ambiental y Social del período %PFO:
+Valor total monto global Plan de Gestión Ambiental y Social contractual %PDGAS: % Porcentaje de valoración del desempeño del Plan de Gestión Ambiental y Social del período correspondiente %PFO:
 
 % Porcentaje proporcional al facturado por informe de avance de obras en el mes, el cual es igual a:
 

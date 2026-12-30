@@ -6,7 +6,7 @@ titulo: "DECRETO No. 70-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37142
 gaceta_fecha: "2026-05-15"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37142 (2026-05-15)|La Gaceta 37142]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37142 (2026-05-15) - Reforma Ley Orgánica del Presupuesto +2|La Gaceta 37142]]"
 paginas: "A. 33 - 56"
 sumario: "Decreto No. 70-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260515-37142/download"
@@ -21,7 +21,7 @@ huella: "3553e870492c47e2"
 | Tipo de acto | Decreto |
 | Número | 70-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37142 (2026-05-15)\|La Gaceta 37142]] del 2026-05-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37142 (2026-05-15) - Reforma Ley Orgánica del Presupuesto +2\|La Gaceta 37142]] del 2026-05-15 |
 | Páginas | A. 33 - 56 |
 | Según el sumario de La Gaceta | Decreto No. 70-2026 |
 

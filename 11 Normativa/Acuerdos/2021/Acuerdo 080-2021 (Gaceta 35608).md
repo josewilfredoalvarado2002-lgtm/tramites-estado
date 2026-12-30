@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 080-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35608
 gaceta_fecha: "2021-05-24"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35608 (2021-05-24)|La Gaceta 35608]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35608 (2021-05-24) - Reglamento de la Academia Penitenciaria +4|La Gaceta 35608]]"
 paginas: "A. 55"
 sumario: "Acuerdos Ministeriales Nos. 080-2021, 081-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210524-35608/download"
@@ -21,7 +21,7 @@ huella: "9e32eb93decd5297"
 | Tipo de acto | Acuerdo |
 | Número | 080-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35608 (2021-05-24)\|La Gaceta 35608]] del 2021-05-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35608 (2021-05-24) - Reglamento de la Academia Penitenciaria +4\|La Gaceta 35608]] del 2021-05-24 |
 | Páginas | A. 55 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 080-2021, 081-2021 |
 

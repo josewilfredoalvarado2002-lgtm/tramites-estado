@@ -6,7 +6,7 @@ titulo: "DECRETO No. 174-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37250
 gaceta_fecha: "2026-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37250 (2026-09-19)|La Gaceta 37250]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37250 (2026-09-19) - Proyecto de Presupuesto General 2027 +6|La Gaceta 37250]]"
 paginas: "A. 39 - 41"
 sumario: "Decretos Nos. 173-2026, 174-2026,175-2026,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260919-37250/download"
@@ -21,7 +21,7 @@ huella: "963ede6ec6f237b1"
 | Tipo de acto | Decreto |
 | Número | 174-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37250 (2026-09-19)\|La Gaceta 37250]] del 2026-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37250 (2026-09-19) - Proyecto de Presupuesto General 2027 +6\|La Gaceta 37250]] del 2026-09-19 |
 | Páginas | A. 39 - 41 |
 | Según el sumario de La Gaceta | Decretos Nos. 173-2026, 174-2026,175-2026, |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 14996-SE-2012"
 emisor: "Secretaría de Educación"
 gaceta_numero: 32898
 gaceta_fecha: "2012-08-14"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32898 (2012-08-14)|La Gaceta 32898]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32898 (2012-08-14) - Reforma Reglamento Programa de Becas +1|La Gaceta 32898]]"
 paginas: "A. 3 - 4"
 sumario: "SECRETARÍA DE EDUCACIÓN14996-SE-2012Acuerda: Reformar el literal i) del Artículo6 del REGLAMENTO DEL PROGRAMA DE BECAS A ESTUDIANTES ENCONDICIONES DE POBREZA Y BUEN ÍNDICE ACADÉMICO"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120814-32898/download"
@@ -21,7 +21,7 @@ huella: "80b9f6579044e2b8"
 | Tipo de acto | Acuerdo |
 | Número | 14996-SE-2012 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32898 (2012-08-14)\|La Gaceta 32898]] del 2012-08-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32898 (2012-08-14) - Reforma Reglamento Programa de Becas +1\|La Gaceta 32898]] del 2012-08-14 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | SECRETARÍA DE EDUCACIÓN14996-SE-2012Acuerda: Reformar el literal i) del Artículo6 del REGLAMENTO DEL PROGRAMA DE BECAS A ESTUDIANTES ENCONDICIONES DE POBREZA Y BUEN ÍNDICE ACADÉMICO |
 

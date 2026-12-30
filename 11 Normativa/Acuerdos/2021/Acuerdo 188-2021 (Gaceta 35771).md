@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 188-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35771
 gaceta_fecha: "2021-11-13"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35771 (2021-11-13)|La Gaceta 35771]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35771 (2021-11-13) - Reglamento de Méritos, Carrera Policial +2|La Gaceta 35771]]"
 paginas: "A. 17 - 24"
 sumario: "Acuerdo Ministerial número 188-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211113-35771/download"
@@ -21,7 +21,7 @@ huella: "54189efaed5d3388"
 | Tipo de acto | Acuerdo |
 | Número | 188-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35771 (2021-11-13)\|La Gaceta 35771]] del 2021-11-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35771 (2021-11-13) - Reglamento de Méritos, Carrera Policial +2\|La Gaceta 35771]] del 2021-11-13 |
 | Páginas | A. 17 - 24 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número 188-2021 |
 

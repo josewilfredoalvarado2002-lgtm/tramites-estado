@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-028-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35218
 gaceta_fecha: "2020-04-04"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35218 (2020-04-04)|La Gaceta 35218]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35218 (2020-04-04) - Prórroga de restricción de derechos|La Gaceta 35218]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-028-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200404-35218/download"
@@ -21,7 +21,7 @@ huella: "e72826ecfde8778b"
 | Tipo de acto | Decreto |
 | Número | PCM-028-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35218 (2020-04-04)\|La Gaceta 35218]] del 2020-04-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35218 (2020-04-04) - Prórroga de restricción de derechos\|La Gaceta 35218]] del 2020-04-04 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-028-2020 |
 

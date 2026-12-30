@@ -6,7 +6,7 @@ titulo: "DECRETO No. 46-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35247
 gaceta_fecha: "2020-05-09"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35247 (2020-05-09)|La Gaceta 35247]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35247 (2020-05-09) - Reforma Código Penal, artículo 635 +1|La Gaceta 35247]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 46-2020; SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Resolución No. 2360-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200509-35247-2/download"
@@ -21,7 +21,7 @@ huella: "82aecdf4bed3d98c"
 | Tipo de acto | Decreto |
 | Número | 46-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35247 (2020-05-09)\|La Gaceta 35247]] del 2020-05-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35247 (2020-05-09) - Reforma Código Penal, artículo 635 +1\|La Gaceta 35247]] del 2020-05-09 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 46-2020; SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Resolución No. 2360-2019 |
 

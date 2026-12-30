@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-2016"
 emisor: "Dirección de Niñez Adolescencia y Familia DINAF"
 gaceta_numero: 33975
 gaceta_fecha: "2016-03-03"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33975 (2016-03-03)|La Gaceta 33975]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33975 (2016-03-03) - Bachillerato Acelerado para Adultos +1|La Gaceta 33975]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo No. 001-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160303-33975/download"
@@ -21,7 +21,7 @@ huella: "b199f527a1e9777a"
 | Tipo de acto | Acuerdo |
 | Número | 001-2016 |
 | Emisor | Dirección de Niñez Adolescencia y Familia DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33975 (2016-03-03)\|La Gaceta 33975]] del 2016-03-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33975 (2016-03-03) - Bachillerato Acelerado para Adultos +1\|La Gaceta 33975]] del 2016-03-03 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 001-2016 |
 

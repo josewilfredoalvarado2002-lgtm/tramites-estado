@@ -6,7 +6,7 @@ titulo: "DECRETO No. 92-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33660
 gaceta_fecha: "2015-02-17"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33660 (2015-02-17)|La Gaceta 33660]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33660 (2015-02-17) - Ley Reconocimiento de Cotizaciones +1|La Gaceta 33660]]"
 paginas: "A. 1 - 11"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150217-33660/download"
@@ -21,7 +21,7 @@ huella: "198169c141f26204"
 | Tipo de acto | Decreto |
 | Número | 92-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33660 (2015-02-17)\|La Gaceta 33660]] del 2015-02-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33660 (2015-02-17) - Ley Reconocimiento de Cotizaciones +1\|La Gaceta 33660]] del 2015-02-17 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

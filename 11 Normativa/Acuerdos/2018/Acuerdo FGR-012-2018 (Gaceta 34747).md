@@ -6,7 +6,7 @@ titulo: "ACUERDO No. FGR-012-2018"
 emisor: "Ministerio Público Fiscalía General de la República"
 gaceta_numero: 34747
 gaceta_fecha: "2018-09-18"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34747 (2018-09-18)|La Gaceta 34747]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34747 (2018-09-18) - Norma de Supervisión de Cooperativas +2|La Gaceta 34747]]"
 paginas: "A. 31 - 34"
 sumario: "Acuerdo No. FGR-012-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180918-34747/download"
@@ -21,7 +21,7 @@ huella: "acf22da17b2ada8e"
 | Tipo de acto | Acuerdo |
 | Número | FGR-012-2018 |
 | Emisor | Ministerio Público Fiscalía General de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34747 (2018-09-18)\|La Gaceta 34747]] del 2018-09-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34747 (2018-09-18) - Norma de Supervisión de Cooperativas +2\|La Gaceta 34747]] del 2018-09-18 |
 | Páginas | A. 31 - 34 |
 | Según el sumario de La Gaceta | Acuerdo No. FGR-012-2018 |
 

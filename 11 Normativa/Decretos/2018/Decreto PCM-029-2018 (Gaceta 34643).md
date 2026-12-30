@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-029-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34643
 gaceta_fecha: "2018-05-18"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34643 (2018-05-18)|La Gaceta 34643]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34643 (2018-05-18) - Distrito Turístico Joya de los Lagos +1|La Gaceta 34643]]"
 paginas: "A. 10 - 12"
 sumario: "Decreto Ejecutivo número PCM-029-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180518-34643/download"
@@ -21,7 +21,7 @@ huella: "4e7aa1340590b4f2"
 | Tipo de acto | Decreto |
 | Número | PCM-029-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34643 (2018-05-18)\|La Gaceta 34643]] del 2018-05-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34643 (2018-05-18) - Distrito Turístico Joya de los Lagos +1\|La Gaceta 34643]] del 2018-05-18 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-029-2018 |
 

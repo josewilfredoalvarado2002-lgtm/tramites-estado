@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 001-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33736
 gaceta_fecha: "2015-05-22"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33736 (2015-05-22)|La Gaceta 33736]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33736 (2015-05-22) - Comité Asesor de Centros Pedagógicos +2|La Gaceta 33736]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto Ejecutivo Número 001-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150522-33736/download"
@@ -21,7 +21,7 @@ huella: "6c23b35a89abcf6c"
 | Tipo de acto | Decreto |
 | Número | 001-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33736 (2015-05-22)\|La Gaceta 33736]] del 2015-05-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33736 (2015-05-22) - Comité Asesor de Centros Pedagógicos +2\|La Gaceta 33736]] del 2015-05-22 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 001-2015. |
 

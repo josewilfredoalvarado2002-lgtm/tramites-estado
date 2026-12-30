@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 188-2015"
 emisor: "Dirección de Niñez Adolescencia y Familia DINAF"
 gaceta_numero: 33699
 gaceta_fecha: "2015-04-07"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33699 (2015-04-07)|La Gaceta 33699]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33699 (2015-04-07) - Delegación en Secretaría General|La Gaceta 33699]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No. 188-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150407-33699/download"
@@ -21,7 +21,7 @@ huella: "5f8aabe7afbdd75d"
 | Tipo de acto | Acuerdo |
 | Número | 188-2015 |
 | Emisor | Dirección de Niñez Adolescencia y Familia DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33699 (2015-04-07)\|La Gaceta 33699]] del 2015-04-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33699 (2015-04-07) - Delegación en Secretaría General\|La Gaceta 33699]] del 2015-04-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 188-2015 |
 

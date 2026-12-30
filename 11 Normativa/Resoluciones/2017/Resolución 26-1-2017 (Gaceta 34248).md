@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No.26-1/2017.- Sesión No.3658 del 19 de"
 emisor: "Secretaría del Directorio"
 gaceta_numero: 34248
 gaceta_fecha: "2017-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34248 (2017-01-25)|La Gaceta 34248]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34248 (2017-01-25) - Reglamento Decreto 26-2016, tiburón +2|La Gaceta 34248]]"
 paginas: "A. 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170125-34248/download"
@@ -21,7 +21,7 @@ huella: "f10f050f576ab351"
 | Tipo de acto | Resolución |
 | Número | 26-1/2017 |
 | Emisor | Secretaría del Directorio |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34248 (2017-01-25)\|La Gaceta 34248]] del 2017-01-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34248 (2017-01-25) - Reglamento Decreto 26-2016, tiburón +2\|La Gaceta 34248]] del 2017-01-25 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

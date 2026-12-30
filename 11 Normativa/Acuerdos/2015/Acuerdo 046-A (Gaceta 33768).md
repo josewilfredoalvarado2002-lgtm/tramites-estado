@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 046-A"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33768
 gaceta_fecha: "2015-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33768 (2015-06-29)|La Gaceta 33768]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33768 (2015-06-29) - Reglamento Consejo de Ministros Electrónico +3|La Gaceta 33768]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdo Ejecutivo Número 046-A."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150629-33768/download"
@@ -21,7 +21,7 @@ huella: "76b42251bde306de"
 | Tipo de acto | Acuerdo |
 | Número | 046-A |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33768 (2015-06-29)\|La Gaceta 33768]] del 2015-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33768 (2015-06-29) - Reglamento Consejo de Ministros Electrónico +3\|La Gaceta 33768]] del 2015-06-29 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 046-A. |
 

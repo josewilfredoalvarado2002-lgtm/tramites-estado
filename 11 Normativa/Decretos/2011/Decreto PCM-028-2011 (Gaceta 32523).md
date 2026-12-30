@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-028-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32523
 gaceta_fecha: "2011-05-24"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32523 (2011-05-24)|La Gaceta 32523]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32523 (2011-05-24) - Consejo Económico Presidencial +3|La Gaceta 32523]]"
 paginas: "A. 2 - 3"
 sumario: "Decretos Ejecutivos Nos.: PCM-028-2011 y PCM-029-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110524-32523/download"
@@ -21,7 +21,7 @@ huella: "dc77f77349cec00b"
 | Tipo de acto | Decreto |
 | Número | PCM-028-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32523 (2011-05-24)\|La Gaceta 32523]] del 2011-05-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32523 (2011-05-24) - Consejo Económico Presidencial +3\|La Gaceta 32523]] del 2011-05-24 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.: PCM-028-2011 y PCM-029-2011. |
 

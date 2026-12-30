@@ -6,7 +6,7 @@ titulo: "DECRETO No. 64-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35696
 gaceta_fecha: "2021-08-23"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35696 (2021-08-23)|La Gaceta 35696]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35696 (2021-08-23) - Reforma Presupuesto General 2021 +4|La Gaceta 35696]]"
 paginas: "A. 13 - 17"
 sumario: "Decreto No. 64-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210823-35696/download"
@@ -21,7 +21,7 @@ huella: "b2391595af43f706"
 | Tipo de acto | Decreto |
 | Número | 64-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35696 (2021-08-23)\|La Gaceta 35696]] del 2021-08-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35696 (2021-08-23) - Reforma Presupuesto General 2021 +4\|La Gaceta 35696]] del 2021-08-23 |
 | Páginas | A. 13 - 17 |
 | Según el sumario de La Gaceta | Decreto No. 64-2021 |
 

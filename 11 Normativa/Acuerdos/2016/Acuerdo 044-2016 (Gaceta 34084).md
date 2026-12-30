@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 044-2016"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34084
 gaceta_fecha: "2016-07-13"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34084 (2016-07-13)|La Gaceta 34084]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34084 (2016-07-13) - Licencias de importación de cebolla|La Gaceta 34084]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Número 044-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160713-34084/download"
@@ -21,7 +21,7 @@ huella: "1c1ad4262544d821"
 | Tipo de acto | Acuerdo |
 | Número | 044-2016 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34084 (2016-07-13)\|La Gaceta 34084]] del 2016-07-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34084 (2016-07-13) - Licencias de importación de cebolla\|La Gaceta 34084]] del 2016-07-13 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número 044-2016 |
 

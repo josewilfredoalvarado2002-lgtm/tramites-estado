@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 194-2022."
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35882
 gaceta_fecha: "2022-03-25"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35882 (2022-03-25)|La Gaceta 35882]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35882 (2022-03-25) - Nombramiento, Junta Directiva de la ENEE|La Gaceta 35882]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo número 194-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220325-35882/download"
@@ -21,7 +21,7 @@ huella: "00442aa71370c36a"
 | Tipo de acto | Acuerdo |
 | Número | 194-2022 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35882 (2022-03-25)\|La Gaceta 35882]] del 2022-03-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35882 (2022-03-25) - Nombramiento, Junta Directiva de la ENEE\|La Gaceta 35882]] del 2022-03-25 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo número 194-2022 |
 

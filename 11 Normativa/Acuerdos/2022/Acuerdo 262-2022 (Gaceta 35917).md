@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 262-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35917
 gaceta_fecha: "2022-05-07"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35917 (2022-05-07)|La Gaceta 35917]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35917 (2022-05-07) - Cancelación de Secretaria General, Finanzas +2|La Gaceta 35917]]"
 paginas: "A. 2"
 sumario: "Acuerdos Ejecutivos Nos. 261-2022, 262-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220507-35917/download"
@@ -21,7 +21,7 @@ huella: "68055c2919353065"
 | Tipo de acto | Acuerdo |
 | Número | 262-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35917 (2022-05-07)\|La Gaceta 35917]] del 2022-05-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35917 (2022-05-07) - Cancelación de Secretaria General, Finanzas +2\|La Gaceta 35917]] del 2022-05-07 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 261-2022, 262-2022 |
 

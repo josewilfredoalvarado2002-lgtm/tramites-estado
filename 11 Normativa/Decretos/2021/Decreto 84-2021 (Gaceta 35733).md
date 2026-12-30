@@ -6,7 +6,7 @@ titulo: "DECRETO No. 84-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35733
 gaceta_fecha: "2021-09-30"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35733 (2021-09-30)|La Gaceta 35733]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35733 (2021-09-30) - Reforma Reglamento de Tasas del SENASA +2|La Gaceta 35733]]"
 paginas: "A. 5 - 12"
 sumario: "Decreto No. 84-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210930-35733/download"
@@ -21,7 +21,7 @@ huella: "a3caa44899bb65d2"
 | Tipo de acto | Decreto |
 | Número | 84-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35733 (2021-09-30)\|La Gaceta 35733]] del 2021-09-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35733 (2021-09-30) - Reforma Reglamento de Tasas del SENASA +2\|La Gaceta 35733]] del 2021-09-30 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 84-2021 |
 

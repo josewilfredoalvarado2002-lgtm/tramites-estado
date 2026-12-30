@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 004-2021"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 35661
 gaceta_fecha: "2021-07-19"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35661 (2021-07-19)|La Gaceta 35661]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35661 (2021-07-19) - Reglamento de Permisos de Conducir +4|La Gaceta 35661]]"
 paginas: "A. 9 - 10"
 sumario: "Acuerdo Ejecutivo 004-2021, Acuerdo número 1012-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210719-35661/download"
@@ -21,7 +21,7 @@ huella: "a880edb277134b99"
 | Tipo de acto | Acuerdo |
 | Número | 004-2021 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35661 (2021-07-19)\|La Gaceta 35661]] del 2021-07-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35661 (2021-07-19) - Reglamento de Permisos de Conducir +4\|La Gaceta 35661]] del 2021-07-19 |
 | Páginas | A. 9 - 10 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 004-2021, Acuerdo número 1012-2021 |
 

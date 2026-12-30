@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 008-2016"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34045
 gaceta_fecha: "2016-05-28"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34045 (2016-05-28)|La Gaceta 34045]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34045 (2016-05-28) - Reglamento Ley de Centros de Llamadas +3|La Gaceta 34045]]"
 paginas: "A. 3 - 10"
 sumario: "Acuerdos Nos. 090-2015, Acuerdo Ejecutivo 008-2016, 030- 2016, 032-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160528-34045/download"
@@ -21,7 +21,7 @@ huella: "a08ae146c51dd4cb"
 | Tipo de acto | Acuerdo |
 | Número | 008-2016 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34045 (2016-05-28)\|La Gaceta 34045]] del 2016-05-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34045 (2016-05-28) - Reglamento Ley de Centros de Llamadas +3\|La Gaceta 34045]] del 2016-05-28 |
 | Páginas | A. 3 - 10 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 090-2015, Acuerdo Ejecutivo 008-2016, 030- 2016, 032-2016 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO-004-A-2012"
 emisor: "Secretaría de Estado del Despacho Presidencial"
 gaceta_numero: 32831
 gaceta_fecha: "2012-05-28"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32831 (2012-05-28)|La Gaceta 32831]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32831 (2012-05-28) - Manual Planes de Manejo Forestal +6|La Gaceta 32831]]"
 paginas: "A. 12 - 13"
 sumario: "Acuerdo Ejecutivo Número 004-2012.Acuerdo Ejecutivo Número 004-A-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120528-32831/download"
@@ -21,7 +21,7 @@ huella: "5599d77316bcf2d2"
 | Tipo de acto | Acuerdo |
 | Número | 004-A-2012 |
 | Emisor | Secretaría de Estado del Despacho Presidencial |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32831 (2012-05-28)\|La Gaceta 32831]] del 2012-05-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32831 (2012-05-28) - Manual Planes de Manejo Forestal +6\|La Gaceta 32831]] del 2012-05-28 |
 | Páginas | A. 12 - 13 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 004-2012.Acuerdo Ejecutivo Número 004-A-2012. |
 

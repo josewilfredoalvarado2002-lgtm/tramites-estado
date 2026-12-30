@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 782-2011"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32778
 gaceta_fecha: "2012-03-21"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32778 (2012-03-21)|La Gaceta 32778]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32778 (2012-03-21) - Precios de los combustibles (6)|La Gaceta 32778]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdos Nos.: 01-2012, 762-2011,773-2011, 777-2011, 782-2011 y 785-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120321-32778/download"
@@ -21,7 +21,7 @@ huella: "2f40f5873df7a61e"
 | Tipo de acto | Acuerdo |
 | Número | 782-2011 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32778 (2012-03-21)\|La Gaceta 32778]] del 2012-03-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32778 (2012-03-21) - Precios de los combustibles (6)\|La Gaceta 32778]] del 2012-03-21 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 01-2012, 762-2011,773-2011, 777-2011, 782-2011 y 785-2011. |
 

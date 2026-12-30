@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO SETRASS 033-2023"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36174
 gaceta_fecha: "2023-03-08"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36174 (2023-03-08)|La Gaceta 36174]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36174 (2023-03-08) - Derogación Acuerdo 2744 de Salud +1|La Gaceta 36174]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo Ejecutivo Número 75-2023Acuerdo Ejecutivo SETRASS 033-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230308-36174/download"
@@ -21,7 +21,7 @@ huella: "4dc638040b377401"
 | Tipo de acto | Acuerdo |
 | Número | 033-2023 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36174 (2023-03-08)\|La Gaceta 36174]] del 2023-03-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36174 (2023-03-08) - Derogación Acuerdo 2744 de Salud +1\|La Gaceta 36174]] del 2023-03-08 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 75-2023Acuerdo Ejecutivo SETRASS 033-2023 |
 

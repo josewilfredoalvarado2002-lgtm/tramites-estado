@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 30-2024; 
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36655
 gaceta_fecha: "2024-10-02"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36655 (2024-10-02)|La Gaceta 36655]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36655 (2024-10-02) - Prórroga de restricción de derechos|La Gaceta 36655]]"
 paginas: "A. 1 - 16"
 sumario: "Decreto Ejecutivo Número PCM 30-2024; SECRETARÍA DE ESTADO EN EL DESPACHO DE LA PRESIDENCIA: Acuerdo Número-SEP-289-2024, SEP-290-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241002-36655/download"
@@ -21,7 +21,7 @@ huella: "285836aa136e3769"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36655 (2024-10-02)\|La Gaceta 36655]] del 2024-10-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36655 (2024-10-02) - Prórroga de restricción de derechos\|La Gaceta 36655]] del 2024-10-02 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 30-2024; SECRETARÍA DE ESTADO EN EL DESPACHO DE LA PRESIDENCIA: Acuerdo Número-SEP-289-2024, SEP-290-2024 |
 

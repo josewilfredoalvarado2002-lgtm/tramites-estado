@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34890
 gaceta_fecha: "2019-03-08"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34890 (2019-03-08)|La Gaceta 34890]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34890 (2019-03-08) - Reglamento de Comités de Control Interno +2|La Gaceta 34890]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190308-34890/download"
@@ -21,7 +21,7 @@ huella: "4d020e01f766225c"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34890 (2019-03-08)\|La Gaceta 34890]] del 2019-03-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34890 (2019-03-08) - Reglamento de Comités de Control Interno +2\|La Gaceta 34890]] del 2019-03-08 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

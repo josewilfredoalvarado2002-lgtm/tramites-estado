@@ -6,7 +6,7 @@ titulo: "DECRETO No. 13-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34627
 gaceta_fecha: "2018-04-28"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34627 (2018-04-28)|La Gaceta 34627]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34627 (2018-04-28) - Acuerdo con ACNUR, refugiados +5|La Gaceta 34627]]"
 paginas: "A. 92 - 98"
 sumario: "Decreto Nos. 133-2014, 6-2018, 7-2018, 12-2018, 13-2018. SECRETARÍA DE SEGURIDAD: Acuerdo Ejecutivo 008-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180428-34627/download"
@@ -21,7 +21,7 @@ huella: "62433b33691cd6a2"
 | Tipo de acto | Decreto |
 | Número | 13-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34627 (2018-04-28)\|La Gaceta 34627]] del 2018-04-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34627 (2018-04-28) - Acuerdo con ACNUR, refugiados +5\|La Gaceta 34627]] del 2018-04-28 |
 | Páginas | A. 92 - 98 |
 | Según el sumario de La Gaceta | Decreto Nos. 133-2014, 6-2018, 7-2018, 12-2018, 13-2018. SECRETARÍA DE SEGURIDAD: Acuerdo Ejecutivo 008-2018 |
 

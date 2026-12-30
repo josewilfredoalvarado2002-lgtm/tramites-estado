@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-065-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34191
 gaceta_fecha: "2016-11-19"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34191 (2016-11-19)|La Gaceta 34191]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34191 (2016-11-19) - Comisión de Transición del SENASA +1|La Gaceta 34191]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número PCM-065-2016,082-2016; SECRETARIA EJECUTIVA DEL CONSEJO DE MINISTROS Resolución No. R-CM-01-2016,BANCO CENTRAL DE HONDURAS: Acuerdo No. 04/2016; INSTITUTO NACIONAL DECONSERVACIÓN Y DESARROLLOFORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: ComunicadoPATRONATO NACIONAL DE LAINFANCIAPANI"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161119-34191/download"
@@ -21,7 +21,7 @@ huella: "b2704b194ace3ea4"
 | Tipo de acto | Decreto |
 | Número | PCM-065-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34191 (2016-11-19)\|La Gaceta 34191]] del 2016-11-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34191 (2016-11-19) - Comisión de Transición del SENASA +1\|La Gaceta 34191]] del 2016-11-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-065-2016,082-2016; SECRETARIA EJECUTIVA DEL CONSEJO DE MINISTROS Resolución No. R-CM-01-2016,BANCO CENTRAL DE HONDURAS: Acuerdo No. 04/2016; INSTITUTO NACIONAL DECONSERVACIÓN Y DESARROLLOFORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: ComunicadoPATRONATO NACIONAL DE LAINFANCIAPANI |
 

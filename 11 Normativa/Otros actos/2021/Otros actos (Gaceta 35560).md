@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Acuerdo 0156"
 emisor: "SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 gaceta_numero: 35560
 gaceta_fecha: "2021-03-31"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35560 (2021-03-31)|La Gaceta 35560]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35560 (2021-03-31) - Unidad de Ejecución de Proyectos|La Gaceta 35560]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo 0156"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210331-35560/download"
-extraido: "2026-11-14"
-huella: "21665e0db7a08c41"
+extraido: "2026-12-28"
+huella: "0eb96ccf2a7f72ae"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo 0156
@@ -21,11 +21,15 @@ huella: "21665e0db7a08c41"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35560 (2021-03-31)\|La Gaceta 35560]] del 2021-03-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35560 (2021-03-31) - Unidad de Ejecución de Proyectos\|La Gaceta 35560]] del 2021-03-31 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo 0156 |
 
 ## Texto
+
+Secretaría de Infraestructura y Servicios Públicos
+
+ACUERDO 0156
 
 15 de febrero del 2021
 

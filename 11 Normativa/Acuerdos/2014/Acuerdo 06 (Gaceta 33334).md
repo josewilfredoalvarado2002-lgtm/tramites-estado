@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 06"
 emisor: "Corte Suprema de Justicia"
 gaceta_numero: 33334
 gaceta_fecha: "2014-01-21"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33334 (2014-01-21)|La Gaceta 33334]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33334 (2014-01-21) - Juzgado de Letras Seccional de San Lorenzo +1|La Gaceta 33334]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140121-33334/download"
@@ -21,7 +21,7 @@ huella: "e8cc16d2cb0ce626"
 | Tipo de acto | Acuerdo |
 | Número | 06 |
 | Emisor | Corte Suprema de Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33334 (2014-01-21)\|La Gaceta 33334]] del 2014-01-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33334 (2014-01-21) - Juzgado de Letras Seccional de San Lorenzo +1\|La Gaceta 33334]] del 2014-01-21 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

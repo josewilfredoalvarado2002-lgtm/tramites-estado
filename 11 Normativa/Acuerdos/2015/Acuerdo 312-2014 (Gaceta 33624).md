@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 312-2014"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33624
 gaceta_fecha: "2015-01-06"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33624 (2015-01-06)|La Gaceta 33624]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33624 (2015-01-06) - Reforma Reglamento Ley de Zonas Libres +3|La Gaceta 33624]]"
 paginas: "A. 18 - 19"
 sumario: "Acuerdo No. 312-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150106-33624/download"
@@ -21,7 +21,7 @@ huella: "3c45482f23a85a04"
 | Tipo de acto | Acuerdo |
 | Número | 312-2014 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33624 (2015-01-06)\|La Gaceta 33624]] del 2015-01-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33624 (2015-01-06) - Reforma Reglamento Ley de Zonas Libres +3\|La Gaceta 33624]] del 2015-01-06 |
 | Páginas | A. 18 - 19 |
 | Según el sumario de La Gaceta | Acuerdo No. 312-2014. |
 

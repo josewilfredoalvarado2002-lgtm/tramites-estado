@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 092/2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32939
 gaceta_fecha: "2012-10-02"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32939 (2012-10-02)|La Gaceta 32939]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32939 (2012-10-02) - Asignación al Despacho Presidencial +7|La Gaceta 32939]]"
 paginas: "A. 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121002-32939/download"
@@ -21,7 +21,7 @@ huella: "c7234aa520304147"
 | Tipo de acto | Acuerdo |
 | Número | 092/2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32939 (2012-10-02)\|La Gaceta 32939]] del 2012-10-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32939 (2012-10-02) - Asignación al Despacho Presidencial +7\|La Gaceta 32939]] del 2012-10-02 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO-003-2019"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34889
 gaceta_fecha: "2019-03-07"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34889 (2019-03-07)|La Gaceta 34889]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34889 (2019-03-07) - Reclasificación de información reservada +4|La Gaceta 34889]]"
 paginas: "A. 6 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190307-34889/download"
@@ -21,7 +21,7 @@ huella: "49631a4c8c25d83f"
 | Tipo de acto | Acuerdo |
 | Número | 003-2019 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34889 (2019-03-07)\|La Gaceta 34889]] del 2019-03-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34889 (2019-03-07) - Reclasificación de información reservada +4\|La Gaceta 34889]] del 2019-03-07 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 066-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35017
 gaceta_fecha: "2019-08-08"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35017 (2019-08-08)|La Gaceta 35017]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35017 (2019-08-08) - Disposiciones aduaneras con la Unión Europea|La Gaceta 35017]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo número 066-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190808-35017/download"
@@ -21,7 +21,7 @@ huella: "e21f4156cfd73810"
 | Tipo de acto | Acuerdo |
 | Número | 066-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35017 (2019-08-08)\|La Gaceta 35017]] del 2019-08-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35017 (2019-08-08) - Disposiciones aduaneras con la Unión Europea\|La Gaceta 35017]] del 2019-08-08 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo número 066-2019 |
 

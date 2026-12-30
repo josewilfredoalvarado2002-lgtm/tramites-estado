@@ -6,7 +6,7 @@ titulo: "DECRETO No. 25-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33882
 gaceta_fecha: "2015-11-13"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33882 (2015-11-13)|La Gaceta 33882]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33882 (2015-11-13) - Reforma Ley Especial sobre VIH-SIDA +1|La Gaceta 33882]]"
 paginas: "A. 1 - 10"
 sumario: "Decretos Nos.: 25-2015 y 21-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151113-33882/download"
@@ -21,7 +21,7 @@ huella: "54bf65dc6739f8ce"
 | Tipo de acto | Decreto |
 | Número | 25-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33882 (2015-11-13)\|La Gaceta 33882]] del 2015-11-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33882 (2015-11-13) - Reforma Ley Especial sobre VIH-SIDA +1\|La Gaceta 33882]] del 2015-11-13 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Decretos Nos.: 25-2015 y 21-2015 |
 

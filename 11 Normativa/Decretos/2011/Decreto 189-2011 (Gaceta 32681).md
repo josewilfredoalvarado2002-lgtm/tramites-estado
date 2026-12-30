@@ -6,7 +6,7 @@ titulo: "DECRETO No. 189-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32681
 gaceta_fecha: "2011-11-29"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32681 (2011-11-29)|La Gaceta 32681]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32681 (2011-11-29) - Día Nacional del Niño Quemado +2|La Gaceta 32681]]"
 paginas: "A. 3 - 4"
 sumario: "PODER LEGISLATIVO160-2011 Decretar el 6 de enero de cada año, DÍA NACIONAL DEL NIÑO QUEMADO: Decretos Nos.: 181-2011, 189-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111129-32681/download"
@@ -21,7 +21,7 @@ huella: "106ee8232df99dd5"
 | Tipo de acto | Decreto |
 | Número | 189-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32681 (2011-11-29)\|La Gaceta 32681]] del 2011-11-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32681 (2011-11-29) - Día Nacional del Niño Quemado +2\|La Gaceta 32681]] del 2011-11-29 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO160-2011 Decretar el 6 de enero de cada año, DÍA NACIONAL DEL NIÑO QUEMADO: Decretos Nos.: 181-2011, 189-2011. |
 

@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: INSTITUTO NACIONAL PENITENCIARIOLPN-INP
 emisor: "No consta en la fuente"
 gaceta_numero: 37074
 gaceta_fecha: "2026-02-19"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37074 (2026-02-19)|La Gaceta 37074]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37074 (2026-02-19) - Licitación de seguros, INP|La Gaceta 37074]]"
 paginas: "A. 1 - 4"
 sumario: "INSTITUTO NACIONAL PENITENCIARIOLPN-INP-GC-GA-002-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260219-37074/download"
-extraido: "2026-11-14"
-huella: "cd3f922160043b22"
+extraido: "2026-12-28"
+huella: "ff8d645e215b0983"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: INSTITUTO NACIONAL PENITENCIARIOLPN-INP-GC-GA-002-2026
@@ -21,7 +21,7 @@ huella: "cd3f922160043b22"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37074 (2026-02-19)\|La Gaceta 37074]] del 2026-02-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37074 (2026-02-19) - Licitación de seguros, INP\|La Gaceta 37074]] del 2026-02-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | INSTITUTO NACIONAL PENITENCIARIOLPN-INP-GC-GA-002-2026 |
 
@@ -30,8 +30,6 @@ huella: "cd3f922160043b22"
 Instituto Nacional Penitenciario
 
 LPN-INP-GC-GA-002-2026 ADQUISICIÓN DE SERVICIOS DE SEGURO COLECTIVO DE VIDA, GASTOS FÚNEBRES PARA AGENTES PENITENCIARIOS Y PERSONAL ADMINISTRATIVO Y SEGURO PARA LA FLOTA VEHICULAR DEL INSTITUTO NACIONAL PENITENCIARIO PARA EL AÑO 2026 El Instituto Nacional Penitenciario, invita a las empresas interesadas en participar en la Licitación Pública Nacional No. LPN-INP-GC-GA-002-2026, a presentar ofertas selladas en el proceso para la ADQUISICIÓN DE SERVICIOS DE SEGURO COLECTIVO DE VIDA, GASTOS FÚNEBRES PARA AGENTES PENITENCIARIOS Y PERSONAL ADMINISTRATIVO Y SEGURO PARA LA FLOTA VEHICULAR DEL INSTITUTO NACIONAL PENITENCIARIO PARA EL AÑO 2026, mismo que será adjudicado por lotes.
-
-AVANCE
 
 1. El financiamiento para la realización del presente proceso proviene exclusivamente de Fondos Nacionales.
 
@@ -51,7 +49,7 @@ OTHONIEL GROSS CASTILLO
 
 Comisionado Presidente
 
-EMPRESA NACIONAL DE ARTES GRÁFICAS CONOCEMOS DEL TEMA, MÁS DE LO QUE IMAGINAS SOBRE REVISTAS BROCHUR VOLANTES BANNER EMPASTAR LIBROS tus ideas, LAs diseñamos y plasmamos el concepto con creatividad y lo imprimimos al formato que mas te guste www.enag.gob.hn Empresa Nacional de Artes Gráficas gaceta digital@enag.gob.hn www.lagaceta.hn Avance Próxima Edición
+EMPRESA NACIONAL DE ARTES GRÁFICAS CONOCEMOS DEL TEMA, MÁS DE LO QUE IMAGINAS SOBRE REVISTAS BROCHUR VOLANTES BANNER EMPASTAR LIBROS tus ideas, LAs diseñamos y plasmamos el concepto con creatividad y lo imprimimos al formato que mas te guste www.enag.gob.hn www.lagaceta.hn Empresa Nacional de Artes Gráficas gaceta digital@enag.gob.hn Avance Próxima Edición
 
 DECRETA
 

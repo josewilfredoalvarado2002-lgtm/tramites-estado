@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 122-2022"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36075
 gaceta_fecha: "2022-11-12"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36075 (2022-11-12)|La Gaceta 36075]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36075 (2022-11-12) - Gastos de instalación, Oficina de Ginebra (2)|La Gaceta 36075]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdos Ministeriales No. 121-2022,122-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221112-36075/download"
@@ -21,7 +21,7 @@ huella: "6f3a8ab4e66f9c18"
 | Tipo de acto | Acuerdo |
 | Número | 122-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36075 (2022-11-12)\|La Gaceta 36075]] del 2022-11-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36075 (2022-11-12) - Gastos de instalación, Oficina de Ginebra (2)\|La Gaceta 36075]] del 2022-11-12 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales No. 121-2022,122-2022 |
 

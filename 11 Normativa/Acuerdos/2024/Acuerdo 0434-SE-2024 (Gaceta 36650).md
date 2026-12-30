@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0434-SE-2024"
 emisor: "Secretaría de Estado en el Despacho de Educación"
 gaceta_numero: 36650
 gaceta_fecha: "2024-09-26"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36650 (2024-09-26)|La Gaceta 36650]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36650 (2024-09-26) - Reforma Reglamento del Presupuesto +7|La Gaceta 36650]]"
 paginas: "A. 9 - 13"
 sumario: "Acuerdos Nos. 0214-SE-2024, 0434-SE-2024, 0435-SE-2024, 0464-SE-2024, 0747-SE-2024, 0748-SE-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240926-36650/download"
@@ -21,7 +21,7 @@ huella: "5e2b37c7a88365e0"
 | Tipo de acto | Acuerdo |
 | Número | 0434-SE-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36650 (2024-09-26)\|La Gaceta 36650]] del 2024-09-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36650 (2024-09-26) - Reforma Reglamento del Presupuesto +7\|La Gaceta 36650]] del 2024-09-26 |
 | Páginas | A. 9 - 13 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 0214-SE-2024, 0434-SE-2024, 0435-SE-2024, 0464-SE-2024, 0747-SE-2024, 0748-SE-2024 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 131-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 36084
 gaceta_fecha: "2022-11-23"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36084 (2022-11-23)|La Gaceta 36084]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36084 (2022-11-23) - Delegaciones (2)|La Gaceta 36084]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ministerial No. 131-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221123-36084/download"
@@ -21,7 +21,7 @@ huella: "41ccb554d56dc96d"
 | Tipo de acto | Acuerdo |
 | Número | 131-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36084 (2022-11-23)\|La Gaceta 36084]] del 2022-11-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36084 (2022-11-23) - Delegaciones (2)\|La Gaceta 36084]] del 2022-11-23 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 131-2022 |
 

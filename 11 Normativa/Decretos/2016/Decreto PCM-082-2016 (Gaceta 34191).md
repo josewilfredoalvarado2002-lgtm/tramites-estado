@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-082-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34191
 gaceta_fecha: "2016-11-19"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34191 (2016-11-19)|La Gaceta 34191]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34191 (2016-11-19) - Comisión de Transición del SENASA +1|La Gaceta 34191]]"
 paginas: "A. 4 - 36"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161119-34191/download"
@@ -21,7 +21,7 @@ huella: "4288ed22cd8e685f"
 | Tipo de acto | Decreto |
 | Número | PCM-082-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34191 (2016-11-19)\|La Gaceta 34191]] del 2016-11-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34191 (2016-11-19) - Comisión de Transición del SENASA +1\|La Gaceta 34191]] del 2016-11-19 |
 | Páginas | A. 4 - 36 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

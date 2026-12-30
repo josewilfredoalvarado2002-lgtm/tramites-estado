@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-058-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35059
 gaceta_fecha: "2019-09-26"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35059 (2019-09-26)|La Gaceta 35059]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35059 (2019-09-26) - Contratación directa del SAR +2|La Gaceta 35059]]"
 paginas: "A. 5 - 12"
 sumario: "Decreto Ejecutivo número PCM-058-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190926-35059/download"
@@ -21,7 +21,7 @@ huella: "5043544209581302"
 | Tipo de acto | Decreto |
 | Número | PCM-058-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35059 (2019-09-26)\|La Gaceta 35059]] del 2019-09-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35059 (2019-09-26) - Contratación directa del SAR +2\|La Gaceta 35059]] del 2019-09-26 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-058-2019 |
 

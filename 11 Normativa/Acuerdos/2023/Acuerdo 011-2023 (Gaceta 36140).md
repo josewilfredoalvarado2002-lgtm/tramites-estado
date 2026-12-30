@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 011-2023"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO"
 gaceta_numero: 36140
 gaceta_fecha: "2023-01-27"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36140 (2023-01-27)|La Gaceta 36140]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36140 (2023-01-27) - Gastos de instalación, Oficina de Ginebra|La Gaceta 36140]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial No. 011-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230127-36140/download"
@@ -21,7 +21,7 @@ huella: "1764a9729643d559"
 | Tipo de acto | Acuerdo |
 | Número | 011-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36140 (2023-01-27)\|La Gaceta 36140]] del 2023-01-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36140 (2023-01-27) - Gastos de instalación, Oficina de Ginebra\|La Gaceta 36140]] del 2023-01-27 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 011-2023 |
 

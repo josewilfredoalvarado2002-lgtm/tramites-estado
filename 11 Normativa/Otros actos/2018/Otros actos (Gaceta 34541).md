@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Acuerdos Ejecutivos Nos. 640-2017 y 686
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34541
 gaceta_fecha: "2018-01-13"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34541 (2018-01-13)|La Gaceta 34541]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34541 (2018-01-13) - Escrituras de traspaso, Procuraduría|La Gaceta 34541]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Ejecutivos Nos. 640-2017 y 686."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180113-34541/download"
-extraido: "2026-11-15"
-huella: "29a7a4437ae31dae"
+extraido: "2026-12-28"
+huella: "d8ac38d0b64e6292"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdos Ejecutivos Nos. 640-2017 y 686.
@@ -21,13 +21,13 @@ huella: "29a7a4437ae31dae"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34541 (2018-01-13)\|La Gaceta 34541]] del 2018-01-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34541 (2018-01-13) - Escrituras de traspaso, Procuraduría\|La Gaceta 34541]] del 2018-01-13 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 640-2017 y 686. |
 
 ## Texto
 
-acuerdo EJECUTIVO No. 640-2017 Tegucigalpa, M.D.C., 6 de noviembre del año 2017 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+Secretaría de Finanzas acuerdo EJECUTIVO No. 640-2017 Tegucigalpa, M.D.C., 6 de noviembre del año 2017 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
 
 CONSIDERANDO: Que de conformidad a los numerales 2 y 11 del Artículo 245 de la Constitución de la República, corresponde al Presidente de la República entre otras atribuciones, dirigir la política general del Estado, emitir los acuerdos, Decretos y expedir reglamentos y resoluciones conforme a la Ley.
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 037-2018"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34928
 gaceta_fecha: "2019-04-25"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34928 (2019-04-25)|La Gaceta 34928]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34928 (2019-04-25) - Amnistía Tributaria y Aduanera +4|La Gaceta 34928]]"
 paginas: "A. 5 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190425-34928/download"
@@ -21,7 +21,7 @@ huella: "569fd2ecbc8075f3"
 | Tipo de acto | Acuerdo |
 | Número | 037-2018 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34928 (2019-04-25)\|La Gaceta 34928]] del 2019-04-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34928 (2019-04-25) - Amnistía Tributaria y Aduanera +4\|La Gaceta 34928]] del 2019-04-25 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

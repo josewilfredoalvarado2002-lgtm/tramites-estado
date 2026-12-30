@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 060-2017"
 emisor: "Secretaría de Estado en los y Ganadería"
 gaceta_numero: 34302
 gaceta_fecha: "2017-03-29"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34302 (2017-03-29)|La Gaceta 34302]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34302 (2017-03-29) - Contratos de consultoría en emergencia +7|La Gaceta 34302]]"
 paginas: "A. 9 - 11"
 sumario: "Acuerdos números 056-2017, 057-2017, 058-2017, 060-2017, 061-2017, 062-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170329-34302/download"
@@ -21,7 +21,7 @@ huella: "27071c2046efcc9a"
 | Tipo de acto | Acuerdo |
 | Número | 060-2017 |
 | Emisor | Secretaría de Estado en los y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34302 (2017-03-29)\|La Gaceta 34302]] del 2017-03-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34302 (2017-03-29) - Contratos de consultoría en emergencia +7\|La Gaceta 34302]] del 2017-03-29 |
 | Páginas | A. 9 - 11 |
 | Según el sumario de La Gaceta | Acuerdos números 056-2017, 057-2017, 058-2017, 060-2017, 061-2017, 062-2017. |
 

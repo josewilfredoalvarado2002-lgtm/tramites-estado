@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33252
 gaceta_fecha: "2013-10-14"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33252 (2013-10-14)|La Gaceta 33252]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33252 (2013-10-14) - Reforma Disposiciones del Presupuesto 2013 +2|La Gaceta 33252]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131014-33252/download"
@@ -21,7 +21,7 @@ huella: "1a574ad48aefe0d4"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33252 (2013-10-14)\|La Gaceta 33252]] del 2013-10-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33252 (2013-10-14) - Reforma Disposiciones del Presupuesto 2013 +2\|La Gaceta 33252]] del 2013-10-14 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

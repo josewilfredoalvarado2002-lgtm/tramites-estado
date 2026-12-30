@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33447
 gaceta_fecha: "2014-06-07"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33447 (2014-06-07)|La Gaceta 33447]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33447 (2014-06-07) - Tratado de Libre Comercio con Canadá +1|La Gaceta 33447]]"
 paginas: "A. 3 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140607-33447/download"
@@ -21,7 +21,7 @@ huella: "0883c5002efdf3bd"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33447 (2014-06-07)\|La Gaceta 33447]] del 2014-06-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33447 (2014-06-07) - Tratado de Libre Comercio con Canadá +1\|La Gaceta 33447]] del 2014-06-07 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-02-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33367
 gaceta_fecha: "2014-02-28"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33367 (2014-02-28)|La Gaceta 33367]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33367 (2014-02-28) - Reorganización de la Administración Pública +5|La Gaceta 33367]]"
 paginas: "A. 112 - 113"
 sumario: "PODER EJECUTIVODECRETOS EJECUTIVOS NÚMEROS: PCM-02-2014, PCM-03-2014 y PCM-04-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140228-33367/download"
@@ -21,7 +21,7 @@ huella: "82927e1f686a4e62"
 | Tipo de acto | Decreto |
 | Número | PCM-02-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33367 (2014-02-28)\|La Gaceta 33367]] del 2014-02-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33367 (2014-02-28) - Reorganización de la Administración Pública +5\|La Gaceta 33367]] del 2014-02-28 |
 | Páginas | A. 112 - 113 |
 | Según el sumario de La Gaceta | PODER EJECUTIVODECRETOS EJECUTIVOS NÚMEROS: PCM-02-2014, PCM-03-2014 y PCM-04-2014. |
 

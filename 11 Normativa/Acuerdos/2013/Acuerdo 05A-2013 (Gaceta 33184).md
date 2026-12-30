@@ -6,7 +6,7 @@ titulo: "ACUERDO 05A-2013"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS YVIDA SILVESTRE"
 gaceta_numero: 33184
 gaceta_fecha: "2013-07-24"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33184 (2013-07-24)|La Gaceta 33184]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33184 (2013-07-24) - Contrato comercial Salud-VAMED 21-2012 +3|La Gaceta 33184]]"
 paginas: "A. 39 - 42"
 sumario: "Acuerdo No. 05A-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130724-33184/download"
@@ -21,7 +21,7 @@ huella: "08031946e66aef48"
 | Tipo de acto | Acuerdo |
 | Número | 05A-2013 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS YVIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33184 (2013-07-24)\|La Gaceta 33184]] del 2013-07-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33184 (2013-07-24) - Contrato comercial Salud-VAMED 21-2012 +3\|La Gaceta 33184]] del 2013-07-24 |
 | Páginas | A. 39 - 42 |
 | Según el sumario de La Gaceta | Acuerdo No. 05A-2013. |
 

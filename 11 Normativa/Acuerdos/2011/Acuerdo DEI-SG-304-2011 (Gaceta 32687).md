@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DEI-SG-304-2011"
 emisor: "Dirección Ejecutiva de Ingresos “DEI”"
 gaceta_numero: 32687
 gaceta_fecha: "2011-12-06"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32687 (2011-12-06)|La Gaceta 32687]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32687 (2011-12-06) - Unidad de Recurso de Reposición de la DEI|La Gaceta 32687]]"
 paginas: "A. 1 - 4"
 sumario: "DIRECCIÓN EJECUTIVA DE INGRESOS “DEI”.DEI-SG-304-2011 Acuerda: Crear la Unidad de Recurso deReposición de la Administración deGrandes Contribuyentes de la Dirección Ejecutiva de Ingresos, dependiente directamente de la Dirección Adjunta de Rentas."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111206-32687/download"
@@ -21,7 +21,7 @@ huella: "3aa3295f663717ea"
 | Tipo de acto | Acuerdo |
 | Número | DEI-SG-304-2011 |
 | Emisor | Dirección Ejecutiva de Ingresos “DEI” |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32687 (2011-12-06)\|La Gaceta 32687]] del 2011-12-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32687 (2011-12-06) - Unidad de Recurso de Reposición de la DEI\|La Gaceta 32687]] del 2011-12-06 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | DIRECCIÓN EJECUTIVA DE INGRESOS “DEI”.DEI-SG-304-2011 Acuerda: Crear la Unidad de Recurso deReposición de la Administración deGrandes Contribuyentes de la Dirección Ejecutiva de Ingresos, dependiente directamente de la Dirección Adjunta de Rentas. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 158-2023"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36332
 gaceta_fecha: "2023-09-12"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36332 (2023-09-12)|La Gaceta 36332]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36332 (2023-09-12) - Interventores del Sistema Penitenciario +23|La Gaceta 36332]]"
 paginas: "A. 9"
 sumario: "Acuerdos Ejecutivos Nos. 106-2023, 125-2023, 133-2023, 134-2023, 140-2023, 150-2023, 155-2023, 157-2023, 158-2023, 175-2023, 176-2023, 180-2023, 181-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230912-36332/download"
@@ -21,7 +21,7 @@ huella: "9ce4e4a7aa9d85ba"
 | Tipo de acto | Acuerdo |
 | Número | 158-2023 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36332 (2023-09-12)\|La Gaceta 36332]] del 2023-09-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36332 (2023-09-12) - Interventores del Sistema Penitenciario +23\|La Gaceta 36332]] del 2023-09-12 |
 | Páginas | A. 9 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 106-2023, 125-2023, 133-2023, 134-2023, 140-2023, 150-2023, 155-2023, 157-2023, 158-2023, 175-2023, 176-2023, 180-2023, 181-2023 |
 

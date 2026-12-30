@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 319-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37130
 gaceta_fecha: "2026-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37130 (2026-04-30)|La Gaceta 37130]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37130 (2026-04-30) - Reforma Presupuesto General 2026 +4|La Gaceta 37130]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 319-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260430-37130/download"
@@ -21,7 +21,7 @@ huella: "a3842bd3b55ff386"
 | Tipo de acto | Acuerdo |
 | Número | 319-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37130 (2026-04-30)\|La Gaceta 37130]] del 2026-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37130 (2026-04-30) - Reforma Presupuesto General 2026 +4\|La Gaceta 37130]] del 2026-04-30 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 319-2026 |
 

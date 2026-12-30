@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 340-2022"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35960
 gaceta_fecha: "2022-06-27"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35960 (2022-06-27)|La Gaceta 35960]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35960 (2022-06-27) - Estabilización de precios de combustibles +4|La Gaceta 35960]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdos Ejecutivos Nos. 336-2022, 339-2022, 340-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220627-35960/download"
@@ -21,7 +21,7 @@ huella: "adbf3ca73bb2d46c"
 | Tipo de acto | Acuerdo |
 | Número | 340-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35960 (2022-06-27)\|La Gaceta 35960]] del 2022-06-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35960 (2022-06-27) - Estabilización de precios de combustibles +4\|La Gaceta 35960]] del 2022-06-27 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 336-2022, 339-2022, 340-2022 |
 

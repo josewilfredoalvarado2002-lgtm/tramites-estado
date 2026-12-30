@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Reglamento Interno Electoral de la Cám
 emisor: "No consta en la fuente"
 gaceta_numero: 32678
 gaceta_fecha: "2011-11-25"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32678 (2011-11-25)|La Gaceta 32678]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32678 (2011-11-25) - Reglamento Electoral de la CHICO|La Gaceta 32678]]"
 paginas: "A. 1 - 4"
 sumario: "Reglamento Interno Electoral de la CámaraHondureña de la Industria de la Construcción."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111125-32678/download"
@@ -21,7 +21,7 @@ huella: "59b8040da5a386c4"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32678 (2011-11-25)\|La Gaceta 32678]] del 2011-11-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32678 (2011-11-25) - Reglamento Electoral de la CHICO\|La Gaceta 32678]] del 2011-11-25 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Reglamento Interno Electoral de la CámaraHondureña de la Industria de la Construcción. |
 

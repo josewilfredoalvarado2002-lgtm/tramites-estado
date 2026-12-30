@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34071
 gaceta_fecha: "2016-06-28"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34071 (2016-06-28)|La Gaceta 34071]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34071 (2016-06-28) - Bancos de materiales, El Progreso +2|La Gaceta 34071]]"
 paginas: "A. 7 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160628-34071/download"
@@ -21,7 +21,7 @@ huella: "95e9d63e43b9a11b"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34071 (2016-06-28)\|La Gaceta 34071]] del 2016-06-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34071 (2016-06-28) - Bancos de materiales, El Progreso +2\|La Gaceta 34071]] del 2016-06-28 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

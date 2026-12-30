@@ -6,12 +6,12 @@ titulo: "ACUERDO CREE-83-2024"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 36642
 gaceta_fecha: "2024-09-17"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36642 (2024-09-17)|La Gaceta 36642]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36642 (2024-09-17) - Reforma Reglamento Tarifas Provisionales +1|La Gaceta 36642]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo CREE-83-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240917-36642/download"
-extraido: "2026-11-14"
-huella: "4674351f4ef1da96"
+extraido: "2026-12-28"
+huella: "0f08865f35854455"
 ---
 <!-- portal:inicio -->
 # ACUERDO CREE-83-2024
@@ -21,7 +21,7 @@ huella: "4674351f4ef1da96"
 | Tipo de acto | Acuerdo |
 | Número | CREE-83-2024 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36642 (2024-09-17)\|La Gaceta 36642]] del 2024-09-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36642 (2024-09-17) - Reforma Reglamento Tarifas Provisionales +1\|La Gaceta 36642]] del 2024-09-17 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo CREE-83-2024 |
 
@@ -99,9 +99,9 @@ Los Contratos Tipo B son aquellos contratos que suscriba la ENEE que resulten de
 
 Por otro lado, el costo de energía previsto en el mercado de oportunidad se compone de la energía que surge de la diferencia entre la demanda total prevista para los usuarios de la ENEE y la energía total prevista en los contratos de la misma, y del costo marginal horario.
 
-El Costo Base de Energía se determina mediante la siguiente ecuación:
+El Costo Base de Energía se determina mediante la siguiente ecuación: 𝑛𝑛𝑛𝑛 12 12 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶ℎ= ෍෍൫𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝑗𝑗𝑗𝑗,𝑚𝑚𝑚𝑚,ℎ∗𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝑗𝑗𝑗𝑗,𝑚𝑚𝑚𝑚,ℎ൯ 𝑘𝑘𝑘𝑘 12 + ෍෍൫𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐸𝐸𝐸𝐸𝐶𝐶𝐶𝐶𝑗𝑗𝑗𝑗,𝑚𝑚𝑚𝑚,ℎ∗𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝑗𝑗𝑗𝑗,𝑚𝑚𝑚𝑚,ℎ൯ 𝑗𝑗𝑗𝑗=1 𝑚𝑚𝑚𝑚=1 𝑚𝑚𝑚𝑚=1 Donde:
 
-+ ෍෍൫𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐸𝐸𝐸𝐸𝐶𝐶𝐶𝐶𝑗𝑗𝑗𝑗,𝑚𝑚𝑚𝑚,ℎ∗𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝑗𝑗𝑗𝑗,𝑚𝑚𝑚𝑚,ℎ൯ 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶ℎ 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐸𝐸𝐸𝐸𝐸𝐸𝑗𝑗𝑗𝑚𝑚𝑚𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 es el Costo Base de Energía previsto para el año y por bloque horario h, expresado en USD.
+𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶ℎ 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐸𝐸𝐸𝐸𝐸𝐸𝑗𝑗𝑗𝑚𝑚𝑚𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 + ෍𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶ℎ,𝑚𝑚𝑚𝑚 𝑗𝑗𝑗𝑗=1 𝑚𝑚𝑚𝑚=1 es el Costo Base de Energía previsto para el año y por bloque horario h, expresado en USD.
 
 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝑗𝑗𝑗𝑗,𝑚𝑚𝑚𝑚,ℎ 𝐶𝐶𝐶𝐶𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝑗𝑗𝑗𝑗 𝐶𝐶𝐶𝐸𝐸𝐸𝐸𝐸𝐸𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐸𝐸𝐸𝐸𝐸𝐸 es la cantidad de energía prevista para el para el mes m y bloque horario h, expresada en MWh.
 

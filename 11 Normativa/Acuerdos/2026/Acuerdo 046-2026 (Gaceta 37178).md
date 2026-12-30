@@ -6,12 +6,12 @@ titulo: "ACUERDO SDN No. 046-2026"
 emisor: "Secretaría de Estado en el Despacho de Defensa Nacional"
 gaceta_numero: 37178
 gaceta_fecha: "2026-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37178 (2026-06-26)|La Gaceta 37178]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37178 (2026-06-26) - Ley de Fortalecimiento Agroindustrial +3|La Gaceta 37178]]"
 paginas: "A. 1 - 59"
 sumario: "Acuerdo SDN No. 046-2026, SDN No. 047-2026, SDN No. 050-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260626-37178/download"
-extraido: "2026-11-09"
-huella: "e2b50826bd83b921"
+extraido: "2026-12-28"
+huella: "74597a9b7af4c9bc"
 ---
 <!-- portal:inicio -->
 # ACUERDO SDN No. 046-2026
@@ -21,7 +21,7 @@ huella: "e2b50826bd83b921"
 | Tipo de acto | Acuerdo |
 | Número | 046-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37178 (2026-06-26)\|La Gaceta 37178]] del 2026-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37178 (2026-06-26) - Ley de Fortalecimiento Agroindustrial +3\|La Gaceta 37178]] del 2026-06-26 |
 | Páginas | A. 1 - 59 |
 | Según el sumario de La Gaceta | Acuerdo SDN No. 046-2026, SDN No. 047-2026, SDN No. 050-2026 |
 
@@ -1431,35 +1431,35 @@ AUTORIDAD QUE CONOCERÁ
 
 DESCRIPCIÓN DE LA FALTA DEMÉRITOS
 
-1 Omitir honores a la Bandera o Himno Nacional 3-5 Juzgado de Instrucción 2 No estar preparado para realizar prueba física sin causa justificada 3-5 Juzgado de Instrucción 3 Promover rifas no autorizadas 3-5 Juzgado de Instrucción Militar 4 Permitir o violar las disposiciones establecidas en el PON del Cuerpo, Ala o Cubierta de Alumnos 5 Evadir el deporte y educación física 3-5 Juzgado de Instrucción Militar 6 Solicitar/otorgar dinero con intereses 3-5 Juzgado de Instrucción Militar 7 Quebrantar las normas o procedimientos al momento de recibir armas o municiones.
+1 Omitir honores a la Bandera o Himno Nacional 3-5 Juzgado de Instrucción Militar 2 No estar preparado para realizar prueba física sin causa justificada 3-5 Juzgado de Instrucción Militar 3 Promover rifas no autorizadas 3-5 Juzgado de Instrucción Militar 4 Permitir o violar las disposiciones establecidas en el PON del Cuerpo, Ala o Cubierta de Alumnos 3-5 Juzgado de Instrucción Militar 5 Evadir el deporte y educación física 3-5 Juzgado de Instrucción Militar 6 Solicitar/otorgar dinero con intereses 3-5 Juzgado de Instrucción Militar 7 Quebrantar las normas o procedimientos al momento de recibir armas o municiones.
 
-3-5 Juzgado de Instrucción 8 Llegar de 1-10 minutos tarde a un horario académico o actividad programada, no imputable al mismo.
+3-5 Juzgado de Instrucción Militar 8 Llegar de 1-10 minutos tarde a un horario académico o actividad programada, no imputable al mismo.
 
-9 Permitir ser tratado de "vos o de tú" por un subalterno.
+3-5 Juzgado de Instrucción Militar 9 Permitir ser tratado de "vos o de tú" por un subalterno.
 
-3-5 Juzgado de Instrucción No
+3-5 Juzgado de Instrucción Militar No
 
 AUTORIDAD
 
 .
 
-DESCRIPCIÓN DE LA FALTA DEMÉRITOS
+DESCRIPCIÓN DE LA FALTA DEMÉRITOS QUE CONOCERÁ
 
 10 Usar el uniforme para actos no reglamentarios, sin la debida autorización.
 
-3-5 Juzgado de Instrucción 5 - 3 .r oir e p u S n u a elrit n e M 1 1 Juzgado de Instrucción Militar 12 Fumar en áreas no autorizadas en la Escuela de Capacitación de Suboficiales.
+3-5 Juzgado de Instrucción Militar 5 - 3 .r oir e p u S n u a elrit n e M 1 1 Juzgado de Instrucción Militar 12 Fumar en áreas no autorizadas en la Escuela de Capacitación de Suboficiales.
 
-3-5 Juzgado de Instrucción 13 Ocultar, encubrir o falsear la verdad en cualquier acto del deber.
+3-5 Juzgado de Instrucción Militar 13 Ocultar, encubrir o falsear la verdad en cualquier acto del deber.
 
-3-5 Juzgado de Instrucción 14 No presentarse a recibir servicio de administrador de aula, sin justificación.
+3-5 Juzgado de Instrucción Militar 14 No presentarse a recibir servicio de administrador de aula, sin justificación.
 
-3-5 Juzgado de Instrucción 15 Alterar turno de servicio de administrador de aula, sin autorización.
+3-5 Juzgado de Instrucción Militar 15 Alterar turno de servicio de administrador de aula, sin autorización.
 
-3-5 Juzgado de Instrucción 16 Faltar, abandonar o evadir una Capacitación o actividad programada 3-5 Juzgado de Instrucción 17 No seguir la cadena de mando 3-5 Juzgado de Instrucción Militar 18 Solicitar permiso mediante engaño 3-5 Juzgado de Instrucción Militar 19 Inexactitud en el cumplimiento de sus obligaciones reglamentarias estipuladas en este reglamento 20 No reportar que porta su arma debidamente legalizada dentro de la Escuela de Capacitación.
+3-5 Juzgado de Instrucción Militar 16 Faltar, abandonar o evadir una Capacitación o actividad programada 3-5 Juzgado de Instrucción Militar 17 No seguir la cadena de mando 3-5 Juzgado de Instrucción Militar 18 Solicitar permiso mediante engaño 3-5 Juzgado de Instrucción Militar 19 Inexactitud en el cumplimiento de sus obligaciones reglamentarias estipuladas en este reglamento 3-5 Juzgado de Instrucción Militar 20 No reportar que porta su arma debidamente legalizada dentro de la Escuela de Capacitación.
 
-21 Abandonar el aula de clases sin autorización del instructor.
+3-5 Juzgado de Instrucción Militar 21 Abandonar el aula de clases sin autorización del instructor.
 
-3-5 Juzgado de Instrucción No
+3-5 Juzgado de Instrucción Militar No
 
 AUTORIDAD QUE CONOCERÁ
 
@@ -1471,23 +1471,23 @@ DESCRIPCIÓN DE LA FALTA DEMÉRITOS
 
 3-5 Juzgado de Instrucción Militar 23 Hacer comentarios inapropiados contra el país de un alumno extranjero.
 
-3-5 Juzgado de Instrucción 24 Satisfacer necesidades fisiológicas en lugares inapropiados.
+3-5 Juzgado de Instrucción Militar 24 Satisfacer necesidades fisiológicas en lugares inapropiados.
 
-3-5 Juzgado de Instrucción 25 Uniforme roto.
+3-5 Juzgado de Instrucción Militar 25 Uniforme roto.
 
-3-5 Juzgado de Instrucción Militar 3-5 Juzgado de Instrucción 26 Dañar bienes del Estado (muebles, inmuebles, material didáctico, libros entre otros) 27 No cumplir con sus tareas académicas.
+3-5 Juzgado de Instrucción Militar 3-5 Juzgado de Instrucción 26 Dañar bienes del Estado (muebles, inmuebles, material didáctico, libros entre otros) Militar 27 No cumplir con sus tareas académicas.
 
 3-5 Juzgado de Instrucción Militar 28 Ingresar a redes sociales sin autorización, en horas clase.
 
-3-5 Juzgado de Instrucción 29 Tomarse atribuciones que no corresponden.
+3-5 Juzgado de Instrucción Militar 29 Tomarse atribuciones que no corresponden.
 
 3-5 Juzgado de Instrucción Militar 30 Manchar el libro autorizado para uso de servicio de administrador de aula.
 
-3-5 Juzgado de Instrucción 31 Familiarizarse con el interés de obtener u otorgar beneficios con personal de Cadetes, Tropa, Auxiliares y Personal Civil.
+3-5 Juzgado de Instrucción Militar 31 Familiarizarse con el interés de obtener u otorgar beneficios con personal de Cadetes, Tropa, Auxiliares y Personal Civil.
 
-32 Tratar de sorprender o engañar a un superior al reportar novedades (jefe de curso).
+3-5 Juzgado de Instrucción Militar 32 Tratar de sorprender o engañar a un superior al reportar novedades (jefe de curso).
 
-3-5 Juzgado de Instrucción 33 Evadir una sanción.
+3-5 Juzgado de Instrucción Militar 33 Evadir una sanción.
 
 3-5 Juzgado de Instrucción Militar No
 
@@ -1499,37 +1499,39 @@ DESCRIPCIÓN DE LA FALTA DEMÉRITOS
 
 34 No atender el llamado en casos de emergencia nacional durante su fin de semana libre o permiso especial.
 
+QUE CONOCERÁ
+
 3-5 Juzgado de Instrucción Militar 35 Hacer ajustes al uniforme que son contrarios a lo reglamentado.
 
-3-5 Juzgado de Instrucción 36 Daños por negligencia al armamento, municiones, explosivos y equipo individual asignado.
+3-5 Juzgado de Instrucción Militar 36 Daños por negligencia al armamento, municiones, explosivos y equipo individual asignado.
 
-Extralimitarse de permiso, o salida de fin de semana por un periodo de uno (1) a treinta
+3-5 Juzgado de Instrucción Militar Extralimitarse de permiso, o salida de fin de semana por un periodo de uno (1) a treinta
 
 (30) minutos, sin la justificación debidamente comprobada.
 
-38 Dar declaraciones a los medios escritos y hablados sin autorización.
+37 3-5 Juzgado de Instrucción Militar 38 Dar declaraciones a los medios escritos y hablados sin autorización.
 
-3-5 Juzgado de Instrucción Utilizar subalternos para realizar actividades personales tales como: planchar, lavar uniformes, pulir el equipo asignado, entre otros.
+3-5 Juzgado de Instrucción Militar Utilizar subalternos para realizar actividades personales tales como: planchar, lavar uniformes, pulir el equipo asignado, entre otros.
 
-40 Manifestar disgusto a las órdenes dadas en el cumplimiento de sus deberes y obligaciones.
+39 3-5 Juzgado de Instrucción Militar 40 Manifestar disgusto a las órdenes dadas en el cumplimiento de sus deberes y obligaciones.
 
-3-5 Juzgado de Instrucción 41 Discutir disposiciones legítimas de un superior 3-5 Juzgado de Instrucción 42 No acudir al llamado de un superior.
+3-5 Juzgado de Instrucción Militar 41 Discutir disposiciones legítimas de un superior 3-5 Juzgado de Instrucción Militar 42 No acudir al llamado de un superior.
 
 3-5 Juzgado de Instrucción Militar 43 Infringir una orden militar licita.
 
 3-5 Juzgado de Instrucción Militar 44 Negarse a declarar al ser citado para testificar.
 
-3-5 Juzgado de Instrucción No
+3-5 Juzgado de Instrucción Militar No
 
 AUTORIDAD
 
 .
 
-DESCRIPCIÓN DE LA FALTA DEMÉRITOS
+DESCRIPCIÓN DE LA FALTA DEMÉRITOS QUE CONOCERÁ
 
 45 Hacer insinuaciones, gestos o provocaciones para una relación amorosa.
 
-3-5 Juzgado de Instrucción 46 Irrespeto al Jefe de Curso.
+3-5 Juzgado de Instrucción Militar 46 Irrespeto al Jefe de Curso.
 
 3-5 Juzgado de Instrucción Militar 47 Ausentarse de un examen sin autorización.
 
@@ -1537,49 +1539,49 @@ DESCRIPCIÓN DE LA FALTA DEMÉRITOS
 
 49 Salir con fin de semana, habiéndosele notificado verbal o por escrito de una actividad programada.
 
-3-5 Juzgado de Instrucción Militar 50 Desobediencia o insubordinación manifiesta.
+3-5 Juzgado de Instrucción Militar 3-5 Juzgado de Instrucción Militar 50 Desobediencia o insubordinación manifiesta.
 
 3-5 Juzgado de Instrucción Militar 51 Visitar (entrar) al dormitorio del sexo opuesto, sin justificación.
 
-3-5 Juzgado de Instrucción 52 Formar parte o asistir a reuniones de partidos políticos 3-5 Juzgado de Instrucción
+3-5 Juzgado de Instrucción Militar 52 Formar parte o asistir a reuniones de partidos políticos 3-5 Juzgado de Instrucción
 
 #### Artículo 95
 
 ARTÍCULO 95.- Faltas Graves:
 
-1. Juzgado de Instrucción Militar
-
-AUTORIDAD
-
-.
+1. Juzgado de Instrucción Militar Militar AUTORIDAD .
 
 DESCRIPCIÓN DE LA FALTA DEMÉRITO
 
-1 Participar en riñas dentro y fuera de la Escuela de Capacitación de Suboficiales.
+No
 
-6-10 Juzgado de Instrucción 2 Faltarle el respeto a un Superior.
+QUE CONOCERÁ
+
+S 1 Participar en riñas dentro y fuera de la Escuela de Capacitación de Suboficiales.
+
+6-10 Juzgado de Instrucción Militar 2 Faltarle el respeto a un Superior.
 
 6-10 Juzgado de Instrucción Militar 3 Contraer deudas fuera de la Escuela de Capacitación de Suboficiales, cuyos reclamos desprestigien a la institución.
 
-Subir videos y fotografías a las redes sociales, usando uniforme o realizando las actividades diarias en perjuicio de la institución.
+6-10 Juzgado de Instrucción Militar Subir videos y fotografías a las redes sociales, usando uniforme o realizando las actividades diarias en perjuicio de la institución.
 
-5 Viajar al extranjero sin autorización.
+4 6-10 Juzgado de Instrucción Militar 5 Viajar al extranjero sin autorización.
 
 6-10 Juzgado de Instrucción Militar 6 Quebrantar las normas de seguridad personal y de otros cuando se manipulen armas, municiones o explosivos.
 
-7 Dar falso testimonio al ser testigo.
+6-10 Juzgado de Instrucción Militar 7 Dar falso testimonio al ser testigo.
 
 6-10 Juzgado de Instrucción Militar Conducir en estado de ebriedad.
 
-(Comprobado mediante parte de la Dirección Nacional de Vialidad y Transporte) 9 Realizarse perforaciones durante su período de Capacitación para el personal masculino 10 Discriminación por sexo, raza, color, idioma, origen social o religión.
+(Comprobado mediante parte de la Dirección Nacional de Vialidad y Transporte) 8 6-10 Juzgado de Instrucción Militar 9 Realizarse perforaciones durante su período de Capacitación para el personal masculino 6-10 Juzgado de Instrucción Militar 10 Discriminación por sexo, raza, color, idioma, origen social o religión.
 
-6-10 Juzgado de Instrucción 11 Abandonar las instalaciones de la Escuela sin autorización.
+6-10 Juzgado de Instrucción Militar 11 Abandonar las instalaciones de la Escuela sin autorización.
 
-6-10 Juzgado de Instrucción 12 Abuso de autoridad 6-10 Juzgado de Instrucción Militar Difamar a un superior o subalterno, dentro y fuera de la Escuela de Capacitación de Suboficiales, previa confirmación.
+6-10 Juzgado de Instrucción Militar 12 Abuso de autoridad 6-10 Juzgado de Instrucción Militar Difamar a un superior o subalterno, dentro y fuera de la Escuela de Capacitación de Suboficiales, previa confirmación.
 
-14 Ausentarse de 30 minutos hasta 12 horas, sin justificación alguna.
+13 6-10 Juzgado de Instrucción Militar 14 Ausentarse de 30 minutos hasta 12 horas, sin justificación alguna.
 
-6-10 Juzgado de Instrucción
+6-10 Juzgado de Instrucción Militar
 
 2. Consejo Académico
 
@@ -1587,7 +1589,7 @@ AUTORIDA
 
 No.
 
-DESCRIPCIÓN DE LA FALTA TIPO DE SANCIÓN
+DESCRIPCIÓN DE LA FALTA TIPO DE SANCIÓN D QUE CONOCERÁ
 
 1 Fraude académico debidamente comprobado.
 
@@ -1595,11 +1597,11 @@ Expulsión Consejo Académico 2 Reprobar la recuperación de una clase militar.
 
 Separación Consejo Académico 3 Plagio de un documento parcial o total, para utilizarlo como trabajo de estudio.
 
-4 Hurtar, robar o comprar exámenes.
+Separación Consejo Académico 4 Hurtar, robar o comprar exámenes.
 
 Expulsión Consejo Académico Sobornar al personal administrativo, académico, instructores para obtener información para su beneficio.
 
-6 Haber reprobado tres clases en el transcurso del curso.
+5 Expulsión Consejo Académico 6 Haber reprobado tres clases en el transcurso del curso.
 
 Separación Consejo Académico 7 Reprobar dos pruebas físicas evaluadas en el periodo del curso.
 
@@ -1621,53 +1623,53 @@ AUTORIDA
 
 No.
 
-DESCRIPCIÓN DE LA FALTA TIPO DE SANCIÓN
+DESCRIPCIÓN DE LA FALTA TIPO DE SANCIÓN D QUE CONOCERÁ
 
 Forzar llavines, candados, puertas o ventanas, con el fin de ingresar a una instalación de la Escuela de Capacitación de Suboficiales.
 
-Mantener una amistad manifiesta u otro tipo de relación con personas de dudosa reputación (crimen organizado) debidamente comprobado.
+Expulsión Consejo Disciplinario Mantener una amistad manifiesta u otro tipo de relación con personas de dudosa reputación (crimen organizado) debidamente comprobado.
 
-Sustraer información de las oficinas administrativas de la Escuela de Capacitación, mediante documento o aparato electrónico, sin previa autorización.
+2 Expulsión Consejo Disciplinario Sustraer información de las oficinas administrativas de la Escuela de Capacitación, mediante documento o aparato electrónico, sin previa autorización.
 
-Realizar cualquier tipo de amenazas a muerte, dentro y fuera de la Escuela de Capacitación de Suboficiales.
+3 Expulsión Consejo Disciplinario Realizar cualquier tipo de amenazas a muerte, dentro y fuera de la Escuela de Capacitación de Suboficiales.
 
-5 Hostigamiento sexual debidamente comprobado.
+4 Expulsión Consejo Disciplinario 5 Hostigamiento sexual debidamente comprobado.
 
-6 Cometer tratos crueles, inhumanos o degradantes que vulnere la integridad física, psíquica o moral.
+Expulsión Consejo Disciplinario 6 Cometer tratos crueles, inhumanos o degradantes que vulnere la integridad física, psíquica o moral.
 
-7 Cometer robo, hurto o ser cómplice de ello.
+Expulsión Consejo Disciplinario 7 Cometer robo, hurto o ser cómplice de ello.
 
-8 Introducir o consumir drogas dentro o fuera de La Escuela de Capacitación de Suboficiales.
+Expulsión Consejo Disciplinario 8 Introducir o consumir drogas dentro o fuera de La Escuela de Capacitación de Suboficiales.
 
-9 Inducir al consumo de drogas dentro o fuera de la Escuela de Capacitación de Suboficiales 10 Ingresar y/o consumir bebidas alcohólicas dentro de la Escuela de Capacitación.
+Expulsión Consejo Disciplinario 9 Inducir al consumo de drogas dentro o fuera de la Escuela de Capacitación de Suboficiales Expulsión Consejo Disciplinario 10 Ingresar y/o consumir bebidas alcohólicas dentro de la Escuela de Capacitación.
 
-11 Hacer y difundir videos o fotos pornográficas en perjuicio de una tercera persona.
+Expulsión Consejo Disciplinario 11 Hacer y difundir videos o fotos pornográficas en perjuicio de una tercera persona.
 
-12 Participar como autor, cómplice o encubridor en la comisión de un delito.
+Expulsión Consejo Disciplinario 12 Participar como autor, cómplice o encubridor en la comisión de un delito.
 
-Adulterar, falsificar y/o facilitar documentos de uso exclusivo de las Escuelas de Capacitación de Suboficiales.
+Expulsión Consejo Disciplinario Adulterar, falsificar y/o facilitar documentos de uso exclusivo de las Escuelas de Capacitación de Suboficiales.
 
-14 Dar positivo a una prueba toxicológica Expulsión Consejo Disciplinario Presentarse a las instalaciones de la Escuela de Capacitación en estado de ebriedad, debidamente comprobado mediante una prueba de alcoholemia.
+13 Expulsión Consejo Disciplinario 14 Dar positivo a una prueba toxicológica Expulsión Consejo Disciplinario Presentarse a las instalaciones de la Escuela de Capacitación en estado de ebriedad, debidamente comprobado mediante una prueba de alcoholemia.
 
-16 Abandono del curso de capacitación, ausentarse por más de 12 horas consecutivas.
+15 Separación Consejo Disciplinario 16 Abandono del curso de capacitación, ausentarse por más de 12 horas consecutivas.
 
-17 Informar a personas ajenas a la institución sobre asuntos de Seguridad Nacional.
+Expulsión Consejo Disciplinario 17 Informar a personas ajenas a la institución sobre asuntos de Seguridad Nacional.
 
-Ser parte de un proceso judicial penal, ya sea como autor, cómplice o encubridor, que exceda el tiempo permitido de horas clases en el curso de la Escuela de Capacitación.
+Expulsión Consejo Disciplinario Ser parte de un proceso judicial penal, ya sea como autor, cómplice o encubridor, que exceda el tiempo permitido de horas clases en el curso de la Escuela de Capacitación.
 
-Ser parte de un proceso judicial penal dentro y fuera de la Escuela de Capacitación de Suboficiales, ya sea como autor o cómplice, por denuncia interpuesta y haberse decretado auto de formal procesamiento.
+18 Separación Consejo Disciplinario| Ser parte de un proceso judicial penal dentro y fuera de la Escuela de Capacitación de Suboficiales, ya sea como autor o cómplice, por denuncia interpuesta y haberse decretado auto de formal procesamiento.
 
-20 Imprudencia temeraria o tentativa de delito debidamente comprobado.
+19 Expulsión Consejo Disciplinario 20 Imprudencia temeraria o tentativa de delito debidamente comprobado.
 
 Separación Consejo Disciplinario 21 Hurtar o robar prendas u objetos, o ser cómplice de ello debidamente comprobado.
 
-22 Estar en estado de embarazo antes de aprobar las dos (2) primeras pruebas físicas evaluadas.
+Expulsión Consejo Disciplinario 22 Estar en estado de embarazo antes de aprobar las dos (2) primeras pruebas físicas evaluadas.
 
-Ejecutar actos de carácter deshonroso que vayan en detrimento de la ética profesional, decoro militar, dignidad y honor que lesionen la buena reputación, imagen y prestigio de las Fuerza Armadas debidamente comprobado.
+Separación Consejo Disciplinario Ejecutar actos de carácter deshonroso que vayan en detrimento de la ética profesional, decoro militar, dignidad y honor que lesionen la buena reputación, Expulsión Consejo Disciplinario imagen y prestigio de las Fuerza Armadas debidamente comprobado.
 
 24 Participar o Cometer actos vandálicos o daños contra la propiedad privada y del Estado.
 
-25 Hurtar o robar equipo y/o herramientas de trabajo.
+Separación Consejo Disciplinario 25 Hurtar o robar equipo y/o herramientas de trabajo.
 
 Expulsión Consejo Disciplinario
 
@@ -1869,7 +1871,7 @@ C.C.C.II.
 
 C.C.C.III.
 
-SUBOFICIALES SUPERIORES FUERZA AÉREA HONDUREÑA GAFETES GAFETES PARA EGRESADOS DE LOS DIFERENTES PROGRAMAS ACADÉMICOS Curso de Capacitación para Suboficiales en el Grado de Jefe Primero Primer Lugar Segundo lugar Tercer lugar Excelencia académica Curso de Capacitación para Suboficiales en el Grado de Comando III Primer Lugar Segundo lugar Tercer lugar Excelencia académica Curso de Capacitación para Suboficiales en el Grado de Comando II Primer Lugar Segundo lugar Tercer lugar Excelencia académica Curso de Capacitación para Suboficiales en el Grado de Comando I Primer Lugar Segundo lugar Tercer lugar Excelencia académica ESCARAPELAS REPRESENTATIVAS PARA LOS DIFERENTES PROGRAMAS ACADÉMICOS Curso de Capacitación para Suboficiales en el Grado de Jefe Primero Curso de Capacitación para Suboficiales en el Grado de Comando III Curso de Capacitación para Suboficiales en el Grado de Comando II Curso de Capacitación para Suboficiales en el Grado de Comando I FUERZA NAVAL DE HONDURAS INSIGNIAS DE CURSOS DISTINTIVO CURSO BÁSICO PARA SUB OFICIALES NAVALES DISTINTIVO CURSO MEDIO PARA SUB OFICIALES NAVALES DISTINTIVOS CURSO NAVAL AVANZADO PARA SUB OFICIALES GAFETE PRIMER LUGAR CURSO BASICO CBSON Fecha de C GAFETE EXCELENCIA FISICA CURSO BASICO EXELENCIA FISICA CBSON Fecha de C GAFETE PRIMER LUGAR CURSO MEDIO CMSON Fecha de C GAFETE EXCELENCIA FISICA CURSO MEDIO EXELENCIA FISICA CMSON Fecha de C GAFETE PRIMER LUGAR CURSO AVANZADO GAFETE EXCELENCIA FISICA CURSO MEDIO EXELENCIA FISICA
+SUBOFICIALES SUPERIORES FUERZA AÉREA HONDUREÑA GAFETES GAFETES PARA EGRESADOS DE LOS DIFERENTES PROGRAMAS ACADÉMICOS Curso de Capacitación para Suboficiales en el Grado de Jefe Primero Primer Lugar Segundo lugar Tercer lugar Excelencia académica Curso de Capacitación para Suboficiales en el Grado de Comando III Primer Lugar Segundo lugar Tercer lugar Excelencia académica Curso de Capacitación para Suboficiales en el Grado de Comando II Primer Lugar Segundo lugar Tercer lugar Excelencia académica Curso de Capacitación para Suboficiales en el Grado de Comando I Primer Lugar Segundo lugar Tercer lugar Excelencia académica ESCARAPELAS REPRESENTATIVAS PARA LOS DIFERENTES PROGRAMAS ACADÉMICOS Curso de Capacitación para Suboficiales en el Grado de Jefe Primero Curso de Capacitación para Suboficiales en el Grado de Comando III Curso de Capacitación para Suboficiales en el Grado de Comando II Curso de Capacitación para Suboficiales en el Grado de Comando I FUERZA NAVAL DE HONDURAS INSIGNIAS DE CURSOS DISTINTIVO CURSO BÁSICO PARA SUB OFICIALES NAVALES DISTINTIVO CURSO MEDIO PARA SUB OFICIALES NAVALES DISTINTIVOS CURSO NAVAL AVANZADO PARA SUB OFICIALES GAFETE PRIMER LUGAR CURSO BASICO HONOR AL MERITO CBSON Fecha de C GAFETE EXCELENCIA FISICA CURSO BASICO EXELENCIA FISICA CBSON Fecha de C GAFETE PRIMER LUGAR CURSO MEDIO HONOR AL MERITO CMSON Fecha de C GAFETE EXCELENCIA FISICA CURSO MEDIO EXELENCIA FISICA CMSON Fecha de C GAFETE PRIMER LUGAR CURSO AVANZADO HONOR AL MERITO GAFETE EXCELENCIA FISICA CURSO MEDIO EXELENCIA FISICA
 
 ## Fuente
 

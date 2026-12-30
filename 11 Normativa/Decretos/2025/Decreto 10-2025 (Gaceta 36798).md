@@ -6,7 +6,7 @@ titulo: "DECRETO No. 10-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 36798
 gaceta_fecha: "2025-03-24"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36798 (2025-03-24)|La Gaceta 36798]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36798 (2025-03-24) - Exoneración a San Antonio, Copán +1|La Gaceta 36798]]"
 paginas: "A. 4 - 16"
 sumario: "Decretos Nos. 8-2025, 10-2025."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250324-36798/download"
@@ -21,7 +21,7 @@ huella: "0e1e405512332142"
 | Tipo de acto | Decreto |
 | Número | 10-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36798 (2025-03-24)\|La Gaceta 36798]] del 2025-03-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36798 (2025-03-24) - Exoneración a San Antonio, Copán +1\|La Gaceta 36798]] del 2025-03-24 |
 | Páginas | A. 4 - 16 |
 | Según el sumario de La Gaceta | Decretos Nos. 8-2025, 10-2025. |
 

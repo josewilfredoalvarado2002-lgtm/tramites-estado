@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-SG-2024"
 emisor: "Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 36481
 gaceta_fecha: "2024-03-09"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36481 (2024-03-09)|La Gaceta 36481]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36481 (2024-03-09) - Información reservada de negociaciones +2|La Gaceta 36481]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo No. 001-SG-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240309-36481/download"
@@ -21,7 +21,7 @@ huella: "5d231c5609443f65"
 | Tipo de acto | Acuerdo |
 | Número | 001-SG-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36481 (2024-03-09)\|La Gaceta 36481]] del 2024-03-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36481 (2024-03-09) - Información reservada de negociaciones +2\|La Gaceta 36481]] del 2024-03-09 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 001-SG-2024 |
 

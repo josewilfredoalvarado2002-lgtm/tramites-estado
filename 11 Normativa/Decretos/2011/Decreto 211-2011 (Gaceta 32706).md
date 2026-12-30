@@ -6,7 +6,7 @@ titulo: "DECRETO No. 211-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32706
 gaceta_fecha: "2011-12-28"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32706 (2011-12-28)|La Gaceta 32706]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32706 (2011-12-28) - Ley del Consejo de la Judicatura +5|La Gaceta 32706]]"
 paginas: "A. 13 - 14"
 sumario: "211-2011 Decreta: Exonerar del pago de timbres de contratación, derechos registrales y los impuestos de tradición, los contratos que elRégimen de Aportaciones Privadas (RAP) otorgue a sus afiliados."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111228-32706/download"
@@ -21,7 +21,7 @@ huella: "9e82dce799f6a8a5"
 | Tipo de acto | Decreto |
 | Número | 211-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32706 (2011-12-28)\|La Gaceta 32706]] del 2011-12-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32706 (2011-12-28) - Ley del Consejo de la Judicatura +5\|La Gaceta 32706]] del 2011-12-28 |
 | Páginas | A. 13 - 14 |
 | Según el sumario de La Gaceta | 211-2011 Decreta: Exonerar del pago de timbres de contratación, derechos registrales y los impuestos de tradición, los contratos que elRégimen de Aportaciones Privadas (RAP) otorgue a sus afiliados. |
 

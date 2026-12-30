@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 020-13"
 emisor: "Secretaría de Estado Agricultura y Ganadería"
 gaceta_numero: 33145
 gaceta_fecha: "2013-06-08"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33145 (2013-06-08)|La Gaceta 33145]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33145 (2013-06-08) - Traspaso de terreno por la SAG +3|La Gaceta 33145]]"
 paginas: "A. 3"
 sumario: "PODER LEGISLATIVO49-2013 Decreta: Autorizar a la Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG), para que extienda Escritura de Traspaso de dominio del Terreno inscrito bajo el Asiento número 10, del Tomo 172 del Registro de la Propiedad, Hipotecas y Anotaciones Preventivas de Santa Bárbara, departamento de Santa Bárbara, a favor de la SOCIEDAD COLECTIVA MORENO BOBADILLA Y ASOCIADOS.Decreto No. 75-2013.SECRETARÍA DE AGRICULTURA Y GANADERÍA: Acuerdo No. 020-13.TRIBUNAL SUPREMO ELECTORAL"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130608-33145/download"
@@ -21,7 +21,7 @@ huella: "e7ab5b30eda9369b"
 | Tipo de acto | Acuerdo |
 | Número | 020-13 |
 | Emisor | Secretaría de Estado Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33145 (2013-06-08)\|La Gaceta 33145]] del 2013-06-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33145 (2013-06-08) - Traspaso de terreno por la SAG +3\|La Gaceta 33145]] del 2013-06-08 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO49-2013 Decreta: Autorizar a la Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG), para que extienda Escritura de Traspaso de dominio del Terreno inscrito bajo el Asiento número 10, del Tomo 172 del Registro de la Propiedad, Hipotecas y Anotaciones Preventivas de Santa Bárbara, departamento de Santa Bárbara, a favor de la SOCIEDAD COLECTIVA MORENO BOBADILLA Y ASOCIADOS.Decreto No. 75-2013.SECRETARÍA DE AGRICULTURA Y GANADERÍA: Acuerdo No. 020-13.TRIBUNAL SUPREMO ELECTORAL |
 

@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decretos Nos. 70-2017, 89-2017 y 110-20
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34474
 gaceta_fecha: "2017-10-25"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34474 (2017-10-25)|La Gaceta 34474]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34474 (2017-10-25) - Crédito de la Municipalidad de San Luis|La Gaceta 34474]]"
 paginas: "A. 1 - 52"
 sumario: "Decretos Nos. 70-2017, 89-2017 y 110-2017.; Decretos Ejecutivos Números PCM-059-2017 y PCM-069-2017.; Acuerdos Nos. 16-2017 y 17-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171025-34474/download"
@@ -21,7 +21,7 @@ huella: "0b77be3c2d98a350"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34474 (2017-10-25)\|La Gaceta 34474]] del 2017-10-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34474 (2017-10-25) - Crédito de la Municipalidad de San Luis\|La Gaceta 34474]] del 2017-10-25 |
 | Páginas | A. 1 - 52 |
 | Según el sumario de La Gaceta | Decretos Nos. 70-2017, 89-2017 y 110-2017.; Decretos Ejecutivos Números PCM-059-2017 y PCM-069-2017.; Acuerdos Nos. 16-2017 y 17-2017 |
 

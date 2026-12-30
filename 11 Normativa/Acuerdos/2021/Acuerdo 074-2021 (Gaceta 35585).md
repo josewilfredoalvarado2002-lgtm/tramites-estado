@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 074-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35585
 gaceta_fecha: "2021-04-28"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35585 (2021-04-28)|La Gaceta 35585]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35585 (2021-04-28) - Nuevos servicios del SENAEH +9|La Gaceta 35585]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdo Ministerial No. 074-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210428-35585/download"
@@ -21,7 +21,7 @@ huella: "b274caef778c5fba"
 | Tipo de acto | Acuerdo |
 | Número | 074-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35585 (2021-04-28)\|La Gaceta 35585]] del 2021-04-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35585 (2021-04-28) - Nuevos servicios del SENAEH +9\|La Gaceta 35585]] del 2021-04-28 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 074-2021 |
 

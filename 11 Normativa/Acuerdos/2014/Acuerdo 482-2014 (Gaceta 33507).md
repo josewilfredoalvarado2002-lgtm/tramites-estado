@@ -6,12 +6,12 @@ titulo: "ACUERDO EJECUTIVO No. 482-2014"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33507
 gaceta_fecha: "2014-08-16"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33507 (2014-08-16)|La Gaceta 33507]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33507 (2014-08-16) - Reforma Presupuesto General 2014 +4|La Gaceta 33507]]"
 paginas: "A. 16"
 sumario: "Acuerdos Ejecutivos Nos.: 267-2014,461-2014 y 482-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140816-33507/download"
-extraido: "2026-11-15"
-huella: "9b3082ea1fc7d097"
+extraido: "2026-12-28"
+huella: "76991725818a8210"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO No. 482-2014
@@ -21,7 +21,7 @@ huella: "9b3082ea1fc7d097"
 | Tipo de acto | Acuerdo |
 | Número | 482-2014 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33507 (2014-08-16)\|La Gaceta 33507]] del 2014-08-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33507 (2014-08-16) - Reforma Presupuesto General 2014 +4\|La Gaceta 33507]] del 2014-08-16 |
 | Páginas | A. 16 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 267-2014,461-2014 y 482-2014. |
 
@@ -35,7 +35,7 @@ CONSIDERANDO: Que la Secretaría de Estado en el Despacho de Finanzas en este mo
 
 POR TANTO:
 
-En uso de las facultades de que está investido y en aplicación de los Artículos 245 Numeral 11 de la
+En uso de las facultades de que está investido y en aplicación de los Artículos 245 Numeral 11 de la Constitución de la República, 116 y 118 de la Ley General de la Administración Pública.
 
 ACUERDA:
 

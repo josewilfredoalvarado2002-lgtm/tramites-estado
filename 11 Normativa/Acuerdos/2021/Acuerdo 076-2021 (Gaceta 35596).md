@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 076-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35596
 gaceta_fecha: "2021-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35596 (2021-05-11)|La Gaceta 35596]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35596 (2021-05-11) - Derogación Acuerdo 072-2021, delegación +3|La Gaceta 35596]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ministeriales Nos. 076-2021, 077-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210511-35596/download"
@@ -21,7 +21,7 @@ huella: "74b7f8f3ae1ab6b2"
 | Tipo de acto | Acuerdo |
 | Número | 076-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35596 (2021-05-11)\|La Gaceta 35596]] del 2021-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35596 (2021-05-11) - Derogación Acuerdo 072-2021, delegación +3\|La Gaceta 35596]] del 2021-05-11 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 076-2021, 077-2021 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 19-2023"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36287
 gaceta_fecha: "2023-07-21"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36287 (2023-07-21)|La Gaceta 36287]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36287 (2023-07-21) - Reconocimiento a jóvenes ajedrecistas +1|La Gaceta 36287]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 19-2023, 31-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230721-36287/download"
@@ -21,7 +21,7 @@ huella: "eaa871cf9cbd917b"
 | Tipo de acto | Decreto |
 | Número | 19-2023 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36287 (2023-07-21)\|La Gaceta 36287]] del 2023-07-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36287 (2023-07-21) - Reconocimiento a jóvenes ajedrecistas +1\|La Gaceta 36287]] del 2023-07-21 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 19-2023, 31-2023 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 91-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33670
 gaceta_fecha: "2015-02-28"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33670 (2015-02-28)|La Gaceta 33670]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33670 (2015-02-28) - Gasto de funcionamiento de Danlí +1|La Gaceta 33670]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 91-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150228-33670/download"
@@ -21,7 +21,7 @@ huella: "70ae9780eb3c9381"
 | Tipo de acto | Decreto |
 | Número | 91-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33670 (2015-02-28)\|La Gaceta 33670]] del 2015-02-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33670 (2015-02-28) - Gasto de funcionamiento de Danlí +1\|La Gaceta 33670]] del 2015-02-28 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 91-2014. |
 

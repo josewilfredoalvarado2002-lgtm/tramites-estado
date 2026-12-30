@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34815
 gaceta_fecha: "2018-12-08"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34815 (2018-12-08)|La Gaceta 34815]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34815 (2018-12-08) - Reglamento de Trazabilidad Agropecuaria +2|La Gaceta 34815]]"
 paginas: "A. 1 - 23"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181208-34815/download"
-extraido: "2026-11-15"
-huella: "54e07bf49ae4ad1a"
+extraido: "2026-12-28"
+huella: "47ef8a134bfde8fa"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,13 +21,15 @@ huella: "54e07bf49ae4ad1a"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34815 (2018-12-08)\|La Gaceta 34815]] del 2018-12-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34815 (2018-12-08) - Reglamento de Trazabilidad Agropecuaria +2\|La Gaceta 34815]] del 2018-12-08 |
 | Páginas | A. 1 - 23 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
 
-Agroalimentaria ACUERDO No. C.D. SENASA-006-2018 EL CONSEJO DIRECTIVO DEL SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA
+SAG-SENASA
+
+Servicio Nacional de Sanidad e Inocuidad Agroalimentaria ACUERDO No. C.D. SENASA-006-2018 EL CONSEJO DIRECTIVO DEL SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA
 
 CONSIDERANDO: Que de conformidad con lo establecido en el artículo No. 28 de la Ley General de Administración Pública, corresponde al Servicio Nacional de Sanidad e Inocuidad Agroalimentaria (SENASA), la formulación, coordinación, ejecución y evaluación de las políticas sobre producción, conservación y comercialización de alimentos; la modernización de la agricultura y la ganadería, la pesca, la acuicultura, la apicultura, la sanidad animal y vegetal; la generación y transferencia de tecnología agropecuaria, el riego y drenaje; y la promoción del crédito agrícola, entre otras atribuciones.
 

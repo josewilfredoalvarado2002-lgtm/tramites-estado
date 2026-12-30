@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO S.D.N. 083-2019"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 35102
 gaceta_fecha: "2019-11-19"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35102 (2019-11-19)|La Gaceta 35102]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35102 (2019-11-19) - Reglamento de Servicios de la Fuerza Naval +3|La Gaceta 35102]]"
 paginas: "A. 8 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191119-35102/download"
@@ -21,7 +21,7 @@ huella: "d244e9bec67bb77c"
 | Tipo de acto | Acuerdo |
 | Número | S.D.N.-083-2019 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35102 (2019-11-19)\|La Gaceta 35102]] del 2019-11-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35102 (2019-11-19) - Reglamento de Servicios de la Fuerza Naval +3\|La Gaceta 35102]] del 2019-11-19 |
 | Páginas | A. 8 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

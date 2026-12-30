@@ -6,7 +6,7 @@ titulo: "ACUERDO DGMM No. 010-2020"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 35389
 gaceta_fecha: "2020-10-02"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35389 (2020-10-02)|La Gaceta 35389]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35389 (2020-10-02) - Reglamento de Arribo y Zarpe de Buques +2|La Gaceta 35389]]"
 paginas: "A. 21 - 24"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201002-35389/download"
@@ -21,7 +21,7 @@ huella: "9beea1c6444f7e00"
 | Tipo de acto | Acuerdo |
 | Número | 010-2020 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35389 (2020-10-02)\|La Gaceta 35389]] del 2020-10-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35389 (2020-10-02) - Reglamento de Arribo y Zarpe de Buques +2\|La Gaceta 35389]] del 2020-10-02 |
 | Páginas | A. 21 - 24 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

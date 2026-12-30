@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 19-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36894
 gaceta_fecha: "2025-07-19"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36894 (2025-07-19)|La Gaceta 36894]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36894 (2025-07-19) - Prórroga de nombramiento, INPREMA +7|La Gaceta 36894]]"
 paginas: "A. 1"
 sumario: "Acuerdos Ejecutivos Nos. 19-2025,20-2025, 20-A-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250719-36894/download"
@@ -21,7 +21,7 @@ huella: "812796df01be4658"
 | Tipo de acto | Acuerdo |
 | Número | 19-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36894 (2025-07-19)\|La Gaceta 36894]] del 2025-07-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36894 (2025-07-19) - Prórroga de nombramiento, INPREMA +7\|La Gaceta 36894]] del 2025-07-19 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 19-2025,20-2025, 20-A-2025 |
 

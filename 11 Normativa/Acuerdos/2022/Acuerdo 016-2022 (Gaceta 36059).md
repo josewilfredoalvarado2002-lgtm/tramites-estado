@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 016-2022"
 emisor: "Instituto Nacional de Conservación Forestal ICF"
 gaceta_numero: 36059
 gaceta_fecha: "2022-10-25"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36059 (2022-10-25)|La Gaceta 36059]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36059 (2022-10-25) - Lineamientos de restauración de bosques +12|La Gaceta 36059]]"
 paginas: "A. 30 - 32"
 sumario: "Acuerdo No. 016-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221025-36059/download"
@@ -21,7 +21,7 @@ huella: "2f74da0312c8278d"
 | Tipo de acto | Acuerdo |
 | Número | 016-2022 |
 | Emisor | Instituto Nacional de Conservación Forestal ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36059 (2022-10-25)\|La Gaceta 36059]] del 2022-10-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36059 (2022-10-25) - Lineamientos de restauración de bosques +12\|La Gaceta 36059]] del 2022-10-25 |
 | Páginas | A. 30 - 32 |
 | Según el sumario de La Gaceta | Acuerdo No. 016-2022 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 49-2023"
 emisor: "Poder Legislativo"
 gaceta_numero: 36327
 gaceta_fecha: "2023-09-06"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36327 (2023-09-06)|La Gaceta 36327]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36327 (2023-09-06) - Reglamento de Uso de Suelos en Ladera +1|La Gaceta 36327]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 49-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230906-36327/download"
@@ -21,7 +21,7 @@ huella: "cebbc7cd4740af10"
 | Tipo de acto | Decreto |
 | Número | 49-2023 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36327 (2023-09-06)\|La Gaceta 36327]] del 2023-09-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36327 (2023-09-06) - Reglamento de Uso de Suelos en Ladera +1\|La Gaceta 36327]] del 2023-09-06 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 49-2023 |
 

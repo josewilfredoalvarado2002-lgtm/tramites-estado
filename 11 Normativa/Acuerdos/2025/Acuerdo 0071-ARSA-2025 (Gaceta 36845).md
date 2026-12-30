@@ -6,12 +6,12 @@ titulo: "ACUERDO NÚMERO 0071-ARSA-2025"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36845
 gaceta_fecha: "2025-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36845 (2025-05-23)|La Gaceta 36845]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36845 (2025-05-23) - Regulación Sanitaria de Hospedajes +1|La Gaceta 36845]]"
 paginas: "A. 4 - 16"
 sumario: "Acuerdo No. 0071-ARSA-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250523-36845/download"
-extraido: "2026-11-14"
-huella: "8081be90c3cb767d"
+extraido: "2026-12-28"
+huella: "5f8557b56527a88c"
 ---
 <!-- portal:inicio -->
 # ACUERDO NÚMERO 0071-ARSA-2025
@@ -21,7 +21,7 @@ huella: "8081be90c3cb767d"
 | Tipo de acto | Acuerdo |
 | Número | 0071-ARSA-2025 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36845 (2025-05-23)\|La Gaceta 36845]] del 2025-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36845 (2025-05-23) - Regulación Sanitaria de Hospedajes +1\|La Gaceta 36845]] del 2025-05-23 |
 | Páginas | A. 4 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 0071-ARSA-2025 |
 
@@ -305,7 +305,7 @@ A. Hospedajes Número de Clasificación Días hábiles habitaciones Cuota de rec
 
 2 años 4 años 6 años 60 1/5 2/7 2/5 A De 1 a 10 30 1/4 6/16 1/2 60 1/3 1/2 49/78 B De 11 a 30 30 2/5 5/8 13/16 60 50/99 3/4 1 C De 31 a 50 30 2/3 50/51 1 27/88 60 4/5 1 1/4 1 5/8 D De 51 en adelante 30 1 1 4/7 2 1/11 C. Centros Recreativos Tipo de centro recreativo Días hábiles Cuota de recuperación por servicios prestados (SMP)/ nueva o renovación.
 
-2 años 4 años 6 años 60 1/4 7/20 2/3 naturales y aguas termales) 30 27/89 13/20 13/15 60 1/5 3/10 2/5 Centro de eventos/convenciones 30 13/50 16/41 1 3/10 60 27/88 23/50 9/11 Parque acuático 30 25/47 3/5 1 4/63 60 7/26 23/57 7/13 Parque turístico 30 7/20 7/8 1 1/6 60 2/5 3/5 4/5 30 13/25 39/50 1 1/25 60 19/29 57/58 1 9/29 hospedaje y otros servicios) 30 23/27 1 5/18 1 19/27
+2 años 4 años 6 años 60 1/4 7/20 2/3 Balnearios (incluyendo piscinas naturales y aguas termales) 30 27/89 13/20 13/15 60 1/5 3/10 2/5 Centro de eventos/convenciones 30 13/50 16/41 1 3/10 60 27/88 23/50 9/11 Parque acuático 30 25/47 3/5 1 4/63 60 7/26 23/57 7/13 Parque turístico 30 7/20 7/8 1 1/6 60 2/5 3/5 4/5 Club Social 30 13/25 39/50 1 1/25 60 19/29 57/58 1 9/29 Centro turístico (complejo con hospedaje y otros servicios) 30 23/27 1 5/18 1 19/27
 
 #### Artículo 14
 

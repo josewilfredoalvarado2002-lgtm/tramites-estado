@@ -6,12 +6,12 @@ titulo: "ACUERDO EJECUTIVO No. 0477"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32883
 gaceta_fecha: "2012-07-27"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32883 (2012-07-27)|La Gaceta 32883]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32883 (2012-07-27) - Delegación de funciones en Finanzas +7|La Gaceta 32883]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ejecutivos Nos.:0476, 0477, 0478,0495, 0626-2012 y 0630-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120727-32883/download"
-extraido: "2026-11-15"
-huella: "2bd1ffb8340b4de7"
+extraido: "2026-12-28"
+huella: "39654b44364ffafc"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO No. 0477
@@ -21,7 +21,7 @@ huella: "2bd1ffb8340b4de7"
 | Tipo de acto | Acuerdo |
 | Número | 0477 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32883 (2012-07-27)\|La Gaceta 32883]] del 2012-07-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32883 (2012-07-27) - Delegación de funciones en Finanzas +7\|La Gaceta 32883]] del 2012-07-27 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.:0476, 0477, 0478,0495, 0626-2012 y 0630-2012. |
 
@@ -35,7 +35,7 @@ CONSIDERANDO: Que con fecha 23 de abril de 2007, las señoras HEDY MARLEN SALGAD
 
 CONSIDERANDO: Que las demandantes señoras HEDY MARLEN SALGADO FUENTES Y MARIA DEL CARMEN FLORES PINEDA, laboraron en la Dirección Ejecutiva de Ingresos, ingresando a laborar la primera mediante Acuerdo de Nombramiento No. 5138-2002 de fecha 19 de diciembre de 2002, en el cargo de Jefe de Aforo y Despacho y la segunda mediante Acuerdo de Nombramiento No. 2182 con fecha de efectividad 09 de enero de 1995, en el cargo de Oficinista II, ambas en la Aduana La Mesa, del departamento de Cortés, y canceladas mediante Acuerdos Números 169-2007 y 555-2007 ambos de fecha 01 de marzo de 2007, respectivamente.
 
-CONSIDERANDO: Que la Procuraduría General de la República mediante Oficio No. 300-D-PGR-2012 de fecha 7
+CONSIDERANDO: Que la Procuraduría General de la República mediante Oficio No. 300-D-PGR-2012 de fecha 7 de marzo de 2012, notifica lo que la Sección de Procuración Legal de la Dirección Ejecutiva de Ingresos, le ha informado sobre el juicio relacionado, en el sentido de que la Sentencia Definitiva del Juzgado de Letras de lo Contencioso Administrativo, fue dictada en fecha 13 de enero de 2011, en la cual se les otorga el reintegro a las demandantes, más el pago de salarios dejados de percibir, lo cual fue confirmado mediante fallo de fecha 10 de Agosto de 2011 dictado por la Corte de Apelaciones de lo Contencioso Administrativo de Tegucigalpa, M.D.C., y que se ha interpuesto el Recurso de Casación ante la Corte Suprema de Justicia, pero que con ello sólo se incrementaría el pago de salarios caídos a favor de las demandantes.
 
 CONSIDERANDO: Que el Artículo 19 atribución primera de la Ley Orgánica de la Procuraduría General de la República, regula que el Procurador General de la República, tiene las facultades de un apoderado general, pero que requerirá autorización expresa del Poder Ejecutivo para ejercer las facultades de expresa mención.
 

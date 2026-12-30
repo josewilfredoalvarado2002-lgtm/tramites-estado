@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 221-2015"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33724
 gaceta_fecha: "2015-05-08"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33724 (2015-05-08)|La Gaceta 33724]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33724 (2015-05-08) - Contrato vial San Juan-Gracias-Celaque +1|La Gaceta 33724]]"
 paginas: "A. 4 - 12"
 sumario: "Acuerdo No. 221-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150508-33724/download"
@@ -21,7 +21,7 @@ huella: "7669609213be3d54"
 | Tipo de acto | Acuerdo |
 | Número | 221-2015 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33724 (2015-05-08)\|La Gaceta 33724]] del 2015-05-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33724 (2015-05-08) - Contrato vial San Juan-Gracias-Celaque +1\|La Gaceta 33724]] del 2015-05-08 |
 | Páginas | A. 4 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 221-2015. |
 

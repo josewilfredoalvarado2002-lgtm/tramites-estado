@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SCGG-00434-2021"
 emisor: "Secretaría de Coordinación General de Gobierno"
 gaceta_numero: 35812
 gaceta_fecha: "2022-01-03"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35812 (2022-01-03)|La Gaceta 35812]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35812 (2022-01-03) - Derogación de acuerdo de delegación +3|La Gaceta 35812]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. SCGG-00434-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220103-35812/download"
@@ -21,7 +21,7 @@ huella: "077db144c03a0a6b"
 | Tipo de acto | Acuerdo |
 | Número | SCGG-00434-2021 |
 | Emisor | Secretaría de Coordinación General de Gobierno |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35812 (2022-01-03)\|La Gaceta 35812]] del 2022-01-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35812 (2022-01-03) - Derogación de acuerdo de delegación +3\|La Gaceta 35812]] del 2022-01-03 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. SCGG-00434-2021 |
 

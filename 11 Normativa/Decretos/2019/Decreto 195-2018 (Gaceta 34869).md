@@ -6,7 +6,7 @@ titulo: "DECRETO No. 195-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34869
 gaceta_fecha: "2019-02-12"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34869 (2019-02-12)|La Gaceta 34869]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34869 (2019-02-12) - Interpretación Decreto 47-2018, BANADESA +4|La Gaceta 34869]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 195-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190212-34869/download"
@@ -21,7 +21,7 @@ huella: "336a9ee95e4c2ca5"
 | Tipo de acto | Decreto |
 | Número | 195-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34869 (2019-02-12)\|La Gaceta 34869]] del 2019-02-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34869 (2019-02-12) - Interpretación Decreto 47-2018, BANADESA +4\|La Gaceta 34869]] del 2019-02-12 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 195-2018 |
 

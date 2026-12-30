@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 004-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 36760
 gaceta_fecha: "2025-02-07"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36760 (2025-02-07)|La Gaceta 36760]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36760 (2025-02-07) - Nombramiento Secretario General del ICF +4|La Gaceta 36760]]"
 paginas: "A. 13 - 14"
 sumario: "Acuerdo No. SAG-004-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250207-36760/download"
@@ -21,7 +21,7 @@ huella: "8a48fdbdef2ed5c8"
 | Tipo de acto | Acuerdo |
 | Número | 004-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36760 (2025-02-07)\|La Gaceta 36760]] del 2025-02-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36760 (2025-02-07) - Nombramiento Secretario General del ICF +4\|La Gaceta 36760]] del 2025-02-07 |
 | Páginas | A. 13 - 14 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-004-2025 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 20-SEN-2019"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 35026
 gaceta_fecha: "2019-08-19"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35026 (2019-08-19)|La Gaceta 35026]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35026 (2019-08-19) - Delegación en Derechos Humanos +3|La Gaceta 35026]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos. 19-SEN-2019, 20-SEN-2019, 21-SEN-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190819-35026/download"
@@ -21,7 +21,7 @@ huella: "a732d4e1f66f1b79"
 | Tipo de acto | Acuerdo |
 | Número | 20-SEN-2019 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35026 (2019-08-19)\|La Gaceta 35026]] del 2019-08-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35026 (2019-08-19) - Delegación en Derechos Humanos +3\|La Gaceta 35026]] del 2019-08-19 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 19-SEN-2019, 20-SEN-2019, 21-SEN-2019 |
 

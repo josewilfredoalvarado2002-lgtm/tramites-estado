@@ -6,7 +6,7 @@ titulo: "DECRETO No. 134-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35133
 gaceta_fecha: "2019-12-26"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35133 (2019-12-26)|La Gaceta 35133]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35133 (2019-12-26) - SENPRENDE en el CONAPROHM +4|La Gaceta 35133]]"
 paginas: "A. 6"
 sumario: "Decretos Nos. 48-2019, 134-2019, 153-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191226-35133/download"
@@ -21,7 +21,7 @@ huella: "e6c06a6c1f6eab2d"
 | Tipo de acto | Decreto |
 | Número | 134-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35133 (2019-12-26)\|La Gaceta 35133]] del 2019-12-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35133 (2019-12-26) - SENPRENDE en el CONAPROHM +4\|La Gaceta 35133]] del 2019-12-26 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Decretos Nos. 48-2019, 134-2019, 153-2019 |
 

@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Acuerdos DE-DCHA-019-2023, DE-DCHA-022-
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE ICF"
 gaceta_numero: 36416
 gaceta_fecha: "2023-12-22"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36416 (2023-12-22)|La Gaceta 36416]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36416 (2023-12-22) - Zona de Protección, Microcuenca Fuente Viva|La Gaceta 36416]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdos DE-DCHA-019-2023, DE-DCHA-022-2023, DE-DCHA-025-2023, DE-DCHA-026-2023, DE-DCHA-027-2023, DE-DCHA-028-2023, DE-DCHA-029-2023, DE-DCHA-030-2023, DE-DCHA-032-2023,DE-DCHA-033-2023, DE-DCHA-034-2023, DE-DCHA-035-2023, DE-DCHA-036-2023,DE-DCHA-037-2023, DE-DCHA-038-2023, DE-DCHA-039-2023, DE-DCHA-040-2023, DE-DCHA-043-2023, DE-DCHA-044-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231222-36416/download"
-extraido: "2026-11-14"
-huella: "96b80e0a792e6b74"
+extraido: "2026-12-28"
+huella: "2af82c91f1d0ed0b"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdos DE-DCHA-019-2023, DE-DCHA-022-2023, DE-DCHA-025-2023, DE-DCHA-026-2023, DE-DCHA-027-2023, DE-DCHA-028-2023, DE-DCHA-029-2023, DE-DCHA-030-2023, DE-DCHA-032-2023,DE-DCHA-033-2023, DE-DCHA-034-2023, DE-DCHA-035-2023, DE-DCHA-036-2023,DE-DCHA-037-2023, DE-DCHA-038-2023, DE-DCHA-039-2023, DE-DCHA-040-2023, DE-DCHA-043-2023, DE-DCHA-044-2023
@@ -21,15 +21,13 @@ huella: "96b80e0a792e6b74"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36416 (2023-12-22)\|La Gaceta 36416]] del 2023-12-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36416 (2023-12-22) - Zona de Protección, Microcuenca Fuente Viva\|La Gaceta 36416]] del 2023-12-22 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdos DE-DCHA-019-2023, DE-DCHA-022-2023, DE-DCHA-025-2023, DE-DCHA-026-2023, DE-DCHA-027-2023, DE-DCHA-028-2023, DE-DCHA-029-2023, DE-DCHA-030-2023, DE-DCHA-032-2023,DE-DCHA-033-2023, DE-DCHA-034-2023, DE-DCHA-035-2023, DE-DCHA-036-2023,DE-DCHA-037-2023, DE-DCHA-038-2023, DE-DCHA-039-2023, DE-DCHA-040-2023, DE-DCHA-043-2023, DE-DCHA-044-2023 |
 
 ## Texto
 
-y Vida Silvestre ICF
-
-DE-DCHA-019-2023
+Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF DE-DCHA-019-2023
 
 ACUERDO DE DECLARATORIA ZONA DE PROTECCION FORESTAL
 

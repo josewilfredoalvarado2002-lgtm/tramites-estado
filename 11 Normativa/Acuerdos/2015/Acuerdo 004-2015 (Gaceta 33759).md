@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 004-2015"
 emisor: "No consta en la fuente"
 gaceta_numero: 33759
 gaceta_fecha: "2015-06-18"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33759 (2015-06-18)|La Gaceta 33759]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33759 (2015-06-18) - Convalidación de actuaciones +4|La Gaceta 33759]]"
 paginas: "A. 7 - 8"
 sumario: "SEDIS - DIRECCIÓN DE LA NIÑEZ, ADOLESCENCIA Y FAMILIA “DINAF”.Acuerdos Ejecutivos Nos.: 001-2015, 003-2015, 004-2015 y 325-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150618-33759/download"
@@ -21,7 +21,7 @@ huella: "96387ba19b989874"
 | Tipo de acto | Acuerdo |
 | Número | 004-2015 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33759 (2015-06-18)\|La Gaceta 33759]] del 2015-06-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33759 (2015-06-18) - Convalidación de actuaciones +4\|La Gaceta 33759]] del 2015-06-18 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | SEDIS - DIRECCIÓN DE LA NIÑEZ, ADOLESCENCIA Y FAMILIA “DINAF”.Acuerdos Ejecutivos Nos.: 001-2015, 003-2015, 004-2015 y 325-2015. |
 

@@ -6,12 +6,12 @@ titulo: "ACUERDO EJECUTIVO No. 005-2015"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 33862
 gaceta_fecha: "2015-10-20"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33862 (2015-10-20)|La Gaceta 33862]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33862 (2015-10-20) - Reglamento Transporte Material Radiactivo +4|La Gaceta 33862]]"
 paginas: "A. 61 - 68"
 sumario: "Acuerdos Nos.: 399-2015, 417-2015 y 710-2014.SECRETARÍA DE ENERGÍA,RECURSOS NATURALES, AMBIENTE Y MINAS: Acuerdos Ejecutivos Nos.: 003-2015, 004-2015 y 005-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151020-33862/download"
-extraido: "2026-11-15"
-huella: "5761853599d6d523"
+extraido: "2026-12-28"
+huella: "84a38cc1ab91f652"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO No. 005-2015
@@ -21,7 +21,7 @@ huella: "5761853599d6d523"
 | Tipo de acto | Acuerdo |
 | Número | 005-2015 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33862 (2015-10-20)\|La Gaceta 33862]] del 2015-10-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33862 (2015-10-20) - Reglamento Transporte Material Radiactivo +4\|La Gaceta 33862]] del 2015-10-20 |
 | Páginas | A. 61 - 68 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 399-2015, 417-2015 y 710-2014.SECRETARÍA DE ENERGÍA,RECURSOS NATURALES, AMBIENTE Y MINAS: Acuerdos Ejecutivos Nos.: 003-2015, 004-2015 y 005-2015. |
 
@@ -41,7 +41,7 @@ CONSIDERANDO: Que conforme al Artículo 41 de la “Ley de Procedimiento Adminis
 
 POR TANTO;
 
-En uso de las facultades que le confiere los Artículos 245 y 11, 248, 255 de la Constitución de la República; 29, 36 numerales 1, 2, 5, y 8, 116 y 118 de la Ley General de la Administración Pública y Artículo 34, numeral 2, de la Ley Sobre Actividades Nucleares y Seguridad Radiológica; 41 de la Ley de
+En uso de las facultades que le confiere los Artículos 245 y 11, 248, 255 de la Constitución de la República; 29, 36 numerales 1, 2, 5, y 8, 116 y 118 de la Ley General de la Administración Pública y Artículo 34, numeral 2, de la Ley Sobre Actividades Nucleares y Seguridad Radiológica; 41 de la Ley de Procedimiento Administrativo (Reformado mediante Decreto N° 266-2013 de fecha 23 de Enero del 2014).
 
 ACUERDA:
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 220-2023"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE FINANZAS"
 gaceta_numero: 36284
 gaceta_fecha: "2023-07-18"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36284 (2023-07-18)|La Gaceta 36284]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36284 (2023-07-18) - Delegación en Analista Técnico Tributario|La Gaceta 36284]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Número 220-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230718-36284/download"
@@ -21,7 +21,7 @@ huella: "b51c452e15eb4877"
 | Tipo de acto | Acuerdo |
 | Número | 220-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36284 (2023-07-18)\|La Gaceta 36284]] del 2023-07-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36284 (2023-07-18) - Delegación en Analista Técnico Tributario\|La Gaceta 36284]] del 2023-07-18 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Número 220-2023 |
 

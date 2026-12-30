@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 25-2016"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34078
 gaceta_fecha: "2016-07-06"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34078 (2016-07-06)|La Gaceta 34078]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34078 (2016-07-06) - Prórrogas de nombramientos y licencias +8|La Gaceta 34078]]"
 paginas: "A. 4"
 sumario: "Acuerdos Nos. 14-2016, 15-2016, 16-2016,18-2016, 24-2016, 25-2016, 27-2016, 31-2016.Resolución No. 393-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160706-34078/download"
@@ -21,7 +21,7 @@ huella: "fcc9a64d2c51a32f"
 | Tipo de acto | Acuerdo |
 | Número | 25-2016 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34078 (2016-07-06)\|La Gaceta 34078]] del 2016-07-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34078 (2016-07-06) - Prórrogas de nombramientos y licencias +8\|La Gaceta 34078]] del 2016-07-06 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 14-2016, 15-2016, 16-2016,18-2016, 24-2016, 25-2016, 27-2016, 31-2016.Resolución No. 393-2016 |
 

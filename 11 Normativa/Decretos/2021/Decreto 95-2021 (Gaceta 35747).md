@@ -6,7 +6,7 @@ titulo: "DECRETO No. 95-2021"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35747
 gaceta_fecha: "2021-10-15"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35747 (2021-10-15)|La Gaceta 35747]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35747 (2021-10-15) - Vigencia de la Tarjeta de Identidad +2|La Gaceta 35747]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 95-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211015-35747/download"
@@ -21,7 +21,7 @@ huella: "4b1b7c9ed4535ea4"
 | Tipo de acto | Decreto |
 | Número | 95-2021 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35747 (2021-10-15)\|La Gaceta 35747]] del 2021-10-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35747 (2021-10-15) - Vigencia de la Tarjeta de Identidad +2\|La Gaceta 35747]] del 2021-10-15 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 95-2021 |
 

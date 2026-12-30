@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-113-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35811
 gaceta_fecha: "2021-12-31"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35811 (2021-12-31)|La Gaceta 35811]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35811 (2021-12-31) - Vigencia de Subsidios de Gas Licuado +9|La Gaceta 35811]]"
 paginas: "A. 1 - 7"
 sumario: "Decretos Ejecutivos números PCM-113-2021, 141-2021, 142-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211231-35811/download"
@@ -21,7 +21,7 @@ huella: "cf2ba486d828ae28"
 | Tipo de acto | Decreto |
 | Número | PCM-113-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35811 (2021-12-31)\|La Gaceta 35811]] del 2021-12-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35811 (2021-12-31) - Vigencia de Subsidios de Gas Licuado +9\|La Gaceta 35811]] del 2021-12-31 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-113-2021, 141-2021, 142-2021 |
 

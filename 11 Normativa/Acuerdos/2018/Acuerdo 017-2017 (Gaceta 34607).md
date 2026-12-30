@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 017-2017"
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 34607
 gaceta_fecha: "2018-04-04"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34607 (2018-04-04)|La Gaceta 34607]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34607 (2018-04-04) - Lista de equipos y materiales de riego|La Gaceta 34607]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 017-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180404-34607/download"
@@ -21,7 +21,7 @@ huella: "21044459f790112a"
 | Tipo de acto | Acuerdo |
 | Número | 017-2017 |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34607 (2018-04-04)\|La Gaceta 34607]] del 2018-04-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34607 (2018-04-04) - Lista de equipos y materiales de riego\|La Gaceta 34607]] del 2018-04-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 017-2017 |
 

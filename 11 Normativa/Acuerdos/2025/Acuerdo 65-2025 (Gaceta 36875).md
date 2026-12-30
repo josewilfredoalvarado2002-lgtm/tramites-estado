@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 65-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36875
 gaceta_fecha: "2025-06-27"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36875 (2025-06-27)|La Gaceta 36875]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36875 (2025-06-27) - Reglamento de Viáticos de la UNAH +2|La Gaceta 36875]]"
 paginas: "A. 1"
 sumario: "Acuerdo Ejecutivo No. 65-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250627-36875/download"
@@ -21,7 +21,7 @@ huella: "789563da84eeae0b"
 | Tipo de acto | Acuerdo |
 | Número | 65-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36875 (2025-06-27)\|La Gaceta 36875]] del 2025-06-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36875 (2025-06-27) - Reglamento de Viáticos de la UNAH +2\|La Gaceta 36875]] del 2025-06-27 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 65-2025 |
 

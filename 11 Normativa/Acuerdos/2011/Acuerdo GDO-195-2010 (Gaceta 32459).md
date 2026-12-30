@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-195-2010"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32459
 gaceta_fecha: "2011-03-05"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32459 (2011-03-05)|La Gaceta 32459]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32459 (2011-03-05) - Acuerdo trabajo familiares de diplomáticos +11|La Gaceta 32459]]"
 paginas: "A. 5"
 sumario: "Acuerdos Nos.: 021-2010, 022-2010,023-2010, 024-2010, 025-2010, 005/10G.D.F.M. -14-2010, GDO-193-2010,GDO-194-2010, GDO-195-2010, GDO198-2010, (GDO-176-2010 y GDO-177-2010 A-8)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110305-32459-2/download"
@@ -21,7 +21,7 @@ huella: "3dec900e31389115"
 | Tipo de acto | Acuerdo |
 | Número | GDO-195-2010 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32459 (2011-03-05)\|La Gaceta 32459]] del 2011-03-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32459 (2011-03-05) - Acuerdo trabajo familiares de diplomáticos +11\|La Gaceta 32459]] del 2011-03-05 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 021-2010, 022-2010,023-2010, 024-2010, 025-2010, 005/10G.D.F.M. -14-2010, GDO-193-2010,GDO-194-2010, GDO-195-2010, GDO198-2010, (GDO-176-2010 y GDO-177-2010 A-8). |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-07-2024"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 36458
 gaceta_fecha: "2024-02-12"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36458 (2024-02-12)|La Gaceta 36458]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36458 (2024-02-12) - Tasas progresivas del Impuesto sobre la Renta +1|La Gaceta 36458]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Números SAR-07-2024, SAR-26-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240212-36458/download"
@@ -21,7 +21,7 @@ huella: "e6f66d4366b673c6"
 | Tipo de acto | Acuerdo |
 | Número | SAR-07-2024 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36458 (2024-02-12)\|La Gaceta 36458]] del 2024-02-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36458 (2024-02-12) - Tasas progresivas del Impuesto sobre la Renta +1\|La Gaceta 36458]] del 2024-02-12 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Números SAR-07-2024, SAR-26-2024 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 351-2021"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 35605
 gaceta_fecha: "2021-05-21"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35605 (2021-05-21)|La Gaceta 35605]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35605 (2021-05-21) - Reglamento de Plus o Sobresueldos +4|La Gaceta 35605]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos. 350-2021, 351-2021, 352-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210521-35605/download"
@@ -21,7 +21,7 @@ huella: "b1daed8c4c331bb9"
 | Tipo de acto | Acuerdo |
 | Número | 351-2021 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35605 (2021-05-21)\|La Gaceta 35605]] del 2021-05-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35605 (2021-05-21) - Reglamento de Plus o Sobresueldos +4\|La Gaceta 35605]] del 2021-05-21 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 350-2021, 351-2021, 352-2021 |
 

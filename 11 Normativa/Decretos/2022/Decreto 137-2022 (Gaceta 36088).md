@@ -6,7 +6,7 @@ titulo: "DECRETO No. 137-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36088
 gaceta_fecha: "2022-11-28"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36088 (2022-11-28)|La Gaceta 36088]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36088 (2022-11-28) - Reforma Decreto 42-2022, Amnistía Migratoria +2|La Gaceta 36088]]"
 paginas: "A. 7 - 8"
 sumario: "Decreto Legislativo No. 137-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221128-36088/download"
@@ -21,7 +21,7 @@ huella: "0b676886ca132665"
 | Tipo de acto | Decreto |
 | Número | 137-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36088 (2022-11-28)\|La Gaceta 36088]] del 2022-11-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36088 (2022-11-28) - Reforma Decreto 42-2022, Amnistía Migratoria +2\|La Gaceta 36088]] del 2022-11-28 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Decreto Legislativo No. 137-2022 |
 

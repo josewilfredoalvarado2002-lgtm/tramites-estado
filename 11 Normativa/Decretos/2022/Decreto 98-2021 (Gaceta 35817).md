@@ -6,7 +6,7 @@ titulo: "DECRETO No. 98-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35817
 gaceta_fecha: "2022-01-08"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35817 (2022-01-08)|La Gaceta 35817]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35817 (2022-01-08) - Préstamo BCIE 2287|La Gaceta 35817]]"
 paginas: "A. 1 - 76"
 sumario: "Decreto No. 98-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220108-35817/download"
@@ -21,7 +21,7 @@ huella: "05d625134bcc97c8"
 | Tipo de acto | Decreto |
 | Número | 98-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35817 (2022-01-08)\|La Gaceta 35817]] del 2022-01-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35817 (2022-01-08) - Préstamo BCIE 2287\|La Gaceta 35817]] del 2022-01-08 |
 | Páginas | A. 1 - 76 |
 | Según el sumario de La Gaceta | Decreto No. 98-2021 |
 

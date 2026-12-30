@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 251-2011"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32504
 gaceta_fecha: "2011-05-02"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32504 (2011-05-02)|La Gaceta 32504]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32504 (2011-05-02) - Dispensas de edictos matrimoniales (2)|La Gaceta 32504]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdos Nos.: G.D.F.M. -36-2010,G.D.F.M. -37-2010 y 251-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110502-32504/download"
@@ -21,7 +21,7 @@ huella: "3d5ff6d3e620ee9a"
 | Tipo de acto | Acuerdo |
 | Número | 251-2011 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32504 (2011-05-02)\|La Gaceta 32504]] del 2011-05-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32504 (2011-05-02) - Dispensas de edictos matrimoniales (2)\|La Gaceta 32504]] del 2011-05-02 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: G.D.F.M. -36-2010,G.D.F.M. -37-2010 y 251-2011. |
 

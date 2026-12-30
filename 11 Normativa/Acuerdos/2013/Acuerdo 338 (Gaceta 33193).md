@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 338"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33193
 gaceta_fecha: "2013-08-03"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33193 (2013-08-03)|La Gaceta 33193]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33193 (2013-08-03) - Reglamento Comité de Normas Internacionales +2|La Gaceta 33193]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo Número 338.Acuerdo No. 0791-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130803-33193/download"
@@ -21,7 +21,7 @@ huella: "f73e4250146645fa"
 | Tipo de acto | Acuerdo |
 | Número | 338 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33193 (2013-08-03)\|La Gaceta 33193]] del 2013-08-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33193 (2013-08-03) - Reglamento Comité de Normas Internacionales +2\|La Gaceta 33193]] del 2013-08-03 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 338.Acuerdo No. 0791-2012. |
 

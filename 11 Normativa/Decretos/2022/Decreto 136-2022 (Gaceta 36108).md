@@ -6,7 +6,7 @@ titulo: "DECRETO No. 136-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36108
 gaceta_fecha: "2022-12-21"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36108 (2022-12-21)|La Gaceta 36108]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36108 (2022-12-21) - Plazo a los partidos políticos +1|La Gaceta 36108]]"
 paginas: "A. 141 - 144"
 sumario: "Decretos Nos. 57-2022, 136-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221221-36108/download"
@@ -21,7 +21,7 @@ huella: "cbcd17dbddbb5b95"
 | Tipo de acto | Decreto |
 | Número | 136-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36108 (2022-12-21)\|La Gaceta 36108]] del 2022-12-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36108 (2022-12-21) - Plazo a los partidos políticos +1\|La Gaceta 36108]] del 2022-12-21 |
 | Páginas | A. 141 - 144 |
 | Según el sumario de La Gaceta | Decretos Nos. 57-2022, 136-2022 |
 

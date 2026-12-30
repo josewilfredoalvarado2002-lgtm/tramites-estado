@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 64-2014"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 33657
 gaceta_fecha: "2015-02-13"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33657 (2015-02-13)|La Gaceta 33657]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33657 (2015-02-13) - Addendum contrato de consultoría AMDC +1|La Gaceta 33657]]"
 paginas: "A. 8 - 12"
 sumario: "Acuerdo No. 64-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150213-33657/download"
@@ -21,7 +21,7 @@ huella: "477a415a2b050b0d"
 | Tipo de acto | Acuerdo |
 | Número | 64-2014 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33657 (2015-02-13)\|La Gaceta 33657]] del 2015-02-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33657 (2015-02-13) - Addendum contrato de consultoría AMDC +1\|La Gaceta 33657]] del 2015-02-13 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 64-2014. |
 

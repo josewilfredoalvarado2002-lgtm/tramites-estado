@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 893-13"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 33364
 gaceta_fecha: "2014-02-25"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33364 (2014-02-25)|La Gaceta 33364]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33364 (2014-02-25) - Redes suriperas para captura de camarón|La Gaceta 33364]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140225-33364/download"
@@ -21,7 +21,7 @@ huella: "746339697aa94750"
 | Tipo de acto | Acuerdo |
 | Número | 893-13 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33364 (2014-02-25)\|La Gaceta 33364]] del 2014-02-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33364 (2014-02-25) - Redes suriperas para captura de camarón\|La Gaceta 33364]] del 2014-02-25 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

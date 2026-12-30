@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-101-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35397
 gaceta_fecha: "2020-10-11"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35397 (2020-10-11)|La Gaceta 35397]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35397 (2020-10-11) - Prórroga de restricción de derechos +1|La Gaceta 35397]]"
 paginas: "A. 9 - 16"
 sumario: "Decretos Ejecutivos Números PCM-100-2020, PCM-101-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201011-35397/download"
@@ -21,7 +21,7 @@ huella: "d6578265a32f5d98"
 | Tipo de acto | Decreto |
 | Número | PCM-101-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35397 (2020-10-11)\|La Gaceta 35397]] del 2020-10-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35397 (2020-10-11) - Prórroga de restricción de derechos +1\|La Gaceta 35397]] del 2020-10-11 |
 | Páginas | A. 9 - 16 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números PCM-100-2020, PCM-101-2020 |
 

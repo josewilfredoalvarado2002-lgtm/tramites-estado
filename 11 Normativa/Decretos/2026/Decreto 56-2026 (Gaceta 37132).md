@@ -6,7 +6,7 @@ titulo: "DECRETO No. 56-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37132
 gaceta_fecha: "2026-05-04"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37132 (2026-05-04)|La Gaceta 37132]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37132 (2026-05-04) - Unidad de Tesorería +1|La Gaceta 37132]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 56-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260504-37132/download"
@@ -21,7 +21,7 @@ huella: "fde05a1e9fe655ba"
 | Tipo de acto | Decreto |
 | Número | 56-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37132 (2026-05-04)\|La Gaceta 37132]] del 2026-05-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37132 (2026-05-04) - Unidad de Tesorería +1\|La Gaceta 37132]] del 2026-05-04 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 56-2026 |
 

@@ -6,12 +6,12 @@ titulo: "ACUERDO NÚMERO 258-2020"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35295
 gaceta_fecha: "2020-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35295 (2020-06-26)|La Gaceta 35295]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35295 (2020-06-26) - Reglamento Estructura Orgánica UTEP-APP +2|La Gaceta 35295]]"
 paginas: "A. 15 - 76"
 sumario: "Acuerdos números 257-2020, 258-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200626-35295/download"
-extraido: "2026-11-14"
-huella: "0ad7729d04f85e29"
+extraido: "2026-12-28"
+huella: "ac0e185dde9ebe9a"
 ---
 <!-- portal:inicio -->
 # ACUERDO NÚMERO 258-2020
@@ -21,7 +21,7 @@ huella: "0ad7729d04f85e29"
 | Tipo de acto | Acuerdo |
 | Número | 258-2020 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35295 (2020-06-26)\|La Gaceta 35295]] del 2020-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35295 (2020-06-26) - Reglamento Estructura Orgánica UTEP-APP +2\|La Gaceta 35295]] del 2020-06-26 |
 | Páginas | A. 15 - 76 |
 | Según el sumario de La Gaceta | Acuerdos números 257-2020, 258-2020 |
 
@@ -923,7 +923,7 @@ Este mecanismo se resume en la siguiente fórmula:
 
 3.3.3. Factibilidad financiera.
 
-El análisis de factibilidad financiera formula el proyecto como negocio, evaluando su sostenibilidad a partir de unos ingresos que permitan repagar las inversiones y los costes de operación con una determinada rentabilidad y definiendo, si fuese necesario, la magnitud y el tipo ____________ del apoyo público requerido en aquellos proyectos con ingresos provenientes de los usuarios insuficientes o inexistentes.
+El análisis de factibilidad financiera formula el proyecto como negocio, evaluando su sostenibilidad a partir de unos ingresos que permitan repagar las inversiones y los costes de operación con una determinada rentabilidad y definiendo, si fuese necesario, la magnitud y el tipo ____________ 12suponiendo que se ha decidido que la unidad de tiempo sea el día. del apoyo público requerido en aquellos proyectos con ingresos provenientes de los usuarios insuficientes o inexistentes.
 
 Al utilizarse esquema de APP en proyectos de importes considerables, una de sus características principales es la necesidad de que sean financiados por terceros en un alto porcentaje, de manera que los promotores invierten una parte de las necesidades de fondos, en concepto de capital y el resto sería aportado por financiadores en un esquema de “Project Finance” y finanzas estructuradas. Este mecanismo de financiación se basa en la capacidad del proyecto para generar flujos de caja suficientes para pagar la deuda contraída y remunerar el capital invertido, asimismo del esquema siempre se podrán combinar técnicas desarrolladas de finanzas corporativas, créditos compradores, crédito exportador y otros.
 

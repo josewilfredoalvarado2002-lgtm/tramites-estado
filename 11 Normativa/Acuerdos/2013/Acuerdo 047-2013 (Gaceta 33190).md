@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 047-2013"
 emisor: "Secretaría de Estado en el Despacho de Cultura, Artes y Deportes"
 gaceta_numero: 33190
 gaceta_fecha: "2013-07-31"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33190 (2013-07-31)|La Gaceta 33190]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33190 (2013-07-31) - Presupuesto de la ENP 2013 +1|La Gaceta 33190]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdo No.047-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130731-33190/download"
@@ -21,7 +21,7 @@ huella: "48e522cbe8e89bc8"
 | Tipo de acto | Acuerdo |
 | Número | 047-2013 |
 | Emisor | Secretaría de Estado en el Despacho de Cultura, Artes y Deportes |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33190 (2013-07-31)\|La Gaceta 33190]] del 2013-07-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33190 (2013-07-31) - Presupuesto de la ENP 2013 +1\|La Gaceta 33190]] del 2013-07-31 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No.047-2013. |
 

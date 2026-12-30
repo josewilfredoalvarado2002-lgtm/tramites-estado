@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-081-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33599
 gaceta_fecha: "2014-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33599 (2014-12-05)|La Gaceta 33599]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33599 (2014-12-05) - Política Nacional de Vivienda, adición +2|La Gaceta 33599]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Ejecutivos Nos.: PCM-081-2014 y PCM-83-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141205-33599/download"
@@ -21,7 +21,7 @@ huella: "446287c5af9683ba"
 | Tipo de acto | Decreto |
 | Número | PCM-081-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33599 (2014-12-05)\|La Gaceta 33599]] del 2014-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33599 (2014-12-05) - Política Nacional de Vivienda, adición +2\|La Gaceta 33599]] del 2014-12-05 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.: PCM-081-2014 y PCM-83-2014. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No.105-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 34104
 gaceta_fecha: "2016-08-05"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34104 (2016-08-05)|La Gaceta 34104]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34104 (2016-08-05) - Tratado de Libre Comercio con Perú|La Gaceta 34104]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 105-2015; PODER JUDICIAL: Acuerdos Nos. PCSJ 6-2016, PCSJ 7-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160805-34104/download"
@@ -21,7 +21,7 @@ huella: "1bf35b36ba4f2689"
 | Tipo de acto | Decreto |
 | Número | 105-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34104 (2016-08-05)\|La Gaceta 34104]] del 2016-08-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34104 (2016-08-05) - Tratado de Libre Comercio con Perú\|La Gaceta 34104]] del 2016-08-05 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 105-2015; PODER JUDICIAL: Acuerdos Nos. PCSJ 6-2016, PCSJ 7-2016 |
 

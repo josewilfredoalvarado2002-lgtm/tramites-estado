@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001"
 emisor: "Servicio Autónomo Nacional de Acueductos y Alcantarillados (SANAA)"
 gaceta_numero: 34278
 gaceta_fecha: "2017-03-01"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34278 (2017-03-01)|La Gaceta 34278]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34278 (2017-03-01) - Reglamento de Agua del Distrito Central +3|La Gaceta 34278]]"
 paginas: "A. 4 - 16"
 sumario: "Acuerdo No. 001"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170301-34278/download"
@@ -21,7 +21,7 @@ huella: "d1e71f9a5603aea5"
 | Tipo de acto | Acuerdo |
 | Número | 001 |
 | Emisor | Servicio Autónomo Nacional de Acueductos y Alcantarillados (SANAA) |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34278 (2017-03-01)\|La Gaceta 34278]] del 2017-03-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34278 (2017-03-01) - Reglamento de Agua del Distrito Central +3\|La Gaceta 34278]] del 2017-03-01 |
 | Páginas | A. 4 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 001 |
 

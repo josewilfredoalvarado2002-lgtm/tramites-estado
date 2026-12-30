@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 125-2021"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35785
 gaceta_fecha: "2021-11-30"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35785 (2021-11-30)|La Gaceta 35785]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35785 (2021-11-30) - Política de Acceso a la Electricidad +1|La Gaceta 35785]]"
 paginas: "A. 87 - 88"
 sumario: "Acuerdo No. 125-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211130-35785/download"
@@ -21,7 +21,7 @@ huella: "02552dbb11e19d11"
 | Tipo de acto | Acuerdo |
 | Número | 125-2021 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35785 (2021-11-30)\|La Gaceta 35785]] del 2021-11-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35785 (2021-11-30) - Política de Acceso a la Electricidad +1\|La Gaceta 35785]] del 2021-11-30 |
 | Páginas | A. 87 - 88 |
 | Según el sumario de La Gaceta | Acuerdo No. 125-2021 |
 

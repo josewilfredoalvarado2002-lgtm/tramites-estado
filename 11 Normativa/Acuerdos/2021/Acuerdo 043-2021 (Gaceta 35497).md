@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 043-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35497
 gaceta_fecha: "2021-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35497 (2021-01-25)|La Gaceta 35497]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35497 (2021-01-25) - Reglamento de Obras contra Inundaciones +1|La Gaceta 35497]]"
 paginas: "A. 11 - 20"
 sumario: "Acuerdo Ministerial No. 043-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210125-35497/download"
@@ -21,7 +21,7 @@ huella: "10d6198d808b0a08"
 | Tipo de acto | Acuerdo |
 | Número | 043-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35497 (2021-01-25)\|La Gaceta 35497]] del 2021-01-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35497 (2021-01-25) - Reglamento de Obras contra Inundaciones +1\|La Gaceta 35497]] del 2021-01-25 |
 | Páginas | A. 11 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 043-2021 |
 

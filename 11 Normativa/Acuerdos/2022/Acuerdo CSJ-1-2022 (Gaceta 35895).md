@@ -6,7 +6,7 @@ titulo: "ACUERDO No. CSJ-1-2022"
 emisor: "Poder Judicial REGLAMENTO DEL REGISTRO DE ANTECEDENTES PENALES"
 gaceta_numero: 35895
 gaceta_fecha: "2022-04-09"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35895 (2022-04-09)|La Gaceta 35895]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35895 (2022-04-09) - Reglamento Registro Antecedentes Penales +1|La Gaceta 35895]]"
 paginas: "A. 1 - 7"
 sumario: "Acuerdo No. CSJ-1-2022Reglamento del Registro de Antecedentes Penales"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220409-35895/download"
@@ -21,7 +21,7 @@ huella: "964d39894cf1da8e"
 | Tipo de acto | Acuerdo |
 | Número | CSJ-1-2022 |
 | Emisor | Poder Judicial REGLAMENTO DEL REGISTRO DE ANTECEDENTES PENALES |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35895 (2022-04-09)\|La Gaceta 35895]] del 2022-04-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35895 (2022-04-09) - Reglamento Registro Antecedentes Penales +1\|La Gaceta 35895]] del 2022-04-09 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Acuerdo No. CSJ-1-2022Reglamento del Registro de Antecedentes Penales |
 

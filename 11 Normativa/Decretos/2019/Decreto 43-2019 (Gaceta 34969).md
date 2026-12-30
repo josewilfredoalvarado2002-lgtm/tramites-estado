@@ -6,7 +6,7 @@ titulo: "DECRETO No. 43-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 34969
 gaceta_fecha: "2019-06-13"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34969 (2019-06-13)|La Gaceta 34969]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34969 (2019-06-13) - Sesión del Congreso en sede temporal +2|La Gaceta 34969]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 43-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190613-34969/download"
@@ -21,7 +21,7 @@ huella: "4471cb211baf61dc"
 | Tipo de acto | Decreto |
 | Número | 43-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34969 (2019-06-13)\|La Gaceta 34969]] del 2019-06-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34969 (2019-06-13) - Sesión del Congreso en sede temporal +2\|La Gaceta 34969]] del 2019-06-13 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 43-2019 |
 

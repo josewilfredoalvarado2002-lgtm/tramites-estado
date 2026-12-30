@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 06-2012"
 emisor: "Secretaría de Estado Interior y Población"
 gaceta_numero: 32775
 gaceta_fecha: "2012-03-17"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32775 (2012-03-17)|La Gaceta 32775]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32775 (2012-03-17) - Nombramientos y cancelaciones (7)|La Gaceta 32775]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos.: 02-2012, 03-2012, 04-2012, 05-2012, 06-2012, 76-2011 y 4090-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120317-32775/download"
@@ -21,7 +21,7 @@ huella: "ff1dbc67c8ddec00"
 | Tipo de acto | Acuerdo |
 | Número | 06-2012 |
 | Emisor | Secretaría de Estado Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32775 (2012-03-17)\|La Gaceta 32775]] del 2012-03-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32775 (2012-03-17) - Nombramientos y cancelaciones (7)\|La Gaceta 32775]] del 2012-03-17 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 02-2012, 03-2012, 04-2012, 05-2012, 06-2012, 76-2011 y 4090-2011. |
 

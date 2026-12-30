@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33054
 gaceta_fecha: "2013-02-18"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33054 (2013-02-18)|La Gaceta 33054]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33054 (2013-02-18) - Personalidad jurídica agua Cerritos|La Gaceta 33054]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130218-33054/download"
@@ -21,7 +21,7 @@ huella: "df16d91e50aec693"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33054 (2013-02-18)\|La Gaceta 33054]] del 2013-02-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33054 (2013-02-18) - Personalidad jurídica agua Cerritos\|La Gaceta 33054]] del 2013-02-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

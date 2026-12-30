@@ -2,32 +2,34 @@
 tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "181-2017"
-titulo: "Según el sumario de La Gaceta: Acuerdo No. 181-2017"
-emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA"
+titulo: "ACUERDO No. 181-2017"
+emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 34364
 gaceta_fecha: "2017-06-14"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34364 (2017-06-14)|La Gaceta 34364]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34364 (2017-06-14) - Arrendamiento de terreno, SAG 039-2017|La Gaceta 34364]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 181-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170614-34364/download"
-extraido: "2026-11-15"
-huella: "80a62ae37d0c90b9"
+extraido: "2026-12-28"
+huella: "451e5b5170c6cfe2"
 ---
 <!-- portal:inicio -->
-# Según el sumario de La Gaceta: Acuerdo No. 181-2017
+# ACUERDO No. 181-2017
 
 | Dato | Valor |
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 181-2017 |
-| Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34364 (2017-06-14)\|La Gaceta 34364]] del 2017-06-14 |
+| Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34364 (2017-06-14) - Arrendamiento de terreno, SAG 039-2017\|La Gaceta 34364]] del 2017-06-14 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 181-2017 |
 
 ## Texto
 
-en los Despachos de Agricultura y Ganadería Tegucigalpa, M.D,C., 06 Jun. 2017 EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA
+Tegucigalpa, M.D,C., 06 Jun. 2017
+
+EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA
 
 CONSIDERANDO: Que mediante Acuerdo Ejecutivo Número 229 del 4 de julio de 1991, la responsabilidad sobre el manejo y la legislación de los Playones del Golfo de Fonseca, destinados al cultivo de camarón, pasa a ser competencia de la Dirección General de Pesca y Acuicultura, dependiente de la Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG), la cual, asumirá las funciones normativas de fomento y protección del recurso pesquero, marítimo y continental, así como las funciones correspondientes a la Acuicultura, Investigación y Política Pesquera en General.
 

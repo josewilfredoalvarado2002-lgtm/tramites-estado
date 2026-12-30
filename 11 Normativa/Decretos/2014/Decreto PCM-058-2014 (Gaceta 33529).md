@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-058-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33529
 gaceta_fecha: "2014-09-11"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33529 (2014-09-11)|La Gaceta 33529]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33529 (2014-09-11) - Reglamento Certificación Sanitaria de Frutas +6|La Gaceta 33529]]"
 paginas: "A. 9 - 10"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140911-33529/download"
@@ -21,7 +21,7 @@ huella: "6e23212970cb4d41"
 | Tipo de acto | Decreto |
 | Número | PCM-058-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33529 (2014-09-11)\|La Gaceta 33529]] del 2014-09-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33529 (2014-09-11) - Reglamento Certificación Sanitaria de Frutas +6\|La Gaceta 33529]] del 2014-09-11 |
 | Páginas | A. 9 - 10 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

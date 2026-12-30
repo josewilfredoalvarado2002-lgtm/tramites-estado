@@ -6,7 +6,7 @@ titulo: "DECRETO No. 329-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33412
 gaceta_fecha: "2014-04-26"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33412 (2014-04-26)|La Gaceta 33412]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33412 (2014-04-26) - Ley de Donación y Trasplante de Órganos +2|La Gaceta 33412]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140426-33412/download"
@@ -21,7 +21,7 @@ huella: "a1d331c1b043e3b4"
 | Tipo de acto | Decreto |
 | Número | 329-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33412 (2014-04-26)\|La Gaceta 33412]] del 2014-04-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33412 (2014-04-26) - Ley de Donación y Trasplante de Órganos +2\|La Gaceta 33412]] del 2014-04-26 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

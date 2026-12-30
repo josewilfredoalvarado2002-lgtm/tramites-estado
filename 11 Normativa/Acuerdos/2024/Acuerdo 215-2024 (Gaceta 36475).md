@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 215-2024"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36475
 gaceta_fecha: "2024-03-02"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36475 (2024-03-02)|La Gaceta 36475]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36475 (2024-03-02) - Reglamento de Vehículos de PROASOL +4|La Gaceta 36475]]"
 paginas: "A. 15 - 16"
 sumario: "Acuerdos Números 010-2024, 215-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240302-36475/download"
@@ -21,7 +21,7 @@ huella: "f079206a27f305fe"
 | Tipo de acto | Acuerdo |
 | Número | 215-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36475 (2024-03-02)\|La Gaceta 36475]] del 2024-03-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36475 (2024-03-02) - Reglamento de Vehículos de PROASOL +4\|La Gaceta 36475]] del 2024-03-02 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Números 010-2024, 215-2024 |
 

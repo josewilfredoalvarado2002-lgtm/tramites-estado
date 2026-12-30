@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 22-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36026
 gaceta_fecha: "2022-09-12"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36026 (2022-09-12)|La Gaceta 36026]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36026 (2022-09-12) - Crédito de emergencia al Gobierno +2|La Gaceta 36026]]"
 paginas: "A. 9 - 13"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220912-36026/download"
@@ -21,7 +21,7 @@ huella: "a6ac7b864ff163ba"
 | Tipo de acto | Decreto |
 | Número | PCM-22-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36026 (2022-09-12)\|La Gaceta 36026]] del 2022-09-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36026 (2022-09-12) - Crédito de emergencia al Gobierno +2\|La Gaceta 36026]] del 2022-09-12 |
 | Páginas | A. 9 - 13 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

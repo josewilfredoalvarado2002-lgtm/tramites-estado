@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Aviso, Acuerdo No. 252-2026"
 emisor: "MUNICIPALIDAD DE DANLÍ"
 gaceta_numero: 37205
 gaceta_fecha: "2026-07-28"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37205 (2026-07-28)|La Gaceta 37205]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37205 (2026-07-28) - Reforma Plan de Arbitrios de Danlí|La Gaceta 37205]]"
 paginas: "A. 1 - 4"
 sumario: "Aviso, Acuerdo No. 252-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260728-37205/download"
@@ -21,7 +21,7 @@ huella: "35c2dc0e593297c8"
 | Tipo de acto | Acuerdo |
 | Número | 252-2026 |
 | Emisor | MUNICIPALIDAD DE DANLÍ |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37205 (2026-07-28)\|La Gaceta 37205]] del 2026-07-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37205 (2026-07-28) - Reforma Plan de Arbitrios de Danlí\|La Gaceta 37205]] del 2026-07-28 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Aviso, Acuerdo No. 252-2026 |
 

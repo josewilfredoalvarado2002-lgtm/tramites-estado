@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 058-2014"
 emisor: "Dirección Ejecutiva"
 gaceta_numero: 33562
 gaceta_fecha: "2014-10-23"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33562 (2014-10-23)|La Gaceta 33562]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33562 (2014-10-23) - Reforma Código Penal, artículos 116 y otros +4|La Gaceta 33562]]"
 paginas: "A. 7 - 32"
 sumario: "Acuerdo No. 058-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141023-33562/download"
@@ -21,7 +21,7 @@ huella: "9c52bb0be68fec72"
 | Tipo de acto | Acuerdo |
 | Número | 058-2014 |
 | Emisor | Dirección Ejecutiva |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33562 (2014-10-23)\|La Gaceta 33562]] del 2014-10-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33562 (2014-10-23) - Reforma Código Penal, artículos 116 y otros +4\|La Gaceta 33562]] del 2014-10-23 |
 | Páginas | A. 7 - 32 |
 | Según el sumario de La Gaceta | Acuerdo No. 058-2014. |
 

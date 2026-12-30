@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 020-2017"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34283
 gaceta_fecha: "2017-03-07"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34283 (2017-03-07)|La Gaceta 34283]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34283 (2017-03-07) - Contrato 004-2013 de Agricultura +10|La Gaceta 34283]]"
 paginas: "A. 22 - 23"
 sumario: "Acuerdo número 020-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170307-34283/download"
@@ -21,7 +21,7 @@ huella: "28b891695eaf20f4"
 | Tipo de acto | Acuerdo |
 | Número | 020-2017 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34283 (2017-03-07)\|La Gaceta 34283]] del 2017-03-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34283 (2017-03-07) - Contrato 004-2013 de Agricultura +10\|La Gaceta 34283]] del 2017-03-07 |
 | Páginas | A. 22 - 23 |
 | Según el sumario de La Gaceta | Acuerdo número 020-2017 |
 

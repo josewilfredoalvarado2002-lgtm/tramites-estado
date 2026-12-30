@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 01-DGAJTC-2026"
 emisor: "Secretaría de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 37087
 gaceta_fecha: "2026-03-06"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37087 (2026-03-06)|La Gaceta 37087]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37087 (2026-03-06) - Compra directa del Congreso Nacional +9|La Gaceta 37087]]"
 paginas: "A. 42 - 45"
 sumario: "Acuerdo Ejecutivo No. 01-DGAJTC-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260306-37087/download"
@@ -21,7 +21,7 @@ huella: "28d30dad56e609e2"
 | Tipo de acto | Acuerdo |
 | Número | 01-DGAJTC-2026 |
 | Emisor | Secretaría de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37087 (2026-03-06)\|La Gaceta 37087]] del 2026-03-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37087 (2026-03-06) - Compra directa del Congreso Nacional +9\|La Gaceta 37087]] del 2026-03-06 |
 | Páginas | A. 42 - 45 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 01-DGAJTC-2026 |
 

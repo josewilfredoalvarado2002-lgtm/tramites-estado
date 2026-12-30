@@ -6,7 +6,7 @@ titulo: "DECRETO No. 254-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33372
 gaceta_fecha: "2014-03-06"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33372 (2014-03-06)|La Gaceta 33372]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33372 (2014-03-06) - Ley Superintendencia Pruebas de Confianza +4|La Gaceta 33372]]"
 paginas: "A. 2 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140306-33372/download"
@@ -21,7 +21,7 @@ huella: "517b5df02eac9027"
 | Tipo de acto | Decreto |
 | Número | 254-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33372 (2014-03-06)\|La Gaceta 33372]] del 2014-03-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33372 (2014-03-06) - Ley Superintendencia Pruebas de Confianza +4\|La Gaceta 33372]] del 2014-03-06 |
 | Páginas | A. 2 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

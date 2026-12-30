@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-123-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35481
 gaceta_fecha: "2021-01-08"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35481 (2021-01-08)|La Gaceta 35481]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35481 (2021-01-08) - Reforma Decreto PCM-119-2020 +5|La Gaceta 35481]]"
 paginas: "A. 1 - 7"
 sumario: "Decreto Ejecutivo número PCM-123-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210108-35481/download"
@@ -21,7 +21,7 @@ huella: "cad0b590e988b44b"
 | Tipo de acto | Decreto |
 | Número | PCM-123-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35481 (2021-01-08)\|La Gaceta 35481]] del 2021-01-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35481 (2021-01-08) - Reforma Decreto PCM-119-2020 +5\|La Gaceta 35481]] del 2021-01-08 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-123-2020 |
 

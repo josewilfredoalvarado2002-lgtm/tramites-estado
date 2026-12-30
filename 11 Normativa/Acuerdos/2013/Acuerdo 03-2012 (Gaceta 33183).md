@@ -6,7 +6,7 @@ titulo: "ACUERDO N°. 03-2012."
 emisor: "No consta en la fuente"
 gaceta_numero: 33183
 gaceta_fecha: "2013-07-23"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33183 (2013-07-23)|La Gaceta 33183]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33183 (2013-07-23) - Sanciones por no informar a la DEI +2|La Gaceta 33183]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130723-33183/download"
@@ -21,7 +21,7 @@ huella: "9ad050efd1afd95e"
 | Tipo de acto | Acuerdo |
 | Número | 03-2012 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33183 (2013-07-23)\|La Gaceta 33183]] del 2013-07-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33183 (2013-07-23) - Sanciones por no informar a la DEI +2\|La Gaceta 33183]] del 2013-07-23 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

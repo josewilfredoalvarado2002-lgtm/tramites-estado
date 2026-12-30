@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-033-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34377
 gaceta_fecha: "2017-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34377 (2017-06-29)|La Gaceta 34377]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34377 (2017-06-29) - Expropiación Colonia 19 de Abril, Trujillo +4|La Gaceta 34377]]"
 paginas: "A. 8 - 11"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170629-34377/download"
@@ -21,7 +21,7 @@ huella: "2d76a86fd704b63a"
 | Tipo de acto | Decreto |
 | Número | PCM-033-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34377 (2017-06-29)\|La Gaceta 34377]] del 2017-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34377 (2017-06-29) - Expropiación Colonia 19 de Abril, Trujillo +4\|La Gaceta 34377]] del 2017-06-29 |
 | Páginas | A. 8 - 11 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

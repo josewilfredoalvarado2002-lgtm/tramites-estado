@@ -6,7 +6,7 @@ titulo: "DECRETO No. 233-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37289
 gaceta_fecha: "2026-11-07"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37289 (2026-11-07)|La Gaceta 37289]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37289 (2026-11-07) - Reforma Decreto 134-2026, Choluteca +8|La Gaceta 37289]]"
 paginas: "A. 15 - 17"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261107-37289/download"
@@ -21,7 +21,7 @@ huella: "861d26175145abd1"
 | Tipo de acto | Decreto |
 | Número | 233-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37289 (2026-11-07)\|La Gaceta 37289]] del 2026-11-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37289 (2026-11-07) - Reforma Decreto 134-2026, Choluteca +8\|La Gaceta 37289]] del 2026-11-07 |
 | Páginas | A. 15 - 17 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 83-2014"
 emisor: "No consta en la fuente"
 gaceta_numero: 33666
 gaceta_fecha: "2015-02-24"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33666 (2015-02-24)|La Gaceta 33666]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33666 (2015-02-24) - Cancelación de Director del INA|La Gaceta 33666]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150224-33666/download"
@@ -21,7 +21,7 @@ huella: "5085c062f6b5b33b"
 | Tipo de acto | Acuerdo |
 | Número | 83-2014 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33666 (2015-02-24)\|La Gaceta 33666]] del 2015-02-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33666 (2015-02-24) - Cancelación de Director del INA\|La Gaceta 33666]] del 2015-02-24 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

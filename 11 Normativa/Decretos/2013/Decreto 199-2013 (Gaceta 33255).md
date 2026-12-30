@@ -6,7 +6,7 @@ titulo: "DECRETO No. 199-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33255
 gaceta_fecha: "2013-10-17"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33255 (2013-10-17)|La Gaceta 33255]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33255 (2013-10-17) - Préstamo BCIE 1849-C +3|La Gaceta 33255]]"
 paginas: "A. 1 - 6"
 sumario: "PODER LEGISLATIVO199-2013 Decreta: Aprobar en todas y cada una de sus partes, la Renovación del CONTRATO DE ARRENDAMIENTO DE UN TERRENO DE NATURALEZA JURÍDICA NACIONAL APTO PARA EL CULTIVO DE CAMARÓN EN LA ZONA SUR DEL PAÍS"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131017-33255/download"
@@ -21,7 +21,7 @@ huella: "f98a30e37f8deb4e"
 | Tipo de acto | Decreto |
 | Número | 199-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33255 (2013-10-17)\|La Gaceta 33255]] del 2013-10-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33255 (2013-10-17) - Préstamo BCIE 1849-C +3\|La Gaceta 33255]] del 2013-10-17 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO199-2013 Decreta: Aprobar en todas y cada una de sus partes, la Renovación del CONTRATO DE ARRENDAMIENTO DE UN TERRENO DE NATURALEZA JURÍDICA NACIONAL APTO PARA EL CULTIVO DE CAMARÓN EN LA ZONA SUR DEL PAÍS |
 

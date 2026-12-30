@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 2536-SE-2013"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33290
 gaceta_fecha: "2013-11-28"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33290 (2013-11-28)|La Gaceta 33290]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33290 (2013-11-28) - Oficialización de un himno +2|La Gaceta 33290]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 2513-SE-2013 y2536-SE-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131128-33290/download"
@@ -21,7 +21,7 @@ huella: "5954e3647de5038b"
 | Tipo de acto | Acuerdo |
 | Número | 2536-SE-2013 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33290 (2013-11-28)\|La Gaceta 33290]] del 2013-11-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33290 (2013-11-28) - Oficialización de un himno +2\|La Gaceta 33290]] del 2013-11-28 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 2513-SE-2013 y2536-SE-2013. |
 

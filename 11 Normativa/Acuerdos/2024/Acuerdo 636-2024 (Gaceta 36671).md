@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 636-2024"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36671
 gaceta_fecha: "2024-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36671 (2024-10-24)|La Gaceta 36671]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36671 (2024-10-24) - Zona de Protección, Río Jutiapa +1|La Gaceta 36671]]"
 paginas: "A. 41 - 56"
 sumario: "Acuerdos de DeclaratoriaDE-DCHA-009-2024, DE-DCHA-020-2024, DE-DCHA-036-2024, DE-DCHA-043-2024, DE-DCHA-046-2024, DE-DCHA-047-2024, DE-DCHA-048-2024, DE-DCHA-049-2024, DE-DCHA-050-2024, DE-DCHA-051-2024, DE-DCHA-052-2024, DE-DCHA-053-2024, DE-DCHA-054-2024, DE-DCHA-055-2024, DE-DCHA-058-2024, DE-DCHA-059-2024, DE-DCHA-060-2024, DE-DCHA-061-2024, DE-DCHA-064-2024, DE-DCHA-065-2024, DE-DCHA-066-2024, DE-DCHA-068-2024, DE-DCHA-070-2024, DE-DCHA-071-2024, DE-DCHA-072-2024, DE-DCHA-073-2024, DE-DCHA-074-2024, DE-DCHA-079-2024; SECRETARÍA DE ESTADO EN EL DESPACHO DE FINANZAS: Acuerdo No. 636-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241024-36671/download"
@@ -21,7 +21,7 @@ huella: "9dc2233b4a2cdb2b"
 | Tipo de acto | Acuerdo |
 | Número | 636-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36671 (2024-10-24)\|La Gaceta 36671]] del 2024-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36671 (2024-10-24) - Zona de Protección, Río Jutiapa +1\|La Gaceta 36671]] del 2024-10-24 |
 | Páginas | A. 41 - 56 |
 | Según el sumario de La Gaceta | Acuerdos de DeclaratoriaDE-DCHA-009-2024, DE-DCHA-020-2024, DE-DCHA-036-2024, DE-DCHA-043-2024, DE-DCHA-046-2024, DE-DCHA-047-2024, DE-DCHA-048-2024, DE-DCHA-049-2024, DE-DCHA-050-2024, DE-DCHA-051-2024, DE-DCHA-052-2024, DE-DCHA-053-2024, DE-DCHA-054-2024, DE-DCHA-055-2024, DE-DCHA-058-2024, DE-DCHA-059-2024, DE-DCHA-060-2024, DE-DCHA-061-2024, DE-DCHA-064-2024, DE-DCHA-065-2024, DE-DCHA-066-2024, DE-DCHA-068-2024, DE-DCHA-070-2024, DE-DCHA-071-2024, DE-DCHA-072-2024, DE-DCHA-073-2024, DE-DCHA-074-2024, DE-DCHA-079-2024; SECRETARÍA DE ESTADO EN EL DESPACHO DE FINANZAS: Acuerdo No. 636-2024 |
 

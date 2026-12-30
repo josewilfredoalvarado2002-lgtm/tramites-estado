@@ -6,7 +6,7 @@ titulo: "DECRETO No. 324-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37308
 gaceta_fecha: "2026-11-30"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37308 (2026-11-30)|La Gaceta 37308]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37308 (2026-11-30) - Consejo de Seguridad Alimentaria, CONASAN +1|La Gaceta 37308]]"
 paginas: "A. 8 - 64"
 sumario: "Decreto Ejecutivo Número PCM 020-2026 PODER LEGISLATIVO Decreto No. 324-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261130-37308/download"
@@ -21,7 +21,7 @@ huella: "e6e98276dfe9e4a2"
 | Tipo de acto | Decreto |
 | Número | 324-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37308 (2026-11-30)\|La Gaceta 37308]] del 2026-11-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37308 (2026-11-30) - Consejo de Seguridad Alimentaria, CONASAN +1\|La Gaceta 37308]] del 2026-11-30 |
 | Páginas | A. 8 - 64 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 020-2026 PODER LEGISLATIVO Decreto No. 324-2026 |
 

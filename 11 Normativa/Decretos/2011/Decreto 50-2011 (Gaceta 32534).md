@@ -6,7 +6,7 @@ titulo: "DECRETO No. 50-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32534
 gaceta_fecha: "2011-06-06"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32534 (2011-06-06)|La Gaceta 32534]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32534 (2011-06-06) - Interpretación Ley Fortalecimiento Ingresos +3|La Gaceta 32534]]"
 paginas: "A. 2 - 3"
 sumario: "Decretos Nos.: 48-2011, 49-2011, 50-2011.SECRETARÍA DE RECURSOS NATURALES Y AMBIENTE: Acuerdo No. 0754-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110606-32534/download"
@@ -21,7 +21,7 @@ huella: "cd1d355d6912d275"
 | Tipo de acto | Decreto |
 | Número | 50-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32534 (2011-06-06)\|La Gaceta 32534]] del 2011-06-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32534 (2011-06-06) - Interpretación Ley Fortalecimiento Ingresos +3\|La Gaceta 32534]] del 2011-06-06 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos.: 48-2011, 49-2011, 50-2011.SECRETARÍA DE RECURSOS NATURALES Y AMBIENTE: Acuerdo No. 0754-2011. |
 

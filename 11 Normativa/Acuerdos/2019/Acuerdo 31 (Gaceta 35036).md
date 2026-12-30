@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 31"
 emisor: "COLEGIO PROFESIONAL SUPERACIÓN MAGISTERIAL HONDUREÑO (COLPROSUMAH)"
 gaceta_numero: 35036
 gaceta_fecha: "2019-08-30"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35036 (2019-08-30)|La Gaceta 35036]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35036 (2019-08-30) - Reglamento Ley Orgánica del COLPROSUMAH +4|La Gaceta 35036]]"
 paginas: "A. 1 - 24"
 sumario: "Acuerdo número 31"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190830-35036/download"
@@ -21,7 +21,7 @@ huella: "8d93aaacd1794c31"
 | Tipo de acto | Acuerdo |
 | Número | 31 |
 | Emisor | COLEGIO PROFESIONAL SUPERACIÓN MAGISTERIAL HONDUREÑO (COLPROSUMAH) |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35036 (2019-08-30)\|La Gaceta 35036]] del 2019-08-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35036 (2019-08-30) - Reglamento Ley Orgánica del COLPROSUMAH +4\|La Gaceta 35036]] del 2019-08-30 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Acuerdo número 31 |
 

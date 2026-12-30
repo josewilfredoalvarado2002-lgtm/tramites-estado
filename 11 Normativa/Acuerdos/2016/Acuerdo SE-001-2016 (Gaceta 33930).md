@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SE-001-2016"
 emisor: "Instituto de Acceso a la Información Pública"
 gaceta_numero: 33930
 gaceta_fecha: "2016-01-11"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33930 (2016-01-11)|La Gaceta 33930]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33930 (2016-01-11) - Estatuto Laboral del IAIP|La Gaceta 33930]]"
 paginas: "A. 1 - 15"
 sumario: "Acuerdo No. SE-001-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160111-33930/download"
@@ -21,7 +21,7 @@ huella: "bad2c4b7bce79089"
 | Tipo de acto | Acuerdo |
 | Número | SE-001-2016 |
 | Emisor | Instituto de Acceso a la Información Pública |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33930 (2016-01-11)\|La Gaceta 33930]] del 2016-01-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33930 (2016-01-11) - Estatuto Laboral del IAIP\|La Gaceta 33930]] del 2016-01-11 |
 | Páginas | A. 1 - 15 |
 | Según el sumario de La Gaceta | Acuerdo No. SE-001-2016 |
 

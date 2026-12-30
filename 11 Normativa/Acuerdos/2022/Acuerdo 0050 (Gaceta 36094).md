@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0050"
 emisor: "Secretaría de Estado en los Despachos de Infraestructura y Transporte"
 gaceta_numero: 36094
 gaceta_fecha: "2022-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36094 (2022-12-05)|La Gaceta 36094]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36094 (2022-12-05) - Sitio de Vida Silvestre Farallones +1|La Gaceta 36094]]"
 paginas: "A. 6 - 12"
 sumario: "Acuerdo No. 0050"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221205-36094/download"
@@ -21,7 +21,7 @@ huella: "5076d15b782c293f"
 | Tipo de acto | Acuerdo |
 | Número | 0050 |
 | Emisor | Secretaría de Estado en los Despachos de Infraestructura y Transporte |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36094 (2022-12-05)\|La Gaceta 36094]] del 2022-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36094 (2022-12-05) - Sitio de Vida Silvestre Farallones +1\|La Gaceta 36094]] del 2022-12-05 |
 | Páginas | A. 6 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 0050 |
 

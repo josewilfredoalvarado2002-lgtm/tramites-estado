@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEDECOAS-05-2020"
 emisor: "Secretaría de Desarrollo Comunitario, Agua y Saneamiento"
 gaceta_numero: 35461
 gaceta_fecha: "2020-12-16"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35461 (2020-12-16)|La Gaceta 35461]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35461 (2020-12-16) - Reforma Ley General de Minería +1|La Gaceta 35461]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo No. SEDECOAS-05-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201216-35461/download"
@@ -21,7 +21,7 @@ huella: "d8e9fa705c7aec8c"
 | Tipo de acto | Acuerdo |
 | Número | SEDECOAS-05-2020 |
 | Emisor | Secretaría de Desarrollo Comunitario, Agua y Saneamiento |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35461 (2020-12-16)\|La Gaceta 35461]] del 2020-12-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35461 (2020-12-16) - Reforma Ley General de Minería +1\|La Gaceta 35461]] del 2020-12-16 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. SEDECOAS-05-2020 |
 

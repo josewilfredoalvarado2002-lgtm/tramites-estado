@@ -5,12 +5,12 @@ numero: "033-2016"
 titulo: "ACUERDO No. 033-2016"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34499
-gaceta_fecha: "2017-10-23"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34499 (2017-10-23)|La Gaceta 34499]]"
+gaceta_fecha: "2017-11-23"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34499 (2017-11-23) - Plan de Manejo Reserva El Pital +4|La Gaceta 34499]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdos números 030-2016, 032-2016, 033-2016, 035-2016.INSTITUTO NACIONAL PENITENCIARIO: Acuerdo No. 02-2017; TRIBUNAL SUPREMO ELECTORAL: Acuerdo No. 18-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171023-34499/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "5edd96412293a686"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "5edd96412293a686"
 | Tipo de acto | Acuerdo |
 | Número | 033-2016 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34499 (2017-10-23)\|La Gaceta 34499]] del 2017-10-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34499 (2017-11-23) - Plan de Manejo Reserva El Pital +4\|La Gaceta 34499]] del 2017-11-23 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdos números 030-2016, 032-2016, 033-2016, 035-2016.INSTITUTO NACIONAL PENITENCIARIO: Acuerdo No. 02-2017; TRIBUNAL SUPREMO ELECTORAL: Acuerdo No. 18-2017. |
 
@@ -69,7 +69,7 @@ MISAEL ALSIDES LEÓN DIRECTOR EJECUTIVO ICF GUDIT MARIEL MUÑOZ SECRETARÍA GENE
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34499 del 2017-10-23, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171023-34499/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34499 del 2017-11-23, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171023-34499/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN 1569-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 37203
 gaceta_fecha: "2026-07-25"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37203 (2026-07-25)|La Gaceta 37203]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37203 (2026-07-25) - Personalidad jurídica agua Los Cafetales|La Gaceta 37203]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución 1569-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260725-37203/download"
@@ -21,7 +21,7 @@ huella: "86d2d63d1141c56e"
 | Tipo de acto | Resolución |
 | Número | 1569-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37203 (2026-07-25)\|La Gaceta 37203]] del 2026-07-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37203 (2026-07-25) - Personalidad jurídica agua Los Cafetales\|La Gaceta 37203]] del 2026-07-25 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución 1569-2025 |
 

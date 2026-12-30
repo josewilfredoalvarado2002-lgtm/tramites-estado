@@ -6,7 +6,7 @@ titulo: "DECRETO No. 51-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 36940
 gaceta_fecha: "2025-09-11"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36940 (2025-09-11)|La Gaceta 36940]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36940 (2025-09-11) - Reforma Ley de Tránsito +1|La Gaceta 36940]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 51-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250911-36940/download"
@@ -21,7 +21,7 @@ huella: "18c5862d3be8c4ac"
 | Tipo de acto | Decreto |
 | Número | 51-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36940 (2025-09-11)\|La Gaceta 36940]] del 2025-09-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36940 (2025-09-11) - Reforma Ley de Tránsito +1\|La Gaceta 36940]] del 2025-09-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 51-2025 |
 

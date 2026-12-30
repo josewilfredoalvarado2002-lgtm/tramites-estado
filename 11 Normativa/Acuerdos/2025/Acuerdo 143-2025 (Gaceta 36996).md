@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 143-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36996
 gaceta_fecha: "2025-11-18"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36996 (2025-11-18)|La Gaceta 36996]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36996 (2025-11-18) - Representantes ante el FONAC +4|La Gaceta 36996]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdo Ministerial No. 500-2025Acuerdo Ejecutivo No. 143-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251118-36996/download"
@@ -21,7 +21,7 @@ huella: "132dc6a749d7bed7"
 | Tipo de acto | Acuerdo |
 | Número | 143-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36996 (2025-11-18)\|La Gaceta 36996]] del 2025-11-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36996 (2025-11-18) - Representantes ante el FONAC +4\|La Gaceta 36996]] del 2025-11-18 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 500-2025Acuerdo Ejecutivo No. 143-2025 |
 

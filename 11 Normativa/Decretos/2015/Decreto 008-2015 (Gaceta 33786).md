@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO No. 008-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33786
 gaceta_fecha: "2015-07-20"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33786 (2015-07-20)|La Gaceta 33786]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33786 (2015-07-20) - Terminal Portuaria de Punta Castilla +2|La Gaceta 33786]]"
 paginas: "A. 8 - 9"
 sumario: "Decreto Ejecutivo No. 008-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150720-33786/download"
@@ -21,7 +21,7 @@ huella: "7747aa606239985c"
 | Tipo de acto | Decreto |
 | Número | 008-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33786 (2015-07-20)\|La Gaceta 33786]] del 2015-07-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33786 (2015-07-20) - Terminal Portuaria de Punta Castilla +2\|La Gaceta 33786]] del 2015-07-20 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo No. 008-2015. |
 

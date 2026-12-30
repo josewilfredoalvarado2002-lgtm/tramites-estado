@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 140-A-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36586
 gaceta_fecha: "2024-07-15"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36586 (2024-07-15)|La Gaceta 36586]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36586 (2024-07-15) - Oficina de Gestión Artística y Cultural +4|La Gaceta 36586]]"
 paginas: "A. 6"
 sumario: "Acuerdos Ejecutivos Nos. 140-A-2024, 151-2024, 152-2024, 163-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240715-36586/download"
@@ -21,7 +21,7 @@ huella: "d11cf138fb980faf"
 | Tipo de acto | Acuerdo |
 | Número | 140-A-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36586 (2024-07-15)\|La Gaceta 36586]] del 2024-07-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36586 (2024-07-15) - Oficina de Gestión Artística y Cultural +4\|La Gaceta 36586]] del 2024-07-15 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 140-A-2024, 151-2024, 152-2024, 163-2024 |
 

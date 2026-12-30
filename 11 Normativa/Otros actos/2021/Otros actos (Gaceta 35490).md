@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificaciónes de los Acuerdos Nos. 0
 emisor: "ALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL"
 gaceta_numero: 35490
 gaceta_fecha: "2021-01-18"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35490 (2021-01-18)|La Gaceta 35490]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35490 (2021-01-18) - Reglamento de Servicios de la UMAPS|La Gaceta 35490]]"
 paginas: "A. 1 - 44"
 sumario: "Certificaciónes de los Acuerdos Nos. 016, 016-A, 017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210118-35490/download"
@@ -21,7 +21,7 @@ huella: "5fb0d44e604f820e"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | ALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35490 (2021-01-18)\|La Gaceta 35490]] del 2021-01-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35490 (2021-01-18) - Reglamento de Servicios de la UMAPS\|La Gaceta 35490]] del 2021-01-18 |
 | Páginas | A. 1 - 44 |
 | Según el sumario de La Gaceta | Certificaciónes de los Acuerdos Nos. 016, 016-A, 017 |
 

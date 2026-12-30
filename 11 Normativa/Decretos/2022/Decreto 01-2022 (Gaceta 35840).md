@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO No. 01-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35840
 gaceta_fecha: "2022-02-04"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35840 (2022-02-04)|La Gaceta 35840]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35840 (2022-02-04) - Ley Reconstrucción del Estado de Derecho +4|La Gaceta 35840]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo No. 01-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220204-35840/download"
@@ -21,7 +21,7 @@ huella: "0fec253ce19b9d51"
 | Tipo de acto | Decreto |
 | Número | 01-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35840 (2022-02-04)\|La Gaceta 35840]] del 2022-02-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35840 (2022-02-04) - Ley Reconstrucción del Estado de Derecho +4\|La Gaceta 35840]] del 2022-02-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo No. 01-2022 |
 

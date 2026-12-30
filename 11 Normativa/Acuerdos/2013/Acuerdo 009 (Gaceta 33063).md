@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 009"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33063
 gaceta_fecha: "2013-02-28"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33063 (2013-02-28)|La Gaceta 33063]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33063 (2013-02-28) - Reglamento Impuesto a Telecomunicaciones +7|La Gaceta 33063]]"
 paginas: "A. 10"
 sumario: "Acuerdos Nos.: 007-2013, 008, 009, 010, 011. y Acuerdo Ejecutivo No. 0899-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130228-33063/download"
@@ -21,7 +21,7 @@ huella: "6a022209604d0f67"
 | Tipo de acto | Acuerdo |
 | Número | 009 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33063 (2013-02-28)\|La Gaceta 33063]] del 2013-02-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33063 (2013-02-28) - Reglamento Impuesto a Telecomunicaciones +7\|La Gaceta 33063]] del 2013-02-28 |
 | Páginas | A. 10 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 007-2013, 008, 009, 010, 011. y Acuerdo Ejecutivo No. 0899-2012. |
 

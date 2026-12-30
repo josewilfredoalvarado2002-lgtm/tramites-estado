@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO-026-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36325
 gaceta_fecha: "2023-09-04"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36325 (2023-09-04)|La Gaceta 36325]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36325 (2023-09-04) - Prórroga Comisión Interventora INPREMA +2|La Gaceta 36325]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto Ejecutivo Número-026-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230904-36325/download"
@@ -21,7 +21,7 @@ huella: "a388b67c0553e8d9"
 | Tipo de acto | Decreto |
 | Número | 026-2023 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36325 (2023-09-04)\|La Gaceta 36325]] del 2023-09-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36325 (2023-09-04) - Prórroga Comisión Interventora INPREMA +2\|La Gaceta 36325]] del 2023-09-04 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número-026-2023 |
 

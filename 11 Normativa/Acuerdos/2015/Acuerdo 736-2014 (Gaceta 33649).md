@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 736-2014"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33649
 gaceta_fecha: "2015-02-04"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33649 (2015-02-04)|La Gaceta 33649]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33649 (2015-02-04) - Ascensos en la Policía Nacional +1|La Gaceta 33649]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ministerial No. 736-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150204-33649/download"
@@ -21,7 +21,7 @@ huella: "6c446e091ad5cfe7"
 | Tipo de acto | Acuerdo |
 | Número | 736-2014 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33649 (2015-02-04)\|La Gaceta 33649]] del 2015-02-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33649 (2015-02-04) - Ascensos en la Policía Nacional +1\|La Gaceta 33649]] del 2015-02-04 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 736-2014. |
 

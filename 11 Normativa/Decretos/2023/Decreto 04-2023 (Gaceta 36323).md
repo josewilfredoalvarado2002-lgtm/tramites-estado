@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 04-2023"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36323
 gaceta_fecha: "2023-09-01"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36323 (2023-09-01)|La Gaceta 36323]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36323 (2023-09-01) - Subsidio a combustibles +3|La Gaceta 36323]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número 04-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230901-36323/download"
@@ -21,7 +21,7 @@ huella: "5a9477d2201ce578"
 | Tipo de acto | Decreto |
 | Número | 04-2023 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36323 (2023-09-01)\|La Gaceta 36323]] del 2023-09-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36323 (2023-09-01) - Subsidio a combustibles +3\|La Gaceta 36323]] del 2023-09-01 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 04-2023 |
 

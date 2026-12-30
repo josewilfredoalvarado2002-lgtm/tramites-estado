@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 42-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36727
 gaceta_fecha: "2024-12-30"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36727 (2024-12-30)|La Gaceta 36727]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36727 (2024-12-30) - Reforma Reglamento Tarifas Provisionales +3|La Gaceta 36727]]"
 paginas: "A. 8 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241230-36727/download"
@@ -21,7 +21,7 @@ huella: "aea27cb8d7759618"
 | Tipo de acto | Decreto |
 | Número | PCM-42-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36727 (2024-12-30)\|La Gaceta 36727]] del 2024-12-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36727 (2024-12-30) - Reforma Reglamento Tarifas Provisionales +3\|La Gaceta 36727]] del 2024-12-30 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

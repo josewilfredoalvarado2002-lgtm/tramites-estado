@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. 71-2025"
 emisor: "Consejo Nacional Electoral CNE"
 gaceta_numero: 36999
 gaceta_fecha: "2025-11-21"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36999 (2025-11-21)|La Gaceta 36999]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36999 (2025-11-21) - Reglamento Liquidación, Partidos Políticos +3|La Gaceta 36999]]"
 paginas: "A. 21 - 28"
 sumario: "Certificaciones, Acuerdos Nos. 68-2025, 71-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251121-36999/download"
@@ -21,7 +21,7 @@ huella: "8c00386f8796df1f"
 | Tipo de acto | Acuerdo |
 | Número | 71-2025 |
 | Emisor | Consejo Nacional Electoral CNE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36999 (2025-11-21)\|La Gaceta 36999]] del 2025-11-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36999 (2025-11-21) - Reglamento Liquidación, Partidos Políticos +3\|La Gaceta 36999]] del 2025-11-21 |
 | Páginas | A. 21 - 28 |
 | Según el sumario de La Gaceta | Certificaciones, Acuerdos Nos. 68-2025, 71-2025 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 385-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37324
 gaceta_fecha: "2026-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37324 (2026-12-18)|La Gaceta 37324]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37324 (2026-12-18) - Reforma Presupuesto General 2026 +2|La Gaceta 37324]]"
 paginas: "A. 1 - 7"
 sumario: "Decreto No. 385-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261218-37324/download"
@@ -21,7 +21,7 @@ huella: "9c767304ff5edde4"
 | Tipo de acto | Decreto |
 | Número | 385-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37324 (2026-12-18)\|La Gaceta 37324]] del 2026-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37324 (2026-12-18) - Reforma Presupuesto General 2026 +2\|La Gaceta 37324]] del 2026-12-18 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decreto No. 385-2026 |
 

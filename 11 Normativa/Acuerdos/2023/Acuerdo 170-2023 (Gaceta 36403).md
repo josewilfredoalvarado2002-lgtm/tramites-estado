@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 170-2023"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE DEFENSA NACIONAL"
 gaceta_numero: 36403
 gaceta_fecha: "2023-12-07"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36403 (2023-12-07)|La Gaceta 36403]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36403 (2023-12-07) - Reglamento Unidad de Ventas Aeronáuticas +3|La Gaceta 36403]]"
 paginas: "A. 1 - 9"
 sumario: "Acuerdo S.D.N. No. 170-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231207-36403/download"
@@ -21,7 +21,7 @@ huella: "87c19c424507d21f"
 | Tipo de acto | Acuerdo |
 | Número | 170-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE DEFENSA NACIONAL |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36403 (2023-12-07)\|La Gaceta 36403]] del 2023-12-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36403 (2023-12-07) - Reglamento Unidad de Ventas Aeronáuticas +3\|La Gaceta 36403]] del 2023-12-07 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 170-2023 |
 

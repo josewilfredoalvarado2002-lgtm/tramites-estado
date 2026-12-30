@@ -6,7 +6,7 @@ titulo: "DECRETO No. 89-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32829
 gaceta_fecha: "2012-05-25"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32829 (2012-05-25)|La Gaceta 32829]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32829 (2012-05-25) - Ley Especial para la Depuración Policial +6|La Gaceta 32829]]"
 paginas: "A. 5 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120525-32829/download"
@@ -21,7 +21,7 @@ huella: "4dca90f5385955bf"
 | Tipo de acto | Decreto |
 | Número | 89-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32829 (2012-05-25)\|La Gaceta 32829]] del 2012-05-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32829 (2012-05-25) - Ley Especial para la Depuración Policial +6\|La Gaceta 32829]] del 2012-05-25 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

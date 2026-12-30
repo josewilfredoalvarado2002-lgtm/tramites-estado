@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1829-2022"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36294
 gaceta_fecha: "2023-07-29"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36294 (2023-07-29)|La Gaceta 36294]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36294 (2023-07-29) - Personalidad jurídica agua Santa Cruz|La Gaceta 36294]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación, Resolución No. 1829-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230729-36294/download"
@@ -21,7 +21,7 @@ huella: "0d35454cf7ec09d8"
 | Tipo de acto | Resolución |
 | Número | 1829-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36294 (2023-07-29)\|La Gaceta 36294]] del 2023-07-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36294 (2023-07-29) - Personalidad jurídica agua Santa Cruz\|La Gaceta 36294]] del 2023-07-29 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1829-2022 |
 

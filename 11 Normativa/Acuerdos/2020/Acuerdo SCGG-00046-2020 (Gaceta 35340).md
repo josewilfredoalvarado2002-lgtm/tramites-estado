@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SCGG-00046-2020"
 emisor: "SECRETARÍA DE COORDINACIÓN GENERAL DE GOBIERNO"
 gaceta_numero: 35340
 gaceta_fecha: "2020-08-11"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35340 (2020-08-11)|La Gaceta 35340]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35340 (2020-08-11) - Marco Normativo de Planificación Municipal|La Gaceta 35340]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo No. SCGG-00046-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200811-35340/download"
@@ -21,7 +21,7 @@ huella: "a7f9160aedc879ad"
 | Tipo de acto | Acuerdo |
 | Número | SCGG-00046-2020 |
 | Emisor | SECRETARÍA DE COORDINACIÓN GENERAL DE GOBIERNO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35340 (2020-08-11)\|La Gaceta 35340]] del 2020-08-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35340 (2020-08-11) - Marco Normativo de Planificación Municipal\|La Gaceta 35340]] del 2020-08-11 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. SCGG-00046-2020 |
 

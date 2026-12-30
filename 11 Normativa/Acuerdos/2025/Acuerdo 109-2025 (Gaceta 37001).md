@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 109-2025"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 37001
 gaceta_fecha: "2025-11-24"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37001 (2025-11-24)|La Gaceta 37001]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37001 (2025-11-24) - Zonas de Protección Forestal, El Junco (3)|La Gaceta 37001]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo Ministerial No. 109-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251124-37001/download"
@@ -21,7 +21,7 @@ huella: "4482df6aa76cf9b5"
 | Tipo de acto | Acuerdo |
 | Número | 109-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37001 (2025-11-24)\|La Gaceta 37001]] del 2025-11-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37001 (2025-11-24) - Zonas de Protección Forestal, El Junco (3)\|La Gaceta 37001]] del 2025-11-24 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 109-2025 |
 

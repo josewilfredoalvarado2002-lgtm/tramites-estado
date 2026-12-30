@@ -6,7 +6,7 @@ titulo: "DECRETO No. 44-2022"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35933
 gaceta_fecha: "2022-05-26"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35933 (2022-05-26)|La Gaceta 35933]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35933 (2022-05-26) - Ley Reactivación Micro y Pequeña Empresa +3|La Gaceta 35933]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Nos. 44-2022, 47-2022, 48-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220526-35933/download"
@@ -21,7 +21,7 @@ huella: "5caa30ba331ef3cd"
 | Tipo de acto | Decreto |
 | Número | 44-2022 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35933 (2022-05-26)\|La Gaceta 35933]] del 2022-05-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35933 (2022-05-26) - Ley Reactivación Micro y Pequeña Empresa +3\|La Gaceta 35933]] del 2022-05-26 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos. 44-2022, 47-2022, 48-2022 |
 

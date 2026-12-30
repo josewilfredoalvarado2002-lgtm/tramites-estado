@@ -6,7 +6,7 @@ titulo: "DECRETO No. 68-2017"
 emisor: "Poder Legislativo"
 gaceta_numero: 34419
 gaceta_fecha: "2017-08-17"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34419 (2017-08-17)|La Gaceta 34419]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34419 (2017-08-17) - Ley de Fomento al Turismo +7|La Gaceta 34419]]"
 paginas: "A. 34 - 42"
 sumario: "Decretos Nos. 58-2017, 65-2017, 66-2017, 68-2017, 34-2017Decreto No. 39-2017 (Pág. 60)SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdos números 0305, 0306"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170817-34419/download"
@@ -21,7 +21,7 @@ huella: "329a119bf9409b59"
 | Tipo de acto | Decreto |
 | Número | 68-2017 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34419 (2017-08-17)\|La Gaceta 34419]] del 2017-08-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34419 (2017-08-17) - Ley de Fomento al Turismo +7\|La Gaceta 34419]] del 2017-08-17 |
 | Páginas | A. 34 - 42 |
 | Según el sumario de La Gaceta | Decretos Nos. 58-2017, 65-2017, 66-2017, 68-2017, 34-2017Decreto No. 39-2017 (Pág. 60)SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdos números 0305, 0306 |
 

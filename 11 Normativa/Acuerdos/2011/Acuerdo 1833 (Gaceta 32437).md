@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 1833"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32437
 gaceta_fecha: "2011-02-08"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32437 (2011-02-08)|La Gaceta 32437]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32437 (2011-02-08) - Reforma Decreto 39-2010, arancel vehículos +4|La Gaceta 32437]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdo No. 1833"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110208-32437/download"
@@ -21,7 +21,7 @@ huella: "cbe494ceb98760fe"
 | Tipo de acto | Acuerdo |
 | Número | 1833 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32437 (2011-02-08)\|La Gaceta 32437]] del 2011-02-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32437 (2011-02-08) - Reforma Decreto 39-2010, arancel vehículos +4\|La Gaceta 32437]] del 2011-02-08 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdo No. 1833 |
 

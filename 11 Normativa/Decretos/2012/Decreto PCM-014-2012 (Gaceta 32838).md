@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-014-2012"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32838
 gaceta_fecha: "2012-06-05"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32838 (2012-06-05)|La Gaceta 32838]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32838 (2012-06-05) - Mapa oficial y municipios de la República|La Gaceta 32838]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo NúmeroPCM-014-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120605-32838/download"
@@ -21,7 +21,7 @@ huella: "5c94ab8776ef38b4"
 | Tipo de acto | Decreto |
 | Número | PCM-014-2012 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32838 (2012-06-05)\|La Gaceta 32838]] del 2012-06-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32838 (2012-06-05) - Mapa oficial y municipios de la República\|La Gaceta 32838]] del 2012-06-05 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo NúmeroPCM-014-2012. |
 

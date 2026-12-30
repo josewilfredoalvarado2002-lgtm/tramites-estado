@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 10-2024"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36508
 gaceta_fecha: "2024-04-13"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36508 (2024-04-13)|La Gaceta 36508]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36508 (2024-04-13) - Administración del Hospital Escuela, SESAL|La Gaceta 36508]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número PCM 10-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240413-36508/download"
@@ -21,7 +21,7 @@ huella: "cf7bab621f3a6fe9"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36508 (2024-04-13)\|La Gaceta 36508]] del 2024-04-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36508 (2024-04-13) - Administración del Hospital Escuela, SESAL\|La Gaceta 36508]] del 2024-04-13 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 10-2024 |
 

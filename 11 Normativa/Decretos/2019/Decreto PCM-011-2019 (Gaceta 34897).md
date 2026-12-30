@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-011-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34897
 gaceta_fecha: "2019-03-16"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34897 (2019-03-16)|La Gaceta 34897]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34897 (2019-03-16) - Programa Iluminando Sonrisas +1|La Gaceta 34897]]"
 paginas: "A. 4 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190316-34897/download"
@@ -21,7 +21,7 @@ huella: "3352c7698d965867"
 | Tipo de acto | Decreto |
 | Número | PCM-011-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34897 (2019-03-16)\|La Gaceta 34897]] del 2019-03-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34897 (2019-03-16) - Programa Iluminando Sonrisas +1\|La Gaceta 34897]] del 2019-03-16 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

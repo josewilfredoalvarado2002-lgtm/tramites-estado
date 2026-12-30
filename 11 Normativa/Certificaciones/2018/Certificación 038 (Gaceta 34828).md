@@ -5,13 +5,13 @@ numero: "038"
 titulo: "Según el sumario de La Gaceta: Certificación del Acuerdo No. 038, 041"
 emisor: "ALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL"
 gaceta_numero: 34828
-gaceta_fecha: "2018-12-23"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34828 (2018-12-23)|La Gaceta 34828]]"
+gaceta_fecha: "2018-12-24"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34828 (2018-12-24) - Permisos de operación de negocios|La Gaceta 34828]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación del Acuerdo No. 038, 041"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181223-34828/download"
-extraido: "2026-11-15"
-huella: "4c32a015a06dded9"
+extraido: "2026-12-28"
+huella: "d3daf0adc71ca9b5"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Certificación del Acuerdo No. 038, 041
@@ -21,17 +21,15 @@ huella: "4c32a015a06dded9"
 | Tipo de acto | Certificación |
 | Número | 038 |
 | Emisor | ALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34828 (2018-12-23)\|La Gaceta 34828]] del 2018-12-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34828 (2018-12-24) - Permisos de operación de negocios\|La Gaceta 34828]] del 2018-12-24 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación del Acuerdo No. 038, 041 |
 
 ## Texto
 
-Distrito Central
+Alcaldía Municipal del Distrito Central
 
-CERTIFICACIÓN LA INFRASCRITA, SECRETARIA MUNICIPAL DEL
-
-No. 038 DEL ACTA No. 021 DE FECHA VEINTISÉIS DE SEPTIEMBRE DEL AÑO DOS MIL DIECIOCHO, EL CUAL LITERALMENTE DICE:
+CERTIFICACIÓN LA INFRASCRITA, SECRETARIA MUNICIPAL DEL DISTRITO CENTRAL, CERTIFICA: EL ACUERDO No. 038 DEL ACTA No. 021 DE FECHA VEINTISÉIS DE SEPTIEMBRE DEL AÑO DOS MIL DIECIOCHO, EL CUAL LITERALMENTE DICE:
 
 “ACUERDO No. 038.- CONSIDERANDO: Que la Municipalidad es el órgano de gobierno y de administración del municipio, dotada de personalidad jurídica de derecho público y cuya finalidad es lograr el bienestar de los habitantes, promover su desarrollo integral como también facilitar a estos el acceso a los servicios y pago de los tributos municipales consignados en Ley y Planes de Arbitrios.
 
@@ -255,7 +253,7 @@ LIBROS FOLLETOS TRIFOLIOS FORMAS CONTINUAS AFICHES FACTURAS TARJETAS DE PRESENTA
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34828 del 2018-12-23, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20181223-34828/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34828 del 2018-12-24, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20181223-34828/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

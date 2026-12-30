@@ -6,7 +6,7 @@ titulo: "DECRETO No. 90-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34165
 gaceta_fecha: "2016-10-19"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34165 (2016-10-19)|La Gaceta 34165]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34165 (2016-10-19) - Reforma Ley de Apoyo Financiero|La Gaceta 34165]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 90-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161019-34165/download"
@@ -21,7 +21,7 @@ huella: "4cff7fd8eaaf1ff1"
 | Tipo de acto | Decreto |
 | Número | 90-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34165 (2016-10-19)\|La Gaceta 34165]] del 2016-10-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34165 (2016-10-19) - Reforma Ley de Apoyo Financiero\|La Gaceta 34165]] del 2016-10-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 90-2016 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0390"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32786
 gaceta_fecha: "2012-03-30"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32786 (2012-03-30)|La Gaceta 32786]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32786 (2012-03-30) - Plan de Ahorro de Combustibles y Energía +5|La Gaceta 32786]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo Ejecutivo No. 1793Acuerdos Nos.: 0388, 0389 y 0390."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120330-32786/download"
@@ -21,7 +21,7 @@ huella: "ad525cc52b9d965a"
 | Tipo de acto | Acuerdo |
 | Número | 0390 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32786 (2012-03-30)\|La Gaceta 32786]] del 2012-03-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32786 (2012-03-30) - Plan de Ahorro de Combustibles y Energía +5\|La Gaceta 32786]] del 2012-03-30 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 1793Acuerdos Nos.: 0388, 0389 y 0390. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 57-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33138
 gaceta_fecha: "2013-05-31"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33138 (2013-05-31)|La Gaceta 33138]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33138 (2013-05-31) - Reforma Decreto 175-2008, fondos BANHPROVI +10|La Gaceta 33138]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130531-33138/download"
@@ -21,7 +21,7 @@ huella: "cdc7a8c7950d6182"
 | Tipo de acto | Decreto |
 | Número | 57-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33138 (2013-05-31)\|La Gaceta 33138]] del 2013-05-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33138 (2013-05-31) - Reforma Decreto 175-2008, fondos BANHPROVI +10\|La Gaceta 33138]] del 2013-05-31 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

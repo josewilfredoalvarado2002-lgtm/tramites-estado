@@ -6,7 +6,7 @@ titulo: "CERTIFICACION"
 emisor: "No consta en la fuente"
 gaceta_numero: 33608
 gaceta_fecha: "2014-12-16"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33608 (2014-12-16)|La Gaceta 33608]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33608 (2014-12-16) - Reforma Programa de Seguridad de Aviación +2|La Gaceta 33608]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141216-33608/download"
@@ -21,7 +21,7 @@ huella: "8f95fcbd4c07a7f7"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33608 (2014-12-16)\|La Gaceta 33608]] del 2014-12-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33608 (2014-12-16) - Reforma Programa de Seguridad de Aviación +2\|La Gaceta 33608]] del 2014-12-16 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

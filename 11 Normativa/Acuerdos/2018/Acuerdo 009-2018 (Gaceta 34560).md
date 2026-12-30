@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 009-2018"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34560
 gaceta_fecha: "2018-02-05"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34560 (2018-02-05)|La Gaceta 34560]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34560 (2018-02-05) - Contingente de jugo de naranja +3|La Gaceta 34560]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdo número 009-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180205-34560/download"
@@ -21,7 +21,7 @@ huella: "88dee974e7171372"
 | Tipo de acto | Acuerdo |
 | Número | 009-2018 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34560 (2018-02-05)\|La Gaceta 34560]] del 2018-02-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34560 (2018-02-05) - Contingente de jugo de naranja +3\|La Gaceta 34560]] del 2018-02-05 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdo número 009-2018 |
 

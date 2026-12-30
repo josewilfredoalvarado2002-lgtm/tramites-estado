@@ -6,7 +6,7 @@ titulo: "DECRETO No. 218-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33106
 gaceta_fecha: "2013-04-23"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33106 (2013-04-23)|La Gaceta 33106]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33106 (2013-04-23) - Ley de Fomento para la Lectura +1|La Gaceta 33106]]"
 paginas: "A. 2 - 8"
 sumario: "218-2012 Decreta: LEY DE FOMENTO PARA LA LECTURA Y EL LIBRO."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130423-33106/download"
@@ -21,7 +21,7 @@ huella: "14557a79446b5f35"
 | Tipo de acto | Decreto |
 | Número | 218-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33106 (2013-04-23)\|La Gaceta 33106]] del 2013-04-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33106 (2013-04-23) - Ley de Fomento para la Lectura +1\|La Gaceta 33106]] del 2013-04-23 |
 | Páginas | A. 2 - 8 |
 | Según el sumario de La Gaceta | 218-2012 Decreta: LEY DE FOMENTO PARA LA LECTURA Y EL LIBRO. |
 

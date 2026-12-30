@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-261-2025"
 emisor: "Administración de Rentas"
 gaceta_numero: 36890
 gaceta_fecha: "2025-07-15"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36890 (2025-07-15)|La Gaceta 36890]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36890 (2025-07-15) - Reglamento Comité de Gestión de Riesgos +1|La Gaceta 36890]]"
 paginas: "A. 8 - 16"
 sumario: "Acuerdos Números SAR-211-2025,SAR-261-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250715-36890/download"
@@ -21,7 +21,7 @@ huella: "c37c87b0f8d93579"
 | Tipo de acto | Acuerdo |
 | Número | SAR-261-2025 |
 | Emisor | Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36890 (2025-07-15)\|La Gaceta 36890]] del 2025-07-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36890 (2025-07-15) - Reglamento Comité de Gestión de Riesgos +1\|La Gaceta 36890]] del 2025-07-15 |
 | Páginas | A. 8 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Números SAR-211-2025,SAR-261-2025 |
 

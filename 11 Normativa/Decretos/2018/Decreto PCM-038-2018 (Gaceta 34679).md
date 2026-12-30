@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-038-2018"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34679
 gaceta_fecha: "2018-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34679 (2018-06-29)|La Gaceta 34679]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34679 (2018-06-29) - Gabinete de Simplificación Administrativa +3|La Gaceta 34679]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto Ejecutivo número PCM-038-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180629-34679/download"
@@ -21,7 +21,7 @@ huella: "1a158433b252a081"
 | Tipo de acto | Decreto |
 | Número | PCM-038-2018 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34679 (2018-06-29)\|La Gaceta 34679]] del 2018-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34679 (2018-06-29) - Gabinete de Simplificación Administrativa +3\|La Gaceta 34679]] del 2018-06-29 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-038-2018 |
 

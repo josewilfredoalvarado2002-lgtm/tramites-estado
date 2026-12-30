@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "INSTITUTO DE LA PROPIEDAD"
 gaceta_numero: 34854
 gaceta_fecha: "2019-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34854 (2019-01-25)|La Gaceta 34854]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34854 (2019-01-25) - Declaración de Comerciante Individual +7|La Gaceta 34854]]"
 paginas: "A. 1 - 3"
 sumario: "Certificación del Acuerdo No. CD-IP-012-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190125-34854/download"
@@ -21,7 +21,7 @@ huella: "4eaa9fe45564b3b0"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | INSTITUTO DE LA PROPIEDAD |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34854 (2019-01-25)\|La Gaceta 34854]] del 2019-01-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34854 (2019-01-25) - Declaración de Comerciante Individual +7\|La Gaceta 34854]] del 2019-01-25 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Certificación del Acuerdo No. CD-IP-012-2018 |
 

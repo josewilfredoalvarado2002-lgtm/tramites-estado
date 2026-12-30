@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 118-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 36065
 gaceta_fecha: "2022-11-01"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36065 (2022-11-01)|La Gaceta 36065]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36065 (2022-11-01) - Contingentes arancelarios 2023 +5|La Gaceta 36065]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdos Ministeriales Nos. 115-2022, 116-2022, 117-2022, 118-2022, 119-2022, 120-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221101-36065/download"
@@ -21,7 +21,7 @@ huella: "0716b96e4d9b4642"
 | Tipo de acto | Acuerdo |
 | Número | 118-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36065 (2022-11-01)\|La Gaceta 36065]] del 2022-11-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36065 (2022-11-01) - Contingentes arancelarios 2023 +5\|La Gaceta 36065]] del 2022-11-01 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 115-2022, 116-2022, 117-2022, 118-2022, 119-2022, 120-2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 141-2022"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36117
 gaceta_fecha: "2022-12-31"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36117 (2022-12-31)|La Gaceta 36117]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36117 (2022-12-31) - Cancelación de Asistente de Comunicaciones +2|La Gaceta 36117]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ministeriales Nos. 140-2022, 141-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221231-36117/download"
@@ -21,7 +21,7 @@ huella: "7fa3d1cd929334d9"
 | Tipo de acto | Acuerdo |
 | Número | 141-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36117 (2022-12-31)\|La Gaceta 36117]] del 2022-12-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36117 (2022-12-31) - Cancelación de Asistente de Comunicaciones +2\|La Gaceta 36117]] del 2022-12-31 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 140-2022, 141-2022 |
 

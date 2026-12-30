@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 014-2024"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 36531
 gaceta_fecha: "2024-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36531 (2024-05-11)|La Gaceta 36531]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36531 (2024-05-11) - Adenda 6 de supervisión, Patuca III +2|La Gaceta 36531]]"
 paginas: "A. 98 - 120"
 sumario: "Acuerdo Número-014-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240511-36531/download"
@@ -21,7 +21,7 @@ huella: "5f615cd769385758"
 | Tipo de acto | Acuerdo |
 | Número | 014-2024 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36531 (2024-05-11)\|La Gaceta 36531]] del 2024-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36531 (2024-05-11) - Adenda 6 de supervisión, Patuca III +2\|La Gaceta 36531]] del 2024-05-11 |
 | Páginas | A. 98 - 120 |
 | Según el sumario de La Gaceta | Acuerdo Número-014-2024 |
 

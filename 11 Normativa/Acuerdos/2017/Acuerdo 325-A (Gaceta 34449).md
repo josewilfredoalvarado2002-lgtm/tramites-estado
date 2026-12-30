@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Ejecutivo No. 325-A. Acuerdo N�
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34449
 gaceta_fecha: "2017-09-22"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34449 (2017-09-22)|La Gaceta 34449]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34449 (2017-09-22) - Proyecto de Presupuesto General|La Gaceta 34449]]"
 paginas: "A. 1 - 28"
 sumario: "Acuerdo Ejecutivo No. 325-A. Acuerdo Número: 563."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170922-34449/download"
-extraido: "2026-11-15"
-huella: "5e2f9a198ab01adf"
+extraido: "2026-12-28"
+huella: "ae21592dd055ca93"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo Ejecutivo No. 325-A. Acuerdo Número: 563.
@@ -21,15 +21,13 @@ huella: "5e2f9a198ab01adf"
 | Tipo de acto | Acuerdo |
 | Número | 325-A |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34449 (2017-09-22)\|La Gaceta 34449]] del 2017-09-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34449 (2017-09-22) - Proyecto de Presupuesto General\|La Gaceta 34449]] del 2017-09-22 |
 | Páginas | A. 1 - 28 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 325-A. Acuerdo Número: 563. |
 
 ## Texto
 
-acuerdo ejecutivo no. 325-A
-
-EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA DE HONDURAS
+Secretaría de Finanzas acuerdo ejecutivo no. 325-A EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA DE HONDURAS
 
 ACUERDA:
 
@@ -805,7 +803,7 @@ Monitorear el riesgo para las finanzas públicas,
 
 2. Financiamiento Se establece un monto máximo a ejecutar en proyectos de inversión y desarrollo social con financiamiento de crédito externo, para los próximos 3 años:
 
-Desembolsos para Programas y Proyectos Millones de Dólares Sector/Año 2018 2019 2020 Administración Central 286.5 456.7 Resto del Sector Público Total Sector Público No Financiero 394.2 452.5 504.4 Las cifras anteriormente señaladas, están acorde con el nivel de déficit proyectado en la Cuenta Financiera de la Administración Central y el Sector Público No Financiero para los siguientes tres años. Se excluye de los montos antes señalados, los préstamos de apoyo presupuestario.
+Desembolsos para Programas y Proyectos Millones de Dólares Sector/Año 2018 2019 2020 Administración Central 286.5 456.7 Resto del Sector Público 361.2 107.7 91.3 47.7 Total Sector Público No Financiero 394.2 452.5 504.4 Las cifras anteriormente señaladas, están acorde con el nivel de déficit proyectado en la Cuenta Financiera de la Administración Central y el Sector Público No Financiero para los siguientes tres años. Se excluye de los montos antes señalados, los préstamos de apoyo presupuestario.
 
 El endeudamiento público autorizado mediante emisión de bonos y obtención de préstamos es de carácter fungible y por lo tanto podrá redistribuirse, cuando existan condiciones financieras y de mercado más favorables, en una fuente o en otra, en lo que respecta al mercado interno o externo, tipo de moneda, plazos y demás términos que impacten el financiamiento, siempre y cuando no exceda el monto autorizado.
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 74-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36867
 gaceta_fecha: "2025-06-18"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36867 (2025-06-18)|La Gaceta 36867]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36867 (2025-06-18) - Reforma Ley Cultura Física y Deporte, Rugby +2|La Gaceta 36867]]"
 paginas: "A. 5 - 24"
 sumario: "Acuerdo Ejecutivo No. 74-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250618-36867/download"
@@ -21,7 +21,7 @@ huella: "016ed82ed1728d59"
 | Tipo de acto | Acuerdo |
 | Número | 74-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36867 (2025-06-18)\|La Gaceta 36867]] del 2025-06-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36867 (2025-06-18) - Reforma Ley Cultura Física y Deporte, Rugby +2\|La Gaceta 36867]] del 2025-06-18 |
 | Páginas | A. 5 - 24 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 74-2025 |
 

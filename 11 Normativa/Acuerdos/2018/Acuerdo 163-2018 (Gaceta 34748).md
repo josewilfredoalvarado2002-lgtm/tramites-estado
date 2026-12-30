@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 163-2018"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34748
 gaceta_fecha: "2018-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34748 (2018-09-19)|La Gaceta 34748]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34748 (2018-09-19) - Convenio de compra de granos|La Gaceta 34748]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. 163-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180919-34748/download"
@@ -21,7 +21,7 @@ huella: "d658bcc519be3c11"
 | Tipo de acto | Acuerdo |
 | Número | 163-2018 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34748 (2018-09-19)\|La Gaceta 34748]] del 2018-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34748 (2018-09-19) - Convenio de compra de granos\|La Gaceta 34748]] del 2018-09-19 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 163-2018 |
 

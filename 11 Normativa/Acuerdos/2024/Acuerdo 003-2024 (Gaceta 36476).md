@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 003-2024"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF)"
 gaceta_numero: 36476
 gaceta_fecha: "2024-03-04"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36476 (2024-03-04)|La Gaceta 36476]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36476 (2024-03-04) - Nombramiento Secretario Ejecutivo del CNI +2|La Gaceta 36476]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdos Números 034-2023, Acuerdo No. 003-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240304-36476/download"
@@ -21,7 +21,7 @@ huella: "fc7f20835c379dad"
 | Tipo de acto | Acuerdo |
 | Número | 003-2024 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36476 (2024-03-04)\|La Gaceta 36476]] del 2024-03-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36476 (2024-03-04) - Nombramiento Secretario Ejecutivo del CNI +2\|La Gaceta 36476]] del 2024-03-04 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Números 034-2023, Acuerdo No. 003-2024 |
 

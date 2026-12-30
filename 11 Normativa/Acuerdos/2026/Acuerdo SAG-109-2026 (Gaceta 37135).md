@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-109-2026"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 37135
 gaceta_fecha: "2026-05-07"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37135 (2026-05-07)|La Gaceta 37135]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37135 (2026-05-07) - Plataforma SOL, Importación Temporal +1|La Gaceta 37135]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo No. SAG-109-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260507-37135/download"
@@ -21,7 +21,7 @@ huella: "3fbd71db0aa376c9"
 | Tipo de acto | Acuerdo |
 | Número | SAG-109-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37135 (2026-05-07)\|La Gaceta 37135]] del 2026-05-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37135 (2026-05-07) - Plataforma SOL, Importación Temporal +1\|La Gaceta 37135]] del 2026-05-07 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-109-2026 |
 

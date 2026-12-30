@@ -6,7 +6,7 @@ titulo: "DECRETO No. 30-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 35894
 gaceta_fecha: "2022-04-08"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35894 (2022-04-08)|La Gaceta 35894]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35894 (2022-04-08) - Reforma Presupuesto General 2022|La Gaceta 35894]]"
 paginas: "A. 1 - 80"
 sumario: "Decreto No. 30-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220408-35894/download"
@@ -21,7 +21,7 @@ huella: "1095a5d0bb44b7f4"
 | Tipo de acto | Decreto |
 | Número | 30-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35894 (2022-04-08)\|La Gaceta 35894]] del 2022-04-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35894 (2022-04-08) - Reforma Presupuesto General 2022\|La Gaceta 35894]] del 2022-04-08 |
 | Páginas | A. 1 - 80 |
 | Según el sumario de La Gaceta | Decreto No. 30-2022 |
 

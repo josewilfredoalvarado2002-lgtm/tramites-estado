@@ -6,7 +6,7 @@ titulo: "ACUERDO 050-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF"
 gaceta_numero: 36872
 gaceta_fecha: "2025-06-24"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36872 (2025-06-24)|La Gaceta 36872]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36872 (2025-06-24) - Zonas de Protección Forestal, Olancho (3)|La Gaceta 36872]]"
 paginas: "A. 6 - 32"
 sumario: "Acuerdos Nos. 048-2025, 050-2025,052-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250624-36872/download"
@@ -21,7 +21,7 @@ huella: "ed42d8ed694c76a3"
 | Tipo de acto | Acuerdo |
 | Número | 050-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36872 (2025-06-24)\|La Gaceta 36872]] del 2025-06-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36872 (2025-06-24) - Zonas de Protección Forestal, Olancho (3)\|La Gaceta 36872]] del 2025-06-24 |
 | Páginas | A. 6 - 32 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 048-2025, 050-2025,052-2025 |
 

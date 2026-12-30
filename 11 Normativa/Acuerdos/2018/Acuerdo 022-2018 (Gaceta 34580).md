@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 022-2018"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34580
 gaceta_fecha: "2018-02-28"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34580 (2018-02-28)|La Gaceta 34580]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34580 (2018-02-28) - Emergencia en el Sistema Educativo +2|La Gaceta 34580]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdo No. 022-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180228-34580/download"
@@ -21,7 +21,7 @@ huella: "8994c6a35a55d6fc"
 | Tipo de acto | Acuerdo |
 | Número | 022-2018 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34580 (2018-02-28)\|La Gaceta 34580]] del 2018-02-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34580 (2018-02-28) - Emergencia en el Sistema Educativo +2\|La Gaceta 34580]] del 2018-02-28 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 022-2018 |
 

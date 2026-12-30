@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "UNIVERSIDAD NACIONAL AUTÓNOMA DE HONDURAS UNAH"
 gaceta_numero: 35932
 gaceta_fecha: "2022-05-25"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35932 (2022-05-25)|La Gaceta 35932]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35932 (2022-05-25) - Política de Internacionalización, UNAH +1|La Gaceta 35932]]"
 paginas: "A. 1 - 36"
 sumario: "Certificación del Acuerdo No. CU-O-027-04-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220525-35932/download"
@@ -21,7 +21,7 @@ huella: "e8f46ef7faebdd32"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | UNIVERSIDAD NACIONAL AUTÓNOMA DE HONDURAS UNAH |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35932 (2022-05-25)\|La Gaceta 35932]] del 2022-05-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35932 (2022-05-25) - Política de Internacionalización, UNAH +1\|La Gaceta 35932]] del 2022-05-25 |
 | Páginas | A. 1 - 36 |
 | Según el sumario de La Gaceta | Certificación del Acuerdo No. CU-O-027-04-2021 |
 

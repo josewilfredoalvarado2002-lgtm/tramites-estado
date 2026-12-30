@@ -6,7 +6,7 @@ titulo: "DECRETO No. 119-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37189
 gaceta_fecha: "2026-07-09"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37189 (2026-07-09)|La Gaceta 37189]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37189 (2026-07-09) - Reforma Ley contra la Trata de Personas +18|La Gaceta 37189]]"
 paginas: "A. 65 - 68"
 sumario: "Decretos Nos. 119-2026, 123-2026, 124-2026, 125-2026, 140-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260709-37189/download"
@@ -21,7 +21,7 @@ huella: "0173b83d23590f7c"
 | Tipo de acto | Decreto |
 | Número | 119-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37189 (2026-07-09)\|La Gaceta 37189]] del 2026-07-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37189 (2026-07-09) - Reforma Ley contra la Trata de Personas +18\|La Gaceta 37189]] del 2026-07-09 |
 | Páginas | A. 65 - 68 |
 | Según el sumario de La Gaceta | Decretos Nos. 119-2026, 123-2026, 124-2026, 125-2026, 140-2026 |
 

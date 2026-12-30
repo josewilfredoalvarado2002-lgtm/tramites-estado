@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-23-2026"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 37109
 gaceta_fecha: "2026-04-01"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37109 (2026-04-01)|La Gaceta 37109]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37109 (2026-04-01) - Ajuste tarifario de la ENEE|La Gaceta 37109]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo CREE-23-2026."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260401-37109/download"
@@ -21,7 +21,7 @@ huella: "bedc8243a42906c8"
 | Tipo de acto | Acuerdo |
 | Número | CREE-23-2026 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37109 (2026-04-01)\|La Gaceta 37109]] del 2026-04-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37109 (2026-04-01) - Ajuste tarifario de la ENEE\|La Gaceta 37109]] del 2026-04-01 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo CREE-23-2026. |
 

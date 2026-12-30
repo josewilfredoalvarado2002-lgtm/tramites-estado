@@ -6,7 +6,7 @@ titulo: "DECRETO No. 74-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33617
 gaceta_fecha: "2014-12-27"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33617 (2014-12-27)|La Gaceta 33617]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33617 (2014-12-27) - Interpretación Ley Ordenamiento Finanzas +1|La Gaceta 33617]]"
 paginas: "A. 3 - 4"
 sumario: "Decretos Nos.: 73-2014 y 74-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141227-33617/download"
@@ -21,7 +21,7 @@ huella: "51b2ed1cae20fbda"
 | Tipo de acto | Decreto |
 | Número | 74-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33617 (2014-12-27)\|La Gaceta 33617]] del 2014-12-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33617 (2014-12-27) - Interpretación Ley Ordenamiento Finanzas +1\|La Gaceta 33617]] del 2014-12-27 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos.: 73-2014 y 74-2014. |
 

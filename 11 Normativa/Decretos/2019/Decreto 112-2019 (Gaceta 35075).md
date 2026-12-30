@@ -6,7 +6,7 @@ titulo: "DECRETO No. 112-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35075
 gaceta_fecha: "2019-10-17"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35075 (2019-10-17)|La Gaceta 35075]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35075 (2019-10-17) - Contratación directa de INVEST-Honduras +3|La Gaceta 35075]]"
 paginas: "A. 40 - 42"
 sumario: "Decretos Nos. 111-2019, 112-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191017-35075/download"
@@ -21,7 +21,7 @@ huella: "49416c12b56a0189"
 | Tipo de acto | Decreto |
 | Número | 112-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35075 (2019-10-17)\|La Gaceta 35075]] del 2019-10-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35075 (2019-10-17) - Contratación directa de INVEST-Honduras +3\|La Gaceta 35075]] del 2019-10-17 |
 | Páginas | A. 40 - 42 |
 | Según el sumario de La Gaceta | Decretos Nos. 111-2019, 112-2019 |
 

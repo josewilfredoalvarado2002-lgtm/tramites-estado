@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 071-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35567
 gaceta_fecha: "2021-04-10"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35567 (2021-04-10)|La Gaceta 35567]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35567 (2021-04-10) - Autorización a la PGR, resolución SAG +6|La Gaceta 35567]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ministeriales Nos. 071-2021, 072-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210410-35567/download"
@@ -21,7 +21,7 @@ huella: "ffe8c8a2e414bf23"
 | Tipo de acto | Acuerdo |
 | Número | 071-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35567 (2021-04-10)\|La Gaceta 35567]] del 2021-04-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35567 (2021-04-10) - Autorización a la PGR, resolución SAG +6\|La Gaceta 35567]] del 2021-04-10 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 071-2021, 072-2021 |
 

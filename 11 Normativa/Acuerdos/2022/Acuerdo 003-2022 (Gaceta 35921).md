@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 003-2022"
 emisor: "Instituto Nacional de Conservación Forestal ICF"
 gaceta_numero: 35921
 gaceta_fecha: "2022-05-12"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35921 (2022-05-12)|La Gaceta 35921]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35921 (2022-05-12) - Estrategia Financiera Riesgo de Desastres +6|La Gaceta 35921]]"
 paginas: "A. 1"
 sumario: "Acuerdo Número 003-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220512-35921/download"
@@ -21,7 +21,7 @@ huella: "00e071434d12bd55"
 | Tipo de acto | Acuerdo |
 | Número | 003-2022 |
 | Emisor | Instituto Nacional de Conservación Forestal ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35921 (2022-05-12)\|La Gaceta 35921]] del 2022-05-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35921 (2022-05-12) - Estrategia Financiera Riesgo de Desastres +6\|La Gaceta 35921]] del 2022-05-12 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo Número 003-2022 |
 

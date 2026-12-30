@@ -6,7 +6,7 @@ titulo: "DECRETO No. 43-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35672
 gaceta_fecha: "2021-07-30"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35672 (2021-07-30)|La Gaceta 35672]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35672 (2021-07-30) - Beneficio económico por el VACUNATÓN +2|La Gaceta 35672]]"
 paginas: "A. 1 - 53"
 sumario: "Decreto No. 43-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210730-35672/download"
@@ -21,7 +21,7 @@ huella: "6a2a660a8658624e"
 | Tipo de acto | Decreto |
 | Número | 43-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35672 (2021-07-30)\|La Gaceta 35672]] del 2021-07-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35672 (2021-07-30) - Beneficio económico por el VACUNATÓN +2\|La Gaceta 35672]] del 2021-07-30 |
 | Páginas | A. 1 - 53 |
 | Según el sumario de La Gaceta | Decreto No. 43-2021 |
 

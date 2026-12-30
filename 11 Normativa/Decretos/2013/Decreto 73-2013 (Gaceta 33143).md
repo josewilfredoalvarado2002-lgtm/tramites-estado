@@ -6,7 +6,7 @@ titulo: "DECRETO No. 73-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33143
 gaceta_fecha: "2013-06-06"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33143 (2013-06-06)|La Gaceta 33143]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33143 (2013-06-06) - Préstamo BID 1910-BL-HO-1|La Gaceta 33143]]"
 paginas: "A. 1 - 24"
 sumario: "PODER LEGISLATIVO73-2013 Decreta: Aprobar en todas y cada una de sus partes el Contrato de Préstamo No. 1910/ BL-HO-1 y Contrato Modificatorio de los Contratos de Préstamo 1565/SF-HO,1910/BL-HO y 1907/BL-HO."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130606-33143/download"
@@ -21,7 +21,7 @@ huella: "ec68bb0c6adcfd19"
 | Tipo de acto | Decreto |
 | Número | 73-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33143 (2013-06-06)\|La Gaceta 33143]] del 2013-06-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33143 (2013-06-06) - Préstamo BID 1910-BL-HO-1\|La Gaceta 33143]] del 2013-06-06 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO73-2013 Decreta: Aprobar en todas y cada una de sus partes el Contrato de Préstamo No. 1910/ BL-HO-1 y Contrato Modificatorio de los Contratos de Préstamo 1565/SF-HO,1910/BL-HO y 1907/BL-HO. |
 

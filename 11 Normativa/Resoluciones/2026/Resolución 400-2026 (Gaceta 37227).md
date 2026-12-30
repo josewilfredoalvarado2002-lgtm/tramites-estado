@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 400-2026"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 37227
 gaceta_fecha: "2026-08-22"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37227 (2026-08-22)|La Gaceta 37227]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37227 (2026-08-22) - Personalidad jurídica agua Reina Sofía|La Gaceta 37227]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 400-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260822-37227/download"
@@ -21,7 +21,7 @@ huella: "2490ef92422d5280"
 | Tipo de acto | Resolución |
 | Número | 400-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37227 (2026-08-22)\|La Gaceta 37227]] del 2026-08-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37227 (2026-08-22) - Personalidad jurídica agua Reina Sofía\|La Gaceta 37227]] del 2026-08-22 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 400-2026 |
 

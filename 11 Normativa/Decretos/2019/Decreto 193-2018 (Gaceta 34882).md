@@ -6,7 +6,7 @@ titulo: "DECRETO No. 193-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34882
 gaceta_fecha: "2019-02-27"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34882 (2019-02-27)|La Gaceta 34882]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34882 (2019-02-27) - Autorización a Municipalidad de Gracias +9|La Gaceta 34882]]"
 paginas: "A. 23 - 24"
 sumario: "Decretos Nos. 144-2018, 147-2018, 177-2018, 183-2018, 193-2018, 199-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190227-34882/download"
@@ -21,7 +21,7 @@ huella: "563ba1aa5bc73c5a"
 | Tipo de acto | Decreto |
 | Número | 193-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34882 (2019-02-27)\|La Gaceta 34882]] del 2019-02-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34882 (2019-02-27) - Autorización a Municipalidad de Gracias +9\|La Gaceta 34882]] del 2019-02-27 |
 | Páginas | A. 23 - 24 |
 | Según el sumario de La Gaceta | Decretos Nos. 144-2018, 147-2018, 177-2018, 183-2018, 193-2018, 199-2018 |
 

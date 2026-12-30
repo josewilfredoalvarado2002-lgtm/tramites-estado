@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34544
 gaceta_fecha: "2018-01-17"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34544 (2018-01-17)|La Gaceta 34544]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34544 (2018-01-17) - Reglamento de Unidad Municipal de Agua +2|La Gaceta 34544]]"
 paginas: "A. 1 - 18"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180117-34544/download"
-extraido: "2026-11-15"
-huella: "2a92daf4f22e34d7"
+extraido: "2026-12-28"
+huella: "99f78c7993cede99"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,13 +21,13 @@ huella: "2a92daf4f22e34d7"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34544 (2018-01-17)\|La Gaceta 34544]] del 2018-01-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34544 (2018-01-17) - Reglamento de Unidad Municipal de Agua +2\|La Gaceta 34544]] del 2018-01-17 |
 | Páginas | A. 1 - 18 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
 
-Distrito Central
+Alcaldía Municipal del Distrito Central
 
 CERTIFICACIÓN LA INFRASCRITA, SECRETARIA MUNICIPAL DEL DISTRITO CENTRAL, CERTIFICA: EL ACUERDO No. 043 CONTENIDO EN EL ACTA No. 025 DE FECHA TRECE DE DICIEMBRE DEL AÑO DOS MIL DIECISIETE, EL CUAL LITERALMENTE DICE:
 

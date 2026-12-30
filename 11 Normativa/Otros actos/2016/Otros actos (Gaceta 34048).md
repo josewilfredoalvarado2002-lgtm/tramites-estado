@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34048
 gaceta_fecha: "2016-06-01"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34048 (2016-06-01)|La Gaceta 34048]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34048 (2016-06-01) - Frecuencias para proyectos del Fondo +1|La Gaceta 34048]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160601-34048/download"
@@ -21,7 +21,7 @@ huella: "9128437e63531cba"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34048 (2016-06-01)\|La Gaceta 34048]] del 2016-06-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34048 (2016-06-01) - Frecuencias para proyectos del Fondo +1\|La Gaceta 34048]] del 2016-06-01 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

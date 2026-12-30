@@ -6,7 +6,7 @@ titulo: "DECRETO No. 22-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36511
 gaceta_fecha: "2024-04-17"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36511 (2024-04-17)|La Gaceta 36511]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36511 (2024-04-17) - Reforma Ley Forestal|La Gaceta 36511]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 22-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240417-36511/download"
@@ -21,7 +21,7 @@ huella: "3f1b6a7b8ad2a5b4"
 | Tipo de acto | Decreto |
 | Número | 22-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36511 (2024-04-17)\|La Gaceta 36511]] del 2024-04-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36511 (2024-04-17) - Reforma Ley Forestal\|La Gaceta 36511]] del 2024-04-17 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 22-2024 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-76-2026"
 emisor: "Administración de Rentas SAR"
 gaceta_numero: 37116
 gaceta_fecha: "2026-04-13"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37116 (2026-04-13)|La Gaceta 37116]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37116 (2026-04-13) - Ascensos en el Cuerpo de Bomberos +8|La Gaceta 37116]]"
 paginas: "A. 183 - 184"
 sumario: "Acuerdo Número SAR-76-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260413-37116/download"
@@ -21,7 +21,7 @@ huella: "047cea0a422837ff"
 | Tipo de acto | Acuerdo |
 | Número | SAR-76-2026 |
 | Emisor | Administración de Rentas SAR |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37116 (2026-04-13)\|La Gaceta 37116]] del 2026-04-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37116 (2026-04-13) - Ascensos en el Cuerpo de Bomberos +8\|La Gaceta 37116]] del 2026-04-13 |
 | Páginas | A. 183 - 184 |
 | Según el sumario de La Gaceta | Acuerdo Número SAR-76-2026 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 104-2017"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 34381
 gaceta_fecha: "2017-07-04"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34381 (2017-07-04)|La Gaceta 34381]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34381 (2017-07-04) - Convenio de compra de maíz blanco +2|La Gaceta 34381]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdo número 453-2016; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdos Nos. 104-2017, 153-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170704-34381/download"
@@ -21,7 +21,7 @@ huella: "83abd7c696954205"
 | Tipo de acto | Acuerdo |
 | Número | 104-2017 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34381 (2017-07-04)\|La Gaceta 34381]] del 2017-07-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34381 (2017-07-04) - Convenio de compra de maíz blanco +2\|La Gaceta 34381]] del 2017-07-04 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdo número 453-2016; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdos Nos. 104-2017, 153-2017 |
 

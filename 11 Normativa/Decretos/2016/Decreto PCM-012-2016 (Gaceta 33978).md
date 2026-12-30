@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-012-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33978
 gaceta_fecha: "2016-03-07"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33978 (2016-03-07)|La Gaceta 33978]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33978 (2016-03-07) - Aeropuerto Internacional de Palmerola|La Gaceta 33978]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número PCM-012-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160307-33978/download"
@@ -21,7 +21,7 @@ huella: "458d4648d08e4b37"
 | Tipo de acto | Decreto |
 | Número | PCM-012-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33978 (2016-03-07)\|La Gaceta 33978]] del 2016-03-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33978 (2016-03-07) - Aeropuerto Internacional de Palmerola\|La Gaceta 33978]] del 2016-03-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-012-2016. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO CONAPROFOR 001-2014"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 33598
 gaceta_fecha: "2014-12-04"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33598 (2014-12-04)|La Gaceta 33598]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33598 (2014-12-04) - Financiamiento con Eximbank de Taiwán +9|La Gaceta 33598]]"
 paginas: "A. 45 - 46"
 sumario: "Acuerdo CONAPROFOR 001-2014. A.45-46Acuerdo Número 031-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141204-33598/download"
@@ -21,7 +21,7 @@ huella: "80ea5a04305f8f3b"
 | Tipo de acto | Acuerdo |
 | Número | 001-2014 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33598 (2014-12-04)\|La Gaceta 33598]] del 2014-12-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33598 (2014-12-04) - Financiamiento con Eximbank de Taiwán +9\|La Gaceta 33598]] del 2014-12-04 |
 | Páginas | A. 45 - 46 |
 | Según el sumario de La Gaceta | Acuerdo CONAPROFOR 001-2014. A.45-46Acuerdo Número 031-2014 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 16-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35587
 gaceta_fecha: "2021-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35587 (2021-04-30)|La Gaceta 35587]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35587 (2021-04-30) - Reforma Presupuesto General 2021 +3|La Gaceta 35587]]"
 paginas: "A. 8 - 16"
 sumario: "Decretos Nos. 16-2021, 18-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210430-35587/download"
@@ -21,7 +21,7 @@ huella: "cfe393800b768099"
 | Tipo de acto | Decreto |
 | Número | 16-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35587 (2021-04-30)\|La Gaceta 35587]] del 2021-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35587 (2021-04-30) - Reforma Presupuesto General 2021 +3\|La Gaceta 35587]] del 2021-04-30 |
 | Páginas | A. 8 - 16 |
 | Según el sumario de La Gaceta | Decretos Nos. 16-2021, 18-2021 |
 

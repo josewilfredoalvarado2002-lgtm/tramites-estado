@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 191-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35781
 gaceta_fecha: "2021-11-25"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35781 (2021-11-25)|La Gaceta 35781]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35781 (2021-11-25) - Reforma Acuerdo 181-2021, salvaguardia +1|La Gaceta 35781]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo Ministerial No. 191-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211125-35781/download"
@@ -21,7 +21,7 @@ huella: "45e9d906e8b9e134"
 | Tipo de acto | Acuerdo |
 | Número | 191-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35781 (2021-11-25)\|La Gaceta 35781]] del 2021-11-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35781 (2021-11-25) - Reforma Acuerdo 181-2021, salvaguardia +1\|La Gaceta 35781]] del 2021-11-25 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 191-2021 |
 

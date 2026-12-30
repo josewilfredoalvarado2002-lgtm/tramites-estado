@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 172-2019"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA"
 gaceta_numero: 35057
 gaceta_fecha: "2019-09-24"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35057 (2019-09-24)|La Gaceta 35057]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35057 (2019-09-24) - Reglamento Apoyo a Niñez Migrante|La Gaceta 35057]]"
 paginas: "A. 1 - 10"
 sumario: "Acuerdo 172-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190924-35057/download"
@@ -21,7 +21,7 @@ huella: "49719b221191063e"
 | Tipo de acto | Acuerdo |
 | Número | 172-2019 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35057 (2019-09-24)\|La Gaceta 35057]] del 2019-09-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35057 (2019-09-24) - Reglamento Apoyo a Niñez Migrante\|La Gaceta 35057]] del 2019-09-24 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Acuerdo 172-2019 |
 

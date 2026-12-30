@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 270-2010"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 32422
 gaceta_fecha: "2011-01-21"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32422 (2011-01-21)|La Gaceta 32422]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32422 (2011-01-21) - Reglamento Ley Alianza Público-Privada +9|La Gaceta 32422]]"
 paginas: "A. 1"
 sumario: "Acuerdos Nos.: 270-2010, 290-2010, 1513- 2010, 1514-2010, 1523-2010 y 1303-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110121-32422/download"
@@ -21,7 +21,7 @@ huella: "0bf7b3c27a36456a"
 | Tipo de acto | Acuerdo |
 | Número | 270-2010 |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32422 (2011-01-21)\|La Gaceta 32422]] del 2011-01-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32422 (2011-01-21) - Reglamento Ley Alianza Público-Privada +9\|La Gaceta 32422]] del 2011-01-21 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 270-2010, 290-2010, 1513- 2010, 1514-2010, 1523-2010 y 1303-2010. |
 

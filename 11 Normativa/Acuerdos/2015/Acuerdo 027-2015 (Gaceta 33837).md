@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 027-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33837
 gaceta_fecha: "2015-09-18"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33837 (2015-09-18)|La Gaceta 33837]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33837 (2015-09-18) - Reglamento Ley Precios de Transferencia +3|La Gaceta 33837]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo No. 027-2015 A.1-16"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150918-33837/download"
@@ -21,7 +21,7 @@ huella: "c7a0834647d4e833"
 | Tipo de acto | Acuerdo |
 | Número | 027-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33837 (2015-09-18)\|La Gaceta 33837]] del 2015-09-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33837 (2015-09-18) - Reglamento Ley Precios de Transferencia +3\|La Gaceta 33837]] del 2015-09-18 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 027-2015 A.1-16 |
 

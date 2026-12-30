@@ -6,12 +6,12 @@ titulo: "DECRETO No. 21-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32827
 gaceta_fecha: "2012-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32827 (2012-05-23)|La Gaceta 32827]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32827 (2012-05-23) - Ley Protección de Obtenciones Vegetales +1|La Gaceta 32827]]"
 paginas: "A. 1 - 11"
 sumario: "PODER LEGISLATIVO21-2012 Decreta: LEY PARA LA PROTECCIÓNDE OBTENCIONES DE VEGETALES."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120523-32827/download"
-extraido: "2026-11-15"
-huella: "1f9ad1ad1dce9fbd"
+extraido: "2026-12-28"
+huella: "99f73a14710ccab2"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 21-2012
@@ -21,11 +21,23 @@ huella: "1f9ad1ad1dce9fbd"
 | Tipo de acto | Decreto |
 | Número | 21-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32827 (2012-05-23)\|La Gaceta 32827]] del 2012-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32827 (2012-05-23) - Ley Protección de Obtenciones Vegetales +1\|La Gaceta 32827]] del 2012-05-23 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO21-2012 Decreta: LEY PARA LA PROTECCIÓNDE OBTENCIONES DE VEGETALES. |
 
 ## Texto
+
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que el Gobierno de Honduras se ha propuesto como parte de su estrategia de desarrollo, la inserción del país en el mercado internacional, propiciando un ambiente adecuado para la inversión nacional y extranjera.
+
+CONSIDERANDO: Que constituye una prioridad del Gobierno promocionar la actividad inventiva, en sus más diversas modalidades.
+
+CONSIDERANDO: Que se debe fomentar por parte del Gobierno, la mejora y el desarrollo de nuevas variedades, teniendo en cuenta también, los avances de las técnicas de mejoramiento vegetal.
+
+CONSIDERANDO: Que al no existir en el país una legislación que propicie una efectiva protección de los derechos de los titulares de plantas vegetales mejoradas (obtenciones vegetales), se hace necesario crear una normativa nacional que tenga como base los principios internacionales que rigen esta materia.
+
+CONSIDERANDO: Que los derechos de las obtenciones vegetales conllevan un fuerte impacto económico que impone la participación tutelar del Estado, no sólo en el campo registral, sino como ente supervisor de las entidades de gestión colectiva procurando la avenencia conciliatoria en los conflictos que se presenten y para la aplicación de las sanciones administrativas previstas.
 
 POR TANTO.
 

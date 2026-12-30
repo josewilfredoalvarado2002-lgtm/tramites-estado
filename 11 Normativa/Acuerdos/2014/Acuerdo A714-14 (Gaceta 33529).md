@@ -6,7 +6,7 @@ titulo: "ACUERDO No. A714-14"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33529
 gaceta_fecha: "2014-09-11"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33529 (2014-09-11)|La Gaceta 33529]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33529 (2014-09-11) - Reglamento Certificación Sanitaria de Frutas +6|La Gaceta 33529]]"
 paginas: "A. 45 - 48"
 sumario: "Decretos Ejecutivos Nos.: PCM-036-2014,PCM-046-2014, PCM-057-2014, PCM-0582014.SECRETARÍA DE ESTADO EN LOSDESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdos Nos.: 255-14, 256-14 y A714-14"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140911-33529/download"
@@ -21,7 +21,7 @@ huella: "ebe30171f1626e7f"
 | Tipo de acto | Acuerdo |
 | Número | A714-14 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33529 (2014-09-11)\|La Gaceta 33529]] del 2014-09-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33529 (2014-09-11) - Reglamento Certificación Sanitaria de Frutas +6\|La Gaceta 33529]] del 2014-09-11 |
 | Páginas | A. 45 - 48 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.: PCM-036-2014,PCM-046-2014, PCM-057-2014, PCM-0582014.SECRETARÍA DE ESTADO EN LOSDESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdos Nos.: 255-14, 256-14 y A714-14 |
 

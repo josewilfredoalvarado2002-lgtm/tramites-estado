@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33522
 gaceta_fecha: "2014-09-03"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33522 (2014-09-03)|La Gaceta 33522]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33522 (2014-09-03) - Comisión de Reforma Administración Pública +1|La Gaceta 33522]]"
 paginas: "A. 4 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140903-33522/download"
@@ -21,7 +21,7 @@ huella: "9f04c2faf87bffb1"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33522 (2014-09-03)\|La Gaceta 33522]] del 2014-09-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33522 (2014-09-03) - Comisión de Reforma Administración Pública +1\|La Gaceta 33522]] del 2014-09-03 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

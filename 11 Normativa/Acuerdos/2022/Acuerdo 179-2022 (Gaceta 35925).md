@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 179-2022"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 35925
 gaceta_fecha: "2022-05-17"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35925 (2022-05-17)|La Gaceta 35925]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35925 (2022-05-17) - Exoneración del café, Impuesto sobre Ventas +5|La Gaceta 35925]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdo No. 179-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220517-35925/download"
@@ -21,7 +21,7 @@ huella: "e39ddd0808712518"
 | Tipo de acto | Acuerdo |
 | Número | 179-2022 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35925 (2022-05-17)\|La Gaceta 35925]] del 2022-05-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35925 (2022-05-17) - Exoneración del café, Impuesto sobre Ventas +5\|La Gaceta 35925]] del 2022-05-17 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 179-2022 |
 

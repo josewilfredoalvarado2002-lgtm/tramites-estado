@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-162-2021"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 35778
 gaceta_fecha: "2021-11-22"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35778 (2021-11-22)|La Gaceta 35778]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35778 (2021-11-22) - Manual Operativo, Riego del Río Aguán +1|La Gaceta 35778]]"
 paginas: "A. 1 - 18"
 sumario: "Acuerdo No. SAG-162-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211122-35778/download"
@@ -21,7 +21,7 @@ huella: "8e05394967e3c245"
 | Tipo de acto | Acuerdo |
 | Número | SAG-162-2021 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35778 (2021-11-22)\|La Gaceta 35778]] del 2021-11-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35778 (2021-11-22) - Manual Operativo, Riego del Río Aguán +1\|La Gaceta 35778]] del 2021-11-22 |
 | Páginas | A. 1 - 18 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-162-2021 |
 

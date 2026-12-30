@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 04-2015"
 emisor: "Corte Suprema de Justicia"
 gaceta_numero: 33859
 gaceta_fecha: "2015-10-16"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33859 (2015-10-16)|La Gaceta 33859]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33859 (2015-10-16) - Fusión de Juzgados de Choluteca +5|La Gaceta 33859]]"
 paginas: "A. 11 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151016-33859/download"
@@ -21,7 +21,7 @@ huella: "8f3f1e8fcc0412a3"
 | Tipo de acto | Acuerdo |
 | Número | 04-2015 |
 | Emisor | Corte Suprema de Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33859 (2015-10-16)\|La Gaceta 33859]] del 2015-10-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33859 (2015-10-16) - Fusión de Juzgados de Choluteca +5\|La Gaceta 33859]] del 2015-10-16 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

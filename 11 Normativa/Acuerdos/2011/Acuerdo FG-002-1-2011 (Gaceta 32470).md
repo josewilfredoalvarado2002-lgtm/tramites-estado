@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO FG-002-1-2011"
 emisor: "Ministerio Público"
 gaceta_numero: 32470
 gaceta_fecha: "2011-03-18"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32470 (2011-03-18)|La Gaceta 32470]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32470 (2011-03-18) - Reforma Reglamento del Ministerio Público +6|La Gaceta 32470]]"
 paginas: "A. 26 - 28"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110318-32470-2/download"
@@ -21,7 +21,7 @@ huella: "7faf86aad5722b21"
 | Tipo de acto | Acuerdo |
 | Número | FG-002-1-2011 |
 | Emisor | Ministerio Público |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32470 (2011-03-18)\|La Gaceta 32470]] del 2011-03-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32470 (2011-03-18) - Reforma Reglamento del Ministerio Público +6\|La Gaceta 32470]] del 2011-03-18 |
 | Páginas | A. 26 - 28 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

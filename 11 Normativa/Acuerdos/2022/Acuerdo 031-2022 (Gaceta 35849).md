@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 031-2022"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 35849
 gaceta_fecha: "2022-02-15"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35849 (2022-02-15)|La Gaceta 35849]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35849 (2022-02-15) - Emergencia Fiscal y Financiera +1|La Gaceta 35849]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo No. 031-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220215-35849/download"
@@ -21,7 +21,7 @@ huella: "f00070a700a67f63"
 | Tipo de acto | Acuerdo |
 | Número | 031-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35849 (2022-02-15)\|La Gaceta 35849]] del 2022-02-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35849 (2022-02-15) - Emergencia Fiscal y Financiera +1\|La Gaceta 35849]] del 2022-02-15 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 031-2022 |
 

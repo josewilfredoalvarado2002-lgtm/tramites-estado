@@ -6,7 +6,7 @@ titulo: "DECRETO No. 215-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33046
 gaceta_fecha: "2013-02-08"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33046 (2013-02-08)|La Gaceta 33046]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33046 (2013-02-08) - Reforma Decreto Ejecutivo 02-2013 +1|La Gaceta 33046]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130208-33046/download"
@@ -21,7 +21,7 @@ huella: "136ab0045db90138"
 | Tipo de acto | Decreto |
 | Número | 215-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33046 (2013-02-08)\|La Gaceta 33046]] del 2013-02-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33046 (2013-02-08) - Reforma Decreto Ejecutivo 02-2013 +1\|La Gaceta 33046]] del 2013-02-08 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

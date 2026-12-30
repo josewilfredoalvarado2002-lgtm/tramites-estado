@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1-O-2015"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33949
 gaceta_fecha: "2016-02-02"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33949 (2016-02-02)|La Gaceta 33949]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33949 (2016-02-02) - Emergencia sanitaria por el Zika +20|La Gaceta 33949]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdos Nos. 1-F-2015, 1-G-2015, 1-H-2015, 1-I-2015, 1-J-2015, 1-K-2015, 1-L-2015, 1-M-2015, 1-N-2015, 1-Ñ-2015,1-O-2015, 1-P-2015, 1-Q-2015, 1-R-2015 1-S-2015, 1-T-2015, 1-U-2015, 1-V-2015,1-X-2015, 1-Y-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160202-33949/download"
@@ -21,7 +21,7 @@ huella: "514a0db456979806"
 | Tipo de acto | Acuerdo |
 | Número | 1-O-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33949 (2016-02-02)\|La Gaceta 33949]] del 2016-02-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33949 (2016-02-02) - Emergencia sanitaria por el Zika +20\|La Gaceta 33949]] del 2016-02-02 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 1-F-2015, 1-G-2015, 1-H-2015, 1-I-2015, 1-J-2015, 1-K-2015, 1-L-2015, 1-M-2015, 1-N-2015, 1-Ñ-2015,1-O-2015, 1-P-2015, 1-Q-2015, 1-R-2015 1-S-2015, 1-T-2015, 1-U-2015, 1-V-2015,1-X-2015, 1-Y-2015. |
 

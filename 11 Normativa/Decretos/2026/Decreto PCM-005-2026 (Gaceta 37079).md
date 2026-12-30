@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-005-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37079
 gaceta_fecha: "2026-02-25"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37079 (2026-02-25)|La Gaceta 37079]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37079 (2026-02-25) - Supresión de SEDECOAS +1|La Gaceta 37079]]"
 paginas: "A. 20 - 24"
 sumario: "Decretos Ejecutivos NúmerosPCM-004-2026, PCM-005-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260225-37079/download"
@@ -21,7 +21,7 @@ huella: "0f38e28593758834"
 | Tipo de acto | Decreto |
 | Número | PCM-005-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37079 (2026-02-25)\|La Gaceta 37079]] del 2026-02-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37079 (2026-02-25) - Supresión de SEDECOAS +1\|La Gaceta 37079]] del 2026-02-25 |
 | Páginas | A. 20 - 24 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos NúmerosPCM-004-2026, PCM-005-2026 |
 

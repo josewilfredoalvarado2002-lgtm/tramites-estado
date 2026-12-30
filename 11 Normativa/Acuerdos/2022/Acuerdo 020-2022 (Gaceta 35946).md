@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 020-2022"
 emisor: "Instituto Nacional de Conservación Forestal - ICF"
 gaceta_numero: 35946
 gaceta_fecha: "2022-06-10"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35946 (2022-06-10)|La Gaceta 35946]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35946 (2022-06-10) - Emergencia Sanitaria 2022 +2|La Gaceta 35946]]"
 paginas: "A. 3 - 11"
 sumario: "Acuerdo No. 020-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220610-35946/download"
@@ -21,7 +21,7 @@ huella: "d4a8c4d64432cdb8"
 | Tipo de acto | Acuerdo |
 | Número | 020-2022 |
 | Emisor | Instituto Nacional de Conservación Forestal - ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35946 (2022-06-10)\|La Gaceta 35946]] del 2022-06-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35946 (2022-06-10) - Emergencia Sanitaria 2022 +2\|La Gaceta 35946]] del 2022-06-10 |
 | Páginas | A. 3 - 11 |
 | Según el sumario de La Gaceta | Acuerdo No. 020-2022 |
 

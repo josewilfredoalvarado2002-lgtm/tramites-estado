@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DGR-137/2018"
 emisor: "Dirección General de Registros"
 gaceta_numero: 34737
 gaceta_fecha: "2018-09-05"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34737 (2018-09-05)|La Gaceta 34737]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34737 (2018-09-05) - Financiamiento del IHCAFE +3|La Gaceta 34737]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. DGR-137/2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180905-34737/download"
@@ -21,7 +21,7 @@ huella: "2a5ef282f8226e51"
 | Tipo de acto | Acuerdo |
 | Número | DGR-137/2018 |
 | Emisor | Dirección General de Registros |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34737 (2018-09-05)\|La Gaceta 34737]] del 2018-09-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34737 (2018-09-05) - Financiamiento del IHCAFE +3\|La Gaceta 34737]] del 2018-09-05 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. DGR-137/2018 |
 

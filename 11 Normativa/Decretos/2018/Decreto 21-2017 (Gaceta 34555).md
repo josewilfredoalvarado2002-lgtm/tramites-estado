@@ -6,7 +6,7 @@ titulo: "DECRETO No. 21-2017"
 emisor: "Poder Legislativo"
 gaceta_numero: 34555
 gaceta_fecha: "2018-01-30"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34555 (2018-01-30)|La Gaceta 34555]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34555 (2018-01-30) - Reglamento Prestadores Serv. Ambientales +3|La Gaceta 34555]]"
 paginas: "A. 18 - 19"
 sumario: "Decreto No. 21-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180130-34555/download"
@@ -21,7 +21,7 @@ huella: "4a0b709316d4d7df"
 | Tipo de acto | Decreto |
 | Número | 21-2017 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34555 (2018-01-30)\|La Gaceta 34555]] del 2018-01-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34555 (2018-01-30) - Reglamento Prestadores Serv. Ambientales +3\|La Gaceta 34555]] del 2018-01-30 |
 | Páginas | A. 18 - 19 |
 | Según el sumario de La Gaceta | Decreto No. 21-2017 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 52-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 34963
 gaceta_fecha: "2019-06-06"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34963 (2019-06-06)|La Gaceta 34963]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34963 (2019-06-06) - Contratación directa de INVEST-Honduras +1|La Gaceta 34963]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 52-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190606-34963/download"
@@ -21,7 +21,7 @@ huella: "8874c2472f924985"
 | Tipo de acto | Decreto |
 | Número | 52-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34963 (2019-06-06)\|La Gaceta 34963]] del 2019-06-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34963 (2019-06-06) - Contratación directa de INVEST-Honduras +1\|La Gaceta 34963]] del 2019-06-06 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 52-2019 |
 

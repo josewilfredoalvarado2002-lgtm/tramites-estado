@@ -6,7 +6,7 @@ titulo: "DECRETO No. 189-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34953
 gaceta_fecha: "2019-05-25"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34953 (2019-05-25)|La Gaceta 34953]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34953 (2019-05-25) - Reforma Ley del Impuesto sobre Ventas +2|La Gaceta 34953]]"
 paginas: "A. 3 - 4"
 sumario: "Decretos Nos. 5-2019, 160-2018, 189-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190525-34953/download"
@@ -21,7 +21,7 @@ huella: "c523b36555cc796c"
 | Tipo de acto | Decreto |
 | Número | 189-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34953 (2019-05-25)\|La Gaceta 34953]] del 2019-05-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34953 (2019-05-25) - Reforma Ley del Impuesto sobre Ventas +2\|La Gaceta 34953]] del 2019-05-25 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos. 5-2019, 160-2018, 189-2018 |
 

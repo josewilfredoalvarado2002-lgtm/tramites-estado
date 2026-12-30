@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 005-2016"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34025
 gaceta_fecha: "2016-05-05"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34025 (2016-05-05)|La Gaceta 34025]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34025 (2016-05-05) - Contrato 263-2014 de energía +2|La Gaceta 34025]]"
 paginas: "A. 62 - 64"
 sumario: "Acuerdo Número 005-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160505-34025/download"
@@ -21,7 +21,7 @@ huella: "0465aec6e39c2564"
 | Tipo de acto | Acuerdo |
 | Número | 005-2016 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34025 (2016-05-05)\|La Gaceta 34025]] del 2016-05-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34025 (2016-05-05) - Contrato 263-2014 de energía +2\|La Gaceta 34025]] del 2016-05-05 |
 | Páginas | A. 62 - 64 |
 | Según el sumario de La Gaceta | Acuerdo Número 005-2016 |
 

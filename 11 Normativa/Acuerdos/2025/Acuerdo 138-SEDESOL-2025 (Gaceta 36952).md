@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 138-SEDESOL-2025"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Social"
 gaceta_numero: 36952
 gaceta_fecha: "2025-09-26"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36952 (2025-09-26)|La Gaceta 36952]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36952 (2025-09-26) - Prórroga de restricción de derechos +2|La Gaceta 36952]]"
 paginas: "A. 15 - 17"
 sumario: "Acuerdos Ministeriales Nos.138-SEDESOL-2025, 139-SEDESOL-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250926-36952/download"
@@ -21,7 +21,7 @@ huella: "77bd624edeac25dc"
 | Tipo de acto | Acuerdo |
 | Número | 138-SEDESOL-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Social |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36952 (2025-09-26)\|La Gaceta 36952]] del 2025-09-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36952 (2025-09-26) - Prórroga de restricción de derechos +2\|La Gaceta 36952]] del 2025-09-26 |
 | Páginas | A. 15 - 17 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos.138-SEDESOL-2025, 139-SEDESOL-2025 |
 

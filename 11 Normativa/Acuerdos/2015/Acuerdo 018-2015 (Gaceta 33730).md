@@ -6,7 +6,7 @@ titulo: "ACUERDO DGMM No. 018-2015"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 33730
 gaceta_fecha: "2015-05-15"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33730 (2015-05-15)|La Gaceta 33730]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33730 (2015-05-15) - Ley Protección de Defensores +2|La Gaceta 33730]]"
 paginas: "A. 23"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150515-33730/download"
@@ -21,7 +21,7 @@ huella: "0f3dfd9e75f70a17"
 | Tipo de acto | Acuerdo |
 | Número | 018-2015 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33730 (2015-05-15)\|La Gaceta 33730]] del 2015-05-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33730 (2015-05-15) - Ley Protección de Defensores +2\|La Gaceta 33730]] del 2015-05-15 |
 | Páginas | A. 23 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAR-125-2022"
 emisor: "Servicio de Administración de Rentas SAR"
 gaceta_numero: 35933
 gaceta_fecha: "2022-05-26"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35933 (2022-05-26)|La Gaceta 35933]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35933 (2022-05-26) - Ley Reactivación Micro y Pequeña Empresa +3|La Gaceta 35933]]"
 paginas: "A. 17 - 44"
 sumario: "Acuerdo No. SAR-125-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220526-35933/download"
@@ -21,7 +21,7 @@ huella: "1aa1bd2452490dd9"
 | Tipo de acto | Acuerdo |
 | Número | SAR-125-2022 |
 | Emisor | Servicio de Administración de Rentas SAR |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35933 (2022-05-26)\|La Gaceta 35933]] del 2022-05-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35933 (2022-05-26) - Ley Reactivación Micro y Pequeña Empresa +3\|La Gaceta 35933]] del 2022-05-26 |
 | Páginas | A. 17 - 44 |
 | Según el sumario de La Gaceta | Acuerdo No. SAR-125-2022 |
 

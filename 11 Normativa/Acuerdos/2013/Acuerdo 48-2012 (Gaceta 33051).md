@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 48-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33051
 gaceta_fecha: "2013-02-14"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33051 (2013-02-14)|La Gaceta 33051]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33051 (2013-02-14) - Contratación directa de obra, Seguridad|La Gaceta 33051]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130214-33051/download"
@@ -21,7 +21,7 @@ huella: "b4ff1afa8bd5ec04"
 | Tipo de acto | Acuerdo |
 | Número | 48-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33051 (2013-02-14)\|La Gaceta 33051]] del 2013-02-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33051 (2013-02-14) - Contratación directa de obra, Seguridad\|La Gaceta 33051]] del 2013-02-14 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

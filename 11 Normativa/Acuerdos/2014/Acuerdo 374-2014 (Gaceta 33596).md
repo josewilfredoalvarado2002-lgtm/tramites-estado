@@ -6,7 +6,7 @@ titulo: "ACUERDO NUMERO 374-2014"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33596
 gaceta_fecha: "2014-12-02"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33596 (2014-12-02)|La Gaceta 33596]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33596 (2014-12-02) - Compensación de precios de combustibles +1|La Gaceta 33596]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 374-2014 y 377-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141202-33596/download"
@@ -21,7 +21,7 @@ huella: "bc41910fc1d2a84b"
 | Tipo de acto | Acuerdo |
 | Número | 374-2014 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33596 (2014-12-02)\|La Gaceta 33596]] del 2014-12-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33596 (2014-12-02) - Compensación de precios de combustibles +1\|La Gaceta 33596]] del 2014-12-02 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 374-2014 y 377-2014. |
 

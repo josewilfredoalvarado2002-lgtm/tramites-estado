@@ -6,12 +6,12 @@ titulo: "ACUERDO No. 20/2020.- Sesión No. 3860 del 16 de octubre"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35407
 gaceta_fecha: "2020-10-23"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35407 (2020-10-23)|La Gaceta 35407]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35407 (2020-10-23) - Reglamento de Firmas Autorizadas del BCH +1|La Gaceta 35407]]"
 paginas: "A. 7 - 32"
 sumario: "Acuerdos Nos. 19/2020, 20/2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201023-35407/download"
-extraido: "2026-11-14"
-huella: "849360aa344ca567"
+extraido: "2026-12-28"
+huella: "b0f88c76cc7c33b3"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 20/2020.- Sesión No. 3860 del 16 de octubre
@@ -21,7 +21,7 @@ huella: "849360aa344ca567"
 | Tipo de acto | Acuerdo |
 | Número | 20/2020 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35407 (2020-10-23)\|La Gaceta 35407]] del 2020-10-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35407 (2020-10-23) - Reglamento de Firmas Autorizadas del BCH +1\|La Gaceta 35407]] del 2020-10-23 |
 | Páginas | A. 7 - 32 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 19/2020, 20/2020 |
 
@@ -177,7 +177,7 @@ Monto del Préstamo en L____________________Cod. de Préstamo (IFI)____________ 
 
 2. INFORMACIÓN DE GARANTÍAS COMPLEMENTARIAS
 
-Monto del préstamo L Estructura de las Garantías Presentadas % s/Monto Préstamo Hipotecaria L L Mobiliaria L L Fiduciaria L L Liquida L L Total Estructura Garantías L Monto del Certificado de Garantía de Cobertura a Emitir L % Para préstamos nuevos la cobertura de la garantía se calcula de la siguiente forma: El saldo insoluto de la obligación garantizada multiplicado por su correspondiente factor de cobertura, alcanzando como máximo el 90.0% del saldo de la obligación garantizada.
+Monto del préstamo L Estructura de las Garantías Presentadas % s/Monto Préstamo Hipotecaria L L Tipo de Garantía Garantías provistas Valor crediticio en garantía de esta operación Mobiliaria L L Fiduciaria L L Liquida L L Total Estructura Garantías L Monto del Certificado de Garantía de Cobertura a Emitir L % Para préstamos nuevos la cobertura de la garantía se calcula de la siguiente forma: El saldo insoluto de la obligación garantizada multiplicado por su correspondiente factor de cobertura, alcanzando como máximo el 90.0% del saldo de la obligación garantizada.
 
 Para préstamos readecuados, la cobertura de la garantía se calcula de la siguiente forma: El saldo insoluto de la obligación garantizada multiplicado por el porcentaje establecido en este certificado de garantía, del préstamo que corresponde a los intereses no pagados sobre préstamos otorgados por las IFIs con fondos propios a las Mipymes, que se sometieron a las medidas de readecuación hasta por un período de cuatro (4) años, autorizadas por la CNBS a partir del 16 de marzo de 2020 hasta el 31 de diciembre de 2020.
 
@@ -197,7 +197,7 @@ Monto del Préstamo o Readecuación L____________________Cód. de Préstamo (IFI
 
 3. INFORMACIÓN DE GARANTÍAS COMPLEMENTARIAS
 
-Tipo de Garantía Garantías provistas Valor crediticio en % s/Monto garantía de esta Préstamo operación Hipotecaria L L Mobiliaria L L Fiduciaria L L Liquida L L Total Estructura Garantías L Monto del Certificado de Garantía de Cobertura a Emitir L % La cobertura de la garantía se calcula de la siguiente forma: El saldo insoluto de la obligación garantizada multiplicado por su correspondiente factor de cobertura, alcanzando como máximo el 90.0% del saldo de la obligación garantizada.
+Estructura de las Garantías Presentadas Tipo de Garantía Garantías provistas Valor crediticio en % s/Monto garantía de esta Préstamo operación Hipotecaria L L Mobiliaria L L Fiduciaria L L Liquida L L Total Estructura Garantías L Monto del Certificado de Garantía de Cobertura a Emitir L % La cobertura de la garantía se calcula de la siguiente forma: El saldo insoluto de la obligación garantizada multiplicado por su correspondiente factor de cobertura, alcanzando como máximo el 90.0% del saldo de la obligación garantizada.
 
 Para préstamos readecuados, la cobertura de la garantía se calcula de la siguiente forma: El saldo insoluto de la obligación garantizada multiplicado por el porcentaje establecido en este certificado de garantía, del préstamo que corresponde a los intereses no pagados sobre préstamos otorgados por las IFIs con fondos propios a las Mipymes, que se sometieron a las medidas de readecuación hasta por un período de cuatro (4) años, autorizadas por la CNBS a partir del 16 de marzo de 2020 hasta el 31 de diciembre de 2020.
 
@@ -210,6 +210,8 @@ Fecha de Presentación de Solicitud______________ Oficina:_______________ ______
 2. PARA ANÁLISIS DE ________ (USO EXCLUSIVO DE __________)
 
 Monto aprobado____________________ Porcentaje a Garantizar__________________ Monto del Certificado______________________ No. de Certificado________________ Cód. de Préstamo (IFI)_______________ Fecha de Emisión_______________ Revisado y Analizado Aprobado: Firma Autorizada NOTA: El Banhprovi se reserva el derecho de someter a análisis únicamente aquellas solicitudes que presenten la documentación completa, correcta y con firmas y sellos autorizados.
+
+4. 5.
 
 II.
 
@@ -801,7 +803,7 @@ Monto del Préstamo en L____________________Cod. de Préstamo (IFI)____________ 
 
 2. INFORMACIÓN DE GARANTÍAS COMPLEMENTARIAS
 
-Tipo de Garantía Garantías provistas Valor crediticio en % s/Monto garantía de esta Préstamo operación Hipotecaria L L Mobiliaria L L Fiduciaria L L Liquida L L Total Estructura Garantías L Monto del Certificado de Garantía de Cobertura a Emitir L % Para préstamos nuevos la cobertura de la garantía se calcula de la siguiente forma: El saldo insoluto de la obligación garantizada multiplicado por su correspondiente factor de cobertura, alcanzando como máximo el 90.0% del saldo de la obligación garantizada.
+Monto del préstamo L Estructura de las Garantías Presentadas Tipo de Garantía Garantías provistas Valor crediticio en % s/Monto garantía de esta Préstamo operación Hipotecaria L L Mobiliaria L L Fiduciaria L L Liquida L L Total Estructura Garantías L Monto del Certificado de Garantía de Cobertura a Emitir L % Para préstamos nuevos la cobertura de la garantía se calcula de la siguiente forma: El saldo insoluto de la obligación garantizada multiplicado por su correspondiente factor de cobertura, alcanzando como máximo el 90.0% del saldo de la obligación garantizada.
 
 Para préstamos readecuados, la cobertura de la garantía se calcula de la siguiente forma: El saldo insoluto de la obligación garantizada multiplicado por el porcentaje establecido en este certificado de garantía, del préstamo que corresponde a los intereses no pagados sobre préstamos otorgados por las IFIs con fondos propios a las Mipymes, que se sometieron a las medidas de readecuación hasta por un período de cuatro (4) años, autorizadas por la CNBS a partir del 16 de marzo de 2020 hasta el 31 de diciembre de 2020.
 
@@ -819,7 +821,7 @@ Monto del Préstamo o Readecuación L____________________Cód. de Préstamo (IFI
 
 3. INFORMACIÓN DE GARANTÍAS COMPLEMENTARIAS
 
-% s/Monto Préstamo Hipotecaria L L Mobiliaria L L Fiduciaria L L Liquida L L Total Estructura Garantías L Monto del Certificado de Garantía de Cobertura a Emitir L % La cobertura de la garantía se calcula de la siguiente forma: El saldo insoluto de la obligación garantizada multiplicado por su correspondiente factor de cobertura, alcanzando como máximo el 90.0% del saldo de la obligación garantizada.
+Estructura de las Garantías Presentadas % s/Monto Préstamo Hipotecaria L L Tipo de Garantía Garantías provistas Valor crediticio en garantía de esta operación Mobiliaria L L Fiduciaria L L Liquida L L Total Estructura Garantías L Monto del Certificado de Garantía de Cobertura a Emitir L % La cobertura de la garantía se calcula de la siguiente forma: El saldo insoluto de la obligación garantizada multiplicado por su correspondiente factor de cobertura, alcanzando como máximo el 90.0% del saldo de la obligación garantizada.
 
 Para préstamos readecuados, la cobertura de la garantía se calcula de la siguiente forma: El saldo insoluto de la obligación garantizada multiplicado por el porcentaje establecido en este certificado de garantía, del préstamo que corresponde a los intereses no pagados sobre préstamos otorgados por las IFIs con fondos propios a las Mipymes, que se sometieron a las medidas de readecuación hasta por un período de cuatro (4) años, autorizadas por la CNBS a partir del 16 de marzo de 2020 hasta el 31 de diciembre de 2020.
 
@@ -827,13 +829,15 @@ Para préstamos readecuados, la cobertura de la garantía se calcula de la sigui
 
 El Prestatario acepta que tiene un déficit de garantía para respaldar su préstamo y como tal somete ante la IFI_____________________________________ la presente solicitud de garantía.
 
-Fecha de Presentación de Solicitud______________ Oficina:_______________ _____________________________ ________________________________ S
+Fecha de Presentación de Solicitud______________ Oficina:_______________ _____________________________ ________________________________
+
+4. S
 
 2. PARA ANÁLISIS DE ________ (USO EXCLUSIVO DE __________)
 
 Monto aprobado____________________ Porcentaje a Garantizar__________________ Monto del Certificado______________________ No. de Certificado________________ Cód. de Préstamo (IFI)_______________ Fecha de Emisión_______________ Revisado y Analizado Aprobado: Firma Autorizada NOTA: El Banhprovi se reserva el derecho de someter a análisis únicamente aquellas solicitudes que presenten la documentación completa, correcta y con firmas y sellos autorizados.
 
-ANEXO III FORMATO DE RECLAMACIÓN DEL CERTIFICADO DE GARANTÍA DE COBERTURA DEL FONDO DE GARANTÍA PARA LA REACTIVACIÓN DE LAS MIPYMES AFECTADAS POR LA PANDEMIA PROVOCADA POR EL COVID-19 Institución _______________________________ Formulario solicitud_______ No. de solicitud_______ Cód. Prestatario_______
+5. ANEXO III FORMATO DE RECLAMACIÓN DEL CERTIFICADO DE GARANTÍA DE COBERTURA DEL FONDO DE GARANTÍA PARA LA REACTIVACIÓN DE LAS MIPYMES AFECTADAS POR LA PANDEMIA PROVOCADA POR EL COVID-19 Institución _______________________________ Formulario solicitud_______ No. de solicitud_______ Cód. Prestatario_______
 
 1. PRESTATARIO O REPRESENTANTE LEGAL
 

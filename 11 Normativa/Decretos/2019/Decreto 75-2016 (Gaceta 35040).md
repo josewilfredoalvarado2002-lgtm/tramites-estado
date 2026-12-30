@@ -6,7 +6,7 @@ titulo: "DECRETO No. 75-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 35040
 gaceta_fecha: "2019-09-04"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35040 (2019-09-04)|La Gaceta 35040]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35040 (2019-09-04) - Contratos de energía 272-2012 y 264-2014 +2|La Gaceta 35040]]"
 paginas: "A. 59 - 120"
 sumario: "Decretos Nos. 124-2014, 75-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190904-35040/download"
@@ -21,7 +21,7 @@ huella: "1566449e96378a2e"
 | Tipo de acto | Decreto |
 | Número | 75-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35040 (2019-09-04)\|La Gaceta 35040]] del 2019-09-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35040 (2019-09-04) - Contratos de energía 272-2012 y 264-2014 +2\|La Gaceta 35040]] del 2019-09-04 |
 | Páginas | A. 59 - 120 |
 | Según el sumario de La Gaceta | Decretos Nos. 124-2014, 75-2016 |
 

@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34782
 gaceta_fecha: "2018-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34782 (2018-10-31)|La Gaceta 34782]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34782 (2018-10-31) - Financiamiento del BID +1|La Gaceta 34782]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181031-34782/download"
-extraido: "2026-11-15"
-huella: "9e8906706c4465d5"
+extraido: "2026-12-28"
+huella: "4ae61b252c218e42"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,11 +21,13 @@ huella: "9e8906706c4465d5"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34782 (2018-10-31)\|La Gaceta 34782]] del 2018-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34782 (2018-10-31) - Financiamiento del BID +1\|La Gaceta 34782]] del 2018-10-31 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
+
+Secretaría de Finanzas
 
 ACUERDO NÚMERO: 756-2018
 

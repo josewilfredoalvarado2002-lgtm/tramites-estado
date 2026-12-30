@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-016-2012"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32856
 gaceta_fecha: "2012-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32856 (2012-06-26)|La Gaceta 32856]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32856 (2012-06-26) - Instrucción a Finanzas, Préstamo BID 2155 +3|La Gaceta 32856]]"
 paginas: "A. 6 - 9"
 sumario: "Decreto Ejecutivo No. 005-2012Decreto Ejecutivo Número PCM-015-2012.Decreto Ejecutivo Número PCM-016-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120626-32856/download"
@@ -21,7 +21,7 @@ huella: "a0eec34f5a41f1f7"
 | Tipo de acto | Decreto |
 | Número | PCM-016-2012 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32856 (2012-06-26)\|La Gaceta 32856]] del 2012-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32856 (2012-06-26) - Instrucción a Finanzas, Préstamo BID 2155 +3\|La Gaceta 32856]] del 2012-06-26 |
 | Páginas | A. 6 - 9 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo No. 005-2012Decreto Ejecutivo Número PCM-015-2012.Decreto Ejecutivo Número PCM-016-2012. |
 

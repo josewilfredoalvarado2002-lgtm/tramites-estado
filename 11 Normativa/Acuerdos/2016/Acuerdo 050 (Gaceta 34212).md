@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO CG No. 050"
 emisor: "Secretaría de Defensa"
 gaceta_numero: 34212
 gaceta_fecha: "2016-12-14"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34212 (2016-12-14)|La Gaceta 34212]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34212 (2016-12-14) - Reforma Presupuesto General 2016 +5|La Gaceta 34212]]"
 paginas: "A. 6"
 sumario: "Decretos Nos. 155-2016, 156-2016, 157-2016,162-2016; SECRETARÍA DE DEFENSA NACIONAL: Acuerdo Ejecutivo CG No. 050"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161214-34212/download"
@@ -21,7 +21,7 @@ huella: "2c8e254c8e57f85a"
 | Tipo de acto | Acuerdo |
 | Número | 050 |
 | Emisor | Secretaría de Defensa |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34212 (2016-12-14)\|La Gaceta 34212]] del 2016-12-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34212 (2016-12-14) - Reforma Presupuesto General 2016 +5\|La Gaceta 34212]] del 2016-12-14 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Decretos Nos. 155-2016, 156-2016, 157-2016,162-2016; SECRETARÍA DE DEFENSA NACIONAL: Acuerdo Ejecutivo CG No. 050 |
 

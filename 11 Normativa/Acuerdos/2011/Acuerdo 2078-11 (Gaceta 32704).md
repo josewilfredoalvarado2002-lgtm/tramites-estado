@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 2078-11"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG)"
 gaceta_numero: 32704
 gaceta_fecha: "2011-12-26"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32704 (2011-12-26)|La Gaceta 32704]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32704 (2011-12-26) - Contingentes arancelarios RD-CAFTA 2012 +1|La Gaceta 32704]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 2078-11."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111226-32704/download"
@@ -21,7 +21,7 @@ huella: "243a511c7ac3e90c"
 | Tipo de acto | Acuerdo |
 | Número | 2078-11 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG) |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32704 (2011-12-26)\|La Gaceta 32704]] del 2011-12-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32704 (2011-12-26) - Contingentes arancelarios RD-CAFTA 2012 +1\|La Gaceta 32704]] del 2011-12-26 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 2078-11. |
 

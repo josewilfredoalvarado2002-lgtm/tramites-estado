@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 094-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 36044
 gaceta_fecha: "2022-10-05"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36044 (2022-10-05)|La Gaceta 36044]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36044 (2022-10-05) - Ampliación Acuerdo 664-2022, delegación +1|La Gaceta 36044]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdo Ministerial Número 094-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221005-36044/download"
@@ -21,7 +21,7 @@ huella: "e39baae6a3b6dc1d"
 | Tipo de acto | Acuerdo |
 | Número | 094-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36044 (2022-10-05)\|La Gaceta 36044]] del 2022-10-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36044 (2022-10-05) - Ampliación Acuerdo 664-2022, delegación +1\|La Gaceta 36044]] del 2022-10-05 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial Número 094-2022 |
 

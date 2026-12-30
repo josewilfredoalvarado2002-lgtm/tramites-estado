@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 024-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33654
 gaceta_fecha: "2015-02-10"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33654 (2015-02-10)|La Gaceta 33654]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33654 (2015-02-10) - Precio máximo por treinta días +1|La Gaceta 33654]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 024-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150210-33654/download"
@@ -21,7 +21,7 @@ huella: "fcfc07135d10039e"
 | Tipo de acto | Acuerdo |
 | Número | 024-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33654 (2015-02-10)\|La Gaceta 33654]] del 2015-02-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33654 (2015-02-10) - Precio máximo por treinta días +1\|La Gaceta 33654]] del 2015-02-10 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 024-2015. |
 

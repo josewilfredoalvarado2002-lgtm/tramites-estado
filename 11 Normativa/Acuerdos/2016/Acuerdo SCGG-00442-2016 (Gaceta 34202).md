@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. SCGG-00442-2016"
 emisor: "SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 gaceta_numero: 34202
 gaceta_fecha: "2016-12-02"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34202 (2016-12-02)|La Gaceta 34202]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34202 (2016-12-02) - Bancos de materiales, COVIHONDURAS +1|La Gaceta 34202]]"
 paginas: "A. 4"
 sumario: "Acuerdo 00418; SECRETARÍA DE COORDINACIÓN GENERAL DE GOBIERNO: Acuerdo Ministerial No. SCGG-00442-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161202-34202/download"
@@ -21,7 +21,7 @@ huella: "0b8f8ddb9af76132"
 | Tipo de acto | Acuerdo |
 | Número | SCGG-00442-2016 |
 | Emisor | SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34202 (2016-12-02)\|La Gaceta 34202]] del 2016-12-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34202 (2016-12-02) - Bancos de materiales, COVIHONDURAS +1\|La Gaceta 34202]] del 2016-12-02 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo 00418; SECRETARÍA DE COORDINACIÓN GENERAL DE GOBIERNO: Acuerdo Ministerial No. SCGG-00442-2016 |
 

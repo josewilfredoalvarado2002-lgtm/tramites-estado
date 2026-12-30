@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 312-2015"
 emisor: "No consta en la fuente"
 gaceta_numero: 33992
 gaceta_fecha: "2016-03-23"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33992 (2016-03-23)|La Gaceta 33992]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33992 (2016-03-23) - Contratación directa del Servicio Civil +20|La Gaceta 33992]]"
 paginas: "A. 8"
 sumario: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdos Nos. 163-A-2015, 302-2015, 302-A-2015, 303-2015, 304-A-2015, 309-D-2015 309-E-2015, 312-2015, 322-C-2015, 335-2015, 337-2015, 338-2015, 497-2015, 506-2015, 507-2015, 508-2015, 509-2015, 510-2015, 511-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160323-33992/download"
@@ -21,7 +21,7 @@ huella: "3e33a4546fc02d04"
 | Tipo de acto | Acuerdo |
 | Número | 312-2015 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33992 (2016-03-23)\|La Gaceta 33992]] del 2016-03-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33992 (2016-03-23) - Contratación directa del Servicio Civil +20\|La Gaceta 33992]] del 2016-03-23 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdos Nos. 163-A-2015, 302-2015, 302-A-2015, 303-2015, 304-A-2015, 309-D-2015 309-E-2015, 312-2015, 322-C-2015, 335-2015, 337-2015, 338-2015, 497-2015, 506-2015, 507-2015, 508-2015, 509-2015, 510-2015, 511-2015. |
 

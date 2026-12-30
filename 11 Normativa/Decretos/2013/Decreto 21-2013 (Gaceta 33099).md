@@ -6,7 +6,7 @@ titulo: "DECRETO No. 21-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33099
 gaceta_fecha: "2013-04-15"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33099 (2013-04-15)|La Gaceta 33099]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33099 (2013-04-15) - Ley de Inteligencia Nacional +2|La Gaceta 33099]]"
 paginas: "A. 7 - 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130415-33099/download"
@@ -21,7 +21,7 @@ huella: "34104a1e52f9aed1"
 | Tipo de acto | Decreto |
 | Número | 21-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33099 (2013-04-15)\|La Gaceta 33099]] del 2013-04-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33099 (2013-04-15) - Ley de Inteligencia Nacional +2\|La Gaceta 33099]] del 2013-04-15 |
 | Páginas | A. 7 - 9 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

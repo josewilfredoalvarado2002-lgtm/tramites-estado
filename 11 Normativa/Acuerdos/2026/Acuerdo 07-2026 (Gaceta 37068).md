@@ -6,12 +6,12 @@ titulo: "ACUERDO CREE No. 07-2026"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 37068
 gaceta_fecha: "2026-02-12"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37068 (2026-02-12)|La Gaceta 37068]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37068 (2026-02-12) - Ley Especial de Emergencia Vial +12|La Gaceta 37068]]"
 paginas: "A. 25 - 30"
 sumario: "Acuerdos Nos. CREE-04-2026, CREE-07-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260212-37068/download"
-extraido: "2026-11-09"
-huella: "1aacc9a38d4367f8"
+extraido: "2026-12-28"
+huella: "fe8f0a9359f6c0f5"
 ---
 <!-- portal:inicio -->
 # ACUERDO CREE No. 07-2026
@@ -21,7 +21,7 @@ huella: "1aacc9a38d4367f8"
 | Tipo de acto | Acuerdo |
 | Número | 07-2026 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37068 (2026-02-12)\|La Gaceta 37068]] del 2026-02-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37068 (2026-02-12) - Ley Especial de Emergencia Vial +12\|La Gaceta 37068]] del 2026-02-12 |
 | Páginas | A. 25 - 30 |
 | Según el sumario de La Gaceta | Acuerdos Nos. CREE-04-2026, CREE-07-2026 |
 
@@ -45,7 +45,11 @@ Resultando:
 
 “Aprobar un ajuste a la estructura tarifaria transitoria para la facturación que debe aplicar la ENEE a sus usuarios finales en el municipio de Guanaja a partir del mes de noviembre de dos mil veinticinco (2025), de conformidad con la tabla siguiente:
 
-Cargo Fijo Precio de la L/abonado-m L/kW-mes L/kWh Servicio en Baja Tensión 77.43 5.6568 Servicio en Media Tensión 100.00 506.8599 3.6612 SERVICIO Cargo Fijo Precio de la Energía L/Lámpara-m L/kWh Alumbrado Público 111.10 6.7475
+Cargo Fijo Precio de la
+
+SERVICIO
+
+Precio de la Potencia Energía L/abonado-m L/kW-mes L/kWh Servicio en Baja Tensión 77.43 5.6568 Servicio en Media Tensión 100.00 506.8599 3.6612 SERVICIO Cargo Fijo Precio de la Energía L/Lámpara-m L/kWh Alumbrado Público 111.10 6.7475
 
 6. Que en fecha treinta (30) de enero de dos mil veintiséis (2026), la Dirección de Regulación, a través del Departamento de Tarifas, mediante memorándum número DR-02-2026, informó a la Dirección de Asesoría Jurídica que, durante el proceso de revisión de la documentación presentada por la ENEE, correspondiente al ajuste trimestral al costo base de generación y su consecuente estructura tarifaria, el Departamento de Tarifas formuló una serie de requerimientos a la ENEE, a fin de que esta subsanara aspectos necesarios para poder emitir el pronunciamiento técnico correspondiente; que, a la fecha de emisión del referido memorándum, no se había recibido respuesta por parte de la ENEE ni se había presentado el costo base de generación previsto; y que dichos elementos resultan indispensables para determinar el ajuste al costo base de generación y su consecuente estructura tarifaria. Debido a lo anterior, el memorándum concluye que resulta materialmente imposible calcular el ajuste correspondiente que debe aplicarse a partir de febrero de dos mil veintiséis (2026). Que en el archivo de la Comisión Reguladora de Energía Eléctrica consta la documentación correspondiente sobre los costos incurridos en los meses de julio, agosto y septiembre 2025 correspondientes al presente ajuste.
 

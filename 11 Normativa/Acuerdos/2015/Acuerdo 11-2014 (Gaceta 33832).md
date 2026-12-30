@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 11-2014"
 emisor: "Poder Judicial"
 gaceta_numero: 33832
 gaceta_fecha: "2015-09-11"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33832 (2015-09-11)|La Gaceta 33832]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33832 (2015-09-11) - Reglamento del CEDIJ +3|La Gaceta 33832]]"
 paginas: "A. 5 - 16"
 sumario: "Acuerdo No. 11-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150911-33832/download"
@@ -21,7 +21,7 @@ huella: "b55e1fc13757fb5c"
 | Tipo de acto | Acuerdo |
 | Número | 11-2014 |
 | Emisor | Poder Judicial |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33832 (2015-09-11)\|La Gaceta 33832]] del 2015-09-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33832 (2015-09-11) - Reglamento del CEDIJ +3\|La Gaceta 33832]] del 2015-09-11 |
 | Páginas | A. 5 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 11-2014 |
 

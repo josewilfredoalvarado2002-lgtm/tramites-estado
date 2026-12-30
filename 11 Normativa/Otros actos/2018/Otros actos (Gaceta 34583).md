@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34583
 gaceta_fecha: "2018-03-03"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34583 (2018-03-03)|La Gaceta 34583]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34583 (2018-03-03) - Inversiones en recursos del FEC +1|La Gaceta 34583]]"
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180303-34583/download"
-extraido: "2026-11-15"
-huella: "8a20e353ad029379"
+extraido: "2026-12-28"
+huella: "d5910674d323890d"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,13 +21,13 @@ huella: "8a20e353ad029379"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34583 (2018-03-03)\|La Gaceta 34583]] del 2018-03-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34583 (2018-03-03) - Inversiones en recursos del FEC +1\|La Gaceta 34583]] del 2018-03-03 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
 
-CONSUCOOP
+Consejo Nacional Supervisor de Cooperativas CONSUCOOP
 
 ACUERDO No. JD. 05-12-21-2017
 

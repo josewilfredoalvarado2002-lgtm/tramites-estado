@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 072-2018"
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 34694
 gaceta_fecha: "2018-07-17"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34694 (2018-07-17)|La Gaceta 34694]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34694 (2018-07-17) - Licencias de importación de cebolla|La Gaceta 34694]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo número 072-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180717-34694/download"
@@ -21,7 +21,7 @@ huella: "3be888a447d6a34c"
 | Tipo de acto | Acuerdo |
 | Número | 072-2018 |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34694 (2018-07-17)\|La Gaceta 34694]] del 2018-07-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34694 (2018-07-17) - Licencias de importación de cebolla\|La Gaceta 34694]] del 2018-07-17 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo número 072-2018 |
 

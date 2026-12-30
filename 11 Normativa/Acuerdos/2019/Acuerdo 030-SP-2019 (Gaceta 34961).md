@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 030-SP-2019"
 emisor: "Presidencia"
 gaceta_numero: 34961
 gaceta_fecha: "2019-06-04"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34961 (2019-06-04)|La Gaceta 34961]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34961 (2019-06-04) - Reforma Decreto 35-2019, sesiones +2|La Gaceta 34961]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo Ejecutivo número 030-SP-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190604-34961/download"
@@ -21,7 +21,7 @@ huella: "3c2c00dd0aa0ef27"
 | Tipo de acto | Acuerdo |
 | Número | 030-SP-2019 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34961 (2019-06-04)\|La Gaceta 34961]] del 2019-06-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34961 (2019-06-04) - Reforma Decreto 35-2019, sesiones +2\|La Gaceta 34961]] del 2019-06-04 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 030-SP-2019 |
 

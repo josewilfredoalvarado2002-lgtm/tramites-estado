@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33633
 gaceta_fecha: "2015-01-16"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33633 (2015-01-16)|La Gaceta 33633]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33633 (2015-01-16) - Reforma de Estatutos de la CHEC|La Gaceta 33633]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150116-33633/download"
@@ -21,7 +21,7 @@ huella: "407569fbb4786fc0"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33633 (2015-01-16)\|La Gaceta 33633]] del 2015-01-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33633 (2015-01-16) - Reforma de Estatutos de la CHEC\|La Gaceta 33633]] del 2015-01-16 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

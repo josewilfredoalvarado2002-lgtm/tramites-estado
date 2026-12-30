@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 395-2022"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35993
 gaceta_fecha: "2022-08-04"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35993 (2022-08-04)|La Gaceta 35993]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35993 (2022-08-04) - Reforma Amnistía Migratoria +1|La Gaceta 35993]]"
 paginas: "A. 1 - 15"
 sumario: "Acuerdo Ejecutivo Número 395-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220804-35993/download"
@@ -21,7 +21,7 @@ huella: "66285f3eb45b4ad1"
 | Tipo de acto | Acuerdo |
 | Número | 395-2022 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35993 (2022-08-04)\|La Gaceta 35993]] del 2022-08-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35993 (2022-08-04) - Reforma Amnistía Migratoria +1\|La Gaceta 35993]] del 2022-08-04 |
 | Páginas | A. 1 - 15 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 395-2022 |
 

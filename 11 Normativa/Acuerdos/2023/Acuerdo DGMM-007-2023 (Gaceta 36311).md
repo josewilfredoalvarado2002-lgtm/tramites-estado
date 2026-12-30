@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DGMM/007-2023"
 emisor: "DIRECCIÓN GENERAL DE LA MARINA MERCANTE"
 gaceta_numero: 36311
 gaceta_fecha: "2023-08-18"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36311 (2023-08-18)|La Gaceta 36311]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36311 (2023-08-18) - Reforma Acuerdo DGMM 018-2015 +1|La Gaceta 36311]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo No. DGMM/007-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230818-36311/download"
@@ -21,7 +21,7 @@ huella: "caa838be5dbd00a8"
 | Tipo de acto | Acuerdo |
 | Número | DGMM/007-2023 |
 | Emisor | DIRECCIÓN GENERAL DE LA MARINA MERCANTE |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36311 (2023-08-18)\|La Gaceta 36311]] del 2023-08-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36311 (2023-08-18) - Reforma Acuerdo DGMM 018-2015 +1\|La Gaceta 36311]] del 2023-08-18 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo No. DGMM/007-2023 |
 

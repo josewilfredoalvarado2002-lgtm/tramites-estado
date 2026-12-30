@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Acuerdos Nos. CSJ 01-2025, CSJ 02-2025,
 emisor: "PODER JUDICIAL"
 gaceta_numero: 37019
 gaceta_fecha: "2025-12-15"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37019 (2025-12-15)|La Gaceta 37019]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37019 (2025-12-15) - Reglamento Fondos Reintegrables, Judicial|La Gaceta 37019]]"
 paginas: "A. 1 - 24"
 sumario: "Acuerdos Nos. CSJ 01-2025, CSJ 02-2025,CSJ 03-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251215-37019/download"
-extraido: "2026-11-14"
-huella: "fcb00afbc3f2fcd7"
+extraido: "2026-12-28"
+huella: "6946eef9c9ba1dca"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdos Nos. CSJ 01-2025, CSJ 02-2025,CSJ 03-2025
@@ -21,7 +21,7 @@ huella: "fcb00afbc3f2fcd7"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | PODER JUDICIAL |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37019 (2025-12-15)\|La Gaceta 37019]] del 2025-12-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37019 (2025-12-15) - Reglamento Fondos Reintegrables, Judicial\|La Gaceta 37019]] del 2025-12-15 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Acuerdos Nos. CSJ 01-2025, CSJ 02-2025,CSJ 03-2025 |
 
@@ -38,8 +38,6 @@ CONSIDERANDO
 PRIMERO. La Constitución de la República, en su artículo 307, manda que se disponga lo necesario a fin de asegurar el correcto y normal funcionamiento de los órganos jurisdiccionales, proveyendo los medios eficaces para atender sus necesidades funcionales y administrativas, así como la organización de los servicios auxiliares.
 
 SEGUNDO. El artículo 34 párrafo 1º del Estatuto del Juez Iberoamericano preceptúa que los jueces de todos los niveles de la estructura jurisdiccional deben contar con los recursos humanos, medios materiales y apoyos técnicos necesarios para su adecuado desempeño.
-
-AVANCE
 
 TERCERO. Aunque el acceso directo a fondos reintegrables no constituye una necesidad para el desarrollo de las funciones jurisdiccionales en sentido estricto, dichos recursos permiten una respuesta ágil ante situaciones que demandan soporte inmediato para los jueces y demás servidores judiciales. Esta disponibilidad de fondos reintegrables resulta instrumental en la atención de requerimientos logísticos y operativos, que, sin afectar la autonomía judicial, contribuyen a la eficiencia en el ejercicio de la impartición de justicia y fortalecen el cumplimiento de sus responsabilidades constitucionales.
 

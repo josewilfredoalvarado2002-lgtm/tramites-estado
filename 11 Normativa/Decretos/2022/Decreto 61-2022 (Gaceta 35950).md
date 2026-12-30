@@ -6,7 +6,7 @@ titulo: "DECRETO No. 61-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 35950
 gaceta_fecha: "2022-06-15"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35950 (2022-06-15)|La Gaceta 35950]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35950 (2022-06-15) - Derogación de Decretos Legislativos +5|La Gaceta 35950]]"
 paginas: "A. 5 - 6"
 sumario: "Decretos Nos. 50-2022, 61-2022, 66-2022, 67-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220615-35950/download"
@@ -21,7 +21,7 @@ huella: "f48c2ea2359958b0"
 | Tipo de acto | Decreto |
 | Número | 61-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35950 (2022-06-15)\|La Gaceta 35950]] del 2022-06-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35950 (2022-06-15) - Derogación de Decretos Legislativos +5\|La Gaceta 35950]] del 2022-06-15 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Decretos Nos. 50-2022, 61-2022, 66-2022, 67-2022 |
 

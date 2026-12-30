@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 06-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36751
 gaceta_fecha: "2025-01-28"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36751 (2025-01-28)|La Gaceta 36751]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36751 (2025-01-28) - Emergencia en el Sitio Maya de Copán +1|La Gaceta 36751]]"
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250128-36751/download"
@@ -21,7 +21,7 @@ huella: "9285916894683589"
 | Tipo de acto | Decreto |
 | Número | PCM-06-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36751 (2025-01-28)\|La Gaceta 36751]] del 2025-01-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36751 (2025-01-28) - Emergencia en el Sitio Maya de Copán +1\|La Gaceta 36751]] del 2025-01-28 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

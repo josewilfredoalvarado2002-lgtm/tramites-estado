@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 196-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35811
 gaceta_fecha: "2021-12-31"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35811 (2021-12-31)|La Gaceta 35811]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35811 (2021-12-31) - Vigencia de Subsidios de Gas Licuado +9|La Gaceta 35811]]"
 paginas: "A. 36 - 37"
 sumario: "Acuerdos Ministeriales Nos. 194-2021, 195-2021, 196-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211231-35811/download"
@@ -21,7 +21,7 @@ huella: "2cde1e03c5dda435"
 | Tipo de acto | Acuerdo |
 | Número | 196-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35811 (2021-12-31)\|La Gaceta 35811]] del 2021-12-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35811 (2021-12-31) - Vigencia de Subsidios de Gas Licuado +9\|La Gaceta 35811]] del 2021-12-31 |
 | Páginas | A. 36 - 37 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 194-2021, 195-2021, 196-2021 |
 

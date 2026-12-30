@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 025-2015"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 33881
 gaceta_fecha: "2015-11-12"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33881 (2015-11-12)|La Gaceta 33881]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33881 (2015-11-12) - Préstamo del Banco Europeo de Inversiones +3|La Gaceta 33881]]"
 paginas: "A. 51"
 sumario: "Acuerdo Número 025-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151112-33881/download"
@@ -21,7 +21,7 @@ huella: "d496188124b63543"
 | Tipo de acto | Acuerdo |
 | Número | 025-2015 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33881 (2015-11-12)\|La Gaceta 33881]] del 2015-11-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33881 (2015-11-12) - Préstamo del Banco Europeo de Inversiones +3\|La Gaceta 33881]] del 2015-11-12 |
 | Páginas | A. 51 |
 | Según el sumario de La Gaceta | Acuerdo Número 025-2015. |
 

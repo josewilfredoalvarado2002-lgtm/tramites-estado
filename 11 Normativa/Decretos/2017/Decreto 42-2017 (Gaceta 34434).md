@@ -6,7 +6,7 @@ titulo: "DECRETO No. 42-2017"
 emisor: "Poder Legislativo"
 gaceta_numero: 34434
 gaceta_fecha: "2017-09-04"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34434 (2017-09-04)|La Gaceta 34434]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34434 (2017-09-04) - Presupuesto 2017, Semillero del Futuro +2|La Gaceta 34434]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 42-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170904-34434/download"
@@ -21,7 +21,7 @@ huella: "4846b1c8b73c449e"
 | Tipo de acto | Decreto |
 | Número | 42-2017 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34434 (2017-09-04)\|La Gaceta 34434]] del 2017-09-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34434 (2017-09-04) - Presupuesto 2017, Semillero del Futuro +2\|La Gaceta 34434]] del 2017-09-04 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 42-2017 |
 

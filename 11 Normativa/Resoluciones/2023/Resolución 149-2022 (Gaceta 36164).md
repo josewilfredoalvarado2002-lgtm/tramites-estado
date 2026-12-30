@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 149-2022"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36164
 gaceta_fecha: "2023-02-24"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36164 (2023-02-24)|La Gaceta 36164]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36164 (2023-02-24) - Personalidad jurídica agua El Membrillal|La Gaceta 36164]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 149-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230224-36164/download"
@@ -21,7 +21,7 @@ huella: "267a1a6524eed2f1"
 | Tipo de acto | Resolución |
 | Número | 149-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36164 (2023-02-24)\|La Gaceta 36164]] del 2023-02-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36164 (2023-02-24) - Personalidad jurídica agua El Membrillal\|La Gaceta 36164]] del 2023-02-24 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 149-2022 |
 

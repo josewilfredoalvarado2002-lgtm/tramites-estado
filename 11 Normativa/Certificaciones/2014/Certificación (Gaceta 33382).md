@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33382
 gaceta_fecha: "2014-03-18"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33382 (2014-03-18)|La Gaceta 33382]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33382 (2014-03-18) - Reforma Ley del Ministerio Público +1|La Gaceta 33382]]"
 paginas: "A. 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140318-33382/download"
@@ -21,7 +21,7 @@ huella: "23bc44d2c826b49a"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33382 (2014-03-18)\|La Gaceta 33382]] del 2014-03-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33382 (2014-03-18) - Reforma Ley del Ministerio Público +1\|La Gaceta 33382]] del 2014-03-18 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

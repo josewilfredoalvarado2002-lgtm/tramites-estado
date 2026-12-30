@@ -6,7 +6,7 @@ titulo: "ACUERDO 003-2023"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN FORESTAL ÁREAS PROTEGIDAS Y VIDA SILVESTRE ICF"
 gaceta_numero: 36213
 gaceta_fecha: "2023-04-26"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36213 (2023-04-26)|La Gaceta 36213]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36213 (2023-04-26) - Cumplimiento Reglamento Ley Forestal +1|La Gaceta 36213]]"
 paginas: "A. 6 - 28"
 sumario: "Acuerdo CONAPROFOR-001-2023, Acuerdo 003-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230426-36213/download"
@@ -21,7 +21,7 @@ huella: "dad803dea8c7e685"
 | Tipo de acto | Acuerdo |
 | Número | 003-2023 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN FORESTAL ÁREAS PROTEGIDAS Y VIDA SILVESTRE ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36213 (2023-04-26)\|La Gaceta 36213]] del 2023-04-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36213 (2023-04-26) - Cumplimiento Reglamento Ley Forestal +1\|La Gaceta 36213]] del 2023-04-26 |
 | Páginas | A. 6 - 28 |
 | Según el sumario de La Gaceta | Acuerdo CONAPROFOR-001-2023, Acuerdo 003-2023 |
 

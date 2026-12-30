@@ -6,7 +6,7 @@ titulo: "DECRETO No. 154-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35484
 gaceta_fecha: "2021-01-11"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35484 (2021-01-11)|La Gaceta 35484]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35484 (2021-01-11) - Suspensión de cabildos abiertos, COVID-19 +1|La Gaceta 35484]]"
 paginas: "A. 5 - 8"
 sumario: "Decreto No. 154-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210111-35484/download"
@@ -21,7 +21,7 @@ huella: "97b951340f52c946"
 | Tipo de acto | Decreto |
 | Número | 154-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35484 (2021-01-11)\|La Gaceta 35484]] del 2021-01-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35484 (2021-01-11) - Suspensión de cabildos abiertos, COVID-19 +1\|La Gaceta 35484]] del 2021-01-11 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 154-2020 |
 

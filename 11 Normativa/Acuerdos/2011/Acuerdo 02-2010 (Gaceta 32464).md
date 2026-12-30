@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 02-2010"
 emisor: "Servicio Autónomo Nacional de Acueductos y Alcantarillados"
 gaceta_numero: 32464
 gaceta_fecha: "2011-03-11"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32464 (2011-03-11)|La Gaceta 32464]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32464 (2011-03-11) - Reglamento de Compras Locales +4|La Gaceta 32464]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdo No. 02-2010"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110311-32464/download"
@@ -21,7 +21,7 @@ huella: "a3812c5d668a0140"
 | Tipo de acto | Acuerdo |
 | Número | 02-2010 |
 | Emisor | Servicio Autónomo Nacional de Acueductos y Alcantarillados |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32464 (2011-03-11)\|La Gaceta 32464]] del 2011-03-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32464 (2011-03-11) - Reglamento de Compras Locales +4\|La Gaceta 32464]] del 2011-03-11 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 02-2010 |
 

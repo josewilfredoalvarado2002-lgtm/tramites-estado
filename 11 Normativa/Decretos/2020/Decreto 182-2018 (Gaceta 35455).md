@@ -6,7 +6,7 @@ titulo: "DECRETO No. 182-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 35455
 gaceta_fecha: "2020-12-10"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35455 (2020-12-10)|La Gaceta 35455]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35455 (2020-12-10) - Reglamento Especial Catálogo del Emprendedor +2|La Gaceta 35455]]"
 paginas: "A. 22 - 24"
 sumario: "Decreto No. 182-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201210-35455/download"
@@ -21,7 +21,7 @@ huella: "4eeb0e7e1238827a"
 | Tipo de acto | Decreto |
 | Número | 182-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35455 (2020-12-10)\|La Gaceta 35455]] del 2020-12-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35455 (2020-12-10) - Reglamento Especial Catálogo del Emprendedor +2\|La Gaceta 35455]] del 2020-12-10 |
 | Páginas | A. 22 - 24 |
 | Según el sumario de La Gaceta | Decreto No. 182-2018 |
 

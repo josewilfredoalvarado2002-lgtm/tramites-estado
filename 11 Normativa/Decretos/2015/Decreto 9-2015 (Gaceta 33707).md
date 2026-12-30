@@ -6,7 +6,7 @@ titulo: "DECRETO No. 9-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33707
 gaceta_fecha: "2015-04-17"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33707 (2015-04-17)|La Gaceta 33707]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33707 (2015-04-17) - Derogación parcial Decreto 278-2013 +2|La Gaceta 33707]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos. 9-2015 y 65-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150417-33707/download"
@@ -21,7 +21,7 @@ huella: "5b7e90fc4a6a177b"
 | Tipo de acto | Decreto |
 | Número | 9-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33707 (2015-04-17)\|La Gaceta 33707]] del 2015-04-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33707 (2015-04-17) - Derogación parcial Decreto 278-2013 +2\|La Gaceta 33707]] del 2015-04-17 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos. 9-2015 y 65-2014. |
 

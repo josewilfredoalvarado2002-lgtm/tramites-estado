@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 006-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35166
 gaceta_fecha: "2020-02-04"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35166 (2020-02-04)|La Gaceta 35166]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35166 (2020-02-04) - Reforma Reglamento Garantías Mobiliarias +2|La Gaceta 35166]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo Ministerial No. 006-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200204-35166/download"
@@ -21,7 +21,7 @@ huella: "f70e8c92cc386d14"
 | Tipo de acto | Acuerdo |
 | Número | 006-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35166 (2020-02-04)\|La Gaceta 35166]] del 2020-02-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35166 (2020-02-04) - Reforma Reglamento Garantías Mobiliarias +2\|La Gaceta 35166]] del 2020-02-04 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 006-2020 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 257-A-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34930
 gaceta_fecha: "2019-04-27"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34930 (2019-04-27)|La Gaceta 34930]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34930 (2019-04-27) - Reforma Acuerdo 028-2017, tributario +2|La Gaceta 34930]]"
 paginas: "A. 3 - 6"
 sumario: "Acuerdos Nos. 184-2019, 257-A-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190427-34930/download"
@@ -21,7 +21,7 @@ huella: "5ceaaa383da47851"
 | Tipo de acto | Acuerdo |
 | Número | 257-A-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34930 (2019-04-27)\|La Gaceta 34930]] del 2019-04-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34930 (2019-04-27) - Reforma Acuerdo 028-2017, tributario +2\|La Gaceta 34930]] del 2019-04-27 |
 | Páginas | A. 3 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 184-2019, 257-A-2019 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-008-2024"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 36443
 gaceta_fecha: "2024-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36443 (2024-01-25)|La Gaceta 36443]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36443 (2024-01-25) - Delegación en Subsecretario de Agricultura|La Gaceta 36443]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo No. SAG-008-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240125-36443/download"
@@ -21,7 +21,7 @@ huella: "967653ab10fdd2ca"
 | Tipo de acto | Acuerdo |
 | Número | SAG-008-2024 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36443 (2024-01-25)\|La Gaceta 36443]] del 2024-01-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36443 (2024-01-25) - Delegación en Subsecretario de Agricultura\|La Gaceta 36443]] del 2024-01-25 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-008-2024 |
 

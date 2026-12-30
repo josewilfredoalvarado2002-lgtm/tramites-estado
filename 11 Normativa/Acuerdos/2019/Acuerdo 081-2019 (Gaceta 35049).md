@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 081-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35049
 gaceta_fecha: "2019-09-14"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35049 (2019-09-14)|La Gaceta 35049]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35049 (2019-09-14) - Contingentes de importación no utilizados +3|La Gaceta 35049]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Ministeriales Nos. 081-2019, 082-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190914-35049/download"
@@ -21,7 +21,7 @@ huella: "a2cdc5f577ebc3d3"
 | Tipo de acto | Acuerdo |
 | Número | 081-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35049 (2019-09-14)\|La Gaceta 35049]] del 2019-09-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35049 (2019-09-14) - Contingentes de importación no utilizados +3\|La Gaceta 35049]] del 2019-09-14 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 081-2019, 082-2019 |
 

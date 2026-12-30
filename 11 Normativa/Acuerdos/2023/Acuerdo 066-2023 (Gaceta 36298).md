@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 066-2023"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36298
 gaceta_fecha: "2023-08-03"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36298 (2023-08-03)|La Gaceta 36298]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36298 (2023-08-03) - Reglamento de Organización de SEDESPA +2|La Gaceta 36298]]"
 paginas: "A. 12 - 15"
 sumario: "Acuerdo Ministerial No. 066-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230803-36298/download"
@@ -21,7 +21,7 @@ huella: "80bb872af971d984"
 | Tipo de acto | Acuerdo |
 | Número | 066-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36298 (2023-08-03)\|La Gaceta 36298]] del 2023-08-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36298 (2023-08-03) - Reglamento de Organización de SEDESPA +2\|La Gaceta 36298]] del 2023-08-03 |
 | Páginas | A. 12 - 15 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 066-2023 |
 

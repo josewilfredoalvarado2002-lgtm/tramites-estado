@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-016-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33428
 gaceta_fecha: "2014-05-16"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33428 (2014-05-16)|La Gaceta 33428]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33428 (2014-05-16) - Reglamento Especial de la ATIC +11|La Gaceta 33428]]"
 paginas: "A. 165 - 167"
 sumario: "PODER EJECUTIVOPCM-016-2014 Decreta: Para efectos del “ACUERDO ENTRE EL GOBIERNO DE LOS ESTADOS UNIDOS DE AMÉRICA Y EL GOBIERNO DE LA REPÚBLICA DE HONDURAS PARA MEJORAR EL CUMPLIMIENTO FISCAL INTERNACIONAL E IMPLEMENTAR FATCA”, se designa a la Comisión Nacional de Bancos y Seguros (CNBS) como Representante Autorizado, Subrogante Legal o Delegado de la Secretaría de Estado en el Despacho de Finanzas (SEFIN)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140516-33428/download"
@@ -21,7 +21,7 @@ huella: "7ac575a238973454"
 | Tipo de acto | Decreto |
 | Número | PCM-016-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33428 (2014-05-16)\|La Gaceta 33428]] del 2014-05-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33428 (2014-05-16) - Reglamento Especial de la ATIC +11\|La Gaceta 33428]] del 2014-05-16 |
 | Páginas | A. 165 - 167 |
 | Según el sumario de La Gaceta | PODER EJECUTIVOPCM-016-2014 Decreta: Para efectos del “ACUERDO ENTRE EL GOBIERNO DE LOS ESTADOS UNIDOS DE AMÉRICA Y EL GOBIERNO DE LA REPÚBLICA DE HONDURAS PARA MEJORAR EL CUMPLIMIENTO FISCAL INTERNACIONAL E IMPLEMENTAR FATCA”, se designa a la Comisión Nacional de Bancos y Seguros (CNBS) como Representante Autorizado, Subrogante Legal o Delegado de la Secretaría de Estado en el Despacho de Finanzas (SEFIN). |
 

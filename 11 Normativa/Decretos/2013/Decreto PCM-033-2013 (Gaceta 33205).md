@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-033-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33205
 gaceta_fecha: "2013-08-17"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33205 (2013-08-17)|La Gaceta 33205]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33205 (2013-08-17) - Política Pública de Discapacidad|La Gaceta 33205]]"
 paginas: "A. 1 - 16"
 sumario: "PODER EJECUTIVOPCM-033-2013 Decreta: Aprobar la “Política Pública para elEjercicio de los Derechos y la Inclusión Social de la Población de Honduras conDiscapacidad”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130817-33205/download"
@@ -21,7 +21,7 @@ huella: "92576860f6526f03"
 | Tipo de acto | Decreto |
 | Número | PCM-033-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33205 (2013-08-17)\|La Gaceta 33205]] del 2013-08-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33205 (2013-08-17) - Política Pública de Discapacidad\|La Gaceta 33205]] del 2013-08-17 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | PODER EJECUTIVOPCM-033-2013 Decreta: Aprobar la “Política Pública para elEjercicio de los Derechos y la Inclusión Social de la Población de Honduras conDiscapacidad”. |
 

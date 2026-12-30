@@ -6,7 +6,7 @@ titulo: "DECRETO No. 35-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36527
 gaceta_fecha: "2024-05-07"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36527 (2024-05-07)|La Gaceta 36527]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36527 (2024-05-07) - Reforma Ley Cultura Física y Deporte, Sambo +3|La Gaceta 36527]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 35-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240507-36527/download"
@@ -21,7 +21,7 @@ huella: "d02ab8a5a314c21b"
 | Tipo de acto | Decreto |
 | Número | 35-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36527 (2024-05-07)\|La Gaceta 36527]] del 2024-05-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36527 (2024-05-07) - Reforma Ley Cultura Física y Deporte, Sambo +3\|La Gaceta 36527]] del 2024-05-07 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 35-2024 |
 

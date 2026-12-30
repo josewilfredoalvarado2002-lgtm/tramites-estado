@@ -6,7 +6,7 @@ titulo: "DECRETO No. 77-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34091
 gaceta_fecha: "2016-07-21"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34091 (2016-07-21)|La Gaceta 34091]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34091 (2016-07-21) - Reforma Ley Marco de Protección Social +3|La Gaceta 34091]]"
 paginas: "A. 10 - 16"
 sumario: "Decreto N. 64-2016, 77-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160721-34091/download"
@@ -21,7 +21,7 @@ huella: "d535fbcf7a80ebb5"
 | Tipo de acto | Decreto |
 | Número | 77-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34091 (2016-07-21)\|La Gaceta 34091]] del 2016-07-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34091 (2016-07-21) - Reforma Ley Marco de Protección Social +3\|La Gaceta 34091]] del 2016-07-21 |
 | Páginas | A. 10 - 16 |
 | Según el sumario de La Gaceta | Decreto N. 64-2016, 77-2016 |
 

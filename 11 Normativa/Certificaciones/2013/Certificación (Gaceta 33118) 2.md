@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33118
 gaceta_fecha: "2013-05-08"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33118 (2013-05-08)|La Gaceta 33118]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33118 (2013-05-08) - Junta Interventora del Ministerio Público +5|La Gaceta 33118]]"
 paginas: "A. 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130508-33118/download"
@@ -21,7 +21,7 @@ huella: "2468d174909bea48"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33118 (2013-05-08)\|La Gaceta 33118]] del 2013-05-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33118 (2013-05-08) - Junta Interventora del Ministerio Público +5\|La Gaceta 33118]] del 2013-05-08 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

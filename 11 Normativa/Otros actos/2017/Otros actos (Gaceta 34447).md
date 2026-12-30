@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. 0012-DGAJT-C-2017; Acuerdo 
 emisor: "SECRETARÍA DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL"
 gaceta_numero: 34447
 gaceta_fecha: "2017-09-20"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34447 (2017-09-20)|La Gaceta 34447]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34447 (2017-09-20) - Supresión de visa con República Dominicana|La Gaceta 34447]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 0012-DGAJT-C-2017; Acuerdo No. 298-2017.; Decreto Ejecutivo Número PCM-058-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170920-34447/download"
-extraido: "2026-11-15"
-huella: "9822bbeb39dd4387"
+extraido: "2026-12-28"
+huella: "de85cc1e76ae36f7"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo No. 0012-DGAJT-C-2017; Acuerdo No. 298-2017.; Decreto Ejecutivo Número PCM-058-2017.
@@ -21,13 +21,13 @@ huella: "9822bbeb39dd4387"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34447 (2017-09-20)\|La Gaceta 34447]] del 2017-09-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34447 (2017-09-20) - Supresión de visa con República Dominicana\|La Gaceta 34447]] del 2017-09-20 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 0012-DGAJT-C-2017; Acuerdo No. 298-2017.; Decreto Ejecutivo Número PCM-058-2017. |
 
 ## Texto
 
-Internacional acuerdo no. 0012-dgajt-c-2017 Tegucigalpa, M. D. C., 28 de agosto de 2017 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+Secretaría de Relaciones Exteriores y Cooperación Internacional acuerdo no. 0012-dgajt-c-2017 Tegucigalpa, M. D. C., 28 de agosto de 2017 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
 
 CONSIDERANDO: Los históricos y estrechos vínculos de amistad y entendimiento existentes entre la República de Honduras y la República Dominicana, así como alentados por la aspiración de fortalecer las relaciones diplomáticas y consulares entre ambos Estados;
 

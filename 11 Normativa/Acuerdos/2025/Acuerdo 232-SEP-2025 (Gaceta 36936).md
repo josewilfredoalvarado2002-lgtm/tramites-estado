@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 232-SEP-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36936
 gaceta_fecha: "2025-09-06"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36936 (2025-09-06)|La Gaceta 36936]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36936 (2025-09-06) - Delegaciones (3)|La Gaceta 36936]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Número 232-SEP-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250906-36936/download"
@@ -21,7 +21,7 @@ huella: "e2639576922d1603"
 | Tipo de acto | Acuerdo |
 | Número | 232-SEP-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36936 (2025-09-06)\|La Gaceta 36936]] del 2025-09-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36936 (2025-09-06) - Delegaciones (3)\|La Gaceta 36936]] del 2025-09-06 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Número 232-SEP-2025 |
 

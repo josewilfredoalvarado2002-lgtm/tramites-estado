@@ -6,7 +6,7 @@ titulo: "DECRETO No. 79-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33165
 gaceta_fecha: "2013-07-02"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33165 (2013-07-02)|La Gaceta 33165]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33165 (2013-07-02) - Contrato vial El Guanábano-Río Dulce +1|La Gaceta 33165]]"
 paginas: "A. 1 - 7"
 sumario: "PODER LEGISLATIVO79-2013 Decreta: Aprobar en todas y cada una de sus partes la MODIFICACIÓN No. 5 ALCONTRATO DE CONSTRUCCIÓN DEL PROYECTO: “REHABILITACIÓN DE LA CARRETERA TEGUCIGALPA - CATACAMAS, SECCIÓN II."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130702-33165/download"
@@ -21,7 +21,7 @@ huella: "fdfa37d38da09973"
 | Tipo de acto | Decreto |
 | Número | 79-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33165 (2013-07-02)\|La Gaceta 33165]] del 2013-07-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33165 (2013-07-02) - Contrato vial El Guanábano-Río Dulce +1\|La Gaceta 33165]] del 2013-07-02 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO79-2013 Decreta: Aprobar en todas y cada una de sus partes la MODIFICACIÓN No. 5 ALCONTRATO DE CONSTRUCCIÓN DEL PROYECTO: “REHABILITACIÓN DE LA CARRETERA TEGUCIGALPA - CATACAMAS, SECCIÓN II. |
 

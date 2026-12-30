@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0454-SE-2019"
 emisor: "Secretaría de Educación"
 gaceta_numero: 35002
 gaceta_fecha: "2019-07-22"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35002 (2019-07-22)|La Gaceta 35002]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35002 (2019-07-22) - Rectificación de acuerdos de Educación (3)|La Gaceta 35002]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdos Nos. 0522-SE-2019, 0523-SE-2019, 0454-SE-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190722-35002/download"
@@ -21,7 +21,7 @@ huella: "9973be4094bd4d37"
 | Tipo de acto | Acuerdo |
 | Número | 0454-SE-2019 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35002 (2019-07-22)\|La Gaceta 35002]] del 2019-07-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35002 (2019-07-22) - Rectificación de acuerdos de Educación (3)\|La Gaceta 35002]] del 2019-07-22 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 0522-SE-2019, 0523-SE-2019, 0454-SE-2019 |
 

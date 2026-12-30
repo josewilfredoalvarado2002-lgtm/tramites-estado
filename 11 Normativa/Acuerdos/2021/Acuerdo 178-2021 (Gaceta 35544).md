@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 178-2021"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA"
 gaceta_numero: 35544
 gaceta_fecha: "2021-03-15"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35544 (2021-03-15)|La Gaceta 35544]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35544 (2021-03-15) - Reglamento de Fondos para la Niñez +1|La Gaceta 35544]]"
 paginas: "A. 2 - 8"
 sumario: "Acuerdo No. 178-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210315-35544/download"
@@ -21,7 +21,7 @@ huella: "d5a69bcb84fe0ffb"
 | Tipo de acto | Acuerdo |
 | Número | 178-2021 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35544 (2021-03-15)\|La Gaceta 35544]] del 2021-03-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35544 (2021-03-15) - Reglamento de Fondos para la Niñez +1\|La Gaceta 35544]] del 2021-03-15 |
 | Páginas | A. 2 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 178-2021 |
 

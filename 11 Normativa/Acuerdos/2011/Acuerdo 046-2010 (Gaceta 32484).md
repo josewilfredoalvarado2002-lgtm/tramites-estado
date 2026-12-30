@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 046-2010"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32484
 gaceta_fecha: "2011-04-04"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32484 (2011-04-04)|La Gaceta 32484]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32484 (2011-04-04) - Dispensas de edictos matrimoniales (2)|La Gaceta 32484]]"
 paginas: "A. 1"
 sumario: "Acuerdos Nos.: 046-2010, 047-2010, N 01-I-GDSB-2010 y N-01-K-GDSB 2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110404-32484/download"
@@ -21,7 +21,7 @@ huella: "9fbd7a8e85c05eaa"
 | Tipo de acto | Acuerdo |
 | Número | 046-2010 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32484 (2011-04-04)\|La Gaceta 32484]] del 2011-04-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32484 (2011-04-04) - Dispensas de edictos matrimoniales (2)\|La Gaceta 32484]] del 2011-04-04 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 046-2010, 047-2010, N 01-I-GDSB-2010 y N-01-K-GDSB 2010. |
 

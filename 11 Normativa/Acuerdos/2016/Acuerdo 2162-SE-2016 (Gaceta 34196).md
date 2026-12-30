@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 2162-SE-2016"
 emisor: "Secretaría de Educación"
 gaceta_numero: 34196
 gaceta_fecha: "2016-11-25"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34196 (2016-11-25)|La Gaceta 34196]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34196 (2016-11-25) - Guía sobre Acoso y Agresión Sexual +3|La Gaceta 34196]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 2162-SE-2016; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdos Ministeriales Nos. 101-2016,102-2016; SECRETARÍA DE ESTADO EN LOSDESPACHOS DEL INTERIOR Y POBLACIÓN: Resolución No. 839-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161125-34196/download"
@@ -21,7 +21,7 @@ huella: "baeca77f289b1abc"
 | Tipo de acto | Acuerdo |
 | Número | 2162-SE-2016 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34196 (2016-11-25)\|La Gaceta 34196]] del 2016-11-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34196 (2016-11-25) - Guía sobre Acoso y Agresión Sexual +3\|La Gaceta 34196]] del 2016-11-25 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 2162-SE-2016; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdos Ministeriales Nos. 101-2016,102-2016; SECRETARÍA DE ESTADO EN LOSDESPACHOS DEL INTERIOR Y POBLACIÓN: Resolución No. 839-2012 |
 

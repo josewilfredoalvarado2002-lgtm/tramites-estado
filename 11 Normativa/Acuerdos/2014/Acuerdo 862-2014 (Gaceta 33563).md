@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 862-2014"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 33563
 gaceta_fecha: "2014-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33563 (2014-10-24)|La Gaceta 33563]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33563 (2014-10-24) - Nombramientos y cancelaciones (2)|La Gaceta 33563]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 862-2014 y 1364-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141024-33563/download"
@@ -21,7 +21,7 @@ huella: "e5d3c9c9a57dff32"
 | Tipo de acto | Acuerdo |
 | Número | 862-2014 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33563 (2014-10-24)\|La Gaceta 33563]] del 2014-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33563 (2014-10-24) - Nombramientos y cancelaciones (2)\|La Gaceta 33563]] del 2014-10-24 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 862-2014 y 1364-2014. |
 

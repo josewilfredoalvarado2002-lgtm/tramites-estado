@@ -6,7 +6,7 @@ titulo: "DECRETO No. 20-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 35883
 gaceta_fecha: "2022-03-26"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35883 (2022-03-26)|La Gaceta 35883]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35883 (2022-03-26) - Reforma Ley Orgánica del TSC +2|La Gaceta 35883]]"
 paginas: "A. 9 - 12"
 sumario: "Decretos Nos. 18-2022, 19-2022, 20-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220326-35883/download"
@@ -21,7 +21,7 @@ huella: "e117375f160ce77e"
 | Tipo de acto | Decreto |
 | Número | 20-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35883 (2022-03-26)\|La Gaceta 35883]] del 2022-03-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35883 (2022-03-26) - Reforma Ley Orgánica del TSC +2\|La Gaceta 35883]] del 2022-03-26 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Decretos Nos. 18-2022, 19-2022, 20-2022 |
 

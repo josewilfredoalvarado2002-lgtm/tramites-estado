@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 038-2023"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36286
 gaceta_fecha: "2023-07-20"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36286 (2023-07-20)|La Gaceta 36286]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36286 (2023-07-20) - Comisión Interventora Sistema Penitenciario +3|La Gaceta 36286]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ministeriales Nos. 038-2023, 056-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230720-36286/download"
@@ -21,7 +21,7 @@ huella: "64bf103bdc1435f1"
 | Tipo de acto | Acuerdo |
 | Número | 038-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36286 (2023-07-20)\|La Gaceta 36286]] del 2023-07-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36286 (2023-07-20) - Comisión Interventora Sistema Penitenciario +3\|La Gaceta 36286]] del 2023-07-20 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 038-2023, 056-2023 |
 

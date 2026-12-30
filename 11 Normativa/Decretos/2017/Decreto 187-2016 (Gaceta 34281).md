@@ -6,7 +6,7 @@ titulo: "DECRETO No. 187-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34281
 gaceta_fecha: "2017-03-04"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34281 (2017-03-04)|La Gaceta 34281]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34281 (2017-03-04) - Préstamo BID 3815-BL-HO +2|La Gaceta 34281]]"
 paginas: "A. 1 - 26"
 sumario: "Decretos Nos. 187-2016 y 149-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170304-34281/download"
@@ -21,7 +21,7 @@ huella: "c8c25fd9a65fcdb8"
 | Tipo de acto | Decreto |
 | Número | 187-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34281 (2017-03-04)\|La Gaceta 34281]] del 2017-03-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34281 (2017-03-04) - Préstamo BID 3815-BL-HO +2\|La Gaceta 34281]] del 2017-03-04 |
 | Páginas | A. 1 - 26 |
 | Según el sumario de La Gaceta | Decretos Nos. 187-2016 y 149-2016 |
 

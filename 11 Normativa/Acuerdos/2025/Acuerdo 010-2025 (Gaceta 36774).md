@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 010-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF"
 gaceta_numero: 36774
 gaceta_fecha: "2025-02-24"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36774 (2025-02-24)|La Gaceta 36774]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36774 (2025-02-24) - Presupuesto Justicia Electoral 2025 +3|La Gaceta 36774]]"
 paginas: "A. 15 - 20"
 sumario: "Acuerdos Nos. 009-2025, 010-2025,Acuerdo CONAPROFOR-001-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250224-36774/download"
@@ -21,7 +21,7 @@ huella: "9f0e363194b05817"
 | Tipo de acto | Acuerdo |
 | Número | 010-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36774 (2025-02-24)\|La Gaceta 36774]] del 2025-02-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36774 (2025-02-24) - Presupuesto Justicia Electoral 2025 +3\|La Gaceta 36774]] del 2025-02-24 |
 | Páginas | A. 15 - 20 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 009-2025, 010-2025,Acuerdo CONAPROFOR-001-2025 |
 

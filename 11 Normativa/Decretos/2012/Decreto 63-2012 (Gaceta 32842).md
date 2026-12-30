@@ -6,12 +6,12 @@ titulo: "DECRETO No. 63-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32842
 gaceta_fecha: "2012-06-09"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32842 (2012-06-09)|La Gaceta 32842]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32842 (2012-06-09) - Proyecto Boulevard Oeste, interés nacional +1|La Gaceta 32842]]"
 paginas: "A. 3 - 4"
 sumario: "Decreto No. 22-2012 y 63-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120609-32842/download"
-extraido: "2026-11-15"
-huella: "2bfc6880f706fc26"
+extraido: "2026-12-28"
+huella: "93a1d9ea2689b1cc"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 63-2012
@@ -21,7 +21,7 @@ huella: "2bfc6880f706fc26"
 | Tipo de acto | Decreto |
 | Número | 63-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32842 (2012-06-09)\|La Gaceta 32842]] del 2012-06-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32842 (2012-06-09) - Proyecto Boulevard Oeste, interés nacional +1\|La Gaceta 32842]] del 2012-06-09 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 22-2012 y 63-2012. |
 
@@ -47,7 +47,9 @@ DECRETA:
 
 #### Artículo 1
 
-ARTÍCULO 1.- Incrementar en TREINTA Y TRES MILLONES DE LEMPIRAS (L. 33.000,000.00), la Incrementos que se reflejan conforme la respectiva estructura presupuestaria a favor del FONDO VIAL.
+ARTÍCULO 1.- Incrementar en TREINTA Y TRES MILLONES DE LEMPIRAS (L. 33.000,000.00), la asignación presupuestaria en el Ejercicio Fiscal 2012 para el Contrato del Tramo ASERRADERO SANSONE-PUENTE EL CARRIZAL, RETORNO Y TERCER CARRIL DEL BOULEVARD FUERZAS ARMADAS. De igual manera incrementar en CINCO MILLONES DE LEMPIRAS (L.5.000,000.00), el Contrato de Consultoría para la Supervisión del citado Tramo Vial, quedando en un total por Contrato de: CIENTO TREINTA Y NUEVE MILLONES OCHOCIENTOS SIETE MIL SEISCIENTOS VEINTINUEVE LEMPIRAS PUNTO CERO TRES CENTAVOS (L.139.807,629.03); y VEINTITRÉS MILLONES CIENTO CINCO MIL CIENTO SETENTA Y SEIS LEMPIRAS PUNTO CUARENTA Y NUEVE CENTAVOS (L.23.105,176.49), respectivamente.
+
+Incrementos que se reflejan conforme la respectiva estructura presupuestaria a favor del FONDO VIAL.
 
 #### Artículo 2
 

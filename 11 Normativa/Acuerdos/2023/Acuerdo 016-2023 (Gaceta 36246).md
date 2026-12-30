@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 016-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36246
 gaceta_fecha: "2023-06-05"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36246 (2023-06-05)|La Gaceta 36246]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36246 (2023-06-05) - Denuncia de instrumentos internacionales|La Gaceta 36246]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No. 016-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230605-36246/download"
@@ -21,7 +21,7 @@ huella: "9f0d6bb1f649c7d5"
 | Tipo de acto | Acuerdo |
 | Número | 016-2023 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36246 (2023-06-05)\|La Gaceta 36246]] del 2023-06-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36246 (2023-06-05) - Denuncia de instrumentos internacionales\|La Gaceta 36246]] del 2023-06-05 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 016-2023 |
 

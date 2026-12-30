@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 399-2021"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 35637
 gaceta_fecha: "2021-06-24"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35637 (2021-06-24)|La Gaceta 35637]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35637 (2021-06-24) - Emergencia Climática +5|La Gaceta 35637]]"
 paginas: "A. 12"
 sumario: "Acuerdos Nos. 398-2021, 399-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210624-35637/download"
@@ -21,7 +21,7 @@ huella: "ae9eb80dd73c5e37"
 | Tipo de acto | Acuerdo |
 | Número | 399-2021 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35637 (2021-06-24)\|La Gaceta 35637]] del 2021-06-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35637 (2021-06-24) - Emergencia Climática +5\|La Gaceta 35637]] del 2021-06-24 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 398-2021, 399-2021 |
 

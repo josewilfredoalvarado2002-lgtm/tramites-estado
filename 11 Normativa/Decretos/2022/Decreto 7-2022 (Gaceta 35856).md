@@ -6,7 +6,7 @@ titulo: "DECRETO No. 7-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 35856
 gaceta_fecha: "2022-02-23"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35856 (2022-02-23)|La Gaceta 35856]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35856 (2022-02-23) - Condecoración a Defensores de Guapinol +1|La Gaceta 35856]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos. 7-2022, 10-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220223-35856/download"
@@ -21,7 +21,7 @@ huella: "74037fb78bee52a5"
 | Tipo de acto | Decreto |
 | Número | 7-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35856 (2022-02-23)\|La Gaceta 35856]] del 2022-02-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35856 (2022-02-23) - Condecoración a Defensores de Guapinol +1\|La Gaceta 35856]] del 2022-02-23 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos. 7-2022, 10-2022 |
 

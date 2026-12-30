@@ -6,7 +6,7 @@ titulo: "DECRETO No. 112-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32953
 gaceta_fecha: "2012-10-20"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32953 (2012-10-20)|La Gaceta 32953]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32953 (2012-10-20) - Contrato vial Juticalpa-La Empalizada|La Gaceta 32953]]"
 paginas: "A. 1 - 4"
 sumario: "PODER LEGISLATIVO112-2012Decreta: Aprobar en todas y cada una de suspartes la: MODIFICACIÓN No.2 DEL CONTRATO DE CONSTRUCCIÓNOBRAS DE MEJORAMIENTO Y PAVIMENTACIÓN NUEVA EN ELCAMINO: DE JUTICALPA – LA EMPALIZADA, LONGITUD 7.50; KILÓMETROS, LOCALIZADO EN EL MUNICIPIO DE JUTICALPA,DEPARTAMENTO DE OLANCHO."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121020-32953/download"
@@ -21,7 +21,7 @@ huella: "d8e5481960ea721e"
 | Tipo de acto | Decreto |
 | Número | 112-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32953 (2012-10-20)\|La Gaceta 32953]] del 2012-10-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32953 (2012-10-20) - Contrato vial Juticalpa-La Empalizada\|La Gaceta 32953]] del 2012-10-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO112-2012Decreta: Aprobar en todas y cada una de suspartes la: MODIFICACIÓN No.2 DEL CONTRATO DE CONSTRUCCIÓNOBRAS DE MEJORAMIENTO Y PAVIMENTACIÓN NUEVA EN ELCAMINO: DE JUTICALPA – LA EMPALIZADA, LONGITUD 7.50; KILÓMETROS, LOCALIZADO EN EL MUNICIPIO DE JUTICALPA,DEPARTAMENTO DE OLANCHO. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 180/2013"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33110
 gaceta_fecha: "2013-04-27"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33110 (2013-04-27)|La Gaceta 33110]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33110 (2013-04-27) - Fideicomiso de recursos del Bono Soberano +5|La Gaceta 33110]]"
 paginas: "A. 3"
 sumario: "Acuerdo Número 180/2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130427-33110/download"
@@ -21,7 +21,7 @@ huella: "5fd8fb282f9bdf38"
 | Tipo de acto | Acuerdo |
 | Número | 180/2013 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33110 (2013-04-27)\|La Gaceta 33110]] del 2013-04-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33110 (2013-04-27) - Fideicomiso de recursos del Bono Soberano +5\|La Gaceta 33110]] del 2013-04-27 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdo Número 180/2013. |
 

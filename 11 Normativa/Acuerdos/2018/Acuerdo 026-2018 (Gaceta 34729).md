@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 026-2018"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34729
 gaceta_fecha: "2018-08-27"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34729 (2018-08-27)|La Gaceta 34729]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34729 (2018-08-27) - Condecoración a Notario +1|La Gaceta 34729]]"
 paginas: "A. 3 - 4"
 sumario: "Decreto No. 65-2018; INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdo número-026-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180827-34729/download"
@@ -21,7 +21,7 @@ huella: "5ef0ac87469efb2b"
 | Tipo de acto | Acuerdo |
 | Número | 026-2018 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34729 (2018-08-27)\|La Gaceta 34729]] del 2018-08-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34729 (2018-08-27) - Condecoración a Notario +1\|La Gaceta 34729]] del 2018-08-27 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 65-2018; INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdo número-026-2018 |
 

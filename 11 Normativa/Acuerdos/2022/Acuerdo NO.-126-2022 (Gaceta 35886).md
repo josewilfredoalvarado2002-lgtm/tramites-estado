@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO DE DELEGACIÓN NO. 126-2022"
 emisor: "No consta en la fuente"
 gaceta_numero: 35886
 gaceta_fecha: "2022-03-30"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35886 (2022-03-30)|La Gaceta 35886]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35886 (2022-03-30) - Delegaciones (8)|La Gaceta 35886]]"
 paginas: "A. 3 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220330-35886/download"
@@ -21,7 +21,7 @@ huella: "cce80f7a85f452c5"
 | Tipo de acto | Acuerdo |
 | Número | NO.-126-2022 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35886 (2022-03-30)\|La Gaceta 35886]] del 2022-03-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35886 (2022-03-30) - Delegaciones (8)\|La Gaceta 35886]] del 2022-03-30 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

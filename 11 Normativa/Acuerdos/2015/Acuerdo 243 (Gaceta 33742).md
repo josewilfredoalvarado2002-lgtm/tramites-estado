@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 243"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33742
 gaceta_fecha: "2015-05-29"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33742 (2015-05-29)|La Gaceta 33742]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33742 (2015-05-29) - Reforma Ley de Tránsito, artículo 99 +2|La Gaceta 33742]]"
 paginas: "A. 4"
 sumario: "Acuerdo Ejecutivo Número 243."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150529-33742/download"
@@ -21,7 +21,7 @@ huella: "1fce95fb1c337f41"
 | Tipo de acto | Acuerdo |
 | Número | 243 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33742 (2015-05-29)\|La Gaceta 33742]] del 2015-05-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33742 (2015-05-29) - Reforma Ley de Tránsito, artículo 99 +2\|La Gaceta 33742]] del 2015-05-29 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 243. |
 

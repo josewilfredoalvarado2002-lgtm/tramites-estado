@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Poder Judicial"
 gaceta_numero: 36698
 gaceta_fecha: "2024-11-25"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36698 (2024-11-25)|La Gaceta 36698]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36698 (2024-11-25) - Fallo de inconstitucionalidad, ZEDE|La Gaceta 36698]]"
 paginas: "A. 1 - 60"
 sumario: "Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241125-36698/download"
@@ -21,7 +21,7 @@ huella: "55eb8d651b62bbe1"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Poder Judicial |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36698 (2024-11-25)\|La Gaceta 36698]] del 2024-11-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36698 (2024-11-25) - Fallo de inconstitucionalidad, ZEDE\|La Gaceta 36698]] del 2024-11-25 |
 | Páginas | A. 1 - 60 |
 | Según el sumario de La Gaceta | Certificación |
 

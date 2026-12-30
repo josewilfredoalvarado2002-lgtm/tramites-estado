@@ -6,7 +6,7 @@ titulo: "DECRETO No. 215-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33244
 gaceta_fecha: "2013-10-02"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33244 (2013-10-02)|La Gaceta 33244]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33244 (2013-10-02) - Contratación directa de la SERNA +3|La Gaceta 33244]]"
 paginas: "A. 2"
 sumario: "Decretos Nos.: 210-2013 y 215-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131002-33244/download"
@@ -21,7 +21,7 @@ huella: "7596ccf3b9c8c78e"
 | Tipo de acto | Decreto |
 | Número | 215-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33244 (2013-10-02)\|La Gaceta 33244]] del 2013-10-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33244 (2013-10-02) - Contratación directa de la SERNA +3\|La Gaceta 33244]] del 2013-10-02 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Decretos Nos.: 210-2013 y 215-2013. |
 

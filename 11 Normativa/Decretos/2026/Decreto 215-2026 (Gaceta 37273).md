@@ -6,7 +6,7 @@ titulo: "DECRETO No. 215-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37273
 gaceta_fecha: "2026-10-19"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37273 (2026-10-19)|La Gaceta 37273]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37273 (2026-10-19) - Reforma Ley de Reactivación Económica +2|La Gaceta 37273]]"
 paginas: "A. 17 - 20"
 sumario: "Decreto Ejecutivo Número PCM-018-2026Resumen EjecutivoPODER LEGISLATIVO: Decretos Nos. 213-2026, 215-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261019-37273/download"
@@ -21,7 +21,7 @@ huella: "ee5558a7d4b2065c"
 | Tipo de acto | Decreto |
 | Número | 215-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37273 (2026-10-19)\|La Gaceta 37273]] del 2026-10-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37273 (2026-10-19) - Reforma Ley de Reactivación Económica +2\|La Gaceta 37273]] del 2026-10-19 |
 | Páginas | A. 17 - 20 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-018-2026Resumen EjecutivoPODER LEGISLATIVO: Decretos Nos. 213-2026, 215-2026 |
 

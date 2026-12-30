@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 532"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE SALUD"
 gaceta_numero: 34038
 gaceta_fecha: "2016-05-20"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34038 (2016-05-20)|La Gaceta 34038]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34038 (2016-05-20) - Comisión de Evaluación de licitación +12|La Gaceta 34038]]"
 paginas: "A. 5"
 sumario: "Acuerdos Nos. 437, 048, 527, 532, 533, 534, 535, 583, 584, 625."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160520-34038/download"
@@ -21,7 +21,7 @@ huella: "28735847213d46ad"
 | Tipo de acto | Acuerdo |
 | Número | 532 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE SALUD |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34038 (2016-05-20)\|La Gaceta 34038]] del 2016-05-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34038 (2016-05-20) - Comisión de Evaluación de licitación +12\|La Gaceta 34038]] del 2016-05-20 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 437, 048, 527, 532, 533, 534, 535, 583, 584, 625. |
 

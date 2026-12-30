@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 364-2021"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 35643
 gaceta_fecha: "2021-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35643 (2021-06-30)|La Gaceta 35643]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35643 (2021-06-30) - Ampliación presupuestaria de Salud +3|La Gaceta 35643]]"
 paginas: "A. 1 - 15"
 sumario: "Acuerdo Ejecutivo número 364-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210630-35643/download"
@@ -21,7 +21,7 @@ huella: "2e90eb112fd1fc51"
 | Tipo de acto | Acuerdo |
 | Número | 364-2021 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35643 (2021-06-30)\|La Gaceta 35643]] del 2021-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35643 (2021-06-30) - Ampliación presupuestaria de Salud +3\|La Gaceta 35643]] del 2021-06-30 |
 | Páginas | A. 1 - 15 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 364-2021 |
 

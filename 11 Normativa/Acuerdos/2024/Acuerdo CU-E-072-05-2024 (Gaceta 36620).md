@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. CU-E-072-05-2024"
 emisor: "Universidad Nacional Autónoma de Honduras UNAH"
 gaceta_numero: 36620
 gaceta_fecha: "2024-08-23"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36620 (2024-08-23)|La Gaceta 36620]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36620 (2024-08-23) - Reglamento Instrumentos de Cooperación, UNAH|La Gaceta 36620]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. CU-E-072-05-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240823-36620/download"
@@ -21,7 +21,7 @@ huella: "24de24151ed2e20d"
 | Tipo de acto | Acuerdo |
 | Número | CU-E-072-05-2024 |
 | Emisor | Universidad Nacional Autónoma de Honduras UNAH |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36620 (2024-08-23)\|La Gaceta 36620]] del 2024-08-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36620 (2024-08-23) - Reglamento Instrumentos de Cooperación, UNAH\|La Gaceta 36620]] del 2024-08-23 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. CU-E-072-05-2024 |
 

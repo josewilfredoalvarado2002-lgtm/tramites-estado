@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-191-2023"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36378
 gaceta_fecha: "2023-11-08"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36378 (2023-11-08)|La Gaceta 36378]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36378 (2023-11-08) - Reglamento Valores Gubernamentales, ENEE +3|La Gaceta 36378]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdo No. SAG-191-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231108-36378/download"
@@ -21,7 +21,7 @@ huella: "a24953ec6b8f46c7"
 | Tipo de acto | Acuerdo |
 | Número | SAG-191-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36378 (2023-11-08)\|La Gaceta 36378]] del 2023-11-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36378 (2023-11-08) - Reglamento Valores Gubernamentales, ENEE +3\|La Gaceta 36378]] del 2023-11-08 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-191-2023 |
 

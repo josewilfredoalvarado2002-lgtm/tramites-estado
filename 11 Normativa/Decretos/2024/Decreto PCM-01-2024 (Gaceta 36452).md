@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 01-2024"
 emisor: "No consta en la fuente"
 gaceta_numero: 36452
 gaceta_fecha: "2024-02-05"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36452 (2024-02-05)|La Gaceta 36452]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36452 (2024-02-05) - Derogación de prórroga PCM-40-2023 +1|La Gaceta 36452]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240205-36452/download"
@@ -21,7 +21,7 @@ huella: "f12e30b4d6bd3a9d"
 | Tipo de acto | Decreto |
 | Número | PCM-01-2024 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36452 (2024-02-05)\|La Gaceta 36452]] del 2024-02-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36452 (2024-02-05) - Derogación de prórroga PCM-40-2023 +1\|La Gaceta 36452]] del 2024-02-05 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

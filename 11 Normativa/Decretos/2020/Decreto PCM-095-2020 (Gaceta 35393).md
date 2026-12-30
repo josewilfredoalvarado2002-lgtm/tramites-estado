@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-095-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35393
 gaceta_fecha: "2020-10-07"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35393 (2020-10-07)|La Gaceta 35393]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35393 (2020-10-07) - Proyectos APP de COALIANZA +1|La Gaceta 35393]]"
 paginas: "A. 8 - 12"
 sumario: "Decretos Ejecutivos números PCM-081-2020, PCM-095-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201007-35393/download"
@@ -21,7 +21,7 @@ huella: "1f9764d846d28c63"
 | Tipo de acto | Decreto |
 | Número | PCM-095-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35393 (2020-10-07)\|La Gaceta 35393]] del 2020-10-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35393 (2020-10-07) - Proyectos APP de COALIANZA +1\|La Gaceta 35393]] del 2020-10-07 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-081-2020, PCM-095-2020 |
 

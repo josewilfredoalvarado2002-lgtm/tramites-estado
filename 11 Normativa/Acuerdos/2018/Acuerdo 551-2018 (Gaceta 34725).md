@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 551-2018"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34725
 gaceta_fecha: "2018-08-22"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34725 (2018-08-22)|La Gaceta 34725]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34725 (2018-08-22) - Reglamento Ley Exoneración de Combustibles|La Gaceta 34725]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 551-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180822-34725/download"
@@ -21,7 +21,7 @@ huella: "24e51f939db8e03c"
 | Tipo de acto | Acuerdo |
 | Número | 551-2018 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34725 (2018-08-22)\|La Gaceta 34725]] del 2018-08-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34725 (2018-08-22) - Reglamento Ley Exoneración de Combustibles\|La Gaceta 34725]] del 2018-08-22 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 551-2018 |
 

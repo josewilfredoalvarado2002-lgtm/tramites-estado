@@ -6,7 +6,7 @@ titulo: "ACUERDO STLCC No. 004-SG-2023"
 emisor: "Secretaría de Estado en los Despachos de Transparencia y Lucha Contra la Corrupción"
 gaceta_numero: 36493
 gaceta_fecha: "2024-03-23"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36493 (2024-03-23)|La Gaceta 36493]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36493 (2024-03-23) - Guía del Manual de Procedimientos +1|La Gaceta 36493]]"
 paginas: "A. 87 - 132"
 sumario: "Acuerdos STLCC No. 001-SG-2023,004-SG-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240323-36493/download"
@@ -21,7 +21,7 @@ huella: "3134ef986f0a2d99"
 | Tipo de acto | Acuerdo |
 | Número | 004-SG-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Transparencia y Lucha Contra la Corrupción |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36493 (2024-03-23)\|La Gaceta 36493]] del 2024-03-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36493 (2024-03-23) - Guía del Manual de Procedimientos +1\|La Gaceta 36493]] del 2024-03-23 |
 | Páginas | A. 87 - 132 |
 | Según el sumario de La Gaceta | Acuerdos STLCC No. 001-SG-2023,004-SG-2023 |
 

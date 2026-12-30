@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 94-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34585
 gaceta_fecha: "2018-03-06"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34585 (2018-03-06)|La Gaceta 34585]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34585 (2018-03-06) - Revalidación del Pasaporte Corriente +3|La Gaceta 34585]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdo Ejecutivo No. 94-2018 Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180306-34585/download"
@@ -21,7 +21,7 @@ huella: "b2f21723ab8e0f6d"
 | Tipo de acto | Acuerdo |
 | Número | 94-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34585 (2018-03-06)\|La Gaceta 34585]] del 2018-03-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34585 (2018-03-06) - Revalidación del Pasaporte Corriente +3\|La Gaceta 34585]] del 2018-03-06 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 94-2018 Certificación |
 

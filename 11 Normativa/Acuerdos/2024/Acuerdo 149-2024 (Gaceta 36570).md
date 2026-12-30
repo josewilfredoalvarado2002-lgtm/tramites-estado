@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 149-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36570
 gaceta_fecha: "2024-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36570 (2024-06-26)|La Gaceta 36570]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36570 (2024-06-26) - Creación de la Unidad de Género +7|La Gaceta 36570]]"
 paginas: "A. 4"
 sumario: "Acuerdo Ejecutivo No. 149-2024,Acuerdos Nos. 282-2024, 341-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240626-36570/download"
@@ -21,7 +21,7 @@ huella: "880fef8703223b47"
 | Tipo de acto | Acuerdo |
 | Número | 149-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36570 (2024-06-26)\|La Gaceta 36570]] del 2024-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36570 (2024-06-26) - Creación de la Unidad de Género +7\|La Gaceta 36570]] del 2024-06-26 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 149-2024,Acuerdos Nos. 282-2024, 341-2024 |
 

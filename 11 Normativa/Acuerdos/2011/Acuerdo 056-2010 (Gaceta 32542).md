@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 056-2010"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32542
 gaceta_fecha: "2011-06-15"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32542 (2011-06-15)|La Gaceta 32542]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32542 (2011-06-15) - Dispensas de edictos matrimoniales (5)|La Gaceta 32542]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110615-32542/download"
@@ -21,7 +21,7 @@ huella: "eadcabd48a0ca8d2"
 | Tipo de acto | Acuerdo |
 | Número | 056-2010 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32542 (2011-06-15)\|La Gaceta 32542]] del 2011-06-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32542 (2011-06-15) - Dispensas de edictos matrimoniales (5)\|La Gaceta 32542]] del 2011-06-15 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

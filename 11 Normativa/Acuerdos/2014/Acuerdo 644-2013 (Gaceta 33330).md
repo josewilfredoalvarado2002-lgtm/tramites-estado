@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 644-2013"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33330
 gaceta_fecha: "2014-01-16"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33330 (2014-01-16)|La Gaceta 33330]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33330 (2014-01-16) - Reglamento de emisión de bonos +3|La Gaceta 33330]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ejecutivos Números: 654-2013, 644-2013, 605-2013 y 656-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140116-33330/download"
@@ -21,7 +21,7 @@ huella: "a09879344fbaed60"
 | Tipo de acto | Acuerdo |
 | Número | 644-2013 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33330 (2014-01-16)\|La Gaceta 33330]] del 2014-01-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33330 (2014-01-16) - Reglamento de emisión de bonos +3\|La Gaceta 33330]] del 2014-01-16 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números: 654-2013, 644-2013, 605-2013 y 656-2013. |
 

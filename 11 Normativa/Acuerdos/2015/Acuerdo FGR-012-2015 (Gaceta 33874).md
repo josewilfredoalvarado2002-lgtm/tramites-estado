@@ -6,7 +6,7 @@ titulo: "ACUERDO FGR-012-2015"
 emisor: "Ministerio Público Fiscalía General de la República"
 gaceta_numero: 33874
 gaceta_fecha: "2015-11-04"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33874 (2015-11-04)|La Gaceta 33874]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33874 (2015-11-04) - Comisión Consultiva de Mejora Regulatoria +2|La Gaceta 33874]]"
 paginas: "A. 8 - 9"
 sumario: "AcuerdoNo. FGR-012-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151104-33874/download"
@@ -21,7 +21,7 @@ huella: "6f64e4539aac1ffa"
 | Tipo de acto | Acuerdo |
 | Número | FGR-012-2015 |
 | Emisor | Ministerio Público Fiscalía General de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33874 (2015-11-04)\|La Gaceta 33874]] del 2015-11-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33874 (2015-11-04) - Comisión Consultiva de Mejora Regulatoria +2\|La Gaceta 33874]] del 2015-11-04 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | AcuerdoNo. FGR-012-2015. |
 

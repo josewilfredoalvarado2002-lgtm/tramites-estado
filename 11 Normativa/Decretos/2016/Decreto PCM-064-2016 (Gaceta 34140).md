@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-064-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34140
 gaceta_fecha: "2016-09-16"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34140 (2016-09-16)|La Gaceta 34140]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34140 (2016-09-16) - Programa para personal de riesgo, IPM +2|La Gaceta 34140]]"
 paginas: "A. 4 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160916-34140/download"
@@ -21,7 +21,7 @@ huella: "bc953add0a237f65"
 | Tipo de acto | Decreto |
 | Número | PCM-064-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34140 (2016-09-16)\|La Gaceta 34140]] del 2016-09-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34140 (2016-09-16) - Programa para personal de riesgo, IPM +2\|La Gaceta 34140]] del 2016-09-16 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

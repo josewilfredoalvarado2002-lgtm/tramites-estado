@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33664
 gaceta_fecha: "2015-02-21"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33664 (2015-02-21)|La Gaceta 33664]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33664 (2015-02-21) - Período de pesca industrial +4|La Gaceta 33664]]"
 paginas: "A. 10 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150221-33664/download"
@@ -21,7 +21,7 @@ huella: "0eae697b308d4583"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33664 (2015-02-21)\|La Gaceta 33664]] del 2015-02-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33664 (2015-02-21) - Período de pesca industrial +4\|La Gaceta 33664]] del 2015-02-21 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

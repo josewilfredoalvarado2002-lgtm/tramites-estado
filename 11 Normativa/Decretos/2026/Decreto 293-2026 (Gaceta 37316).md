@@ -6,7 +6,7 @@ titulo: "DECRETO No. 293-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37316
 gaceta_fecha: "2026-12-09"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37316 (2026-12-09)|La Gaceta 37316]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37316 (2026-12-09) - Pavimentación en La Lima, asignación 2027 +22|La Gaceta 37316]]"
 paginas: "A. 36 - 38"
 sumario: "Decretos Nos. 276-2026, 279-2026,281-2026, 282-2026, 283-2026, 285-2026, 287-2026, 288-2026, 289-2026, 291-2026, 292-2026, 293-2026, 295-2026, 296-2026, 298-2026, 302-2026, 303-2026, 304-2026, 305-2026, 306-2026, 308-2026, 309-2026, 310-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261209-37316/download"
@@ -21,7 +21,7 @@ huella: "37a301b907cd3685"
 | Tipo de acto | Decreto |
 | Número | 293-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37316 (2026-12-09)\|La Gaceta 37316]] del 2026-12-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37316 (2026-12-09) - Pavimentación en La Lima, asignación 2027 +22\|La Gaceta 37316]] del 2026-12-09 |
 | Páginas | A. 36 - 38 |
 | Según el sumario de La Gaceta | Decretos Nos. 276-2026, 279-2026,281-2026, 282-2026, 283-2026, 285-2026, 287-2026, 288-2026, 289-2026, 291-2026, 292-2026, 293-2026, 295-2026, 296-2026, 298-2026, 302-2026, 303-2026, 304-2026, 305-2026, 306-2026, 308-2026, 309-2026, 310-2026 |
 

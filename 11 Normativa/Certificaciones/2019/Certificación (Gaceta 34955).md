@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34955
 gaceta_fecha: "2019-05-28"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34955 (2019-05-28)|La Gaceta 34955]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34955 (2019-05-28) - Aeronaves de Brasil para Defensa +14|La Gaceta 34955]]"
 paginas: "A. 11 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190528-34955/download"
@@ -21,7 +21,7 @@ huella: "48f6d19608cc3fea"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34955 (2019-05-28)\|La Gaceta 34955]] del 2019-05-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34955 (2019-05-28) - Aeronaves de Brasil para Defensa +14\|La Gaceta 34955]] del 2019-05-28 |
 | Páginas | A. 11 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

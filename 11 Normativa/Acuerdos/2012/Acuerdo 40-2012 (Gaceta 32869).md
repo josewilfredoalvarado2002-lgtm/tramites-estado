@@ -6,12 +6,12 @@ titulo: "ACUERDO No. 40-2012"
 emisor: "SECRETARÍA DE INDUSTRIA Y COMERCIO"
 gaceta_numero: 32869
 gaceta_fecha: "2012-07-11"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32869 (2012-07-11)|La Gaceta 32869]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32869 (2012-07-11) - Precios de los combustibles (2)|La Gaceta 32869]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 37-2012 y 40-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120711-32869/download"
-extraido: "2026-11-15"
-huella: "9b872526a1e6eac4"
+extraido: "2026-12-28"
+huella: "7853cd34fb4ed0c8"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 40-2012
@@ -21,7 +21,7 @@ huella: "9b872526a1e6eac4"
 | Tipo de acto | Acuerdo |
 | Número | 40-2012 |
 | Emisor | SECRETARÍA DE INDUSTRIA Y COMERCIO |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32869 (2012-07-11)\|La Gaceta 32869]] del 2012-07-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32869 (2012-07-11) - Precios de los combustibles (2)\|La Gaceta 32869]] del 2012-07-11 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 37-2012 y 40-2012. |
 
@@ -35,7 +35,9 @@ CONSIDERANDO: Que de conformidad con el Decreto No. 94-83 de mayo de 1983, el Po
 
 CONSIDERANDO: Que es necesario facilitar y garantizar el suministro, almacenamiento y distribución de los combustibles derivados del petróleo y a la vez perfeccionar el sistema de precios que asegure que el país y los consumidores paguen precios competitivos sin menoscabo de los intereses de los integrantes de las cadenas de suministros.
 
-CONSIDERANDO: Que según el Decreto Ejecutivo PCM-02-2007 de fecha 13 de enero del 2007 y sus reformas, el siguiente cambio de precios internos de los combustibles correspondería efectuarlo el día lunes 09 de abril del 2012. feriado de la Semana Santa, por lo que se hace necesario la prórroga a efecto de poder realizar los cálculos pertinentes y facilitar la operatividad de la cadena de comercialización de combustibles.
+CONSIDERANDO: Que según el Decreto Ejecutivo PCM-02-2007 de fecha 13 de enero del 2007 y sus reformas, el siguiente cambio de precios internos de los combustibles correspondería efectuarlo el día lunes 09 de abril del 2012.
+
+CONSIDERANDO: Que en las fechas comprendidas del periodo 02 al 06 de abril del presente año, corresponden al feriado de la Semana Santa, por lo que se hace necesario la prórroga a efecto de poder realizar los cálculos pertinentes y facilitar la operatividad de la cadena de comercialización de combustibles.
 
 POR TANTO:
 

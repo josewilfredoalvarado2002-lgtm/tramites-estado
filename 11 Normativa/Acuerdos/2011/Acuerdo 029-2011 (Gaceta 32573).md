@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 029/2011"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 32573
 gaceta_fecha: "2011-07-21"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32573 (2011-07-21)|La Gaceta 32573]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32573 (2011-07-21) - Reorientación de fondos Decreto 253-2010 +2|La Gaceta 32573]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo No. 029/2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110721-32573/download"
@@ -21,7 +21,7 @@ huella: "2df429bc7e41a143"
 | Tipo de acto | Acuerdo |
 | Número | 029/2011 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32573 (2011-07-21)\|La Gaceta 32573]] del 2011-07-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32573 (2011-07-21) - Reorientación de fondos Decreto 253-2010 +2\|La Gaceta 32573]] del 2011-07-21 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 029/2011. |
 

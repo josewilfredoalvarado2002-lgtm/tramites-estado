@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. SEN-030-2021"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 35734
 gaceta_fecha: "2021-10-01"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35734 (2021-10-01)|La Gaceta 35734]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35734 (2021-10-01) - Reglamento Valores Gubernamentales, ENEE +2|La Gaceta 35734]]"
 paginas: "A. 13 - 20"
 sumario: "Acuerdo Ejecutivo No. SEN-030-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211001-35734/download"
@@ -21,7 +21,7 @@ huella: "1dd5778094267a05"
 | Tipo de acto | Acuerdo |
 | Número | SEN-030-2021 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35734 (2021-10-01)\|La Gaceta 35734]] del 2021-10-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35734 (2021-10-01) - Reglamento Valores Gubernamentales, ENEE +2\|La Gaceta 35734]] del 2021-10-01 |
 | Páginas | A. 13 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. SEN-030-2021 |
 

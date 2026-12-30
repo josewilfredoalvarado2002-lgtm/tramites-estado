@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Poder Judicial"
 gaceta_numero: 36131
 gaceta_fecha: "2023-01-17"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36131 (2023-01-17)|La Gaceta 36131]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36131 (2023-01-17) - Sentencia, Programa de Desarrollo Agrícola +2|La Gaceta 36131]]"
 paginas: "A. 12 - 24"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230117-36131/download"
@@ -21,7 +21,7 @@ huella: "76d1de873a5f9e27"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Poder Judicial |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36131 (2023-01-17)\|La Gaceta 36131]] del 2023-01-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36131 (2023-01-17) - Sentencia, Programa de Desarrollo Agrícola +2\|La Gaceta 36131]] del 2023-01-17 |
 | Páginas | A. 12 - 24 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

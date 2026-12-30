@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 60-2016"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34124
 gaceta_fecha: "2016-08-29"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34124 (2016-08-29)|La Gaceta 34124]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34124 (2016-08-29) - Acuerdo de París, cambio climático +1|La Gaceta 34124]]"
 paginas: "A. 15 - 16"
 sumario: "Decreto No. 118-2016; SECRETARÍA DE DERECHOSHUMANOS, JUSTICIA,GOBERNACIÓNY DESCENTRALIZACIÓN: Acuerdo No. 60-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160829-34124/download"
@@ -21,7 +21,7 @@ huella: "e4c49d67fa573a09"
 | Tipo de acto | Acuerdo |
 | Número | 60-2016 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34124 (2016-08-29)\|La Gaceta 34124]] del 2016-08-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34124 (2016-08-29) - Acuerdo de París, cambio climático +1\|La Gaceta 34124]] del 2016-08-29 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 118-2016; SECRETARÍA DE DERECHOSHUMANOS, JUSTICIA,GOBERNACIÓNY DESCENTRALIZACIÓN: Acuerdo No. 60-2016 |
 

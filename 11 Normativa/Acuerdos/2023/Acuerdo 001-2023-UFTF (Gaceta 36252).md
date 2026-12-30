@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. 001-2023-UFTF"
 emisor: "CONSEJO NACIONAL ELECTORAL"
 gaceta_numero: 36252
 gaceta_fecha: "2023-06-12"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36252 (2023-06-12)|La Gaceta 36252]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36252 (2023-06-12) - Clasificación de información reservada|La Gaceta 36252]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 001-2023-UFTF"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230612-36252/download"
@@ -21,7 +21,7 @@ huella: "8b05988891baf4c6"
 | Tipo de acto | Acuerdo |
 | Número | 001-2023-UFTF |
 | Emisor | CONSEJO NACIONAL ELECTORAL |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36252 (2023-06-12)\|La Gaceta 36252]] del 2023-06-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36252 (2023-06-12) - Clasificación de información reservada\|La Gaceta 36252]] del 2023-06-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 001-2023-UFTF |
 

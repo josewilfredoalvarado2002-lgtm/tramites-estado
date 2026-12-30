@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 001-2019"
 emisor: "SECRETARÍA DE DEFENSA NACIONAL"
 gaceta_numero: 34871
 gaceta_fecha: "2019-02-14"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34871 (2019-02-14)|La Gaceta 34871]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34871 (2019-02-14) - Resolución COMIECO 405-2018 +1|La Gaceta 34871]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo S.D.N. No. 001-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190214-34871/download"
@@ -21,7 +21,7 @@ huella: "ad9bc265170d1558"
 | Tipo de acto | Acuerdo |
 | Número | 001-2019 |
 | Emisor | SECRETARÍA DE DEFENSA NACIONAL |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34871 (2019-02-14)\|La Gaceta 34871]] del 2019-02-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34871 (2019-02-14) - Resolución COMIECO 405-2018 +1\|La Gaceta 34871]] del 2019-02-14 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 001-2019 |
 

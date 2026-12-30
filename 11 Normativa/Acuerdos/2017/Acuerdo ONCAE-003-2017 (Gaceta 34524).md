@@ -6,7 +6,7 @@ titulo: "ACUERDO-ONCAE-003-2017"
 emisor: "No consta en la fuente"
 gaceta_numero: 34524
 gaceta_fecha: "2017-12-22"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34524 (2017-12-22)|La Gaceta 34524]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34524 (2017-12-22) - Prórroga Reglamento Transitorio de ARSA +8|La Gaceta 34524]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171222-34524/download"
@@ -21,7 +21,7 @@ huella: "ca7fc843a419bd22"
 | Tipo de acto | Acuerdo |
 | Número | ONCAE-003-2017 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34524 (2017-12-22)\|La Gaceta 34524]] del 2017-12-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34524 (2017-12-22) - Prórroga Reglamento Transitorio de ARSA +8\|La Gaceta 34524]] del 2017-12-22 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

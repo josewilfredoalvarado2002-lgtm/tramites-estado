@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 01-SG-2020"
 emisor: "Secretaría de Relaciones Exteriores Cooperación Internacional"
 gaceta_numero: 35182
 gaceta_fecha: "2020-02-22"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35182 (2020-02-22)|La Gaceta 35182]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35182 (2020-02-22) - Reglamento Ley de Hondureños Migrantes|La Gaceta 35182]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo Ejecutivo No. 01-SG-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200222-35182/download"
@@ -21,7 +21,7 @@ huella: "5e241f8f7dd47cf1"
 | Tipo de acto | Acuerdo |
 | Número | 01-SG-2020 |
 | Emisor | Secretaría de Relaciones Exteriores Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35182 (2020-02-22)\|La Gaceta 35182]] del 2020-02-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35182 (2020-02-22) - Reglamento Ley de Hondureños Migrantes\|La Gaceta 35182]] del 2020-02-22 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 01-SG-2020 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 104-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 34150
 gaceta_fecha: "2016-09-29"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34150 (2016-09-29)|La Gaceta 34150]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34150 (2016-09-29) - Tratado de Marrakech, obras accesibles|La Gaceta 34150]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 104-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160929-34150/download"
@@ -21,7 +21,7 @@ huella: "1b2a0965598d04f4"
 | Tipo de acto | Decreto |
 | Número | 104-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34150 (2016-09-29)\|La Gaceta 34150]] del 2016-09-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34150 (2016-09-29) - Tratado de Marrakech, obras accesibles\|La Gaceta 34150]] del 2016-09-29 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 104-2015 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEDECOAS-002-2025"
 emisor: "Fondo Hondureño de Inversión Social"
 gaceta_numero: 36936
 gaceta_fecha: "2025-09-06"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36936 (2025-09-06)|La Gaceta 36936]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36936 (2025-09-06) - Delegaciones (3)|La Gaceta 36936]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo de Delegación No. SEDECOAS-001-2025, Acuerdo No. SEDECOAS-002-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250906-36936/download"
@@ -21,7 +21,7 @@ huella: "fda142e87dade951"
 | Tipo de acto | Acuerdo |
 | Número | SEDECOAS-002-2025 |
 | Emisor | Fondo Hondureño de Inversión Social |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36936 (2025-09-06)\|La Gaceta 36936]] del 2025-09-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36936 (2025-09-06) - Delegaciones (3)\|La Gaceta 36936]] del 2025-09-06 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo de Delegación No. SEDECOAS-001-2025, Acuerdo No. SEDECOAS-002-2025 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-38-2022"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 35963
 gaceta_fecha: "2022-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35963 (2022-06-30)|La Gaceta 35963]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35963 (2022-06-30) - Ajuste tarifario de la ENEE +1|La Gaceta 35963]]"
 paginas: "A. 1 - 7"
 sumario: "Acuerdo CREE-38-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220630-35963/download"
@@ -21,7 +21,7 @@ huella: "abd0a5d6037b9a52"
 | Tipo de acto | Acuerdo |
 | Número | CREE-38-2022 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35963 (2022-06-30)\|La Gaceta 35963]] del 2022-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35963 (2022-06-30) - Ajuste tarifario de la ENEE +1\|La Gaceta 35963]] del 2022-06-30 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Acuerdo CREE-38-2022 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1097-2022"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36118
 gaceta_fecha: "2023-01-02"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36118 (2023-01-02)|La Gaceta 36118]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36118 (2023-01-02) - Personalidad jurídica agua Pueblo Nuevo|La Gaceta 36118]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 1097-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230102-36118/download"
@@ -21,7 +21,7 @@ huella: "9505450e96d97a88"
 | Tipo de acto | Resolución |
 | Número | 1097-2022 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36118 (2023-01-02)\|La Gaceta 36118]] del 2023-01-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36118 (2023-01-02) - Personalidad jurídica agua Pueblo Nuevo\|La Gaceta 36118]] del 2023-01-02 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1097-2022 |
 

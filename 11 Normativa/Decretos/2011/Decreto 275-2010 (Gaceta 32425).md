@@ -6,7 +6,7 @@ titulo: "DECRETO No. 275-2010"
 emisor: "Poder Legislativo"
 gaceta_numero: 32425
 gaceta_fecha: "2011-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32425 (2011-01-25)|La Gaceta 32425]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32425 (2011-01-25) - Reforma artículo 5 de la Constitución +3|La Gaceta 32425]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110125-32425/download"
@@ -21,7 +21,7 @@ huella: "b94916570159482a"
 | Tipo de acto | Decreto |
 | Número | 275-2010 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32425 (2011-01-25)\|La Gaceta 32425]] del 2011-01-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32425 (2011-01-25) - Reforma artículo 5 de la Constitución +3\|La Gaceta 32425]] del 2011-01-25 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

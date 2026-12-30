@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 48"
 emisor: "Secretaría de Estado en"
 gaceta_numero: 32633
 gaceta_fecha: "2011-09-30"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32633 (2011-09-30)|La Gaceta 32633]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32633 (2011-09-30) - Dispensas de edictos matrimoniales (7)|La Gaceta 32633]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos.: 44, 45, 46, 47, 48, 49 y 50."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110930-32633/download"
@@ -21,7 +21,7 @@ huella: "293f68b82f643fc8"
 | Tipo de acto | Acuerdo |
 | Número | 48 |
 | Emisor | Secretaría de Estado en |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32633 (2011-09-30)\|La Gaceta 32633]] del 2011-09-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32633 (2011-09-30) - Dispensas de edictos matrimoniales (7)\|La Gaceta 32633]] del 2011-09-30 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 44, 45, 46, 47, 48, 49 y 50. |
 

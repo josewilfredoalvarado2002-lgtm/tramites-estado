@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SETRASS-003-2024"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE TRABAJO Y SEGURIDAD SOCIAL"
 gaceta_numero: 36441
 gaceta_fecha: "2024-01-23"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36441 (2024-01-23)|La Gaceta 36441]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36441 (2024-01-23) - Nombramientos y cancelaciones (3)|La Gaceta 36441]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. SETRASS-003-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240123-36441/download"
@@ -21,7 +21,7 @@ huella: "1b04019fea2e6dd6"
 | Tipo de acto | Acuerdo |
 | Número | SETRASS-003-2024 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE TRABAJO Y SEGURIDAD SOCIAL |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36441 (2024-01-23)\|La Gaceta 36441]] del 2024-01-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36441 (2024-01-23) - Nombramientos y cancelaciones (3)\|La Gaceta 36441]] del 2024-01-23 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. SETRASS-003-2024 |
 

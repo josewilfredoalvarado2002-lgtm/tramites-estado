@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN No. 1247-2015."
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33926
 gaceta_fecha: "2016-01-06"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33926 (2016-01-06)|La Gaceta 33926]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33926 (2016-01-06) - Personalidad fundación FUDECOH|La Gaceta 33926]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación No.1247-2015. A. 1-7"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160106-33926/download"
@@ -21,7 +21,7 @@ huella: "ed0dc6b0aec28f89"
 | Tipo de acto | Certificación |
 | Número | 1247-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33926 (2016-01-06)\|La Gaceta 33926]] del 2016-01-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33926 (2016-01-06) - Personalidad fundación FUDECOH\|La Gaceta 33926]] del 2016-01-06 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación No.1247-2015. A. 1-7 |
 

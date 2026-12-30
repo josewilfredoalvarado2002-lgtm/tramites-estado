@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL DDM-001-2025"
 emisor: "No consta en la fuente"
 gaceta_numero: 36922
 gaceta_fecha: "2025-08-21"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36922 (2025-08-21)|La Gaceta 36922]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36922 (2025-08-21) - Reglamento Accesorios para Motociclistas +2|La Gaceta 36922]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial DDM-001-2025."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250821-36922/download"
@@ -21,7 +21,7 @@ huella: "f331c8806070c911"
 | Tipo de acto | Acuerdo |
 | Número | DDM-001-2025 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36922 (2025-08-21)\|La Gaceta 36922]] del 2025-08-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36922 (2025-08-21) - Reglamento Accesorios para Motociclistas +2\|La Gaceta 36922]] del 2025-08-21 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial DDM-001-2025. |
 

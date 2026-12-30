@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34706
 gaceta_fecha: "2018-07-31"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34706 (2018-07-31)|La Gaceta 34706]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34706 (2018-07-31) - Convenio Cadena Acuícola y Sal +1|La Gaceta 34706]]"
 paginas: "A. 18 - 20"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180731-34706/download"
@@ -21,7 +21,7 @@ huella: "159475802a51f9b7"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34706 (2018-07-31)\|La Gaceta 34706]] del 2018-07-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34706 (2018-07-31) - Convenio Cadena Acuícola y Sal +1\|La Gaceta 34706]] del 2018-07-31 |
 | Páginas | A. 18 - 20 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

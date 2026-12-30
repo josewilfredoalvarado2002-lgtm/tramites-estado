@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 586-2024"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36643
 gaceta_fecha: "2024-09-18"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36643 (2024-09-18)|La Gaceta 36643]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36643 (2024-09-18) - Fiscalía Local de Choloma +1|La Gaceta 36643]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo Número 586-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240918-36643/download"
@@ -21,7 +21,7 @@ huella: "de12dbdcf9477590"
 | Tipo de acto | Acuerdo |
 | Número | 586-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36643 (2024-09-18)\|La Gaceta 36643]] del 2024-09-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36643 (2024-09-18) - Fiscalía Local de Choloma +1\|La Gaceta 36643]] del 2024-09-18 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Número 586-2024 |
 

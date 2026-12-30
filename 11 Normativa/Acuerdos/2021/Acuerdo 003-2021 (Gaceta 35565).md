@@ -6,7 +6,7 @@ titulo: "ACUERDO DGMM No. 003-2021"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 35565
 gaceta_fecha: "2021-04-08"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35565 (2021-04-08)|La Gaceta 35565]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35565 (2021-04-08) - Reforma Reglamento Centros de Formación +1|La Gaceta 35565]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdo DGMM No. 002-2021, 003-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210408-35565/download"
@@ -21,7 +21,7 @@ huella: "6750d4e62353f285"
 | Tipo de acto | Acuerdo |
 | Número | 003-2021 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35565 (2021-04-08)\|La Gaceta 35565]] del 2021-04-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35565 (2021-04-08) - Reforma Reglamento Centros de Formación +1\|La Gaceta 35565]] del 2021-04-08 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdo DGMM No. 002-2021, 003-2021 |
 

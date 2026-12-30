@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 3920-SE-2023"
 emisor: "Secretaría de Estado en el Despacho de Educación"
 gaceta_numero: 36492
 gaceta_fecha: "2024-03-22"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36492 (2024-03-22)|La Gaceta 36492]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36492 (2024-03-22) - Reforma Reglamento Matrícula Gratis|La Gaceta 36492]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo No. 3920-SE-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240322-36492/download"
@@ -21,7 +21,7 @@ huella: "bce2cb4b8328821f"
 | Tipo de acto | Acuerdo |
 | Número | 3920-SE-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36492 (2024-03-22)\|La Gaceta 36492]] del 2024-03-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36492 (2024-03-22) - Reforma Reglamento Matrícula Gratis\|La Gaceta 36492]] del 2024-03-22 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 3920-SE-2023 |
 

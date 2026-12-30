@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NUMERO PCM-107-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35737
 gaceta_fecha: "2021-10-04"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35737 (2021-10-04)|La Gaceta 35737]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35737 (2021-10-04) - Funcionarios de inspección de la CREE +4|La Gaceta 35737]]"
 paginas: "A. 16 - 20"
 sumario: "Decretos Ejecutivos númerosPCM-107-2021, PCM-108-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211004-35737/download"
@@ -21,7 +21,7 @@ huella: "1b501c634a5c9c53"
 | Tipo de acto | Decreto |
 | Número | PCM-107-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35737 (2021-10-04)\|La Gaceta 35737]] del 2021-10-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35737 (2021-10-04) - Funcionarios de inspección de la CREE +4\|La Gaceta 35737]] del 2021-10-04 |
 | Páginas | A. 16 - 20 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos númerosPCM-107-2021, PCM-108-2021 |
 

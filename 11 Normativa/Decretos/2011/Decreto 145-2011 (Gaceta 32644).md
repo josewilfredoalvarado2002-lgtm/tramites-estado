@@ -6,7 +6,7 @@ titulo: "DECRETO No. 145-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32644
 gaceta_fecha: "2011-10-15"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32644 (2011-10-15)|La Gaceta 32644]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32644 (2011-10-15) - Premios Plan de Nación y Presupuesto +6|La Gaceta 32644]]"
 paginas: "A. 28"
 sumario: "PODER LEGISLATIVO165-2011 Decreta: Aprobar en todas y cada una de sus partes el Contrato de Préstamo DirectoCofinanciado No. 2071, suscrito el 19 de agosto de 2011, entre el Banco Centroamericano de Integración Económica (BCIE), en su condición de Prestamista y el Gobierno de la República de Honduras en su condición de Prestatario del financiamiento, hasta por un monto de Veintiocho Millones deDólares de los Estados Unidos de América (US$.28,000,000.00), fondos destinados a financiar la ejecución del “Proyecto de Ampliación y Mejoramiento de laCarretera CA-5 Segmento I”. Decretos Nos.: 145-2011 y 147-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111015-32644/download"
@@ -21,7 +21,7 @@ huella: "a479c5fa7fa75ecd"
 | Tipo de acto | Decreto |
 | Número | 145-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32644 (2011-10-15)\|La Gaceta 32644]] del 2011-10-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32644 (2011-10-15) - Premios Plan de Nación y Presupuesto +6\|La Gaceta 32644]] del 2011-10-15 |
 | Páginas | A. 28 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO165-2011 Decreta: Aprobar en todas y cada una de sus partes el Contrato de Préstamo DirectoCofinanciado No. 2071, suscrito el 19 de agosto de 2011, entre el Banco Centroamericano de Integración Económica (BCIE), en su condición de Prestamista y el Gobierno de la República de Honduras en su condición de Prestatario del financiamiento, hasta por un monto de Veintiocho Millones deDólares de los Estados Unidos de América (US$.28,000,000.00), fondos destinados a financiar la ejecución del “Proyecto de Ampliación y Mejoramiento de laCarretera CA-5 Segmento I”. Decretos Nos.: 145-2011 y 147-2011. |
 

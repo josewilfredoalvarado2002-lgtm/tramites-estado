@@ -6,7 +6,7 @@ titulo: "DECRETO No. 75-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33543
 gaceta_fecha: "2014-09-29"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33543 (2014-09-29)|La Gaceta 33543]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33543 (2014-09-29) - Reforma Instituto Nacional de Migración +2|La Gaceta 33543]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 75-2014.PODER EJECUTIVO: Decreto Ejecutivo PCM 063-2014.SECRETARÍA DE EDUCACIÓN: Acuerdo No. 1553-SE-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140929-33543/download"
@@ -21,7 +21,7 @@ huella: "6f6cdde0ed8645da"
 | Tipo de acto | Decreto |
 | Número | 75-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33543 (2014-09-29)\|La Gaceta 33543]] del 2014-09-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33543 (2014-09-29) - Reforma Instituto Nacional de Migración +2\|La Gaceta 33543]] del 2014-09-29 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 75-2014.PODER EJECUTIVO: Decreto Ejecutivo PCM 063-2014.SECRETARÍA DE EDUCACIÓN: Acuerdo No. 1553-SE-2014. |
 

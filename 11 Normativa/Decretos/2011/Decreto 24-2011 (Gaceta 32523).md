@@ -6,7 +6,7 @@ titulo: "DECRETO No. 24-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32523
 gaceta_fecha: "2011-05-24"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32523 (2011-05-24)|La Gaceta 32523]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32523 (2011-05-24) - Consejo Económico Presidencial +3|La Gaceta 32523]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No.: 24-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110524-32523/download"
@@ -21,7 +21,7 @@ huella: "5021e8bb4dd5b83a"
 | Tipo de acto | Decreto |
 | Número | 24-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32523 (2011-05-24)\|La Gaceta 32523]] del 2011-05-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32523 (2011-05-24) - Consejo Económico Presidencial +3\|La Gaceta 32523]] del 2011-05-24 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No.: 24-2011. |
 

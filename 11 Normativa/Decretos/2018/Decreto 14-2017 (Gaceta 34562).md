@@ -6,7 +6,7 @@ titulo: "DECRETO No. 14-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34562
 gaceta_fecha: "2018-02-07"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34562 (2018-02-07)|La Gaceta 34562]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34562 (2018-02-07) - Emergencia fitosanitaria nacional +1|La Gaceta 34562]]"
 paginas: "A. 1 - 14"
 sumario: "Decreto No. 14-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180207-34562/download"
@@ -21,7 +21,7 @@ huella: "088fface9cd64913"
 | Tipo de acto | Decreto |
 | Número | 14-2017 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34562 (2018-02-07)\|La Gaceta 34562]] del 2018-02-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34562 (2018-02-07) - Emergencia fitosanitaria nacional +1\|La Gaceta 34562]] del 2018-02-07 |
 | Páginas | A. 1 - 14 |
 | Según el sumario de La Gaceta | Decreto No. 14-2017 |
 

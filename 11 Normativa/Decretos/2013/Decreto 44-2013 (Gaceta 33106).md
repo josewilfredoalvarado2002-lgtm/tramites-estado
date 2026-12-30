@@ -6,7 +6,7 @@ titulo: "DECRETO No. 44-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33106
 gaceta_fecha: "2013-04-23"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33106 (2013-04-23)|La Gaceta 33106]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33106 (2013-04-23) - Ley de Fomento para la Lectura +1|La Gaceta 33106]]"
 paginas: "A. 1 - 2"
 sumario: "PODER LEGISLATIVO44-2013 Decreta: Crear una partida presupuestaria por la cantidad de tres millones de Lempiras (L.3,000,000.00) a favor de la Universidad Nacional Autónoma de Honduras (UNAH)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130423-33106/download"
@@ -21,7 +21,7 @@ huella: "fff05359d0b4af60"
 | Tipo de acto | Decreto |
 | Número | 44-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33106 (2013-04-23)\|La Gaceta 33106]] del 2013-04-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33106 (2013-04-23) - Ley de Fomento para la Lectura +1\|La Gaceta 33106]] del 2013-04-23 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO44-2013 Decreta: Crear una partida presupuestaria por la cantidad de tres millones de Lempiras (L.3,000,000.00) a favor de la Universidad Nacional Autónoma de Honduras (UNAH). |
 

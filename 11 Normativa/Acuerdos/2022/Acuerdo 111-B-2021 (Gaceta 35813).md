@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 111-B-2021"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35813
 gaceta_fecha: "2022-01-04"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35813 (2022-01-04)|La Gaceta 35813]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35813 (2022-01-04) - Derogación Acuerdo Ejecutivo 110-2021 +8|La Gaceta 35813]]"
 paginas: "A. 8"
 sumario: "Acuerdos Nos. 110-A-2021, 110-B-2021, 110-C-2021, 111-A-2021, 111-B-2021, 111-C-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220104-35813/download"
@@ -21,7 +21,7 @@ huella: "9c9b9676eda82985"
 | Tipo de acto | Acuerdo |
 | Número | 111-B-2021 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35813 (2022-01-04)\|La Gaceta 35813]] del 2022-01-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35813 (2022-01-04) - Derogación Acuerdo Ejecutivo 110-2021 +8\|La Gaceta 35813]] del 2022-01-04 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 110-A-2021, 110-B-2021, 110-C-2021, 111-A-2021, 111-B-2021, 111-C-2021 |
 

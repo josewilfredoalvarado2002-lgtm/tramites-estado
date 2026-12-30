@@ -6,7 +6,7 @@ titulo: "ACUERDO STLCC No. 002-SG-2022"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE TRANSPARENCIA Y LUCHA CONTRA LA CORRUPCIÓN"
 gaceta_numero: 36133
 gaceta_fecha: "2023-01-19"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36133 (2023-01-19)|La Gaceta 36133]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36133 (2023-01-19) - Reglamento Interno de Transparencia|La Gaceta 36133]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo STLCC No. 002-SG-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230119-36133/download"
@@ -21,7 +21,7 @@ huella: "4762b5db9e3629d6"
 | Tipo de acto | Acuerdo |
 | Número | 002-SG-2022 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE TRANSPARENCIA Y LUCHA CONTRA LA CORRUPCIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36133 (2023-01-19)\|La Gaceta 36133]] del 2023-01-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36133 (2023-01-19) - Reglamento Interno de Transparencia\|La Gaceta 36133]] del 2023-01-19 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo STLCC No. 002-SG-2022 |
 

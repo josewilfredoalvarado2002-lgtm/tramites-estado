@@ -6,7 +6,7 @@ titulo: "DECRETO No. 152-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35994
 gaceta_fecha: "2022-08-05"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35994 (2022-08-05)|La Gaceta 35994]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35994 (2022-08-05) - Contrato de seguro de equipo del SAR|La Gaceta 35994]]"
 paginas: "A. 1 - 196"
 sumario: "Decreto No. 152-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220805-35994/download"
@@ -21,7 +21,7 @@ huella: "f3bab3927b2edabf"
 | Tipo de acto | Decreto |
 | Número | 152-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35994 (2022-08-05)\|La Gaceta 35994]] del 2022-08-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35994 (2022-08-05) - Contrato de seguro de equipo del SAR\|La Gaceta 35994]] del 2022-08-05 |
 | Páginas | A. 1 - 196 |
 | Según el sumario de La Gaceta | Decreto No. 152-2021 |
 

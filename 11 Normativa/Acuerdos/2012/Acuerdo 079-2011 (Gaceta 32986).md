@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 079-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32986
 gaceta_fecha: "2012-11-28"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32986 (2012-11-28)|La Gaceta 32986]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32986 (2012-11-28) - Dispensas de edictos matrimoniales (5)|La Gaceta 32986]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos.: 076-2011, 077-2011, 078-2011, 079-2011 y 080-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121128-32986/download"
@@ -21,7 +21,7 @@ huella: "eb79425027f86947"
 | Tipo de acto | Acuerdo |
 | Número | 079-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32986 (2012-11-28)\|La Gaceta 32986]] del 2012-11-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32986 (2012-11-28) - Dispensas de edictos matrimoniales (5)\|La Gaceta 32986]] del 2012-11-28 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 076-2011, 077-2011, 078-2011, 079-2011 y 080-2011. |
 

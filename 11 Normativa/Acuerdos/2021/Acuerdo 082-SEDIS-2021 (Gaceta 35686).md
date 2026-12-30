@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 082-SEDIS-2021"
 emisor: "Secretaría de Desarrollo e Inclusión Social"
 gaceta_numero: 35686
 gaceta_fecha: "2021-08-13"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35686 (2021-08-13)|La Gaceta 35686]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35686 (2021-08-13) - Reglamento para el Pago de Información +4|La Gaceta 35686]]"
 paginas: "A. 19 - 20"
 sumario: "Acuerdo Ministerial número 082-SEDIS-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210813-35686/download"
@@ -21,7 +21,7 @@ huella: "c74a38badc2b96eb"
 | Tipo de acto | Acuerdo |
 | Número | 082-SEDIS-2021 |
 | Emisor | Secretaría de Desarrollo e Inclusión Social |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35686 (2021-08-13)\|La Gaceta 35686]] del 2021-08-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35686 (2021-08-13) - Reglamento para el Pago de Información +4\|La Gaceta 35686]] del 2021-08-13 |
 | Páginas | A. 19 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número 082-SEDIS-2021 |
 

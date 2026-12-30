@@ -6,7 +6,7 @@ titulo: "DECRETO No. 15-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 36829
 gaceta_fecha: "2025-05-05"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36829 (2025-05-05)|La Gaceta 36829]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36829 (2025-05-05) - Reglamento Comité de Control Interno +3|La Gaceta 36829]]"
 paginas: "A. 17 - 20"
 sumario: "Decreto No. 15-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250505-36829/download"
@@ -21,7 +21,7 @@ huella: "d96cbe0843983add"
 | Tipo de acto | Decreto |
 | Número | 15-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36829 (2025-05-05)\|La Gaceta 36829]] del 2025-05-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36829 (2025-05-05) - Reglamento Comité de Control Interno +3\|La Gaceta 36829]] del 2025-05-05 |
 | Páginas | A. 17 - 20 |
 | Según el sumario de La Gaceta | Decreto No. 15-2025 |
 

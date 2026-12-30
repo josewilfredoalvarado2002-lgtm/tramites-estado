@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 584-2016"
 emisor: "SECRETARÍA DE DERECHOS,HUMANOS, JUSTICIA GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34287
 gaceta_fecha: "2017-03-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34287 (2017-03-11)|La Gaceta 34287]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34287 (2017-03-11) - Reglamento de Observación Electoral +9|La Gaceta 34287]]"
 paginas: "A. 5"
 sumario: "Acuerdos Nos. 565-2016, 572-2016, 573-2016, 574-2016, 578-2016, 584-2016, 586-A-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170311-34287/download"
@@ -21,7 +21,7 @@ huella: "e5c00437fb312311"
 | Tipo de acto | Acuerdo |
 | Número | 584-2016 |
 | Emisor | SECRETARÍA DE DERECHOS,HUMANOS, JUSTICIA GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34287 (2017-03-11)\|La Gaceta 34287]] del 2017-03-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34287 (2017-03-11) - Reglamento de Observación Electoral +9\|La Gaceta 34287]] del 2017-03-11 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 565-2016, 572-2016, 573-2016, 574-2016, 578-2016, 584-2016, 586-A-2016 |
 

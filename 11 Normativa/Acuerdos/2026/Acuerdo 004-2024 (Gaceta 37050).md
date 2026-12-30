@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 004-2024"
 emisor: "Secretaría de Estado en el Despacho de Seguridad"
 gaceta_numero: 37050
 gaceta_fecha: "2026-01-22"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37050 (2026-01-22)|La Gaceta 37050]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37050 (2026-01-22) - Ley de Prevención al Embarazo Adolescente +9|La Gaceta 37050]]"
 paginas: "A. 33 - 36"
 sumario: "Acuerdo Ejecutivo No. 004-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260122-37050/download"
@@ -21,7 +21,7 @@ huella: "ff25e0bdf11b7859"
 | Tipo de acto | Acuerdo |
 | Número | 004-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37050 (2026-01-22)\|La Gaceta 37050]] del 2026-01-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37050 (2026-01-22) - Ley de Prevención al Embarazo Adolescente +9\|La Gaceta 37050]] del 2026-01-22 |
 | Páginas | A. 33 - 36 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 004-2024 |
 

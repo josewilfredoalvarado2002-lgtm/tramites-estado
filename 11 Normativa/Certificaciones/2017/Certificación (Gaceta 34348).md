@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "OTROS"
 gaceta_numero: 34348
 gaceta_fecha: "2017-05-26"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34348 (2017-05-26)|La Gaceta 34348]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34348 (2017-05-26) - Préstamo de Finanzas con el INP +3|La Gaceta 34348]]"
 paginas: "A. 7 - 8"
 sumario: "Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170526-34348-2/download"
@@ -21,7 +21,7 @@ huella: "80b449ffd51def51"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | OTROS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34348 (2017-05-26)\|La Gaceta 34348]] del 2017-05-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34348 (2017-05-26) - Préstamo de Finanzas con el INP +3\|La Gaceta 34348]] del 2017-05-26 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Certificación |
 

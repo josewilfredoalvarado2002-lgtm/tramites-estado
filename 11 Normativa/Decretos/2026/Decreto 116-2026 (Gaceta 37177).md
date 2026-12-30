@@ -6,7 +6,7 @@ titulo: "DECRETO No. 116-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37177
 gaceta_fecha: "2026-06-25"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37177 (2026-06-25)|La Gaceta 37177]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37177 (2026-06-25) - Amnistía Vehicular +2|La Gaceta 37177]]"
 paginas: "A. 6 - 80"
 sumario: "Decretos Nos. 108-2026, 116-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260625-37177/download"
@@ -21,7 +21,7 @@ huella: "94ea8462519b5365"
 | Tipo de acto | Decreto |
 | Número | 116-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37177 (2026-06-25)\|La Gaceta 37177]] del 2026-06-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37177 (2026-06-25) - Amnistía Vehicular +2\|La Gaceta 37177]] del 2026-06-25 |
 | Páginas | A. 6 - 80 |
 | Según el sumario de La Gaceta | Decretos Nos. 108-2026, 116-2026 |
 

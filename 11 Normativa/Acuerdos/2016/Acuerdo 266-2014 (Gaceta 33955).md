@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 266-2014"
 emisor: "No consta en la fuente"
 gaceta_numero: 33955
 gaceta_fecha: "2016-02-09"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33955 (2016-02-09)|La Gaceta 33955]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33955 (2016-02-09) - Reglamento del Comité de Humedales +3|La Gaceta 33955]]"
 paginas: "A. 8 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160209-33955/download"
@@ -21,7 +21,7 @@ huella: "20028174faaaf43d"
 | Tipo de acto | Acuerdo |
 | Número | 266-2014 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33955 (2016-02-09)\|La Gaceta 33955]] del 2016-02-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33955 (2016-02-09) - Reglamento del Comité de Humedales +3\|La Gaceta 33955]] del 2016-02-09 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

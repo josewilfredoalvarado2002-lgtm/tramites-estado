@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 064-D-2018"
 emisor: "Presidencia de la República"
 gaceta_numero: 34842
 gaceta_fecha: "2019-01-11"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34842 (2019-01-11)|La Gaceta 34842]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34842 (2019-01-11) - Política Nacional de Cooperación +5|La Gaceta 34842]]"
 paginas: "A. 64 - 70"
 sumario: "Acuerdos Nos. 064-C-2018, 064-D-2018 064-E-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190111-34842/download"
@@ -21,7 +21,7 @@ huella: "3cdfd09e43203dd0"
 | Tipo de acto | Acuerdo |
 | Número | 064-D-2018 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34842 (2019-01-11)\|La Gaceta 34842]] del 2019-01-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34842 (2019-01-11) - Política Nacional de Cooperación +5\|La Gaceta 34842]] del 2019-01-11 |
 | Páginas | A. 64 - 70 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 064-C-2018, 064-D-2018 064-E-2018 |
 

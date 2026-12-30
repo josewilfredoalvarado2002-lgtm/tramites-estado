@@ -6,12 +6,12 @@ titulo: "ACUERDO EJECUTIVO No. 158"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32462
 gaceta_fecha: "2011-03-09"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32462 (2011-03-09)|La Gaceta 32462]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32462 (2011-03-09) - Reglamento de emisión de bonos +1|La Gaceta 32462]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No. 158 y Acuerdo Número 0294."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110309-32462-2/download"
-extraido: "2026-11-15"
-huella: "c748be3d0ecf900e"
+extraido: "2026-12-28"
+huella: "4d40c8f08fb046c3"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO No. 158
@@ -21,13 +21,21 @@ huella: "c748be3d0ecf900e"
 | Tipo de acto | Acuerdo |
 | Número | 158 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32462 (2011-03-09)\|La Gaceta 32462]] del 2011-03-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32462 (2011-03-09) - Reglamento de emisión de bonos +1\|La Gaceta 32462]] del 2011-03-09 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 158 y Acuerdo Número 0294. |
 
 ## Texto
 
-conveniente al interés nacional, en cuanto signifique condiciones financieras más favorables.
+Tegucigalpa, M.D.C., del 11 de enero de 2011 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+
+CONSIDERANDO: Que en el Presupuesto General de Ingresos y Egresos de la República para el Ejercicio Fiscal del año 2011, aprobado mediante Decreto Legislativo No. 264-2010 del 2 de diciembre de 2010 y publicado en el Diario Oficial “La Gaceta” el 28 de diciembre de 2010, se autorizó la emisión de valores gubernamentales, por un monto de NUEVE MIL OCHOCIENTOS SESENTA Y NUEVE MILLONES TRESCIENTOS MIL LEMPIRAS EXACTOS (L. 9,869,300.000.00).
+
+CONSIDERANDO: Que la Deuda Pública Interna del Gobierno Central se incrementó significativamente durante los años 2008-2010, debido a la emisión de Bonos y Letras del Gobierno Central. Con dichas emisiones el Gobierno Central honró compromisos de períodos anteriores, acción que ha originado una carga financiera en el corto plazo para las finanzas públicas, por lo que es necesario tomar acciones que vayan orientadas a minimizar el riesgo y el perfil del portafolio de la deuda.
+
+CONSIDERANDO: Que el Decreto Legislativo No. 83-2004 contentivo de la Ley Orgánica de Presupuesto en su
+
+Artículo 67, faculta a la Secretaría de Estado en el Despacho de Finanzas a realizar la readecuación de la Deuda Pública, la cual podrá ser objeto de consolidación, conversión, renegociación o de cualquier otro mecanismo de readecuación que sea conveniente al interés nacional, en cuanto signifique condiciones financieras más favorables.
 
 CONSIDERANDO: Que de conformidad al Acuerdo Ejecutivo No. 348 del 01 de abril del 2008, la Secretaría de Estado en el Despacho de Finanzas, reformó el Artículo 10 del Acuerdo Ejecutivo No. 1167 del 07 de diciembre de 2005, mismo que faculta el intercambio de bonos o deuda por otra; con el propósito de administrar el portafolio de deuda, reducir el riesgo, manejar el calce de vencimientos con la posición de caja o por cualquier otro motivo que mejore las condiciones de la cartera.
 

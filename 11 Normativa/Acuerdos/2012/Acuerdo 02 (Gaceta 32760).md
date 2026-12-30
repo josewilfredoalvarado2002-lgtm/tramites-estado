@@ -5,12 +5,12 @@ numero: "02"
 titulo: "ACUERDO No. 02"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 32760
-gaceta_fecha: "2012-02-28"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32760 (2012-02-28)|La Gaceta 32760]]"
+gaceta_fecha: "2012-02-29"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32760 (2012-02-29) - Contratación directa, adición Acuerdo 08-2011|La Gaceta 32760]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 02."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120228-32760-2/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "45051478c8ca3a68"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "45051478c8ca3a68"
 | Tipo de acto | Acuerdo |
 | Número | 02 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32760 (2012-02-28)\|La Gaceta 32760]] del 2012-02-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32760 (2012-02-29) - Contratación directa, adición Acuerdo 08-2011\|La Gaceta 32760]] del 2012-02-29 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 02. |
 
@@ -99,7 +99,7 @@ La Ceiba, Atlántida Barrio El Centro Choluteca, Choluteca barrio Solares Nuevos
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 32760 del 2012-02-28, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20120228-32760-2/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 32760 del 2012-02-29, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20120228-32760-2/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 310-2023"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE FINANZAS"
 gaceta_numero: 36402
 gaceta_fecha: "2023-12-06"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36402 (2023-12-06)|La Gaceta 36402]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36402 (2023-12-06) - Financiamiento del Banco Mundial +8|La Gaceta 36402]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Ejecutivos Números 310-2023, 335-2023, 336-2023, 361-2023, 362-2023, 365-2023, 366-2023, Acuerdo Número 385-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231206-36402/download"
@@ -21,7 +21,7 @@ huella: "2b26bdad6d9f8667"
 | Tipo de acto | Acuerdo |
 | Número | 310-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36402 (2023-12-06)\|La Gaceta 36402]] del 2023-12-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36402 (2023-12-06) - Financiamiento del Banco Mundial +8\|La Gaceta 36402]] del 2023-12-06 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números 310-2023, 335-2023, 336-2023, 361-2023, 362-2023, 365-2023, 366-2023, Acuerdo Número 385-2023 |
 

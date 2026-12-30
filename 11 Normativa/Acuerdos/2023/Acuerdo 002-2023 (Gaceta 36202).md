@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 002-2023"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE PLANIFICACIÓN ESTRATÉGICA"
 gaceta_numero: 36202
 gaceta_fecha: "2023-04-12"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36202 (2023-04-12)|La Gaceta 36202]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36202 (2023-04-12) - Reglamento Interno, Planificación +4|La Gaceta 36202]]"
 paginas: "A. 1 - 32"
 sumario: "Acuerdo Ministerial No. 002-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230412-36202/download"
@@ -21,7 +21,7 @@ huella: "8d8cdcec68dfb5c3"
 | Tipo de acto | Acuerdo |
 | Número | 002-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE PLANIFICACIÓN ESTRATÉGICA |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36202 (2023-04-12)\|La Gaceta 36202]] del 2023-04-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36202 (2023-04-12) - Reglamento Interno, Planificación +4\|La Gaceta 36202]] del 2023-04-12 |
 | Páginas | A. 1 - 32 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 002-2023 |
 

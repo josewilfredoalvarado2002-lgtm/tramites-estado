@@ -6,12 +6,12 @@ titulo: "DECRETO No. 39-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33134
 gaceta_fecha: "2013-05-27"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33134 (2013-05-27)|La Gaceta 33134]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33134 (2013-05-27) - Convenio UNIDROIT Bienes Culturales Robados|La Gaceta 33134]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130527-33134/download"
-extraido: "2026-11-15"
-huella: "8660d18eff1adff8"
+extraido: "2026-12-28"
+huella: "6d01e784d27d2b0a"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 39-2013
@@ -21,11 +21,25 @@ huella: "8660d18eff1adff8"
 | Tipo de acto | Decreto |
 | Número | 39-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33134 (2013-05-27)\|La Gaceta 33134]] del 2013-05-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33134 (2013-05-27) - Convenio UNIDROIT Bienes Culturales Robados\|La Gaceta 33134]] del 2013-05-27 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
+
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que mediante el Acuerdo No. 09-DGTC, de fecha 07 de mayo de 2012, el Poder Ejecutivo aprobó el “Convenio Unidroit Sobre los Bienes Culturales Robados o Exportados Ilícitamente, abierto en la firma en Roma, Italia el 24 de junio de 1995”.
+
+CONSIDERANDO: Que mediante Artículo 205 atribución 30) de la Constitución de la República, corresponde a este Congreso Nacional, aprobar o improbar los tratados internacionales que el Poder Ejecutivo haya celebrado.
+
+POR TANTO,
+
+DECRETA:
+
+#### Artículo 1
+
+ARTÍCULO 1.- Aprobar en todas y cada una de sus partes el Acuerdo No. 09-DGTC de fecha 07 de mayo de 2012, enviado por el Poder Ejecutivo a través de la Secretaría de Estado en el Despacho de Relaciones Exteriores, mismo que contiene el “CONVENIO UNIDROIT SOBRE LOS BIENES CULTURALES ROBADOS O EXPORTADOS ILÍCITAMENTE.”, suscrito en la ciudad de Roma, Italia, el 24 de junio de 1995, y que literalmente dice:
 
 “SECRETARÍA DE RELACIONES EXTERIORES DE LA REPÚBLICA DE HONDURAS. ACUERDO No. 09-DGTC. Tegucigalpa, M.D.C., 7 de mayo de 2012.
 

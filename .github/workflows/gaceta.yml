@@ -50,7 +50,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for ruta in "11 Normativa" "10 Trámites del Estado" estado/gaceta.json; do
+          for ruta in "11 Normativa" "10 Trámites del Estado" estado/gaceta.json estado/movidas.json; do
             if [ -e "$ruta" ]; then git add -A -- "$ruta"; fi
           done
           if git diff --cached --quiet; then echo "Sin cambios que guardar."; exit 0; fi

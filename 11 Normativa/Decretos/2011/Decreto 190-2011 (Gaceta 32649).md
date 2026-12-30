@@ -6,12 +6,13 @@ titulo: "DECRETO No. 190-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32649
 gaceta_fecha: "2011-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32649 (2011-10-22)|La Gaceta 32649]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32649 (2011-10-22) - Reglamento de Viáticos y Gastos de Viaje +3|La Gaceta 32649]]"
 paginas: "A. 8 - 10"
 sumario: "Decreto No. 190-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111022-32649/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "1e90bc557230f782"
+aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---
 <!-- portal:inicio -->
 # DECRETO No. 190-2011
@@ -21,9 +22,11 @@ huella: "1e90bc557230f782"
 | Tipo de acto | Decreto |
 | Número | 190-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32649 (2011-10-22)\|La Gaceta 32649]] del 2011-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32649 (2011-10-22) - Reglamento de Viáticos y Gastos de Viaje +3\|La Gaceta 32649]] del 2011-10-22 |
 | Páginas | A. 8 - 10 |
 | Según el sumario de La Gaceta | Decreto No. 190-2011. |
+
+> [!warning] El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo.
 
 ## Texto
 

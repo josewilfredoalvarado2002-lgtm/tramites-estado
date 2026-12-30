@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-20-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35999
 gaceta_fecha: "2022-08-11"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35999 (2022-08-11)|La Gaceta 35999]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35999 (2022-08-11) - Atribuciones de Desarrollo Social +1|La Gaceta 35999]]"
 paginas: "A. 11 - 20"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220811-35999/download"
@@ -21,7 +21,7 @@ huella: "abcf7385151b2484"
 | Tipo de acto | Decreto |
 | Número | PCM-20-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35999 (2022-08-11)\|La Gaceta 35999]] del 2022-08-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35999 (2022-08-11) - Atribuciones de Desarrollo Social +1\|La Gaceta 35999]] del 2022-08-11 |
 | Páginas | A. 11 - 20 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

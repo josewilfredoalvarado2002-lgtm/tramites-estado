@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 362-2022"
 emisor: "Presidencia de la República"
 gaceta_numero: 35950
 gaceta_fecha: "2022-06-15"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35950 (2022-06-15)|La Gaceta 35950]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35950 (2022-06-15) - Derogación de Decretos Legislativos +5|La Gaceta 35950]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo número 362-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220615-35950/download"
@@ -21,7 +21,7 @@ huella: "2c1d5513a037af9d"
 | Tipo de acto | Acuerdo |
 | Número | 362-2022 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35950 (2022-06-15)\|La Gaceta 35950]] del 2022-06-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35950 (2022-06-15) - Derogación de Decretos Legislativos +5\|La Gaceta 35950]] del 2022-06-15 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 362-2022 |
 

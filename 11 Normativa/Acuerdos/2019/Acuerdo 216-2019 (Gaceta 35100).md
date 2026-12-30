@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 216-2019"
 emisor: "DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA"
 gaceta_numero: 35100
 gaceta_fecha: "2019-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35100 (2019-11-16)|La Gaceta 35100]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35100 (2019-11-16) - Delegaciones (7)|La Gaceta 35100]]"
 paginas: "A. 3"
 sumario: "Acuerdo Ejecutivo No. 216-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191116-35100/download"
@@ -21,7 +21,7 @@ huella: "af2f863e12ba9b06"
 | Tipo de acto | Acuerdo |
 | Número | 216-2019 |
 | Emisor | DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35100 (2019-11-16)\|La Gaceta 35100]] del 2019-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35100 (2019-11-16) - Delegaciones (7)\|La Gaceta 35100]] del 2019-11-16 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 216-2019 |
 

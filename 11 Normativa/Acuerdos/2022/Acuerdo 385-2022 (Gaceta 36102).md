@@ -6,7 +6,7 @@ titulo: "ACUERDO SAR No. 385-2022"
 emisor: "SERVICIO DE ADMINISTRACIÓN DE RENTAS"
 gaceta_numero: 36102
 gaceta_fecha: "2022-12-14"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36102 (2022-12-14)|La Gaceta 36102]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36102 (2022-12-14) - Supresión de Oficina Tributaria Marcala|La Gaceta 36102]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo SAR-No. 385-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221214-36102/download"
@@ -21,7 +21,7 @@ huella: "b5eaa0c5d154aac3"
 | Tipo de acto | Acuerdo |
 | Número | 385-2022 |
 | Emisor | SERVICIO DE ADMINISTRACIÓN DE RENTAS |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36102 (2022-12-14)\|La Gaceta 36102]] del 2022-12-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36102 (2022-12-14) - Supresión de Oficina Tributaria Marcala\|La Gaceta 36102]] del 2022-12-14 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo SAR-No. 385-2022 |
 

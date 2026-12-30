@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35247
 gaceta_fecha: "2020-05-09"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35247 (2020-05-09)|La Gaceta 35247]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35247 (2020-05-09) - Reforma Código Penal, artículo 635 +1|La Gaceta 35247]]"
 paginas: "A. 3 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200509-35247-2/download"
@@ -21,7 +21,7 @@ huella: "73bdac13bb7e0542"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35247 (2020-05-09)\|La Gaceta 35247]] del 2020-05-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35247 (2020-05-09) - Reforma Código Penal, artículo 635 +1\|La Gaceta 35247]] del 2020-05-09 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

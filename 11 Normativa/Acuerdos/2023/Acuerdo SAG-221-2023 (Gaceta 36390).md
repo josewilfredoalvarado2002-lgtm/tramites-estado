@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-221-2023"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36390
 gaceta_fecha: "2023-11-22"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36390 (2023-11-22)|La Gaceta 36390]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36390 (2023-11-22) - Ratificación Resolución 312-8-2023 del BCH +7|La Gaceta 36390]]"
 paginas: "A. 19 - 20"
 sumario: "Acuerdo No. SAG-221-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231122-36390/download"
@@ -21,7 +21,7 @@ huella: "05a9a7bd0ccb6afd"
 | Tipo de acto | Acuerdo |
 | Número | SAG-221-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36390 (2023-11-22)\|La Gaceta 36390]] del 2023-11-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36390 (2023-11-22) - Ratificación Resolución 312-8-2023 del BCH +7\|La Gaceta 36390]] del 2023-11-22 |
 | Páginas | A. 19 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-221-2023 |
 

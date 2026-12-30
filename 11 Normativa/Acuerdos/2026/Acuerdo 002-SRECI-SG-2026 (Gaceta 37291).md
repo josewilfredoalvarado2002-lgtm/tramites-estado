@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 002-SRECI-SG-2026"
 emisor: "Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 37291
 gaceta_fecha: "2026-11-10"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37291 (2026-11-10)|La Gaceta 37291]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37291 (2026-11-10) - Delegación de firma de Pasaportes +5|La Gaceta 37291]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdos Ejecutivos Nos. 002-SRECI-SG-2026, 010-SRECI-DSM-2026, 013-SRECI-DSM-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261110-37291/download"
@@ -21,7 +21,7 @@ huella: "41edb4f42995cadc"
 | Tipo de acto | Acuerdo |
 | Número | 002-SRECI-SG-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37291 (2026-11-10)\|La Gaceta 37291]] del 2026-11-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37291 (2026-11-10) - Delegación de firma de Pasaportes +5\|La Gaceta 37291]] del 2026-11-10 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 002-SRECI-SG-2026, 010-SRECI-DSM-2026, 013-SRECI-DSM-2026 |
 

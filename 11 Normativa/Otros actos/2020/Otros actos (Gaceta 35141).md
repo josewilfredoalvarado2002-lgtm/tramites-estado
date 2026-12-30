@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 35141
 gaceta_fecha: "2020-01-06"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35141 (2020-01-06)|La Gaceta 35141]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35141 (2020-01-06) - Ascensos en la Policía Nacional (3)|La Gaceta 35141]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200106-35141/download"
@@ -21,7 +21,7 @@ huella: "90d0c0884f8169a6"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35141 (2020-01-06)\|La Gaceta 35141]] del 2020-01-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35141 (2020-01-06) - Ascensos en la Policía Nacional (3)\|La Gaceta 35141]] del 2020-01-06 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

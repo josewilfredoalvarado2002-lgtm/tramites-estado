@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DNII-001-2013"
 emisor: "Dirección Nacional de Investigación e Inteligencia"
 gaceta_numero: 36642
 gaceta_fecha: "2024-09-17"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36642 (2024-09-17)|La Gaceta 36642]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36642 (2024-09-17) - Reforma Reglamento Tarifas Provisionales +1|La Gaceta 36642]]"
 paginas: "A. 9 - 16"
 sumario: "Acuerdo No. DNII-001-2013, ResoluciónDNII-No.066-2024, Acuerdo DNII-208-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240917-36642/download"
@@ -21,7 +21,7 @@ huella: "fab64bc243f20606"
 | Tipo de acto | Acuerdo |
 | Número | DNII-001-2013 |
 | Emisor | Dirección Nacional de Investigación e Inteligencia |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36642 (2024-09-17)\|La Gaceta 36642]] del 2024-09-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36642 (2024-09-17) - Reforma Reglamento Tarifas Provisionales +1\|La Gaceta 36642]] del 2024-09-17 |
 | Páginas | A. 9 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. DNII-001-2013, ResoluciónDNII-No.066-2024, Acuerdo DNII-208-2024 |
 

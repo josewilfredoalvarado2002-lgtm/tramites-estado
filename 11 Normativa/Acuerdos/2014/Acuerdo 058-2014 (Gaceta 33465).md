@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 058-2014"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 33465
 gaceta_fecha: "2014-06-28"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33465 (2014-06-28)|La Gaceta 33465]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33465 (2014-06-28) - Arancel cero al frijol rojo +1|La Gaceta 33465]]"
 paginas: "A. 4"
 sumario: "Acuerdo Ministerial No. 051-2014Acuerdo Número 058-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140628-33465/download"
@@ -21,7 +21,7 @@ huella: "703a195af83ee56c"
 | Tipo de acto | Acuerdo |
 | Número | 058-2014 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33465 (2014-06-28)\|La Gaceta 33465]] del 2014-06-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33465 (2014-06-28) - Arancel cero al frijol rojo +1\|La Gaceta 33465]] del 2014-06-28 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 051-2014Acuerdo Número 058-2014 |
 

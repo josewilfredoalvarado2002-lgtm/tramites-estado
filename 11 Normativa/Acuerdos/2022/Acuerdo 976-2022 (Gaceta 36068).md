@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 976-2022"
 emisor: "Secretaría de Recursos Naturales y Ambiente"
 gaceta_numero: 36068
 gaceta_fecha: "2022-11-04"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36068 (2022-11-04)|La Gaceta 36068]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36068 (2022-11-04) - Ampliación Acuerdo 724-2022, delegación +1|La Gaceta 36068]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 976-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221104-36068/download"
@@ -21,7 +21,7 @@ huella: "b6051a8116ce9b1d"
 | Tipo de acto | Acuerdo |
 | Número | 976-2022 |
 | Emisor | Secretaría de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36068 (2022-11-04)\|La Gaceta 36068]] del 2022-11-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36068 (2022-11-04) - Ampliación Acuerdo 724-2022, delegación +1\|La Gaceta 36068]] del 2022-11-04 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 976-2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 253-2014"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 33541
 gaceta_fecha: "2014-09-26"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33541 (2014-09-26)|La Gaceta 33541]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33541 (2014-09-26) - Abastecimiento de medicamentos +2|La Gaceta 33541]]"
 paginas: "A. 4"
 sumario: "Decreto Ejecutivo Número PCM 54-2014.SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 253-2014.SECRETARÍA DE GOBERNACIÓN Y JUSTICIACERTIFICACIÓN."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140926-33541/download"
@@ -21,7 +21,7 @@ huella: "0173579e9568bac5"
 | Tipo de acto | Acuerdo |
 | Número | 253-2014 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33541 (2014-09-26)\|La Gaceta 33541]] del 2014-09-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33541 (2014-09-26) - Abastecimiento de medicamentos +2\|La Gaceta 33541]] del 2014-09-26 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 54-2014.SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 253-2014.SECRETARÍA DE GOBERNACIÓN Y JUSTICIACERTIFICACIÓN. |
 

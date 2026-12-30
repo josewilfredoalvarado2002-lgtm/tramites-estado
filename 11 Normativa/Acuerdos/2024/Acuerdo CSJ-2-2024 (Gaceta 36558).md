@@ -6,7 +6,7 @@ titulo: "ACUERDO No. CSJ-2-2024"
 emisor: "Poder Judicial"
 gaceta_numero: 36558
 gaceta_fecha: "2024-06-12"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36558 (2024-06-12)|La Gaceta 36558]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36558 (2024-06-12) - Certificación de la Corte Suprema +2|La Gaceta 36558]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Nos. CSJ-2-2024, CSJ-3-2024,Auto Acordados"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240612-36558/download"
@@ -21,7 +21,7 @@ huella: "60259e35d3020f0e"
 | Tipo de acto | Acuerdo |
 | Número | CSJ-2-2024 |
 | Emisor | Poder Judicial |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36558 (2024-06-12)\|La Gaceta 36558]] del 2024-06-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36558 (2024-06-12) - Certificación de la Corte Suprema +2\|La Gaceta 36558]] del 2024-06-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. CSJ-2-2024, CSJ-3-2024,Auto Acordados |
 

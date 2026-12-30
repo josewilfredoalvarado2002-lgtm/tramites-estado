@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 003-2023-JD/CN"
 emisor: "Poder Legislativo"
 gaceta_numero: 36371
 gaceta_fecha: "2023-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36371 (2023-10-31)|La Gaceta 36371]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36371 (2023-10-31) - Contingente de maíz blanco +1|La Gaceta 36371]]"
 paginas: "A. 4"
 sumario: "Resolución No. 003-2023-JD/CN"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231031-36371/download"
@@ -21,7 +21,7 @@ huella: "5155685b241343ba"
 | Tipo de acto | Resolución |
 | Número | 003-2023-JD/CN |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36371 (2023-10-31)\|La Gaceta 36371]] del 2023-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36371 (2023-10-31) - Contingente de maíz blanco +1\|La Gaceta 36371]] del 2023-10-31 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Resolución No. 003-2023-JD/CN |
 

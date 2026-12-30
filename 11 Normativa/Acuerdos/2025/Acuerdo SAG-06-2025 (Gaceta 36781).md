@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-06-2025"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36781
 gaceta_fecha: "2025-03-04"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36781 (2025-03-04)|La Gaceta 36781]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36781 (2025-03-04) - Veda de Langosta Espinosa +1|La Gaceta 36781]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo SAG-06-2025, Certificación No. 007-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250304-36781/download"
@@ -21,7 +21,7 @@ huella: "6e37483489899c0d"
 | Tipo de acto | Acuerdo |
 | Número | SAG-06-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36781 (2025-03-04)\|La Gaceta 36781]] del 2025-03-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36781 (2025-03-04) - Veda de Langosta Espinosa +1\|La Gaceta 36781]] del 2025-03-04 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo SAG-06-2025, Certificación No. 007-2025 |
 

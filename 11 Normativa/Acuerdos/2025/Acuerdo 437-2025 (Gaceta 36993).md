@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 437-2025"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36993
 gaceta_fecha: "2025-11-14"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36993 (2025-11-14)|La Gaceta 36993]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36993 (2025-11-14) - Delegación, Franquicias Aduaneras|La Gaceta 36993]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Número 437-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251114-36993/download"
@@ -21,7 +21,7 @@ huella: "11638a04ee9e7be7"
 | Tipo de acto | Acuerdo |
 | Número | 437-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36993 (2025-11-14)\|La Gaceta 36993]] del 2025-11-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36993 (2025-11-14) - Delegación, Franquicias Aduaneras\|La Gaceta 36993]] del 2025-11-14 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Número 437-2025 |
 

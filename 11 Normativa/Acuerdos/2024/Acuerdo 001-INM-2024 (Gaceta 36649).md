@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-INM-2024"
 emisor: "Instituto Nacional de Migración"
 gaceta_numero: 36649
 gaceta_fecha: "2024-09-25"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36649 (2024-09-25)|La Gaceta 36649]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36649 (2024-09-25) - Convenios de Facilitación Migratoria|La Gaceta 36649]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo No. 001-INM-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240925-36649/download"
@@ -21,7 +21,7 @@ huella: "3bb95745eb3f5f15"
 | Tipo de acto | Acuerdo |
 | Número | 001-INM-2024 |
 | Emisor | Instituto Nacional de Migración |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36649 (2024-09-25)\|La Gaceta 36649]] del 2024-09-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36649 (2024-09-25) - Convenios de Facilitación Migratoria\|La Gaceta 36649]] del 2024-09-25 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 001-INM-2024 |
 

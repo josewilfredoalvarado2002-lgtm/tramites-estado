@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 26-2025"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36768
 gaceta_fecha: "2025-02-17"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36768 (2025-02-17)|La Gaceta 36768]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36768 (2025-02-17) - Refugio de Vida Silvestre Suyapa +2|La Gaceta 36768]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo Ejecutivo Número 26-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250217-36768/download"
@@ -21,7 +21,7 @@ huella: "d9d63fcef4f5397b"
 | Tipo de acto | Acuerdo |
 | Número | 26-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36768 (2025-02-17)\|La Gaceta 36768]] del 2025-02-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36768 (2025-02-17) - Refugio de Vida Silvestre Suyapa +2\|La Gaceta 36768]] del 2025-02-17 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 26-2025 |
 

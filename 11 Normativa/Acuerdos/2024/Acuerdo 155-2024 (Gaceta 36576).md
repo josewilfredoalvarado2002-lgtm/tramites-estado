@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 155-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36576
 gaceta_fecha: "2024-07-03"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36576 (2024-07-03)|La Gaceta 36576]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36576 (2024-07-03) - Protocolo en Casos de Acoso Sexual +3|La Gaceta 36576]]"
 paginas: "A. 23 - 24"
 sumario: "Acuerdos Ejecutivos Nos. 154-2024, 155-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240703-36576/download"
@@ -21,7 +21,7 @@ huella: "0358365d43bd3c96"
 | Tipo de acto | Acuerdo |
 | Número | 155-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36576 (2024-07-03)\|La Gaceta 36576]] del 2024-07-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36576 (2024-07-03) - Protocolo en Casos de Acoso Sexual +3\|La Gaceta 36576]] del 2024-07-03 |
 | Páginas | A. 23 - 24 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 154-2024, 155-2024 |
 

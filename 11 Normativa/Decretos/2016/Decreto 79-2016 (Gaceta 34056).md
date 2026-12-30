@@ -6,7 +6,7 @@ titulo: "DECRETO No. 79-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34056
 gaceta_fecha: "2016-06-10"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34056 (2016-06-10)|La Gaceta 34056]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34056 (2016-06-10) - Ampliación presupuestaria del Poder Judicial +2|La Gaceta 34056]]"
 paginas: "A. 1 - 7"
 sumario: "Decreto No. 79-2016, 76-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160610-34056/download"
@@ -21,7 +21,7 @@ huella: "bf876db167ce7cf8"
 | Tipo de acto | Decreto |
 | Número | 79-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34056 (2016-06-10)\|La Gaceta 34056]] del 2016-06-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34056 (2016-06-10) - Ampliación presupuestaria del Poder Judicial +2\|La Gaceta 34056]] del 2016-06-10 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decreto No. 79-2016, 76-2016 |
 

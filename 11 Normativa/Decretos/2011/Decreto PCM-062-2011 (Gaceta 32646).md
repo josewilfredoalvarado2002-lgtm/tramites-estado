@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-062-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32646
 gaceta_fecha: "2011-10-18"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32646 (2011-10-18)|La Gaceta 32646]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32646 (2011-10-18) - Proyecto de Presupuesto General 2012|La Gaceta 32646]]"
 paginas: "A. 1 - 4"
 sumario: "PODER EJECUTIVOPCM-062-2011 Decreta: Aprobar el Proyecto de Presupuesto General de Ingresos y Egresos de la República para el Ejercicio Fiscal año 2012, presentado por laSecretaría de Estado en el Despacho de Finanzas que asciende a un monto deCiento Cuarenta y Cuatro Mil, Trescientos Treinta y Ocho Millones, DoscientosNueve Mil, Seiscientos Cuatro Lempiras Exactos (L.144,338,209,604.00)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111018-32646/download"
@@ -21,7 +21,7 @@ huella: "401e5948f06c241c"
 | Tipo de acto | Decreto |
 | Número | PCM-062-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32646 (2011-10-18)\|La Gaceta 32646]] del 2011-10-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32646 (2011-10-18) - Proyecto de Presupuesto General 2012\|La Gaceta 32646]] del 2011-10-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER EJECUTIVOPCM-062-2011 Decreta: Aprobar el Proyecto de Presupuesto General de Ingresos y Egresos de la República para el Ejercicio Fiscal año 2012, presentado por laSecretaría de Estado en el Despacho de Finanzas que asciende a un monto deCiento Cuarenta y Cuatro Mil, Trescientos Treinta y Ocho Millones, DoscientosNueve Mil, Seiscientos Cuatro Lempiras Exactos (L.144,338,209,604.00). |
 

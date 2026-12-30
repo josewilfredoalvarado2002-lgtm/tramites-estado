@@ -6,12 +6,12 @@ titulo: "ACUERDO No. 1226-12"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33361
 gaceta_fecha: "2014-02-21"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33361 (2014-02-21)|La Gaceta 33361]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33361 (2014-02-21) - Convenio de compra de maíz, sorgo y soya +13|La Gaceta 33361]]"
 paginas: "A. 5 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140221-33361/download"
-extraido: "2026-11-15"
-huella: "a5927eaaf14d78c5"
+extraido: "2026-12-28"
+huella: "2dd689ac2007b9b2"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 1226-12
@@ -21,7 +21,7 @@ huella: "a5927eaaf14d78c5"
 | Tipo de acto | Acuerdo |
 | Número | 1226-12 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33361 (2014-02-21)\|La Gaceta 33361]] del 2014-02-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33361 (2014-02-21) - Convenio de compra de maíz, sorgo y soya +13\|La Gaceta 33361]] del 2014-02-21 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
@@ -35,7 +35,9 @@ CONSIDERANDO: Que en fecha 2 de Septiembre de 2009, se suscribió la RENOVACION 
 
 FEDERACION NACIONAL DE AGRICULTORES Y GANADEROS DE HONDURAS (FENAHG), ASOCIACION NACIONAL DE PRODUCTORES DE GRANOS BASICOS DE HONDURAS (PROGRANO), LA ASOCIACION DE PRODUCTORES DE GRANOS BASICOS DE OLANCHO (APROGRABO), CONSEJO NACIONAL CAMPESINO (CNC) Y EL CONSEJO COORDINADOR DE ORGANIZACIONES CAMPESINAS DE HONDURAS (COCOCH) Y POR EL GOBIERNO DE LA REPUBLICA LAS SECRETARÍAS DE AGRICULTURA Y GANADERÍA (SAG) E INDUSTRIA Y COMERCIO (SIC), elevado Acuerdo Ejecutivo No. 736-2009, en fecha 22 de octubre de 2009.
 
-CONSIDERANDO: Que en fecha 30 de agosto de 2011, se suscribió el SEGUNDO ADDENDUM A LA RENOVACIÓN DEL CONVENIO PARA LAS NEGOCIACIONES DE UNA ALIANZA ESTRATÉGICA DE COMPRA Y VENTA DE GRANOS BÁSICOS ENTRE LA INDUSTRIA DE HARINAS DE MAÍZ Y ALIMENTOS PARA CONSUMO HUMANO (DEMAHSA, IMSA,
+CONSIDERANDO: Que en fecha 30 de agosto de 2011, se suscribió el SEGUNDO ADDENDUM A LA RENOVACIÓN DEL CONVENIO PARA LAS NEGOCIACIONES DE UNA ALIANZA ESTRATÉGICA DE COMPRA Y VENTA DE GRANOS BÁSICOS ENTRE LA INDUSTRIA DE HARINAS DE MAÍZ Y ALIMENTOS PARA CONSUMO HUMANO (DEMAHSA, IMSA, BACHOSA, DINANT), FEDERACIÓN NACIONAL DE AGRICULTORES Y GANADEROS DE HONDURAS (FENAHG), ASOCIACIÓN NACIONAL DE PRODUCTORES DE GRANOS BÁSICOS DE HONDURAS (PROGRANO), CONSEJO NACIONAL CAMPESINO
+
+(CNC) Y EL CONSEJO COORDINADOR DE ORGANIZACIONES CAMPESINAS DE HONDURAS (COCOCH) Y POR EL GOBIERNO DE LA REPÚBLICA LAS SECRETARÍAS DE AGRICULTURA Y GANADERÍA (SAG) E INDUSTRIA Y COMERCIO (SIC), INSTITUTO HONDUREÑO DE MERCADEO AGRÍCOLA (IHMA) Y BANCO NACIONAL DE DESARROLLO AGRÍCOLA (BANADESA), elevado Acuerdo Ejecutivo No. 1186-11.
 
 CONSIDERANDO: Que es preciso establecer las condiciones mediante las cuales se autorizarán las importaciones de maíz blanco con partida arancelaria SAC 1005.90.30, con el propósito de preservar los objetivos de estímulo a la producción nacional, cumpliendo con las condiciones establecidas por la Comisión de Supervisión del Convenio de Compraventa de Maíz Blanco.
 

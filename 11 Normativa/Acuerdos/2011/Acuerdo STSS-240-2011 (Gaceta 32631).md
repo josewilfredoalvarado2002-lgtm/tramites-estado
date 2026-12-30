@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-240-2011"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 32631
 gaceta_fecha: "2011-09-28"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32631 (2011-09-28)|La Gaceta 32631]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32631 (2011-09-28) - Representación legal del Estado, Procuradora|La Gaceta 32631]]"
 paginas: "A. 1 - 4"
 sumario: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE TRABAJO Y SEGURIDAD SOCIAL.STSS-240-2011 Acuerda: Autorizar a la Abogada ETHEL SUYAPA DERAS ENAMORADO, en su condición de Procuradora General de la República, para que comparezca ante el Tribunal competente y en nombre del Estado de Honduras, ejercite las facultades de expresa mención consignadas en los artículos 81 y 82 del Código Procesal Civil vigente, específicamente transigir y renunciar a los recursos o a los términos legales, en la demanda promovida por la señora DELMY LORENA GONZÁLEZ REYES."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110928-32631/download"
@@ -21,7 +21,7 @@ huella: "291e49e40c2a99d7"
 | Tipo de acto | Acuerdo |
 | Número | STSS-240-2011 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32631 (2011-09-28)\|La Gaceta 32631]] del 2011-09-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32631 (2011-09-28) - Representación legal del Estado, Procuradora\|La Gaceta 32631]] del 2011-09-28 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE TRABAJO Y SEGURIDAD SOCIAL.STSS-240-2011 Acuerda: Autorizar a la Abogada ETHEL SUYAPA DERAS ENAMORADO, en su condición de Procuradora General de la República, para que comparezca ante el Tribunal competente y en nombre del Estado de Honduras, ejercite las facultades de expresa mención consignadas en los artículos 81 y 82 del Código Procesal Civil vigente, específicamente transigir y renunciar a los recursos o a los términos legales, en la demanda promovida por la señora DELMY LORENA GONZÁLEZ REYES. |
 

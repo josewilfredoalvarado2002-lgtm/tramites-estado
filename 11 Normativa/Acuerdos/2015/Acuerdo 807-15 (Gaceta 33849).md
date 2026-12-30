@@ -6,12 +6,12 @@ titulo: "ACUERDO No. 807-15"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33849
 gaceta_fecha: "2015-10-02"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33849 (2015-10-02)|La Gaceta 33849]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33849 (2015-10-02) - Reforma Decreto PCM-014-2015 +7|La Gaceta 33849]]"
 paginas: "A. 11 - 12"
 sumario: "Decreto Ejecutivo Número PCM-060-2015.EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdos Nos.: A-636-15, 646-15, 692-15,806-15, 1091-15, 1092-15 y 807-15."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151002-33849/download"
-extraido: "2026-11-15"
-huella: "0cfb3e8e7e9a21d1"
+extraido: "2026-12-28"
+huella: "5c1f54649475a03d"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 807-15
@@ -21,7 +21,7 @@ huella: "0cfb3e8e7e9a21d1"
 | Tipo de acto | Acuerdo |
 | Número | 807-15 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33849 (2015-10-02)\|La Gaceta 33849]] del 2015-10-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33849 (2015-10-02) - Reforma Decreto PCM-014-2015 +7\|La Gaceta 33849]] del 2015-10-02 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-060-2015.EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdos Nos.: A-636-15, 646-15, 692-15,806-15, 1091-15, 1092-15 y 807-15. |
 
@@ -62,6 +62,8 @@ QUINTO: El presente Acuerdo es de ejecución inmediata y deberá publicarse en e
 COMUNÍQUESE:
 
 JOSÉ LUIS OSORIO MEDINA SECRETARIO DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA, POR LEY
+
+ACUERDO MINISTERIAL 692-15 PAOLA G. SIERRA COELLO SECRETARIA GENERAL SAG
 
 ## Fuente
 

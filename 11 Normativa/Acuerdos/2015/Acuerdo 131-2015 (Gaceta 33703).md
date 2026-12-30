@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 131-2015"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33703
 gaceta_fecha: "2015-04-11"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33703 (2015-04-11)|La Gaceta 33703]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33703 (2015-04-11) - Anulación de cancelación de personal +5|La Gaceta 33703]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Nos.: 03-2015, 130-2015, 131-2015 y 135-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150411-33703/download"
@@ -21,7 +21,7 @@ huella: "07467e9690463a2c"
 | Tipo de acto | Acuerdo |
 | Número | 131-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33703 (2015-04-11)\|La Gaceta 33703]] del 2015-04-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33703 (2015-04-11) - Anulación de cancelación de personal +5\|La Gaceta 33703]] del 2015-04-11 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 03-2015, 130-2015, 131-2015 y 135-2015. |
 

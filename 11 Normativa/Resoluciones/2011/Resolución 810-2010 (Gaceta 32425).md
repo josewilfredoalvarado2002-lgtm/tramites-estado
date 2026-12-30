@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 810-2010"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32425
 gaceta_fecha: "2011-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32425 (2011-01-25)|La Gaceta 32425]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32425 (2011-01-25) - Reforma artículo 5 de la Constitución +3|La Gaceta 32425]]"
 paginas: "A. 4 - 6"
 sumario: "Resolución No. 810-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110125-32425/download"
@@ -21,7 +21,7 @@ huella: "56d84b910f1295af"
 | Tipo de acto | Resolución |
 | Número | 810-2010 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32425 (2011-01-25)\|La Gaceta 32425]] del 2011-01-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32425 (2011-01-25) - Reforma artículo 5 de la Constitución +3\|La Gaceta 32425]] del 2011-01-25 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Resolución No. 810-2010. |
 

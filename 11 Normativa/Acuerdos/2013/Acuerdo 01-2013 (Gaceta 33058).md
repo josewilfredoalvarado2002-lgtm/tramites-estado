@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01/2013"
 emisor: "BANCO CENTRAL DE HONDURAS"
 gaceta_numero: 33058
 gaceta_fecha: "2013-02-22"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33058 (2013-02-22)|La Gaceta 33058]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33058 (2013-02-22) - Reforma Reglamento del Bono 10 Mil +3|La Gaceta 33058]]"
 paginas: "A. 27 - 36"
 sumario: "Acuerdo No. 01/2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130222-33058/download"
@@ -21,7 +21,7 @@ huella: "f6fdca0cac170575"
 | Tipo de acto | Acuerdo |
 | Número | 01/2013 |
 | Emisor | BANCO CENTRAL DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33058 (2013-02-22)\|La Gaceta 33058]] del 2013-02-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33058 (2013-02-22) - Reforma Reglamento del Bono 10 Mil +3\|La Gaceta 33058]] del 2013-02-22 |
 | Páginas | A. 27 - 36 |
 | Según el sumario de La Gaceta | Acuerdo No. 01/2013. |
 

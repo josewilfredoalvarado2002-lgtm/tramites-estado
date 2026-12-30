@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 489/2020"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35599
 gaceta_fecha: "2021-05-14"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35599 (2021-05-14)|La Gaceta 35599]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35599 (2021-05-14) - Reforma Ley Elecciones Primarias 2021 +5|La Gaceta 35599]]"
 paginas: "A. 20 - 24"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210514-35599/download"
@@ -21,7 +21,7 @@ huella: "bbb20fbf20a53d6b"
 | Tipo de acto | Acuerdo |
 | Número | 489/2020 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35599 (2021-05-14)\|La Gaceta 35599]] del 2021-05-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35599 (2021-05-14) - Reforma Ley Elecciones Primarias 2021 +5\|La Gaceta 35599]] del 2021-05-14 |
 | Páginas | A. 20 - 24 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

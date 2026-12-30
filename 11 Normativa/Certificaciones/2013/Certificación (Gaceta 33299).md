@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33299
 gaceta_fecha: "2013-12-09"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33299 (2013-12-09)|La Gaceta 33299]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33299 (2013-12-09) - Personalidad Ministerio San Juan 10-11|La Gaceta 33299]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131209-33299/download"
@@ -21,7 +21,7 @@ huella: "56bcd872618439fa"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33299 (2013-12-09)\|La Gaceta 33299]] del 2013-12-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33299 (2013-12-09) - Personalidad Ministerio San Juan 10-11\|La Gaceta 33299]] del 2013-12-09 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación. |
 

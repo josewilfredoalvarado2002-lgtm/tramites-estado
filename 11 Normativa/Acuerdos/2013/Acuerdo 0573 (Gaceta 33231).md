@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0573"
 emisor: "No consta en la fuente"
 gaceta_numero: 33231
 gaceta_fecha: "2013-09-17"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33231 (2013-09-17)|La Gaceta 33231]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33231 (2013-09-17) - Bancos de materiales, Santa Rita-Yoro|La Gaceta 33231]]"
 paginas: "A. 1 - 4"
 sumario: "SECRETARÍA DE ESTADO EN EL DESPACHO DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA “SOPTRAVI”.Acuerdo No. 0573."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130917-33231/download"
@@ -21,7 +21,7 @@ huella: "10283e64a23e432f"
 | Tipo de acto | Acuerdo |
 | Número | 0573 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33231 (2013-09-17)\|La Gaceta 33231]] del 2013-09-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33231 (2013-09-17) - Bancos de materiales, Santa Rita-Yoro\|La Gaceta 33231]] del 2013-09-17 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | SECRETARÍA DE ESTADO EN EL DESPACHO DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA “SOPTRAVI”.Acuerdo No. 0573. |
 

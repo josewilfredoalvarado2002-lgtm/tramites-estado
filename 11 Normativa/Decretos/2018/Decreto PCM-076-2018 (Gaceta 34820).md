@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-076-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34820
 gaceta_fecha: "2018-12-14"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34820 (2018-12-14)|La Gaceta 34820]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34820 (2018-12-14) - Políticas del Sector Hídrico +4|La Gaceta 34820]]"
 paginas: "A. 30 - 32"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181214-34820/download"
@@ -21,7 +21,7 @@ huella: "7665692002c99bc8"
 | Tipo de acto | Decreto |
 | Número | PCM-076-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34820 (2018-12-14)\|La Gaceta 34820]] del 2018-12-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34820 (2018-12-14) - Políticas del Sector Hídrico +4\|La Gaceta 34820]] del 2018-12-14 |
 | Páginas | A. 30 - 32 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

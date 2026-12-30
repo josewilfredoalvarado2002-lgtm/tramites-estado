@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-109-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35738
 gaceta_fecha: "2021-10-05"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35738 (2021-10-05)|La Gaceta 35738]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35738 (2021-10-05) - Obligación de información a la SAPP +4|La Gaceta 35738]]"
 paginas: "A. 12 - 16"
 sumario: "Decreto Ejecutivo número PCM-109-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211005-35738/download"
@@ -21,7 +21,7 @@ huella: "8e5d350244d793be"
 | Tipo de acto | Decreto |
 | Número | PCM-109-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35738 (2021-10-05)\|La Gaceta 35738]] del 2021-10-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35738 (2021-10-05) - Obligación de información a la SAPP +4\|La Gaceta 35738]] del 2021-10-05 |
 | Páginas | A. 12 - 16 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-109-2021 |
 

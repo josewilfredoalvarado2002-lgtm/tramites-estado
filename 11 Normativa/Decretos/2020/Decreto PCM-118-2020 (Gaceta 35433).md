@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-118-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35433
 gaceta_fecha: "2020-11-18"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35433 (2020-11-18)|La Gaceta 35433]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35433 (2020-11-18) - Reforma Decreto PCM-109-2020, emergencia +2|La Gaceta 35433]]"
 paginas: "A. 9 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201118-35433/download"
@@ -21,7 +21,7 @@ huella: "b19024cd3a166bb6"
 | Tipo de acto | Decreto |
 | Número | PCM-118-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35433 (2020-11-18)\|La Gaceta 35433]] del 2020-11-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35433 (2020-11-18) - Reforma Decreto PCM-109-2020, emergencia +2\|La Gaceta 35433]] del 2020-11-18 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

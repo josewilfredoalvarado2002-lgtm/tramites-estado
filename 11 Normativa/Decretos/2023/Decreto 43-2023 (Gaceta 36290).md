@@ -6,7 +6,7 @@ titulo: "DECRETO No. 43-2023"
 emisor: "Poder Legislativo"
 gaceta_numero: 36290
 gaceta_fecha: "2023-07-25"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36290 (2023-07-25)|La Gaceta 36290]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36290 (2023-07-25) - Derogación Decreto 57-2020, Procesal Penal +2|La Gaceta 36290]]"
 paginas: "A. 35 - 44"
 sumario: "Decretos Nos. 38-2023, 43-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230725-36290/download"
@@ -21,7 +21,7 @@ huella: "4ab038f16946ef61"
 | Tipo de acto | Decreto |
 | Número | 43-2023 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36290 (2023-07-25)\|La Gaceta 36290]] del 2023-07-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36290 (2023-07-25) - Derogación Decreto 57-2020, Procesal Penal +2\|La Gaceta 36290]] del 2023-07-25 |
 | Páginas | A. 35 - 44 |
 | Según el sumario de La Gaceta | Decretos Nos. 38-2023, 43-2023 |
 

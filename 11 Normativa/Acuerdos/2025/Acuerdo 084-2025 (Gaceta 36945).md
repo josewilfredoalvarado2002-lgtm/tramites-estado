@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 084-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 36945
 gaceta_fecha: "2025-09-18"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36945 (2025-09-18)|La Gaceta 36945]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36945 (2025-09-18) - Zona de Protección, Región de Occidente +5|La Gaceta 36945]]"
 paginas: "A. 17 - 18"
 sumario: "Acuerdos Nos. 077-2025, 082-2025,084-2025, 085-2025, 086-2025, 087-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250918-36945/download"
@@ -21,7 +21,7 @@ huella: "6e0db5ba0aa9e71a"
 | Tipo de acto | Acuerdo |
 | Número | 084-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36945 (2025-09-18)\|La Gaceta 36945]] del 2025-09-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36945 (2025-09-18) - Zona de Protección, Región de Occidente +5\|La Gaceta 36945]] del 2025-09-18 |
 | Páginas | A. 17 - 18 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 077-2025, 082-2025,084-2025, 085-2025, 086-2025, 087-2025 |
 

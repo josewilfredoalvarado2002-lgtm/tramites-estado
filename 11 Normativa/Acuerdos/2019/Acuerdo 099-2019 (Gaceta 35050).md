@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 099-2019"
 emisor: "Secretaría de Derechos Humanos"
 gaceta_numero: 35050
 gaceta_fecha: "2019-09-16"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35050 (2019-09-16)|La Gaceta 35050]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35050 (2019-09-16) - Reforma Decreto Ejecutivo 007-2019 +5|La Gaceta 35050]]"
 paginas: "A. 8 - 9"
 sumario: "Acuerdo No. 099-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190916-35050/download"
@@ -21,7 +21,7 @@ huella: "77abdbde197a89be"
 | Tipo de acto | Acuerdo |
 | Número | 099-2019 |
 | Emisor | Secretaría de Derechos Humanos |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35050 (2019-09-16)\|La Gaceta 35050]] del 2019-09-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35050 (2019-09-16) - Reforma Decreto Ejecutivo 007-2019 +5\|La Gaceta 35050]] del 2019-09-16 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Acuerdo No. 099-2019 |
 

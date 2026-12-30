@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 177-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36628
 gaceta_fecha: "2024-09-02"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36628 (2024-09-02)|La Gaceta 36628]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36628 (2024-09-02) - Nombramientos y cancelaciones (12)|La Gaceta 36628]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ejecutivos Nos. 174-2024, 176-2024, 177-2024, 179-2024, 181-2024, 182-2024, 184-2024 y 192-2024."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240902-36628/download"
@@ -21,7 +21,7 @@ huella: "034f224d325e8876"
 | Tipo de acto | Acuerdo |
 | Número | 177-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36628 (2024-09-02)\|La Gaceta 36628]] del 2024-09-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36628 (2024-09-02) - Nombramientos y cancelaciones (12)\|La Gaceta 36628]] del 2024-09-02 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 174-2024, 176-2024, 177-2024, 179-2024, 181-2024, 182-2024, 184-2024 y 192-2024. |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33520
 gaceta_fecha: "2014-09-01"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33520 (2014-09-01)|La Gaceta 33520]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33520 (2014-09-01) - Trabajos catastrales en siete zonas +1|La Gaceta 33520]]"
 paginas: "A. 1 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140901-33520/download"
@@ -21,7 +21,7 @@ huella: "35f9345639151470"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33520 (2014-09-01)\|La Gaceta 33520]] del 2014-09-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33520 (2014-09-01) - Trabajos catastrales en siete zonas +1\|La Gaceta 33520]] del 2014-09-01 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

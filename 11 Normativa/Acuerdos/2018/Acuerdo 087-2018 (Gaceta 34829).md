@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 087-2018"
 emisor: "Agencia de Regulación Sanitaria (ARSA)"
 gaceta_numero: 34829
 gaceta_fecha: "2018-12-26"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34829 (2018-12-26)|La Gaceta 34829]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34829 (2018-12-26) - Reglamento de Estructura Orgánica de ARSA +1|La Gaceta 34829]]"
 paginas: "A. 2 - 12"
 sumario: "Acuerdo número: 841-2018; AGENCIA DE REGULACIÓN SANITARIA - ARSA: Acuerdo número: 087-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181226-34829/download"
@@ -21,7 +21,7 @@ huella: "e2c777170bc99841"
 | Tipo de acto | Acuerdo |
 | Número | 087-2018 |
 | Emisor | Agencia de Regulación Sanitaria (ARSA) |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34829 (2018-12-26)\|La Gaceta 34829]] del 2018-12-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34829 (2018-12-26) - Reglamento de Estructura Orgánica de ARSA +1\|La Gaceta 34829]] del 2018-12-26 |
 | Páginas | A. 2 - 12 |
 | Según el sumario de La Gaceta | Acuerdo número: 841-2018; AGENCIA DE REGULACIÓN SANITARIA - ARSA: Acuerdo número: 087-2018 |
 

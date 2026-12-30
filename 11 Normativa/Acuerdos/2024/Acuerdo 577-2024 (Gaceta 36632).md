@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 577-2024"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36632
 gaceta_fecha: "2024-09-06"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36632 (2024-09-06)|La Gaceta 36632]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36632 (2024-09-06) - Política Presupuestaria 2025|La Gaceta 36632]]"
 paginas: "A. 1 - 36"
 sumario: "Acuerdo No. 577-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240906-36632/download"
@@ -21,7 +21,7 @@ huella: "e37fe0507db6656c"
 | Tipo de acto | Acuerdo |
 | Número | 577-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36632 (2024-09-06)\|La Gaceta 36632]] del 2024-09-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36632 (2024-09-06) - Política Presupuestaria 2025\|La Gaceta 36632]] del 2024-09-06 |
 | Páginas | A. 1 - 36 |
 | Según el sumario de La Gaceta | Acuerdo No. 577-2024 |
 

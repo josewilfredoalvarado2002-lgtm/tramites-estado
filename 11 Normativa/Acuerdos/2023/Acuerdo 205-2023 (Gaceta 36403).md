@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 205-2023"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36403
 gaceta_fecha: "2023-12-07"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36403 (2023-12-07)|La Gaceta 36403]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36403 (2023-12-07) - Reglamento Unidad de Ventas Aeronáuticas +3|La Gaceta 36403]]"
 paginas: "A. 12"
 sumario: "Acuerdos Ejecutivos Nos. 203-2023,204-2023, 205-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231207-36403/download"
@@ -21,7 +21,7 @@ huella: "266cfec7327ae7d9"
 | Tipo de acto | Acuerdo |
 | Número | 205-2023 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36403 (2023-12-07)\|La Gaceta 36403]] del 2023-12-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36403 (2023-12-07) - Reglamento Unidad de Ventas Aeronáuticas +3\|La Gaceta 36403]] del 2023-12-07 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 203-2023,204-2023, 205-2023 |
 

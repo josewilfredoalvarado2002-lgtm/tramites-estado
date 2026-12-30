@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 35299
 gaceta_fecha: "2020-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35299 (2020-06-30)|La Gaceta 35299]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35299 (2020-06-30) - Comercialización de madera de pino +2|La Gaceta 35299]]"
 paginas: "A. 1 - 23"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200630-35299/download"
-extraido: "2026-11-14"
-huella: "4abf1af783fa74e1"
+extraido: "2026-12-28"
+huella: "647cbad42f311f37"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,15 +21,13 @@ huella: "4abf1af783fa74e1"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35299 (2020-06-30)\|La Gaceta 35299]] del 2020-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35299 (2020-06-30) - Comercialización de madera de pino +2\|La Gaceta 35299]] del 2020-06-30 |
 | Páginas | A. 1 - 23 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
 
-Energía Eléctrica
-
-CREE
+Comisión Reguladora de Energía Eléctrica CREE
 
 ACUERDO CREE-071 COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA.
 
@@ -41,7 +39,7 @@ Que mediante Resolución CREE-016 esta Comisión aprobó del Reglamento para el 
 
 Que para reflejar de manera más precisa y completa en la tarifa los costos en que incurre la ENEE para suministrar electricidad a sus clientes, incluyendo, como manda la Ley General de la Industria Eléctrica, los costos derivados de los contratos de suministro que dicha empresa ha suscrito, así como el resultado de las transacciones del Mercado de Oportunidad, se modificó el reglamento antes referido por medio del Acuerdo CREE-065 del 24 de junio de 2020.
 
-En virtud de los impactos de la pandemia del COVID-19 que aún se manifiestan a nivel internacional y nacional, la CREE ha seguido de cerca la evolución de los elementos que impactan en los costos de producción de energía eléctrica, especialmente los costos asociados a los combustibles. En ese sentido, tales Sección A Decretos y Acuerdos COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA CREE Acuerdos CREE-071, CREE-072 A. 1 - 23 AGENCIA DE REGULACIÓN SANITARIA (ARSA) Acuerdo No. 012-2020 A. 24-33 INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, AREAS PROTEGIDAS Y VIDA SILVESTRE (ICF) Acuerdo No. 023-2018 A. 34-40 precios han mostrado una alta volatilidad que los ha llevado a precios históricamente bajos e incrementos importantes que posteriormente se reducen.
+En virtud de los impactos de la pandemia del COVID-19 que aún se manifiestan a nivel internacional y nacional, la CREE ha seguido de cerca la evolución de los elementos que impactan en los costos de producción de energía eléctrica, especialmente los costos asociados a los combustibles. En ese sentido, tales SUMARIO Sección A Decretos y Acuerdos COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA CREE Acuerdos CREE-071, CREE-072 A. 1 - 23 AGENCIA DE REGULACIÓN SANITARIA (ARSA) Acuerdo No. 012-2020 A. 24-33 INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, AREAS PROTEGIDAS Y VIDA SILVESTRE (ICF) Acuerdo No. 023-2018 A. 34-40 precios han mostrado una alta volatilidad que los ha llevado a precios históricamente bajos e incrementos importantes que posteriormente se reducen.
 
 Que los análisis llevados a cabo muestran que el precio del “HFO 3% S”, combustible principal para la generación de energía eléctrica, fue definido a un valor de USD 23.36 por barril.
 

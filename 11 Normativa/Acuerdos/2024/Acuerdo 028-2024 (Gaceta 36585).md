@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 028-2024"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 36585
 gaceta_fecha: "2024-07-13"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36585 (2024-07-13)|La Gaceta 36585]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36585 (2024-07-13) - Plan de Manejo, Refugio Cuyamel|La Gaceta 36585]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 028-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240713-36585/download"
@@ -21,7 +21,7 @@ huella: "1eb5e28557540e3d"
 | Tipo de acto | Acuerdo |
 | Número | 028-2024 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36585 (2024-07-13)\|La Gaceta 36585]] del 2024-07-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36585 (2024-07-13) - Plan de Manejo, Refugio Cuyamel\|La Gaceta 36585]] del 2024-07-13 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 028-2024 |
 

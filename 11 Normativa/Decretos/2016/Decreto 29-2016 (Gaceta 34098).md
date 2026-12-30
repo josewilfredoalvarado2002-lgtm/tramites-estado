@@ -6,7 +6,7 @@ titulo: "DECRETO No. 29-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34098
 gaceta_fecha: "2016-07-29"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34098 (2016-07-29)|La Gaceta 34098]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34098 (2016-07-29) - Contrato de energía 097-2015 +1|La Gaceta 34098]]"
 paginas: "A. 1 - 49"
 sumario: "Decreto No. 29-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160729-34098/download"
@@ -21,7 +21,7 @@ huella: "29cbe0375ccf084d"
 | Tipo de acto | Decreto |
 | Número | 29-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34098 (2016-07-29)\|La Gaceta 34098]] del 2016-07-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34098 (2016-07-29) - Contrato de energía 097-2015 +1\|La Gaceta 34098]] del 2016-07-29 |
 | Páginas | A. 1 - 49 |
 | Según el sumario de La Gaceta | Decreto No. 29-2016 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 121-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34143
 gaceta_fecha: "2016-09-21"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34143 (2016-09-21)|La Gaceta 34143]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34143 (2016-09-21) - Reglamento de la Flota Vehicular del Estado +1|La Gaceta 34143]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 121-2016.TRIBUNAL SUPREMO ELECTORAL: Acuerdo No. 005-2016CertificaciónALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160921-34143/download"
@@ -21,7 +21,7 @@ huella: "e3977a4e8e475600"
 | Tipo de acto | Decreto |
 | Número | 121-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34143 (2016-09-21)\|La Gaceta 34143]] del 2016-09-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34143 (2016-09-21) - Reglamento de la Flota Vehicular del Estado +1\|La Gaceta 34143]] del 2016-09-21 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 121-2016.TRIBUNAL SUPREMO ELECTORAL: Acuerdo No. 005-2016CertificaciónALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL |
 

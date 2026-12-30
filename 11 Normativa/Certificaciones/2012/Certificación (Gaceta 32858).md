@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 32858
 gaceta_fecha: "2012-06-28"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32858 (2012-06-28)|La Gaceta 32858]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32858 (2012-06-28) - Personalidad Centro Cultural Sampedrano +4|La Gaceta 32858]]"
 paginas: "A. 5 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120628-32858/download"
@@ -21,7 +21,7 @@ huella: "53357e909567359d"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32858 (2012-06-28)\|La Gaceta 32858]] del 2012-06-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32858 (2012-06-28) - Personalidad Centro Cultural Sampedrano +4\|La Gaceta 32858]] del 2012-06-28 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

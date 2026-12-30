@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 128-2022"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 35920
 gaceta_fecha: "2022-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35920 (2022-05-11)|La Gaceta 35920]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35920 (2022-05-11) - Gastos de instalación, Oficina de Ginebra +3|La Gaceta 35920]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdos Nos. 128-2022, 174-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220511-35920/download"
@@ -21,7 +21,7 @@ huella: "bdd0aa078b440641"
 | Tipo de acto | Acuerdo |
 | Número | 128-2022 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35920 (2022-05-11)\|La Gaceta 35920]] del 2022-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35920 (2022-05-11) - Gastos de instalación, Oficina de Ginebra +3\|La Gaceta 35920]] del 2022-05-11 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 128-2022, 174-2022 |
 

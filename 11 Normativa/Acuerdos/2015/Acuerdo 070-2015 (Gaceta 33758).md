@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 070-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33758
 gaceta_fecha: "2015-06-17"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33758 (2015-06-17)|La Gaceta 33758]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33758 (2015-06-17) - Etiquetado de cilindros de GLP +2|La Gaceta 33758]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 070-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150617-33758/download"
@@ -21,7 +21,7 @@ huella: "fecea7b11fa02d80"
 | Tipo de acto | Acuerdo |
 | Número | 070-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33758 (2015-06-17)\|La Gaceta 33758]] del 2015-06-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33758 (2015-06-17) - Etiquetado de cilindros de GLP +2\|La Gaceta 33758]] del 2015-06-17 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 070-2015 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-045-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35575
 gaceta_fecha: "2021-04-18"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35575 (2021-04-18)|La Gaceta 35575]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35575 (2021-04-18) - Prórroga de restricción de derechos|La Gaceta 35575]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-045-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210418-35575/download"
@@ -21,7 +21,7 @@ huella: "ab1742dd6d36fa43"
 | Tipo de acto | Decreto |
 | Número | PCM-045-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35575 (2021-04-18)\|La Gaceta 35575]] del 2021-04-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35575 (2021-04-18) - Prórroga de restricción de derechos\|La Gaceta 35575]] del 2021-04-18 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-045-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 032-DP-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37120
 gaceta_fecha: "2026-04-18"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37120 (2026-04-18)|La Gaceta 37120]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37120 (2026-04-18) - Representantes del sector turismo, CANATURH +1|La Gaceta 37120]]"
 paginas: "A. 1 - 9"
 sumario: "Acuerdo Ejecutivo No. 032-DP-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260418-37120/download"
@@ -21,7 +21,7 @@ huella: "42ce6e9b2d0142f1"
 | Tipo de acto | Acuerdo |
 | Número | 032-DP-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37120 (2026-04-18)\|La Gaceta 37120]] del 2026-04-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37120 (2026-04-18) - Representantes del sector turismo, CANATURH +1\|La Gaceta 37120]] del 2026-04-18 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 032-DP-2026 |
 

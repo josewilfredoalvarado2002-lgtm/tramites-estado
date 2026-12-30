@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 34055
 gaceta_fecha: "2016-06-09"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34055 (2016-06-09)|La Gaceta 34055]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34055 (2016-06-09) - Modificación concesión de Palmerola +1|La Gaceta 34055]]"
 paginas: "A. 10 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160609-34055/download"
@@ -21,7 +21,7 @@ huella: "0d8b6dda33e30e1c"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34055 (2016-06-09)\|La Gaceta 34055]] del 2016-06-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34055 (2016-06-09) - Modificación concesión de Palmerola +1\|La Gaceta 34055]] del 2016-06-09 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

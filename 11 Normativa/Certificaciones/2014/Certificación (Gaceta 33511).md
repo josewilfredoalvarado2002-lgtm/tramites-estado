@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33511
 gaceta_fecha: "2014-08-21"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33511 (2014-08-21)|La Gaceta 33511]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33511 (2014-08-21) - Personalidad jurídica agua Talpetate|La Gaceta 33511]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140821-33511/download"
@@ -21,7 +21,7 @@ huella: "403c29b1ab63dbc4"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33511 (2014-08-21)\|La Gaceta 33511]] del 2014-08-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33511 (2014-08-21) - Personalidad jurídica agua Talpetate\|La Gaceta 33511]] del 2014-08-21 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

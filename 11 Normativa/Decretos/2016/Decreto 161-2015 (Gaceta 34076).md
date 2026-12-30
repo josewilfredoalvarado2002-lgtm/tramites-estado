@@ -6,7 +6,7 @@ titulo: "DECRETO No. 161-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 34076
 gaceta_fecha: "2016-07-04"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34076 (2016-07-04)|La Gaceta 34076]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34076 (2016-07-04) - Reglamento Consejo de Seguridad Vial +6|La Gaceta 34076]]"
 paginas: "A. 23 - 24"
 sumario: "Decretos Nos. 50-2016, (AMNISTIA VEHICULAR)53-2016, 161-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160704-34076/download"
@@ -21,7 +21,7 @@ huella: "ec44b56fa57d320e"
 | Tipo de acto | Decreto |
 | Número | 161-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34076 (2016-07-04)\|La Gaceta 34076]] del 2016-07-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34076 (2016-07-04) - Reglamento Consejo de Seguridad Vial +6\|La Gaceta 34076]] del 2016-07-04 |
 | Páginas | A. 23 - 24 |
 | Según el sumario de La Gaceta | Decretos Nos. 50-2016, (AMNISTIA VEHICULAR)53-2016, 161-2015 |
 

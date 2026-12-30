@@ -6,7 +6,7 @@ titulo: "DECRETO No. 77-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33169
 gaceta_fecha: "2013-07-06"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33169 (2013-07-06)|La Gaceta 33169]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33169 (2013-07-06) - Reglamento Condecoraciones de Bomberos +4|La Gaceta 33169]]"
 paginas: "A. 1 - 11"
 sumario: "Decreto No. 77-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130706-33169/download"
@@ -21,7 +21,7 @@ huella: "cc2420d4ffc15111"
 | Tipo de acto | Decreto |
 | Número | 77-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33169 (2013-07-06)\|La Gaceta 33169]] del 2013-07-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33169 (2013-07-06) - Reglamento Condecoraciones de Bomberos +4\|La Gaceta 33169]] del 2013-07-06 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | Decreto No. 77-2013 |
 

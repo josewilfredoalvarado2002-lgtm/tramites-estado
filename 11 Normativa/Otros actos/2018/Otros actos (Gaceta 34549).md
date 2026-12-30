@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34549
 gaceta_fecha: "2018-01-23"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34549 (2018-01-23)|La Gaceta 34549]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34549 (2018-01-23) - Salario mínimo 2018 +1|La Gaceta 34549]]"
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180123-34549/download"
-extraido: "2026-11-15"
-huella: "172b920ffce98406"
+extraido: "2026-12-28"
+huella: "b5c295c2b3f0a6e7"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,13 +21,13 @@ huella: "172b920ffce98406"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34549 (2018-01-23)\|La Gaceta 34549]] del 2018-01-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34549 (2018-01-23) - Salario mínimo 2018 +1\|La Gaceta 34549]] del 2018-01-23 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
 
-Seguridad Social Acuerdo ejecutivo No. STSS-003-2018 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+Secretaría de Trabajo y Seguridad Social Acuerdo ejecutivo No. STSS-003-2018 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
 
 CONSIDERANDO: Que la Constitución de la República y las leyes laborales vigentes garantizan el derecho de todo trabajador a devengar un salario mínimo, teniendo en cuenta que es un ingreso esencial para él y su familia, elemento importante del costo de producción para los empleadores y una parte considerable en la economía nacional.
 

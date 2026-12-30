@@ -6,7 +6,7 @@ titulo: "ACUERDO No. FGR-17-2014"
 emisor: "Ministerio Público"
 gaceta_numero: 33501
 gaceta_fecha: "2014-08-09"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33501 (2014-08-09)|La Gaceta 33501]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33501 (2014-08-09) - Reglamento Pruebas de Confianza del MP +3|La Gaceta 33501]]"
 paginas: "A. 11 - 28"
 sumario: "Acuerdo No. FGR-17-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140809-33501/download"
@@ -21,7 +21,7 @@ huella: "dfa84e224974d8fd"
 | Tipo de acto | Acuerdo |
 | Número | FGR-17-2014 |
 | Emisor | Ministerio Público |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33501 (2014-08-09)\|La Gaceta 33501]] del 2014-08-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33501 (2014-08-09) - Reglamento Pruebas de Confianza del MP +3\|La Gaceta 33501]] del 2014-08-09 |
 | Páginas | A. 11 - 28 |
 | Según el sumario de La Gaceta | Acuerdo No. FGR-17-2014. |
 

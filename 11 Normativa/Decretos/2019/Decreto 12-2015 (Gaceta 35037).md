@@ -6,7 +6,7 @@ titulo: "DECRETO No. 12-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 35037
 gaceta_fecha: "2019-08-31"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35037 (2019-08-31)|La Gaceta 35037]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35037 (2019-08-31) - Contratos de energía 268 y 262-2014 (3)|La Gaceta 35037]]"
 paginas: "A. 4 - 65"
 sumario: "Decretos Nos. 37-2019, 12-2015, 66-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190831-35037/download"
@@ -21,7 +21,7 @@ huella: "13e9824d068f71fd"
 | Tipo de acto | Decreto |
 | Número | 12-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35037 (2019-08-31)\|La Gaceta 35037]] del 2019-08-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35037 (2019-08-31) - Contratos de energía 268 y 262-2014 (3)\|La Gaceta 35037]] del 2019-08-31 |
 | Páginas | A. 4 - 65 |
 | Según el sumario de La Gaceta | Decretos Nos. 37-2019, 12-2015, 66-2016 |
 

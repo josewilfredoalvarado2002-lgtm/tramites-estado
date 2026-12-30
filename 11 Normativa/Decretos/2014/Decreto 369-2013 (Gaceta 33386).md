@@ -6,12 +6,12 @@ titulo: "DECRETO No. 369-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33386
 gaceta_fecha: "2014-03-22"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33386 (2014-03-22)|La Gaceta 33386]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33386 (2014-03-22) - Contratos de fideicomiso de COALIANZA|La Gaceta 33386]]"
 paginas: "A. 1 - 164"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140322-33386/download"
-extraido: "2026-11-15"
-huella: "5adfac551bccf8f9"
+extraido: "2026-12-28"
+huella: "f08fa01e14a78201"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 369-2013
@@ -21,13 +21,21 @@ huella: "5adfac551bccf8f9"
 | Tipo de acto | Decreto |
 | Número | 369-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33386 (2014-03-22)\|La Gaceta 33386]] del 2014-03-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33386 (2014-03-22) - Contratos de fideicomiso de COALIANZA\|La Gaceta 33386]] del 2014-03-22 |
 | Páginas | A. 1 - 164 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
 
-PCM-009-2014, PCM-007-2014, PCM-010-2014, PCM-001-2014, PCM-008-2014, PCM-013-2014.
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que de conformidad con lo previsto en el Artículo 13 numeral 1) de la Ley de Promoción de la Alianza Público-Privada, le corresponde a la Comisión para la Promoción de la Alianza Público-Privada (COALIANZA) de forma exclusiva la gestión de los procesos de contratación que permitan la participación público-privada en la ejecución, desarrollo y administración de obras y servicios públicos de interés para el Estado.
+
+CONSIDERANDO: Que de conformidad con el
+
+Artículo 49 de la Ley de Promoción y Protección de las Inversiones, la Comisión para la Promoción de la Alianza Público-Privada (COALIANZA), se encuentra autorizada para constituir Fideicomisos con un fiduciario o sindicación de fiduciarios para el estudio, desarrollo, financiamiento y/u operación de Proyectos de Asociación Público-Privada.
+
+CONSIDERANDO: Que de conformidad con lo previsto en el Artículo 11 de la Ley para la Promoción de la Alianza Público-Privada, se obtuvo la autorización previa del Presidente de la República en Consejo de Ministros de los Contratos objeto de aprobación, según consta en los Decretos Ejecutivos Números PCM-059-2013, PCM-006-2014, PCM-014-2014, PCM-047-2013, PCM-005-2014, PCM-009-2014, PCM-007-2014, PCM-010-2014, PCM-001-2014, PCM-008-2014, PCM-013-2014.
 
 CONSIDERANDO: Que para este Congreso Nacional se hace necesaria la aprobación de los contratos antes relacionados, como los vehículos idóneos para la ejecución, desarrollo y operación de los Proyectos en mención, los cuales buscan identificar sistemas más eficientes para prestar servicios en las áreas de energía, infraestructura, aeroportuarios y marítimos, telecomunicaciones, reducción de pérdidas e identificación de nuevas fuentes de recursos hídricos, contando con el aporte del Estado en aquellos proyectos que su modelo económico financiero lo requiera.
 
@@ -1527,7 +1535,7 @@ El proyecto incluirá todos los trabajos preliminares, pavimentación, señaliza
 
 1.1.5.1 Mapa de Ubicación de Intersección 27 calle S.E.
 
-La intersección 27 calle se encuentra localizado entre la 27 calle sur-este y el segundo anillo periférico de San Pedro Sula. A 1.1.5.2 Diseño Propuesto de Intercambiador 27 calle S.E.
+La intersección 27 calle se encuentra localizado entre la 27 calle sur-este y el segundo anillo periférico de San Pedro Sula. A mediaciones de ZIP SAN JOSE 1.1.5.2 Diseño Propuesto de Intercambiador 27 calle S.E.
 
 1.1.5.3 Duración de la obra Construcción de Paso a desnivel 27 calle S.E. 12 meses 1.1.5.4 Costo de la obra Construcción del Paso a desnivel 27 calle S.E. L. 62,083,589 1.1.6 Intercambiador El Polvorín El intercambiador El Polvorín brindará una solución en la intersección actual entre la Boulevard del Este (Autopista al Aeropuerto) y 33 Calle S.E. el cual es la calle que conecta el Boulevard del Sur con el Boulevard del Este.
 
@@ -1625,7 +1633,9 @@ Actualmente el Boulevard del Norte es un tipo de carretera principal, de terreno
 
 El Proyecto contempla la ampliación del boulevard a seis (6) carriles manteniendo la característica de tipo de vía principal con un tipo de superficie de rodadura de concreto hidráulico, contando con una longitud de 4,866.29 m de alineamiento derecho y 4,889.03 m de alineamiento izquierdo aproximadamente, con un ancho total de sección calzada de 12.0 m. ancho de mediana variable, ancho de acera de 2.0 m. y ancho del derecho de vía aproximadamente de 40 m. Con esto se pretende solventar los problemas de congestionamiento vial existente haciendo uso de todos los criterios y especificaciones requeridas para obtener un diseño adecuado que pueda satisfacer la demanda actual y proyectada de vehículos y peatones que utilizan la ruta.
 
-1.2.3.1 Mapa de Ubicación del Boulevard del Norte Boulevard del Norte tramo Puente Bermejo - caseta de peaje norte con una longitud de 4.8 km. aproximadamente, en la 1.2.3.2 Sección Típica Propuesta 1.2.3.3 Duración de la obra Ampliación del Boulevard del Norte 1.2.3.4 Costo de la obra Construcción del Ampliación del Boulevard del Norte L. 111,402,327 1.2.4 Ampliación y Puesta a Punto Estadio Olímpico – El Polvorín El proyecto se encuentra ubicado en la 33 calle Sur-Este de la ciudad de San Pedro Sula. El tramo inicia en el boulevard de 500 m aproximadamente que tiene su inicio en la intersección de la 33 calle sur-este y el segundo anillo periférico y termina en la intersección del Boulevard del Este carretera al aeropuerto. En este sentido, nos estaremos refiriendo a este tramo como Estadio Olímpico - Polvorín.
+1.2.3.1 Mapa de Ubicación del Boulevard del Norte Boulevard del Norte tramo Puente Bermejo - caseta de peaje norte con una longitud de 4.8 km. aproximadamente, en la ciudad de San Pedro Sula, Cortés.
+
+1.2.3.2 Sección Típica Propuesta 1.2.3.3 Duración de la obra Ampliación del Boulevard del Norte 1.2.3.4 Costo de la obra Construcción del Ampliación del Boulevard del Norte L. 111,402,327 1.2.4 Ampliación y Puesta a Punto Estadio Olímpico – El Polvorín El proyecto se encuentra ubicado en la 33 calle Sur-Este de la ciudad de San Pedro Sula. El tramo inicia en el boulevard de 500 m aproximadamente que tiene su inicio en la intersección de la 33 calle sur-este y el segundo anillo periférico y termina en la intersección del Boulevard del Este carretera al aeropuerto. En este sentido, nos estaremos refiriendo a este tramo como Estadio Olímpico - Polvorín.
 
 Actualmente el tramo contiene 2 carriles de ida y vuelta y alto grado de congestionamiento vehicular pesado y liviano, debido a la existencia de grandes bodegas de contenedores industriales y la importancia de la 33 calle S.E.
 
@@ -1705,7 +1715,9 @@ Actualmente no existe un en este sector del Río Blanco y la construcción del m
 
 Actualmente el puente sobre Río Blanco está compuesto por dos puentes con un tipo de superficie de rodadura de Concreto Hidráulico contando con 4 carriles, 2 en cada sentido y con longitud de aproximada de 100m. El puente requiere ser ampliado para ser adecuado a la ampliación que se va a realizar en el boulevard del norte a seis (6) carriles y la puesta a punto del puesto ya existente.
 
-El Proyecto contempla la ampliación del puente a seis (6) carriles manteniendo la característica de tipo de carretera principal 1.3.2.1 Mapa de Ubicación 1.3.2.2 Duración de la obra Ampliación sobre Río Blanco 12 meses Reparación y Puesta a Punto Puente sobre Río Blanco 7 meses 1.3.2.3 Costo de la obra Ampliación sobre Río Blanco L. 52,219,841 Reparación y Puesta a Punto Puente sobre Río Blanco L. 5,802,205 1.4 SOLUCIONES DE RETORNO Todas las soluciones de retorno incluirán todos los trabajos preliminares, pavimentación, señalización, componentes eléctricos, obras complementarias y todas aquellas actividades necesarias para la correcta construcción y operación, haciendo uso de todos los criterios y especificaciones requeridas para obtener un diseño adecuado que pueda satisfacer la demanda actual y proyectada de vehículos y peatones que utilizan la ruta.
+El Proyecto contempla la ampliación del puente a seis (6) carriles manteniendo la característica de tipo de carretera principal de tipo de superficie de rodadura de concreto hidráulico.
+
+1.3.2.1 Mapa de Ubicación 1.3.2.2 Duración de la obra Ampliación sobre Río Blanco 12 meses Reparación y Puesta a Punto Puente sobre Río Blanco 7 meses 1.3.2.3 Costo de la obra Ampliación sobre Río Blanco L. 52,219,841 Reparación y Puesta a Punto Puente sobre Río Blanco L. 5,802,205 1.4 SOLUCIONES DE RETORNO Todas las soluciones de retorno incluirán todos los trabajos preliminares, pavimentación, señalización, componentes eléctricos, obras complementarias y todas aquellas actividades necesarias para la correcta construcción y operación, haciendo uso de todos los criterios y especificaciones requeridas para obtener un diseño adecuado que pueda satisfacer la demanda actual y proyectada de vehículos y peatones que utilizan la ruta.
 
 Las soluciones de retornos contarán con conceptos de obra y sin que sea limitativo los siguientes:
 

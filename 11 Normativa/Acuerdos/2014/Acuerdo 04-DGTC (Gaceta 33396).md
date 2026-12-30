@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 04-DGTC"
 emisor: "No consta en la fuente"
 gaceta_numero: 33396
 gaceta_fecha: "2014-04-03"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33396 (2014-04-03)|La Gaceta 33396]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33396 (2014-04-03) - Supresión de visas de turista con Perú|La Gaceta 33396]]"
 paginas: "A. 1 - 11"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140403-33396/download"
@@ -21,7 +21,7 @@ huella: "89d6a38bfecec803"
 | Tipo de acto | Acuerdo |
 | Número | 04-DGTC |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33396 (2014-04-03)\|La Gaceta 33396]] del 2014-04-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33396 (2014-04-03) - Supresión de visas de turista con Perú\|La Gaceta 33396]] del 2014-04-03 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

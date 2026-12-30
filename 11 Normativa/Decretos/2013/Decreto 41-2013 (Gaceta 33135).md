@@ -6,12 +6,12 @@ titulo: "DECRETO No. 41-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33135
 gaceta_fecha: "2013-05-28"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33135 (2013-05-28)|La Gaceta 33135]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33135 (2013-05-28) - Protocolo de Nagoya, recursos genéticos|La Gaceta 33135]]"
 paginas: "A. 1 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130528-33135/download"
-extraido: "2026-11-15"
-huella: "a3e7360bcbccebf5"
+extraido: "2026-12-28"
+huella: "8f863b314157cd90"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 41-2013
@@ -21,11 +21,27 @@ huella: "a3e7360bcbccebf5"
 | Tipo de acto | Decreto |
 | Número | 41-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33135 (2013-05-28)\|La Gaceta 33135]] del 2013-05-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33135 (2013-05-28) - Protocolo de Nagoya, recursos genéticos\|La Gaceta 33135]] del 2013-05-28 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
+
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que mediante el Acuerdo No. 21- DGTC, de fecha 9 de octubre de 2012, el Poder Ejecutivo aprobó el “PROTOCOLO DE NAGOYA SOBRE ACCESO A LOS RECURSOS GENÉTICOS Y PARTICIPACIÓN JUSTA Y EQUITATIVA EN LOS BENEFICIOS QUE SE DERIVEN DE SU UTILIZACIÓN AL CONVENIO SOBRE LA DIVERSIDAD BIOLÓGICA.”
+
+CONSIDERANDO: Que mediante Artículo 205 atribución
+
+\30) de la Constitución de la República, corresponde a este Congreso Nacional, aprobar o improbar los tratados internacionales que el Poder Ejecutivo haya celebrado.
+
+POR TANTO:
+
+DECRETA:
+
+#### Artículo 1
+
+ARTÍCULO 1.- Aprobar en todas y cada una de sus partes el Acuerdo No. 21-DGTC, de fecha 9 de octubre de 2012, enviado por el Poder Ejecutivo a través de la Secretaría de Estado en el Despacho de Relaciones Exteriores, mismo que contiene el “PROTOCOLO DE NAGOYA SOBRE ACCESO A LOS RECURSOS GENÉTICOS Y PARTICIPACIÓN JUSTA Y EQUITATIVA EN LOS BENEFICIOS QUE SE DERIVEN DE SU UTILIZACIÓN AL CONVENIO SOBRE DIVERSIDAD BIOLÓGICA” de fecha 29 de octubre de 2010, suscrito en la ciudad de Nagoya, Japón, y que literalmente dice:
 
 “SECRETARÍA DE RELACIONES EXTERIORES DE LA REPÚBLICA DE HONDURAS, ACUERDO No. 21-DGTC Tegucigalpa, M.D.C., 09 de octubre de 2012, EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA. CONSIDERANDO: Que el Protocolo de Nagoya, fue adoptado por la Conferencia de las Partes en el Convenio de Diversidad Biológica en su décima reunión, el 29 de Octubre de 2010 en Nagoya, Japón. CONSIDERANDO:
 

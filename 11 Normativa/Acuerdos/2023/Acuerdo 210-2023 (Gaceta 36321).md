@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 210-2023"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36321
 gaceta_fecha: "2023-08-30"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36321 (2023-08-30)|La Gaceta 36321]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36321 (2023-08-30) - Reglamento Mesa de Presupuesto y Género +3|La Gaceta 36321]]"
 paginas: "A. 8 - 12"
 sumario: "Acuerdo Número 210-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230830-36321/download"
@@ -21,7 +21,7 @@ huella: "35b0a9c1caf3a979"
 | Tipo de acto | Acuerdo |
 | Número | 210-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36321 (2023-08-30)\|La Gaceta 36321]] del 2023-08-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36321 (2023-08-30) - Reglamento Mesa de Presupuesto y Género +3\|La Gaceta 36321]] del 2023-08-30 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Número 210-2023 |
 

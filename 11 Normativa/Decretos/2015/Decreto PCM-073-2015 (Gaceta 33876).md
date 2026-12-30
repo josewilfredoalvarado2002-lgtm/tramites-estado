@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-073-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33876
 gaceta_fecha: "2015-11-06"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33876 (2015-11-06)|La Gaceta 33876]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33876 (2015-11-06) - Clausura de la Comisión Nacional de Energía +6|La Gaceta 33876]]"
 paginas: "A. 21 - 24"
 sumario: "Acuerdo Ejecutivo Número 076-2015.Decretos Ejecutivos Nos.: PCM-071-2015, PCM-072-2015 y PCM-073-2015. A.16-23"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151106-33876/download"
@@ -21,7 +21,7 @@ huella: "058889c2c65c82c3"
 | Tipo de acto | Decreto |
 | Número | PCM-073-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33876 (2015-11-06)\|La Gaceta 33876]] del 2015-11-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33876 (2015-11-06) - Clausura de la Comisión Nacional de Energía +6\|La Gaceta 33876]] del 2015-11-06 |
 | Páginas | A. 21 - 24 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 076-2015.Decretos Ejecutivos Nos.: PCM-071-2015, PCM-072-2015 y PCM-073-2015. A.16-23 |
 

@@ -6,12 +6,12 @@ titulo: "ACUERDO No. 21-2012"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32845
 gaceta_fecha: "2012-06-13"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32845 (2012-06-13)|La Gaceta 32845]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32845 (2012-06-13) - Precios de los combustibles (3)|La Gaceta 32845]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 21-2012, 24-2012 y 530-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120613-32845/download"
-extraido: "2026-11-15"
-huella: "f17aed99ab546563"
+extraido: "2026-12-28"
+huella: "98ff67e1b6872a64"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 21-2012
@@ -21,11 +21,21 @@ huella: "f17aed99ab546563"
 | Tipo de acto | Acuerdo |
 | Número | 21-2012 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32845 (2012-06-13)\|La Gaceta 32845]] del 2012-06-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32845 (2012-06-13) - Precios de los combustibles (3)\|La Gaceta 32845]] del 2012-06-13 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 21-2012, 24-2012 y 530-2011. |
 
 ## Texto
+
+Tegucigalpa, municipio del Distrito Central, 17 de febrero de 2012 LA SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INDUSTRIA Y COMERCIO
+
+CONSIDERANDO: Que mediante Decreto Ejecutivo número PCM-02-2007 de fecha 13 de enero del 2007 y sus reformas, se estableció el “Sistema de Precios Paridad de Importación”, como el mecanismo automático para determinar los Precios Máximos de Venta al Consumidor Final de los Combustibles Derivados del Petróleo.
+
+CONSIDERANDO: Que es necesario ajustar el mecanismo de fijación de precios de los combustibles derivados del petróleo de conformidad al Decreto Ejecutivo No. PCM-M-37-2009 del 15 de diciembre de 2009.
+
+CONSIDERANDO: Que el Acuerdo Ejecutivo No. 016-2008 del 09 de abril del año 2008 faculta a la Secretaría de Estado en los Despachos de Industria y Comercio, revisar y modificar cada una de las variables del Sistema antes citado, cuando lo considere oportuno y conveniente.
+
+CONSIDERANDO: Que de conformidad con el Decreto No. 94-83 de mayo de 1983, el Poder Ejecutivo está facultado para revisar la estructura de precios de los combustibles derivados del petróleo conforme a las variables externas e internas con el objeto de facilitar el suministro, almacenamiento y distribución de los combustibles derivados del petróleo.
 
 CONSIDERANDO: Que es necesario facilitar y garantizar el suministro, almacenamiento y distribución de los combustibles derivados del petróleo y a la vez perfeccionar el sistema de precios que asegure que el país y los consumidores paguen precios competitivos sin menoscabo de los intereses de los integrantes de las cadenas de suministros.
 

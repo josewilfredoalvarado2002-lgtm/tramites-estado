@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Tribunal Supremo Electoral Políticas (veintidós (22) de mayo de 2013) los Partidos"
 gaceta_numero: 33145
 gaceta_fecha: "2013-06-08"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33145 (2013-06-08)|La Gaceta 33145]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33145 (2013-06-08) - Traspaso de terreno por la SAG +3|La Gaceta 33145]]"
 paginas: "A. 4 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130608-33145/download"
@@ -21,7 +21,7 @@ huella: "3c8b264da600fc85"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Tribunal Supremo Electoral Políticas (veintidós (22) de mayo de 2013) los Partidos |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33145 (2013-06-08)\|La Gaceta 33145]] del 2013-06-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33145 (2013-06-08) - Traspaso de terreno por la SAG +3\|La Gaceta 33145]] del 2013-06-08 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

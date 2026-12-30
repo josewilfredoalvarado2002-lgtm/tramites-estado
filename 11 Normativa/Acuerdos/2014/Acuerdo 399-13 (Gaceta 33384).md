@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 399-13"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33384
 gaceta_fecha: "2014-03-20"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33384 (2014-03-20)|La Gaceta 33384]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33384 (2014-03-20) - Addendum al Convenio de granos básicos +4|La Gaceta 33384]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 355-2013, 399-13, 430-13, A-900-13 y 1459-12."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140320-33384/download"
@@ -21,7 +21,7 @@ huella: "2e0be16a17a35def"
 | Tipo de acto | Acuerdo |
 | Número | 399-13 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33384 (2014-03-20)\|La Gaceta 33384]] del 2014-03-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33384 (2014-03-20) - Addendum al Convenio de granos básicos +4\|La Gaceta 33384]] del 2014-03-20 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 355-2013, 399-13, 430-13, A-900-13 y 1459-12. |
 

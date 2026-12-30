@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 027-DP-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37106
 gaceta_fecha: "2026-03-28"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37106 (2026-03-28)|La Gaceta 37106]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37106 (2026-03-28) - Ley de Empleo a Tiempo Parcial +5|La Gaceta 37106]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 027-DP-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260328-37106/download"
@@ -21,7 +21,7 @@ huella: "752a87bb6cdc7ca3"
 | Tipo de acto | Acuerdo |
 | Número | 027-DP-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37106 (2026-03-28)\|La Gaceta 37106]] del 2026-03-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37106 (2026-03-28) - Ley de Empleo a Tiempo Parcial +5\|La Gaceta 37106]] del 2026-03-28 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 027-DP-2026 |
 

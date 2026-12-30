@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-097-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35716
 gaceta_fecha: "2021-09-12"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35716 (2021-09-12)|La Gaceta 35716]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35716 (2021-09-12) - Prórroga de restricción de derechos|La Gaceta 35716]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-097-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210912-35716/download"
@@ -21,7 +21,7 @@ huella: "94fa5e4c9d5a74a9"
 | Tipo de acto | Decreto |
 | Número | PCM-097-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35716 (2021-09-12)\|La Gaceta 35716]] del 2021-09-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35716 (2021-09-12) - Prórroga de restricción de derechos\|La Gaceta 35716]] del 2021-09-12 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-097-2021 |
 

@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34509
 gaceta_fecha: "2017-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34509 (2017-12-05)|La Gaceta 34509]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34509 (2017-12-05) - Suspensión de garantías por seis días +1|La Gaceta 34509]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171205-34509/download"
-extraido: "2026-11-15"
-huella: "22fb81c07a8ea12a"
+extraido: "2026-12-28"
+huella: "e33f50902e05bdcb"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,15 +21,13 @@ huella: "22fb81c07a8ea12a"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34509 (2017-12-05)\|La Gaceta 34509]] del 2017-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34509 (2017-12-05) - Suspensión de garantías por seis días +1\|La Gaceta 34509]] del 2017-12-05 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
 
-Acuerdo EJECUTIVO 013-2017
-
-EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA,
+Secretaría de Seguridad Acuerdo EJECUTIVO 013-2017 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA,
 
 CONSIDERANDO: Que el Presidente de la República tiene a su cargo la suprema dirección y coordinación de la Administración Pública Centralizada y Descentralizada, la administración general de Estado y, por ende, dirigir la política económica y financiera del mismo, pudiendo actuar por sí o en Consejo de Ministros.
 

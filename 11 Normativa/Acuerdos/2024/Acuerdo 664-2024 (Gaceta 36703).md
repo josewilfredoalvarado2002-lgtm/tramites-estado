@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 664-2024"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36703
 gaceta_fecha: "2024-11-30"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36703 (2024-11-30)|La Gaceta 36703]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36703 (2024-11-30) - Reforma Norma Técnica de la Sangre +3|La Gaceta 36703]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Ejecutivos Números 664-2024,669-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241130-36703/download"
@@ -21,7 +21,7 @@ huella: "5440858e1e56ff81"
 | Tipo de acto | Acuerdo |
 | Número | 664-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36703 (2024-11-30)\|La Gaceta 36703]] del 2024-11-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36703 (2024-11-30) - Reforma Norma Técnica de la Sangre +3\|La Gaceta 36703]] del 2024-11-30 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números 664-2024,669-2024 |
 

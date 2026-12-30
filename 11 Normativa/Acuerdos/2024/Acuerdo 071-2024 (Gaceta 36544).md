@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 071-2024"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36544
 gaceta_fecha: "2024-05-27"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36544 (2024-05-27)|La Gaceta 36544]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36544 (2024-05-27) - Licencias de importación de cebolla|La Gaceta 36544]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ministerial No. 071-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240527-36544/download"
@@ -21,7 +21,7 @@ huella: "6bb41c3479a22b43"
 | Tipo de acto | Acuerdo |
 | Número | 071-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36544 (2024-05-27)\|La Gaceta 36544]] del 2024-05-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36544 (2024-05-27) - Licencias de importación de cebolla\|La Gaceta 36544]] del 2024-05-27 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 071-2024 |
 

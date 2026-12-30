@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO PCM 068-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33562
 gaceta_fecha: "2014-10-23"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33562 (2014-10-23)|La Gaceta 33562]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33562 (2014-10-23) - Reforma Código Penal, artículos 116 y otros +4|La Gaceta 33562]]"
 paginas: "A. 3 - 4"
 sumario: "Decretos Ejecutivos Nos.: PCM 068-2014, PCM-070-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141023-33562/download"
@@ -21,7 +21,7 @@ huella: "eeddba2ef3ea60cf"
 | Tipo de acto | Decreto |
 | Número | 068-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33562 (2014-10-23)\|La Gaceta 33562]] del 2014-10-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33562 (2014-10-23) - Reforma Código Penal, artículos 116 y otros +4\|La Gaceta 33562]] del 2014-10-23 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.: PCM 068-2014, PCM-070-2014. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0624-ARSA-2026"
 emisor: "Agencia de Regulación Sanitaria (ARSA)"
 gaceta_numero: 37321
 gaceta_fecha: "2026-12-15"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37321 (2026-12-15)|La Gaceta 37321]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37321 (2026-12-15) - Ascensos en las Fuerzas Armadas +12|La Gaceta 37321]]"
 paginas: "A. 20 - 23"
 sumario: "Acuerdo No. 0624-ARSA-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261215-37321/download"
@@ -21,7 +21,7 @@ huella: "a1455953fcaf07a6"
 | Tipo de acto | Acuerdo |
 | Número | 0624-ARSA-2026 |
 | Emisor | Agencia de Regulación Sanitaria (ARSA) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37321 (2026-12-15)\|La Gaceta 37321]] del 2026-12-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37321 (2026-12-15) - Ascensos en las Fuerzas Armadas +12\|La Gaceta 37321]] del 2026-12-15 |
 | Páginas | A. 20 - 23 |
 | Según el sumario de La Gaceta | Acuerdo No. 0624-ARSA-2026 |
 

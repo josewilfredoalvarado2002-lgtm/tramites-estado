@@ -6,7 +6,7 @@ titulo: "DECRETO No. 69-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35024
 gaceta_fecha: "2019-08-16"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35024 (2019-08-16)|La Gaceta 35024]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35024 (2019-08-16) - Reglamento de Desfiles Patrios +10|La Gaceta 35024]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdos Números 069-2019 y 070-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190816-35024/download"
@@ -21,7 +21,7 @@ huella: "15b5159fbcc9314b"
 | Tipo de acto | Decreto |
 | Número | 69-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35024 (2019-08-16)\|La Gaceta 35024]] del 2019-08-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35024 (2019-08-16) - Reglamento de Desfiles Patrios +10\|La Gaceta 35024]] del 2019-08-16 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Números 069-2019 y 070-2019 |
 

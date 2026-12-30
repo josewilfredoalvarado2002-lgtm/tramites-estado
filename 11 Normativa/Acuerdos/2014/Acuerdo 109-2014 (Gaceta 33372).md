@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 109-2014"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33372
 gaceta_fecha: "2014-03-06"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33372 (2014-03-06)|La Gaceta 33372]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33372 (2014-03-06) - Ley Superintendencia Pruebas de Confianza +4|La Gaceta 33372]]"
 paginas: "A. 10 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140306-33372/download"
@@ -21,7 +21,7 @@ huella: "2c4a000209136b68"
 | Tipo de acto | Acuerdo |
 | Número | 109-2014 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33372 (2014-03-06)\|La Gaceta 33372]] del 2014-03-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33372 (2014-03-06) - Ley Superintendencia Pruebas de Confianza +4\|La Gaceta 33372]] del 2014-03-06 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

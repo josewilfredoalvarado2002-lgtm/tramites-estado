@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 004-2018"
 emisor: "Secretaría de Recursos Naturales, Ambiente y Minas"
 gaceta_numero: 34614
 gaceta_fecha: "2018-04-12"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34614 (2018-04-12)|La Gaceta 34614]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34614 (2018-04-12) - Gastos de representación 2018 +1|La Gaceta 34614]]"
 paginas: "A. 27 - 28"
 sumario: "Acuerdo Ejecutivo No. 004-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180412-34614/download"
@@ -21,7 +21,7 @@ huella: "62fe6e29f06dfb53"
 | Tipo de acto | Acuerdo |
 | Número | 004-2018 |
 | Emisor | Secretaría de Recursos Naturales, Ambiente y Minas |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34614 (2018-04-12)\|La Gaceta 34614]] del 2018-04-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34614 (2018-04-12) - Gastos de representación 2018 +1\|La Gaceta 34614]] del 2018-04-12 |
 | Páginas | A. 27 - 28 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 004-2018 |
 

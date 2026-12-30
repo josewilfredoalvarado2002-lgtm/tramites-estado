@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 021-A-2013"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL,ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 33283
 gaceta_fecha: "2013-11-20"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33283 (2013-11-20)|La Gaceta 33283]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33283 (2013-11-20) - Ayuda económica por única vez +2|La Gaceta 33283]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Número 021-A-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131120-33283/download"
@@ -21,7 +21,7 @@ huella: "517130a6ea20fb2f"
 | Tipo de acto | Acuerdo |
 | Número | 021-A-2013 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL,ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33283 (2013-11-20)\|La Gaceta 33283]] del 2013-11-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33283 (2013-11-20) - Ayuda económica por única vez +2\|La Gaceta 33283]] del 2013-11-20 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número 021-A-2013. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO C.D. SENASA 002-2017"
 emisor: "SECRETARÍA DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34371
 gaceta_fecha: "2017-06-22"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34371 (2017-06-22)|La Gaceta 34371]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34371 (2017-06-22) - Reforma Reglamento de Tasas del SENASA +1|La Gaceta 34371]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo C.D. SENASA 002-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170622-34371/download"
@@ -21,7 +21,7 @@ huella: "d1ff04e277be6095"
 | Tipo de acto | Acuerdo |
 | Número | 002-2017 |
 | Emisor | SECRETARÍA DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34371 (2017-06-22)\|La Gaceta 34371]] del 2017-06-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34371 (2017-06-22) - Reforma Reglamento de Tasas del SENASA +1\|La Gaceta 34371]] del 2017-06-22 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo C.D. SENASA 002-2017 |
 

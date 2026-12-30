@@ -6,7 +6,7 @@ titulo: "DECRETO No. 64-2022"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36025
 gaceta_fecha: "2022-09-10"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36025 (2022-09-10)|La Gaceta 36025]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36025 (2022-09-10) - Contrato paso a desnivel, Fuerzas Armadas|La Gaceta 36025]]"
 paginas: "A. 760"
 sumario: "Decreto No. 64-2022Contratos Nos. 0450/GLA/AMDC/2021,0500/GLA/AMDC/2021, 0459/GLA/AMDC/2021, 0490/GLA/AMDC/2021,0458/GLA/AMDC/2021, 0491/GLA/AMDC/2021, 0466/GLA/AMDC/2021, 0786/GLA/AMDC/2021, 1175/GLA/AMDC/2021, 1335/GLA/AMDC/2021, 1470/GLA/AMDC/2021, 0941/GLCSI/AMDC/2019, 0544/GLA/AMDC/2021, 1336/GLA/AMDC/2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220910-36025/download"
@@ -21,7 +21,7 @@ huella: "c02cad63b485941d"
 | Tipo de acto | Decreto |
 | Número | 64-2022 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36025 (2022-09-10)\|La Gaceta 36025]] del 2022-09-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36025 (2022-09-10) - Contrato paso a desnivel, Fuerzas Armadas\|La Gaceta 36025]] del 2022-09-10 |
 | Páginas | A. 760 |
 | Según el sumario de La Gaceta | Decreto No. 64-2022Contratos Nos. 0450/GLA/AMDC/2021,0500/GLA/AMDC/2021, 0459/GLA/AMDC/2021, 0490/GLA/AMDC/2021,0458/GLA/AMDC/2021, 0491/GLA/AMDC/2021, 0466/GLA/AMDC/2021, 0786/GLA/AMDC/2021, 1175/GLA/AMDC/2021, 1335/GLA/AMDC/2021, 1470/GLA/AMDC/2021, 0941/GLCSI/AMDC/2019, 0544/GLA/AMDC/2021, 1336/GLA/AMDC/2021 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 17-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35586
 gaceta_fecha: "2021-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35586 (2021-04-29)|La Gaceta 35586]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35586 (2021-04-29) - Ley Especial de Vacunas y Tratamientos +2|La Gaceta 35586]]"
 paginas: "A. 6 - 9"
 sumario: "Decreto No. 17-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210429-35586/download"
@@ -21,7 +21,7 @@ huella: "0074008f68d2d5cd"
 | Tipo de acto | Decreto |
 | Número | 17-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35586 (2021-04-29)\|La Gaceta 35586]] del 2021-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35586 (2021-04-29) - Ley Especial de Vacunas y Tratamientos +2\|La Gaceta 35586]] del 2021-04-29 |
 | Páginas | A. 6 - 9 |
 | Según el sumario de La Gaceta | Decreto No. 17-2021 |
 

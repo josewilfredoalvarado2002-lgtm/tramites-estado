@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 43-A-2015"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33928
 gaceta_fecha: "2016-01-08"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33928 (2016-01-08)|La Gaceta 33928]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33928 (2016-01-08) - Reforma Decreto PCM-02-2007, combustibles +1|La Gaceta 33928]]"
 paginas: "A. 1"
 sumario: "Acuerdo No. 43-A-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160108-33928/download"
@@ -21,7 +21,7 @@ huella: "fafc9aa6fbcf2891"
 | Tipo de acto | Acuerdo |
 | Número | 43-A-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33928 (2016-01-08)\|La Gaceta 33928]] del 2016-01-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33928 (2016-01-08) - Reforma Decreto PCM-02-2007, combustibles +1\|La Gaceta 33928]] del 2016-01-08 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo No. 43-A-2015. |
 

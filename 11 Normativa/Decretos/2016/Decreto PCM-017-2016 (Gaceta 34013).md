@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-017-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34013
 gaceta_fecha: "2016-04-21"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34013 (2016-04-21)|La Gaceta 34013]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34013 (2016-04-21) - Reglamento de Vivienda de Interés Social +1|La Gaceta 34013]]"
 paginas: "A. 16 - 20"
 sumario: "Decreto Ejecutivo Número PCM-017-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160421-34013/download"
@@ -21,7 +21,7 @@ huella: "e1dc22573aedeb32"
 | Tipo de acto | Decreto |
 | Número | PCM-017-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34013 (2016-04-21)\|La Gaceta 34013]] del 2016-04-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34013 (2016-04-21) - Reglamento de Vivienda de Interés Social +1\|La Gaceta 34013]] del 2016-04-21 |
 | Páginas | A. 16 - 20 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-017-2016 |
 

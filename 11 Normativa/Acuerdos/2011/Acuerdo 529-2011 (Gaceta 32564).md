@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 529-2011"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 32564
 gaceta_fecha: "2011-07-11"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32564 (2011-07-11)|La Gaceta 32564]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32564 (2011-07-11) - Tarifa de transporte en clase ejecutiva +1|La Gaceta 32564]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo No. 529-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110711-32564/download"
@@ -21,7 +21,7 @@ huella: "72d9b2c1f2baa6c5"
 | Tipo de acto | Acuerdo |
 | Número | 529-2011 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32564 (2011-07-11)\|La Gaceta 32564]] del 2011-07-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32564 (2011-07-11) - Tarifa de transporte en clase ejecutiva +1\|La Gaceta 32564]] del 2011-07-11 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 529-2011. |
 

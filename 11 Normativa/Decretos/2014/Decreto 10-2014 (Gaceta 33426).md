@@ -6,7 +6,7 @@ titulo: "DECRETO No. 10-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33426
 gaceta_fecha: "2014-05-14"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33426 (2014-05-14)|La Gaceta 33426]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33426 (2014-05-14) - Préstamo BID 3103-BL-HO +2|La Gaceta 33426]]"
 paginas: "A. 1 - 24"
 sumario: "PODER LEGISLATIVO10-2014 Decreta: Aprobar en todas y cada una de las partes el Contrato de Préstamo No. 3103/BL-HO, suscrito el 19 de diciembre de 2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140514-33426/download"
@@ -21,7 +21,7 @@ huella: "0476987a2dae0222"
 | Tipo de acto | Decreto |
 | Número | 10-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33426 (2014-05-14)\|La Gaceta 33426]] del 2014-05-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33426 (2014-05-14) - Préstamo BID 3103-BL-HO +2\|La Gaceta 33426]] del 2014-05-14 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO10-2014 Decreta: Aprobar en todas y cada una de las partes el Contrato de Préstamo No. 3103/BL-HO, suscrito el 19 de diciembre de 2013. |
 

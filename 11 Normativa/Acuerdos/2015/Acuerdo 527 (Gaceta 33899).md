@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 527"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33899
 gaceta_fecha: "2015-12-03"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33899 (2015-12-03)|La Gaceta 33899]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33899 (2015-12-03) - Financiamiento del BID +2|La Gaceta 33899]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos Números: 527 y 532."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151203-33899-2/download"
@@ -21,7 +21,7 @@ huella: "408605e68487f624"
 | Tipo de acto | Acuerdo |
 | Número | 527 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33899 (2015-12-03)\|La Gaceta 33899]] del 2015-12-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33899 (2015-12-03) - Financiamiento del BID +2\|La Gaceta 33899]] del 2015-12-03 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números: 527 y 532. |
 

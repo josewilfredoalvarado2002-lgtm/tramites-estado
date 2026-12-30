@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 110-2019"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 35032
 gaceta_fecha: "2019-08-26"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35032 (2019-08-26)|La Gaceta 35032]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35032 (2019-08-26) - Presupuesto 2019 de MiAmbiente +10|La Gaceta 35032]]"
 paginas: "A. 8 - 10"
 sumario: "Acuerdos Nos. 106-2019, 110-2019, 1192019, 120-2019, 122-2019, 123-2019, 124-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190826-35032/download"
@@ -21,7 +21,7 @@ huella: "0bc43e5227b0e7b2"
 | Tipo de acto | Acuerdo |
 | Número | 110-2019 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35032 (2019-08-26)\|La Gaceta 35032]] del 2019-08-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35032 (2019-08-26) - Presupuesto 2019 de MiAmbiente +10\|La Gaceta 35032]] del 2019-08-26 |
 | Páginas | A. 8 - 10 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 106-2019, 110-2019, 1192019, 120-2019, 122-2019, 123-2019, 124-2019 |
 

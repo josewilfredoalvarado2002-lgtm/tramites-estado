@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 430-2021"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35818
 gaceta_fecha: "2022-01-10"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35818 (2022-01-10)|La Gaceta 35818]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35818 (2022-01-10) - Prórroga de contingentes arancelarios +3|La Gaceta 35818]]"
 paginas: "A. 1"
 sumario: "Acuerdos Nos. 430-2021, 431-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220110-35818/download"
@@ -21,7 +21,7 @@ huella: "32b375545fc9a4a4"
 | Tipo de acto | Acuerdo |
 | Número | 430-2021 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35818 (2022-01-10)\|La Gaceta 35818]] del 2022-01-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35818 (2022-01-10) - Prórroga de contingentes arancelarios +3\|La Gaceta 35818]] del 2022-01-10 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 430-2021, 431-2021 |
 

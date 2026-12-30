@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-048-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35123
 gaceta_fecha: "2019-12-13"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35123 (2019-12-13)|La Gaceta 35123]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35123 (2019-12-13) - Reglamento de Valores Gubernamentales +5|La Gaceta 35123]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-048-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191213-35123/download"
@@ -21,7 +21,7 @@ huella: "af2bf04434f479f3"
 | Tipo de acto | Decreto |
 | Número | PCM-048-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35123 (2019-12-13)\|La Gaceta 35123]] del 2019-12-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35123 (2019-12-13) - Reglamento de Valores Gubernamentales +5\|La Gaceta 35123]] del 2019-12-13 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-048-2019 |
 

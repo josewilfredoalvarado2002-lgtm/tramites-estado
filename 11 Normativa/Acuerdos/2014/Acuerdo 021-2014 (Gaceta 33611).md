@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 021-2014"
 emisor: "INSTITUTO NACIONAL DE CONSERVACION Y DESARROLLOFORESTAL, AREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 33611
 gaceta_fecha: "2014-12-19"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33611 (2014-12-19)|La Gaceta 33611]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33611 (2014-12-19) - Zona de regularización, área forestal +1|La Gaceta 33611]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo Número 021-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141219-33611/download"
@@ -21,7 +21,7 @@ huella: "a6a835251e51fd92"
 | Tipo de acto | Acuerdo |
 | Número | 021-2014 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACION Y DESARROLLOFORESTAL, AREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33611 (2014-12-19)\|La Gaceta 33611]] del 2014-12-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33611 (2014-12-19) - Zona de regularización, área forestal +1\|La Gaceta 33611]] del 2014-12-19 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Número 021-2014. |
 

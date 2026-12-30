@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO 574-2014"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33535
 gaceta_fecha: "2014-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33535 (2014-09-19)|La Gaceta 33535]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33535 (2014-09-19) - Ampliación presupuestaria 2014|La Gaceta 33535]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140919-33535/download"
@@ -21,7 +21,7 @@ huella: "dcca773011df2f28"
 | Tipo de acto | Decreto |
 | Número | 574-2014 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33535 (2014-09-19)\|La Gaceta 33535]] del 2014-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33535 (2014-09-19) - Ampliación presupuestaria 2014\|La Gaceta 33535]] del 2014-09-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

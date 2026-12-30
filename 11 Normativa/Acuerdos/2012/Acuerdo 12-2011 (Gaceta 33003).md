@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 12-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33003
 gaceta_fecha: "2012-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33003 (2012-12-18)|La Gaceta 33003]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33003 (2012-12-18) - Dispensas de edictos matrimoniales (4)|La Gaceta 33003]]"
 paginas: "A. 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121218-33003/download"
@@ -21,7 +21,7 @@ huella: "71dab9e30426dc0e"
 | Tipo de acto | Acuerdo |
 | Número | 12-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33003 (2012-12-18)\|La Gaceta 33003]] del 2012-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33003 (2012-12-18) - Dispensas de edictos matrimoniales (4)\|La Gaceta 33003]] del 2012-12-18 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

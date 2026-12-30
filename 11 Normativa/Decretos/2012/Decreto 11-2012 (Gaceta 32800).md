@@ -6,7 +6,7 @@ titulo: "DECRETO No. 11-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32800
 gaceta_fecha: "2012-04-20"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32800 (2012-04-20)|La Gaceta 32800]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32800 (2012-04-20) - Contrato pavimentación colonia San Francisco|La Gaceta 32800]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 11-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120420-32800/download"
@@ -21,7 +21,7 @@ huella: "798050f47c7c4c42"
 | Tipo de acto | Decreto |
 | Número | 11-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32800 (2012-04-20)\|La Gaceta 32800]] del 2012-04-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32800 (2012-04-20) - Contrato pavimentación colonia San Francisco\|La Gaceta 32800]] del 2012-04-20 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 11-2012. |
 

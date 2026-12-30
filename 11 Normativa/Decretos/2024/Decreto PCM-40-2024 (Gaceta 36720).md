@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 40-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36720
 gaceta_fecha: "2024-12-20"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36720 (2024-12-20)|La Gaceta 36720]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36720 (2024-12-20) - Alivio a préstamos de vivienda, BANHPROVI +1|La Gaceta 36720]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241220-36720-2/download"
@@ -21,7 +21,7 @@ huella: "e49e3e0d1ba935ab"
 | Tipo de acto | Decreto |
 | Número | PCM-40-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36720 (2024-12-20)\|La Gaceta 36720]] del 2024-12-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36720 (2024-12-20) - Alivio a préstamos de vivienda, BANHPROVI +1\|La Gaceta 36720]] del 2024-12-20 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

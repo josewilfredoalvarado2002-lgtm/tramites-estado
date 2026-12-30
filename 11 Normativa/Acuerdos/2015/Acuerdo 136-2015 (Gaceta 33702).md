@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 136-2015"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33702
 gaceta_fecha: "2015-04-10"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33702 (2015-04-10)|La Gaceta 33702]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33702 (2015-04-10) - Licencias y aumentos de personal +4|La Gaceta 33702]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: 134-2015, 136-2015, 139-2015 y 1790-F-2014. A. 1-3"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150410-33702/download"
@@ -21,7 +21,7 @@ huella: "81bdd204089df512"
 | Tipo de acto | Acuerdo |
 | Número | 136-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33702 (2015-04-10)\|La Gaceta 33702]] del 2015-04-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33702 (2015-04-10) - Licencias y aumentos de personal +4\|La Gaceta 33702]] del 2015-04-10 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 134-2015, 136-2015, 139-2015 y 1790-F-2014. A. 1-3 |
 

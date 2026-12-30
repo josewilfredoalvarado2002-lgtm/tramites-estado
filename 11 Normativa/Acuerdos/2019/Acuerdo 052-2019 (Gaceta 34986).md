@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 052-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34986
 gaceta_fecha: "2019-07-03"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34986 (2019-07-03)|La Gaceta 34986]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34986 (2019-07-03) - Contingente de maíz amarillo +2|La Gaceta 34986]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo número 052-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190703-34986/download"
@@ -21,7 +21,7 @@ huella: "6ec8652c2319b54c"
 | Tipo de acto | Acuerdo |
 | Número | 052-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34986 (2019-07-03)\|La Gaceta 34986]] del 2019-07-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34986 (2019-07-03) - Contingente de maíz amarillo +2\|La Gaceta 34986]] del 2019-07-03 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo número 052-2019 |
 

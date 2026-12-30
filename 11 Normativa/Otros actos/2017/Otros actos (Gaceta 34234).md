@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34234
 gaceta_fecha: "2017-01-09"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34234 (2017-01-09)|La Gaceta 34234]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34234 (2017-01-09) - Formularios de concesiones mineras +3|La Gaceta 34234]]"
 paginas: "A. 1 - 57"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170109-34234/download"
-extraido: "2026-11-15"
-huella: "3c649cdf8fbdca73"
+extraido: "2026-12-28"
+huella: "15810e348d92a3eb"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,7 +21,7 @@ huella: "3c649cdf8fbdca73"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34234 (2017-01-09)\|La Gaceta 34234]] del 2017-01-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34234 (2017-01-09) - Formularios de concesiones mineras +3\|La Gaceta 34234]] del 2017-01-09 |
 | Páginas | A. 1 - 57 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
@@ -777,7 +777,7 @@ Al finalizar el proceso de muestreo se debe completar el registro utilizando el 
 
 ANEXO A
 
-Figuras de referencia para masas de 30 gramos (muestras duplicadas) o 50 gramos (muestras triplicadas) A.1 Cuarteo en duplicado: Primera muestra A. 2 Cuarteo en duplicado: Segunda muestra A.3 Cuarteo en triplicado: Primera muestra A.4 Cuarteo en triplicado: Segunda muestra A.5 Cuarteo en triplicado: Tercera muestra Iniciales del Solicitante Código de Expediente Día Fecha Hora Lugar del Muestreo Código de Expediente Número de Lote a Exponer Iniciales del Solicitante OBSERVACIONES: Cualquier información sobre situaciones presentadas durante el muestreo que puedan incidir en los resultados analíticos y en general toda observación que se considere relevante.
+Figuras de referencia para masas de 30 gramos (muestras duplicadas) o 50 gramos (muestras triplicadas) A.1 Cuarteo en duplicado: Primera muestra A. 2 Cuarteo en duplicado: Segunda muestra A.3 Cuarteo en triplicado: Primera muestra A.4 Cuarteo en triplicado: Segunda muestra A.5 Cuarteo en triplicado: Tercera muestra Iniciales del Solicitante Código de Expediente Número de Lote a Exponer Día Fecha Hora Lugar del Muestreo Código de Expediente Número de Lote a Exponer Iniciales del Solicitante OBSERVACIONES: Cualquier información sobre situaciones presentadas durante el muestreo que puedan incidir en los resultados analíticos y en general toda observación que se considere relevante.
 
 ANEXOS:
 

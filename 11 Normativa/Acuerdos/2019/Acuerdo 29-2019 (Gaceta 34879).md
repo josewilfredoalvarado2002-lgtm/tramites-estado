@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 29-2019"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34879
 gaceta_fecha: "2019-02-23"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34879 (2019-02-23)|La Gaceta 34879]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34879 (2019-02-23) - Reglamento de la Cadena de Naranja +2|La Gaceta 34879]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdo No. 29-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190223-34879/download"
@@ -21,7 +21,7 @@ huella: "cb968b7bbced3659"
 | Tipo de acto | Acuerdo |
 | Número | 29-2019 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34879 (2019-02-23)\|La Gaceta 34879]] del 2019-02-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34879 (2019-02-23) - Reglamento de la Cadena de Naranja +2\|La Gaceta 34879]] del 2019-02-23 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 29-2019 |
 

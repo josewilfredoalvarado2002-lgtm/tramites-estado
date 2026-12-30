@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-43-2023"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 36228
 gaceta_fecha: "2023-05-15"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36228 (2023-05-15)|La Gaceta 36228]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36228 (2023-05-15) - Delegaciones (5)|La Gaceta 36228]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdos Nos. SEN-11-2023, SEN-232023, SEN-25-2023, SEN-37-2023, SEN41-2023, SEN-43-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230515-36228/download"
@@ -21,7 +21,7 @@ huella: "b5673ef4da36dc26"
 | Tipo de acto | Acuerdo |
 | Número | SEN-43-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36228 (2023-05-15)\|La Gaceta 36228]] del 2023-05-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36228 (2023-05-15) - Delegaciones (5)\|La Gaceta 36228]] del 2023-05-15 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SEN-11-2023, SEN-232023, SEN-25-2023, SEN-37-2023, SEN41-2023, SEN-43-2023 |
 

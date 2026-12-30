@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34913
 gaceta_fecha: "2019-04-04"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34913 (2019-04-04)|La Gaceta 34913]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34913 (2019-04-04) - Personalidad agua Pashapa, Ocotepeque +1|La Gaceta 34913]]"
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190404-34913/download"
@@ -21,7 +21,7 @@ huella: "7de160cf0830522a"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34913 (2019-04-04)\|La Gaceta 34913]] del 2019-04-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34913 (2019-04-04) - Personalidad agua Pashapa, Ocotepeque +1\|La Gaceta 34913]] del 2019-04-04 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

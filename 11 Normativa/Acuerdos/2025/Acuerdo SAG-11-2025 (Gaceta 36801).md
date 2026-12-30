@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-11-2025"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36801
 gaceta_fecha: "2025-03-27"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36801 (2025-03-27)|La Gaceta 36801]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36801 (2025-03-27) - Delegación en Director Legal|La Gaceta 36801]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. SAG-11-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250327-36801/download"
@@ -21,7 +21,7 @@ huella: "77da850ff1e3ba3f"
 | Tipo de acto | Acuerdo |
 | Número | SAG-11-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36801 (2025-03-27)\|La Gaceta 36801]] del 2025-03-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36801 (2025-03-27) - Delegación en Director Legal\|La Gaceta 36801]] del 2025-03-27 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-11-2025 |
 

@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "01/2019"
 titulo: "ACUERDO No.01/2019.- Sesión No.3761 del 3 de enero de"
-emisor: "BANCO CENTRAL DE HONDURAS"
+emisor: "Banco Central de Honduras"
 gaceta_numero: 34844
 gaceta_fecha: "2019-01-14"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34844 (2019-01-14)|La Gaceta 34844]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34844 (2019-01-14) - Reforma Reglamento del Mercado de Divisas|La Gaceta 34844]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 01/2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190114-34844/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "61d03ec7e843b46c"
 ---
 <!-- portal:inicio -->
@@ -20,8 +20,8 @@ huella: "61d03ec7e843b46c"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 01/2019 |
-| Emisor | BANCO CENTRAL DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34844 (2019-01-14)\|La Gaceta 34844]] del 2019-01-14 |
+| Emisor | Banco Central de Honduras |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34844 (2019-01-14) - Reforma Reglamento del Mercado de Divisas\|La Gaceta 34844]] del 2019-01-14 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 01/2019 |
 

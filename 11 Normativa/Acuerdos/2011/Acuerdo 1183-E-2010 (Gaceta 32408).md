@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1183-E-2010"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32408
 gaceta_fecha: "2011-01-05"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32408 (2011-01-05)|La Gaceta 32408]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32408 (2011-01-05) - Papel membretado y sellos de Gobernación +11|La Gaceta 32408]]"
 paginas: "A. 5"
 sumario: "Acuerdos Nos.: 1286-2010, 1301-2010,1328-2010, 1329-2010, 1183-E-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110105-32408/download"
@@ -21,7 +21,7 @@ huella: "78eb7c75ba8a5f6a"
 | Tipo de acto | Acuerdo |
 | Número | 1183-E-2010 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32408 (2011-01-05)\|La Gaceta 32408]] del 2011-01-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32408 (2011-01-05) - Papel membretado y sellos de Gobernación +11\|La Gaceta 32408]] del 2011-01-05 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 1286-2010, 1301-2010,1328-2010, 1329-2010, 1183-E-2010. |
 

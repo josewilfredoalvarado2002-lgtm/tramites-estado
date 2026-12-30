@@ -6,12 +6,12 @@ titulo: "DECRETO No. 11-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33104
 gaceta_fecha: "2013-04-20"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33104 (2013-04-20)|La Gaceta 33104]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33104 (2013-04-20) - Suspensión de concesiones mineras +3|La Gaceta 33104]]"
 paginas: "A. 37 - 55"
 sumario: "PODER LEGISLATIVO24-2013 Decreta: Aprobar el Contrato No. 54-2012 relativo al “Suministro de Energía Eléctrica entre la Sociedad Honduran Green Power Corporation, S.A. de C.V., y la Empresa Nacional de Energía Eléctrica con Recursos Naturales. Decreto No. 11-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130420-33104/download"
-extraido: "2026-11-15"
-huella: "8831a09cf1b743cd"
+extraido: "2026-12-28"
+huella: "757b90977161e69e"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 11-2013
@@ -21,7 +21,7 @@ huella: "8831a09cf1b743cd"
 | Tipo de acto | Decreto |
 | Número | 11-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33104 (2013-04-20)\|La Gaceta 33104]] del 2013-04-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33104 (2013-04-20) - Suspensión de concesiones mineras +3\|La Gaceta 33104]] del 2013-04-20 |
 | Páginas | A. 37 - 55 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO24-2013 Decreta: Aprobar el Contrato No. 54-2012 relativo al “Suministro de Energía Eléctrica entre la Sociedad Honduran Green Power Corporation, S.A. de C.V., y la Empresa Nacional de Energía Eléctrica con Recursos Naturales. Decreto No. 11-2013. |
 
@@ -37,7 +37,7 @@ Artículo 70 del Decreto 17-2010.
 
 CONSIDERANDO: Que el objetivo del Proyecto es dotar a productores de la infraestructura adecuada para regar sus cultivos, con el propósito de asegurar una buena alimentación del ganado e intensificar, asimismo la producción de forrajes para mejorar el ingreso de las fincas participantes.
 
-CONSIDERANDO: Que de conformidad con el Artículo 205, numerales 19), y 36) de la Constitución de la República corresponde que lleven involucrados exenciones, incentivos y concesiones fiscales celebrados por el Poder Ejecutivo.
+CONSIDERANDO: Que de conformidad con el Artículo 205, numerales 19), y 36) de la Constitución de la República corresponde al Congreso Nacional aprobar o improbar los contratos y convenios que lleven involucrados exenciones, incentivos y concesiones fiscales celebrados por el Poder Ejecutivo.
 
 POR TANTO,
 

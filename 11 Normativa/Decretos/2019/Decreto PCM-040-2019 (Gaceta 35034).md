@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-040-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35034
 gaceta_fecha: "2019-08-28"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35034 (2019-08-28)|La Gaceta 35034]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35034 (2019-08-28) - Interés Nacional, proyectos de vivienda +3|La Gaceta 35034]]"
 paginas: "A. 5 - 12"
 sumario: "Acuerdo No. 0791-2019; DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA: Acuerdo Ejecutivo No. 188-2019; PODER EJECUTIVO: Decretos Ejecutivos números PCM-040-2019, 042-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190828-35034/download"
@@ -21,7 +21,7 @@ huella: "69938e9398d22fa8"
 | Tipo de acto | Decreto |
 | Número | PCM-040-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35034 (2019-08-28)\|La Gaceta 35034]] del 2019-08-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35034 (2019-08-28) - Interés Nacional, proyectos de vivienda +3\|La Gaceta 35034]] del 2019-08-28 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 0791-2019; DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA: Acuerdo Ejecutivo No. 188-2019; PODER EJECUTIVO: Decretos Ejecutivos números PCM-040-2019, 042-2019 |
 

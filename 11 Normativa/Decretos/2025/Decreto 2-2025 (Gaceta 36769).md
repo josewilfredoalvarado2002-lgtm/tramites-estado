@@ -6,7 +6,7 @@ titulo: "DECRETO No. 2-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 36769
 gaceta_fecha: "2025-02-18"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36769 (2025-02-18)|La Gaceta 36769]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36769 (2025-02-18) - Préstamo BCIE 2342|La Gaceta 36769]]"
 paginas: "A. 1 - 76"
 sumario: "Decreto No. 2-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250218-36769/download"
@@ -21,7 +21,7 @@ huella: "c86c98c029ead841"
 | Tipo de acto | Decreto |
 | Número | 2-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36769 (2025-02-18)\|La Gaceta 36769]] del 2025-02-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36769 (2025-02-18) - Préstamo BCIE 2342\|La Gaceta 36769]] del 2025-02-18 |
 | Páginas | A. 1 - 76 |
 | Según el sumario de La Gaceta | Decreto No. 2-2025 |
 

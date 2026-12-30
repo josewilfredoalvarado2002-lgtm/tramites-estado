@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 273-2025"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36905
 gaceta_fecha: "2025-08-01"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36905 (2025-08-01)|La Gaceta 36905]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36905 (2025-08-01) - Convenios Corredor CA-13 La Ceiba-Castilla +1|La Gaceta 36905]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo Ejecutivo Número 273-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250801-36905/download"
@@ -21,7 +21,7 @@ huella: "02958b601233d276"
 | Tipo de acto | Acuerdo |
 | Número | 273-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36905 (2025-08-01)\|La Gaceta 36905]] del 2025-08-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36905 (2025-08-01) - Convenios Corredor CA-13 La Ceiba-Castilla +1\|La Gaceta 36905]] del 2025-08-01 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 273-2025 |
 

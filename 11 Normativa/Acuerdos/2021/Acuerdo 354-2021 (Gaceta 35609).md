@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 354-2021"
 emisor: "Dirección de Niñez Adolescencia y Familia DINAF"
 gaceta_numero: 35609
 gaceta_fecha: "2021-05-25"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35609 (2021-05-25)|La Gaceta 35609]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35609 (2021-05-25) - Ampliación de delegación, Oficinas Regionales +1|La Gaceta 35609]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos. 353-2021, 354-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210525-35609/download"
@@ -21,7 +21,7 @@ huella: "64da02a46180c1bd"
 | Tipo de acto | Acuerdo |
 | Número | 354-2021 |
 | Emisor | Dirección de Niñez Adolescencia y Familia DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35609 (2021-05-25)\|La Gaceta 35609]] del 2021-05-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35609 (2021-05-25) - Ampliación de delegación, Oficinas Regionales +1\|La Gaceta 35609]] del 2021-05-25 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 353-2021, 354-2021 |
 

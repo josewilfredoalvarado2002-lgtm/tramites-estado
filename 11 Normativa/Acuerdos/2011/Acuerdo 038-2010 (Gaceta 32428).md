@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 038-2010"
 emisor: "Secretaría de Estado en el Despacho de Seguridad"
 gaceta_numero: 32428
 gaceta_fecha: "2011-01-28"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32428 (2011-01-28)|La Gaceta 32428]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32428 (2011-01-28) - Reforma Ley del Servicio Exterior +3|La Gaceta 32428]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo No. 038-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110128-32428/download"
@@ -21,7 +21,7 @@ huella: "f56678d0f58e78f9"
 | Tipo de acto | Acuerdo |
 | Número | 038-2010 |
 | Emisor | Secretaría de Estado en el Despacho de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32428 (2011-01-28)\|La Gaceta 32428]] del 2011-01-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32428 (2011-01-28) - Reforma Ley del Servicio Exterior +3\|La Gaceta 32428]] del 2011-01-28 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 038-2010. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 041-2023"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36304
 gaceta_fecha: "2023-08-10"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36304 (2023-08-10)|La Gaceta 36304]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36304 (2023-08-10) - Subsidio a combustibles +5|La Gaceta 36304]]"
 paginas: "A. 4 - 7"
 sumario: "Acuerdos Ministeriales Números 041-2023, 071-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230810-36304/download"
@@ -21,7 +21,7 @@ huella: "a3dfcbcb8f598c06"
 | Tipo de acto | Acuerdo |
 | Número | 041-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36304 (2023-08-10)\|La Gaceta 36304]] del 2023-08-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36304 (2023-08-10) - Subsidio a combustibles +5\|La Gaceta 36304]] del 2023-08-10 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Números 041-2023, 071-2023 |
 

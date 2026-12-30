@@ -6,7 +6,7 @@ titulo: "DECRETO No. 52-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 36931
 gaceta_fecha: "2025-09-01"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36931 (2025-09-01)|La Gaceta 36931]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36931 (2025-09-01) - Certificados y permisos del IHTT|La Gaceta 36931]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 52-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250901-36931/download"
@@ -21,7 +21,7 @@ huella: "a645b468ea1328fa"
 | Tipo de acto | Decreto |
 | Número | 52-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36931 (2025-09-01)\|La Gaceta 36931]] del 2025-09-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36931 (2025-09-01) - Certificados y permisos del IHTT\|La Gaceta 36931]] del 2025-09-01 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 52-2025 |
 

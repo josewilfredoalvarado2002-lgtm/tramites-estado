@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 011-2011"
 emisor: "Dirección General de la"
 gaceta_numero: 32501
 gaceta_fecha: "2011-04-28"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32501 (2011-04-28)|La Gaceta 32501]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32501 (2011-04-28) - Reforma Acuerdo Ejecutivo 1021-2009 +1|La Gaceta 32501]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 011-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110428-32501/download"
@@ -21,7 +21,7 @@ huella: "8f41269dba630e82"
 | Tipo de acto | Acuerdo |
 | Número | 011-2011 |
 | Emisor | Dirección General de la |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32501 (2011-04-28)\|La Gaceta 32501]] del 2011-04-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32501 (2011-04-28) - Reforma Acuerdo Ejecutivo 1021-2009 +1\|La Gaceta 32501]] del 2011-04-28 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 011-2011 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 141-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35417
 gaceta_fecha: "2020-11-02"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35417 (2020-11-02)|La Gaceta 35417]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35417 (2020-11-02) - Emergencia en departamentos afectados +4|La Gaceta 35417]]"
 paginas: "A. 7 - 8"
 sumario: "Decretos Nos. 141-2020, 143-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201102-35417/download"
@@ -21,7 +21,7 @@ huella: "dd4c1fefeb9b14d9"
 | Tipo de acto | Decreto |
 | Número | 141-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35417 (2020-11-02)\|La Gaceta 35417]] del 2020-11-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35417 (2020-11-02) - Emergencia en departamentos afectados +4\|La Gaceta 35417]] del 2020-11-02 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Decretos Nos. 141-2020, 143-2020 |
 

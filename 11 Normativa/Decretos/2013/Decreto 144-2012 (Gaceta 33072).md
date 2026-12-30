@@ -6,7 +6,7 @@ titulo: "DECRETO No. 144-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33072
 gaceta_fecha: "2013-03-11"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33072 (2013-03-11)|La Gaceta 33072]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33072 (2013-03-11) - Contratos del Estado elegibles para pago +1|La Gaceta 33072]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130311-33072/download"
@@ -21,7 +21,7 @@ huella: "c65f7aa5f1bfa88c"
 | Tipo de acto | Decreto |
 | Número | 144-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33072 (2013-03-11)\|La Gaceta 33072]] del 2013-03-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33072 (2013-03-11) - Contratos del Estado elegibles para pago +1\|La Gaceta 33072]] del 2013-03-11 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 222-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33251
 gaceta_fecha: "2013-10-11"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33251 (2013-10-11)|La Gaceta 33251]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33251 (2013-10-11) - Comité Técnico del Fondo de Seguridad +2|La Gaceta 33251]]"
 paginas: "A. 1 - 2"
 sumario: "PODER LEGISLATIVO222-2013 Decreta: Se autoriza la apertura del Centrode Educación Básica “Juan Orlando Hernández Alvarado”, en el cual se beneficiarán a los niños de la colonia SanMartín, Sector del Carmen, de la ciudad de San Pedro Sula, departamento de Cortés."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131011-33251/download"
@@ -21,7 +21,7 @@ huella: "b5ce990c3ae594ad"
 | Tipo de acto | Decreto |
 | Número | 222-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33251 (2013-10-11)\|La Gaceta 33251]] del 2013-10-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33251 (2013-10-11) - Comité Técnico del Fondo de Seguridad +2\|La Gaceta 33251]] del 2013-10-11 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO222-2013 Decreta: Se autoriza la apertura del Centrode Educación Básica “Juan Orlando Hernández Alvarado”, en el cual se beneficiarán a los niños de la colonia SanMartín, Sector del Carmen, de la ciudad de San Pedro Sula, departamento de Cortés. |
 

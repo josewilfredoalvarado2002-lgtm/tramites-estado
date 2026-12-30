@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 030-2014"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 33594
 gaceta_fecha: "2014-11-29"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33594 (2014-11-29)|La Gaceta 33594]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33594 (2014-11-29) - Reglamento de la Contraloría del Notariado +2|La Gaceta 33594]]"
 paginas: "A. 3 - 5"
 sumario: "Acuerdo Número 030-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141129-33594/download"
@@ -21,7 +21,7 @@ huella: "4418fc56cc570a71"
 | Tipo de acto | Acuerdo |
 | Número | 030-2014 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33594 (2014-11-29)\|La Gaceta 33594]] del 2014-11-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33594 (2014-11-29) - Reglamento de la Contraloría del Notariado +2\|La Gaceta 33594]] del 2014-11-29 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | Acuerdo Número 030-2014 |
 

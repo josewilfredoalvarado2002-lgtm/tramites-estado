@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 095-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35092
 gaceta_fecha: "2019-11-07"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35092 (2019-11-07)|La Gaceta 35092]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35092 (2019-11-07) - Reforma Código Penal, artículo 635 +6|La Gaceta 35092]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdos Ministeriales Nos. 093-2019, 094-2019, 095-2019, 096-2019, 097-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191107-35092/download"
@@ -21,7 +21,7 @@ huella: "e3e2054c5e6bcee6"
 | Tipo de acto | Acuerdo |
 | Número | 095-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35092 (2019-11-07)\|La Gaceta 35092]] del 2019-11-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35092 (2019-11-07) - Reforma Código Penal, artículo 635 +6\|La Gaceta 35092]] del 2019-11-07 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 093-2019, 094-2019, 095-2019, 096-2019, 097-2019 |
 

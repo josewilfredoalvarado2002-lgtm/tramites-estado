@@ -6,7 +6,7 @@ titulo: "DECRETO No. 203-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33010
 gaceta_fecha: "2012-12-27"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33010 (2012-12-27)|La Gaceta 33010]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33010 (2012-12-27) - Prórroga del Presupuesto General 2012 +2|La Gaceta 33010]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos.: 203-2012 y 209-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121227-33010/download"
@@ -21,7 +21,7 @@ huella: "f8f6f038492c2051"
 | Tipo de acto | Decreto |
 | Número | 203-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33010 (2012-12-27)\|La Gaceta 33010]] del 2012-12-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33010 (2012-12-27) - Prórroga del Presupuesto General 2012 +2\|La Gaceta 33010]] del 2012-12-27 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos.: 203-2012 y 209-2012. |
 

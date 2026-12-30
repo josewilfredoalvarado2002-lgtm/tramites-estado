@@ -6,7 +6,7 @@ titulo: "DECRETO No. 244-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32695
 gaceta_fecha: "2011-12-15"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32695 (2011-12-15)|La Gaceta 32695]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32695 (2011-12-15) - Refugio Colibrí Esmeralda Hondureño +2|La Gaceta 32695]]"
 paginas: "A. 20 - 79"
 sumario: "PODER LEGISLATIVO204-2011 Decreta: Declarar como Área Protegida bajo la categoría de EL REFUGIO DE VIDA SILVESTRE COLIBRÍ ESMERALDA HONDUREÑO, ubicado en el alto y medio Aguán, como parte integrante del Sistema Nacional de Áreas Protegidas en Honduras (SINAPH).Decreto No. 244-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111215-32695/download"
@@ -21,7 +21,7 @@ huella: "b25975fa4fe83b05"
 | Tipo de acto | Decreto |
 | Número | 244-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32695 (2011-12-15)\|La Gaceta 32695]] del 2011-12-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32695 (2011-12-15) - Refugio Colibrí Esmeralda Hondureño +2\|La Gaceta 32695]] del 2011-12-15 |
 | Páginas | A. 20 - 79 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO204-2011 Decreta: Declarar como Área Protegida bajo la categoría de EL REFUGIO DE VIDA SILVESTRE COLIBRÍ ESMERALDA HONDUREÑO, ubicado en el alto y medio Aguán, como parte integrante del Sistema Nacional de Áreas Protegidas en Honduras (SINAPH).Decreto No. 244-2011. |
 

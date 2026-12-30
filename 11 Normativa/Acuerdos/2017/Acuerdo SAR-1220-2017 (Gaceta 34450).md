@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-1220-2017"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 34450
 gaceta_fecha: "2017-09-23"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34450 (2017-09-23)|La Gaceta 34450]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34450 (2017-09-23) - Creación del INAMI +1|La Gaceta 34450]]"
 paginas: "A. 7 - 20"
 sumario: "Acuerdo Número SAR-1220-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170923-34450/download"
@@ -21,7 +21,7 @@ huella: "8ce17a2c1df0e621"
 | Tipo de acto | Acuerdo |
 | Número | SAR-1220-2017 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34450 (2017-09-23)\|La Gaceta 34450]] del 2017-09-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34450 (2017-09-23) - Creación del INAMI +1\|La Gaceta 34450]] del 2017-09-23 |
 | Páginas | A. 7 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Número SAR-1220-2017. |
 

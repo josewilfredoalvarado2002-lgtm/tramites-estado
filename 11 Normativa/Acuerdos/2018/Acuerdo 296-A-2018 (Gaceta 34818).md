@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 296-A-2018"
 emisor: "Dirección de Niñez Adolescencia y Familia DINAF"
 gaceta_numero: 34818
 gaceta_fecha: "2018-12-12"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34818 (2018-12-12)|La Gaceta 34818]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34818 (2018-12-12) - Contrato 270-2014 de energía +2|La Gaceta 34818]]"
 paginas: "A. 49 - 50"
 sumario: "Decreto No. 83-2018; DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA, DINAF: Acuerdo No. 296-A-2018; SECRETARÍA DE DESARROLLO ECONÓMICO Acuerdo No. 137-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181212-34818/download"
@@ -21,7 +21,7 @@ huella: "055b74c116c188fa"
 | Tipo de acto | Acuerdo |
 | Número | 296-A-2018 |
 | Emisor | Dirección de Niñez Adolescencia y Familia DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34818 (2018-12-12)\|La Gaceta 34818]] del 2018-12-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34818 (2018-12-12) - Contrato 270-2014 de energía +2\|La Gaceta 34818]] del 2018-12-12 |
 | Páginas | A. 49 - 50 |
 | Según el sumario de La Gaceta | Decreto No. 83-2018; DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA, DINAF: Acuerdo No. 296-A-2018; SECRETARÍA DE DESARROLLO ECONÓMICO Acuerdo No. 137-2018 |
 

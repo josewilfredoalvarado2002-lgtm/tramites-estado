@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Ejecutivo Número 054-2017."
 emisor: "PRESIDENCIA DE LA REPÚBLICA"
 gaceta_numero: 34444
 gaceta_fecha: "2017-09-16"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34444 (2017-09-16)|La Gaceta 34444]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34444 (2017-09-16) - Traspaso de inmueble al Congreso Nacional|La Gaceta 34444]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo Número 054-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170916-34444/download"
-extraido: "2026-11-15"
-huella: "f9b4612e610667bb"
+extraido: "2026-12-28"
+huella: "1bb290442d116ef1"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo Ejecutivo Número 054-2017.
@@ -21,13 +21,13 @@ huella: "f9b4612e610667bb"
 | Tipo de acto | Acuerdo |
 | Número | 054-2017 |
 | Emisor | PRESIDENCIA DE LA REPÚBLICA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34444 (2017-09-16)\|La Gaceta 34444]] del 2017-09-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34444 (2017-09-16) - Traspaso de inmueble al Congreso Nacional\|La Gaceta 34444]] del 2017-09-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 054-2017. |
 
 ## Texto
 
-República acuerdo ejecutivo número 054-2017 EL PRESIDENTE CONSTITUCIONAL DE LA
+Presidencia de la República acuerdo ejecutivo número 054-2017 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA;
 
 CONSIDERANDO: Que el Banco Central de Honduras autorizó a través de la Resolución No. 396-10/2016 de la Sesión No. 3645 del 20 de octubre de 2016, la tradición de dominio pleno a título gratuito en favor del Congreso Nacional de la República, del edificio del Banco Central de Honduras, ubicado en el centro de la ciudad de Tegucigalpa, en la avenida Juan Ramón Molina, primera Calle, Séptima Avenida, para el fortalecimiento del desempeño del Poder Legislativo en el cumplimiento de sus funciones constitucionales y legales.
 

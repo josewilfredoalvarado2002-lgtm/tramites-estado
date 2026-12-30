@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01-2017"
 emisor: "Poder Judicial"
 gaceta_numero: 34265
 gaceta_fecha: "2017-02-14"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34265 (2017-02-14)|La Gaceta 34265]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34265 (2017-02-14) - Reforma Ley de Cooperativas +1|La Gaceta 34265]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdo No. 01-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170214-34265/download"
@@ -21,7 +21,7 @@ huella: "f6a698db30c37386"
 | Tipo de acto | Acuerdo |
 | Número | 01-2017 |
 | Emisor | Poder Judicial |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34265 (2017-02-14)\|La Gaceta 34265]] del 2017-02-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34265 (2017-02-14) - Reforma Ley de Cooperativas +1\|La Gaceta 34265]] del 2017-02-14 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 01-2017 |
 

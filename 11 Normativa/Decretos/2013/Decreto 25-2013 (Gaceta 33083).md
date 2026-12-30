@@ -6,12 +6,12 @@ titulo: "DECRETO No. 25-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33083
 gaceta_fecha: "2013-03-23"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33083 (2013-03-23)|La Gaceta 33083]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33083 (2013-03-23) - Reforma Ley Orgánica de la Policía Nacional +3|La Gaceta 33083]]"
 paginas: "A. 8 - 9"
 sumario: "Decretos Nos.: 228-2012, 25-2013,46-2013 y 205-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130323-33083/download"
-extraido: "2026-11-15"
-huella: "4c62672933507ea3"
+extraido: "2026-12-28"
+huella: "698a23e8702bf28a"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 25-2013
@@ -21,7 +21,7 @@ huella: "4c62672933507ea3"
 | Tipo de acto | Decreto |
 | Número | 25-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33083 (2013-03-23)\|La Gaceta 33083]] del 2013-03-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33083 (2013-03-23) - Reforma Ley Orgánica de la Policía Nacional +3\|La Gaceta 33083]] del 2013-03-23 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Decretos Nos.: 228-2012, 25-2013,46-2013 y 205-2012. |
 
@@ -45,7 +45,7 @@ DECRETA:
 
 ARTÍCULO 1.- Reformar el párrafo último del Artículo 43 y el Artículo 112 de la Ley Orgánica de la Policía Nacional de Honduras contenidos en el Decreto No. 67-2008 de fecha 12 de Junio de 2008, reformados en el Decreto Legislativo No. 202-2012 de fecha dieciocho de diciembre del año 2012, publicado en el Diario Oficial La Gaceta el día veintidós de diciembre del mismo año, los que en adelante se leerán así:
 
-Nacional tiene las atribuciones siguientes:
+“ARTÍCULO 43.- El(la) Director(a) General de la Policía Nacional tiene las atribuciones siguientes:
 
 \1) ... ;
 

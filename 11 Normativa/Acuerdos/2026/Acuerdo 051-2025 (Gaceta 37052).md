@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 051-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 37052
 gaceta_fecha: "2026-01-24"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37052 (2026-01-24)|La Gaceta 37052]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37052 (2026-01-24) - Reforma Reglamento Gastos, Misión OMC +25|La Gaceta 37052]]"
 paginas: "A. 57 - 59"
 sumario: "Acuerdos Nos. 051-2025, 130-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260124-37052/download"
@@ -21,7 +21,7 @@ huella: "4120708ae8b57ecf"
 | Tipo de acto | Acuerdo |
 | Número | 051-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37052 (2026-01-24)\|La Gaceta 37052]] del 2026-01-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37052 (2026-01-24) - Reforma Reglamento Gastos, Misión OMC +25\|La Gaceta 37052]] del 2026-01-24 |
 | Páginas | A. 57 - 59 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 051-2025, 130-2025 |
 

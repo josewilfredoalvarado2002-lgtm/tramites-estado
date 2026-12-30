@@ -6,7 +6,7 @@ titulo: "ACUERDO DE CANCELACIÓN No. SEDECOAS-007-2022"
 emisor: "Fondo Hondureño de Inversión Social - FHIS"
 gaceta_numero: 35949
 gaceta_fecha: "2022-06-14"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35949 (2022-06-14)|La Gaceta 35949]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35949 (2022-06-14) - Manual Operativo, Emergencia por ETA +3|La Gaceta 35949]]"
 paginas: "A. 13 - 18"
 sumario: "Acuerdo de Nombramiento No. SEDECOAS-05-2022, Acuerdos Nos. SEDECOAS-006-2022,012-2022, 014-2022Acuerdos de Cancelación Nos.SEDECOAS-007-2022, 009-2022, 011-2022, Acuerdos de Delegación Nos. SEDECOAS-008-2022, 013-2022, 015-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220614-35949/download"
@@ -21,7 +21,7 @@ huella: "4c8dd2db52c53fab"
 | Tipo de acto | Acuerdo |
 | Número | SEDECOAS-007-2022 |
 | Emisor | Fondo Hondureño de Inversión Social - FHIS |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35949 (2022-06-14)\|La Gaceta 35949]] del 2022-06-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35949 (2022-06-14) - Manual Operativo, Emergencia por ETA +3\|La Gaceta 35949]] del 2022-06-14 |
 | Páginas | A. 13 - 18 |
 | Según el sumario de La Gaceta | Acuerdo de Nombramiento No. SEDECOAS-05-2022, Acuerdos Nos. SEDECOAS-006-2022,012-2022, 014-2022Acuerdos de Cancelación Nos.SEDECOAS-007-2022, 009-2022, 011-2022, Acuerdos de Delegación Nos. SEDECOAS-008-2022, 013-2022, 015-2022 |
 

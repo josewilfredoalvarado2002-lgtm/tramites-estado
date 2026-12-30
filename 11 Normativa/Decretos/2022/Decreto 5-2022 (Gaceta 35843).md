@@ -6,7 +6,7 @@ titulo: "DECRETO No. 5-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 35843
 gaceta_fecha: "2022-02-08"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35843 (2022-02-08)|La Gaceta 35843]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35843 (2022-02-08) - Elección de Procurador General +2|La Gaceta 35843]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 5-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220208-35843/download"
@@ -21,7 +21,7 @@ huella: "859651d27fd99676"
 | Tipo de acto | Decreto |
 | Número | 5-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35843 (2022-02-08)\|La Gaceta 35843]] del 2022-02-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35843 (2022-02-08) - Elección de Procurador General +2\|La Gaceta 35843]] del 2022-02-08 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 5-2022 |
 

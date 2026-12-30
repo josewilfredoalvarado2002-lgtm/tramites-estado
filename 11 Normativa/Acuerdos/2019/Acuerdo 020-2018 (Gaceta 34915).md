@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 020-2018"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 34915
 gaceta_fecha: "2019-04-06"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34915 (2019-04-06)|La Gaceta 34915]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34915 (2019-04-06) - Reforma Reglamento de Becas, Fuerzas Armadas +2|La Gaceta 34915]]"
 paginas: "A. 4 - 12"
 sumario: "Acuerdo S.D.N. No. 020-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190406-34915/download"
@@ -21,7 +21,7 @@ huella: "0dbbd387e09291f3"
 | Tipo de acto | Acuerdo |
 | Número | 020-2018 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34915 (2019-04-06)\|La Gaceta 34915]] del 2019-04-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34915 (2019-04-06) - Reforma Reglamento de Becas, Fuerzas Armadas +2\|La Gaceta 34915]] del 2019-04-06 |
 | Páginas | A. 4 - 12 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 020-2018 |
 

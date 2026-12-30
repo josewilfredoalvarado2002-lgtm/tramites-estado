@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 018-2015"
 emisor: "SECRETARÍA DE ENERGÍA RECURSOS NATURALES, AMBIENTE Y MINAS"
 gaceta_numero: 33906
 gaceta_fecha: "2015-12-11"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33906 (2015-12-11)|La Gaceta 33906]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33906 (2015-12-11) - Política de Compras Públicas Sostenibles +1|La Gaceta 33906]]"
 paginas: "A. 1 - 7"
 sumario: "Acuerdos Nos.: 018-2015 y 019-201"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151211-33906/download"
@@ -21,7 +21,7 @@ huella: "acef5a59f8ce7134"
 | Tipo de acto | Acuerdo |
 | Número | 018-2015 |
 | Emisor | SECRETARÍA DE ENERGÍA RECURSOS NATURALES, AMBIENTE Y MINAS |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33906 (2015-12-11)\|La Gaceta 33906]] del 2015-12-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33906 (2015-12-11) - Política de Compras Públicas Sostenibles +1\|La Gaceta 33906]] del 2015-12-11 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 018-2015 y 019-201 |
 

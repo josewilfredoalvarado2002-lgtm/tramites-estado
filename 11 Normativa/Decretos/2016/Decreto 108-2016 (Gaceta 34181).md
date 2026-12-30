@@ -6,7 +6,7 @@ titulo: "DECRETO No. 108-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34181
 gaceta_fecha: "2016-11-08"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34181 (2016-11-08)|La Gaceta 34181]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34181 (2016-11-08) - Reforma Ley Electoral +4|La Gaceta 34181]]"
 paginas: "A. 5 - 12"
 sumario: "Decreto Ejecutivo Número PCM-076-2016; PODER LEGISLATIVO: Decretos Nos. 108-2016, 138-2016, 141-2016 y 142-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161108-34181/download"
@@ -21,7 +21,7 @@ huella: "068bbac1aa8b31fe"
 | Tipo de acto | Decreto |
 | Número | 108-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34181 (2016-11-08)\|La Gaceta 34181]] del 2016-11-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34181 (2016-11-08) - Reforma Ley Electoral +4\|La Gaceta 34181]] del 2016-11-08 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-076-2016; PODER LEGISLATIVO: Decretos Nos. 108-2016, 138-2016, 141-2016 y 142-2016 |
 

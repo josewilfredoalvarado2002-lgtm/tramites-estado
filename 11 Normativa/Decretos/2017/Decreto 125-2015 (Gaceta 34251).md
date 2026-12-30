@@ -6,7 +6,7 @@ titulo: "DECRETO No. 125-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 34251
 gaceta_fecha: "2017-01-28"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34251 (2017-01-28)|La Gaceta 34251]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34251 (2017-01-28) - Reforma Reglamento sobre Trabajo Infantil +2|La Gaceta 34251]]"
 paginas: "A. 7 - 8"
 sumario: "Decreto No. 125-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170128-34251/download"
@@ -21,7 +21,7 @@ huella: "438978ab4f4c08ec"
 | Tipo de acto | Decreto |
 | Número | 125-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34251 (2017-01-28)\|La Gaceta 34251]] del 2017-01-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34251 (2017-01-28) - Reforma Reglamento sobre Trabajo Infantil +2\|La Gaceta 34251]] del 2017-01-28 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 125-2015 |
 

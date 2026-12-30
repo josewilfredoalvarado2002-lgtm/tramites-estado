@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 029-2013"
 emisor: "Secretaría de Estado en el Despacho de Seguridad"
 gaceta_numero: 33326
 gaceta_fecha: "2014-01-11"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33326 (2014-01-11)|La Gaceta 33326]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33326 (2014-01-11) - Ascensos en la Policía Nacional +1|La Gaceta 33326]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140111-33326/download"
@@ -21,7 +21,7 @@ huella: "f22de8ae234ee458"
 | Tipo de acto | Acuerdo |
 | Número | 029-2013 |
 | Emisor | Secretaría de Estado en el Despacho de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33326 (2014-01-11)\|La Gaceta 33326]] del 2014-01-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33326 (2014-01-11) - Ascensos en la Policía Nacional +1\|La Gaceta 33326]] del 2014-01-11 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

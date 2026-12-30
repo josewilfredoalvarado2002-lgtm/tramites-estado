@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 015-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35563
 gaceta_fecha: "2021-04-06"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35563 (2021-04-06)|La Gaceta 35563]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35563 (2021-04-06) - Reforma Reglamento Ley de Cooperativas +2|La Gaceta 35563]]"
 paginas: "A. 1 - 10"
 sumario: "Acuerdo Ejecutivo No. 015-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210406-35563/download"
@@ -21,7 +21,7 @@ huella: "165ec9db32fca206"
 | Tipo de acto | Acuerdo |
 | Número | 015-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35563 (2021-04-06)\|La Gaceta 35563]] del 2021-04-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35563 (2021-04-06) - Reforma Reglamento Ley de Cooperativas +2\|La Gaceta 35563]] del 2021-04-06 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 015-2021 |
 

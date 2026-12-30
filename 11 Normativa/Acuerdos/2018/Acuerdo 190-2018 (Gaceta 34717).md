@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 190-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34717
 gaceta_fecha: "2018-08-13"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34717 (2018-08-13)|La Gaceta 34717]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34717 (2018-08-13) - Carta con la Asociación de Municipios +1|La Gaceta 34717]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo No. JD 02-05-07-2018.SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdo No. 190-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180813-34717/download"
@@ -21,7 +21,7 @@ huella: "a21ee10fa1f586b6"
 | Tipo de acto | Acuerdo |
 | Número | 190-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34717 (2018-08-13)\|La Gaceta 34717]] del 2018-08-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34717 (2018-08-13) - Carta con la Asociación de Municipios +1\|La Gaceta 34717]] del 2018-08-13 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. JD 02-05-07-2018.SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdo No. 190-2018 |
 

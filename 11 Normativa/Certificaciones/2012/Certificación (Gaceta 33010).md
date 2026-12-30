@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33010
 gaceta_fecha: "2012-12-27"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33010 (2012-12-27)|La Gaceta 33010]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33010 (2012-12-27) - Prórroga del Presupuesto General 2012 +2|La Gaceta 33010]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121227-33010/download"
@@ -21,7 +21,7 @@ huella: "00925b904fcb6b31"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33010 (2012-12-27)\|La Gaceta 33010]] del 2012-12-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33010 (2012-12-27) - Prórroga del Presupuesto General 2012 +2\|La Gaceta 33010]] del 2012-12-27 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

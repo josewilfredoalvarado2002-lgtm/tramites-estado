@@ -6,12 +6,12 @@ titulo: "ACUERDO 002-2017"
 emisor: "Servicio Autónomo Nacional de Acueductos y Alcantarillados (SANAA)"
 gaceta_numero: 34307
 gaceta_fecha: "2017-04-04"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34307 (2017-04-04)|La Gaceta 34307]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34307 (2017-04-04) - Reglamento Fondos de Laboratorios del SANAA|La Gaceta 34307]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo 002-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170404-34307/download"
-extraido: "2026-11-15"
-huella: "de99326980b89b10"
+extraido: "2026-12-28"
+huella: "32c4d477c5c2c2c5"
 ---
 <!-- portal:inicio -->
 # ACUERDO 002-2017
@@ -21,13 +21,19 @@ huella: "de99326980b89b10"
 | Tipo de acto | Acuerdo |
 | Número | 002-2017 |
 | Emisor | Servicio Autónomo Nacional de Acueductos y Alcantarillados (SANAA) |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34307 (2017-04-04)\|La Gaceta 34307]] del 2017-04-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34307 (2017-04-04) - Reglamento Fondos de Laboratorios del SANAA\|La Gaceta 34307]] del 2017-04-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo 002-2017 |
 
 ## Texto
 
-reglamento interno, la de emitir los Reglamentos necesarios para regular la función administrativa del SANAA.
+REGLAMENTO PARA EL MANEJO DE LOS FONDOS GENERADOS POR LOS LABORATORIOS REGIONALES DEL SERVICIO AUTÓNOMO NACIONAL DE ACUEDUCTOS Y ALCANTARILLADOS (SANAA).
+
+LA HONORABLE JUNTA DIRECTIVA DEL SERVICIO AUTONOMO NACIONAL DE ACUEDUCTOS Y ALCANTARILLADOS (SANAA)
+
+CONSIDERANDO: Que la Ley Constitutiva del SANAA establece “Créase un organismo autónomo de servicio público, con personería jurídica y patrimonio propio, de duración indefinida, que se llamará SERVICIO AUTONOMO NACIONAL DE ACUEDUCTOS Y ALCANTARILLADOS (SANAA) y que se regirá por la presente ley, sus reglamentos, y en lo que no estuviere previsto, por las demás leyes del país que le sean aplicables”.
+
+CONSIDERANDO: Que es atribución de la Junta Directiva del SANAA según lo establecido en su reglamento interno, la de emitir los Reglamentos necesarios para regular la función administrativa del SANAA.
 
 CONSIDERANDO: Que los Organismos Internacionales han venido apoyando y fortaleciendo los laboratorios del Servicio Autónomo Nacional de Acueductos y Alcantarillados (SANAA), e insisten en que se implementen como ejes transversales del funcionamiento de los mismos, la Autosostenibilidad y la transparencia en el manejo de los ingresos generados por la prestación de los servicios de recolección y análisis de agua.
 

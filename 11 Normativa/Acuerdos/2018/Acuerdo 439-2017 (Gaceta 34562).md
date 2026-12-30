@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 439-2017"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34562
 gaceta_fecha: "2018-02-07"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34562 (2018-02-07)|La Gaceta 34562]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34562 (2018-02-07) - Emergencia fitosanitaria nacional +1|La Gaceta 34562]]"
 paginas: "A. 15 - 16"
 sumario: "Acuerdo No. 439-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180207-34562/download"
@@ -21,7 +21,7 @@ huella: "839288b29440e18c"
 | Tipo de acto | Acuerdo |
 | Número | 439-2017 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34562 (2018-02-07)\|La Gaceta 34562]] del 2018-02-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34562 (2018-02-07) - Emergencia fitosanitaria nacional +1\|La Gaceta 34562]] del 2018-02-07 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 439-2017 |
 

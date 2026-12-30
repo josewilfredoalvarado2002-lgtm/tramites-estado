@@ -6,7 +6,7 @@ titulo: "DECRETO No. 123-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35298
 gaceta_fecha: "2020-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35298 (2020-06-29)|La Gaceta 35298]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35298 (2020-06-29) - Préstamo BCIE 2239 +3|La Gaceta 35298]]"
 paginas: "A. 46 - 47"
 sumario: "Decretos Legislativos Nos. 73-2020, 123-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200629-35298/download"
@@ -21,7 +21,7 @@ huella: "3586bfb949c164d1"
 | Tipo de acto | Decreto |
 | Número | 123-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35298 (2020-06-29)\|La Gaceta 35298]] del 2020-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35298 (2020-06-29) - Préstamo BCIE 2239 +3\|La Gaceta 35298]] del 2020-06-29 |
 | Páginas | A. 46 - 47 |
 | Según el sumario de La Gaceta | Decretos Legislativos Nos. 73-2020, 123-2019 |
 

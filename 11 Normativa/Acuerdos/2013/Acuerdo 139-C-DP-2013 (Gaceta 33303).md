@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 139-C-DP-2013"
 emisor: "Secretaría de Estado del Despacho Presidencial"
 gaceta_numero: 33303
 gaceta_fecha: "2013-12-13"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33303 (2013-12-13)|La Gaceta 33303]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33303 (2013-12-13) - Uso de donación de Taiwán a Bomberos +1|La Gaceta 33303]]"
 paginas: "A. 4"
 sumario: "SECRETARÍA DE ESTADO EN EL DESPACHO PRESIDENCIAL ACUERDO EJECUTIVO NÚMERO139-C-DP-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131213-33303/download"
@@ -21,7 +21,7 @@ huella: "9d9f234fd89327f9"
 | Tipo de acto | Acuerdo |
 | Número | 139-C-DP-2013 |
 | Emisor | Secretaría de Estado del Despacho Presidencial |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33303 (2013-12-13)\|La Gaceta 33303]] del 2013-12-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33303 (2013-12-13) - Uso de donación de Taiwán a Bomberos +1\|La Gaceta 33303]] del 2013-12-13 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | SECRETARÍA DE ESTADO EN EL DESPACHO PRESIDENCIAL ACUERDO EJECUTIVO NÚMERO139-C-DP-2013. |
 

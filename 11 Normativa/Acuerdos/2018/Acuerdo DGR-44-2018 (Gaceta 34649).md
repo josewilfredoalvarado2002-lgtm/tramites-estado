@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DGR-44/2018"
 emisor: "Instituto de la Propiedad DIRECCIÓN GENERAL DE REGISTROS"
 gaceta_numero: 34649
 gaceta_fecha: "2018-05-25"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34649 (2018-05-25)|La Gaceta 34649]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34649 (2018-05-25) - Escritura con Palmerola International +3|La Gaceta 34649]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdo No. DGR-43/2018, DGR-44/2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180525-34649/download"
@@ -21,7 +21,7 @@ huella: "025c13dd03c223b6"
 | Tipo de acto | Acuerdo |
 | Número | DGR-44/2018 |
 | Emisor | Instituto de la Propiedad DIRECCIÓN GENERAL DE REGISTROS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34649 (2018-05-25)\|La Gaceta 34649]] del 2018-05-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34649 (2018-05-25) - Escritura con Palmerola International +3\|La Gaceta 34649]] del 2018-05-25 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdo No. DGR-43/2018, DGR-44/2018 |
 

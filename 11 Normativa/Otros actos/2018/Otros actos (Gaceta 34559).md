@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34559
 gaceta_fecha: "2018-02-03"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34559 (2018-02-03)|La Gaceta 34559]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34559 (2018-02-03) - Beneficios a jubilados y pensionados +1|La Gaceta 34559]]"
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180203-34559/download"
-extraido: "2026-11-15"
-huella: "0498c508986517eb"
+extraido: "2026-12-28"
+huella: "3fc823199c7f8111"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,19 +21,19 @@ huella: "0498c508986517eb"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34559 (2018-02-03)\|La Gaceta 34559]] del 2018-02-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34559 (2018-02-03) - Beneficios a jubilados y pensionados +1\|La Gaceta 34559]] del 2018-02-03 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
 
-Internacional acuerdo No. 00018-DGAJT-C-2017 Tegucigalpa, M.D.C., 12 de diciembre de 2017 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+Secretaría de Relaciones Exteriores y Cooperación Internacional acuerdo No. 00018-DGAJT-C-2017 Tegucigalpa, M.D.C., 12 de diciembre de 2017 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
 
 CONSIDERANDO: Que el Artículo 15 de la Constitución de la República establece; “Honduras hace suyos los principios y prácticas del Derecho Internacional que propenden a la solidaridad humana, al respeto de la autodeterminación de los pueblos, a la no intervención y al afianzamiento de la paz y la democracia universales”.
 
 CONSIDERANDO: Que el artículo 21 de la Constitución de la República contempla: “El Poder Ejecutivo puede, sobre materias de su exclusiva competencia, celebrar o ratificar convenios internacionales o adherirse a ellos sin el requisito previo de la aprobación del Congreso, al que deberá informar inmediatamente”.
 
-CONSIDERANDO: Que el artículo 29 numeral 14 de la Ley General de la Administración Pública establece: “Para la Administración General del país que la Constitución de la República confiere al Poder Ejecutivo, las Secretarías de Estado tendrán las siguientes competencias. 14) Relaciones Exteriores y Cooperación Internacional, lo concerniente A. 7 - 8 a la formulación, coordinación, ejecución y evaluación de la política exterior y las relaciones con otros Estados, la conducción de la representación de Honduras en las organizaciones y foros internacionales, la rectoría y la administración de los servicios diplomático y consular; la defensa internacional de nuestra soberanía y fronteras, la protección de los hondureños en el exterior; la protección de los intereses del Estado hondureño frente a demandas, arbitrajes, u otras acciones que los amenacen; la promoción de las relaciones económicas, políticas, culturales, de las inversiones, exportaciones, turismo, imagen de país y de Cooperación Internacional”.
+CONSIDERANDO: Que el artículo 29 numeral 14 de la Ley General de la Administración Pública establece: “Para la Administración General del país que la Constitución de la República confiere al Poder Ejecutivo, las Secretarías de Estado tendrán las siguientes competencias. 14) Relaciones Exteriores y Cooperación Internacional, lo concerniente a la formulación, coordinación, ejecución y evaluación de la política exterior y las relaciones con otros Estados, la conducción de la representación de Honduras en las organizaciones y foros internacionales, la rectoría y la administración de los servicios diplomático y consular; la defensa internacional de nuestra soberanía y fronteras, la protección de los hondureños en el exterior; la protección de los intereses del Estado hondureño frente a demandas, arbitrajes, u otras acciones que los amenacen; la promoción de las relaciones económicas, políticas, culturales, de las inversiones, exportaciones, turismo, imagen de país y de Cooperación Internacional”.
 
 CONSIDERANDO: Que la República de Honduras y el Estado de Kuwait iniciaron sus Relaciones Diplomáticas en el año de 1992 y hasta la fecha han mantenido una estrecha relación fomentando la cooperación en todos sus ámbitos.
 

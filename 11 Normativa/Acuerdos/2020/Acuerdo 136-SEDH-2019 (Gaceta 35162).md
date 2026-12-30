@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 136-SEDH-2019"
 emisor: "Secretaría de Derechos Humanos"
 gaceta_numero: 35162
 gaceta_fecha: "2020-01-30"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35162 (2020-01-30)|La Gaceta 35162]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35162 (2020-01-30) - Renuncia de Gerente en Derechos Humanos +6|La Gaceta 35162]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos números 131-SEDH-2019, 135- SEDH-2019, 136-SEDH-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200130-35162/download"
@@ -21,7 +21,7 @@ huella: "43880cfd0789c97f"
 | Tipo de acto | Acuerdo |
 | Número | 136-SEDH-2019 |
 | Emisor | Secretaría de Derechos Humanos |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35162 (2020-01-30)\|La Gaceta 35162]] del 2020-01-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35162 (2020-01-30) - Renuncia de Gerente en Derechos Humanos +6\|La Gaceta 35162]] del 2020-01-30 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos números 131-SEDH-2019, 135- SEDH-2019, 136-SEDH-2019 |
 

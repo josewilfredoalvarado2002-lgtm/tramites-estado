@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 189-2022"
 emisor: "Presidencia de la República"
 gaceta_numero: 35921
 gaceta_fecha: "2022-05-12"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35921 (2022-05-12)|La Gaceta 35921]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35921 (2022-05-12) - Estrategia Financiera Riesgo de Desastres +6|La Gaceta 35921]]"
 paginas: "A. 8 - 10"
 sumario: "Acuerdo Ejecutivo No. 189-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220512-35921/download"
@@ -21,7 +21,7 @@ huella: "1869ab782064d90c"
 | Tipo de acto | Acuerdo |
 | Número | 189-2022 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35921 (2022-05-12)\|La Gaceta 35921]] del 2022-05-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35921 (2022-05-12) - Estrategia Financiera Riesgo de Desastres +6\|La Gaceta 35921]] del 2022-05-12 |
 | Páginas | A. 8 - 10 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 189-2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 117-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35129
 gaceta_fecha: "2019-12-20"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35129 (2019-12-20)|La Gaceta 35129]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35129 (2019-12-20) - Ley de la Palma Aceitera +6|La Gaceta 35129]]"
 paginas: "A. 8 - 9"
 sumario: "Acuerdo Ministerial No. 115-2019 Acuerdo número 117-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191220-35129/download"
@@ -21,7 +21,7 @@ huella: "2e87860f4abce480"
 | Tipo de acto | Acuerdo |
 | Número | 117-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35129 (2019-12-20)\|La Gaceta 35129]] del 2019-12-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35129 (2019-12-20) - Ley de la Palma Aceitera +6\|La Gaceta 35129]] del 2019-12-20 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 115-2019 Acuerdo número 117-2019 |
 

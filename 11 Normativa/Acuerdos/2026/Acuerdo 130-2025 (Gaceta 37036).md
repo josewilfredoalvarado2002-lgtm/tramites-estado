@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 130-2025"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 37036
 gaceta_fecha: "2026-01-06"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37036 (2026-01-06)|La Gaceta 37036]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37036 (2026-01-06) - Derogación Acuerdo 098-2020 +1|La Gaceta 37036]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ministerial No. 130-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260106-37036/download"
@@ -21,7 +21,7 @@ huella: "1bc849e0c20d4072"
 | Tipo de acto | Acuerdo |
 | Número | 130-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37036 (2026-01-06)\|La Gaceta 37036]] del 2026-01-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37036 (2026-01-06) - Derogación Acuerdo 098-2020 +1\|La Gaceta 37036]] del 2026-01-06 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 130-2025 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 041-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35766
 gaceta_fecha: "2021-11-08"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35766 (2021-11-08)|La Gaceta 35766]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35766 (2021-11-08) - Escritura de traspaso al Poder Judicial|La Gaceta 35766]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 041-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211108-35766/download"
@@ -21,7 +21,7 @@ huella: "260dd656a9226bc9"
 | Tipo de acto | Acuerdo |
 | Número | 041-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35766 (2021-11-08)\|La Gaceta 35766]] del 2021-11-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35766 (2021-11-08) - Escritura de traspaso al Poder Judicial\|La Gaceta 35766]] del 2021-11-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 041-2021 |
 

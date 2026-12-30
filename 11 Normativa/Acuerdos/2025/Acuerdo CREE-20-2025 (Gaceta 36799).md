@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-20-2025"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 36799
 gaceta_fecha: "2025-03-25"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36799 (2025-03-25)|La Gaceta 36799]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36799 (2025-03-25) - Reforma Reglamento Ley Industria Eléctrica +1|La Gaceta 36799]]"
 paginas: "A. 1 - 11"
 sumario: "Acuerdo CREE-20-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250325-36799/download"
@@ -21,7 +21,7 @@ huella: "4911fee7ff78d41b"
 | Tipo de acto | Acuerdo |
 | Número | CREE-20-2025 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36799 (2025-03-25)\|La Gaceta 36799]] del 2025-03-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36799 (2025-03-25) - Reforma Reglamento Ley Industria Eléctrica +1\|La Gaceta 36799]] del 2025-03-25 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | Acuerdo CREE-20-2025 |
 

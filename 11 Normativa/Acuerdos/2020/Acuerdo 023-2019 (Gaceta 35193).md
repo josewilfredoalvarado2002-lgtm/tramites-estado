@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO-023-2019"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 35193
 gaceta_fecha: "2020-03-06"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35193 (2020-03-06)|La Gaceta 35193]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35193 (2020-03-06) - Reforma Decreto PCM-005-2020, emergencia +1|La Gaceta 35193]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo número-023-2019; PODER EJECUTIVO: Decreto Ejecutivo número PCM-016-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200306-35193/download"
@@ -21,7 +21,7 @@ huella: "ed7687b263846cfa"
 | Tipo de acto | Acuerdo |
 | Número | 023-2019 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35193 (2020-03-06)\|La Gaceta 35193]] del 2020-03-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35193 (2020-03-06) - Reforma Decreto PCM-005-2020, emergencia +1\|La Gaceta 35193]] del 2020-03-06 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo número-023-2019; PODER EJECUTIVO: Decreto Ejecutivo número PCM-016-2020 |
 

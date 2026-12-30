@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 902-15"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33776
 gaceta_fecha: "2015-07-08"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33776 (2015-07-08)|La Gaceta 33776]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33776 (2015-07-08) - Monitoreo pesquero de pepino de mar +2|La Gaceta 33776]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 902-15."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150708-33776/download"
@@ -21,7 +21,7 @@ huella: "e483bbef00a9969b"
 | Tipo de acto | Acuerdo |
 | Número | 902-15 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33776 (2015-07-08)\|La Gaceta 33776]] del 2015-07-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33776 (2015-07-08) - Monitoreo pesquero de pepino de mar +2\|La Gaceta 33776]] del 2015-07-08 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 902-15. |
 

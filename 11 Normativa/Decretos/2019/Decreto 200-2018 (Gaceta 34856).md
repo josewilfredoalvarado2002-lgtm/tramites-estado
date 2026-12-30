@@ -6,7 +6,7 @@ titulo: "DECRETO No. 200-2018"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34856
 gaceta_fecha: "2019-01-28"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34856 (2019-01-28)|La Gaceta 34856]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34856 (2019-01-28) - Reforma de la Constitución +6|La Gaceta 34856]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 200-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190128-34856/download"
@@ -21,7 +21,7 @@ huella: "71dee577b76eff22"
 | Tipo de acto | Decreto |
 | Número | 200-2018 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34856 (2019-01-28)\|La Gaceta 34856]] del 2019-01-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34856 (2019-01-28) - Reforma de la Constitución +6\|La Gaceta 34856]] del 2019-01-28 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 200-2018 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 553"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33914
 gaceta_fecha: "2015-12-21"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33914 (2015-12-21)|La Gaceta 33914]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33914 (2015-12-21) - Financiamiento con Artigiancassa +5|La Gaceta 33914]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Ejecutivos Números: 510, 553, 554, 564 y Acuerdo Número 558-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151221-33914/download"
@@ -21,7 +21,7 @@ huella: "668ce8c9b957e349"
 | Tipo de acto | Acuerdo |
 | Número | 553 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33914 (2015-12-21)\|La Gaceta 33914]] del 2015-12-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33914 (2015-12-21) - Financiamiento con Artigiancassa +5\|La Gaceta 33914]] del 2015-12-21 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números: 510, 553, 554, 564 y Acuerdo Número 558-2015. |
 

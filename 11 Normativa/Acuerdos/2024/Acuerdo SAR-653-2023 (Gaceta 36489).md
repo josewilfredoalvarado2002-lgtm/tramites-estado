@@ -6,7 +6,7 @@ titulo: "ACUERDO SAR-653-2023"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 36489
 gaceta_fecha: "2024-03-19"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36489 (2024-03-19)|La Gaceta 36489]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36489 (2024-03-19) - Acuerdo sobre Precios de Transferencia|La Gaceta 36489]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo SAR-653-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240319-36489/download"
@@ -21,7 +21,7 @@ huella: "bc3b09cab368b99b"
 | Tipo de acto | Acuerdo |
 | Número | SAR-653-2023 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36489 (2024-03-19)\|La Gaceta 36489]] del 2024-03-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36489 (2024-03-19) - Acuerdo sobre Precios de Transferencia\|La Gaceta 36489]] del 2024-03-19 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo SAR-653-2023 |
 

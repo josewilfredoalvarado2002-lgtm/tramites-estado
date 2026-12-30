@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 001-2016"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34122
 gaceta_fecha: "2016-08-26"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34122 (2016-08-26)|La Gaceta 34122]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34122 (2016-08-26) - Reglamento de Tasas del SENASA +1|La Gaceta 34122]]"
 paginas: "A. 1 - 32"
 sumario: "Acuerdo Ejecutivo 001-2016; SECRETARÍA DE DERECHOSHUMANOS, JUSTICIA, GOBERNACIÓNY DESCENTRALIZACIÓN"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160826-34122/download"
@@ -21,7 +21,7 @@ huella: "0d38fdd00d5ac5d5"
 | Tipo de acto | Acuerdo |
 | Número | 001-2016 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34122 (2016-08-26)\|La Gaceta 34122]] del 2016-08-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34122 (2016-08-26) - Reglamento de Tasas del SENASA +1\|La Gaceta 34122]] del 2016-08-26 |
 | Páginas | A. 1 - 32 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 001-2016; SECRETARÍA DE DERECHOSHUMANOS, JUSTICIA, GOBERNACIÓNY DESCENTRALIZACIÓN |
 

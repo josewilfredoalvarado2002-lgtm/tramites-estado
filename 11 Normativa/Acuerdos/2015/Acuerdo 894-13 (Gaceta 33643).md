@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 894-13"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33643
 gaceta_fecha: "2015-01-28"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33643 (2015-01-28)|La Gaceta 33643]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33643 (2015-01-28) - Acuerdo Marco de la Cadena de Aguacate +1|La Gaceta 33643]]"
 paginas: "A. 1 - 11"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150128-33643/download"
@@ -21,7 +21,7 @@ huella: "59c6006ff4b358a9"
 | Tipo de acto | Acuerdo |
 | Número | 894-13 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33643 (2015-01-28)\|La Gaceta 33643]] del 2015-01-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33643 (2015-01-28) - Acuerdo Marco de la Cadena de Aguacate +1\|La Gaceta 33643]] del 2015-01-28 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

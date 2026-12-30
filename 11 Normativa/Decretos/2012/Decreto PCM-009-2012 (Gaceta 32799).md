@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-009-2012"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32799
 gaceta_fecha: "2012-04-19"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32799 (2012-04-19)|La Gaceta 32799]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32799 (2012-04-19) - Ley Disponibilidad de Activos Incautados +2|La Gaceta 32799]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto Ejecutivo Número PCM-009-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120419-32799/download"
@@ -21,7 +21,7 @@ huella: "6e845f8bfe8bba48"
 | Tipo de acto | Decreto |
 | Número | PCM-009-2012 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32799 (2012-04-19)\|La Gaceta 32799]] del 2012-04-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32799 (2012-04-19) - Ley Disponibilidad de Activos Incautados +2\|La Gaceta 32799]] del 2012-04-19 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-009-2012. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 181-2016"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34349
 gaceta_fecha: "2017-05-27"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34349 (2017-05-27)|La Gaceta 34349]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34349 (2017-05-27) - Reforma Decreto 130-2012, FESTIMA +1|La Gaceta 34349]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 181-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170527-34349-2/download"
@@ -21,7 +21,7 @@ huella: "4f9ac26bda6c6055"
 | Tipo de acto | Decreto |
 | Número | 181-2016 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34349 (2017-05-27)\|La Gaceta 34349]] del 2017-05-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34349 (2017-05-27) - Reforma Decreto 130-2012, FESTIMA +1\|La Gaceta 34349]] del 2017-05-27 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 181-2016 |
 

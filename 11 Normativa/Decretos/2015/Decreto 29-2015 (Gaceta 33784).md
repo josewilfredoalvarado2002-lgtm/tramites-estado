@@ -6,7 +6,7 @@ titulo: "DECRETO No. 29-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33784
 gaceta_fecha: "2015-07-17"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33784 (2015-07-17)|La Gaceta 33784]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33784 (2015-07-17) - Contrato residuos sólidos San Pedro Sula +1|La Gaceta 33784]]"
 paginas: "A. 1 - 22"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150717-33784/download"
@@ -21,7 +21,7 @@ huella: "4c45cd79b505d217"
 | Tipo de acto | Decreto |
 | Número | 29-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33784 (2015-07-17)\|La Gaceta 33784]] del 2015-07-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33784 (2015-07-17) - Contrato residuos sólidos San Pedro Sula +1\|La Gaceta 33784]] del 2015-07-17 |
 | Páginas | A. 1 - 22 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

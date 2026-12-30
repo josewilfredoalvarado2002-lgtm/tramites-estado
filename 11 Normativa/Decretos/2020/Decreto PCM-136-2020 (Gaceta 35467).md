@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-136-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35467
 gaceta_fecha: "2020-12-22"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35467 (2020-12-22)|La Gaceta 35467]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35467 (2020-12-22) - Reforma Decreto 148-2020, Reglas Fiscales +4|La Gaceta 35467]]"
 paginas: "A. 1 - 9"
 sumario: "Decreto Ejecutivo número PCM-136-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201222-35467/download"
@@ -21,7 +21,7 @@ huella: "7bdc41ad1280df58"
 | Tipo de acto | Decreto |
 | Número | PCM-136-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35467 (2020-12-22)\|La Gaceta 35467]] del 2020-12-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35467 (2020-12-22) - Reforma Decreto 148-2020, Reglas Fiscales +4\|La Gaceta 35467]] del 2020-12-22 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-136-2020 |
 

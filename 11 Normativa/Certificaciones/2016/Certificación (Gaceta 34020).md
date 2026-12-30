@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34020
 gaceta_fecha: "2016-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34020 (2016-04-29)|La Gaceta 34020]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34020 (2016-04-29) - Reforma Ley de Policía y Convivencia +3|La Gaceta 34020]]"
 paginas: "A. 3 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160429-34020-2/download"
@@ -21,7 +21,7 @@ huella: "2044d5710495a875"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34020 (2016-04-29)\|La Gaceta 34020]] del 2016-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34020 (2016-04-29) - Reforma Ley de Policía y Convivencia +3\|La Gaceta 34020]] del 2016-04-29 |
 | Páginas | A. 3 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

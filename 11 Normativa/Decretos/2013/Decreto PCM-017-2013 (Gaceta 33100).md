@@ -6,12 +6,12 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-017-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33100
 gaceta_fecha: "2013-04-16"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33100 (2013-04-16)|La Gaceta 33100]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33100 (2013-04-16) - Expropiación colonia Crucitas del Picacho +1|La Gaceta 33100]]"
 paginas: "A. 1 - 4"
 sumario: "PODER EJECUTIVOPCM-017- 2013 Decreta: Aprobar la negociación y autorizar la firma del “CONTRATO DE OPERACIÓN PARA LA EXPLORACIÓN Y SUBSIGUIENTE EXPLOTACIÓN DE HIDROCARBUROS EN ZONA MARÍTIMA DE LA REPÚBLICA DE HONDURAS, ENTRE EL GOBIERNO DE LA REPÚBLICA DE HONDURAS Y BG INTERNATIONAL LIMITED, SUCURSAL HONDURAS”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130416-33100/download"
-extraido: "2026-11-15"
-huella: "7f015519dd0ae605"
+extraido: "2026-12-28"
+huella: "c095c4cd541a3c97"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO NÚMERO PCM-017-2013
@@ -21,11 +21,21 @@ huella: "7f015519dd0ae605"
 | Tipo de acto | Decreto |
 | Número | PCM-017-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33100 (2013-04-16)\|La Gaceta 33100]] del 2013-04-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33100 (2013-04-16) - Expropiación colonia Crucitas del Picacho +1\|La Gaceta 33100]] del 2013-04-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER EJECUTIVOPCM-017- 2013 Decreta: Aprobar la negociación y autorizar la firma del “CONTRATO DE OPERACIÓN PARA LA EXPLORACIÓN Y SUBSIGUIENTE EXPLOTACIÓN DE HIDROCARBUROS EN ZONA MARÍTIMA DE LA REPÚBLICA DE HONDURAS, ENTRE EL GOBIERNO DE LA REPÚBLICA DE HONDURAS Y BG INTERNATIONAL LIMITED, SUCURSAL HONDURAS”. |
 
 ## Texto
+
+EL PRESIDENTE DE LA REPÚBLICA EN CONSEJO DE MINISTROS,
+
+CONSIDERANDO: Que corresponde al Presidente de la República entre otras atribuciones, dirigir la política general del Estado, representarlo, mantener la paz y seguridad interior de la República, administrar la hacienda pública, dictar medidas extraordinarias en materia económica y financiera cuando así lo requiera el interés nacional.
+
+CONSIDERANDO: Que el Presidente de la República tiene a su cargo la suprema dirección y coordinación de la Administración Pública centralizada y descentralizada, la Administración General del Estado y por ende dirigir la política económica y financiera del mismo, pudiendo actuar por sí o en Consejo de Ministros.
+
+CONSIDERANDO: Que conforme el Artículo 4 de la Ley de Hidrocarburos es de necesidad y utilidad pública la investigación, exploración y explotación de los yacimientos de hidrocarburos y demás sustancias asociadas, las actividades de transformación o refinación, transporte por oleoductos o gasoductos, comercialización y almacenamiento de las sustancias explotadas.
+
+CONSIDERANDO: Que los yacimientos de petróleo, gas natural y demás hidrocarburos son del dominio directo, inalienable e imprescriptible del Estado, cualquiera que fuere su ubicación en la superficie o en el subsuelo del territorio de la República, incluyendo el mar territorial, su zona contigua, la zona económica exclusiva y la plataforma continental.
 
 CONSIDERANDO: Que el Estado a través de la Secretaría de Estado en los Despachos de Recursos Naturales y Ambiente (SERNA) podrá autorizar la investigación, negociar y celebrar contratos de operación con compañías especializadas, de conformidad con las disposiciones establecidas en la Ley de Hidrocarburos.
 

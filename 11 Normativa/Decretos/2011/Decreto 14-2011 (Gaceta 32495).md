@@ -6,7 +6,7 @@ titulo: "DECRETO No. 14-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32495
 gaceta_fecha: "2011-04-18"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32495 (2011-04-18)|La Gaceta 32495]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32495 (2011-04-18) - Reforma Código Penal, arts. 223 a 242 +6|La Gaceta 32495]]"
 paginas: "A. 2 - 3"
 sumario: "Decretos Nos.: 13-2011, 14-2011,15-2011, 23-2011, 26-2011 y 27-2011.INSTITUTO NACIONAL DECONSERVACIÓN Y DESARROLLOFORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdo No. 002-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110418-32495/download"
@@ -21,7 +21,7 @@ huella: "770e192d73d8323e"
 | Tipo de acto | Decreto |
 | Número | 14-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32495 (2011-04-18)\|La Gaceta 32495]] del 2011-04-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32495 (2011-04-18) - Reforma Código Penal, arts. 223 a 242 +6\|La Gaceta 32495]] del 2011-04-18 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos.: 13-2011, 14-2011,15-2011, 23-2011, 26-2011 y 27-2011.INSTITUTO NACIONAL DECONSERVACIÓN Y DESARROLLOFORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdo No. 002-2011. |
 

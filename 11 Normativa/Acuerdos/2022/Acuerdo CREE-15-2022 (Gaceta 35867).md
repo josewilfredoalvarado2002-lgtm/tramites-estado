@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-15-2022"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 35867
 gaceta_fecha: "2022-03-08"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35867 (2022-03-08)|La Gaceta 35867]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35867 (2022-03-08) - Nulidad parcial Regl. Ley Industria Eléctrica|La Gaceta 35867]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo CREE-15-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220308-35867/download"
@@ -21,7 +21,7 @@ huella: "b8bacf81ea655754"
 | Tipo de acto | Acuerdo |
 | Número | CREE-15-2022 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35867 (2022-03-08)\|La Gaceta 35867]] del 2022-03-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35867 (2022-03-08) - Nulidad parcial Regl. Ley Industria Eléctrica\|La Gaceta 35867]] del 2022-03-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo CREE-15-2022 |
 

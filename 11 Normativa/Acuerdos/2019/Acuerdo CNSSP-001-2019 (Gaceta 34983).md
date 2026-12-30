@@ -6,7 +6,7 @@ titulo: "ACUERDO No. CNSSP-001-2019"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34983
 gaceta_fecha: "2019-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34983 (2019-06-29)|La Gaceta 34983]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34983 (2019-06-29) - Reglamento de la Reserva, Fuerzas Armadas +5|La Gaceta 34983]]"
 paginas: "A. 34"
 sumario: "Acuerdo No. CNSSP-001-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190629-34983/download"
@@ -21,7 +21,7 @@ huella: "56604244b0c76593"
 | Tipo de acto | Acuerdo |
 | Número | CNSSP-001-2019 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34983 (2019-06-29)\|La Gaceta 34983]] del 2019-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34983 (2019-06-29) - Reglamento de la Reserva, Fuerzas Armadas +5\|La Gaceta 34983]] del 2019-06-29 |
 | Páginas | A. 34 |
 | Según el sumario de La Gaceta | Acuerdo No. CNSSP-001-2019 |
 

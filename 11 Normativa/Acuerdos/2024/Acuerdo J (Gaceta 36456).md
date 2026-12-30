@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. J.D. 001-16-11-2023"
 emisor: "CONSEJO NACIONAL SUPERVISOR DE COOPERATIVAS CONSUCOOP"
 gaceta_numero: 36456
 gaceta_fecha: "2024-02-09"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36456 (2024-02-09)|La Gaceta 36456]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36456 (2024-02-09) - Normas de Auditores Externos, Cooperativas|La Gaceta 36456]]"
 paginas: "A. 1 - 24"
 sumario: "Acuerdo No. J.D. 001-16-11-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240209-36456/download"
-extraido: "2026-11-14"
-huella: "96c07572642a0864"
+extraido: "2026-12-28"
+huella: "94d2e406e4e1e8be"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo No. J.D. 001-16-11-2023
@@ -21,13 +21,13 @@ huella: "96c07572642a0864"
 | Tipo de acto | Acuerdo |
 | Número | J |
 | Emisor | CONSEJO NACIONAL SUPERVISOR DE COOPERATIVAS CONSUCOOP |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36456 (2024-02-09)\|La Gaceta 36456]] del 2024-02-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36456 (2024-02-09) - Normas de Auditores Externos, Cooperativas\|La Gaceta 36456]] del 2024-02-09 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Acuerdo No. J.D. 001-16-11-2023 |
 
 ## Texto
 
-CONSUCOOP
+Consejo Nacional Supervisor de Cooperativas CONSUCOOP
 
 CERTIFICACIÓN, ACUERDO No. J.D. 001-16-11-2023 El suscrito, Secretario General del Consejo Nacional Supervisor de Cooperativas (CONSUCOOP), por este medio CERTIFICA: El Acuerdo número J.D.001-16-11-2023 aprobado en Sesión Ordinaria de Junta Directiva del CONSUCOOP número 358/2023, celebrada en fecha dieciséis
 
@@ -699,11 +699,11 @@ Se asignarán cuatro (4) puntos a la Firma de auditoría que presente su organig
 
 Autorizado para en Categoría Niveles de Activos Netos de las Cooperativas de Otros realizar Auditorías en:
 
-Firmas (A-E) Subsectores y de Ahorro y Crédito.
+Firmas (A-E) Acumulada Subsectores y de Ahorro y Crédito.
 
 91-100 A Mayores a L500,000,000.00 Sin excepción 81-90 B Entre L250,000,000.01 a L500,000,000.00 Del B al E 71-80 C Entre L100,000,000.01 a L 250,000,000.00 Del C al E 65-70 D Con niveles de activos entre L25,000,000.00 y L100,000,000.00 D al E Con niveles de activos inferiores a un Millón de Dólares de los Estados Unidos de América (US$1,000,000).
 
-La cantidad de L25,000,000.00 queda sujeta al tipo de cambio con el dólar de los Estados Unidos de América para ser equivalente a Un (US$1,000,000.00) Millón de Dólares de los Estados Unidos de América.
+60-64 E E La cantidad de L25,000,000.00 queda sujeta al tipo de cambio con el dólar de los Estados Unidos de América para ser equivalente a Un (US$1,000,000.00) Millón de Dólares de los Estados Unidos de América.
 
 ANEXO 2 NOMBRE DE LA FIRMA AUDITORA EXTERNA O DEL AUDITOR EXTERNO INDEPENDIENTE NÓMINA DE PERSONAL TÉCNICO, ADMINISTRATIVO Y DE APOYO (Fecha de Solicitud) Tiempo de Laborar en la Firma o de constitución No.
 

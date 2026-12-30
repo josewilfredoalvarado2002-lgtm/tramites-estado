@@ -6,7 +6,7 @@ titulo: "DECRETO No. 332-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33370
 gaceta_fecha: "2014-03-04"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33370 (2014-03-04)|La Gaceta 33370]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33370 (2014-03-04) - Reforma Decreto 193-2013, ESNACIFOR +4|La Gaceta 33370]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140304-33370/download"
@@ -21,7 +21,7 @@ huella: "9d167f625d7d2ab4"
 | Tipo de acto | Decreto |
 | Número | 332-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33370 (2014-03-04)\|La Gaceta 33370]] del 2014-03-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33370 (2014-03-04) - Reforma Decreto 193-2013, ESNACIFOR +4\|La Gaceta 33370]] del 2014-03-04 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

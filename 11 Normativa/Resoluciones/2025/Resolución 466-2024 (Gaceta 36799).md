@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 466-2024"
 emisor: "Secretaría de Estado en el Despacho de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36799
 gaceta_fecha: "2025-03-25"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36799 (2025-03-25)|La Gaceta 36799]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36799 (2025-03-25) - Reforma Reglamento Ley Industria Eléctrica +1|La Gaceta 36799]]"
 paginas: "A. 12 - 20"
 sumario: "Certificación, Resolución No. 466-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250325-36799/download"
@@ -21,7 +21,7 @@ huella: "6de8d955babcf762"
 | Tipo de acto | Resolución |
 | Número | 466-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36799 (2025-03-25)\|La Gaceta 36799]] del 2025-03-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36799 (2025-03-25) - Reforma Reglamento Ley Industria Eléctrica +1\|La Gaceta 36799]] del 2025-03-25 |
 | Páginas | A. 12 - 20 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 466-2024 |
 

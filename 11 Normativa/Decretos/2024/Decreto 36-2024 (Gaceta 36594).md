@@ -6,7 +6,7 @@ titulo: "DECRETO No. 36-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36594
 gaceta_fecha: "2024-07-24"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36594 (2024-07-24)|La Gaceta 36594]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36594 (2024-07-24) - Ley de Uso Racional de la Energía|La Gaceta 36594]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 36-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240724-36594/download"
@@ -21,7 +21,7 @@ huella: "b70f744da787deb0"
 | Tipo de acto | Decreto |
 | Número | 36-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36594 (2024-07-24)\|La Gaceta 36594]] del 2024-07-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36594 (2024-07-24) - Ley de Uso Racional de la Energía\|La Gaceta 36594]] del 2024-07-24 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 36-2024 |
 

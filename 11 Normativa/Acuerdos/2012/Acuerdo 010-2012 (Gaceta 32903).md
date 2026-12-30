@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 010-2012"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 32903
 gaceta_fecha: "2012-08-20"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32903 (2012-08-20)|La Gaceta 32903]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32903 (2012-08-20) - Titulación de tierras ancestrales +1|La Gaceta 32903]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. 010-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120820-32903/download"
@@ -21,7 +21,7 @@ huella: "b746adc6a80d6265"
 | Tipo de acto | Acuerdo |
 | Número | 010-2012 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32903 (2012-08-20)\|La Gaceta 32903]] del 2012-08-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32903 (2012-08-20) - Titulación de tierras ancestrales +1\|La Gaceta 32903]] del 2012-08-20 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 010-2012. |
 

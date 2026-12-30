@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 531-2011"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32607
 gaceta_fecha: "2011-08-30"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32607 (2011-08-30)|La Gaceta 32607]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32607 (2011-08-30) - Precios de los combustibles +8|La Gaceta 32607]]"
 paginas: "A. 6 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110830-32607/download"
@@ -21,7 +21,7 @@ huella: "a5b928675b9b8f3b"
 | Tipo de acto | Acuerdo |
 | Número | 531-2011 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32607 (2011-08-30)\|La Gaceta 32607]] del 2011-08-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32607 (2011-08-30) - Precios de los combustibles +8\|La Gaceta 32607]] del 2011-08-30 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

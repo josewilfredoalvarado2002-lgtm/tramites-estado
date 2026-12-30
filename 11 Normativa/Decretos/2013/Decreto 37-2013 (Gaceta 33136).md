@@ -6,7 +6,7 @@ titulo: "DECRETO No. 37-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33136
 gaceta_fecha: "2013-05-29"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33136 (2013-05-29)|La Gaceta 33136]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33136 (2013-05-29) - Tratado Delimitación Marítima con Cuba +2|La Gaceta 33136]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Nos.: 37-2013 y 38-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130529-33136/download"
@@ -21,7 +21,7 @@ huella: "5a4355217c5a6d5f"
 | Tipo de acto | Decreto |
 | Número | 37-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33136 (2013-05-29)\|La Gaceta 33136]] del 2013-05-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33136 (2013-05-29) - Tratado Delimitación Marítima con Cuba +2\|La Gaceta 33136]] del 2013-05-29 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos.: 37-2013 y 38-2013. |
 

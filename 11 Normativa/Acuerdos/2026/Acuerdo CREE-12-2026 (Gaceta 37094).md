@@ -6,12 +6,12 @@ titulo: "ACUERDO CREE-12-2026"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 37094
 gaceta_fecha: "2026-03-14"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37094 (2026-03-14)|La Gaceta 37094]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37094 (2026-03-14) - Nombramiento Comisionado Presidente, CREE|La Gaceta 37094]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo CREE-12-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260314-37094/download"
-extraido: "2026-11-14"
-huella: "0547feef7175a0f0"
+extraido: "2026-12-28"
+huella: "5196aba1029fa30f"
 ---
 <!-- portal:inicio -->
 # ACUERDO CREE-12-2026
@@ -21,7 +21,7 @@ huella: "0547feef7175a0f0"
 | Tipo de acto | Acuerdo |
 | Número | CREE-12-2026 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37094 (2026-03-14)\|La Gaceta 37094]] del 2026-03-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37094 (2026-03-14) - Nombramiento Comisionado Presidente, CREE\|La Gaceta 37094]] del 2026-03-14 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo CREE-12-2026 |
 
@@ -33,7 +33,7 @@ Resultando:
 
 1. Que la Constitución de la República establece que la titularidad del Poder Ejecutivo la ejerce en representación y para beneficio del pueblo el Presidente, correspondiéndole dirigir la política general del Estado y representarlo, así como emitir acuerdos y decretos y expedir reglamentos y resoluciones conforme a Ley.
 
-2. Que la Ley General de la Administración Pública dispone que el Presidente de la República tiene a su cargo la suprema dirección y coordinación de la Administración AVANCE Pública Centralizada y Descentralizada y podrá, en el ejercicio de sus funciones, actuar por sí o en Consejo de Ministros.
+2. Que la Ley General de la Administración Pública dispone que el Presidente de la República tiene a su cargo la suprema dirección y coordinación de la Administración Pública Centralizada y Descentralizada y podrá, en el ejercicio de sus funciones, actuar por sí o en Consejo de Ministros.
 
 3. Que de conformidad con el artículo 3 literal C de la Ley General de la Industria Eléctrica (LGIE) reformada, la Comisión Reguladora de Energía Eléctrica (Comisión o CREE) está integrada por tres (3) comisionados de libre remoción y nombramiento de la Presidencia de la República. Los comisionados nombrados durarán cuatro
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 15-2018"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34686
 gaceta_fecha: "2018-07-07"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34686 (2018-07-07)|La Gaceta 34686]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34686 (2018-07-07) - Exención de pago de agua a iglesias +5|La Gaceta 34686]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Legislativos Nos. 15-2018, 16-2018, 25-2018, 33-2018, 35-2018; PODER EJECUTIVO: Decreto Ejecutivo número PCM-042-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180707-34686/download"
@@ -21,7 +21,7 @@ huella: "f7f63018084c9c6d"
 | Tipo de acto | Decreto |
 | Número | 15-2018 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34686 (2018-07-07)\|La Gaceta 34686]] del 2018-07-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34686 (2018-07-07) - Exención de pago de agua a iglesias +5\|La Gaceta 34686]] del 2018-07-07 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Legislativos Nos. 15-2018, 16-2018, 25-2018, 33-2018, 35-2018; PODER EJECUTIVO: Decreto Ejecutivo número PCM-042-2018 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 202-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33007
 gaceta_fecha: "2012-12-22"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33007 (2012-12-22)|La Gaceta 33007]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33007 (2012-12-22) - Reforma Ley Orgánica de la Policía Nacional +2|La Gaceta 33007]]"
 paginas: "A. 1 - 5"
 sumario: "PODER LEGISLATIVO202-2012 Decreta: Reformar por los artículos 18-A, 43, 112, 115, 116, 118, 119, 126, 127 y 129 de la Ley Orgánica de la Policía Nacional de Honduras, contenida en el Decreto 67-2008 de fecha 12 de junio de 2008.Decreto No. 98-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121222-33007/download"
@@ -21,7 +21,7 @@ huella: "185bdedf6abc80a7"
 | Tipo de acto | Decreto |
 | Número | 202-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33007 (2012-12-22)\|La Gaceta 33007]] del 2012-12-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33007 (2012-12-22) - Reforma Ley Orgánica de la Policía Nacional +2\|La Gaceta 33007]] del 2012-12-22 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO202-2012 Decreta: Reformar por los artículos 18-A, 43, 112, 115, 116, 118, 119, 126, 127 y 129 de la Ley Orgánica de la Policía Nacional de Honduras, contenida en el Decreto 67-2008 de fecha 12 de junio de 2008.Decreto No. 98-2012. |
 

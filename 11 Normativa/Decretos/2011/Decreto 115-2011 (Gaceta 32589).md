@@ -6,12 +6,12 @@ titulo: "DECRETO No. 115-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32589
 gaceta_fecha: "2011-08-09"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32589 (2011-08-09)|La Gaceta 32589]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32589 (2011-08-09) - Reforma artículo 294 del Código Penal +2|La Gaceta 32589]]"
 paginas: "A. 4"
 sumario: "Decretos Nos.: 95-2011, 114-2011 y 115-2011.SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN Y JUSTICIA: Acuerdos Nos.: 300-2010 y 303-100.(B-39-40)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110809-32589/download"
-extraido: "2026-11-15"
-huella: "34e44697d535c5f4"
+extraido: "2026-12-28"
+huella: "2077614266f306fc"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 115-2011
@@ -21,7 +21,7 @@ huella: "34e44697d535c5f4"
 | Tipo de acto | Decreto |
 | Número | 115-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32589 (2011-08-09)\|La Gaceta 32589]] del 2011-08-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32589 (2011-08-09) - Reforma artículo 294 del Código Penal +2\|La Gaceta 32589]] del 2011-08-09 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Decretos Nos.: 95-2011, 114-2011 y 115-2011.SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN Y JUSTICIA: Acuerdos Nos.: 300-2010 y 303-100.(B-39-40) |
 
@@ -42,6 +42,8 @@ CONSIDERANDO: Que mediante Decreto No. 99-2011 de fecha 9 de Junio de 2011, el C
 CONSIDERANDO: Que de conformidad con el
 
 Artículo 205 numeral 1) de la Constitución de la República, establece crear, decretar, interpretar, reformar y derogar las leyes.
+
+POR TANTO:
 
 DECRETA:
 

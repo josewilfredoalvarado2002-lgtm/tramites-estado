@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 025-2016"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34034
 gaceta_fecha: "2016-05-16"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34034 (2016-05-16)|La Gaceta 34034]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34034 (2016-05-16) - Traslado de fondos del IDECOAS +1|La Gaceta 34034]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Número 025-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160516-34034/download"
@@ -21,7 +21,7 @@ huella: "1fe22f716bb3b36e"
 | Tipo de acto | Acuerdo |
 | Número | 025-2016 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34034 (2016-05-16)\|La Gaceta 34034]] del 2016-05-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34034 (2016-05-16) - Traslado de fondos del IDECOAS +1\|La Gaceta 34034]] del 2016-05-16 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número 025-2016 |
 

@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34147
 gaceta_fecha: "2016-09-26"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34147 (2016-09-26)|La Gaceta 34147]]"
-paginas: "A. 1 - 5"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34147 (2016-09-26) - Reglamento Interno Instituto de la Juventud +1|La Gaceta 34147]]"
+paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160926-34147/download"
-extraido: "2026-11-15"
-huella: "0be7cf1f9924219a"
+extraido: "2026-12-28"
+huella: "f0b17127c349f48f"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,8 +21,8 @@ huella: "0be7cf1f9924219a"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34147 (2016-09-26)\|La Gaceta 34147]] del 2016-09-26 |
-| Páginas | A. 1 - 5 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34147 (2016-09-26) - Reglamento Interno Instituto de la Juventud +1\|La Gaceta 34147]] del 2016-09-26 |
+| Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
@@ -418,6 +418,8 @@ b) Las llegadas tardías se sancionarán de la manera siguiente:
 #### Artículo 33
 
 Artículo 33. La Jefatura de Recursos Humanos elaborará mensualmente un informe detallado respecto a las llegadas tardías y ausencias con base a las tarjetas y demás documentos probatorios, este informe se enviará a los Jefes de cada Unidad con copia a los Directores, quedando copia en la Jefatura de Recursos Humanos.
+
+Secretaría de Derechos Humanos, Justicia, Gobernación y Descentralización
 
 ## Fuente
 

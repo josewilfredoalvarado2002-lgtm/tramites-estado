@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO A-1165-SE-2019"
 emisor: "Secretaría de Educación"
 gaceta_numero: 35191
 gaceta_fecha: "2020-03-04"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35191 (2020-03-04)|La Gaceta 35191]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35191 (2020-03-04) - Educación Intercultural Bilingüe|La Gaceta 35191]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ministerial número A-1165-SE-2019; UNIVERSIDAD NACIONAL AUTONÓMA DE HONDURAS: Certificación del Acuerdo No. CU-O-022 01-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200304-35191/download"
@@ -21,7 +21,7 @@ huella: "94a2d9b43afd1b63"
 | Tipo de acto | Acuerdo |
 | Número | A-1165-SE-2019 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35191 (2020-03-04)\|La Gaceta 35191]] del 2020-03-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35191 (2020-03-04) - Educación Intercultural Bilingüe\|La Gaceta 35191]] del 2020-03-04 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número A-1165-SE-2019; UNIVERSIDAD NACIONAL AUTONÓMA DE HONDURAS: Certificación del Acuerdo No. CU-O-022 01-2020 |
 

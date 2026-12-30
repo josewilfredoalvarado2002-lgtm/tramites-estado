@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 665-14"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33721
 gaceta_fecha: "2015-05-05"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33721 (2015-05-05)|La Gaceta 33721]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33721 (2015-05-05) - Convenio de compra de granos básicos +8|La Gaceta 33721]]"
 paginas: "A. 7"
 sumario: "Acuerdos Nos.: A-001-15, 240-15, 251-15,354-14, 359-14, 665-14, A-793-14 y859-14."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150505-33721/download"
@@ -21,7 +21,7 @@ huella: "3636976b4a2e6571"
 | Tipo de acto | Acuerdo |
 | Número | 665-14 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33721 (2015-05-05)\|La Gaceta 33721]] del 2015-05-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33721 (2015-05-05) - Convenio de compra de granos básicos +8\|La Gaceta 33721]] del 2015-05-05 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: A-001-15, 240-15, 251-15,354-14, 359-14, 665-14, A-793-14 y859-14. |
 

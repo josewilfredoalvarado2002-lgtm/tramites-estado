@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1019-U-2014"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33895
 gaceta_fecha: "2015-11-28"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33895 (2015-11-28)|La Gaceta 33895]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33895 (2015-11-28) - Movimientos de personal en Bomberos +12|La Gaceta 33895]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Nos.: 1019-I-2014, 1019-S-2014, 1019-T-2014, 1019-U-2014, 1019-V-2014, 1363-2014, 1371-2014, 1372- 014, 1373-2014, 1374-2014 y 1375-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151128-33895/download"
@@ -21,7 +21,7 @@ huella: "c89e06c559022a21"
 | Tipo de acto | Acuerdo |
 | Número | 1019-U-2014 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33895 (2015-11-28)\|La Gaceta 33895]] del 2015-11-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33895 (2015-11-28) - Movimientos de personal en Bomberos +12\|La Gaceta 33895]] del 2015-11-28 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 1019-I-2014, 1019-S-2014, 1019-T-2014, 1019-U-2014, 1019-V-2014, 1363-2014, 1371-2014, 1372- 014, 1373-2014, 1374-2014 y 1375-2014. |
 

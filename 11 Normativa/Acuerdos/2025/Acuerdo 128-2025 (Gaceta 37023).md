@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 128-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 37023
 gaceta_fecha: "2025-12-19"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37023 (2025-12-19)|La Gaceta 37023]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37023 (2025-12-19) - Zonas de Protección Forestal, Las Niguas (3)|La Gaceta 37023]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdos Institucionales Nos. ICF-109-2025, ICF-110-2025, Acuerdo No. 128-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251219-37023/download"
@@ -21,7 +21,7 @@ huella: "13c133c1778802b4"
 | Tipo de acto | Acuerdo |
 | Número | 128-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37023 (2025-12-19)\|La Gaceta 37023]] del 2025-12-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37023 (2025-12-19) - Zonas de Protección Forestal, Las Niguas (3)\|La Gaceta 37023]] del 2025-12-19 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Institucionales Nos. ICF-109-2025, ICF-110-2025, Acuerdo No. 128-2025 |
 

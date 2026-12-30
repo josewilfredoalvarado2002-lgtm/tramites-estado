@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-015-2022"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 35919
 gaceta_fecha: "2022-05-10"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35919 (2022-05-10)|La Gaceta 35919]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35919 (2022-05-10) - Reglamento Especial Elecciones Municipales +13|La Gaceta 35919]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. SEN-015-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220510-35919/download"
@@ -21,7 +21,7 @@ huella: "0e0c783b14f6e9ae"
 | Tipo de acto | Acuerdo |
 | Número | SEN-015-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35919 (2022-05-10)\|La Gaceta 35919]] del 2022-05-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35919 (2022-05-10) - Reglamento Especial Elecciones Municipales +13\|La Gaceta 35919]] del 2022-05-10 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. SEN-015-2022 |
 

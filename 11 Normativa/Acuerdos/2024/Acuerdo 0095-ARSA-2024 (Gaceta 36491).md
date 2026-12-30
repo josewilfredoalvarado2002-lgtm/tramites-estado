@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0095-ARSA-2024"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36491
 gaceta_fecha: "2024-03-21"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36491 (2024-03-21)|La Gaceta 36491]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36491 (2024-03-21) - Salario Mínimo 2024-2025 +4|La Gaceta 36491]]"
 paginas: "A. 3"
 sumario: "Acuerdo No. 0095-ARSA-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240321-36491/download"
@@ -21,7 +21,7 @@ huella: "22026dd930d1285a"
 | Tipo de acto | Acuerdo |
 | Número | 0095-ARSA-2024 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36491 (2024-03-21)\|La Gaceta 36491]] del 2024-03-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36491 (2024-03-21) - Salario Mínimo 2024-2025 +4\|La Gaceta 36491]] del 2024-03-21 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 0095-ARSA-2024 |
 

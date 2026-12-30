@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 022-2023"
 emisor: "Secretaría de Estado en los Despachos de Infraestructura y Transporte"
 gaceta_numero: 36323
 gaceta_fecha: "2023-09-01"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36323 (2023-09-01)|La Gaceta 36323]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36323 (2023-09-01) - Subsidio a combustibles +3|La Gaceta 36323]]"
 paginas: "A. 108 - 116"
 sumario: "Acuerdo Ministerial No. 022-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230901-36323/download"
@@ -21,7 +21,7 @@ huella: "44fd625fd27061cd"
 | Tipo de acto | Acuerdo |
 | Número | 022-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Infraestructura y Transporte |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36323 (2023-09-01)\|La Gaceta 36323]] del 2023-09-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36323 (2023-09-01) - Subsidio a combustibles +3\|La Gaceta 36323]] del 2023-09-01 |
 | Páginas | A. 108 - 116 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 022-2023 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 030-2018"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34591
 gaceta_fecha: "2018-03-13"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34591 (2018-03-13)|La Gaceta 34591]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34591 (2018-03-13) - Delegación en Oficial Jurídico +2|La Gaceta 34591]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos. 030-2018, 031-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180313-34591/download"
@@ -21,7 +21,7 @@ huella: "01b9c838fb3b4f62"
 | Tipo de acto | Acuerdo |
 | Número | 030-2018 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34591 (2018-03-13)\|La Gaceta 34591]] del 2018-03-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34591 (2018-03-13) - Delegación en Oficial Jurídico +2\|La Gaceta 34591]] del 2018-03-13 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 030-2018, 031-2018 |
 

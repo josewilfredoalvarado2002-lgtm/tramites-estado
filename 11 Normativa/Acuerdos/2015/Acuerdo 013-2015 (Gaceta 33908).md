@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 013-2015"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 33908
 gaceta_fecha: "2015-12-14"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33908 (2015-12-14)|La Gaceta 33908]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33908 (2015-12-14) - Contratación directa para Seguridad|La Gaceta 33908]]"
 paginas: "A. 1 - 13"
 sumario: "Acuerdo Ejecutivo 013-2015 A. 1-2"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151214-33908/download"
@@ -21,7 +21,7 @@ huella: "556e11cc313849ca"
 | Tipo de acto | Acuerdo |
 | Número | 013-2015 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33908 (2015-12-14)\|La Gaceta 33908]] del 2015-12-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33908 (2015-12-14) - Contratación directa para Seguridad\|La Gaceta 33908]] del 2015-12-14 |
 | Páginas | A. 1 - 13 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 013-2015 A. 1-2 |
 

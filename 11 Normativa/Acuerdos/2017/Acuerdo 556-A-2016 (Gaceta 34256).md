@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 556-A-2016"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34256
 gaceta_fecha: "2017-02-03"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34256 (2017-02-03)|La Gaceta 34256]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34256 (2017-02-03) - Intervención del INPREUNAH +1|La Gaceta 34256]]"
 paginas: "A. 5 - 36"
 sumario: "Acuerdo Ejecutivo No. 556-A-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170203-34256/download"
@@ -21,7 +21,7 @@ huella: "620330d47a7f9e36"
 | Tipo de acto | Acuerdo |
 | Número | 556-A-2016 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34256 (2017-02-03)\|La Gaceta 34256]] del 2017-02-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34256 (2017-02-03) - Intervención del INPREUNAH +1\|La Gaceta 34256]] del 2017-02-03 |
 | Páginas | A. 5 - 36 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 556-A-2016 |
 

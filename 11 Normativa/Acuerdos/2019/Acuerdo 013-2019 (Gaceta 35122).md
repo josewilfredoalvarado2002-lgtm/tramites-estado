@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO C.G. No. 013-2019"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 35122
 gaceta_fecha: "2019-12-12"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35122 (2019-12-12)|La Gaceta 35122]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35122 (2019-12-12) - Reforma Ley del FONAC +4|La Gaceta 35122]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo Ejecutivo C.G. No. 013-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191212-35122/download"
@@ -21,7 +21,7 @@ huella: "5ff1ba611b7bc13c"
 | Tipo de acto | Acuerdo |
 | Número | 013-2019 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35122 (2019-12-12)\|La Gaceta 35122]] del 2019-12-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35122 (2019-12-12) - Reforma Ley del FONAC +4\|La Gaceta 35122]] del 2019-12-12 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo C.G. No. 013-2019 |
 

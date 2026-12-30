@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 107-2023"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO"
 gaceta_numero: 36371
 gaceta_fecha: "2023-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36371 (2023-10-31)|La Gaceta 36371]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36371 (2023-10-31) - Contingente de maíz blanco +1|La Gaceta 36371]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ministerial No. 107-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231031-36371/download"
@@ -21,7 +21,7 @@ huella: "0c5f7755c2ac78aa"
 | Tipo de acto | Acuerdo |
 | Número | 107-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36371 (2023-10-31)\|La Gaceta 36371]] del 2023-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36371 (2023-10-31) - Contingente de maíz blanco +1\|La Gaceta 36371]] del 2023-10-31 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 107-2023 |
 

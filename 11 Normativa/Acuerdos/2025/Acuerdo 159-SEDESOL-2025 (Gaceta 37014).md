@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 159-SEDESOL-2025"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Social"
 gaceta_numero: 37014
 gaceta_fecha: "2025-12-09"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37014 (2025-12-09)|La Gaceta 37014]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37014 (2025-12-09) - Guía de Inclusión, Personas Discapacidad +1|La Gaceta 37014]]"
 paginas: "A. 46 - 48"
 sumario: "Acuerdo Ministerial No. 159-SEDESOL-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251209-37014/download"
@@ -21,7 +21,7 @@ huella: "98edbb72ecd48bae"
 | Tipo de acto | Acuerdo |
 | Número | 159-SEDESOL-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Social |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37014 (2025-12-09)\|La Gaceta 37014]] del 2025-12-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37014 (2025-12-09) - Guía de Inclusión, Personas Discapacidad +1\|La Gaceta 37014]] del 2025-12-09 |
 | Páginas | A. 46 - 48 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 159-SEDESOL-2025 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33549
 gaceta_fecha: "2014-10-07"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33549 (2014-10-07)|La Gaceta 33549]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33549 (2014-10-07) - Personalidad agua Planes del Duraznal|La Gaceta 33549]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141007-33549/download"
@@ -21,7 +21,7 @@ huella: "fae1f4beb4c40b78"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33549 (2014-10-07)\|La Gaceta 33549]] del 2014-10-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33549 (2014-10-07) - Personalidad agua Planes del Duraznal\|La Gaceta 33549]] del 2014-10-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación. |
 

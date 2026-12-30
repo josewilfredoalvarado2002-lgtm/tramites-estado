@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 006-2016"
 emisor: "SECRETARÍA DE ENERGÍA, RECURSOSNATURALES, AMBIENTE Y MINAS"
 gaceta_numero: 34105
 gaceta_fecha: "2016-08-06"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34105 (2016-08-06)|La Gaceta 34105]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34105 (2016-08-06) - Dirección de Seguridad Radiológica|La Gaceta 34105]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ejecutivo Número 006-2016; SECRETARÍA DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Resolución No. 2060-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160806-34105/download"
@@ -21,7 +21,7 @@ huella: "7d22efe8000b80ee"
 | Tipo de acto | Acuerdo |
 | Número | 006-2016 |
 | Emisor | SECRETARÍA DE ENERGÍA, RECURSOSNATURALES, AMBIENTE Y MINAS |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34105 (2016-08-06)\|La Gaceta 34105]] del 2016-08-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34105 (2016-08-06) - Dirección de Seguridad Radiológica\|La Gaceta 34105]] del 2016-08-06 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 006-2016; SECRETARÍA DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Resolución No. 2060-2014 |
 

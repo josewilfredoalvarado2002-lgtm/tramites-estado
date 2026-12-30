@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 59-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36868
 gaceta_fecha: "2025-06-19"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36868 (2025-06-19)|La Gaceta 36868]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36868 (2025-06-19) - Ratificación de nombramiento, CONAPREV +10|La Gaceta 36868]]"
 paginas: "A. 5"
 sumario: "Acuerdos Ejecutivos Nos. 26-A-2025, 36-2025, 56-2025, 57-2025, 58-2025,59-2025, 60-2025, 69-2025, 253-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250619-36868/download"
@@ -21,7 +21,7 @@ huella: "a0932a535a36160e"
 | Tipo de acto | Acuerdo |
 | Número | 59-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36868 (2025-06-19)\|La Gaceta 36868]] del 2025-06-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36868 (2025-06-19) - Ratificación de nombramiento, CONAPREV +10\|La Gaceta 36868]] del 2025-06-19 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 26-A-2025, 36-2025, 56-2025, 57-2025, 58-2025,59-2025, 60-2025, 69-2025, 253-2025 |
 

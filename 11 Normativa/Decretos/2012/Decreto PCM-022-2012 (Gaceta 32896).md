@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-022-2012"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32896
 gaceta_fecha: "2012-08-11"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32896 (2012-08-11)|La Gaceta 32896]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32896 (2012-08-11) - Concesión del Corredor Logístico|La Gaceta 32896]]"
 paginas: "A. 1 - 180"
 sumario: "PODER EJECUTIVOPCM-022-2012 Decreta: Autorizar a la COMISIÓN PARA LA PROMOCIÓN DE LA ALIANZA PÚBLICOPRIVADA (COALIANZA) y a la SECRETARIA DE ESTADO EN LOS DESPACHOS DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA, para que suscriban en conjunto con la Sociedad Mercantil CONCESIONARIA VIALHONDURAS SOCIEDAD ANÓNIMA DE CAPITAL VARIABLE, el Contrato de Alianza Público – Privada para la Concesión del Corredor Logístico Goascorán – Villa de San Antonio, Tegucigalpa – Villa de San Antonio – San PedroSula – Puerto Cortés."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120811-32896/download"
@@ -21,7 +21,7 @@ huella: "9f066341b0217f33"
 | Tipo de acto | Decreto |
 | Número | PCM-022-2012 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32896 (2012-08-11)\|La Gaceta 32896]] del 2012-08-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32896 (2012-08-11) - Concesión del Corredor Logístico\|La Gaceta 32896]] del 2012-08-11 |
 | Páginas | A. 1 - 180 |
 | Según el sumario de La Gaceta | PODER EJECUTIVOPCM-022-2012 Decreta: Autorizar a la COMISIÓN PARA LA PROMOCIÓN DE LA ALIANZA PÚBLICOPRIVADA (COALIANZA) y a la SECRETARIA DE ESTADO EN LOS DESPACHOS DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA, para que suscriban en conjunto con la Sociedad Mercantil CONCESIONARIA VIALHONDURAS SOCIEDAD ANÓNIMA DE CAPITAL VARIABLE, el Contrato de Alianza Público – Privada para la Concesión del Corredor Logístico Goascorán – Villa de San Antonio, Tegucigalpa – Villa de San Antonio – San PedroSula – Puerto Cortés. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 606-2021"
 emisor: "DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA - DINAF"
 gaceta_numero: 35705
 gaceta_fecha: "2021-09-01"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35705 (2021-09-01)|La Gaceta 35705]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35705 (2021-09-01) - Subvención del Banco Mundial +3|La Gaceta 35705]]"
 paginas: "A. 4 - 9"
 sumario: "Acuerdos Nos. 605-2021, 606-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210901-35705/download"
@@ -21,7 +21,7 @@ huella: "f295c0e5fb08e2f3"
 | Tipo de acto | Acuerdo |
 | Número | 606-2021 |
 | Emisor | DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA - DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35705 (2021-09-01)\|La Gaceta 35705]] del 2021-09-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35705 (2021-09-01) - Subvención del Banco Mundial +3\|La Gaceta 35705]] del 2021-09-01 |
 | Páginas | A. 4 - 9 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 605-2021, 606-2021 |
 

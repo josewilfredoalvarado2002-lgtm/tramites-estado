@@ -6,7 +6,7 @@ titulo: "DECRETO No. 126-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34235
 gaceta_fecha: "2017-01-10"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34235 (2017-01-10)|La Gaceta 34235]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34235 (2017-01-10) - Convenio de Minamata sobre Mercurio +3|La Gaceta 34235]]"
 paginas: "A. 1 - 27"
 sumario: "Decreto No. 126-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170110-34235/download"
@@ -21,7 +21,7 @@ huella: "754582bc40eddb3a"
 | Tipo de acto | Decreto |
 | Número | 126-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34235 (2017-01-10)\|La Gaceta 34235]] del 2017-01-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34235 (2017-01-10) - Convenio de Minamata sobre Mercurio +3\|La Gaceta 34235]] del 2017-01-10 |
 | Páginas | A. 1 - 27 |
 | Según el sumario de La Gaceta | Decreto No. 126-2016 |
 

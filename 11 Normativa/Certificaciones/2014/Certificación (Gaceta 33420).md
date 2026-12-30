@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33420
 gaceta_fecha: "2014-05-07"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33420 (2014-05-07)|La Gaceta 33420]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33420 (2014-05-07) - Reforma Ley de Propiedad +4|La Gaceta 33420]]"
 paginas: "A. 23 - 24"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140507-33420/download"
@@ -21,7 +21,7 @@ huella: "ed5c5d609ecb78c8"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33420 (2014-05-07)\|La Gaceta 33420]] del 2014-05-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33420 (2014-05-07) - Reforma Ley de Propiedad +4\|La Gaceta 33420]] del 2014-05-07 |
 | Páginas | A. 23 - 24 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

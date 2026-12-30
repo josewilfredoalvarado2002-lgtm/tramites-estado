@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0527"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 35673
 gaceta_fecha: "2021-07-31"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35673 (2021-07-31)|La Gaceta 35673]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35673 (2021-07-31) - Escritura de traspaso del Estado +3|La Gaceta 35673]]"
 paginas: "A. 11 - 15"
 sumario: "Acuerdo Ejecutivo No. 0527"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210731-35673/download"
@@ -21,7 +21,7 @@ huella: "a5682d49014bb40a"
 | Tipo de acto | Acuerdo |
 | Número | 0527 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35673 (2021-07-31)\|La Gaceta 35673]] del 2021-07-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35673 (2021-07-31) - Escritura de traspaso del Estado +3\|La Gaceta 35673]] del 2021-07-31 |
 | Páginas | A. 11 - 15 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 0527 |
 

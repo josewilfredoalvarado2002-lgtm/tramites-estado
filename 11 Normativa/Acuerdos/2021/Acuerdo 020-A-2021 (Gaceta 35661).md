@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 020-A-2021"
 emisor: "Presidencia de la República"
 gaceta_numero: 35661
 gaceta_fecha: "2021-07-19"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35661 (2021-07-19)|La Gaceta 35661]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35661 (2021-07-19) - Reglamento de Permisos de Conducir +4|La Gaceta 35661]]"
 paginas: "A. 4 - 6"
 sumario: "Acuerdos Ejecutivos números 016-2021, 020-A-2021, 020-B-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210719-35661/download"
@@ -21,7 +21,7 @@ huella: "88a81cb8fc31aadc"
 | Tipo de acto | Acuerdo |
 | Número | 020-A-2021 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35661 (2021-07-19)\|La Gaceta 35661]] del 2021-07-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35661 (2021-07-19) - Reglamento de Permisos de Conducir +4\|La Gaceta 35661]] del 2021-07-19 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 016-2021, 020-A-2021, 020-B-2021 |
 

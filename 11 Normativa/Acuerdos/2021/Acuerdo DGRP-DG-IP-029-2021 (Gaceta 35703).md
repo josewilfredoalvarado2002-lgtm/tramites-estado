@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DGRP-DG-IP-029-2021"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 35703
 gaceta_fecha: "2021-08-30"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35703 (2021-08-30)|La Gaceta 35703]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35703 (2021-08-30) - Levantamientos Catastrales municipales +2|La Gaceta 35703]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo No. DGRP-DG-IP-029-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210830-35703/download"
@@ -21,7 +21,7 @@ huella: "b42a347de5b064ab"
 | Tipo de acto | Acuerdo |
 | Número | DGRP-DG-IP-029-2021 |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35703 (2021-08-30)\|La Gaceta 35703]] del 2021-08-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35703 (2021-08-30) - Levantamientos Catastrales municipales +2\|La Gaceta 35703]] del 2021-08-30 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. DGRP-DG-IP-029-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 504-2015"
 emisor: "Secretaría de Derechos Gobernación y Descentralización"
 gaceta_numero: 33953
 gaceta_fecha: "2016-02-06"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33953 (2016-02-06)|La Gaceta 33953]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33953 (2016-02-06) - Nombramientos en Cuerpo de Bomberos +28|La Gaceta 33953]]"
 paginas: "A. 11"
 sumario: "Acuerdos Nos. 02-I-2015, 309-C-2015, 311-D-2015, 321-A-2015, 321-B-2015, 325-A-2015, 339-2015, 352-B-2015, 352-C-2015354-A-2015, 354-B-2015, 476-A-2015, 482-2015, 483-2014, 487-2015, 488-2015, 489-2015, 490-2015, 497-A-2015, 501-A-2015,503-B-2015, 504-2015, 513-2015, 512-2015514-2015, 516-2014, 522-2015, 523-2015,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160206-33953/download"
@@ -21,7 +21,7 @@ huella: "9b7ac6891967c060"
 | Tipo de acto | Acuerdo |
 | Número | 504-2015 |
 | Emisor | Secretaría de Derechos Gobernación y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33953 (2016-02-06)\|La Gaceta 33953]] del 2016-02-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33953 (2016-02-06) - Nombramientos en Cuerpo de Bomberos +28\|La Gaceta 33953]] del 2016-02-06 |
 | Páginas | A. 11 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 02-I-2015, 309-C-2015, 311-D-2015, 321-A-2015, 321-B-2015, 325-A-2015, 339-2015, 352-B-2015, 352-C-2015354-A-2015, 354-B-2015, 476-A-2015, 482-2015, 483-2014, 487-2015, 488-2015, 489-2015, 490-2015, 497-A-2015, 501-A-2015,503-B-2015, 504-2015, 513-2015, 512-2015514-2015, 516-2014, 522-2015, 523-2015, |
 

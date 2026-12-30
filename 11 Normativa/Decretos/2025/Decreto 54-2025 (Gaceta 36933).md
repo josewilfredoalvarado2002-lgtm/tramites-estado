@@ -6,7 +6,7 @@ titulo: "DECRETO No. 54-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 36933
 gaceta_fecha: "2025-09-03"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36933 (2025-09-03)|La Gaceta 36933]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36933 (2025-09-03) - Ampliación de Compensación del Pasaje +1|La Gaceta 36933]]"
 paginas: "A. 1 - 6"
 sumario: "Decreto No. 54-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250903-36933/download"
@@ -21,7 +21,7 @@ huella: "020061d9b25bf30d"
 | Tipo de acto | Decreto |
 | Número | 54-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36933 (2025-09-03)\|La Gaceta 36933]] del 2025-09-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36933 (2025-09-03) - Ampliación de Compensación del Pasaje +1\|La Gaceta 36933]] del 2025-09-03 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decreto No. 54-2025 |
 

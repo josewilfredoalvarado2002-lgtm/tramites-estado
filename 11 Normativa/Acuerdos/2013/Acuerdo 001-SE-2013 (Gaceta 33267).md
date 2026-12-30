@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 001-SE-2013"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33267
 gaceta_fecha: "2013-11-01"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33267 (2013-11-01)|La Gaceta 33267]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33267 (2013-11-01) - Ley Nacional Renal +4|La Gaceta 33267]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdo No. 2291-SE-2013.Acuerdo Ejecutivo No. 001-SE-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131101-33267/download"
@@ -21,7 +21,7 @@ huella: "34660b77cd9804b9"
 | Tipo de acto | Acuerdo |
 | Número | 001-SE-2013 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33267 (2013-11-01)\|La Gaceta 33267]] del 2013-11-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33267 (2013-11-01) - Ley Nacional Renal +4\|La Gaceta 33267]] del 2013-11-01 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 2291-SE-2013.Acuerdo Ejecutivo No. 001-SE-2013 |
 

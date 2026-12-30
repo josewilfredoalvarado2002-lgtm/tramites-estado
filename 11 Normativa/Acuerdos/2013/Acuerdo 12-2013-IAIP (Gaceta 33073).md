@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 12-2013/IAIP"
 emisor: "Instituto de Acceso a la Información Pública"
 gaceta_numero: 33073
 gaceta_fecha: "2013-03-12"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33073 (2013-03-12)|La Gaceta 33073]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33073 (2013-03-12) - Política Pública de Derechos Humanos +3|La Gaceta 33073]]"
 paginas: "A. 8 - 10"
 sumario: "Acuerdo No. 12-2013/IAIP"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130312-33073/download"
@@ -21,7 +21,7 @@ huella: "8f0f237c49091ec2"
 | Tipo de acto | Acuerdo |
 | Número | 12-2013/IAIP |
 | Emisor | Instituto de Acceso a la Información Pública |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33073 (2013-03-12)\|La Gaceta 33073]] del 2013-03-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33073 (2013-03-12) - Política Pública de Derechos Humanos +3\|La Gaceta 33073]] del 2013-03-12 |
 | Páginas | A. 8 - 10 |
 | Según el sumario de La Gaceta | Acuerdo No. 12-2013/IAIP |
 

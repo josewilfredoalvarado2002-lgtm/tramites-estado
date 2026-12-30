@@ -6,7 +6,7 @@ titulo: "DECRETO No. 3-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34027
 gaceta_fecha: "2016-05-07"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34027 (2016-05-07)|La Gaceta 34027]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34027 (2016-05-07) - Contrata de aguas Zinguizapa I y II|La Gaceta 34027]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No.3-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160507-34027/download"
@@ -21,7 +21,7 @@ huella: "f79939a18e55680c"
 | Tipo de acto | Decreto |
 | Número | 3-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34027 (2016-05-07)\|La Gaceta 34027]] del 2016-05-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34027 (2016-05-07) - Contrata de aguas Zinguizapa I y II\|La Gaceta 34027]] del 2016-05-07 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No.3-2016 |
 

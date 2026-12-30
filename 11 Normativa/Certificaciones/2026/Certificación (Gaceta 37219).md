@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Instituto Nacional de Migración"
 gaceta_numero: 37219
 gaceta_fecha: "2026-08-13"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37219 (2026-08-13)|La Gaceta 37219]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37219 (2026-08-13) - Reglamento de Microempresas, MAMIP +2|La Gaceta 37219]]"
 paginas: "A. 20 - 24"
 sumario: "Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260813-37219/download"
@@ -21,7 +21,7 @@ huella: "c15285eb4eae6f1e"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Instituto Nacional de Migración |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37219 (2026-08-13)\|La Gaceta 37219]] del 2026-08-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37219 (2026-08-13) - Reglamento de Microempresas, MAMIP +2\|La Gaceta 37219]] del 2026-08-13 |
 | Páginas | A. 20 - 24 |
 | Según el sumario de La Gaceta | Certificación |
 

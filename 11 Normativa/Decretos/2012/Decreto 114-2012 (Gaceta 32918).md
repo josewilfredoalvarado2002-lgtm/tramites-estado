@@ -6,7 +6,7 @@ titulo: "DECRETO No. 114-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32918
 gaceta_fecha: "2012-09-06"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32918 (2012-09-06)|La Gaceta 32918]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32918 (2012-09-06) - Contrato supervisión vial Esparta, Atlántida +1|La Gaceta 32918]]"
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120906-32918/download"
@@ -21,7 +21,7 @@ huella: "87815145d0aaf57d"
 | Tipo de acto | Decreto |
 | Número | 114-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32918 (2012-09-06)\|La Gaceta 32918]] del 2012-09-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32918 (2012-09-06) - Contrato supervisión vial Esparta, Atlántida +1\|La Gaceta 32918]] del 2012-09-06 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

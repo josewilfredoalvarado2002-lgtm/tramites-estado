@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-019-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32596
 gaceta_fecha: "2011-08-17"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32596 (2011-08-17)|La Gaceta 32596]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32596 (2011-08-17) - Contrato construcción CA-5 Norte, Comayagua +8|La Gaceta 32596]]"
 paginas: "A. 13"
 sumario: "Acuerdos Nos.: GDO-019-2011, GDO-021-2011, GDO-022-2011, GDO-115-2010, GDO-113-2010, GDO-161-2010,002-2010 y 001-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110817-32596/download"
@@ -21,7 +21,7 @@ huella: "36d2042976b11de9"
 | Tipo de acto | Acuerdo |
 | Número | GDO-019-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32596 (2011-08-17)\|La Gaceta 32596]] del 2011-08-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32596 (2011-08-17) - Contrato construcción CA-5 Norte, Comayagua +8\|La Gaceta 32596]] del 2011-08-17 |
 | Páginas | A. 13 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-019-2011, GDO-021-2011, GDO-022-2011, GDO-115-2010, GDO-113-2010, GDO-161-2010,002-2010 y 001-2010. |
 

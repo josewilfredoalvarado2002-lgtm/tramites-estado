@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 015-2022"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal ICF"
 gaceta_numero: 35924
 gaceta_fecha: "2022-05-16"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35924 (2022-05-16)|La Gaceta 35924]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35924 (2022-05-16) - Ley Especial Energía Eléctrica +3|La Gaceta 35924]]"
 paginas: "A. 7 - 11"
 sumario: "Acuerdo No. 004-2022, 015-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220516-35924/download"
@@ -21,7 +21,7 @@ huella: "813e5553b86ccfcc"
 | Tipo de acto | Acuerdo |
 | Número | 015-2022 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35924 (2022-05-16)\|La Gaceta 35924]] del 2022-05-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35924 (2022-05-16) - Ley Especial Energía Eléctrica +3\|La Gaceta 35924]] del 2022-05-16 |
 | Páginas | A. 7 - 11 |
 | Según el sumario de La Gaceta | Acuerdo No. 004-2022, 015-2022 |
 

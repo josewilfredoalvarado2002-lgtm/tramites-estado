@@ -6,12 +6,12 @@ titulo: "DECRETO No. 164-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33238
 gaceta_fecha: "2013-09-25"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33238 (2013-09-25)|La Gaceta 33238]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33238 (2013-09-25) - Convenio Financiero Banco Mundial 5270-HN|La Gaceta 33238]]"
 paginas: "A. 1 - 12"
 sumario: "PODER LEGISLATIVO164-2013 Decreta: Aprobar en todas y cada una de sus partes el Convenio Financiero No. 5270- HN, suscrito el 12 de Julio del 2013 entre el Banco Mundial (BM) en su condición de Prestamista y el Gobierno de la República deHonduras en su condición de Prestatario del financiamiento de hasta un monto de Seis Millones Setecientos Mil Derechos Especiales de Giro (DEG 6,700,000.00), fondos destinados a financiar la ejecución del “Financiamiento Adicional al Proyecto de Modernización del Sector de Agua y Saneamiento de Honduras”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130925-33238/download"
-extraido: "2026-11-15"
-huella: "10f1d8015e3590c8"
+extraido: "2026-12-28"
+huella: "5d1638aae900ff1d"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 164-2013
@@ -21,13 +21,21 @@ huella: "10f1d8015e3590c8"
 | Tipo de acto | Decreto |
 | Número | 164-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33238 (2013-09-25)\|La Gaceta 33238]] del 2013-09-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33238 (2013-09-25) - Convenio Financiero Banco Mundial 5270-HN\|La Gaceta 33238]] del 2013-09-25 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO164-2013 Decreta: Aprobar en todas y cada una de sus partes el Convenio Financiero No. 5270- HN, suscrito el 12 de Julio del 2013 entre el Banco Mundial (BM) en su condición de Prestamista y el Gobierno de la República deHonduras en su condición de Prestatario del financiamiento de hasta un monto de Seis Millones Setecientos Mil Derechos Especiales de Giro (DEG 6,700,000.00), fondos destinados a financiar la ejecución del “Financiamiento Adicional al Proyecto de Modernización del Sector de Agua y Saneamiento de Honduras”. |
 
 ## Texto
 
-de agua y saneamiento del receptor en las Municipalidades Elegibles y mejorar el desempeño de las instituciones nacionales del sector de Agua y Saneamiento en el ejercicio de sus respectivos roles conforme a la Ley del Sector de Agua y Saneamiento.
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que el Congreso Nacional de la República, mediante Decreto No. 17-2010 de fecha 21 de Abril del 2010, en su Artículo 70, autoriza al Poder Ejecutivo para que suscriba los convenios sobre los empréstitos que considere necesario en virtud del estado de emergencia actual de las Finanzas Públicas, y que deban ser financiadas con capital externo; aprobándose para tal efecto los proyectos de convenio correspondientes, sin perjuicio de su posterior ratificación por parte del Congreso Nacional una vez firmados los mismos por el Poder Ejecutivo y el Organismo de Crédito Externo de que se trate.
+
+CONSIDERANDO: Que el Convenio Financiero No. 5270-HN, suscrito el 12 de Julio del 2013 entre el Banco Mundial
+
+(BM) en su condición de Prestamista y el Gobierno de la República de Honduras en su condición de Prestatario del financiamiento de hasta un monto de Seis Millones Setecientos Mil Derechos Especiales de Giro (DEG 6,700,000.00), fondos destinados a financiar la ejecución del “Financiamiento Adicional al Proyecto de Modernización del Sector de Agua y Saneamiento de Honduras”, se ampara en el Artículo 70 del Decreto No. 17-2010.
+
+CONSIDERANDO: Que el objetivo del Programa es mejorar la sostenibilidad, eficiencia y responsabilidad de los servicios de agua y saneamiento del receptor en las Municipalidades Elegibles y mejorar el desempeño de las instituciones nacionales del sector de Agua y Saneamiento en el ejercicio de sus respectivos roles conforme a la Ley del Sector de Agua y Saneamiento.
 
 CONSIDERANDO: Que de conformidad al Artículo 205, numerales 19), 30) y 36) de la Constitución de la República corresponde al Congreso Nacional aprobar o improbar los contratos y convenios que lleven involucrados exenciones, incentivos y concesiones fiscales celebrados por el Poder Ejecutivo.
 

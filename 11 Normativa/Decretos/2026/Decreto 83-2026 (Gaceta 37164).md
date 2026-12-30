@@ -6,7 +6,7 @@ titulo: "DECRETO No. 83-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37164
 gaceta_fecha: "2026-06-10"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37164 (2026-06-10)|La Gaceta 37164]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37164 (2026-06-10) - Adenda 4, Instituto Nacional de Migración +2|La Gaceta 37164]]"
 paginas: "A. 1 - 48"
 sumario: "Decretos Nos. 83-2026, 89- 2026, 93-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260610-37164/download"
@@ -21,7 +21,7 @@ huella: "091c1b37b750e9e0"
 | Tipo de acto | Decreto |
 | Número | 83-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37164 (2026-06-10)\|La Gaceta 37164]] del 2026-06-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37164 (2026-06-10) - Adenda 4, Instituto Nacional de Migración +2\|La Gaceta 37164]] del 2026-06-10 |
 | Páginas | A. 1 - 48 |
 | Según el sumario de La Gaceta | Decretos Nos. 83-2026, 89- 2026, 93-2026 |
 

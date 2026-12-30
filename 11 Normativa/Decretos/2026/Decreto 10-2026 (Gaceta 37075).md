@@ -6,7 +6,7 @@ titulo: "DECRETO No. 10-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37075
 gaceta_fecha: "2026-02-20"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37075 (2026-02-20)|La Gaceta 37075]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37075 (2026-02-20) - Reforma Decreto 282-2010|La Gaceta 37075]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 10-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260220-37075/download"
@@ -21,7 +21,7 @@ huella: "51ab216896e0528e"
 | Tipo de acto | Decreto |
 | Número | 10-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37075 (2026-02-20)\|La Gaceta 37075]] del 2026-02-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37075 (2026-02-20) - Reforma Decreto 282-2010\|La Gaceta 37075]] del 2026-02-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 10-2026 |
 

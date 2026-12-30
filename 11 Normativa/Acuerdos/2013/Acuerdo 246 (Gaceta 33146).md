@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 246"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33146
 gaceta_fecha: "2013-06-10"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33146 (2013-06-10)|La Gaceta 33146]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33146 (2013-06-10) - Reforma Ley de Eficiencia de los Ingresos +3|La Gaceta 33146]]"
 paginas: "A. 8"
 sumario: "PCM-023-2013 Decreta: Ratificar el Acuerdo No. 00261 de fecha 9 de noviembre del 2012 y publicadoen fecha 12 de enero de 2013 en el Diario Oficial “La Gaceta”, mediante el cualse acuerda en el Artículo 1. “Aprobar la modificación de la Región de La Mosquitia en el espacio comprendido desde elMeridiano 85 hasta el cabo de Gracias a Dios, los municipios de esta Región que serán los siguientes: Puerto Lempira, Brus Laguna, Ahuas, Juan Francisco Bulnes, Villeda Morales y Wampusirpi”.PODER LEGISLATIVO: Decreto No. 261-2011.SECRETARÍA DE FINANZAS: Acuerdo Ejecutivo Número 246."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130610-33146/download"
@@ -21,7 +21,7 @@ huella: "46ad73c120d89d2f"
 | Tipo de acto | Acuerdo |
 | Número | 246 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33146 (2013-06-10)\|La Gaceta 33146]] del 2013-06-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33146 (2013-06-10) - Reforma Ley de Eficiencia de los Ingresos +3\|La Gaceta 33146]] del 2013-06-10 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | PCM-023-2013 Decreta: Ratificar el Acuerdo No. 00261 de fecha 9 de noviembre del 2012 y publicadoen fecha 12 de enero de 2013 en el Diario Oficial “La Gaceta”, mediante el cualse acuerda en el Artículo 1. “Aprobar la modificación de la Región de La Mosquitia en el espacio comprendido desde elMeridiano 85 hasta el cabo de Gracias a Dios, los municipios de esta Región que serán los siguientes: Puerto Lempira, Brus Laguna, Ahuas, Juan Francisco Bulnes, Villeda Morales y Wampusirpi”.PODER LEGISLATIVO: Decreto No. 261-2011.SECRETARÍA DE FINANZAS: Acuerdo Ejecutivo Número 246. |
 

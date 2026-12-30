@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 059-2021"
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 35541
 gaceta_fecha: "2021-03-11"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35541 (2021-03-11)|La Gaceta 35541]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35541 (2021-03-11) - Comisión de Revisión Agrícola del Tratado +1|La Gaceta 35541]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ministerial No. 059-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210311-35541/download"
@@ -21,7 +21,7 @@ huella: "963b50b3d033f0fc"
 | Tipo de acto | Acuerdo |
 | Número | 059-2021 |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35541 (2021-03-11)\|La Gaceta 35541]] del 2021-03-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35541 (2021-03-11) - Comisión de Revisión Agrícola del Tratado +1\|La Gaceta 35541]] del 2021-03-11 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 059-2021 |
 

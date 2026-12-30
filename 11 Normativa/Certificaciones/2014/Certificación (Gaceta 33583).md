@@ -6,7 +6,7 @@ titulo: "CERTIFICACION"
 emisor: "No consta en la fuente"
 gaceta_numero: 33583
 gaceta_fecha: "2014-11-17"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33583 (2014-11-17)|La Gaceta 33583]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33583 (2014-11-17) - Reforma monitoreo de pepino de mar +4|La Gaceta 33583]]"
 paginas: "A. 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141117-33583/download"
@@ -21,7 +21,7 @@ huella: "29a1e2a476ac5ba3"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33583 (2014-11-17)\|La Gaceta 33583]] del 2014-11-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33583 (2014-11-17) - Reforma monitoreo de pepino de mar +4\|La Gaceta 33583]] del 2014-11-17 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

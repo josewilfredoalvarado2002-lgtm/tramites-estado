@@ -6,7 +6,7 @@ titulo: "DECRETO No. 65-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36599
 gaceta_fecha: "2024-07-30"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36599 (2024-07-30)|La Gaceta 36599]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36599 (2024-07-30) - Acuerdo de Cosecha Temprana con China +4|La Gaceta 36599]]"
 paginas: "A. 1 - 21"
 sumario: "Decreto No. 65-2024; SECRETARÍA DE ESTADO EN EL DESPACHO DE FINANZAS: Acuerdo Ejecutivo Número 389-2024, 406-2024, 407-2024; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdo No. 408-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240730-36599/download"
@@ -21,7 +21,7 @@ huella: "bdc6ddaef7c3a54c"
 | Tipo de acto | Decreto |
 | Número | 65-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36599 (2024-07-30)\|La Gaceta 36599]] del 2024-07-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36599 (2024-07-30) - Acuerdo de Cosecha Temprana con China +4\|La Gaceta 36599]] del 2024-07-30 |
 | Páginas | A. 1 - 21 |
 | Según el sumario de La Gaceta | Decreto No. 65-2024; SECRETARÍA DE ESTADO EN EL DESPACHO DE FINANZAS: Acuerdo Ejecutivo Número 389-2024, 406-2024, 407-2024; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdo No. 408-2024 |
 

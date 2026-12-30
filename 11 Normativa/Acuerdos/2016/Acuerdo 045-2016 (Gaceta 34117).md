@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 045-2016"
 emisor: "Presidencia"
 gaceta_numero: 34117
 gaceta_fecha: "2016-08-20"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34117 (2016-08-20)|La Gaceta 34117]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34117 (2016-08-20) - Reglamento Ley Protección de Defensores +3|La Gaceta 34117]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 045-2016,SECRETARÍA DE DESARROLLO E INCLUSIÓN SOCIAL: Acuerdo Ejecutivo No. 053-SEDIS-2016; SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN.Acuerdo Ejecutivo No. 59-2016Resolución No. 464-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160820-34117/download"
@@ -21,7 +21,7 @@ huella: "341c204df44fce7b"
 | Tipo de acto | Acuerdo |
 | Número | 045-2016 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34117 (2016-08-20)\|La Gaceta 34117]] del 2016-08-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34117 (2016-08-20) - Reglamento Ley Protección de Defensores +3\|La Gaceta 34117]] del 2016-08-20 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 045-2016,SECRETARÍA DE DESARROLLO E INCLUSIÓN SOCIAL: Acuerdo Ejecutivo No. 053-SEDIS-2016; SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN.Acuerdo Ejecutivo No. 59-2016Resolución No. 464-2016 |
 

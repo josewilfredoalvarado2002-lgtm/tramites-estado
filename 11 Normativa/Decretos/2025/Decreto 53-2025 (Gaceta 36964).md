@@ -6,7 +6,7 @@ titulo: "DECRETO No. 53-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 36964
 gaceta_fecha: "2025-10-11"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36964 (2025-10-11)|La Gaceta 36964]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36964 (2025-10-11) - Centros Educativos Especializados|La Gaceta 36964]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 53-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251011-36964/download"
@@ -21,7 +21,7 @@ huella: "346c381376d83cf0"
 | Tipo de acto | Decreto |
 | Número | 53-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36964 (2025-10-11)\|La Gaceta 36964]] del 2025-10-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36964 (2025-10-11) - Centros Educativos Especializados\|La Gaceta 36964]] del 2025-10-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 53-2025 |
 

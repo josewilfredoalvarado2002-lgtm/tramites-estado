@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35851
 gaceta_fecha: "2022-02-17"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35851 (2022-02-17)|La Gaceta 35851]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35851 (2022-02-17) - Nombramiento de Subdirector Ejecutivo SAR +1|La Gaceta 35851]]"
 paginas: "A. 3 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220217-35851/download"
@@ -21,7 +21,7 @@ huella: "e262e4fc6f3352af"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35851 (2022-02-17)\|La Gaceta 35851]] del 2022-02-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35851 (2022-02-17) - Nombramiento de Subdirector Ejecutivo SAR +1\|La Gaceta 35851]] del 2022-02-17 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

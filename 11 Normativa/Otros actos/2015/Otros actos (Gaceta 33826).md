@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 33826
 gaceta_fecha: "2015-09-04"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33826 (2015-09-04)|La Gaceta 33826]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33826 (2015-09-04) - Ampliación presupuestaria 2015 +1|La Gaceta 33826]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150904-33826/download"
@@ -21,7 +21,7 @@ huella: "eac76b3269db6638"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33826 (2015-09-04)\|La Gaceta 33826]] del 2015-09-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33826 (2015-09-04) - Ampliación presupuestaria 2015 +1\|La Gaceta 33826]] del 2015-09-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 85-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37165
 gaceta_fecha: "2026-06-11"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37165 (2026-06-11)|La Gaceta 37165]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37165 (2026-06-11) - Procedimientos aduaneros, emergencia salud +1|La Gaceta 37165]]"
 paginas: "A. 1 - 169"
 sumario: "Decreto No. 85-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/gaceta-11-de-junio-2026-37-165-completa-1/download"
@@ -21,7 +21,7 @@ huella: "d4ac9b8c88f7785c"
 | Tipo de acto | Decreto |
 | Número | 85-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37165 (2026-06-11)\|La Gaceta 37165]] del 2026-06-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37165 (2026-06-11) - Procedimientos aduaneros, emergencia salud +1\|La Gaceta 37165]] del 2026-06-11 |
 | Páginas | A. 1 - 169 |
 | Según el sumario de La Gaceta | Decreto No. 85-2026 |
 

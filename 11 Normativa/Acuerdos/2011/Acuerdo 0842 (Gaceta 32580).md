@@ -6,12 +6,12 @@ titulo: "ACUERDO No. 0842"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32580
 gaceta_fecha: "2011-07-29"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32580 (2011-07-29)|La Gaceta 32580]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32580 (2011-07-29) - Contrato arrendamiento terreno El Faro +4|La Gaceta 32580]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdo Ejecutivo No. 856.Acuerdo No. 0841 y 0842."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110729-32580/download"
-extraido: "2026-11-15"
-huella: "6bfcc9e98b1a8d1a"
+extraido: "2026-12-28"
+huella: "3c1ffa7ffb0a0295"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 0842
@@ -21,7 +21,7 @@ huella: "6bfcc9e98b1a8d1a"
 | Tipo de acto | Acuerdo |
 | Número | 0842 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32580 (2011-07-29)\|La Gaceta 32580]] del 2011-07-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32580 (2011-07-29) - Contrato arrendamiento terreno El Faro +4\|La Gaceta 32580]] del 2011-07-29 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 856.Acuerdo No. 0841 y 0842. |
 
@@ -34,6 +34,8 @@ EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
 CONSIDERANDO: Que mediante Acuerdo Ejecutivo Número 011-2011 de fecha 31 de marzo de 2011, se autoriza el traslado de la Oficina Normativa de Contratación y Adquisiciones del Estado (ONCAE) de la Secretaría de Estado del Despacho Presidencial a la Secretaría de Estado en el Despacho de Finanzas.
 
 CONSIDERANDO: Que en el Presupuesto General de Ingresos y Egresos de la República para el Ejercicio Fiscal 2011 en la Institución No. 030 Secretaría de Estado en el Despacho Presidencial, se consignan asignaciones presupuestarias por la cantidad de L.4,274,588.00 (CUATRO MILLONES DOSCIENTOS SETENTA Y CUATRO MIL QUINIENTOS OCHENTA Y OCHO LEMPIRAS EXACTOS) correspondientes a gastos de funcionamiento de la Oficina Normativa de Contratación y Adquisiciones del Estado (ONCAE).
+
+CONSIDERANDO: Que la Secretaría de Estado del Despacho Presidencial solicita el traslado de los gastos de funcionamiento disponibles que ascienden a L. 4,274,581.00, de la Oficina Normativa de Contratación y Adquisiciones del Estado (ONCAE) a la Secretaría de Estado en el Despacho de Finanzas para dar cumplimiento a lo establecido en el Primer Considerando, mediante Oficio No. SDP-308-2011 de fecha 10 de mayo de 2011.
 
 CONSIDERANDO: Que el Artículo 37 Numeral 2 de la Ley Orgánica del Presupuesto, establece que corresponde al Presidente de la República autorizar las transferencias de fondos presupuestarios entre Secretarías de Estado, Instituciones Descentralizadas y entre ambas.
 

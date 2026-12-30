@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34809
 gaceta_fecha: "2018-12-01"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34809 (2018-12-01)|La Gaceta 34809]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34809 (2018-12-01) - Personalidad agua El Roblar, La Paz|La Gaceta 34809]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181201-34809/download"
@@ -21,7 +21,7 @@ huella: "ae8d413bd95a1bd0"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34809 (2018-12-01)\|La Gaceta 34809]] del 2018-12-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34809 (2018-12-01) - Personalidad agua El Roblar, La Paz\|La Gaceta 34809]] del 2018-12-01 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

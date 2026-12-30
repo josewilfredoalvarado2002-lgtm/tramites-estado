@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 039-SEDESOL-2022"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Social"
 gaceta_numero: 36062
 gaceta_fecha: "2022-10-28"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36062 (2022-10-28)|La Gaceta 36062]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36062 (2022-10-28) - Manual Operativo de Transferencias, PROASOL +2|La Gaceta 36062]]"
 paginas: "A. 1 - 10"
 sumario: "Acuerdo Ministerial No. 039-SEDESOL-2022,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221028-36062/download"
@@ -21,7 +21,7 @@ huella: "ca5e0f986f804f99"
 | Tipo de acto | Acuerdo |
 | Número | 039-SEDESOL-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Social |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36062 (2022-10-28)\|La Gaceta 36062]] del 2022-10-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36062 (2022-10-28) - Manual Operativo de Transferencias, PROASOL +2\|La Gaceta 36062]] del 2022-10-28 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 039-SEDESOL-2022, |
 

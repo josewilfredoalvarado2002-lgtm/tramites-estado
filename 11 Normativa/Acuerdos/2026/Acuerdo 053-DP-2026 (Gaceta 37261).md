@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 053-DP-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37261
 gaceta_fecha: "2026-10-02"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37261 (2026-10-02)|La Gaceta 37261]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37261 (2026-10-02) - Reforma exención de placas vehiculares +3|La Gaceta 37261]]"
 paginas: "A. 3 - 30"
 sumario: "Acuerdos Ejecutivos Nos. 047-DP-2026, 053-DP-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261002-37261/download"
@@ -21,7 +21,7 @@ huella: "d2d81291ac720f67"
 | Tipo de acto | Acuerdo |
 | Número | 053-DP-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37261 (2026-10-02)\|La Gaceta 37261]] del 2026-10-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37261 (2026-10-02) - Reforma exención de placas vehiculares +3\|La Gaceta 37261]] del 2026-10-02 |
 | Páginas | A. 3 - 30 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 047-DP-2026, 053-DP-2026 |
 

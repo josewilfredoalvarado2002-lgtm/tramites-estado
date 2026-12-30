@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 051-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33746
 gaceta_fecha: "2015-06-03"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33746 (2015-06-03)|La Gaceta 33746]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33746 (2015-06-03) - Bancos de materiales, El Carbón-Bonito +1|La Gaceta 33746]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo No. 051-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150603-33746/download"
@@ -21,7 +21,7 @@ huella: "3dd670cf7f953cb0"
 | Tipo de acto | Acuerdo |
 | Número | 051-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33746 (2015-06-03)\|La Gaceta 33746]] del 2015-06-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33746 (2015-06-03) - Bancos de materiales, El Carbón-Bonito +1\|La Gaceta 33746]] del 2015-06-03 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 051-2015 |
 

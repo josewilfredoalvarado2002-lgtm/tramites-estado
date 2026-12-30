@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 038-2014"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 33416
 gaceta_fecha: "2014-05-02"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33416 (2014-05-02)|La Gaceta 33416]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33416 (2014-05-02) - Nombramientos y cancelaciones (2)|La Gaceta 33416]]"
 paginas: "A. 2 - 4"
 sumario: "SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO037-2014 Acuerda: Cancelar al ciudadano JAVIER TALABERA VARGAS.038-2014 Acuerda: Ascender al ciudadano JOSÉ MARIO GÓMEZ COLINDRES."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140502-33416/download"
@@ -21,7 +21,7 @@ huella: "de584e66ec1e20df"
 | Tipo de acto | Acuerdo |
 | Número | 038-2014 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33416 (2014-05-02)\|La Gaceta 33416]] del 2014-05-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33416 (2014-05-02) - Nombramientos y cancelaciones (2)\|La Gaceta 33416]] del 2014-05-02 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO037-2014 Acuerda: Cancelar al ciudadano JAVIER TALABERA VARGAS.038-2014 Acuerda: Ascender al ciudadano JOSÉ MARIO GÓMEZ COLINDRES. |
 

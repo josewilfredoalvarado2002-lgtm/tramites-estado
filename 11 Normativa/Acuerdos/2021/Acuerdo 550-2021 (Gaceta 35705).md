@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 550-2021"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35705
 gaceta_fecha: "2021-09-01"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35705 (2021-09-01)|La Gaceta 35705]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35705 (2021-09-01) - Subvención del Banco Mundial +3|La Gaceta 35705]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdo Ejecutivo número 550-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210901-35705/download"
@@ -21,7 +21,7 @@ huella: "053daefb36498d2d"
 | Tipo de acto | Acuerdo |
 | Número | 550-2021 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35705 (2021-09-01)\|La Gaceta 35705]] del 2021-09-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35705 (2021-09-01) - Subvención del Banco Mundial +3\|La Gaceta 35705]] del 2021-09-01 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 550-2021 |
 

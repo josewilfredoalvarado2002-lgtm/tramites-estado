@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-099-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35734
 gaceta_fecha: "2021-10-01"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35734 (2021-10-01)|La Gaceta 35734]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35734 (2021-10-01) - Reglamento Valores Gubernamentales, ENEE +2|La Gaceta 35734]]"
 paginas: "A. 1 - 6"
 sumario: "Decretos Ejecutivos números PCM-099-2021, PCM-103-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211001-35734/download"
@@ -21,7 +21,7 @@ huella: "60173b8cc11d8839"
 | Tipo de acto | Decreto |
 | Número | PCM-099-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35734 (2021-10-01)\|La Gaceta 35734]] del 2021-10-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35734 (2021-10-01) - Reglamento Valores Gubernamentales, ENEE +2\|La Gaceta 35734]] del 2021-10-01 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-099-2021, PCM-103-2021 |
 

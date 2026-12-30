@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 867-14"
 emisor: "Secretaría de Estado en los Despchos de Agricultura y Ganadería"
 gaceta_numero: 33648
 gaceta_fecha: "2015-02-03"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33648 (2015-02-03)|La Gaceta 33648]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33648 (2015-02-03) - Reforma Acuerdo Ejecutivo 005-2014 +2|La Gaceta 33648]]"
 paginas: "A. 4 - 20"
 sumario: "Acuerdo No. 867-14"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150203-33648/download"
@@ -21,7 +21,7 @@ huella: "7cdf9a7a7575ac05"
 | Tipo de acto | Acuerdo |
 | Número | 867-14 |
 | Emisor | Secretaría de Estado en los Despchos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33648 (2015-02-03)\|La Gaceta 33648]] del 2015-02-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33648 (2015-02-03) - Reforma Acuerdo Ejecutivo 005-2014 +2\|La Gaceta 33648]] del 2015-02-03 |
 | Páginas | A. 4 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 867-14 |
 

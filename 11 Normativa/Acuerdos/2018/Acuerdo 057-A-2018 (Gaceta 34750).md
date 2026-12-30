@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 057-A-2018"
 emisor: "Secretaría de Coordinación General de Gobierno"
 gaceta_numero: 34750
 gaceta_fecha: "2018-09-21"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34750 (2018-09-21)|La Gaceta 34750]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34750 (2018-09-21) - Convenio Marco de la ONCAE +1|La Gaceta 34750]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ejecutivo número 057-A-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180921-34750/download"
@@ -21,7 +21,7 @@ huella: "f893bef05de0b82c"
 | Tipo de acto | Acuerdo |
 | Número | 057-A-2018 |
 | Emisor | Secretaría de Coordinación General de Gobierno |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34750 (2018-09-21)\|La Gaceta 34750]] del 2018-09-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34750 (2018-09-21) - Convenio Marco de la ONCAE +1\|La Gaceta 34750]] del 2018-09-21 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 057-A-2018 |
 

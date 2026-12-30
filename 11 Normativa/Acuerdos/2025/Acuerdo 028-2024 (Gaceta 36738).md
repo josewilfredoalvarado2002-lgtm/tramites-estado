@@ -6,7 +6,7 @@ titulo: "ACUERDO C.G. No. 028-2024"
 emisor: "Secretaría de Estado en el Despacho de Defensa"
 gaceta_numero: 36738
 gaceta_fecha: "2025-01-13"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36738 (2025-01-13)|La Gaceta 36738]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36738 (2025-01-13) - Ascensos en las Fuerzas Armadas (3)|La Gaceta 36738]]"
 paginas: "A. 8 - 12"
 sumario: "Acuerdos C.G. No. 026-2024, 027-2024, 028-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250113-36738/download"
@@ -21,7 +21,7 @@ huella: "5dc10c31a9f0a7ad"
 | Tipo de acto | Acuerdo |
 | Número | 028-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36738 (2025-01-13)\|La Gaceta 36738]] del 2025-01-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36738 (2025-01-13) - Ascensos en las Fuerzas Armadas (3)\|La Gaceta 36738]] del 2025-01-13 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Acuerdos C.G. No. 026-2024, 027-2024, 028-2024 |
 

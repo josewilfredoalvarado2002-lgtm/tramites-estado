@@ -6,7 +6,7 @@ titulo: "DECRETO No. 12-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 35873
 gaceta_fecha: "2022-03-15"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35873 (2022-03-15)|La Gaceta 35873]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35873 (2022-03-15) - Derogación Ley de Documentos de Seguridad +2|La Gaceta 35873]]"
 paginas: "A. 2 - 5"
 sumario: "Decreto No. 12-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220315-35873/download"
@@ -21,7 +21,7 @@ huella: "c26d0390d0fe916d"
 | Tipo de acto | Decreto |
 | Número | 12-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35873 (2022-03-15)\|La Gaceta 35873]] del 2022-03-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35873 (2022-03-15) - Derogación Ley de Documentos de Seguridad +2\|La Gaceta 35873]] del 2022-03-15 |
 | Páginas | A. 2 - 5 |
 | Según el sumario de La Gaceta | Decreto No. 12-2022 |
 

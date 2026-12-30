@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 59-2014"
 emisor: "No consta en la fuente"
 gaceta_numero: 33489
 gaceta_fecha: "2014-07-26"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33489 (2014-07-26)|La Gaceta 33489]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33489 (2014-07-26) - Reglamento Dirección de Bienes Nacionales +14|La Gaceta 33489]]"
 paginas: "A. 37"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140726-33489/download"
@@ -21,7 +21,7 @@ huella: "f3692fc619e5bfa0"
 | Tipo de acto | Acuerdo |
 | Número | 59-2014 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33489 (2014-07-26)\|La Gaceta 33489]] del 2014-07-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33489 (2014-07-26) - Reglamento Dirección de Bienes Nacionales +14\|La Gaceta 33489]] del 2014-07-26 |
 | Páginas | A. 37 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

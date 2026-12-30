@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 086-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33186
 gaceta_fecha: "2013-07-26"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33186 (2013-07-26)|La Gaceta 33186]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33186 (2013-07-26) - Reconocimiento Honoris Mortum +11|La Gaceta 33186]]"
 paginas: "A. 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130726-33186/download"
@@ -21,7 +21,7 @@ huella: "2663408c94bec3b2"
 | Tipo de acto | Acuerdo |
 | Número | 086-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33186 (2013-07-26)\|La Gaceta 33186]] del 2013-07-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33186 (2013-07-26) - Reconocimiento Honoris Mortum +11\|La Gaceta 33186]] del 2013-07-26 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

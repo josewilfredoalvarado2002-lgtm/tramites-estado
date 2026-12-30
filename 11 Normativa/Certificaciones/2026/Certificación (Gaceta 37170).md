@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 37170
 gaceta_fecha: "2026-06-17"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37170 (2026-06-17)|La Gaceta 37170]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37170 (2026-06-17) - Personalidad jurídica agua Terrero Chogola|La Gaceta 37170]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260617-37170/download"
@@ -21,7 +21,7 @@ huella: "ecac4c3db04a753c"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37170 (2026-06-17)\|La Gaceta 37170]] del 2026-06-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37170 (2026-06-17) - Personalidad jurídica agua Terrero Chogola\|La Gaceta 37170]] del 2026-06-17 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación |
 

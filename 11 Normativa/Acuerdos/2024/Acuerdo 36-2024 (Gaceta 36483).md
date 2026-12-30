@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 36-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36483
 gaceta_fecha: "2024-03-12"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36483 (2024-03-12)|La Gaceta 36483]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36483 (2024-03-12) - Nombramientos y cancelaciones (16)|La Gaceta 36483]]"
 paginas: "A. 11"
 sumario: "Acuerdos Ejecutivos Nos. 21-2024, 262024, 36-2024, 39-2024, 56-2024, 61-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240312-36483/download"
@@ -21,7 +21,7 @@ huella: "64f949bd551f9e4b"
 | Tipo de acto | Acuerdo |
 | Número | 36-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36483 (2024-03-12)\|La Gaceta 36483]] del 2024-03-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36483 (2024-03-12) - Nombramientos y cancelaciones (16)\|La Gaceta 36483]] del 2024-03-12 |
 | Páginas | A. 11 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 21-2024, 262024, 36-2024, 39-2024, 56-2024, 61-2024 |
 

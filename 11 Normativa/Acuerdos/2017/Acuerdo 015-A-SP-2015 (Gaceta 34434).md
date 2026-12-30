@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 015-A-SP-2015"
 emisor: "Presidencia"
 gaceta_numero: 34434
 gaceta_fecha: "2017-09-04"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34434 (2017-09-04)|La Gaceta 34434]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34434 (2017-09-04) - Presupuesto 2017, Semillero del Futuro +2|La Gaceta 34434]]"
 paginas: "A. 3 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170904-34434/download"
@@ -21,7 +21,7 @@ huella: "5a03561db21184a2"
 | Tipo de acto | Acuerdo |
 | Número | 015-A-SP-2015 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34434 (2017-09-04)\|La Gaceta 34434]] del 2017-09-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34434 (2017-09-04) - Presupuesto 2017, Semillero del Futuro +2\|La Gaceta 34434]] del 2017-09-04 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

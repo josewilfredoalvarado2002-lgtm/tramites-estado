@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 09-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 36032
 gaceta_fecha: "2022-09-20"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36032 (2022-09-20)|La Gaceta 36032]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36032 (2022-09-20) - Cátedra Morazánica +2|La Gaceta 36032]]"
 paginas: "A. 86 - 88"
 sumario: "Decreto Ejecutivo Número 09-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220920-36032/download"
@@ -21,7 +21,7 @@ huella: "762ce850d05cc284"
 | Tipo de acto | Decreto |
 | Número | 09-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36032 (2022-09-20)\|La Gaceta 36032]] del 2022-09-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36032 (2022-09-20) - Cátedra Morazánica +2\|La Gaceta 36032]] del 2022-09-20 |
 | Páginas | A. 86 - 88 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 09-2022 |
 

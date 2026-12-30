@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-618-2014"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 33615
 gaceta_fecha: "2014-12-24"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33615 (2014-12-24)|La Gaceta 33615]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33615 (2014-12-24) - Instituto La Independencia, patrimonio +1|La Gaceta 33615]]"
 paginas: "A. 2 - 8"
 sumario: "Acuerdo No. STSS-618-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141224-33615/download"
@@ -21,7 +21,7 @@ huella: "ec47e8e56e7af6c7"
 | Tipo de acto | Acuerdo |
 | Número | STSS-618-2014 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33615 (2014-12-24)\|La Gaceta 33615]] del 2014-12-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33615 (2014-12-24) - Instituto La Independencia, patrimonio +1\|La Gaceta 33615]] del 2014-12-24 |
 | Páginas | A. 2 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. STSS-618-2014. |
 

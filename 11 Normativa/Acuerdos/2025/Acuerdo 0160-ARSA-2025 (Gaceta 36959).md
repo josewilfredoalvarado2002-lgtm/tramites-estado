@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0160-ARSA-2025"
 emisor: "Agencia de Regulación Sanitaria (ARSA)"
 gaceta_numero: 36959
 gaceta_fecha: "2025-10-06"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36959 (2025-10-06)|La Gaceta 36959]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36959 (2025-10-06) - Reglamento Ley de Bebidas Energizantes|La Gaceta 36959]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo No. 0160-ARSA-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251006-36959/download"
@@ -21,7 +21,7 @@ huella: "d7613e705dc04346"
 | Tipo de acto | Acuerdo |
 | Número | 0160-ARSA-2025 |
 | Emisor | Agencia de Regulación Sanitaria (ARSA) |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36959 (2025-10-06)\|La Gaceta 36959]] del 2025-10-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36959 (2025-10-06) - Reglamento Ley de Bebidas Energizantes\|La Gaceta 36959]] del 2025-10-06 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 0160-ARSA-2025 |
 

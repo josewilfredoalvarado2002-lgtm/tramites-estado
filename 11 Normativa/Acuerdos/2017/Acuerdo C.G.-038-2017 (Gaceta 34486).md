@@ -5,12 +5,12 @@ numero: "C.G.-038-2017"
 titulo: "ACUERDO EJECUTIVO No. C.G. 038-2017"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 34486
-gaceta_fecha: "2017-10-08"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34486 (2017-10-08)|La Gaceta 34486]]"
+gaceta_fecha: "2017-11-08"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34486 (2017-11-08) - Interpretación Ley Protección de Inversiones +7|La Gaceta 34486]]"
 paginas: "A. 8 - 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171008-34486/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "77ca11e6919239b7"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "77ca11e6919239b7"
 | Tipo de acto | Acuerdo |
 | Número | C.G.-038-2017 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34486 (2017-10-08)\|La Gaceta 34486]] del 2017-10-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34486 (2017-11-08) - Interpretación Ley Protección de Inversiones +7\|La Gaceta 34486]] del 2017-11-08 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
@@ -67,7 +67,7 @@ Secretario de Estado Coordinador General de Gobierno por delegación del Preside
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34486 del 2017-10-08, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171008-34486/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34486 del 2017-11-08, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171008-34486/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

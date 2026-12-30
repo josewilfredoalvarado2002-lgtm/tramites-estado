@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 480-2022"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 36062
 gaceta_fecha: "2022-10-28"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36062 (2022-10-28)|La Gaceta 36062]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36062 (2022-10-28) - Manual Operativo de Transferencias, PROASOL +2|La Gaceta 36062]]"
 paginas: "A. 29 - 44"
 sumario: "Acuerdo No. 480-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221028-36062/download"
@@ -21,7 +21,7 @@ huella: "6e813768988067b8"
 | Tipo de acto | Acuerdo |
 | Número | 480-2022 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36062 (2022-10-28)\|La Gaceta 36062]] del 2022-10-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36062 (2022-10-28) - Manual Operativo de Transferencias, PROASOL +2\|La Gaceta 36062]] del 2022-10-28 |
 | Páginas | A. 29 - 44 |
 | Según el sumario de La Gaceta | Acuerdo No. 480-2022 |
 

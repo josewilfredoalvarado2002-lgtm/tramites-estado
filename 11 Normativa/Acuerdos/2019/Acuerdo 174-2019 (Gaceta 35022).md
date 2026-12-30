@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 174-2019"
 emisor: "DIRECCIÓN DE LA NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 35022
 gaceta_fecha: "2019-08-14"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35022 (2019-08-14)|La Gaceta 35022]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35022 (2019-08-14) - Derogación Acuerdo 299-A-2018 +4|La Gaceta 35022]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdos Ejecutivos Nos. 174-2019 y 175-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190814-35022/download"
@@ -21,7 +21,7 @@ huella: "0fcf04310d24d847"
 | Tipo de acto | Acuerdo |
 | Número | 174-2019 |
 | Emisor | DIRECCIÓN DE LA NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35022 (2019-08-14)\|La Gaceta 35022]] del 2019-08-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35022 (2019-08-14) - Derogación Acuerdo 299-A-2018 +4\|La Gaceta 35022]] del 2019-08-14 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 174-2019 y 175-2019 |
 

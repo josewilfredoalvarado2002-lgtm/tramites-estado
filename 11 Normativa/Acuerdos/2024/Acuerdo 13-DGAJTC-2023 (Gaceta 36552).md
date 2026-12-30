@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No.13-DGAJTC-2023"
 emisor: "No consta en la fuente"
 gaceta_numero: 36552
 gaceta_fecha: "2024-06-05"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36552 (2024-06-05)|La Gaceta 36552]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36552 (2024-06-05) - Convenio de Kyoto Revisado (2)|La Gaceta 36552]]"
 paginas: "A. 2 - 36"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240605-36552/download"
@@ -21,7 +21,7 @@ huella: "7eaaa597bebc7619"
 | Tipo de acto | Acuerdo |
 | Número | 13-DGAJTC-2023 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36552 (2024-06-05)\|La Gaceta 36552]] del 2024-06-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36552 (2024-06-05) - Convenio de Kyoto Revisado (2)\|La Gaceta 36552]] del 2024-06-05 |
 | Páginas | A. 2 - 36 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

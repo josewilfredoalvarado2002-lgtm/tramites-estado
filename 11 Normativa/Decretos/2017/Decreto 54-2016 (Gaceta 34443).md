@@ -6,7 +6,7 @@ titulo: "DECRETO No. 54-2016"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34443
 gaceta_fecha: "2017-09-14"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34443 (2017-09-14)|La Gaceta 34443]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34443 (2017-09-14) - Crédito de la Municipalidad de Ocotepeque +1|La Gaceta 34443]]"
 paginas: "A. 1 - 6"
 sumario: "Decreto No. 54-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170914-34443/download"
@@ -21,7 +21,7 @@ huella: "8122a960f3d064da"
 | Tipo de acto | Decreto |
 | Número | 54-2016 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34443 (2017-09-14)\|La Gaceta 34443]] del 2017-09-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34443 (2017-09-14) - Crédito de la Municipalidad de Ocotepeque +1\|La Gaceta 34443]] del 2017-09-14 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decreto No. 54-2016 |
 

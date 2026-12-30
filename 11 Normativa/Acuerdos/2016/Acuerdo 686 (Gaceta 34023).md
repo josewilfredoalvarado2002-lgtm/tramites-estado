@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 686"
 emisor: "Secretaría de Estado en el"
 gaceta_numero: 34023
 gaceta_fecha: "2016-05-03"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34023 (2016-05-03)|La Gaceta 34023]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34023 (2016-05-03) - Reforma Decreto PCM-36-2014 +6|La Gaceta 34023]]"
 paginas: "A. 15 - 16"
 sumario: "Acuerdos Nos. 686, 713, 714."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160503-34023/download"
@@ -21,7 +21,7 @@ huella: "5914cdba02a19755"
 | Tipo de acto | Acuerdo |
 | Número | 686 |
 | Emisor | Secretaría de Estado en el |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34023 (2016-05-03)\|La Gaceta 34023]] del 2016-05-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34023 (2016-05-03) - Reforma Decreto PCM-36-2014 +6\|La Gaceta 34023]] del 2016-05-03 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 686, 713, 714. |
 

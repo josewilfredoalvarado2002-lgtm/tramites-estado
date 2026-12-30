@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 136-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36570
 gaceta_fecha: "2024-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36570 (2024-06-26)|La Gaceta 36570]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36570 (2024-06-26) - Creación de la Unidad de Género +7|La Gaceta 36570]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos. 136-2024, 138-2024,146-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240626-36570/download"
@@ -21,7 +21,7 @@ huella: "f1db85ef71606788"
 | Tipo de acto | Acuerdo |
 | Número | 136-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36570 (2024-06-26)\|La Gaceta 36570]] del 2024-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36570 (2024-06-26) - Creación de la Unidad de Género +7\|La Gaceta 36570]] del 2024-06-26 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 136-2024, 138-2024,146-2024 |
 

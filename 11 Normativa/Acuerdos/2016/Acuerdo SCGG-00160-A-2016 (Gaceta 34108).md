@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NO. SCGG-00160-A-2016"
 emisor: "Consejo Nacional de Educación"
 gaceta_numero: 34108
 gaceta_fecha: "2016-08-10"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34108 (2016-08-10)|La Gaceta 34108]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34108 (2016-08-10) - Reglamento Consejo Nacional de Educación|La Gaceta 34108]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ejecutivo No. SCGG-00160-A-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160810-34108/download"
@@ -21,7 +21,7 @@ huella: "82b32732f6808749"
 | Tipo de acto | Acuerdo |
 | Número | SCGG-00160-A-2016 |
 | Emisor | Consejo Nacional de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34108 (2016-08-10)\|La Gaceta 34108]] del 2016-08-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34108 (2016-08-10) - Reglamento Consejo Nacional de Educación\|La Gaceta 34108]] del 2016-08-10 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. SCGG-00160-A-2016 |
 

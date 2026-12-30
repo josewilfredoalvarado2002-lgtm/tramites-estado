@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-057-2025"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36859
 gaceta_fecha: "2025-06-09"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36859 (2025-06-09)|La Gaceta 36859]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36859 (2025-06-09) - Convenio de Granos Básicos|La Gaceta 36859]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. SAG-057-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250609-36859/download"
@@ -21,7 +21,7 @@ huella: "9ecd97c6c63568de"
 | Tipo de acto | Acuerdo |
 | Número | SAG-057-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36859 (2025-06-09)\|La Gaceta 36859]] del 2025-06-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36859 (2025-06-09) - Convenio de Granos Básicos\|La Gaceta 36859]] del 2025-06-09 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-057-2025 |
 

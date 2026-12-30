@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Dirección General de Aeronáutica Civi
 emisor: "SECRETARÍA DE OBRAS PÚBLICAS,TRANSPORTE Y VIVIENDA"
 gaceta_numero: 33207
 gaceta_fecha: "2013-08-20"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33207 (2013-08-20)|La Gaceta 33207]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33207 (2013-08-20) - Regulación Aeronáutica RAC 05|La Gaceta 33207]]"
 paginas: "A. 1 - 12"
 sumario: "Dirección General de Aeronáutica Civil Resoluciones."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130820-33207/download"
@@ -21,7 +21,7 @@ huella: "9b9891e71b95952e"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE OBRAS PÚBLICAS,TRANSPORTE Y VIVIENDA |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33207 (2013-08-20)\|La Gaceta 33207]] del 2013-08-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33207 (2013-08-20) - Regulación Aeronáutica RAC 05\|La Gaceta 33207]] del 2013-08-20 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Dirección General de Aeronáutica Civil Resoluciones. |
 

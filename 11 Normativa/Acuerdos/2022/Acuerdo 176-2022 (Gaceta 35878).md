@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 176-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35878
 gaceta_fecha: "2022-03-21"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35878 (2022-03-21)|La Gaceta 35878]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35878 (2022-03-21) - Nombramiento de Gerenta Administrativa +5|La Gaceta 35878]]"
 paginas: "A. 12"
 sumario: "Acuerdo Ejecutivo No.176-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220321-35878/download"
@@ -21,7 +21,7 @@ huella: "960da41950968369"
 | Tipo de acto | Acuerdo |
 | Número | 176-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35878 (2022-03-21)\|La Gaceta 35878]] del 2022-03-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35878 (2022-03-21) - Nombramiento de Gerenta Administrativa +5\|La Gaceta 35878]] del 2022-03-21 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No.176-2022 |
 

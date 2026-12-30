@@ -6,7 +6,7 @@ titulo: "DECRETO No. 111-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33625
 gaceta_fecha: "2015-01-07"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33625 (2015-01-07)|La Gaceta 33625]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33625 (2015-01-07) - Reforma Reglamento Ley de Zonas Libres +3|La Gaceta 33625]]"
 paginas: "A. 1 - 17"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150107-33625/download"
@@ -21,7 +21,7 @@ huella: "7c5f064dc2236f95"
 | Tipo de acto | Decreto |
 | Número | 111-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33625 (2015-01-07)\|La Gaceta 33625]] del 2015-01-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33625 (2015-01-07) - Reforma Reglamento Ley de Zonas Libres +3\|La Gaceta 33625]] del 2015-01-07 |
 | Páginas | A. 1 - 17 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

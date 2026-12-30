@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 04-2010"
 emisor: "CONFEDERACIÓN DEPORTIVA AUTÓNOMA DE HONDURAS-CONDEPAH"
 gaceta_numero: 32474
 gaceta_fecha: "2011-03-23"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32474 (2011-03-23)|La Gaceta 32474]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32474 (2011-03-23) - Reforma Estatutos de la CONDEPAH +13|La Gaceta 32474]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdos Nos.: 001-2011-CONDEPAH,002-2011- CONDEPAH y 04-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110323-32474/download"
@@ -21,7 +21,7 @@ huella: "bb4ab07f38cbcb66"
 | Tipo de acto | Acuerdo |
 | Número | 04-2010 |
 | Emisor | CONFEDERACIÓN DEPORTIVA AUTÓNOMA DE HONDURAS-CONDEPAH |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32474 (2011-03-23)\|La Gaceta 32474]] del 2011-03-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32474 (2011-03-23) - Reforma Estatutos de la CONDEPAH +13\|La Gaceta 32474]] del 2011-03-23 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 001-2011-CONDEPAH,002-2011- CONDEPAH y 04-2010. |
 

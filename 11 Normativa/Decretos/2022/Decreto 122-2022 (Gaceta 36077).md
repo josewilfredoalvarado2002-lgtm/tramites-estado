@@ -6,7 +6,7 @@ titulo: "DECRETO No. 122-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36077
 gaceta_fecha: "2022-11-15"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36077 (2022-11-15)|La Gaceta 36077]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36077 (2022-11-15) - Préstamo BID 5132-BL-HO|La Gaceta 36077]]"
 paginas: "A. 1 - 100"
 sumario: "Decreto No. 122-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221115-36077/download"
@@ -21,7 +21,7 @@ huella: "2f85f782f79cc371"
 | Tipo de acto | Decreto |
 | Número | 122-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36077 (2022-11-15)\|La Gaceta 36077]] del 2022-11-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36077 (2022-11-15) - Préstamo BID 5132-BL-HO\|La Gaceta 36077]] del 2022-11-15 |
 | Páginas | A. 1 - 100 |
 | Según el sumario de La Gaceta | Decreto No. 122-2022 |
 

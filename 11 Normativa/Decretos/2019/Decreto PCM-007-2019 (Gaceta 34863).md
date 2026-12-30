@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-007-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34863
 gaceta_fecha: "2019-02-05"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34863 (2019-02-05)|La Gaceta 34863]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34863 (2019-02-05) - Reforma Decreto PCM-077-2018 +4|La Gaceta 34863]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Ejecutivos números PCM- 007-2019, 048-2018, 086-2018, 008-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190205-34863/download"
@@ -21,7 +21,7 @@ huella: "c109f370f1ec85cf"
 | Tipo de acto | Decreto |
 | Número | PCM-007-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34863 (2019-02-05)\|La Gaceta 34863]] del 2019-02-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34863 (2019-02-05) - Reforma Decreto PCM-077-2018 +4\|La Gaceta 34863]] del 2019-02-05 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM- 007-2019, 048-2018, 086-2018, 008-2019 |
 

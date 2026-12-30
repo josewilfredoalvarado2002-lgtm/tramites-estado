@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-050-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34736
 gaceta_fecha: "2018-09-04"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34736 (2018-09-04)|La Gaceta 34736]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34736 (2018-09-04) - Reglamento Almacenes Generales de Depósito +6|La Gaceta 34736]]"
 paginas: "A. 28 - 30"
 sumario: "Decreto Ejecutivo Número PCM-050-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180904-34736/download"
@@ -21,7 +21,7 @@ huella: "86674a3988f75080"
 | Tipo de acto | Decreto |
 | Número | PCM-050-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34736 (2018-09-04)\|La Gaceta 34736]] del 2018-09-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34736 (2018-09-04) - Reglamento Almacenes Generales de Depósito +6\|La Gaceta 34736]] del 2018-09-04 |
 | Páginas | A. 28 - 30 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-050-2018 |
 

@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34680
 gaceta_fecha: "2018-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34680 (2018-06-30)|La Gaceta 34680]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34680 (2018-06-30) - Préstamo del BID, Convivencia Ciudadana +2|La Gaceta 34680]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180630-34680/download"
-extraido: "2026-11-15"
-huella: "7f30c15f397a03b1"
+extraido: "2026-12-28"
+huella: "b06b276e037d6b67"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,11 +21,13 @@ huella: "7f30c15f397a03b1"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34680 (2018-06-30)\|La Gaceta 34680]] del 2018-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34680 (2018-06-30) - Préstamo del BID, Convivencia Ciudadana +2\|La Gaceta 34680]] del 2018-06-30 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
+
+Secretaría de Finanzas
 
 ACUERDO NÚMERO: 573
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 146-2022"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36196
 gaceta_fecha: "2023-04-03"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36196 (2023-04-03)|La Gaceta 36196]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36196 (2023-04-03) - Reforma Ley de Control de Armas de Fuego|La Gaceta 36196]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 146-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230403-36196/download"
@@ -21,7 +21,7 @@ huella: "2a09d2a732de245a"
 | Tipo de acto | Decreto |
 | Número | 146-2022 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36196 (2023-04-03)\|La Gaceta 36196]] del 2023-04-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36196 (2023-04-03) - Reforma Ley de Control de Armas de Fuego\|La Gaceta 36196]] del 2023-04-03 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 146-2022 |
 

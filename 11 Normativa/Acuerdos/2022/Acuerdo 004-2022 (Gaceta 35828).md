@@ -6,12 +6,12 @@ titulo: "ACUERDO MINISTERIAL No. 004-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35828
 gaceta_fecha: "2022-01-21"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35828 (2022-01-21)|La Gaceta 35828]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35828 (2022-01-21) - Certificación de la Sala Constitucional +3|La Gaceta 35828]]"
 paginas: "A. 14 - 16"
 sumario: "Acuerdo Ministerial No. 004-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220121-35828/download"
-extraido: "2026-11-14"
-huella: "e60e8c75bb0f1b14"
+extraido: "2026-12-28"
+huella: "97878a91d9bb603e"
 ---
 <!-- portal:inicio -->
 # ACUERDO MINISTERIAL No. 004-2022
@@ -21,7 +21,7 @@ huella: "e60e8c75bb0f1b14"
 | Tipo de acto | Acuerdo |
 | Número | 004-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35828 (2022-01-21)\|La Gaceta 35828]] del 2022-01-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35828 (2022-01-21) - Certificación de la Sala Constitucional +3\|La Gaceta 35828]] del 2022-01-21 |
 | Páginas | A. 14 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 004-2022 |
 
@@ -49,13 +49,9 @@ PRIMERO: Reformar el artículo primero del Acuerdo Ejecutivo No. 118-2021 de fec
 
 “PRIMERO: Las participaciones en consejos directivos, juntas directivas, comisiones y/o comités de las entidades gubernamentales, a partir de la fecha de aprobación del presente Acuerdo Ministerial, estarán delegadas de la forma siguiente:
 
-Entidad Gubernamental Miembro Propietario Miembro Suplente Consejo Económico Social (CES) María Antonia Rivera INJUPEMP María Antonia Rivera Kalton Harold Bruhl Instituto Hondureño del Café (IHCAFE) María Antonia Rivera Kalton Harold Bruhl Consejo Nacional del Café (CONACAFE) María Antonia Rivera Kalton Harold Bruhl Fondo Cafetalero Nacional María Antonia Rivera Kalton Harold Bruhl Consejo Nacional Supervisor de Cooperativas (CONSUCOOP) María Antonia Rivera FIRSA María Antonia Rivera Kalton Harold Bruhl Consejo Superior para Alianza Público
+Entidad Gubernamental Miembro Propietario Miembro Suplente Consejo Económico Social (CES) María Antonia Rivera Kalton Harold Bruhl INJUPEMP María Antonia Rivera Kalton Harold Bruhl Instituto Hondureño del Café (IHCAFE) María Antonia Rivera Kalton Harold Bruhl Consejo Nacional del Café (CONACAFE) María Antonia Rivera Kalton Harold Bruhl Fondo Cafetalero Nacional María Antonia Rivera Kalton Harold Bruhl Consejo Nacional Supervisor de Cooperativas (CONSUCOOP) María Antonia Rivera David Antonio Alvarado Hernández FIRSA María Antonia Rivera Kalton Harold Bruhl Consejo Superior para Alianza Público
 
-- Privada (APP) María Antonia Rivera
-
-BANASUPRO
-
-Kalton Harold Bruhl María Antonia Rivera IHMA Kalton Harold Bruhl María Antonia Rivera HONDUTEL Kalton Harold Bruhl INFOP Kalton Harold Bruhl Consejo Nacional de Educación (CNE) Kalton Harold Bruhl Cristina Díaz Tábora CONVIVIENDA Kalton Harold Bruhl Cristina Díaz Tábora Centro Nacional de Educacion para el Trabajo (CENET) Kalton Harold Bruhl Cristina Díaz Tábora David Antonio Alvarado Hernández Cristina Díaz Tábora David Antonio Alvarado Hernández Cristina Díaz Tábora David Antonio Alvarado Hernández Cristina Díaz Tábora David Antonio Alvarado Hernández Kalton Harold Bruhl David Antonio Alvarado Hernández Kalton Harold Bruhl Comisión Nacional Supervisora de Servicios Públicos (CNSSP) David Antonio Alvarado Hernández Kalton Harold Bruhl David Antonio Alvarado Hernández Kalton Harold Bruhl David Antonio Alvarado Hernández Kalton Harold Bruhl
+- Privada (APP) María Antonia Rivera David Antonio Alvarado Hernández BANASUPRO Kalton Harold Bruhl María Antonia Rivera IHMA Kalton Harold Bruhl María Antonia Rivera David Antonio Alvarado Hernández HONDUTEL Kalton Harold Bruhl David Antonio Alvarado Hernández INFOP Kalton Harold Bruhl Consejo Nacional de Educación (CNE) Kalton Harold Bruhl Cristina Díaz Tábora CONVIVIENDA Kalton Harold Bruhl Cristina Díaz Tábora Centro Nacional de Educacion para el Trabajo (CENET) Kalton Harold Bruhl Cristina Díaz Tábora ´ David Antonio Alvarado Hernández Cristina Díaz Tábora Consejo Nacional de Protección al Hondureño Migrante (CONAPROHM) David Antonio Alvarado Hernández Cristina Díaz Tábora Euro Labor - STSS David Antonio Alvarado Hernández Cristina Díaz Tábora Instituto Nacional de Estadísticas (INE) David Antonio Alvarado Hernández Kalton Harold Bruhl Consejo Nacional de Rastreabilidad Agropecuaria, Acuícola y Pesquera (CONART) David Antonio Alvarado Hernández Kalton Harold Bruhl Comisión Nacional Supervisora de Servicios Públicos (CNSSP) Instituto Hondureño de Transporte Terrestre (IHTT) David Antonio Alvarado Hernández Kalton Harold Bruhl David Antonio Alvarado Hernández Kalton Harold Bruhl SENASA David Antonio Alvarado Hernández Kalton Harold Bruhl Ferrocarril
 
 SEGUNDO: El presente Acuerdo entrará en vigor el día de su aprobación y deberá publicarse en el Diario Oficial “LA GACETA”.
 

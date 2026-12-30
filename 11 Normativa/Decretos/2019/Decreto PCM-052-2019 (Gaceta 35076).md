@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-052-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35076
 gaceta_fecha: "2019-10-18"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35076 (2019-10-18)|La Gaceta 35076]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35076 (2019-10-18) - Ley Especial de Fondos para Proyectos +12|La Gaceta 35076]]"
 paginas: "A. 24 - 28"
 sumario: "Decreto Ejecutivo número PCM-052-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191018-35076/download"
@@ -21,7 +21,7 @@ huella: "f5a227b2af975b71"
 | Tipo de acto | Decreto |
 | Número | PCM-052-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35076 (2019-10-18)\|La Gaceta 35076]] del 2019-10-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35076 (2019-10-18) - Ley Especial de Fondos para Proyectos +12\|La Gaceta 35076]] del 2019-10-18 |
 | Páginas | A. 24 - 28 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-052-2019 |
 

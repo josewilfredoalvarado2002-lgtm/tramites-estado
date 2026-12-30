@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 35857
 gaceta_fecha: "2022-02-24"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35857 (2022-02-24)|La Gaceta 35857]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35857 (2022-02-24) - Reglamento Registro Propiedad Vehicular +5|La Gaceta 35857]]"
 paginas: "A. 8 - 84"
 sumario: "Certificaciones de los Acuerdos Nos. CD-IP-001-2022, CD-IP-002-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220224-35857/download"
@@ -21,7 +21,7 @@ huella: "d08ec67cd133fec4"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35857 (2022-02-24)\|La Gaceta 35857]] del 2022-02-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35857 (2022-02-24) - Reglamento Registro Propiedad Vehicular +5\|La Gaceta 35857]] del 2022-02-24 |
 | Páginas | A. 8 - 84 |
 | Según el sumario de La Gaceta | Certificaciones de los Acuerdos Nos. CD-IP-001-2022, CD-IP-002-2022 |
 

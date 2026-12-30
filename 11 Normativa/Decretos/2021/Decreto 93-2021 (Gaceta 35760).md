@@ -6,7 +6,7 @@ titulo: "DECRETO No. 93-2021"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35760
 gaceta_fecha: "2021-11-01"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35760 (2021-11-01)|La Gaceta 35760]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35760 (2021-11-01) - Reforma Código Penal +3|La Gaceta 35760]]"
 paginas: "A. 1 - 19"
 sumario: "Decreto No. 93-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211101-35760/download"
@@ -21,7 +21,7 @@ huella: "51bf948b3ff07095"
 | Tipo de acto | Decreto |
 | Número | 93-2021 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35760 (2021-11-01)\|La Gaceta 35760]] del 2021-11-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35760 (2021-11-01) - Reforma Código Penal +3\|La Gaceta 35760]] del 2021-11-01 |
 | Páginas | A. 1 - 19 |
 | Según el sumario de La Gaceta | Decreto No. 93-2021 |
 

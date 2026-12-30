@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 024-2020"
 emisor: "Presidencia"
 gaceta_numero: 35315
 gaceta_fecha: "2020-07-16"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35315 (2020-07-16)|La Gaceta 35315]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35315 (2020-07-16) - Reforma Ley de Auxilio al Sector Productivo +6|La Gaceta 35315]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo No. 024-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200716-35315/download"
@@ -21,7 +21,7 @@ huella: "b701023e3d0b11bd"
 | Tipo de acto | Acuerdo |
 | Número | 024-2020 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35315 (2020-07-16)\|La Gaceta 35315]] del 2020-07-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35315 (2020-07-16) - Reforma Ley de Auxilio al Sector Productivo +6\|La Gaceta 35315]] del 2020-07-16 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 024-2020 |
 

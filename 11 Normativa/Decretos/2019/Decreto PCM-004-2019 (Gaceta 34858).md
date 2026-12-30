@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-004-2019"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34858
 gaceta_fecha: "2019-01-30"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34858 (2019-01-30)|La Gaceta 34858]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34858 (2019-01-30) - Ley Seguridad de Aviación Civil +3|La Gaceta 34858]]"
 paginas: "A. 1 - 7"
 sumario: "Decretos Ejecutivos números PCM-004-2019, 002-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190130-34858/download"
@@ -21,7 +21,7 @@ huella: "ff49977c158dca6f"
 | Tipo de acto | Decreto |
 | Número | PCM-004-2019 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34858 (2019-01-30)\|La Gaceta 34858]] del 2019-01-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34858 (2019-01-30) - Ley Seguridad de Aviación Civil +3\|La Gaceta 34858]] del 2019-01-30 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-004-2019, 002-2019 |
 

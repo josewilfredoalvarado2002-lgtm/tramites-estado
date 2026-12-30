@@ -6,7 +6,7 @@ titulo: "DECRETO No. 203-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33286
 gaceta_fecha: "2013-11-23"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33286 (2013-11-23)|La Gaceta 33286]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33286 (2013-11-23) - Préstamo BID 2943-BL-HO|La Gaceta 33286]]"
 paginas: "A. 1 - 24"
 sumario: "PODER LEGISLATIVO203-2013 Decreta: Aprobar en todas y cada una de las partes el Contrato de Préstamo No. 2943/BL-HO, suscrito el 22 de agosto de 2013 entre el Banco Interamericano de Desarrollo (BID) en su condición de Prestamista y el Gobierno de la República de Honduras en su condición de Prestatario del Financiamiento hasta por un monto de Cincuenta Millones de Dólares de los Estados Unidos de América (US$50,000,000.00) fondos destinados a financiar la ejecución del “Programa de Mejoramiento del Acceso y Calidad de Servicios de Redesde Salud”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131123-33286/download"
@@ -21,7 +21,7 @@ huella: "b2822a22e0f1cf10"
 | Tipo de acto | Decreto |
 | Número | 203-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33286 (2013-11-23)\|La Gaceta 33286]] del 2013-11-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33286 (2013-11-23) - Préstamo BID 2943-BL-HO\|La Gaceta 33286]] del 2013-11-23 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO203-2013 Decreta: Aprobar en todas y cada una de las partes el Contrato de Préstamo No. 2943/BL-HO, suscrito el 22 de agosto de 2013 entre el Banco Interamericano de Desarrollo (BID) en su condición de Prestamista y el Gobierno de la República de Honduras en su condición de Prestatario del Financiamiento hasta por un monto de Cincuenta Millones de Dólares de los Estados Unidos de América (US$50,000,000.00) fondos destinados a financiar la ejecución del “Programa de Mejoramiento del Acceso y Calidad de Servicios de Redesde Salud”. |
 

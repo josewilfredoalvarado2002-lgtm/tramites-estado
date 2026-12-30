@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 343-2017"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34375
 gaceta_fecha: "2017-06-27"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34375 (2017-06-27)|La Gaceta 34375]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34375 (2017-06-27) - Transferencia al SAR|La Gaceta 34375]]"
 paginas: "A. 1 - 36"
 sumario: "Acuerdo Ejecutivo número 343-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170627-34375/download"
@@ -21,7 +21,7 @@ huella: "5ded5bb10d9b8062"
 | Tipo de acto | Acuerdo |
 | Número | 343-2017 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34375 (2017-06-27)\|La Gaceta 34375]] del 2017-06-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34375 (2017-06-27) - Transferencia al SAR\|La Gaceta 34375]] del 2017-06-27 |
 | Páginas | A. 1 - 36 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 343-2017 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO DGMM No. 001-2020"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 35167
 gaceta_fecha: "2020-02-05"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35167 (2020-02-05)|La Gaceta 35167]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35167 (2020-02-05) - Reglamento de Ayudas Sociales de la DGMM +2|La Gaceta 35167]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdos DGMM Nos.001-2020, 003-2020, 004/2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200205-35167/download"
@@ -21,7 +21,7 @@ huella: "d08a40f1ec6c4020"
 | Tipo de acto | Acuerdo |
 | Número | 001-2020 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35167 (2020-02-05)\|La Gaceta 35167]] del 2020-02-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35167 (2020-02-05) - Reglamento de Ayudas Sociales de la DGMM +2\|La Gaceta 35167]] del 2020-02-05 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdos DGMM Nos.001-2020, 003-2020, 004/2020 |
 

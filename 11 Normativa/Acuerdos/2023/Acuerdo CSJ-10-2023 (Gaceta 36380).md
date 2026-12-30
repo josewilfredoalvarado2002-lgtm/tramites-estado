@@ -6,7 +6,7 @@ titulo: "ACUERDO No. CSJ-10-2023"
 emisor: "PODER JUDICIAL"
 gaceta_numero: 36380
 gaceta_fecha: "2023-11-10"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36380 (2023-11-10)|La Gaceta 36380]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36380 (2023-11-10) - Reforma Reglamento Antecedentes Penales|La Gaceta 36380]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. CSJ-10-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231110-36380/download"
@@ -21,7 +21,7 @@ huella: "3eaf31296e609259"
 | Tipo de acto | Acuerdo |
 | Número | CSJ-10-2023 |
 | Emisor | PODER JUDICIAL |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36380 (2023-11-10)\|La Gaceta 36380]] del 2023-11-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36380 (2023-11-10) - Reforma Reglamento Antecedentes Penales\|La Gaceta 36380]] del 2023-11-10 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. CSJ-10-2023 |
 

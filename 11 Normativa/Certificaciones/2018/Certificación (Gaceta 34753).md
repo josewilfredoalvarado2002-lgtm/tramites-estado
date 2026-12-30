@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 34753
 gaceta_fecha: "2018-09-25"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34753 (2018-09-25)|La Gaceta 34753]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34753 (2018-09-25) - Delegaciones (4)|La Gaceta 34753]]"
 paginas: "A. 1"
 sumario: "Certificación del ACUERDO No. CDIP-008-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180925-34753/download"
@@ -21,7 +21,7 @@ huella: "21824b064fb14c93"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34753 (2018-09-25)\|La Gaceta 34753]] del 2018-09-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34753 (2018-09-25) - Delegaciones (4)\|La Gaceta 34753]] del 2018-09-25 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Certificación del ACUERDO No. CDIP-008-2018 |
 

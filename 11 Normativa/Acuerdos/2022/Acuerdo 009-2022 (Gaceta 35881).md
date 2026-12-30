@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO - 009-2022"
 emisor: "Instituto Nacional de Conservación Forestal ICF"
 gaceta_numero: 35881
 gaceta_fecha: "2022-03-24"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35881 (2022-03-24)|La Gaceta 35881]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35881 (2022-03-24) - Sitio de Vida Silvestre Iriona Limón +3|La Gaceta 35881]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo número 009-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220324-35881/download"
@@ -21,7 +21,7 @@ huella: "faa07a9bd02db3bf"
 | Tipo de acto | Acuerdo |
 | Número | 009-2022 |
 | Emisor | Instituto Nacional de Conservación Forestal ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35881 (2022-03-24)\|La Gaceta 35881]] del 2022-03-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35881 (2022-03-24) - Sitio de Vida Silvestre Iriona Limón +3\|La Gaceta 35881]] del 2022-03-24 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo número 009-2022 |
 

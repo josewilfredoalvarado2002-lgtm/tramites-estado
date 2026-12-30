@@ -6,7 +6,7 @@ titulo: "DECRETO No. 170-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34224
 gaceta_fecha: "2016-12-28"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34224 (2016-12-28)|La Gaceta 34224]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34224 (2016-12-28) - Código Tributario +1|La Gaceta 34224]]"
 paginas: "A. 1 - 136"
 sumario: "Decreto No. 170-2016 ( Código Tributario)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161228-34224/download"
@@ -21,7 +21,7 @@ huella: "365df62fe630d03c"
 | Tipo de acto | Decreto |
 | Número | 170-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34224 (2016-12-28)\|La Gaceta 34224]] del 2016-12-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34224 (2016-12-28) - Código Tributario +1\|La Gaceta 34224]] del 2016-12-28 |
 | Páginas | A. 1 - 136 |
 | Según el sumario de La Gaceta | Decreto No. 170-2016 ( Código Tributario) |
 

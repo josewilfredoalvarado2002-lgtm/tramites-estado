@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 031-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 36883
 gaceta_fecha: "2025-07-07"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36883 (2025-07-07)|La Gaceta 36883]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36883 (2025-07-07) - Zona de Protección, Región Pacífico +2|La Gaceta 36883]]"
 paginas: "A. 1 - 26"
 sumario: "Acuerdos Nos. 031-2025, 055-2025,057-2025, DE-DCHA-034-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250707-36883/download"
@@ -21,7 +21,7 @@ huella: "8e96bd3e0a2e946b"
 | Tipo de acto | Acuerdo |
 | Número | 031-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36883 (2025-07-07)\|La Gaceta 36883]] del 2025-07-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36883 (2025-07-07) - Zona de Protección, Región Pacífico +2\|La Gaceta 36883]] del 2025-07-07 |
 | Páginas | A. 1 - 26 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 031-2025, 055-2025,057-2025, DE-DCHA-034-2025 |
 

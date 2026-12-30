@@ -6,7 +6,7 @@ titulo: "DECRETO No. 33-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35217
 gaceta_fecha: "2020-04-03"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35217 (2020-04-03)|La Gaceta 35217]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35217 (2020-04-03) - Ley de Auxilio al Sector Productivo +3|La Gaceta 35217]]"
 paginas: "A. 11 - 27"
 sumario: "Decretos Nos. 24-2020, 32-2020, 33-2020,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200403-35217/download"
@@ -21,7 +21,7 @@ huella: "1c6fa2ee2cd2c5c4"
 | Tipo de acto | Decreto |
 | Número | 33-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35217 (2020-04-03)\|La Gaceta 35217]] del 2020-04-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35217 (2020-04-03) - Ley de Auxilio al Sector Productivo +3\|La Gaceta 35217]] del 2020-04-03 |
 | Páginas | A. 11 - 27 |
 | Según el sumario de La Gaceta | Decretos Nos. 24-2020, 32-2020, 33-2020, |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 654"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34512
 gaceta_fecha: "2017-12-08"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34512 (2017-12-08)|La Gaceta 34512]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34512 (2017-12-08) - Reforma Decreto PCM-088-2017, garantías +1|La Gaceta 34512]]"
 paginas: "A. 4"
 sumario: "Decreto Ejecutivo Número PCM-090-2017; SECRETARÍA DE FINANZAS: Acuerdo Ejecutivo 654"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171208-34512/download"
@@ -21,7 +21,7 @@ huella: "afb714fd87996d1c"
 | Tipo de acto | Acuerdo |
 | Número | 654 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34512 (2017-12-08)\|La Gaceta 34512]] del 2017-12-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34512 (2017-12-08) - Reforma Decreto PCM-088-2017, garantías +1\|La Gaceta 34512]] del 2017-12-08 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-090-2017; SECRETARÍA DE FINANZAS: Acuerdo Ejecutivo 654 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 217-2014"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33390
 gaceta_fecha: "2014-03-27"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33390 (2014-03-27)|La Gaceta 33390]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33390 (2014-03-27) - Normas Técnicas de Tesorería|La Gaceta 33390]]"
 paginas: "A. 1 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140327-33390/download"
@@ -21,7 +21,7 @@ huella: "69b7730633f4fc78"
 | Tipo de acto | Acuerdo |
 | Número | 217-2014 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33390 (2014-03-27)\|La Gaceta 33390]] del 2014-03-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33390 (2014-03-27) - Normas Técnicas de Tesorería\|La Gaceta 33390]] del 2014-03-27 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

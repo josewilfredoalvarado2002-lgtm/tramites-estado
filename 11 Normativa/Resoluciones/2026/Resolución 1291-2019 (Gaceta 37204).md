@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN 1291-2019"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 37204
 gaceta_fecha: "2026-07-27"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37204 (2026-07-27)|La Gaceta 37204]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37204 (2026-07-27) - Personalidad jurídica agua El Joconal|La Gaceta 37204]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución 1291-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260727-37204/download"
@@ -21,7 +21,7 @@ huella: "faccb9d7ef2200b6"
 | Tipo de acto | Resolución |
 | Número | 1291-2019 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37204 (2026-07-27)\|La Gaceta 37204]] del 2026-07-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37204 (2026-07-27) - Personalidad jurídica agua El Joconal\|La Gaceta 37204]] del 2026-07-27 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución 1291-2019 |
 

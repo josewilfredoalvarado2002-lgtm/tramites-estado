@@ -6,7 +6,7 @@ titulo: "ACUERDO DGMM No. 009-2015"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 33665
 gaceta_fecha: "2015-02-23"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33665 (2015-02-23)|La Gaceta 33665]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33665 (2015-02-23) - Logotipo de la Marina Mercante|La Gaceta 33665]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150223-33665/download"
@@ -21,7 +21,7 @@ huella: "ce4d5b4bac1aee18"
 | Tipo de acto | Acuerdo |
 | Número | 009-2015 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33665 (2015-02-23)\|La Gaceta 33665]] del 2015-02-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33665 (2015-02-23) - Logotipo de la Marina Mercante\|La Gaceta 33665]] del 2015-02-23 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

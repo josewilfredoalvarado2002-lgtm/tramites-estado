@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 725-2018"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34792
 gaceta_fecha: "2018-11-12"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34792 (2018-11-12)|La Gaceta 34792]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34792 (2018-11-12) - Reforma Reglamento de Facturación +4|La Gaceta 34792]]"
 paginas: "A. 13 - 20"
 sumario: "Acuerdo No. 725-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181112-34792/download"
@@ -21,7 +21,7 @@ huella: "e5112b54cf4676ab"
 | Tipo de acto | Acuerdo |
 | Número | 725-2018 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34792 (2018-11-12)\|La Gaceta 34792]] del 2018-11-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34792 (2018-11-12) - Reforma Reglamento de Facturación +4\|La Gaceta 34792]] del 2018-11-12 |
 | Páginas | A. 13 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 725-2018 |
 

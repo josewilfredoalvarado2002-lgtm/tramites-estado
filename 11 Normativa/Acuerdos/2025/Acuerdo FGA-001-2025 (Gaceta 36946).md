@@ -6,7 +6,7 @@ titulo: "ACUERDO No. FGA-001-2025"
 emisor: "Ministerio Público"
 gaceta_numero: 36946
 gaceta_fecha: "2025-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36946 (2025-09-19)|La Gaceta 36946]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36946 (2025-09-19) - Reforma Acuerdo FGR-007-2018, reserva +3|La Gaceta 36946]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. FGA-001-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250919-36946/download"
@@ -21,7 +21,7 @@ huella: "9bbd6174fa083587"
 | Tipo de acto | Acuerdo |
 | Número | FGA-001-2025 |
 | Emisor | Ministerio Público |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36946 (2025-09-19)\|La Gaceta 36946]] del 2025-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36946 (2025-09-19) - Reforma Acuerdo FGR-007-2018, reserva +3\|La Gaceta 36946]] del 2025-09-19 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. FGA-001-2025 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-126-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35471
 gaceta_fecha: "2020-12-28"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35471 (2020-12-28)|La Gaceta 35471]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35471 (2020-12-28) - Reforma Código Tributario +5|La Gaceta 35471]]"
 paginas: "A. 1 - 6"
 sumario: "Decretos Ejecutivos números. PCM-126- 2020, 139-2020, 140-2020, 142-2020,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201228-35471/download"
@@ -21,7 +21,7 @@ huella: "f1f2b46cc595a621"
 | Tipo de acto | Decreto |
 | Número | PCM-126-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35471 (2020-12-28)\|La Gaceta 35471]] del 2020-12-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35471 (2020-12-28) - Reforma Código Tributario +5\|La Gaceta 35471]] del 2020-12-28 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números. PCM-126- 2020, 139-2020, 140-2020, 142-2020, |
 

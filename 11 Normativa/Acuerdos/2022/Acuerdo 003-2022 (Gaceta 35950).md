@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 003-2022"
 emisor: "ZOLITUR"
 gaceta_numero: 35950
 gaceta_fecha: "2022-06-15"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35950 (2022-06-15)|La Gaceta 35950]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35950 (2022-06-15) - Derogación de Decretos Legislativos +5|La Gaceta 35950]]"
 paginas: "A. 18 - 20"
 sumario: "Zona Libre Turística, Islas de la Bahía Acuerdo No. 003-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220615-35950/download"
@@ -21,7 +21,7 @@ huella: "8303b8c5f5ebcd51"
 | Tipo de acto | Acuerdo |
 | Número | 003-2022 |
 | Emisor | ZOLITUR |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35950 (2022-06-15)\|La Gaceta 35950]] del 2022-06-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35950 (2022-06-15) - Derogación de Decretos Legislativos +5\|La Gaceta 35950]] del 2022-06-15 |
 | Páginas | A. 18 - 20 |
 | Según el sumario de La Gaceta | Zona Libre Turística, Islas de la Bahía Acuerdo No. 003-2022 |
 

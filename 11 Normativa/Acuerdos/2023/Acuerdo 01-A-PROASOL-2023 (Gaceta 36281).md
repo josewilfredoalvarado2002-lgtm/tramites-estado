@@ -6,7 +6,7 @@ titulo: "ACUERDO DE DELEGACIÓN No. 01-A-PROASOL-2023"
 emisor: "No consta en la fuente"
 gaceta_numero: 36281
 gaceta_fecha: "2023-07-14"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36281 (2023-07-14)|La Gaceta 36281]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36281 (2023-07-14) - Nombramiento de Director de INHGEOMIN +2|La Gaceta 36281]]"
 paginas: "A. 2 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230714-36281/download"
@@ -21,7 +21,7 @@ huella: "360886002534f263"
 | Tipo de acto | Acuerdo |
 | Número | 01-A-PROASOL-2023 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36281 (2023-07-14)\|La Gaceta 36281]] del 2023-07-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36281 (2023-07-14) - Nombramiento de Director de INHGEOMIN +2\|La Gaceta 36281]] del 2023-07-14 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

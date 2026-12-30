@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-111-2026"
 emisor: "Comisión Reguladora de Energía Eléctrica (CREE)"
 gaceta_numero: 37298
 gaceta_fecha: "2026-11-18"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37298 (2026-11-18)|La Gaceta 37298]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37298 (2026-11-18) - Elección Junta del Operador del Sistema +2|La Gaceta 37298]]"
 paginas: "A. 13 - 24"
 sumario: "Acuerdo CREE-111-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261118-37298/download"
@@ -21,7 +21,7 @@ huella: "b4786d5e57549317"
 | Tipo de acto | Acuerdo |
 | Número | CREE-111-2026 |
 | Emisor | Comisión Reguladora de Energía Eléctrica (CREE) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37298 (2026-11-18)\|La Gaceta 37298]] del 2026-11-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37298 (2026-11-18) - Elección Junta del Operador del Sistema +2\|La Gaceta 37298]] del 2026-11-18 |
 | Páginas | A. 13 - 24 |
 | Según el sumario de La Gaceta | Acuerdo CREE-111-2026 |
 

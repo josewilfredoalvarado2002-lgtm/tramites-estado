@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33073
 gaceta_fecha: "2013-03-12"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33073 (2013-03-12)|La Gaceta 33073]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33073 (2013-03-12) - Política Pública de Derechos Humanos +3|La Gaceta 33073]]"
 paginas: "A. 10 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130312-33073/download"
@@ -21,7 +21,7 @@ huella: "5e0b9d7dc900407e"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33073 (2013-03-12)\|La Gaceta 33073]] del 2013-03-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33073 (2013-03-12) - Política Pública de Derechos Humanos +3\|La Gaceta 33073]] del 2013-03-12 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

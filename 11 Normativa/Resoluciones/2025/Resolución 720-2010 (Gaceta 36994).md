@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 720-2010"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 36994
 gaceta_fecha: "2025-11-15"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36994 (2025-11-15)|La Gaceta 36994]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36994 (2025-11-15) - Reforma de Estatutos de la AJHASA|La Gaceta 36994]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 720-2010"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251115-36994/download"
@@ -21,7 +21,7 @@ huella: "0a2ae8dc4a14da56"
 | Tipo de acto | Resolución |
 | Número | 720-2010 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36994 (2025-11-15)\|La Gaceta 36994]] del 2025-11-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36994 (2025-11-15) - Reforma de Estatutos de la AJHASA\|La Gaceta 36994]] del 2025-11-15 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 720-2010 |
 

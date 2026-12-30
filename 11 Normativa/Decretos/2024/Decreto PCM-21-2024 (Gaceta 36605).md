@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 21-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36605
 gaceta_fecha: "2024-08-06"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36605 (2024-08-06)|La Gaceta 36605]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36605 (2024-08-06) - Consejo de Gobernanza Migratoria +4|La Gaceta 36605]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240806-36605/download"
@@ -21,7 +21,7 @@ huella: "df81f0003d6a919b"
 | Tipo de acto | Decreto |
 | Número | PCM-21-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36605 (2024-08-06)\|La Gaceta 36605]] del 2024-08-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36605 (2024-08-06) - Consejo de Gobernanza Migratoria +4\|La Gaceta 36605]] del 2024-08-06 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

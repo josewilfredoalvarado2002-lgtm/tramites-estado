@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01415"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 33645
 gaceta_fecha: "2015-01-30"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33645 (2015-01-30)|La Gaceta 33645]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33645 (2015-01-30) - Bancos de materiales, Yamaranguila|La Gaceta 33645]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 01415."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150130-33645/download"
@@ -21,7 +21,7 @@ huella: "495fa5ef5e86e745"
 | Tipo de acto | Acuerdo |
 | Número | 01415 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33645 (2015-01-30)\|La Gaceta 33645]] del 2015-01-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33645 (2015-01-30) - Bancos de materiales, Yamaranguila\|La Gaceta 33645]] del 2015-01-30 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 01415. |
 

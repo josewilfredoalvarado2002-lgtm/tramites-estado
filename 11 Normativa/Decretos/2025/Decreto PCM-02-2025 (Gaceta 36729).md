@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 02-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36729
 gaceta_fecha: "2025-01-02"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36729 (2025-01-02)|La Gaceta 36729]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36729 (2025-01-02) - Subsidio al Gas Licuado de Petróleo 2025 +1|La Gaceta 36729]]"
 paginas: "A. 8 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250102-36729/download"
@@ -21,7 +21,7 @@ huella: "447bacf14e2a6837"
 | Tipo de acto | Decreto |
 | Número | PCM-02-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36729 (2025-01-02)\|La Gaceta 36729]] del 2025-01-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36729 (2025-01-02) - Subsidio al Gas Licuado de Petróleo 2025 +1\|La Gaceta 36729]] del 2025-01-02 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

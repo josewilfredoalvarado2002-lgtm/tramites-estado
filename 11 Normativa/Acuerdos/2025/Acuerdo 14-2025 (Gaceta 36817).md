@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 14-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36817
 gaceta_fecha: "2025-04-16"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36817 (2025-04-16)|La Gaceta 36817]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36817 (2025-04-16) - Nombramiento Comisionado Presidente, IHTT +2|La Gaceta 36817]]"
 paginas: "A. 2"
 sumario: "Acuerdos Ejecutivos Nos. 13-2025, 14-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250416-36817/download"
@@ -21,7 +21,7 @@ huella: "2ec4b8465e6ed8c0"
 | Tipo de acto | Acuerdo |
 | Número | 14-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36817 (2025-04-16)\|La Gaceta 36817]] del 2025-04-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36817 (2025-04-16) - Nombramiento Comisionado Presidente, IHTT +2\|La Gaceta 36817]] del 2025-04-16 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 13-2025, 14-2025 |
 

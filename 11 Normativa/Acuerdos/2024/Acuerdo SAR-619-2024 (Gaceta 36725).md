@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAR-619-2024"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 36725
 gaceta_fecha: "2024-12-27"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36725 (2024-12-27)|La Gaceta 36725]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36725 (2024-12-27) - Préstamo CAF +3|La Gaceta 36725]]"
 paginas: "A. 6 - 9"
 sumario: "Acuerdo No. SAR-619-2024, SAR-633-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241227-36725/download"
@@ -21,7 +21,7 @@ huella: "5ea8d85a87ef6a6b"
 | Tipo de acto | Acuerdo |
 | Número | SAR-619-2024 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36725 (2024-12-27)\|La Gaceta 36725]] del 2024-12-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36725 (2024-12-27) - Préstamo CAF +3\|La Gaceta 36725]] del 2024-12-27 |
 | Páginas | A. 6 - 9 |
 | Según el sumario de La Gaceta | Acuerdo No. SAR-619-2024, SAR-633-2024 |
 

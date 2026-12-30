@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-032-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34342
 gaceta_fecha: "2017-05-19"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34342 (2017-05-19)|La Gaceta 34342]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34342 (2017-05-19) - Reforma Decreto PCM-050-2014 +4|La Gaceta 34342]]"
 paginas: "A. 39 - 44"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170519-34342/download"
@@ -21,7 +21,7 @@ huella: "ecdfffeab4fa8853"
 | Tipo de acto | Decreto |
 | Número | PCM-032-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34342 (2017-05-19)\|La Gaceta 34342]] del 2017-05-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34342 (2017-05-19) - Reforma Decreto PCM-050-2014 +4\|La Gaceta 34342]] del 2017-05-19 |
 | Páginas | A. 39 - 44 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

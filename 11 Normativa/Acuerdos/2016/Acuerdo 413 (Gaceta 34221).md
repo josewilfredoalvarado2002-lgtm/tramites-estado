@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 413"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34221
 gaceta_fecha: "2016-12-24"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34221 (2016-12-24)|La Gaceta 34221]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34221 (2016-12-24) - Garantía de crédito a favor de la UNAH +1|La Gaceta 34221]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos números 413 y 447."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161224-34221/download"
@@ -21,7 +21,7 @@ huella: "930d77e29573771f"
 | Tipo de acto | Acuerdo |
 | Número | 413 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34221 (2016-12-24)\|La Gaceta 34221]] del 2016-12-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34221 (2016-12-24) - Garantía de crédito a favor de la UNAH +1\|La Gaceta 34221]] del 2016-12-24 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 413 y 447. |
 

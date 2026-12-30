@@ -6,7 +6,7 @@ titulo: "ACUERDO No. CD-IP-015-2019"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 36856
 gaceta_fecha: "2025-06-05"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36856 (2025-06-05)|La Gaceta 36856]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36856 (2025-06-05) - Reforma Ley de Tarjetas de Crédito +5|La Gaceta 36856]]"
 paginas: "A. 8"
 sumario: "Acuerdo No. DGRP-DG-IP-003-2025, CD-IP-015-2019, DGRP-DG-IP-002-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250605-36856/download"
@@ -21,7 +21,7 @@ huella: "5d896a08d5067b26"
 | Tipo de acto | Acuerdo |
 | Número | CD-IP-015-2019 |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36856 (2025-06-05)\|La Gaceta 36856]] del 2025-06-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36856 (2025-06-05) - Reforma Ley de Tarjetas de Crédito +5\|La Gaceta 36856]] del 2025-06-05 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdo No. DGRP-DG-IP-003-2025, CD-IP-015-2019, DGRP-DG-IP-002-2025 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 244-2014"
 emisor: "No consta en la fuente"
 gaceta_numero: 33422
 gaceta_fecha: "2014-05-09"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33422 (2014-05-09)|La Gaceta 33422]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33422 (2014-05-09) - Reglamento Ley Limitación de Telefonía|La Gaceta 33422]]"
 paginas: "A. 1 - 8"
 sumario: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN244-2014 Acuerda: Emitir el siguiente Reglamento de Ley de Limitación de Servicios de Telefonía Móvil Celular y Comunicaciones Personales (PCS) en Centros Penales, Penitenciarias Nacionales, Centros de Internamiento de Menores a Nivel Nacional"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140509-33422/download"
@@ -21,7 +21,7 @@ huella: "76e5c971f059aee9"
 | Tipo de acto | Acuerdo |
 | Número | 244-2014 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33422 (2014-05-09)\|La Gaceta 33422]] del 2014-05-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33422 (2014-05-09) - Reglamento Ley Limitación de Telefonía\|La Gaceta 33422]] del 2014-05-09 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN244-2014 Acuerda: Emitir el siguiente Reglamento de Ley de Limitación de Servicios de Telefonía Móvil Celular y Comunicaciones Personales (PCS) en Centros Penales, Penitenciarias Nacionales, Centros de Internamiento de Menores a Nivel Nacional |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO-024-2019"
 emisor: "Instituto de Conservación Forestal (ICF)"
 gaceta_numero: 35123
 gaceta_fecha: "2019-12-13"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35123 (2019-12-13)|La Gaceta 35123]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35123 (2019-12-13) - Reglamento de Valores Gubernamentales +5|La Gaceta 35123]]"
 paginas: "A. 5 - 7"
 sumario: "INSTITUTO DE CONSERVACIÓN FORESTAL “ICF”acuerdo número 024-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191213-35123/download"
@@ -21,7 +21,7 @@ huella: "e988cacb3f7317f9"
 | Tipo de acto | Acuerdo |
 | Número | 024-2019 |
 | Emisor | Instituto de Conservación Forestal (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35123 (2019-12-13)\|La Gaceta 35123]] del 2019-12-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35123 (2019-12-13) - Reglamento de Valores Gubernamentales +5\|La Gaceta 35123]] del 2019-12-13 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | INSTITUTO DE CONSERVACIÓN FORESTAL “ICF”acuerdo número 024-2019 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-002-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35821
 gaceta_fecha: "2022-01-13"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35821 (2022-01-13)|La Gaceta 35821]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35821 (2022-01-13) - Reforma Ley de Mercado de Valores +2|La Gaceta 35821]]"
 paginas: "A. 11 - 16"
 sumario: "Decreto Ejecutivo número PCM-002-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220113-35821/download"
@@ -21,7 +21,7 @@ huella: "9abc74858ecc386a"
 | Tipo de acto | Decreto |
 | Número | PCM-002-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35821 (2022-01-13)\|La Gaceta 35821]] del 2022-01-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35821 (2022-01-13) - Reforma Ley de Mercado de Valores +2\|La Gaceta 35821]] del 2022-01-13 |
 | Páginas | A. 11 - 16 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-002-2022 |
 

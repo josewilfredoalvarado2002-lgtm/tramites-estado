@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 32768
 gaceta_fecha: "2012-03-09"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32768 (2012-03-09)|La Gaceta 32768]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32768 (2012-03-09) - Conversión Escuela José Trinidad Cabañas +4|La Gaceta 32768]]"
 paginas: "A. 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120309-32768/download"
@@ -21,7 +21,7 @@ huella: "5e0358fc8d44019f"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32768 (2012-03-09)\|La Gaceta 32768]] del 2012-03-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32768 (2012-03-09) - Conversión Escuela José Trinidad Cabañas +4\|La Gaceta 32768]] del 2012-03-09 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

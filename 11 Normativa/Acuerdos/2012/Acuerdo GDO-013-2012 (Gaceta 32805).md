@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-013-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32805
 gaceta_fecha: "2012-04-26"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32805 (2012-04-26)|La Gaceta 32805]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32805 (2012-04-26) - Dispensas de edictos matrimoniales +6|La Gaceta 32805]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: GDO-011-2012,GDO-013-2012, GDO-014-2012,GDO-015-2012, GDO-016-2012,GDO-094-2011 y GDO-095-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120426-32805/download"
@@ -21,7 +21,7 @@ huella: "2330eb0c32d176d0"
 | Tipo de acto | Acuerdo |
 | Número | GDO-013-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32805 (2012-04-26)\|La Gaceta 32805]] del 2012-04-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32805 (2012-04-26) - Dispensas de edictos matrimoniales +6\|La Gaceta 32805]] del 2012-04-26 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-011-2012,GDO-013-2012, GDO-014-2012,GDO-015-2012, GDO-016-2012,GDO-094-2011 y GDO-095-2011. |
 

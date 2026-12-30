@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 016-B-SP-2018"
 emisor: "Presidencia"
 gaceta_numero: 34636
 gaceta_fecha: "2018-05-10"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34636 (2018-05-10)|La Gaceta 34636]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34636 (2018-05-10) - Reforma Decreto 62-2017, INSEP +8|La Gaceta 34636]]"
 paginas: "A. 11 - 16"
 sumario: "Acuerdo número 016-SP-2018 Acuerdos Ejecutivos números 016-A-SP-2018016-B-SP-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180510-34636/download"
@@ -21,7 +21,7 @@ huella: "d635081161285768"
 | Tipo de acto | Acuerdo |
 | Número | 016-B-SP-2018 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34636 (2018-05-10)\|La Gaceta 34636]] del 2018-05-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34636 (2018-05-10) - Reforma Decreto 62-2017, INSEP +8\|La Gaceta 34636]] del 2018-05-10 |
 | Páginas | A. 11 - 16 |
 | Según el sumario de La Gaceta | Acuerdo número 016-SP-2018 Acuerdos Ejecutivos números 016-A-SP-2018016-B-SP-2018 |
 

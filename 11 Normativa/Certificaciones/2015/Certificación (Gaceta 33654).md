@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33654
 gaceta_fecha: "2015-02-10"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33654 (2015-02-10)|La Gaceta 33654]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33654 (2015-02-10) - Precio máximo por treinta días +1|La Gaceta 33654]]"
 paginas: "A. 2 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150210-33654/download"
@@ -21,7 +21,7 @@ huella: "fd0535e290baba07"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33654 (2015-02-10)\|La Gaceta 33654]] del 2015-02-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33654 (2015-02-10) - Precio máximo por treinta días +1\|La Gaceta 33654]] del 2015-02-10 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. 06-2024"
 emisor: "Consejo Nacional Electoral CNE"
 gaceta_numero: 36584
 gaceta_fecha: "2024-07-12"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36584 (2024-07-12)|La Gaceta 36584]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36584 (2024-07-12) - Contratación directa del CNE, vehículos +1|La Gaceta 36584]]"
 paginas: "A. 2 - 4"
 sumario: "Certificación, Acuerdo No. 06-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240712-36584/download"
@@ -21,7 +21,7 @@ huella: "11ba90d4bc5874ed"
 | Tipo de acto | Acuerdo |
 | Número | 06-2024 |
 | Emisor | Consejo Nacional Electoral CNE |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36584 (2024-07-12)\|La Gaceta 36584]] del 2024-07-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36584 (2024-07-12) - Contratación directa del CNE, vehículos +1\|La Gaceta 36584]] del 2024-07-12 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo No. 06-2024 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SCGG-00153-2021"
 emisor: "Secretaría de Coordinación General de Gobierno"
 gaceta_numero: 35664
 gaceta_fecha: "2021-07-22"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35664 (2021-07-22)|La Gaceta 35664]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35664 (2021-07-22) - Delegaciones (2)|La Gaceta 35664]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdo No. SCGG-00153-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210722-35664/download"
@@ -21,7 +21,7 @@ huella: "0b33948364b10af0"
 | Tipo de acto | Acuerdo |
 | Número | SCGG-00153-2021 |
 | Emisor | Secretaría de Coordinación General de Gobierno |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35664 (2021-07-22)\|La Gaceta 35664]] del 2021-07-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35664 (2021-07-22) - Delegaciones (2)\|La Gaceta 35664]] del 2021-07-22 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. SCGG-00153-2021 |
 

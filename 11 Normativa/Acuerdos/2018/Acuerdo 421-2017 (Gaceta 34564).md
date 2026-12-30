@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 421-2017"
 emisor: "SECRETARÍA DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34564
 gaceta_fecha: "2018-02-09"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34564 (2018-02-09)|La Gaceta 34564]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34564 (2018-02-09) - Reforma Regl. Ley de Transporte Terrestre +2|La Gaceta 34564]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 421-2017,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180209-34564/download"
@@ -21,7 +21,7 @@ huella: "dd382ef6ac61af5c"
 | Tipo de acto | Acuerdo |
 | Número | 421-2017 |
 | Emisor | SECRETARÍA DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34564 (2018-02-09)\|La Gaceta 34564]] del 2018-02-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34564 (2018-02-09) - Reforma Regl. Ley de Transporte Terrestre +2\|La Gaceta 34564]] del 2018-02-09 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 421-2017, |
 

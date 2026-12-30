@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-023-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32492
 gaceta_fecha: "2011-04-13"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32492 (2011-04-13)|La Gaceta 32492]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32492 (2011-04-13) - Expropiaciones de asentamientos humanos (2)|La Gaceta 32492]]"
 paginas: "A. 3 - 4"
 sumario: "Decretos Ejecutivos Números: PCM-022-2011 y PCM-023-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110413-32492/download"
@@ -21,7 +21,7 @@ huella: "ce780193efea62a8"
 | Tipo de acto | Decreto |
 | Número | PCM-023-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32492 (2011-04-13)\|La Gaceta 32492]] del 2011-04-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32492 (2011-04-13) - Expropiaciones de asentamientos humanos (2)\|La Gaceta 32492]] del 2011-04-13 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números: PCM-022-2011 y PCM-023-2011. |
 

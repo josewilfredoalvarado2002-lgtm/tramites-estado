@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01"
 emisor: "Corte Suprema de Justicia"
 gaceta_numero: 32811
 gaceta_fecha: "2012-05-04"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32811 (2012-05-04)|La Gaceta 32811]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32811 (2012-05-04) - Unificación de juzgados en Gracias, Lempira|La Gaceta 32811]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 01."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120504-32811/download"
@@ -21,7 +21,7 @@ huella: "25af4c4a9b0ee5a0"
 | Tipo de acto | Acuerdo |
 | Número | 01 |
 | Emisor | Corte Suprema de Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32811 (2012-05-04)\|La Gaceta 32811]] del 2012-05-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32811 (2012-05-04) - Unificación de juzgados en Gracias, Lempira\|La Gaceta 32811]] del 2012-05-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 01. |
 

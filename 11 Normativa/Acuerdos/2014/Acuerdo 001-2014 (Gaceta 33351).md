@@ -6,12 +6,12 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 001-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33351
 gaceta_fecha: "2014-02-10"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33351 (2014-02-10)|La Gaceta 33351]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33351 (2014-02-10) - Ley de Patronatos +7|La Gaceta 33351]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo Ejecutivo Número 001-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140210-33351/download"
-extraido: "2026-11-15"
-huella: "70569d7cd1983bc5"
+extraido: "2026-12-28"
+huella: "a53d2e3449badf4b"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO NÚMERO 001-2014
@@ -21,7 +21,7 @@ huella: "70569d7cd1983bc5"
 | Tipo de acto | Acuerdo |
 | Número | 001-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33351 (2014-02-10)\|La Gaceta 33351]] del 2014-02-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33351 (2014-02-10) - Ley de Patronatos +7\|La Gaceta 33351]] del 2014-02-10 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 001-2014. |
 
@@ -39,7 +39,7 @@ En uso de las facultades de que está investido y en aplicación de lo estableci
 
 Artículos 16, 30, 34, 36 numeral 8), 116 y 117 de la Ley General de la Administración Pública; Artículos 4 y 5 de la Ley de Procedimiento Administrativo, y;
 
-Artículos 9 numeral 6) y 27 numeral 7) del Reglamento
+Artículos 9 numeral 6) y 27 numeral 7) del Reglamento de Organización, Funcionamiento y Competencias del Poder Ejecutivo.
 
 ACUERDA:
 

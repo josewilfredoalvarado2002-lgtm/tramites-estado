@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DEI-SG-155-2011"
 emisor: "Dirección Ejecutiva de"
 gaceta_numero: 32578
 gaceta_fecha: "2011-07-27"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32578 (2011-07-27)|La Gaceta 32578]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32578 (2011-07-27) - Sustitución temporal de Secretario de Estado +4|La Gaceta 32578]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo No. DEI-SG-155-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110727-32578/download"
@@ -21,7 +21,7 @@ huella: "cbd57a179a082702"
 | Tipo de acto | Acuerdo |
 | Número | DEI-SG-155-2011 |
 | Emisor | Dirección Ejecutiva de |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32578 (2011-07-27)\|La Gaceta 32578]] del 2011-07-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32578 (2011-07-27) - Sustitución temporal de Secretario de Estado +4\|La Gaceta 32578]] del 2011-07-27 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. DEI-SG-155-2011. |
 

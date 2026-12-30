@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 38-2010"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32507
 gaceta_fecha: "2011-05-05"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32507 (2011-05-05)|La Gaceta 32507]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32507 (2011-05-05) - Dispensas de edictos matrimoniales (5)|La Gaceta 32507]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110505-32507/download"
@@ -21,7 +21,7 @@ huella: "f6dfac179e6001c5"
 | Tipo de acto | Acuerdo |
 | Número | 38-2010 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32507 (2011-05-05)\|La Gaceta 32507]] del 2011-05-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32507 (2011-05-05) - Dispensas de edictos matrimoniales (5)\|La Gaceta 32507]] del 2011-05-05 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

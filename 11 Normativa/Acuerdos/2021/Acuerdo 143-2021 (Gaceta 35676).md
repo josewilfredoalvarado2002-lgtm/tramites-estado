@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 143-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35676
 gaceta_fecha: "2021-08-03"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35676 (2021-08-03)|La Gaceta 35676]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35676 (2021-08-03) - Reforma Ley Electoral, artículo 165 +2|La Gaceta 35676]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdo Ministerial número 143-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210803-35676/download"
@@ -21,7 +21,7 @@ huella: "3efca4b1462f8a23"
 | Tipo de acto | Acuerdo |
 | Número | 143-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35676 (2021-08-03)\|La Gaceta 35676]] del 2021-08-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35676 (2021-08-03) - Reforma Ley Electoral, artículo 165 +2\|La Gaceta 35676]] del 2021-08-03 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número 143-2021 |
 

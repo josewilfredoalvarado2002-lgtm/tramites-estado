@@ -6,7 +6,7 @@ titulo: "ACUERDO COPRISAO No. 42-2019"
 emisor: "COPRISAO"
 gaceta_numero: 34894
 gaceta_fecha: "2019-03-13"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34894 (2019-03-13)|La Gaceta 34894]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34894 (2019-03-13) - Delegaciones (2)|La Gaceta 34894]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 42-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190313-34894/download"
@@ -21,7 +21,7 @@ huella: "04a8ce810e98e2ec"
 | Tipo de acto | Acuerdo |
 | Número | 42-2019 |
 | Emisor | COPRISAO |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34894 (2019-03-13)\|La Gaceta 34894]] del 2019-03-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34894 (2019-03-13) - Delegaciones (2)\|La Gaceta 34894]] del 2019-03-13 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 42-2019 |
 

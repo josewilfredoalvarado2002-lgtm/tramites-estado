@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 0764-SE-2019"
 emisor: "Secretaría de Educación"
 gaceta_numero: 35024
 gaceta_fecha: "2019-08-16"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35024 (2019-08-16)|La Gaceta 35024]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35024 (2019-08-16) - Reglamento de Desfiles Patrios +10|La Gaceta 35024]]"
 paginas: "A. 21 - 25"
 sumario: "Acuerdos Ministeriales Nos. 0754-SE2019, 0763-SE-2019, 0764-SE-2019, 0765-SE-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190816-35024/download"
@@ -21,7 +21,7 @@ huella: "d4926b41c77f7ad8"
 | Tipo de acto | Acuerdo |
 | Número | 0764-SE-2019 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35024 (2019-08-16)\|La Gaceta 35024]] del 2019-08-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35024 (2019-08-16) - Reglamento de Desfiles Patrios +10\|La Gaceta 35024]] del 2019-08-16 |
 | Páginas | A. 21 - 25 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 0754-SE2019, 0763-SE-2019, 0764-SE-2019, 0765-SE-2019 |
 

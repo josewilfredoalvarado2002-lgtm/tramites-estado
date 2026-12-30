@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 046-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33721
 gaceta_fecha: "2015-05-05"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33721 (2015-05-05)|La Gaceta 33721]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33721 (2015-05-05) - Convenio de compra de granos básicos +8|La Gaceta 33721]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 046-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150505-33721/download"
@@ -21,7 +21,7 @@ huella: "ca5336b460abc8f4"
 | Tipo de acto | Acuerdo |
 | Número | 046-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33721 (2015-05-05)\|La Gaceta 33721]] del 2015-05-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33721 (2015-05-05) - Convenio de compra de granos básicos +8\|La Gaceta 33721]] del 2015-05-05 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 046-2015. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 002-2015"
 emisor: "SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS"
 gaceta_numero: 33710
 gaceta_fecha: "2015-04-21"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33710 (2015-04-21)|La Gaceta 33710]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33710 (2015-04-21) - Gastos de representación +3|La Gaceta 33710]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Ejecutivos Nos.: 001-2015, 002-2015, 013-2014 y 014-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150421-33710/download"
@@ -21,7 +21,7 @@ huella: "cc579f844ec56adb"
 | Tipo de acto | Acuerdo |
 | Número | 002-2015 |
 | Emisor | SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33710 (2015-04-21)\|La Gaceta 33710]] del 2015-04-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33710 (2015-04-21) - Gastos de representación +3\|La Gaceta 33710]] del 2015-04-21 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 001-2015, 002-2015, 013-2014 y 014-2014. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO PCM-027-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33174
 gaceta_fecha: "2013-07-12"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33174 (2013-07-12)|La Gaceta 33174]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33174 (2013-07-12) - Reglamento Reservas Naturales Privadas +3|La Gaceta 33174]]"
 paginas: "A. 1 - 4"
 sumario: "PODER EJECUTIVOPCM-027-2013Decreta: Prorrogar el Estado de Emergenciaen el Hospital-Escuela."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130712-33174/download"
@@ -21,7 +21,7 @@ huella: "59866a6710506985"
 | Tipo de acto | Acuerdo |
 | Número | PCM-027-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33174 (2013-07-12)\|La Gaceta 33174]] del 2013-07-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33174 (2013-07-12) - Reglamento Reservas Naturales Privadas +3\|La Gaceta 33174]] del 2013-07-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER EJECUTIVOPCM-027-2013Decreta: Prorrogar el Estado de Emergenciaen el Hospital-Escuela. |
 

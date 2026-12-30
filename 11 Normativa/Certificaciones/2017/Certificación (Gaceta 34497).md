@@ -5,12 +5,12 @@ numero: "No consta en la fuente"
 titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 34497
-gaceta_fecha: "2017-10-21"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34497 (2017-10-21)|La Gaceta 34497]]"
+gaceta_fecha: "2017-11-21"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34497 (2017-11-21) - Reforma Acuerdo Ejecutivo 052-2016 +3|La Gaceta 34497]]"
 paginas: "A. 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171021-34497/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "c15de74516e94f8b"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "c15de74516e94f8b"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34497 (2017-10-21)\|La Gaceta 34497]] del 2017-10-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34497 (2017-11-21) - Reforma Acuerdo Ejecutivo 052-2016 +3\|La Gaceta 34497]] del 2017-11-21 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
@@ -39,7 +39,7 @@ SECRETARIA GENERAL
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34497 del 2017-10-21, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171021-34497/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34497 del 2017-11-21, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171021-34497/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

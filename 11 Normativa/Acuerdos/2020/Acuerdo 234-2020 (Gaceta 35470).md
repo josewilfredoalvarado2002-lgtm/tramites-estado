@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 234-2020"
 emisor: "SECRETARIA DE DESARROLLOECONÓMICO"
 gaceta_numero: 35470
 gaceta_fecha: "2020-12-26"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35470 (2020-12-26)|La Gaceta 35470]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35470 (2020-12-26) - Prórroga Acuerdo Ministerial 222-2020|La Gaceta 35470]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial No. 234-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201226-35470/download"
@@ -21,7 +21,7 @@ huella: "fe7f163b221c4285"
 | Tipo de acto | Acuerdo |
 | Número | 234-2020 |
 | Emisor | SECRETARIA DE DESARROLLOECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35470 (2020-12-26)\|La Gaceta 35470]] del 2020-12-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35470 (2020-12-26) - Prórroga Acuerdo Ministerial 222-2020\|La Gaceta 35470]] del 2020-12-26 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 234-2020 |
 

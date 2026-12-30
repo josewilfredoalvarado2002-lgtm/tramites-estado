@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 029-2019"
 emisor: "Presidencia de la República"
 gaceta_numero: 34918
 gaceta_fecha: "2019-04-10"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34918 (2019-04-10)|La Gaceta 34918]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34918 (2019-04-10) - Aporte para inspecciones de campo, Energía +2|La Gaceta 34918]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo Ejecutivo número 029-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190410-34918/download"
@@ -21,7 +21,7 @@ huella: "b0d8866f86356ca0"
 | Tipo de acto | Acuerdo |
 | Número | 029-2019 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34918 (2019-04-10)\|La Gaceta 34918]] del 2019-04-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34918 (2019-04-10) - Aporte para inspecciones de campo, Energía +2\|La Gaceta 34918]] del 2019-04-10 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 029-2019 |
 

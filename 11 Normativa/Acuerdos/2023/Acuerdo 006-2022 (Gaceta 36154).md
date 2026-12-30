@@ -6,7 +6,7 @@ titulo: "ACUERDO C.D. SENASA 006-2022"
 emisor: "SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIASENASA"
 gaceta_numero: 36154
 gaceta_fecha: "2023-02-13"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36154 (2023-02-13)|La Gaceta 36154]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36154 (2023-02-13) - Reforma Reglamento de Tasas del SENASA|La Gaceta 36154]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo C.D. SENASA 006-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230213-36154/download"
@@ -21,7 +21,7 @@ huella: "e19a7383dbdcbecf"
 | Tipo de acto | Acuerdo |
 | Número | 006-2022 |
 | Emisor | SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIASENASA |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36154 (2023-02-13)\|La Gaceta 36154]] del 2023-02-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36154 (2023-02-13) - Reforma Reglamento de Tasas del SENASA\|La Gaceta 36154]] del 2023-02-13 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo C.D. SENASA 006-2022 |
 

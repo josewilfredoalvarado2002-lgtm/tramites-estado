@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 007-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF)"
 gaceta_numero: 36767
 gaceta_fecha: "2025-02-15"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36767 (2025-02-15)|La Gaceta 36767]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36767 (2025-02-15) - Delegaciones (3)|La Gaceta 36767]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdos Nos. 005-2025, 006-2025,007-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250215-36767/download"
@@ -21,7 +21,7 @@ huella: "e02fcdb835833fbd"
 | Tipo de acto | Acuerdo |
 | Número | 007-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36767 (2025-02-15)\|La Gaceta 36767]] del 2025-02-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36767 (2025-02-15) - Delegaciones (3)\|La Gaceta 36767]] del 2025-02-15 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 005-2025, 006-2025,007-2025 |
 

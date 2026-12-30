@@ -6,7 +6,7 @@ titulo: "ACUERDO DGMM No. 12-2018"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 34657
 gaceta_fecha: "2018-06-04"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34657 (2018-06-04)|La Gaceta 34657]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34657 (2018-06-04) - Reforma Ley de Tarjetas de Crédito +3|La Gaceta 34657]]"
 paginas: "A. 9 - 11"
 sumario: "Acuerdo DGMM No. 12-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180604-34657/download"
@@ -21,7 +21,7 @@ huella: "a53d653583d5a570"
 | Tipo de acto | Acuerdo |
 | Número | 12-2018 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34657 (2018-06-04)\|La Gaceta 34657]] del 2018-06-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34657 (2018-06-04) - Reforma Ley de Tarjetas de Crédito +3\|La Gaceta 34657]] del 2018-06-04 |
 | Páginas | A. 9 - 11 |
 | Según el sumario de La Gaceta | Acuerdo DGMM No. 12-2018 |
 

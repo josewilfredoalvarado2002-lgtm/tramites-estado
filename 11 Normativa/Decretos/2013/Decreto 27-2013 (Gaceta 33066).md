@@ -6,7 +6,7 @@ titulo: "DECRETO No. 27-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33066
 gaceta_fecha: "2013-03-04"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33066 (2013-03-04)|La Gaceta 33066]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33066 (2013-03-04) - Reforma Decreto 183-2012, Bonos Soberanos +3|La Gaceta 33066]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130304-33066/download"
@@ -21,7 +21,7 @@ huella: "ae1103f6d5974188"
 | Tipo de acto | Decreto |
 | Número | 27-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33066 (2013-03-04)\|La Gaceta 33066]] del 2013-03-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33066 (2013-03-04) - Reforma Decreto 183-2012, Bonos Soberanos +3\|La Gaceta 33066]] del 2013-03-04 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 0134-ARSA-2024"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36554
 gaceta_fecha: "2024-06-07"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36554 (2024-06-07)|La Gaceta 36554]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36554 (2024-06-07) - Reforma Acuerdo 557-2023, ARSA +2|La Gaceta 36554]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdo Número 0134-ARSA-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240607-36554/download"
@@ -21,7 +21,7 @@ huella: "10d2f773f49ea1c5"
 | Tipo de acto | Acuerdo |
 | Número | 0134-ARSA-2024 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36554 (2024-06-07)\|La Gaceta 36554]] del 2024-06-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36554 (2024-06-07) - Reforma Acuerdo 557-2023, ARSA +2\|La Gaceta 36554]] del 2024-06-07 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Número 0134-ARSA-2024 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 022-2019"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 35067
 gaceta_fecha: "2019-10-07"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35067 (2019-10-07)|La Gaceta 35067]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35067 (2019-10-07) - Política Institucional de Género del ICF +1|La Gaceta 35067]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo número 022-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191007-35067/download"
@@ -21,7 +21,7 @@ huella: "ee268a290a8c1ede"
 | Tipo de acto | Acuerdo |
 | Número | 022-2019 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35067 (2019-10-07)\|La Gaceta 35067]] del 2019-10-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35067 (2019-10-07) - Política Institucional de Género del ICF +1\|La Gaceta 35067]] del 2019-10-07 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo número 022-2019 |
 

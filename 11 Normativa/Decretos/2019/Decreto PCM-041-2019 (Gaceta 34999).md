@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-041-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34999
 gaceta_fecha: "2019-07-18"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34999 (2019-07-18)|La Gaceta 34999]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34999 (2019-07-18) - Plan Estratégico del Sector Educación +6|La Gaceta 34999]]"
 paginas: "A. 16 - 20"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190718-34999/download"
@@ -21,7 +21,7 @@ huella: "f8c739d4d69309c3"
 | Tipo de acto | Decreto |
 | Número | PCM-041-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34999 (2019-07-18)\|La Gaceta 34999]] del 2019-07-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34999 (2019-07-18) - Plan Estratégico del Sector Educación +6\|La Gaceta 34999]] del 2019-07-18 |
 | Páginas | A. 16 - 20 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

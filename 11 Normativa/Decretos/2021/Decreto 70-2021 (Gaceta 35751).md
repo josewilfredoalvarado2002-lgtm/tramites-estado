@@ -6,7 +6,7 @@ titulo: "DECRETO No. 70-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35751
 gaceta_fecha: "2021-10-20"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35751 (2021-10-20)|La Gaceta 35751]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35751 (2021-10-20) - Renovación de Contratos de Usufructo +4|La Gaceta 35751]]"
 paginas: "A. 7 - 8"
 sumario: "Decreto No. 70-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211020-35751/download"
@@ -21,7 +21,7 @@ huella: "ee08a5f7353e5fc8"
 | Tipo de acto | Decreto |
 | Número | 70-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35751 (2021-10-20)\|La Gaceta 35751]] del 2021-10-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35751 (2021-10-20) - Renovación de Contratos de Usufructo +4\|La Gaceta 35751]] del 2021-10-20 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 70-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 015"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 33013
 gaceta_fecha: "2012-12-31"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33013 (2012-12-31)|La Gaceta 33013]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33013 (2012-12-31) - Dispensas de edictos matrimoniales (3)|La Gaceta 33013]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdos Nos.: 17/2011, 18/2011, 015, 19/2011 y 20/2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121231-33013/download"
@@ -21,7 +21,7 @@ huella: "995b115f5c69c007"
 | Tipo de acto | Acuerdo |
 | Número | 015 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33013 (2012-12-31)\|La Gaceta 33013]] del 2012-12-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33013 (2012-12-31) - Dispensas de edictos matrimoniales (3)\|La Gaceta 33013]] del 2012-12-31 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 17/2011, 18/2011, 015, 19/2011 y 20/2011. |
 

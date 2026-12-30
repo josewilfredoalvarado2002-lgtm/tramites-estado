@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 028-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34941
 gaceta_fecha: "2019-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34941 (2019-05-11)|La Gaceta 34941]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34941 (2019-05-11) - Reglamento de Viviendas Fiscales +4|La Gaceta 34941]]"
 paginas: "A. 37 - 40"
 sumario: "Acuerdo Ejecutivo No. 028-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190511-34941/download"
@@ -21,7 +21,7 @@ huella: "6f3484a5335301dc"
 | Tipo de acto | Acuerdo |
 | Número | 028-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34941 (2019-05-11)\|La Gaceta 34941]] del 2019-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34941 (2019-05-11) - Reglamento de Viviendas Fiscales +4\|La Gaceta 34941]] del 2019-05-11 |
 | Páginas | A. 37 - 40 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 028-2019 |
 

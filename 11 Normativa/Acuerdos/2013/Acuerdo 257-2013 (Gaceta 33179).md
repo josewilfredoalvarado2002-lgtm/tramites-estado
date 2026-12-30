@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 257-2013"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33179
 gaceta_fecha: "2013-07-18"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33179 (2013-07-18)|La Gaceta 33179]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33179 (2013-07-18) - Reglamento de Franquicias FISP del BCIE +2|La Gaceta 33179]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos Nos:. 257-2013,264-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130718-33179/download"
@@ -21,7 +21,7 @@ huella: "59906d170aaecdea"
 | Tipo de acto | Acuerdo |
 | Número | 257-2013 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33179 (2013-07-18)\|La Gaceta 33179]] del 2013-07-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33179 (2013-07-18) - Reglamento de Franquicias FISP del BCIE +2\|La Gaceta 33179]] del 2013-07-18 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos:. 257-2013,264-2013. |
 

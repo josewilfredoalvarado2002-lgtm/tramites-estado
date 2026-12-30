@@ -6,7 +6,7 @@ titulo: "DECRETO No. 19-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35273
 gaceta_fecha: "2020-06-04"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35273 (2020-06-04)|La Gaceta 35273]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35273 (2020-06-04) - Interpretación Ley de Energía Renovable +2|La Gaceta 35273]]"
 paginas: "A. 5 - 7"
 sumario: "Decretos Nos. 19-2020, 59-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200604-35273/download"
@@ -21,7 +21,7 @@ huella: "16c00dc604e8bcb2"
 | Tipo de acto | Decreto |
 | Número | 19-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35273 (2020-06-04)\|La Gaceta 35273]] del 2020-06-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35273 (2020-06-04) - Interpretación Ley de Energía Renovable +2\|La Gaceta 35273]] del 2020-06-04 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | Decretos Nos. 19-2020, 59-2020 |
 

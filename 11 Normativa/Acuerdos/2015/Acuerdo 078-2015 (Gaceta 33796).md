@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 078-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33796
 gaceta_fecha: "2015-07-31"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33796 (2015-07-31)|La Gaceta 33796]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33796 (2015-07-31) - Ascensos en la Policía Nacional +2|La Gaceta 33796]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ministerial No. 078-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150731-33796/download"
@@ -21,7 +21,7 @@ huella: "a9eb1572a9f88ae8"
 | Tipo de acto | Acuerdo |
 | Número | 078-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33796 (2015-07-31)\|La Gaceta 33796]] del 2015-07-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33796 (2015-07-31) - Ascensos en la Policía Nacional +2\|La Gaceta 33796]] del 2015-07-31 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 078-2015. |
 

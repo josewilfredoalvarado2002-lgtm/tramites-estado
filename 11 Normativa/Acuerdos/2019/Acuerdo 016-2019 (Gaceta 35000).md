@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO - 016-2019"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 35000
 gaceta_fecha: "2019-07-19"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35000 (2019-07-19)|La Gaceta 35000]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35000 (2019-07-19) - Áreas forestales nacionales, ICF +1|La Gaceta 35000]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdos números 015-2019, 016-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190719-35000/download"
@@ -21,7 +21,7 @@ huella: "ccbd24130c112c7b"
 | Tipo de acto | Acuerdo |
 | Número | 016-2019 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35000 (2019-07-19)\|La Gaceta 35000]] del 2019-07-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35000 (2019-07-19) - Áreas forestales nacionales, ICF +1\|La Gaceta 35000]] del 2019-07-19 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdos números 015-2019, 016-2019 |
 

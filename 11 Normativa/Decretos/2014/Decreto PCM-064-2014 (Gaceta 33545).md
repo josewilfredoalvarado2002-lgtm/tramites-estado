@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-064-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33545
 gaceta_fecha: "2014-10-01"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33545 (2014-10-01)|La Gaceta 33545]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33545 (2014-10-01) - Reforma Ley de Contratación del Estado +2|La Gaceta 33545]]"
 paginas: "A. 6 - 9"
 sumario: "Decretos Ejecutivos Números: PCM-62-2014 y PCM-064-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141001-33545/download"
@@ -21,7 +21,7 @@ huella: "43a870267f099543"
 | Tipo de acto | Decreto |
 | Número | PCM-064-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33545 (2014-10-01)\|La Gaceta 33545]] del 2014-10-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33545 (2014-10-01) - Reforma Ley de Contratación del Estado +2\|La Gaceta 33545]] del 2014-10-01 |
 | Páginas | A. 6 - 9 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números: PCM-62-2014 y PCM-064-2014. |
 

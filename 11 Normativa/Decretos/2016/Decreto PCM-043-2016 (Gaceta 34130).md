@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-043-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34130
 gaceta_fecha: "2016-09-04"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34130 (2016-09-04)|La Gaceta 34130]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34130 (2016-09-04) - Emergencia por azolvamiento de ríos +3|La Gaceta 34130]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Ejecutivos Números PCM-043-2016052-2016, 059-2016; DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA: Acuerdo No. 005-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160904-34130/download"
@@ -21,7 +21,7 @@ huella: "24051ada1b9c7530"
 | Tipo de acto | Decreto |
 | Número | PCM-043-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34130 (2016-09-04)\|La Gaceta 34130]] del 2016-09-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34130 (2016-09-04) - Emergencia por azolvamiento de ríos +3\|La Gaceta 34130]] del 2016-09-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números PCM-043-2016052-2016, 059-2016; DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA: Acuerdo No. 005-2016 |
 

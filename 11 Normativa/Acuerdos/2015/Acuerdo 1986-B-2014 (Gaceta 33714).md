@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1986-B-2014"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33714
 gaceta_fecha: "2015-04-25"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33714 (2015-04-25)|La Gaceta 33714]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33714 (2015-04-25) - Ascensos de personal +14|La Gaceta 33714]]"
 paginas: "A. 4"
 sumario: "Acuerdos Nos.: 1886-E-2014, 1886-F-2014,1886-G-2014, 1886-H-2014, 1960-2014, 1953-A-2014, 1986-A-2014, 1986-B-2014, 1967-2014, 1974-2014, 1975-2014, 1976-2014 y 1977-2014, 1955-2014 y 2110-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150425-33714/download"
@@ -21,7 +21,7 @@ huella: "9e7482bc23e68dc0"
 | Tipo de acto | Acuerdo |
 | Número | 1986-B-2014 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33714 (2015-04-25)\|La Gaceta 33714]] del 2015-04-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33714 (2015-04-25) - Ascensos de personal +14\|La Gaceta 33714]] del 2015-04-25 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 1886-E-2014, 1886-F-2014,1886-G-2014, 1886-H-2014, 1960-2014, 1953-A-2014, 1986-A-2014, 1986-B-2014, 1967-2014, 1974-2014, 1975-2014, 1976-2014 y 1977-2014, 1955-2014 y 2110-2014. |
 

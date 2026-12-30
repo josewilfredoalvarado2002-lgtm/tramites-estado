@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0633"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 33912
 gaceta_fecha: "2015-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33912 (2015-12-18)|La Gaceta 33912]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33912 (2015-12-18) - Reglamento Licencias No Comerciales +3|La Gaceta 33912]]"
 paginas: "A. 69 - 71"
 sumario: "Acuerdo No. 0633"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151218-33912/download"
@@ -21,7 +21,7 @@ huella: "f635d294cd72a74e"
 | Tipo de acto | Acuerdo |
 | Número | 0633 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33912 (2015-12-18)\|La Gaceta 33912]] del 2015-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33912 (2015-12-18) - Reglamento Licencias No Comerciales +3\|La Gaceta 33912]] del 2015-12-18 |
 | Páginas | A. 69 - 71 |
 | Según el sumario de La Gaceta | Acuerdo No. 0633 |
 

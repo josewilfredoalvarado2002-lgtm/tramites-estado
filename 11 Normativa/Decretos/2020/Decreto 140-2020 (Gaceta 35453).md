@@ -6,7 +6,7 @@ titulo: "DECRETO No. 140-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35453
 gaceta_fecha: "2020-12-08"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35453 (2020-12-08)|La Gaceta 35453]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35453 (2020-12-08) - Reforma Decreto PCM-044-2020, Prioridades +2|La Gaceta 35453]]"
 paginas: "A. 8 - 18"
 sumario: "Decreto No. 140-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201208-35453/download"
@@ -21,7 +21,7 @@ huella: "ea3d9c124c43ceb8"
 | Tipo de acto | Decreto |
 | Número | 140-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35453 (2020-12-08)\|La Gaceta 35453]] del 2020-12-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35453 (2020-12-08) - Reforma Decreto PCM-044-2020, Prioridades +2\|La Gaceta 35453]] del 2020-12-08 |
 | Páginas | A. 8 - 18 |
 | Según el sumario de La Gaceta | Decreto No. 140-2020 |
 

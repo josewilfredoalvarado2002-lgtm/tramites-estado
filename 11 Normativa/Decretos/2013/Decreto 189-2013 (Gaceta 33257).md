@@ -6,7 +6,7 @@ titulo: "DECRETO No. 189-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33257
 gaceta_fecha: "2013-10-19"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33257 (2013-10-19)|La Gaceta 33257]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33257 (2013-10-19) - Contrato supervisión Catacamas-Río Tinto +2|La Gaceta 33257]]"
 paginas: "A. 1 - 15"
 sumario: "PODER LEGISLATIVO189-2013 Decreta: Aprobar en todas y cada una de sus partes aprueba LA MODIFICACIÓN No. 4 AL CONTRATO DE SUPERVISIÓN DEL PROYECTO: PAVIMENTACIÓN DE LA CARRETERA CATACAMAS – RÍO TINTO, EN EL DEPARTAMENTO DE OLANCHO."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131019-33257/download"
@@ -21,7 +21,7 @@ huella: "487fcbae8a831094"
 | Tipo de acto | Decreto |
 | Número | 189-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33257 (2013-10-19)\|La Gaceta 33257]] del 2013-10-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33257 (2013-10-19) - Contrato supervisión Catacamas-Río Tinto +2\|La Gaceta 33257]] del 2013-10-19 |
 | Páginas | A. 1 - 15 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO189-2013 Decreta: Aprobar en todas y cada una de sus partes aprueba LA MODIFICACIÓN No. 4 AL CONTRATO DE SUPERVISIÓN DEL PROYECTO: PAVIMENTACIÓN DE LA CARRETERA CATACAMAS – RÍO TINTO, EN EL DEPARTAMENTO DE OLANCHO. |
 

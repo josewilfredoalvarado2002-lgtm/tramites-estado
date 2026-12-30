@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33471
 gaceta_fecha: "2014-07-05"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33471 (2014-07-05)|La Gaceta 33471]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33471 (2014-07-05) - Certificación de personalidad jurídica +1|La Gaceta 33471]]"
 paginas: "A. 4"
 sumario: "Certificaciónes Nos.: SG-PJ-607-2012, SG-PJ-610-2012, SG-PJ-690-2012 y SG-PJ-743-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140705-33471/download"
@@ -21,7 +21,7 @@ huella: "d70cd13166b7808a"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33471 (2014-07-05)\|La Gaceta 33471]] del 2014-07-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33471 (2014-07-05) - Certificación de personalidad jurídica +1\|La Gaceta 33471]] del 2014-07-05 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Certificaciónes Nos.: SG-PJ-607-2012, SG-PJ-610-2012, SG-PJ-690-2012 y SG-PJ-743-2012. |
 

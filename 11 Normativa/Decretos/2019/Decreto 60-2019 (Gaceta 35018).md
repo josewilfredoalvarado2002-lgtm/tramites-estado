@@ -6,7 +6,7 @@ titulo: "DECRETO No. 60-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35018
 gaceta_fecha: "2019-08-09"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35018 (2019-08-09)|La Gaceta 35018]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35018 (2019-08-09) - Ley de Reducción de Derechos de Emisión +2|La Gaceta 35018]]"
 paginas: "A. 64 - 66"
 sumario: "Decretos Nos. 8-2015 y 60-2019; PODER EJECUTIVO: Decreto Ejecutivo Número PCM-047-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190809-35018/download"
@@ -21,7 +21,7 @@ huella: "d2d5d8e051a0043e"
 | Tipo de acto | Decreto |
 | Número | 60-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35018 (2019-08-09)\|La Gaceta 35018]] del 2019-08-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35018 (2019-08-09) - Ley de Reducción de Derechos de Emisión +2\|La Gaceta 35018]] del 2019-08-09 |
 | Páginas | A. 64 - 66 |
 | Según el sumario de La Gaceta | Decretos Nos. 8-2015 y 60-2019; PODER EJECUTIVO: Decreto Ejecutivo Número PCM-047-2019 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 71-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35699
 gaceta_fecha: "2021-08-26"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35699 (2021-08-26)|La Gaceta 35699]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35699 (2021-08-26) - Reforma Decreto 32-2021, Impuesto Ventas +2|La Gaceta 35699]]"
 paginas: "A. 18 - 28"
 sumario: "Decretos Nos. 68-2021, 70-2021, 71-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210826-35699/download"
@@ -21,7 +21,7 @@ huella: "def37ad1b58ab972"
 | Tipo de acto | Decreto |
 | Número | 71-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35699 (2021-08-26)\|La Gaceta 35699]] del 2021-08-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35699 (2021-08-26) - Reforma Decreto 32-2021, Impuesto Ventas +2\|La Gaceta 35699]] del 2021-08-26 |
 | Páginas | A. 18 - 28 |
 | Según el sumario de La Gaceta | Decretos Nos. 68-2021, 70-2021, 71-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 069-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35554
 gaceta_fecha: "2021-03-25"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35554 (2021-03-25)|La Gaceta 35554]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35554 (2021-03-25) - Documentos digitales en la SIECA +3|La Gaceta 35554]]"
 paginas: "A. 5"
 sumario: "Acuerdos Ministeriales Nos. 068-2021, 069-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210325-35554/download"
@@ -21,7 +21,7 @@ huella: "d8293c131d5c5ec5"
 | Tipo de acto | Acuerdo |
 | Número | 069-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35554 (2021-03-25)\|La Gaceta 35554]] del 2021-03-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35554 (2021-03-25) - Documentos digitales en la SIECA +3\|La Gaceta 35554]] del 2021-03-25 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 068-2021, 069-2021 |
 

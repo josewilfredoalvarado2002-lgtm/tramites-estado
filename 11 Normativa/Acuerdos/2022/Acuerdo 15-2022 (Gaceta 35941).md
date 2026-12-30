@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 15-2022"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35941
 gaceta_fecha: "2022-06-04"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35941 (2022-06-04)|La Gaceta 35941]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35941 (2022-06-04) - Plan de Manejo, Refugio Bahía de Tela +6|La Gaceta 35941]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdo No. 14-2022, 15-2022, 198-2022,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220604-35941/download"
@@ -21,7 +21,7 @@ huella: "53e7af7181f84db1"
 | Tipo de acto | Acuerdo |
 | Número | 15-2022 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35941 (2022-06-04)\|La Gaceta 35941]] del 2022-06-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35941 (2022-06-04) - Plan de Manejo, Refugio Bahía de Tela +6\|La Gaceta 35941]] del 2022-06-04 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdo No. 14-2022, 15-2022, 198-2022, |
 

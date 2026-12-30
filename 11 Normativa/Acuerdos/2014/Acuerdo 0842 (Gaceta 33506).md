@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0842"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURAY SERVICIOS PÚBLICOS (INSEP)"
 gaceta_numero: 33506
 gaceta_fecha: "2014-08-15"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33506 (2014-08-15)|La Gaceta 33506]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33506 (2014-08-15) - Reglamento de Bonos del Fideicomiso ENEE|La Gaceta 33506]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 0842"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140815-33506/download"
@@ -21,7 +21,7 @@ huella: "758dde5f0ba3b789"
 | Tipo de acto | Acuerdo |
 | Número | 0842 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURAY SERVICIOS PÚBLICOS (INSEP) |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33506 (2014-08-15)\|La Gaceta 33506]] del 2014-08-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33506 (2014-08-15) - Reglamento de Bonos del Fideicomiso ENEE\|La Gaceta 33506]] del 2014-08-15 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 0842 |
 

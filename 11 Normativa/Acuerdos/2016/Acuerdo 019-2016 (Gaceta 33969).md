@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 019-2016"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33969
 gaceta_fecha: "2016-02-25"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33969 (2016-02-25)|La Gaceta 33969]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33969 (2016-02-25) - Fideicomiso para conversión de taxis|La Gaceta 33969]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No.019-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160225-33969/download"
@@ -21,7 +21,7 @@ huella: "c037f2943f7bddfa"
 | Tipo de acto | Acuerdo |
 | Número | 019-2016 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33969 (2016-02-25)\|La Gaceta 33969]] del 2016-02-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33969 (2016-02-25) - Fideicomiso para conversión de taxis\|La Gaceta 33969]] del 2016-02-25 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No.019-2016 |
 

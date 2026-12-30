@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 008"
 emisor: "Secretaría de Estado en el Despacho de Salud República de Honduras, Centroamerica"
 gaceta_numero: 34057
 gaceta_fecha: "2016-06-11"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34057 (2016-06-11)|La Gaceta 34057]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34057 (2016-06-11) - Reglamento Ley del INJUPEMP +1|La Gaceta 34057]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo Ejcutivo No. 008"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160611-34057/download"
@@ -21,7 +21,7 @@ huella: "da995f1ea31ac9f1"
 | Tipo de acto | Acuerdo |
 | Número | 008 |
 | Emisor | Secretaría de Estado en el Despacho de Salud República de Honduras, Centroamerica |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34057 (2016-06-11)\|La Gaceta 34057]] del 2016-06-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34057 (2016-06-11) - Reglamento Ley del INJUPEMP +1\|La Gaceta 34057]] del 2016-06-11 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejcutivo No. 008 |
 

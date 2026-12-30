@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 158-2023"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36382
 gaceta_fecha: "2023-11-13"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36382 (2023-11-13)|La Gaceta 36382]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36382 (2023-11-13) - Traslado presupuestario al SANAA +3|La Gaceta 36382]]"
 paginas: "A. 2 - 14"
 sumario: "Acuerdo Ejecutivo No. 50-2022, Acuerdo Ejecutivo Número 158-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231113-36382/download"
@@ -21,7 +21,7 @@ huella: "5ee5434174128fb7"
 | Tipo de acto | Acuerdo |
 | Número | 158-2023 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36382 (2023-11-13)\|La Gaceta 36382]] del 2023-11-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36382 (2023-11-13) - Traslado presupuestario al SANAA +3\|La Gaceta 36382]] del 2023-11-13 |
 | Páginas | A. 2 - 14 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 50-2022, Acuerdo Ejecutivo Número 158-2023 |
 

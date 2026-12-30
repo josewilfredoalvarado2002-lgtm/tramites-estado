@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 012-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE"
 gaceta_numero: 36318
 gaceta_fecha: "2023-08-26"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36318 (2023-08-26)|La Gaceta 36318]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36318 (2023-08-26) - Obra de rehabilitación, tramo Limones +3|La Gaceta 36318]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ministerial No. 012-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230826-36318/download"
@@ -21,7 +21,7 @@ huella: "a6f1ad5673d4efc2"
 | Tipo de acto | Acuerdo |
 | Número | 012-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36318 (2023-08-26)\|La Gaceta 36318]] del 2023-08-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36318 (2023-08-26) - Obra de rehabilitación, tramo Limones +3\|La Gaceta 36318]] del 2023-08-26 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 012-2023 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-061-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33832
 gaceta_fecha: "2015-09-11"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33832 (2015-09-11)|La Gaceta 33832]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33832 (2015-09-11) - Reglamento del CEDIJ +3|La Gaceta 33832]]"
 paginas: "A. 3 - 4"
 sumario: "Decreto Ejecutivo No.: PCM-061-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150911-33832/download"
@@ -21,7 +21,7 @@ huella: "41687a9d915190fa"
 | Tipo de acto | Decreto |
 | Número | PCM-061-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33832 (2015-09-11)\|La Gaceta 33832]] del 2015-09-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33832 (2015-09-11) - Reglamento del CEDIJ +3\|La Gaceta 33832]] del 2015-09-11 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo No.: PCM-061-2015. |
 

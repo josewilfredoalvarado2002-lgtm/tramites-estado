@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-045-2025"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36827
 gaceta_fecha: "2025-05-02"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36827 (2025-05-02)|La Gaceta 36827]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36827 (2025-05-02) - Convenio de Granos Básicos +1|La Gaceta 36827]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo No. SAG-045-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250502-36827/download"
@@ -21,7 +21,7 @@ huella: "a5c180d64e555348"
 | Tipo de acto | Acuerdo |
 | Número | SAG-045-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36827 (2025-05-02)\|La Gaceta 36827]] del 2025-05-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36827 (2025-05-02) - Convenio de Granos Básicos +1\|La Gaceta 36827]] del 2025-05-02 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-045-2025 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 037-2018"
 emisor: "Presidencia de la República"
 gaceta_numero: 35058
 gaceta_fecha: "2019-09-25"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35058 (2019-09-25)|La Gaceta 35058]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35058 (2019-09-25) - Zonas de riesgo por plaga forestal +1|La Gaceta 35058]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo número 037-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190925-35058/download"
@@ -21,7 +21,7 @@ huella: "368ed5756557d402"
 | Tipo de acto | Acuerdo |
 | Número | 037-2018 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35058 (2019-09-25)\|La Gaceta 35058]] del 2019-09-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35058 (2019-09-25) - Zonas de riesgo por plaga forestal +1\|La Gaceta 35058]] del 2019-09-25 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 037-2018 |
 

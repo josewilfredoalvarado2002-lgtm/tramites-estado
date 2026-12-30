@@ -6,7 +6,7 @@ titulo: "DECRETO No. 6-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37061
 gaceta_fecha: "2026-02-04"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37061 (2026-02-04)|La Gaceta 37061]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37061 (2026-02-04) - Nombramiento del Procurador General|La Gaceta 37061]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 6-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260204-37061/download"
@@ -21,7 +21,7 @@ huella: "b81ea2638c8f44c6"
 | Tipo de acto | Decreto |
 | Número | 6-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37061 (2026-02-04)\|La Gaceta 37061]] del 2026-02-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37061 (2026-02-04) - Nombramiento del Procurador General\|La Gaceta 37061]] del 2026-02-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 6-2026 |
 

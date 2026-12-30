@@ -6,7 +6,7 @@ titulo: "ACUERDO No.- 013-2020"
 emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria"
 gaceta_numero: 35344
 gaceta_fecha: "2020-08-15"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35344 (2020-08-15)|La Gaceta 35344]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35344 (2020-08-15) - Prórroga de registros temporales del SENASA +1|La Gaceta 35344]]"
 paginas: "A. 3 - 10"
 sumario: "Acuerdo/SENASA No.12-2020, Acuerdo/SENASA No. 013-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200815-35344/download"
@@ -21,7 +21,7 @@ huella: "c703ad07aaa424ec"
 | Tipo de acto | Acuerdo |
 | Número | 013-2020 |
 | Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35344 (2020-08-15)\|La Gaceta 35344]] del 2020-08-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35344 (2020-08-15) - Prórroga de registros temporales del SENASA +1\|La Gaceta 35344]] del 2020-08-15 |
 | Páginas | A. 3 - 10 |
 | Según el sumario de La Gaceta | Acuerdo/SENASA No.12-2020, Acuerdo/SENASA No. 013-2020 |
 

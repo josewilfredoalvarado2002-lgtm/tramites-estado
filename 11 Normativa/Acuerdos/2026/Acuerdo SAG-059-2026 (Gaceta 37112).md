@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-059-2026"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería SAG"
 gaceta_numero: 37112
 gaceta_fecha: "2026-04-08"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37112 (2026-04-08)|La Gaceta 37112]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37112 (2026-04-08) - Circular de Vigilancia Dependiente, ADS-B +2|La Gaceta 37112]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdo No. SAG-059-2026,Certificación No. 015-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260408-37112/download"
@@ -21,7 +21,7 @@ huella: "5647ac04dc1ca139"
 | Tipo de acto | Acuerdo |
 | Número | SAG-059-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería SAG |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37112 (2026-04-08)\|La Gaceta 37112]] del 2026-04-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37112 (2026-04-08) - Circular de Vigilancia Dependiente, ADS-B +2\|La Gaceta 37112]] del 2026-04-08 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-059-2026,Certificación No. 015-2026 |
 

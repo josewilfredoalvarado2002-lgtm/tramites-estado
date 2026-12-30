@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 051-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35515
 gaceta_fecha: "2021-02-13"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35515 (2021-02-13)|La Gaceta 35515]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35515 (2021-02-13) - Resolución COMIECO 430-2020 +3|La Gaceta 35515]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdos Ministeriales Nos. 047-2021, 049-2021, 050-2021, 051-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210213-35515/download"
@@ -21,7 +21,7 @@ huella: "ee71d32b1ebde2a2"
 | Tipo de acto | Acuerdo |
 | Número | 051-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35515 (2021-02-13)\|La Gaceta 35515]] del 2021-02-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35515 (2021-02-13) - Resolución COMIECO 430-2020 +3\|La Gaceta 35515]] del 2021-02-13 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 047-2021, 049-2021, 050-2021, 051-2021 |
 

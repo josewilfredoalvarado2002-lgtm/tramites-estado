@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 27-2015"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33795
 gaceta_fecha: "2015-07-30"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33795 (2015-07-30)|La Gaceta 33795]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33795 (2015-07-30) - Nombramientos +1|La Gaceta 33795]]"
 paginas: "A. 1"
 sumario: "Acuerdo No. 27-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150730-33795/download"
@@ -21,7 +21,7 @@ huella: "32f148eb772fc6da"
 | Tipo de acto | Acuerdo |
 | Número | 27-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33795 (2015-07-30)\|La Gaceta 33795]] del 2015-07-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33795 (2015-07-30) - Nombramientos +1\|La Gaceta 33795]] del 2015-07-30 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo No. 27-2015 |
 

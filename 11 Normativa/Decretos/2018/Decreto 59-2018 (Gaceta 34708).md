@@ -6,7 +6,7 @@ titulo: "DECRETO No. 59-2018"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34708
 gaceta_fecha: "2018-08-02"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34708 (2018-08-02)|La Gaceta 34708]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34708 (2018-08-02) - Aval del Estado, Energías del Yaguala|La Gaceta 34708]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 59-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180802-34708/download"
@@ -21,7 +21,7 @@ huella: "2d96e05a8d484db0"
 | Tipo de acto | Decreto |
 | Número | 59-2018 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34708 (2018-08-02)\|La Gaceta 34708]] del 2018-08-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34708 (2018-08-02) - Aval del Estado, Energías del Yaguala\|La Gaceta 34708]] del 2018-08-02 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 59-2018. |
 

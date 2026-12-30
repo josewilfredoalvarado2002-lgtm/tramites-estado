@@ -6,7 +6,7 @@ titulo: "DECRETO No. 112-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33175
 gaceta_fecha: "2013-07-13"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33175 (2013-07-13)|La Gaceta 33175]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33175 (2013-07-13) - Consejo Nacional de Población (CONAPO) +2|La Gaceta 33175]]"
 paginas: "A. 7 - 15"
 sumario: "Decreto No. 112-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130713-33175/download"
@@ -21,7 +21,7 @@ huella: "3047cc8d4773b65f"
 | Tipo de acto | Decreto |
 | Número | 112-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33175 (2013-07-13)\|La Gaceta 33175]] del 2013-07-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33175 (2013-07-13) - Consejo Nacional de Población (CONAPO) +2\|La Gaceta 33175]] del 2013-07-13 |
 | Páginas | A. 7 - 15 |
 | Según el sumario de La Gaceta | Decreto No. 112-2013. |
 

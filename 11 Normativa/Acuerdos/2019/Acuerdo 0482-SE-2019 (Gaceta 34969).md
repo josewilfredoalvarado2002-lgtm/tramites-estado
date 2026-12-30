@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 0482-SE-2019"
 emisor: "Secretaría de Educación"
 gaceta_numero: 34969
 gaceta_fecha: "2019-06-13"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34969 (2019-06-13)|La Gaceta 34969]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34969 (2019-06-13) - Sesión del Congreso en sede temporal +2|La Gaceta 34969]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo Ministerial No. 0482-SE-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190613-34969/download"
@@ -21,7 +21,7 @@ huella: "f81431047e2aae92"
 | Tipo de acto | Acuerdo |
 | Número | 0482-SE-2019 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34969 (2019-06-13)\|La Gaceta 34969]] del 2019-06-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34969 (2019-06-13) - Sesión del Congreso en sede temporal +2\|La Gaceta 34969]] del 2019-06-13 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 0482-SE-2019 |
 

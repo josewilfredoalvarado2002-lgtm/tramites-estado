@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 224-2010"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 32425
 gaceta_fecha: "2011-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32425 (2011-01-25)|La Gaceta 32425]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32425 (2011-01-25) - Reforma artículo 5 de la Constitución +3|La Gaceta 32425]]"
 paginas: "A. 3"
 sumario: "Acuerdo No.: 224-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110125-32425/download"
@@ -21,7 +21,7 @@ huella: "54b621fe16abee26"
 | Tipo de acto | Acuerdo |
 | Número | 224-2010 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32425 (2011-01-25)\|La Gaceta 32425]] del 2011-01-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32425 (2011-01-25) - Reforma artículo 5 de la Constitución +3\|La Gaceta 32425]] del 2011-01-25 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdo No.: 224-2010. |
 

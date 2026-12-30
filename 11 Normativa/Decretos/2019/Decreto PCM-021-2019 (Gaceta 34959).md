@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-021-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34959
 gaceta_fecha: "2019-06-01"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34959 (2019-06-01)|La Gaceta 34959]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34959 (2019-06-01) - Sistema de Administración de la Propiedad +1|La Gaceta 34959]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto Ejecutivo número PCM-021-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190601-34959/download"
@@ -21,7 +21,7 @@ huella: "e16b674363040787"
 | Tipo de acto | Decreto |
 | Número | PCM-021-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34959 (2019-06-01)\|La Gaceta 34959]] del 2019-06-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34959 (2019-06-01) - Sistema de Administración de la Propiedad +1\|La Gaceta 34959]] del 2019-06-01 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-021-2019 |
 

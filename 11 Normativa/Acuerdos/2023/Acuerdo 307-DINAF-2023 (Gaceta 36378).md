@@ -6,7 +6,7 @@ titulo: "ACUERDO DE DELEGACIÓN No. 307-DINAF-2023"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA (DINAF)"
 gaceta_numero: 36378
 gaceta_fecha: "2023-11-08"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36378 (2023-11-08)|La Gaceta 36378]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36378 (2023-11-08) - Reglamento Valores Gubernamentales, ENEE +3|La Gaceta 36378]]"
 paginas: "A. 5 - 7"
 sumario: "Acuerdo de Delegación No. 307-DINAF-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231108-36378/download"
@@ -21,7 +21,7 @@ huella: "af9d801234668ca1"
 | Tipo de acto | Acuerdo |
 | Número | 307-DINAF-2023 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA (DINAF) |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36378 (2023-11-08)\|La Gaceta 36378]] del 2023-11-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36378 (2023-11-08) - Reglamento Valores Gubernamentales, ENEE +3\|La Gaceta 36378]] del 2023-11-08 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | Acuerdo de Delegación No. 307-DINAF-2023 |
 

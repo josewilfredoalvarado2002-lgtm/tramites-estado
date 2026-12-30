@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34049
 gaceta_fecha: "2016-06-02"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34049 (2016-06-02)|La Gaceta 34049]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34049 (2016-06-02) - Personalidad Ministerio Apostólico Isaías|La Gaceta 34049]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160602-34049/download"
@@ -21,7 +21,7 @@ huella: "c7aeba1bf8a65477"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34049 (2016-06-02)\|La Gaceta 34049]] del 2016-06-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34049 (2016-06-02) - Personalidad Ministerio Apostólico Isaías\|La Gaceta 34049]] del 2016-06-02 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

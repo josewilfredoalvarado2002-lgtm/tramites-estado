@@ -6,7 +6,7 @@ titulo: "ACUERDO No.-044-2024"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF)"
 gaceta_numero: 36670
 gaceta_fecha: "2024-10-23"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36670 (2024-10-23)|La Gaceta 36670]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36670 (2024-10-23) - Plan de Manejo, Parque Port Royal +1|La Gaceta 36670]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Nos. 044-2024, 045-2024; PROCURADURÍA GENERAL DE LA REPÚBLICA: Resumen del Informe No. 451/21"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241023-36670/download"
@@ -21,7 +21,7 @@ huella: "aa11ce26b4915b11"
 | Tipo de acto | Acuerdo |
 | Número | 044-2024 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36670 (2024-10-23)\|La Gaceta 36670]] del 2024-10-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36670 (2024-10-23) - Plan de Manejo, Parque Port Royal +1\|La Gaceta 36670]] del 2024-10-23 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 044-2024, 045-2024; PROCURADURÍA GENERAL DE LA REPÚBLICA: Resumen del Informe No. 451/21 |
 

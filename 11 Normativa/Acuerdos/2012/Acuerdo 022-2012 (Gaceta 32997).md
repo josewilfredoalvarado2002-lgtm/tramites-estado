@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 022-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32997
 gaceta_fecha: "2012-12-11"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32997 (2012-12-11)|La Gaceta 32997]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32997 (2012-12-11) - Préstamo a Esquipulas del Norte +5|La Gaceta 32997]]"
 paginas: "A. 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121211-32997/download"
@@ -21,7 +21,7 @@ huella: "d826bc2e1e809e0f"
 | Tipo de acto | Acuerdo |
 | Número | 022-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32997 (2012-12-11)\|La Gaceta 32997]] del 2012-12-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32997 (2012-12-11) - Préstamo a Esquipulas del Norte +5\|La Gaceta 32997]] del 2012-12-11 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

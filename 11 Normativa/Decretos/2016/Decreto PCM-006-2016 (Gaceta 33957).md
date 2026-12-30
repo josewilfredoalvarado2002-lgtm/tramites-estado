@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-006-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33957
 gaceta_fecha: "2016-02-11"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33957 (2016-02-11)|La Gaceta 33957]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33957 (2016-02-11) - Reforma Decreto PCM-061-2014 +8|La Gaceta 33957]]"
 paginas: "A. 13 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160211-33957-2/download"
@@ -21,7 +21,7 @@ huella: "de512df0f747bafa"
 | Tipo de acto | Decreto |
 | Número | PCM-006-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33957 (2016-02-11)\|La Gaceta 33957]] del 2016-02-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33957 (2016-02-11) - Reforma Decreto PCM-061-2014 +8\|La Gaceta 33957]] del 2016-02-11 |
 | Páginas | A. 13 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

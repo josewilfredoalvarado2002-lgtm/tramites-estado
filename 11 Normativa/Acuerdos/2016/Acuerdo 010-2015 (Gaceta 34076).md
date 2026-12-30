@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 010-2015"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 34076
 gaceta_fecha: "2016-07-04"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34076 (2016-07-04)|La Gaceta 34076]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34076 (2016-07-04) - Reglamento Consejo de Seguridad Vial +6|La Gaceta 34076]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ejecutivos No. 005-2016, 010-2015Acuerdo Número 1451-2016,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160704-34076/download"
@@ -21,7 +21,7 @@ huella: "41d125f409ce6196"
 | Tipo de acto | Acuerdo |
 | Número | 010-2015 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34076 (2016-07-04)\|La Gaceta 34076]] del 2016-07-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34076 (2016-07-04) - Reglamento Consejo de Seguridad Vial +6\|La Gaceta 34076]] del 2016-07-04 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos No. 005-2016, 010-2015Acuerdo Número 1451-2016, |
 

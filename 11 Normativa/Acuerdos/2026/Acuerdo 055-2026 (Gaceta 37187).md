@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 055-2026"
 emisor: "Secretaría de Estado en el Despacho de Defensa Nacional"
 gaceta_numero: 37187
 gaceta_fecha: "2026-07-07"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37187 (2026-07-07)|La Gaceta 37187]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37187 (2026-07-07) - Medida de salvaguardia arancelaria +1|La Gaceta 37187]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo S.D.N. No. 055-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260707-37187/download"
@@ -21,7 +21,7 @@ huella: "eddac6914d379c5f"
 | Tipo de acto | Acuerdo |
 | Número | 055-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37187 (2026-07-07)\|La Gaceta 37187]] del 2026-07-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37187 (2026-07-07) - Medida de salvaguardia arancelaria +1\|La Gaceta 37187]] del 2026-07-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 055-2026 |
 

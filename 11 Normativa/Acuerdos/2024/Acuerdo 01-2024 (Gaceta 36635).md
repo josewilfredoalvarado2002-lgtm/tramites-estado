@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No.01/2024"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 36635
 gaceta_fecha: "2024-09-09"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36635 (2024-09-09)|La Gaceta 36635]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36635 (2024-09-09) - Reglamento Servicios de Dinero Electrónico +1|La Gaceta 36635]]"
 paginas: "A. 1 - 24"
 sumario: "Acuerdo No. 01/2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240909-36635/download"
@@ -21,7 +21,7 @@ huella: "996999083a9756f0"
 | Tipo de acto | Acuerdo |
 | Número | 01/2024 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36635 (2024-09-09)\|La Gaceta 36635]] del 2024-09-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36635 (2024-09-09) - Reglamento Servicios de Dinero Electrónico +1\|La Gaceta 36635]] del 2024-09-09 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Acuerdo No. 01/2024 |
 

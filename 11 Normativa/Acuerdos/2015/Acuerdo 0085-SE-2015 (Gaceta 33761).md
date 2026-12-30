@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0085-SE-2015"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33761
 gaceta_fecha: "2015-06-20"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33761 (2015-06-20)|La Gaceta 33761]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33761 (2015-06-20) - Reglamento Interno de MiAmbiente +2|La Gaceta 33761]]"
 paginas: "A. 11 - 16"
 sumario: "Acuerdo No. 0085-SE-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150620-33761/download"
@@ -21,7 +21,7 @@ huella: "69b6ac5a85f3a6a2"
 | Tipo de acto | Acuerdo |
 | Número | 0085-SE-2015 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33761 (2015-06-20)\|La Gaceta 33761]] del 2015-06-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33761 (2015-06-20) - Reglamento Interno de MiAmbiente +2\|La Gaceta 33761]] del 2015-06-20 |
 | Páginas | A. 11 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 0085-SE-2015 |
 

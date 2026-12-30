@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 64-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36868
 gaceta_fecha: "2025-06-19"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36868 (2025-06-19)|La Gaceta 36868]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36868 (2025-06-19) - Ratificación de nombramiento, CONAPREV +10|La Gaceta 36868]]"
 paginas: "A. 2"
 sumario: "Acuerdos Ejecutivos Nos. 21-2025, 64-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250619-36868/download"
@@ -21,7 +21,7 @@ huella: "554215a61843111c"
 | Tipo de acto | Acuerdo |
 | Número | 64-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36868 (2025-06-19)\|La Gaceta 36868]] del 2025-06-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36868 (2025-06-19) - Ratificación de nombramiento, CONAPREV +10\|La Gaceta 36868]] del 2025-06-19 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 21-2025, 64-2025 |
 

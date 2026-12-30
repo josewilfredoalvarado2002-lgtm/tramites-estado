@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 029-DP-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37114
 gaceta_fecha: "2026-04-10"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37114 (2026-04-10)|La Gaceta 37114]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37114 (2026-04-10) - Delegación, Consejo Nacional de Educación +3|La Gaceta 37114]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo Número 029-DP-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260410-37114/download"
@@ -21,7 +21,7 @@ huella: "a1f85a6a3e941bcd"
 | Tipo de acto | Acuerdo |
 | Número | 029-DP-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37114 (2026-04-10)\|La Gaceta 37114]] del 2026-04-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37114 (2026-04-10) - Delegación, Consejo Nacional de Educación +3\|La Gaceta 37114]] del 2026-04-10 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 029-DP-2026 |
 

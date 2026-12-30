@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 36"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32658
 gaceta_fecha: "2011-11-02"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32658 (2011-11-02)|La Gaceta 32658]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32658 (2011-11-02) - Continuidad de Cartas de Entendimiento +1|La Gaceta 32658]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo No. 2351-SE-2010; SECRETARÍA DE ESTADO EN EL DESPACHO DEL INTERIOR Y POBLACIÓN: Acuerdo No.: 36"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111102-32658/download"
@@ -21,7 +21,7 @@ huella: "26ac424897a8f264"
 | Tipo de acto | Acuerdo |
 | Número | 36 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32658 (2011-11-02)\|La Gaceta 32658]] del 2011-11-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32658 (2011-11-02) - Continuidad de Cartas de Entendimiento +1\|La Gaceta 32658]] del 2011-11-02 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 2351-SE-2010; SECRETARÍA DE ESTADO EN EL DESPACHO DEL INTERIOR Y POBLACIÓN: Acuerdo No.: 36 |
 

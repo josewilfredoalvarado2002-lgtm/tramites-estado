@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 148-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36996
 gaceta_fecha: "2025-11-18"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36996 (2025-11-18)|La Gaceta 36996]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36996 (2025-11-18) - Representantes ante el FONAC +4|La Gaceta 36996]]"
 paginas: "A. 1"
 sumario: "Acuerdos Ejecutivos Nos. 148-2025, 149-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251118-36996/download"
@@ -21,7 +21,7 @@ huella: "535a623a10862086"
 | Tipo de acto | Acuerdo |
 | Número | 148-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36996 (2025-11-18)\|La Gaceta 36996]] del 2025-11-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36996 (2025-11-18) - Representantes ante el FONAC +4\|La Gaceta 36996]] del 2025-11-18 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 148-2025, 149-2025 |
 

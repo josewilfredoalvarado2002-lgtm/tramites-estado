@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 042-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34956
 gaceta_fecha: "2019-05-29"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34956 (2019-05-29)|La Gaceta 34956]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34956 (2019-05-29) - Reglamento Normas de Presupuesto 2019 +4|La Gaceta 34956]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdos Ministeriales Nos. 040-2019, 042-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190529-34956/download"
@@ -21,7 +21,7 @@ huella: "d2c1286e1a069eee"
 | Tipo de acto | Acuerdo |
 | Número | 042-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34956 (2019-05-29)\|La Gaceta 34956]] del 2019-05-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34956 (2019-05-29) - Reglamento Normas de Presupuesto 2019 +4\|La Gaceta 34956]] del 2019-05-29 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 040-2019, 042-2019 |
 

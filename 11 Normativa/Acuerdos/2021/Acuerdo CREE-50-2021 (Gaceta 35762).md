@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "CREE-50-2021"
 titulo: "ACUERDO CREE-50-2021"
-emisor: "COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA CREE"
+emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 35762
 gaceta_fecha: "2021-11-03"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35762 (2021-11-03)|La Gaceta 35762]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35762 (2021-11-03) - Reforma Regl. Operación del Mercado Mayorista +2|La Gaceta 35762]]"
 paginas: "A. 1 - 43"
 sumario: "Acuerdos CREE-50-2021, CREE-51-2021, CREE-53-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211103-35762/download"
-extraido: "2026-11-14"
-huella: "427926bc8b0bd07e"
+extraido: "2026-12-28"
+huella: "4e6550f98e12efd5"
 ---
 <!-- portal:inicio -->
 # ACUERDO CREE-50-2021
@@ -20,8 +20,8 @@ huella: "427926bc8b0bd07e"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | CREE-50-2021 |
-| Emisor | COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35762 (2021-11-03)\|La Gaceta 35762]] del 2021-11-03 |
+| Emisor | Comisión Reguladora de Energía Eléctrica CREE |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35762 (2021-11-03) - Reforma Regl. Operación del Mercado Mayorista +2\|La Gaceta 35762]] del 2021-11-03 |
 | Páginas | A. 1 - 43 |
 | Según el sumario de La Gaceta | Acuerdos CREE-50-2021, CREE-51-2021, CREE-53-2021 |
 
@@ -497,19 +497,23 @@ Para el caso de mediciones trifásicas, el valor de utilizado en el cálculo del
 
 Artículo 25. Tolerancias para la regulación de tensión. Las tolerancias admitidas en la desviación porcentual del nivel de tensión, respecto de los niveles de tensiones nominales en los puntos de entrega se presentan en la Tabla 1.
 
-Tabla 1 Tolerancias para la regulación de tensión Nivel de tensión Densidad de carga Densidad de carga Densidad de carga baja Baja tensión ±8.0 % ±8.0 % ±8.0 % Media tensión ±6.0 % ±7.0 % ±8.0 % Se considera que el índice de regulación de tensión incumple las tolerancias en mención cuando al menos el cinco (5) por ciento de los registros en el período de medición permanecen fuera del rango permitido.
+Tabla 1 Tolerancias para la regulación de tensión Nivel de tensión Densidad de carga p g Densidad de carga Densidad de carga baja Baja tensión ±8.0 % ±8.0 % ±8.0 % Media tensión ±6.0 % ±7.0 % ±8.0 % alta Se considera que el índice de regulación de tensión incumple las tolerancias en mención cuando al menos el cinco (5) por ciento de los registros en el período de medición permanecen fuera del rango permitido.
 
 #### Artículo 26
 
 Artículo 26. Valor de la energía según la banda de tensión.
 
-Para el caso de incumplimiento en la regulación de tensión, Indemnizaciones por mala regulación de tensión. Las indemnizaciones por mala regulación de tensión serán aplicadas a cada uno de los Usuarios servidos en el PCC en donde se ha instalado un equipo de medición y se hayan superado las tolerancias establecidas en la presente Norma Técnica.
+Para el caso de incumplimiento en la regulación de tensión, media Indemnizaciones por mala regulación de tensión. Las indemnizaciones por mala regulación de tensión serán aplicadas a cada uno de los Usuarios servidos en el PCC en donde se ha instalado un equipo de medición y se hayan superado las tolerancias establecidas en la presente Norma Técnica.
 
 ∆𝑽𝑽𝑽𝑽𝑲𝑲𝑲𝑲
 
-𝐶𝐶𝐶𝐶∆𝑉𝑉𝑉𝑉𝑘𝑘𝑘𝑘 en la Tabla 2.
+𝐶𝐶𝐶𝐶∆𝑉𝑉𝑉𝑉𝑘𝑘𝑘𝑘 las indemnizaciones serán atenuadas hasta una desviación porcentual de la tensión del ocho (8) por ciento. Estas se calcularán con base en el valor de la energía suministrada en condiciones de mala calidad, de acuerdo con lo descrito en la Tabla 2.
 
-Tabla 2 Valor de la energía según la magnitud de la desviación a las tolerancias establecidas g g g Banda de tensión BP Valor de la energía – 𝑽𝑽𝑽𝑽𝑽𝑽𝑽𝑽𝑩𝑩𝑩𝑩 (% del CENS) 1 6&lt;|∆𝑉𝑉𝑉𝑉𝑘𝑘𝑘𝑘|≤ 6.5 10 2 6.5&lt;|∆𝑉𝑉𝑉𝑉𝑘𝑘𝑘𝑘|≤ 7 20 3 7&lt;|∆𝑉𝑉𝑉𝑉𝑘𝑘𝑘𝑘|≤ 7.5 50 4 7.5&lt;|∆𝑉𝑉𝑉𝑉𝑘𝑘𝑘𝑘|≤ 8 80 5 8&lt;|∆𝑉𝑉𝑉𝑉𝑘𝑘𝑘𝑘| 100 𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼∆𝑉𝑉𝑉𝑉𝑘𝑘𝑘𝑘 = ൭෍𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝐵𝐵𝐵𝐵× 𝑉𝑉𝑉𝑉𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐵𝐵𝐵𝐵 ൱× 𝐶𝐶𝐶𝐶𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝐶𝐶𝐶𝐶 𝐵𝐵𝐵𝐵=1 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼∆𝑉𝑉𝑉𝑉𝑘𝑘𝑘𝑘 = 𝐵𝐵𝐵𝐵𝐵𝐵𝑉𝑉𝑉𝑉𝑉𝑉𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝑉𝑉𝑉𝑘𝑘𝑘 Dónde:
+Tabla 2 Valor de la energía según la magnitud de la desviación a las tolerancias establecidas g g g Banda de tensión BP Valor de la energía – 𝑽𝑽𝑽𝑽𝑽𝑽𝑽𝑽𝑩𝑩𝑩𝑩 (% del CENS) 1 6&lt;|∆𝑉𝑉𝑉𝑉𝑘𝑘𝑘𝑘|≤ 6.5 10 2 6.5&lt;|∆𝑉𝑉𝑉𝑉𝑘𝑘𝑘𝑘|≤ 7 20 3 7&lt;|∆𝑉𝑉𝑉𝑉𝑘𝑘𝑘𝑘|≤ 7.5 50 4 7.5&lt;|∆𝑉𝑉𝑉𝑉𝑘𝑘𝑘𝑘|≤ 8 80 5 8&lt;|∆𝑉𝑉𝑉𝑉𝑘𝑘𝑘𝑘| 100 La indemnización por desviación en el nivel de tensión admisible correspondiente al período de medición ( ) se calculará mediante la expresión siguiente:
+
+𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵
+
+𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼∆𝑉𝑉𝑉𝑉𝑘𝑘𝑘𝑘 = ൭෍𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝐵𝐵𝐵𝐵× 𝑉𝑉𝑉𝑉𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐵𝐵𝐵𝐵 ൱× 𝐶𝐶𝐶𝐶𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝐶𝐶𝐶𝐶 𝐵𝐵𝐵𝐵=1 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼∆𝑉𝑉𝑉𝑉𝑘𝑘𝑘𝑘 = 𝐵𝐵𝐵𝐵𝐵𝐵𝑉𝑉𝑉𝑉𝑉𝑉𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝑉𝑉𝑉𝑘𝑘𝑘 Dónde:
 
 i. Valor de indemnización por regulación de 𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵 = B𝑉𝑉𝑉𝑉𝑉𝑉𝐵𝐵𝐵𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝑉𝑉𝑉𝑘𝑘𝑘𝐵𝐵𝐵𝐵𝐵𝐵 ∆𝑉𝑉𝑉𝑉𝑘𝑘𝑘𝑘 tensión para cada PCC;
 
@@ -517,7 +521,9 @@ i. Valor de indemnización por regulación de 𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵 =
 
 Bandas penalizadas de; iii.
 
-Valor de la energía en función de la magnitud de la desviación respecto al valor superior admisible definido para el índice de regulación de tensión como porcentaje del de conformidad con la Tabla 2, por banda de tensión B (%); iv.
+Valor de la energía en función de la magnitud de la desviación respecto al valor superior admisible definido para el índice de regulación de tensión como porcentaje del de conformidad con la Tabla 2, por banda de tensión B (%);
+
+𝑉𝑉𝑉𝑉𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐵𝐵𝐵𝐵 = 𝐶𝐶𝐶𝑉𝑉𝑉𝑉𝑉𝑉𝐶𝐶𝐶𝑉𝑉𝑉𝐸𝐸𝐸𝐸𝐸𝐸𝐵𝐵𝐵 iv.
 
 Energía registrada durante el período de medición por banda de tensión B (MWh);
 
@@ -535,7 +541,7 @@ Distorsión Armónica de tensión
 
 Artículo 28. Índices de calidad de Distorsión Armónica de tensión. Para evaluar la Distorsión Armónica de tensión se definen los índices siguientes:
 
-𝐼𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐼𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝑗𝑗𝑗𝑗= 𝑉𝑉𝑉𝑉𝑗𝑗𝑗𝑗 A. Distorsión Armónica individual de la tensión j × 100 𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝑉𝑉𝑉𝐼𝐼𝐼𝐷𝐷𝐷𝐼𝐼𝐼𝐷𝐷𝐷𝑗𝑗𝑗𝑉𝑉𝑉𝑗𝑗𝑗𝑉𝑉𝑉 𝑉𝑉𝑉𝑉1 (𝐼𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷): 𝑉𝑉𝑉𝑗𝑗𝑗𝑗𝑗𝑗𝐼𝐼𝐼𝐷𝐷𝐷𝐼𝐼𝐼𝐷𝐷𝐷𝑉𝑉𝑉𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷 B. Distorsión Armónica total de la tensión ට∑ 𝑉𝑉𝑉𝑉𝑗𝑗𝑗𝑗 2 40 𝑗𝑗𝑗𝑗=2 𝐼𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷= × 100 𝑉𝑉𝑉𝑉1 𝑉𝑉𝑉𝑉𝑗𝑗𝑗𝑗 =𝑉𝑉𝑉𝑉𝑉𝑉𝑗𝑗𝑗 Dónde:
+(𝐼𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐼𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝑗𝑗𝑗𝑗): 𝑉𝑉𝑉𝑗𝑗𝑗𝑉𝑉𝑉𝐼𝐼𝐼𝐷𝐷𝐷𝐼𝐼𝐼𝐷𝐷𝐷𝑗𝑗𝑗 𝐼𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐼𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝑗𝑗𝑗𝑗= 𝑉𝑉𝑉𝑉𝑗𝑗𝑗𝑗 A. Distorsión Armónica individual de la tensión j × 100 𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝑉𝑉𝑉𝐼𝐼𝐼𝐷𝐷𝐷𝐼𝐼𝐼𝐷𝐷𝐷𝑗𝑗𝑗𝑉𝑉𝑉𝑗𝑗𝑗𝑉𝑉𝑉 𝑉𝑉𝑉𝑉1 (𝐼𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷): 𝑉𝑉𝑉𝑗𝑗𝑗𝑗𝑗𝑗𝐼𝐼𝐼𝐷𝐷𝐷𝐼𝐼𝐼𝐷𝐷𝐷𝑉𝑉𝑉𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷 B. Distorsión Armónica total de la tensión ට∑ 𝑉𝑉𝑉𝑉𝑗𝑗𝑗𝑗 2 40 𝑗𝑗𝑗𝑗=2 𝐼𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷= × 100 𝑉𝑉𝑉𝑉1 𝑉𝑉𝑉𝑉𝑗𝑗𝑗𝑗 =𝑉𝑉𝑉𝑉𝑉𝑉𝑗𝑗𝑗 Dónde:
 
 i. Magnitud de la tensión armónica de orden j 𝑉𝑉𝑉𝑉1 = (kV); ii.
 
@@ -547,7 +553,7 @@ Artículo 29. Tolerancias para la Distorsión Armónica de tensión. Las toleran
 
 (𝐼𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐼𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝑗𝑗𝑗𝑗) A. Los límites para el índice de Distorsión Armónica individual de la tensión j se presentan en la Tabla 3.
 
-Tabla 3 Límites de Distorsión Armónica individual de tensión Armónicas impares múltiplos Orden j Límite máximo (%) Orden j Límite máximo (%) Orden j Límite máximo (%) 5 6 3 5 2 2 7 5 9 1.5 4 1 11 3.5 15 0.3 6 0.5 13 3 21 0.2 8 0.5 17 2 >21 0.2 10 0.5 19 1.5 12 0.2 23 1.5 >12 0.2 25 1.5 >25
+Tabla 3 Límites de Distorsión Armónica individual de tensión Armónicas impares múltiplos Armónicas impares no múltiplos de 3 de 3 Armónicas pares Orden j Límite máximo (%) Orden j Límite máximo (%) Orden j Límite máximo (%) 5 6 3 5 2 2 7 5 9 1.5 4 1 11 3.5 15 0.3 6 0.5 13 3 21 0.2 8 0.5 17 2 >21 0.2 10 0.5 19 1.5 12 0.2 23 1.5 >12 0.2 25 1.5 >25
 
 0.2 + 1.3 x 25/j Donde j es el número de orden de la armónica. Se debe controlar hasta la armónica de orden 40.
 
@@ -677,7 +683,7 @@ Artículo 36. Monitoreo de huecos de tensión y sobretensiones. Las Empresas Dis
 
 A. Para el caso de los huecos de tensión se considerará un umbral de detección igual al noventa (90) por ciento de la tensión nominal (Vn) y se deberán registrar el número de eventos ocurridos durante el período de control, clasificados de acuerdo con lo establecido en la Tabla 8:
 
-Tabla 8 Formato para clasificación de huecos de tensión Duración t (milisegundos) 10 ≤ t ≤ 200 200 &lt; t ≤ 500 500 &lt; t ≤ 1000 1000 &lt; t ≤ 5000 5000 &lt; t ≤ 60000 80 ≤ Vn &lt; 90 70 ≤ Vn &lt; 80 40 ≤ Vn &lt; 70 5 ≤ Vn &lt; 40 Vn &lt; 5 𝑉𝑉𝑉 B. Para el caso de las sobretensiones se considerará un umbral de detección igual al ciento diez (110) por ciento de la tensión nominal (Vn) y se deberán registrar el número de eventos ocurridos durante el período de control, clasificados de acuerdo con lo establecido en la Tabla 9:
+Tabla 8 Formato para clasificación de huecos de tensión Duración t (milisegundos) 10 ≤ t ≤ 200 200 &lt; t ≤ 500 500 &lt; t ≤ 1000 1000 &lt; t ≤ 5000 5000 &lt; t ≤ 60000 80 ≤ Vn &lt; 90 70 ≤ Vn &lt; 80 40 ≤ Vn &lt; 70 5 ≤ Vn &lt; 40 Vn &lt; 5 𝑉𝑉𝑉 Variación de tensión Vn (%) B. Para el caso de las sobretensiones se considerará un umbral de detección igual al ciento diez (110) por ciento de la tensión nominal (Vn) y se deberán registrar el número de eventos ocurridos durante el período de control, clasificados de acuerdo con lo establecido en la Tabla 9:
 
 Tabla 9 Formato para clasificación de sobretensiones Variación de tensión Vn (%) Duración t (milisegundos) 10 ≤ t ≤ 500 500 &lt; t ≤ 5000 5000 &lt; t ≤ 60000 110 &lt; Vn &lt; 120 120 ≤ Vn
 
@@ -769,7 +775,7 @@ Distorsión Armónica de corriente
 
 Artículo 42. Índices de calidad de Distorsión Armónica de corriente. Para evaluar la Distorsión Armónica de corriente se definen los índices siguientes:
 
-A. Distorsión Armónica individual de corriente de orden j 𝐼𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝑗𝑗𝑗𝑗= 𝐼𝐼𝐼𝐼𝑗𝑗𝑗𝑗 × 100 𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐷𝐷𝐶𝐶𝐶𝐶𝐼𝐼𝐼𝐼𝐼𝐼𝐷𝐷𝐷𝐼𝐼𝐼𝐼𝐼𝐼𝑗𝑗𝑗𝐼𝐼𝐼𝑗𝑗𝑗𝐼𝐼𝐼 𝐼𝐼𝐼𝐼1 (𝐼𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐶𝐶𝐶𝐶) 𝐼𝐼𝐼𝑗𝑗𝑗𝑗𝑗𝑗𝐼𝐼𝐼𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐷𝐷𝐶𝐶𝐶𝐶 B. Distorsión Armónica total de corriente ට∑ 𝐼𝐼𝐼𝐼𝑗𝑗𝑗𝑗 2 40 𝑗𝑗𝑗𝑗=2 𝐼𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐶𝐶𝐶𝐶= × 100 𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐷𝐷𝐶𝐶𝐶𝐶 𝐼𝐼𝐼𝐼1 (𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷) 𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷 C. Distorsión de demanda total ට∑ 𝐼𝐼𝐼𝐼𝑗𝑗𝑗𝑗 2 40 𝑗𝑗𝑗𝑗=2 𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷= × 100 𝐼𝐼𝐼𝐼𝐿𝐿𝐿𝐿 Dónde:
+(𝐼𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝑗𝑗𝑗𝑗) 𝐼𝐼𝐼𝐷𝐷𝐷 A. Distorsión Armónica individual de corriente de orden j 𝐼𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝑗𝑗𝑗𝑗= 𝐼𝐼𝐼𝐼𝑗𝑗𝑗𝑗 × 100 𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐷𝐷𝐶𝐶𝐶𝐶𝐼𝐼𝐼𝐼𝐼𝐼𝐷𝐷𝐷𝐼𝐼𝐼𝐼𝐼𝐼𝑗𝑗𝑗𝐼𝐼𝐼𝑗𝑗𝑗𝐼𝐼𝐼 𝐼𝐼𝐼𝐼1 (𝐼𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐶𝐶𝐶𝐶) 𝐼𝐼𝐼𝑗𝑗𝑗𝑗𝑗𝑗𝐼𝐼𝐼𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐷𝐷𝐶𝐶𝐶𝐶 B. Distorsión Armónica total de corriente ට∑ 𝐼𝐼𝐼𝐼𝑗𝑗𝑗𝑗 2 40 𝑗𝑗𝑗𝑗=2 𝐼𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐶𝐶𝐶𝐶= × 100 𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐷𝐷𝐶𝐶𝐶𝐶 𝐼𝐼𝐼𝐼1 (𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷) 𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷 C. Distorsión de demanda total ට∑ 𝐼𝐼𝐼𝐼𝑗𝑗𝑗𝑗 2 40 𝑗𝑗𝑗𝑗=2 𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷= × 100 𝐼𝐼𝐼𝐼𝐿𝐿𝐿𝐿 Dónde:
 
 𝐼𝐼𝐼𝐼𝑗𝑗𝑗𝑗 = 𝐼𝐼𝐼𝐼𝐼𝐼𝑗𝑗𝑗
 
@@ -789,7 +795,7 @@ Artículo 43. Tolerancias para la Distorsión Armónica de corriente. Las tolera
 
 A. Para el caso de Usuarios conectados en baja tensión, los límites para los índices de Distorsión Armónica individual de corriente y Distorsión Armónica total de corriente se presentan en la Tabla 11.
 
-Tabla 11 Límites de Distorsión Armónica de corriente en el PCC de los Usuarios conectados en baja tensión tensión Usuarios con demanda máxima Usuarios con demanda máxima mayor de 10 kW Magnitud de corriente armónica máxima (A) 𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝒋𝒋𝒋𝒋 (%) menor o igual a 10 kW Armónicos impares no múltiplos de 3 5 2.28 12.0 7 1.54 8.5 11 0.66 4.3 13 0.42 3.0 17 0.26 2.7 19 0.24 1.9 23 0.20 1.6 25 0.18 1.6 25 &lt;
+Tabla 11 Límites de Distorsión Armónica de corriente en el PCC de los Usuarios conectados en baja tensión tensión Usuarios con demanda máxima Usuarios con demanda máxima mayor de 10 kW Magnitud de corriente armónica máxima (A) 𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝒋𝒋𝒋𝒋 (%) menor o igual a 10 kW Orden j Armónicos impares no múltiplos de 3 5 2.28 12.0 7 1.54 8.5 11 0.66 4.3 13 0.42 3.0 17 0.26 2.7 19 0.24 1.9 23 0.20 1.6 25 0.18 1.6 25 &lt;
 
 4.50 / j
 
@@ -840,6 +846,8 @@ Tolerancia para la Distorsión Armónica total de corriente;
 𝐼𝐼𝐼𝐼𝐷𝐷𝐷𝐷𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝑗𝑗𝑗𝑗,𝑘𝑘𝑘𝑘 = 𝐷𝐷𝐷𝑇𝑇𝑇𝑇𝑇𝑇𝐼𝐼𝐼𝐷𝐷𝐷𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝑗𝑗𝑗𝑘𝑘𝑘 iv.
 
 Distorsión Armónica individual correspondiente a la corriente armónica de orden j, registrada en el intervalo de medición k;
+
+𝐷𝐷𝐷𝐷𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝑆𝑆𝑆𝑆,𝑗𝑗𝑗𝑗 =
 
 v. Tolerancia para la Distorsión Armónica individual correspondiente a la corriente armónica de orden
 
@@ -975,7 +983,7 @@ Artículo 51. Índices globales de frecuencia y tiempo medio.
 
 Los índices de frecuencia media de interrupción por Usuarios (SAIFI) y tiempo medio de interrupción por Usuario (SAIDI) serán utilizados para evaluar el cumplimiento del sendero de mejora de la Calidad del Servicio, así como para definir los factores de ajuste para las indemnizaciones de Calidad Técnica del Servicio descritos en la presente Norma Técnica. Estos índices serán calculados de manera diaria con una integración semestral para cada alimentador según su zona típica de distribución, mediante la expresión siguiente:
 
-A. Frecuencia media de interrupción por Usuario ∑𝑈𝑈𝑈𝑈𝑎𝑎𝑎𝑎,𝑑𝑑𝑑𝑑 (SAIFI) 𝑛𝑛𝑛𝑛 𝑑𝑑𝑑𝑑 𝑈𝑈𝑈𝑈𝐷𝐷𝐷𝐷𝑎𝑎𝑎𝑎 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝑎𝑎𝑎𝑎= 𝑈𝑈𝑈𝑈𝑎𝑎𝑎𝑎,𝑑𝑑𝑑𝑑 = Donde:
+A. Frecuencia media de interrupción por Usuario ∑𝑈𝑈𝑈𝑈𝑎𝑎𝑎𝑎,𝑑𝑑𝑑𝑑 (SAIFI) 𝑛𝑛𝑛𝑛 𝑑𝑑𝑑𝑑 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝑎𝑎𝑎𝑎= 𝑈𝑈𝑈𝑈𝐷𝐷𝐷𝐷𝑎𝑎𝑎𝑎 𝑈𝑈𝑈𝑈𝑎𝑎𝑎𝑎,𝑑𝑑𝑑𝑑 = Donde:
 
 i. Número de Usuarios conectados en el alimentador 𝑈𝑈𝑈𝑈𝐷𝐷𝐷𝐷𝑎𝑎𝑎𝑎 = 𝑚𝑚𝑚𝑈𝑈𝑈𝐷𝐷𝐷𝑎𝑎𝑎 a afectados por la interrupción i; ii.
 
@@ -999,7 +1007,7 @@ Numero de interrupciones al final del periodo de control para cada zona de distr
 
 Artículo 52. Día de evento mayor. Cualquier día en el cual el valor SAIDI diario del sistema supere el valor umbral (𝑫𝑫𝑫𝑫𝑴𝑴𝑴𝑴𝑽𝑽𝑽𝑽𝑽𝑽𝑽𝑽) 𝑫𝑫𝑫𝑫𝑴𝑴𝑴𝑴𝑽𝑽𝑽𝑽𝑽𝑽𝑽𝑽 será reportado como un día de evento mayor. El será calculado al final de cada período de control para ser utilizado durante el siguiente período de control mediante la expresión descrita a continuación:
 
-∝ = 𝛽𝛽𝛽 Donde: 𝛽𝛽𝛽𝛽 = 𝐷𝐷𝐷
+𝐷𝐷𝐷𝐷𝑀𝑀𝑀𝑀𝑀𝑀𝑀𝑀𝐷𝐷𝐷𝐷= 𝑒𝑒𝑒𝑒∝+2.5𝛽𝛽𝛽𝛽 ∝ = 𝛽𝛽𝛽 Donde: 𝛽𝛽𝛽𝛽 = 𝐷𝐷𝐷
 
 i. Promedio de los logaritmos naturales de los valores SAIDI diarios; ii.
 
@@ -1031,7 +1039,7 @@ Numero de interrupciones al final del periodo de control para cada zona de distr
 
 Artículo 53. Tolerancias para los índices de Calidad Técnica del Servicio. Las tolerancias para los índices de Calidad Técnica del Servicio son:
 
-Tabla 14 Tolerancias establecidas para los índices de Calidad Técnica del Servicio Indicador Unidad Densidad de FIUMT Cantidad de interrupciones por Usuario conectado en media tensión por semestre 4 5 6 FIUBT Cantidad de interrupciones por Usuario conectado en baja tensión por semestre 6 6 8 TIUMT Duración en horas de interrupciones por Usuario conectado en baja tensión por semestre TIUBT
+Tabla 14 Tolerancias establecidas para los índices de Calidad Técnica del Servicio Indicador Unidad Densidad de Densidad de carga media Densidad de carga alta carga baja FIUMT Cantidad de interrupciones por Usuario conectado en media tensión por semestre 4 5 6 FIUBT Cantidad de interrupciones por Usuario conectado en baja tensión por semestre 6 6 8 Duración en horas de interrupciones por Usuario conectado en media tensión por semestre TIUMT Duración en horas de interrupciones por Usuario conectado en baja tensión por semestre TIUBT
 
 CAPÍTULO III
 
@@ -1083,7 +1091,7 @@ Cantidad total de períodos de control históricos evaluados.
 
 El valor final para el indicador de frecuencia:
 
-∑∑𝑈𝑈𝑈𝑈𝐷𝐷𝐷𝐷𝑠𝑠𝑠𝑠,𝑑𝑑𝑑𝑑,𝑎𝑎𝑎𝑎× 𝑉𝑉𝑉𝑉𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐹𝐹𝐹𝐹,𝑠𝑠𝑠𝑠,𝑑𝑑𝑑𝑑 𝐷𝐷𝐷𝐷 𝑑𝑑𝑑𝑑 𝐷𝐷𝐷𝐷 𝑠𝑠𝑠𝑠 𝑉𝑉𝑉𝑉𝐷𝐷𝐷𝐷𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑒𝑒𝑒𝑒𝑓𝑓𝑓𝑓,𝑎𝑎𝑎𝑎= 𝑈𝑈𝑈𝑈𝐷𝐷𝐷𝐷𝑎𝑎𝑎𝑎
+∑∑𝑈𝑈𝑈𝑈𝐷𝐷𝐷𝐷𝑠𝑠𝑠𝑠,𝑑𝑑𝑑𝑑,𝑎𝑎𝑎𝑎× 𝑉𝑉𝑉𝑉𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐹𝐹𝐹𝐹,𝑠𝑠𝑠𝑠,𝑑𝑑𝑑𝑑 𝐷𝐷𝐷𝐷 𝑑𝑑𝑑𝑑 𝐷𝐷𝐷𝐷 𝑠𝑠𝑠𝑠 𝑉𝑉𝑉𝑉𝐷𝐷𝐷𝐷𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑒𝑒𝑒𝑒𝑓𝑓𝑓𝑓,𝑎𝑎𝑎𝑎= 𝑈𝑈𝑈𝑈𝐷𝐷𝐷𝐷𝑎𝑎𝑎𝑎 𝑉𝑉𝑉𝑉𝐷𝐷𝐷𝐷𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑒𝑒𝑒𝑒𝑓𝑓𝑓𝑓,𝑎𝑎𝑎𝑎 = 𝑈𝑈𝑈𝐷𝐷𝐷𝑉𝑉𝑉𝐷𝐷𝐷𝑓𝑓𝑓𝑓𝑓𝑓𝑒𝑒𝑒𝑓𝑓𝑓𝑎𝑎𝑎
 
 i. Valor final del sendero de calidad correspondiente al indicador de frecuencia evaluado en el alimentador a;
 
@@ -1199,7 +1207,7 @@ Energía no Suministrada del Usuario u durante el período de control s calculad
 
 v. Energía no Suministrada del Usuario u durante el período de control s calculada con base en el índice FIU (kWh).
 
-El factor de indemnización se calcula mediante la expresión siguiente:
+𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝑎𝑎𝑎𝑎,𝑠𝑠𝑠𝑠 𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝑑𝑑𝑑𝑢𝑢𝑢𝑢𝑢𝑢𝑎𝑎𝑎𝑠𝑠𝑠 El factor de indemnización se calcula mediante la expresión siguiente:
 
 𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝑎𝑎𝑎𝑎,𝑠𝑠𝑠𝑠= 𝑚𝑚𝑚𝑚𝑀𝑀𝑀𝑀𝑀𝑀𝑀𝑀ൣ𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝑑𝑑𝑑𝑑𝑢𝑢𝑢𝑢𝑢𝑢𝑢𝑢,𝑎𝑎𝑎𝑎,𝑠𝑠𝑠𝑠, 𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑒𝑒𝑒𝑒𝑓𝑓𝑓𝑓,𝑎𝑎𝑎𝑎,𝑠𝑠𝑠𝑠൧ 𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝑑𝑑𝑑𝑑𝑢𝑢𝑢𝑢𝑢𝑢𝑢𝑢,𝑎𝑎𝑎𝑎,𝑠𝑠𝑠𝑠= 𝑚𝑚𝑚𝑚𝑀𝑀𝑀𝑀𝑀𝑀𝑀𝑀ቈ𝑚𝑚𝑚𝑚𝑀𝑀𝑀𝑀𝑀𝑀𝑀𝑀ቈ𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝑎𝑎𝑎𝑎,𝑠𝑠𝑠𝑠 , 1቉−1, 0቉ 𝑉𝑉𝑉𝑉𝑑𝑑𝑑𝑑𝑢𝑢𝑢𝑢𝑢𝑢𝑢𝑢,𝑎𝑎𝑎𝑎,𝑠𝑠𝑠𝑠 𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝐷𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑒𝑒𝑒𝑒𝑓𝑓𝑓𝑓,𝑎𝑎𝑎𝑎,𝑠𝑠𝑠𝑠= 𝑚𝑚𝑚𝑚𝑀𝑀𝑀𝑀𝑀𝑀𝑀𝑀ቈ𝑚𝑚𝑚𝑚𝑀𝑀𝑀𝑀𝑀𝑀𝑀𝑀ቈ𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝑎𝑎𝑎𝑎,𝑠𝑠𝑠𝑠 , 1቉−1, 0቉ 𝑀𝑀𝑀 𝑉𝑉𝑉𝑉𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑒𝑒𝑒𝑒𝑓𝑓𝑓𝑓,𝑎𝑎𝑎𝑎,𝑠𝑠𝑠𝑠 Donde:
 
@@ -1360,6 +1368,8 @@ Gestión Comercial
 Artículo 64. Índices comparativos de la gestión comercial.
 
 Se definen los siguientes indicadores de Calidad Comercial del Servicio para la atención de reclamos con fines comparativos y evaluación general de las Empresas Distribuidoras:
+
+𝐼𝐼𝐼𝐼𝑒𝑒𝑒𝑒𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑓= 𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸
 
 𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸× 100 𝐸𝐸𝐸𝐸𝐸𝐸
 

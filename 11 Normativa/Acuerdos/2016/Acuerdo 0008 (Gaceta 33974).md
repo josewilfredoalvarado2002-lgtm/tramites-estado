@@ -6,12 +6,12 @@ titulo: "ACUERDO No. 0008"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 33974
 gaceta_fecha: "2016-03-02"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33974 (2016-03-02)|La Gaceta 33974]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33974 (2016-03-02) - Bancos de materiales, CAABSA +1|La Gaceta 33974]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo No. 0008"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160302-33974/download"
-extraido: "2026-11-15"
-huella: "5bd9cfa714df453b"
+extraido: "2026-12-28"
+huella: "b5c146771fbbdeaf"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 0008
@@ -21,7 +21,7 @@ huella: "5bd9cfa714df453b"
 | Tipo de acto | Acuerdo |
 | Número | 0008 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33974 (2016-03-02)\|La Gaceta 33974]] del 2016-03-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33974 (2016-03-02) - Bancos de materiales, CAABSA +1\|La Gaceta 33974]] del 2016-03-02 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 0008 |
 
@@ -87,7 +87,9 @@ Dado en la ciudad de Comayagüela, municipio del Distrito Central, a los veintid
 
 COMUNÍQUESE:
 
-ROBERTO ORDOÑEZ WOLFOVICH SECRETARIO DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS (INSEP) Y COORDINADOR DEL GABINETE SECTORIAL DE INFRAESTRUCTURA PRODUCTIVA JOSÉ LIZANDRO SÁNCHEZ RODRIGUEZ SECRETARIO GENERAL Secretaría de Educación AVISO A PRESENTAR OFERTAS FERIA A LA INVERSA 003-DGA-SE-2016 “ADQUISICIÓN Y DISTRIBUCIÓN DE MOBILIARIO ESCOLAR A NIVEL NACIONAL PARA EL MEJORAMIENTO DE LA CALIDAD EDUCATIVA EN EL MARCO DEL FONDO COMÚN” DEPARTAMENTOS DE INTIBUCÁ Y LEMPIRA. a las Micro, Pequeña y Mediana Empresa (MIPYME) y a todas aquellas interesadas en participar en la FERIA A LA INVERSA 003-DGA-SE-2016 “ADQUISICIÓN Y DISTRIBUCIÓN DE MOBILIARIO ESCOLAR A NIVEL NACIONAL PARA EL MEJORAMIENTO DE LA CALIDAD EDUCATIVA EN EL MARCO DEL FONDO COMÚN”, DEPARTAMENTOS DE INTIBUCÁ Y LEMPIRA de los siguientes bienes:
+ROBERTO ORDOÑEZ WOLFOVICH SECRETARIO DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS (INSEP) Y COORDINADOR DEL GABINETE SECTORIAL DE INFRAESTRUCTURA PRODUCTIVA JOSÉ LIZANDRO SÁNCHEZ RODRIGUEZ SECRETARIO GENERAL Secretaría de Educación AVISO A PRESENTAR OFERTAS FERIA A LA INVERSA 003-DGA-SE-2016 “ADQUISICIÓN Y DISTRIBUCIÓN DE MOBILIARIO ESCOLAR A NIVEL NACIONAL PARA EL MEJORAMIENTO DE LA CALIDAD EDUCATIVA EN EL MARCO DEL FONDO COMÚN” DEPARTAMENTOS DE INTIBUCÁ Y LEMPIRA.
+
+1. La Secretaría de Estado en el Despacho de Educación, invita a las Micro, Pequeña y Mediana Empresa (MIPYME) y a todas aquellas interesadas en participar en la FERIA A LA INVERSA 003-DGA-SE-2016 “ADQUISICIÓN Y DISTRIBUCIÓN DE MOBILIARIO ESCOLAR A NIVEL NACIONAL PARA EL MEJORAMIENTO DE LA CALIDAD EDUCATIVA EN EL MARCO DEL FONDO COMÚN”, DEPARTAMENTOS DE INTIBUCÁ Y LEMPIRA de los siguientes bienes:
 
 Nota: La oferta deberá ser presentada de manera total o parcial por sublotes de cada lote (1, 2 ó 3), según la capacidad Instalada y Financiera de “EL OFERENTE”.
 

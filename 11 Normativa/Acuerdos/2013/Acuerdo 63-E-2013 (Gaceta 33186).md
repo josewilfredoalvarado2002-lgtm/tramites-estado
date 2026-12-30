@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 63-E-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33186
 gaceta_fecha: "2013-07-26"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33186 (2013-07-26)|La Gaceta 33186]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33186 (2013-07-26) - Reconocimiento Honoris Mortum +11|La Gaceta 33186]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdos Nos.: 63-A-2013, 63-B-2013,63-C-2013, 63-E-2013, 83-2013,84-2013, 085-2013 y 86-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130726-33186/download"
@@ -21,7 +21,7 @@ huella: "b1f92f64fa265119"
 | Tipo de acto | Acuerdo |
 | Número | 63-E-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33186 (2013-07-26)\|La Gaceta 33186]] del 2013-07-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33186 (2013-07-26) - Reconocimiento Honoris Mortum +11\|La Gaceta 33186]] del 2013-07-26 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 63-A-2013, 63-B-2013,63-C-2013, 63-E-2013, 83-2013,84-2013, 085-2013 y 86-2013. |
 

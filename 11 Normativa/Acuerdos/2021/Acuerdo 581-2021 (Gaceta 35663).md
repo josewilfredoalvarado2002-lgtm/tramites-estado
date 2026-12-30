@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 581-2021"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA-DINAF"
 gaceta_numero: 35663
 gaceta_fecha: "2021-07-21"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35663 (2021-07-21)|La Gaceta 35663]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35663 (2021-07-21) - Delegado Presidencial en Salud +1|La Gaceta 35663]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo No. 581-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210721-35663/download"
@@ -21,7 +21,7 @@ huella: "4102e1edb238b399"
 | Tipo de acto | Acuerdo |
 | Número | 581-2021 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA-DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35663 (2021-07-21)\|La Gaceta 35663]] del 2021-07-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35663 (2021-07-21) - Delegado Presidencial en Salud +1\|La Gaceta 35663]] del 2021-07-21 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo No. 581-2021 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 36326
 gaceta_fecha: "2023-09-05"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36326 (2023-09-05)|La Gaceta 36326]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36326 (2023-09-05) - Reforma normativa del Mercado de Divisas +4|La Gaceta 36326]]"
 paginas: "A. 6 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230905-36326/download"
@@ -21,7 +21,7 @@ huella: "ef79255f945b503e"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36326 (2023-09-05)\|La Gaceta 36326]] del 2023-09-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36326 (2023-09-05) - Reforma normativa del Mercado de Divisas +4\|La Gaceta 36326]] del 2023-09-05 |
 | Páginas | A. 6 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

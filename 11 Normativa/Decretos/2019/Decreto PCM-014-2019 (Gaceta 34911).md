@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-014-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34911
 gaceta_fecha: "2019-04-02"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34911 (2019-04-02)|La Gaceta 34911]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34911 (2019-04-02) - Emergencia, Corredor Turístico|La Gaceta 34911]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-014-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190402-34911/download"
@@ -21,7 +21,7 @@ huella: "494cd135a66fb132"
 | Tipo de acto | Decreto |
 | Número | PCM-014-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34911 (2019-04-02)\|La Gaceta 34911]] del 2019-04-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34911 (2019-04-02) - Emergencia, Corredor Turístico\|La Gaceta 34911]] del 2019-04-02 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-014-2019 |
 

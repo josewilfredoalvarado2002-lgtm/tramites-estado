@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 049-2019"
 emisor: "Secretaría de Coordinación General de de Gobierno"
 gaceta_numero: 35090
 gaceta_fecha: "2019-11-05"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35090 (2019-11-05)|La Gaceta 35090]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35090 (2019-11-05) - Licitación privada de Ciudad Mujer +2|La Gaceta 35090]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo No. 049-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191105-35090/download"
@@ -21,7 +21,7 @@ huella: "d7184d5325332338"
 | Tipo de acto | Acuerdo |
 | Número | 049-2019 |
 | Emisor | Secretaría de Coordinación General de de Gobierno |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35090 (2019-11-05)\|La Gaceta 35090]] del 2019-11-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35090 (2019-11-05) - Licitación privada de Ciudad Mujer +2\|La Gaceta 35090]] del 2019-11-05 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 049-2019 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-018-2022"
 emisor: "Secretaría de estado en los Despachos de Energía"
 gaceta_numero: 35876
 gaceta_fecha: "2022-03-18"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35876 (2022-03-18)|La Gaceta 35876]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35876 (2022-03-18) - Nombramiento de Secretaria de Turismo +1|La Gaceta 35876]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo No. SEN-018-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220318-35876/download"
@@ -21,7 +21,7 @@ huella: "cc5a868623552287"
 | Tipo de acto | Acuerdo |
 | Número | SEN-018-2022 |
 | Emisor | Secretaría de estado en los Despachos de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35876 (2022-03-18)\|La Gaceta 35876]] del 2022-03-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35876 (2022-03-18) - Nombramiento de Secretaria de Turismo +1\|La Gaceta 35876]] del 2022-03-18 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. SEN-018-2022 |
 

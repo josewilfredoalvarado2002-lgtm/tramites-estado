@@ -6,7 +6,7 @@ titulo: "DECRETO No. 57-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35755
 gaceta_fecha: "2021-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35755 (2021-10-26)|La Gaceta 35755]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35755 (2021-10-26) - Reforma Ley del INPREMA +3|La Gaceta 35755]]"
 paginas: "A. 14 - 16"
 sumario: "Decreto No. 57-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211026-35755/download"
@@ -21,7 +21,7 @@ huella: "ea67a92c6fa0dec4"
 | Tipo de acto | Decreto |
 | Número | 57-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35755 (2021-10-26)\|La Gaceta 35755]] del 2021-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35755 (2021-10-26) - Reforma Ley del INPREMA +3\|La Gaceta 35755]] del 2021-10-26 |
 | Páginas | A. 14 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 57-2019 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 379-2021"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 35652
 gaceta_fecha: "2021-07-10"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35652 (2021-07-10)|La Gaceta 35652]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35652 (2021-07-10) - Reforma Acuerdo 18-2021, valores|La Gaceta 35652]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 379-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210710-35652/download"
@@ -21,7 +21,7 @@ huella: "9ec72e33b0d0a0c7"
 | Tipo de acto | Acuerdo |
 | Número | 379-2021 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35652 (2021-07-10)\|La Gaceta 35652]] del 2021-07-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35652 (2021-07-10) - Reforma Acuerdo 18-2021, valores\|La Gaceta 35652]] del 2021-07-10 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 379-2021 |
 

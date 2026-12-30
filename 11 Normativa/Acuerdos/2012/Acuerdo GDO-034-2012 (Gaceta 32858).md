@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-034-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32858
 gaceta_fecha: "2012-06-28"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32858 (2012-06-28)|La Gaceta 32858]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32858 (2012-06-28) - Personalidad Centro Cultural Sampedrano +4|La Gaceta 32858]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. GDO-047-2012, GDO-032-2012 y GDO-034-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120628-32858/download"
@@ -21,7 +21,7 @@ huella: "e123860b38c43904"
 | Tipo de acto | Acuerdo |
 | Número | GDO-034-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32858 (2012-06-28)\|La Gaceta 32858]] del 2012-06-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32858 (2012-06-28) - Personalidad Centro Cultural Sampedrano +4\|La Gaceta 32858]] del 2012-06-28 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. GDO-047-2012, GDO-032-2012 y GDO-034-2012. |
 

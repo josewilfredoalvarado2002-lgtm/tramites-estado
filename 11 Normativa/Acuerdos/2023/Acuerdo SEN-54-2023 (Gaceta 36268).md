@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-54-2023"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 36268
 gaceta_fecha: "2023-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36268 (2023-06-29)|La Gaceta 36268]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36268 (2023-06-29) - Prevención de incendios, Distrito Central +2|La Gaceta 36268]]"
 paginas: "A. 5 - 12"
 sumario: "Acuerdo No. SEN-54-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230629-36268/download"
@@ -21,7 +21,7 @@ huella: "c3dce23deacffcd6"
 | Tipo de acto | Acuerdo |
 | Número | SEN-54-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36268 (2023-06-29)\|La Gaceta 36268]] del 2023-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36268 (2023-06-29) - Prevención de incendios, Distrito Central +2\|La Gaceta 36268]] del 2023-06-29 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. SEN-54-2023 |
 

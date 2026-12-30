@@ -6,7 +6,7 @@ titulo: "DECRETO No. 31-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33799
 gaceta_fecha: "2015-08-04"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33799 (2015-08-04)|La Gaceta 33799]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33799 (2015-08-04) - Reforma Ley de Mercado de Valores +3|La Gaceta 33799]]"
 paginas: "A. 3 - 6"
 sumario: "Decretos Nos.: 26-2015, 27-2015, 31-2015, y 55-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150804-33799/download"
@@ -21,7 +21,7 @@ huella: "2cce32175dc246e0"
 | Tipo de acto | Decreto |
 | Número | 31-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33799 (2015-08-04)\|La Gaceta 33799]] del 2015-08-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33799 (2015-08-04) - Reforma Ley de Mercado de Valores +3\|La Gaceta 33799]] del 2015-08-04 |
 | Páginas | A. 3 - 6 |
 | Según el sumario de La Gaceta | Decretos Nos.: 26-2015, 27-2015, 31-2015, y 55-2015. |
 

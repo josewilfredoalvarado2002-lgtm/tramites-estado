@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-021-2012"
 emisor: "Presidencia de la República"
 gaceta_numero: 32895
 gaceta_fecha: "2012-08-10"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32895 (2012-08-10)|La Gaceta 32895]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32895 (2012-08-10) - Política de Descentralización del Estado|La Gaceta 32895]]"
 paginas: "A. 1 - 20"
 sumario: "Decreto Ejecutivo Número PCM-021-2012 ."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120810-32895/download"
@@ -21,7 +21,7 @@ huella: "f3a07aeec9984e23"
 | Tipo de acto | Decreto |
 | Número | PCM-021-2012 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32895 (2012-08-10)\|La Gaceta 32895]] del 2012-08-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32895 (2012-08-10) - Política de Descentralización del Estado\|La Gaceta 32895]] del 2012-08-10 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-021-2012 . |
 

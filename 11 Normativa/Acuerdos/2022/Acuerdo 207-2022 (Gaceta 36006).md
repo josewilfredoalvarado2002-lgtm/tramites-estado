@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 207-2022"
 emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria SENASA"
 gaceta_numero: 36006
 gaceta_fecha: "2022-08-19"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36006 (2022-08-19)|La Gaceta 36006]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36006 (2022-08-19) - TLC México, incorporación al orden interno +2|La Gaceta 36006]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo 207-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220819-36006/download"
@@ -21,7 +21,7 @@ huella: "e8e7243d841ea4a0"
 | Tipo de acto | Acuerdo |
 | Número | 207-2022 |
 | Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria SENASA |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36006 (2022-08-19)\|La Gaceta 36006]] del 2022-08-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36006 (2022-08-19) - TLC México, incorporación al orden interno +2\|La Gaceta 36006]] del 2022-08-19 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo 207-2022 |
 

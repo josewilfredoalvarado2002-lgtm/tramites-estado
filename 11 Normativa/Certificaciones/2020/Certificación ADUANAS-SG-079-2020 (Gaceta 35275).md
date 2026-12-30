@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN No. ADUANAS-SG-079-2020"
 emisor: "Administración Aduanera de Honduras"
 gaceta_numero: 35275
 gaceta_fecha: "2020-06-06"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35275 (2020-06-06)|La Gaceta 35275]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35275 (2020-06-06) - Suspensión de labores en Aduanas|La Gaceta 35275]]"
 paginas: "A. 1 - 8"
 sumario: "Certificaciónes Nos. ADUANAS-SG-079-2020,080-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200606-35275/download"
@@ -21,7 +21,7 @@ huella: "171b53ee39184cc7"
 | Tipo de acto | Certificación |
 | Número | ADUANAS-SG-079-2020 |
 | Emisor | Administración Aduanera de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35275 (2020-06-06)\|La Gaceta 35275]] del 2020-06-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35275 (2020-06-06) - Suspensión de labores en Aduanas\|La Gaceta 35275]] del 2020-06-06 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificaciónes Nos. ADUANAS-SG-079-2020,080-2020 |
 

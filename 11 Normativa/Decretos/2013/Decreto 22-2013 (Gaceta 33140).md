@@ -6,7 +6,7 @@ titulo: "DECRETO No. 22-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33140
 gaceta_fecha: "2013-06-03"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33140 (2013-06-03)|La Gaceta 33140]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33140 (2013-06-03) - Contrata de aguas Los Laureles|La Gaceta 33140]]"
 paginas: "A. 1 - 4"
 sumario: "PODER LEGISLATIVO22-2013 Decreta: Aprobar en todas y cada una de sus partes la CONTRATA DE APROVECHA MIENTO DE AGUAS NACIONALES PARA LA GENERACIÓN DE ENERGÍA ELÉCTRICA DEL PROYECTO HIDRO ELÉCTRICO LOS LAURELES."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130603-33140/download"
@@ -21,7 +21,7 @@ huella: "1cbb3b92e2201ad4"
 | Tipo de acto | Decreto |
 | Número | 22-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33140 (2013-06-03)\|La Gaceta 33140]] del 2013-06-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33140 (2013-06-03) - Contrata de aguas Los Laureles\|La Gaceta 33140]] del 2013-06-03 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO22-2013 Decreta: Aprobar en todas y cada una de sus partes la CONTRATA DE APROVECHA MIENTO DE AGUAS NACIONALES PARA LA GENERACIÓN DE ENERGÍA ELÉCTRICA DEL PROYECTO HIDRO ELÉCTRICO LOS LAURELES. |
 

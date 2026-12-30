@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 127-2018"
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 34783
 gaceta_fecha: "2018-11-01"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34783 (2018-11-01)|La Gaceta 34783]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34783 (2018-11-01) - Modificación de Derechos Arancelarios +1|La Gaceta 34783]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo número 127-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181101-34783/download"
@@ -21,7 +21,7 @@ huella: "ee203bfa8d33e7b1"
 | Tipo de acto | Acuerdo |
 | Número | 127-2018 |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34783 (2018-11-01)\|La Gaceta 34783]] del 2018-11-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34783 (2018-11-01) - Modificación de Derechos Arancelarios +1\|La Gaceta 34783]] del 2018-11-01 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo número 127-2018 |
 

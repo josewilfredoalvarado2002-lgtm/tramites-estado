@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35612
 gaceta_fecha: "2021-05-28"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35612 (2021-05-28)|La Gaceta 35612]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35612 (2021-05-28) - Levantamiento Catastral de Choluteca +2|La Gaceta 35612]]"
 paginas: "A. 5 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210528-35612/download"
@@ -21,7 +21,7 @@ huella: "9f3fb8b1fc408feb"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35612 (2021-05-28)\|La Gaceta 35612]] del 2021-05-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35612 (2021-05-28) - Levantamiento Catastral de Choluteca +2\|La Gaceta 35612]] del 2021-05-28 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

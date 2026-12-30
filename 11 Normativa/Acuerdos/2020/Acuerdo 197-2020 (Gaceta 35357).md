@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 197-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35357
 gaceta_fecha: "2020-08-29"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35357 (2020-08-29)|La Gaceta 35357]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35357 (2020-08-29) - Sociedad mercantil para aeropuertos +3|La Gaceta 35357]]"
 paginas: "A. 9 - 10"
 sumario: "Acuerdo Ministerial número 197-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200829-35357/download"
@@ -21,7 +21,7 @@ huella: "d79be54d04484534"
 | Tipo de acto | Acuerdo |
 | Número | 197-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35357 (2020-08-29)\|La Gaceta 35357]] del 2020-08-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35357 (2020-08-29) - Sociedad mercantil para aeropuertos +3\|La Gaceta 35357]] del 2020-08-29 |
 | Páginas | A. 9 - 10 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número 197-2020 |
 

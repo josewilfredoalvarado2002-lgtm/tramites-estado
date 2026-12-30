@@ -6,7 +6,7 @@ titulo: "DECRETO No. 48-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33634
 gaceta_fecha: "2015-01-17"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33634 (2015-01-17)|La Gaceta 33634]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33634 (2015-01-17) - Contrato hidroeléctrico Quilio 2|La Gaceta 33634]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150117-33634/download"
@@ -21,7 +21,7 @@ huella: "5a0e42451fff6244"
 | Tipo de acto | Decreto |
 | Número | 48-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33634 (2015-01-17)\|La Gaceta 33634]] del 2015-01-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33634 (2015-01-17) - Contrato hidroeléctrico Quilio 2\|La Gaceta 33634]] del 2015-01-17 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

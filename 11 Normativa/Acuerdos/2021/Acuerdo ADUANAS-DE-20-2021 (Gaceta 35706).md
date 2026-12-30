@@ -6,7 +6,7 @@ titulo: "ACUERDO No. ADUANAS-DE-20-2021"
 emisor: "Administración Aduanera de Honduras - ADUANAS"
 gaceta_numero: 35706
 gaceta_fecha: "2021-09-02"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35706 (2021-09-02)|La Gaceta 35706]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35706 (2021-09-02) - Reglamento Comité de Riesgo Aduanero +3|La Gaceta 35706]]"
 paginas: "A. 11 - 24"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210902-35706/download"
@@ -21,7 +21,7 @@ huella: "cdf9ddc1bffbf0e3"
 | Tipo de acto | Acuerdo |
 | Número | ADUANAS-DE-20-2021 |
 | Emisor | Administración Aduanera de Honduras - ADUANAS |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35706 (2021-09-02)\|La Gaceta 35706]] del 2021-09-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35706 (2021-09-02) - Reglamento Comité de Riesgo Aduanero +3\|La Gaceta 35706]] del 2021-09-02 |
 | Páginas | A. 11 - 24 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

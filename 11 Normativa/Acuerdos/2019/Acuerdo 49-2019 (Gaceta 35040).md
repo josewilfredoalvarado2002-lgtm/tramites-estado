@@ -6,7 +6,7 @@ titulo: "ACUERDO COPRISAO No. 49-2019"
 emisor: "COPRISAO"
 gaceta_numero: 35040
 gaceta_fecha: "2019-09-04"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35040 (2019-09-04)|La Gaceta 35040]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35040 (2019-09-04) - Contratos de energía 272-2012 y 264-2014 +2|La Gaceta 35040]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo COPRISAO No. 49-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190904-35040/download"
@@ -21,7 +21,7 @@ huella: "187beb5e9e95491f"
 | Tipo de acto | Acuerdo |
 | Número | 49-2019 |
 | Emisor | COPRISAO |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35040 (2019-09-04)\|La Gaceta 35040]] del 2019-09-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35040 (2019-09-04) - Contratos de energía 272-2012 y 264-2014 +2\|La Gaceta 35040]] del 2019-09-04 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo COPRISAO No. 49-2019 |
 

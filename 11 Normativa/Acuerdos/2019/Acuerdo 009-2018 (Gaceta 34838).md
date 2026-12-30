@@ -6,7 +6,7 @@ titulo: "ACUERDO C.D. SENASA 009-2018"
 emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria"
 gaceta_numero: 34838
 gaceta_fecha: "2019-01-07"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34838 (2019-01-07)|La Gaceta 34838]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34838 (2019-01-07) - Reforma Reglamento de Tasas del SENASA +25|La Gaceta 34838]]"
 paginas: "A. 17 - 19"
 sumario: "Acuerdos C.D. SENASA 008-2018, 009-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190107-34838/download"
@@ -21,7 +21,7 @@ huella: "e60654cf3d38a37c"
 | Tipo de acto | Acuerdo |
 | Número | 009-2018 |
 | Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34838 (2019-01-07)\|La Gaceta 34838]] del 2019-01-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34838 (2019-01-07) - Reforma Reglamento de Tasas del SENASA +25\|La Gaceta 34838]] del 2019-01-07 |
 | Páginas | A. 17 - 19 |
 | Según el sumario de La Gaceta | Acuerdos C.D. SENASA 008-2018, 009-2018 |
 

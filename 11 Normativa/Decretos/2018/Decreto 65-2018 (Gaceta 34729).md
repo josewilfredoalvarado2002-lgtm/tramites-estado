@@ -6,7 +6,7 @@ titulo: "DECRETO No. 65-2018"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34729
 gaceta_fecha: "2018-08-27"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34729 (2018-08-27)|La Gaceta 34729]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34729 (2018-08-27) - Condecoración a Notario +1|La Gaceta 34729]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 65-2018; INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdo número-026-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180827-34729/download"
@@ -21,7 +21,7 @@ huella: "430c1072ce235655"
 | Tipo de acto | Decreto |
 | Número | 65-2018 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34729 (2018-08-27)\|La Gaceta 34729]] del 2018-08-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34729 (2018-08-27) - Condecoración a Notario +1\|La Gaceta 34729]] del 2018-08-27 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 65-2018; INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdo número-026-2018 |
 

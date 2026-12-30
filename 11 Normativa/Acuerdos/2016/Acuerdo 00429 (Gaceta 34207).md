@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 00429"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34207
 gaceta_fecha: "2016-12-08"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34207 (2016-12-08)|La Gaceta 34207]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34207 (2016-12-08) - Programa Honduras Brilla +2|La Gaceta 34207]]"
 paginas: "A. 5 - 6"
 sumario: "Decreto Ejecutivo Número PCM-066-2016; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdos Nos. 00429, 00430"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161208-34207/download"
@@ -21,7 +21,7 @@ huella: "4b4a16bfcdbbc30b"
 | Tipo de acto | Acuerdo |
 | Número | 00429 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34207 (2016-12-08)\|La Gaceta 34207]] del 2016-12-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34207 (2016-12-08) - Programa Honduras Brilla +2\|La Gaceta 34207]] del 2016-12-08 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-066-2016; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdos Nos. 00429, 00430 |
 

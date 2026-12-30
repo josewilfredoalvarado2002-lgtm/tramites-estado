@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 11-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36167
 gaceta_fecha: "2023-02-28"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36167 (2023-02-28)|La Gaceta 36167]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36167 (2023-02-28) - Comisión Interventora del Sistema 911|La Gaceta 36167]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número PCM 11-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230228-36167/download"
@@ -21,7 +21,7 @@ huella: "0c7933cda544f584"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36167 (2023-02-28)\|La Gaceta 36167]] del 2023-02-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36167 (2023-02-28) - Comisión Interventora del Sistema 911\|La Gaceta 36167]] del 2023-02-28 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 11-2023 |
 

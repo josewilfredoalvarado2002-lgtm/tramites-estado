@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1456-15"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33893
 gaceta_fecha: "2015-11-26"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33893 (2015-11-26)|La Gaceta 33893]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33893 (2015-11-26) - Reglamento y Plan de Manejo de pesca +13|La Gaceta 33893]]"
 paginas: "A. 13 - 14"
 sumario: "Acuerdos Nos.: 1456-15, 1474-15, 1495-15, 1496-15, A-1550-15, 1563-15, 1564-15 y 1586-15."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151126-33893/download"
@@ -21,7 +21,7 @@ huella: "49868499d4b5e279"
 | Tipo de acto | Acuerdo |
 | Número | 1456-15 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33893 (2015-11-26)\|La Gaceta 33893]] del 2015-11-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33893 (2015-11-26) - Reglamento y Plan de Manejo de pesca +13\|La Gaceta 33893]] del 2015-11-26 |
 | Páginas | A. 13 - 14 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 1456-15, 1474-15, 1495-15, 1496-15, A-1550-15, 1563-15, 1564-15 y 1586-15. |
 

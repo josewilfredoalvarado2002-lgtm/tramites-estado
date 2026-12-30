@@ -6,7 +6,7 @@ titulo: "ACUERDO SEDECOAS No. 004-2025"
 emisor: "Fondo Hondureño de Inversión Social FHIS"
 gaceta_numero: 36833
 gaceta_fecha: "2025-05-09"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36833 (2025-05-09)|La Gaceta 36833]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36833 (2025-05-09) - Reforma Ley de Fomento para la Lectura +2|La Gaceta 36833]]"
 paginas: "A. 9 - 16"
 sumario: "Acuerdo SEDECOAS No. 004-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250509-36833/download"
@@ -21,7 +21,7 @@ huella: "d5683b17f26cbf25"
 | Tipo de acto | Acuerdo |
 | Número | 004-2025 |
 | Emisor | Fondo Hondureño de Inversión Social FHIS |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36833 (2025-05-09)\|La Gaceta 36833]] del 2025-05-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36833 (2025-05-09) - Reforma Ley de Fomento para la Lectura +2\|La Gaceta 36833]] del 2025-05-09 |
 | Páginas | A. 9 - 16 |
 | Según el sumario de La Gaceta | Acuerdo SEDECOAS No. 004-2025 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. 26-2025"
 emisor: "Consejo Nacional Electoral CNE"
 gaceta_numero: 36782
 gaceta_fecha: "2025-03-05"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36782 (2025-03-05)|La Gaceta 36782]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36782 (2025-03-05) - Reglamento de Custodios Electorales +1|La Gaceta 36782]]"
 paginas: "A. 1 - 7"
 sumario: "Certificaciones, Acuerdos No. 26-2025,No. 27-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250305-36782/download"
@@ -21,7 +21,7 @@ huella: "6399f80ff6c52273"
 | Tipo de acto | Acuerdo |
 | Número | 26-2025 |
 | Emisor | Consejo Nacional Electoral CNE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36782 (2025-03-05)\|La Gaceta 36782]] del 2025-03-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36782 (2025-03-05) - Reglamento de Custodios Electorales +1\|La Gaceta 36782]] del 2025-03-05 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Certificaciones, Acuerdos No. 26-2025,No. 27-2025 |
 

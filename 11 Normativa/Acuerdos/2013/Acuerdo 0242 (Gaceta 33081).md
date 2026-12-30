@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0242"
 emisor: "No consta en la fuente"
 gaceta_numero: 33081
 gaceta_fecha: "2013-03-21"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33081 (2013-03-21)|La Gaceta 33081]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33081 (2013-03-21) - Convenio de Crédito 232.583 UniCredit +3|La Gaceta 33081]]"
 paginas: "A. 20 - 22"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130321-33081/download"
@@ -21,7 +21,7 @@ huella: "9a664e702b341dca"
 | Tipo de acto | Acuerdo |
 | Número | 0242 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33081 (2013-03-21)\|La Gaceta 33081]] del 2013-03-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33081 (2013-03-21) - Convenio de Crédito 232.583 UniCredit +3\|La Gaceta 33081]] del 2013-03-21 |
 | Páginas | A. 20 - 22 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

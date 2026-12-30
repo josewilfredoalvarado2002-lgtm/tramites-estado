@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 006-2021"
 emisor: "Presidencia de la República"
 gaceta_numero: 35720
 gaceta_fecha: "2021-09-17"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35720 (2021-09-17)|La Gaceta 35720]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35720 (2021-09-17) - Reforma Decreto Ejecutivo 016-2017 +3|La Gaceta 35720]]"
 paginas: "A. 4 - 8"
 sumario: "Decreto Ejecutivo número 006-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210917-35720/download"
@@ -21,7 +21,7 @@ huella: "b5624b9eb10b9a8d"
 | Tipo de acto | Decreto |
 | Número | 006-2021 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35720 (2021-09-17)\|La Gaceta 35720]] del 2021-09-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35720 (2021-09-17) - Reforma Decreto Ejecutivo 016-2017 +3\|La Gaceta 35720]] del 2021-09-17 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número 006-2021 |
 

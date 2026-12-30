@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-005-2012"
 emisor: "Presidencia de la República"
 gaceta_numero: 32783
 gaceta_fecha: "2012-03-27"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32783 (2012-03-27)|La Gaceta 32783]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32783 (2012-03-27) - Reforma Reglamento del Poder Ejecutivo +1|La Gaceta 32783]]"
 paginas: "A. 5 - 9"
 sumario: "Decretos Ejecutivos Nos.: PCM-004-2012 y PCM-005-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120327-32783/download"
@@ -21,7 +21,7 @@ huella: "d899efb7a4b834b6"
 | Tipo de acto | Decreto |
 | Número | PCM-005-2012 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32783 (2012-03-27)\|La Gaceta 32783]] del 2012-03-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32783 (2012-03-27) - Reforma Reglamento del Poder Ejecutivo +1\|La Gaceta 32783]] del 2012-03-27 |
 | Páginas | A. 5 - 9 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.: PCM-004-2012 y PCM-005-2012. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 050-DP-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37251
 gaceta_fecha: "2026-09-21"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37251 (2026-09-21)|La Gaceta 37251]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37251 (2026-09-21) - Pinalejo, Cuna del Cardamomo +7|La Gaceta 37251]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo Número 050-DP-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260921-37251/download"
@@ -21,7 +21,7 @@ huella: "55a1e274bead73c4"
 | Tipo de acto | Acuerdo |
 | Número | 050-DP-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37251 (2026-09-21)\|La Gaceta 37251]] del 2026-09-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37251 (2026-09-21) - Pinalejo, Cuna del Cardamomo +7\|La Gaceta 37251]] del 2026-09-21 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 050-DP-2026 |
 

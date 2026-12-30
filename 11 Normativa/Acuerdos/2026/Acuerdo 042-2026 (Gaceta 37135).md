@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 042-2026"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 37135
 gaceta_fecha: "2026-05-07"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37135 (2026-05-07)|La Gaceta 37135]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37135 (2026-05-07) - Plataforma SOL, Importación Temporal +1|La Gaceta 37135]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo Ministerial No. 042-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260507-37135/download"
@@ -21,7 +21,7 @@ huella: "edf101df66edb3cc"
 | Tipo de acto | Acuerdo |
 | Número | 042-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37135 (2026-05-07)\|La Gaceta 37135]] del 2026-05-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37135 (2026-05-07) - Plataforma SOL, Importación Temporal +1\|La Gaceta 37135]] del 2026-05-07 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 042-2026 |
 

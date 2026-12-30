@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34120
 gaceta_fecha: "2016-08-24"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34120 (2016-08-24)|La Gaceta 34120]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34120 (2016-08-24) - Convenio sobre Adopción Internacional +1|La Gaceta 34120]]"
 paginas: "A. 11 - 13"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160824-34120/download"
@@ -21,7 +21,7 @@ huella: "5fd9c1c2c76a1a92"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34120 (2016-08-24)\|La Gaceta 34120]] del 2016-08-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34120 (2016-08-24) - Convenio sobre Adopción Internacional +1\|La Gaceta 34120]] del 2016-08-24 |
 | Páginas | A. 11 - 13 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 190-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35533
 gaceta_fecha: "2021-03-03"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35533 (2021-03-03)|La Gaceta 35533]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35533 (2021-03-03) - Construcción de viviendas sociales +1|La Gaceta 35533]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 190-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210303-35533/download"
@@ -21,7 +21,7 @@ huella: "947b3875fa5e91b6"
 | Tipo de acto | Decreto |
 | Número | 190-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35533 (2021-03-03)\|La Gaceta 35533]] del 2021-03-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35533 (2021-03-03) - Construcción de viviendas sociales +1\|La Gaceta 35533]] del 2021-03-03 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 190-2020 |
 

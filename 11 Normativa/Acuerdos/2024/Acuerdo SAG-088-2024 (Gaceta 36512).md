@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-088-2024"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36512
 gaceta_fecha: "2024-04-18"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36512 (2024-04-18)|La Gaceta 36512]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36512 (2024-04-18) - Reforma Ley contra la Violencia Doméstica +3|La Gaceta 36512]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdo No. SAG-088-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240418-36512/download"
@@ -21,7 +21,7 @@ huella: "109934a93eeb9c25"
 | Tipo de acto | Acuerdo |
 | Número | SAG-088-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36512 (2024-04-18)\|La Gaceta 36512]] del 2024-04-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36512 (2024-04-18) - Reforma Ley contra la Violencia Doméstica +3\|La Gaceta 36512]] del 2024-04-18 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-088-2024 |
 

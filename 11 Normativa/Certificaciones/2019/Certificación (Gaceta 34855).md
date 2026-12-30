@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 34855
 gaceta_fecha: "2019-01-26"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34855 (2019-01-26)|La Gaceta 34855]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34855 (2019-01-26) - Reglamento Comité de Tortugas Marinas +1|La Gaceta 34855]]"
 paginas: "A. 7 - 8"
 sumario: "Certificación del “Acuerdo No. CDIP-010-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190126-34855/download"
@@ -21,7 +21,7 @@ huella: "dc23f62affc5ae05"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34855 (2019-01-26)\|La Gaceta 34855]] del 2019-01-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34855 (2019-01-26) - Reglamento Comité de Tortugas Marinas +1\|La Gaceta 34855]] del 2019-01-26 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Certificación del “Acuerdo No. CDIP-010-2018 |
 

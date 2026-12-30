@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.M.N. No. 019A-2016"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 34199
 gaceta_fecha: "2016-11-29"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34199 (2016-11-29)|La Gaceta 34199]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34199 (2016-11-29) - Reglamento Junta de Investigación Militar +1|La Gaceta 34199]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo S.D.M.N. No. 019A-2016; SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161129-34199/download"
@@ -21,7 +21,7 @@ huella: "789787f2b8ce7a1c"
 | Tipo de acto | Acuerdo |
 | Número | 019A-2016 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34199 (2016-11-29)\|La Gaceta 34199]] del 2016-11-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34199 (2016-11-29) - Reglamento Junta de Investigación Militar +1\|La Gaceta 34199]] del 2016-11-29 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo S.D.M.N. No. 019A-2016; SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS |
 

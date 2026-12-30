@@ -6,7 +6,7 @@ titulo: "DECRETO No. 340-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33576
 gaceta_fecha: "2014-11-08"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33576 (2014-11-08)|La Gaceta 33576]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33576 (2014-11-08) - Contrata de aguas Río Chinacla|La Gaceta 33576]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 340-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141108-33576/download"
@@ -21,7 +21,7 @@ huella: "663ccb60c0b6c3cd"
 | Tipo de acto | Decreto |
 | Número | 340-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33576 (2014-11-08)\|La Gaceta 33576]] del 2014-11-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33576 (2014-11-08) - Contrata de aguas Río Chinacla\|La Gaceta 33576]] del 2014-11-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 340-2013. |
 

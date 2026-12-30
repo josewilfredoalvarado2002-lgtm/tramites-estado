@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DEI-SG-157-2011"
 emisor: "Dirección Ejecutiva de Ingresos"
 gaceta_numero: 32651
 gaceta_fecha: "2011-10-25"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32651 (2011-10-25)|La Gaceta 32651]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32651 (2011-10-25) - Aprobación Acuerdo Ministerial 1634 Finanzas +5|La Gaceta 32651]]"
 paginas: "A. 19 - 20"
 sumario: "Acuerdos Nos.: DEI-SG-117-A-2011,DEI-SG-118-2011, DEI-SG-119-2011,DEI-SG-120-2011; y, DEI-SG-157-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111025-32651/download"
@@ -21,7 +21,7 @@ huella: "ced21fcd54b80539"
 | Tipo de acto | Acuerdo |
 | Número | DEI-SG-157-2011 |
 | Emisor | Dirección Ejecutiva de Ingresos |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32651 (2011-10-25)\|La Gaceta 32651]] del 2011-10-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32651 (2011-10-25) - Aprobación Acuerdo Ministerial 1634 Finanzas +5\|La Gaceta 32651]] del 2011-10-25 |
 | Páginas | A. 19 - 20 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: DEI-SG-117-A-2011,DEI-SG-118-2011, DEI-SG-119-2011,DEI-SG-120-2011; y, DEI-SG-157-2011. |
 

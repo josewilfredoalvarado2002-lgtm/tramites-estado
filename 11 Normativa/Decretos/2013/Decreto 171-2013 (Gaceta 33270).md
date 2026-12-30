@@ -6,7 +6,7 @@ titulo: "DECRETO No. 171-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33270
 gaceta_fecha: "2013-11-05"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33270 (2013-11-05)|La Gaceta 33270]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33270 (2013-11-05) - Préstamo a la Municipalidad de Tocoa +1|La Gaceta 33270]]"
 paginas: "A. 1 - 2"
 sumario: "PODER LEGISLATIVO171-2013 Decreta: Autorizar a la MUNICIPALIDAD DE TOCOA, DEPARTAMENTO DE COLÓN, para suscribir con una Institución Bancaria del Sistema Financiero Nacional de sólido prestigio, un financiamiento por la suma de TREINTAY SEIS MILLONES SEISCIENTOS CINCUENTA Y TRES MIL SEISCIENTOS NOVENTA Y NUEVE LEMPIRAS CONCUATRO CENTAVOS (L. 36,653,699.04)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131105-33270/download"
@@ -21,7 +21,7 @@ huella: "7a4f6a1f004d8bb7"
 | Tipo de acto | Decreto |
 | Número | 171-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33270 (2013-11-05)\|La Gaceta 33270]] del 2013-11-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33270 (2013-11-05) - Préstamo a la Municipalidad de Tocoa +1\|La Gaceta 33270]] del 2013-11-05 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO171-2013 Decreta: Autorizar a la MUNICIPALIDAD DE TOCOA, DEPARTAMENTO DE COLÓN, para suscribir con una Institución Bancaria del Sistema Financiero Nacional de sólido prestigio, un financiamiento por la suma de TREINTAY SEIS MILLONES SEISCIENTOS CINCUENTA Y TRES MIL SEISCIENTOS NOVENTA Y NUEVE LEMPIRAS CONCUATRO CENTAVOS (L. 36,653,699.04) |
 

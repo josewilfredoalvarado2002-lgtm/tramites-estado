@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 37223
 gaceta_fecha: "2026-08-18"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37223 (2026-08-18)|La Gaceta 37223]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37223 (2026-08-18) - Fe de erratas, Reglamento Capital Semilla +1|La Gaceta 37223]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260818-37223/download"
@@ -21,7 +21,7 @@ huella: "9697816f9762df34"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37223 (2026-08-18)\|La Gaceta 37223]] del 2026-08-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37223 (2026-08-18) - Fe de erratas, Reglamento Capital Semilla +1\|La Gaceta 37223]] del 2026-08-18 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

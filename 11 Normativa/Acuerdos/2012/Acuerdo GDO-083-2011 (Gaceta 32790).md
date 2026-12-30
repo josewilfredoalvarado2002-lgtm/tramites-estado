@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-083-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32790
 gaceta_fecha: "2012-04-04"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32790 (2012-04-04)|La Gaceta 32790]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32790 (2012-04-04) - Dispensas de edictos matrimoniales (7)|La Gaceta 32790]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos. GDO-063-2011, GDO-079-2011, GDO-080-2011, GDO-081-2011, GDO-082-2011, GDO-083-2011, y GDO-089-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120404-32790-2/download"
@@ -21,7 +21,7 @@ huella: "0be906b11a7eb582"
 | Tipo de acto | Acuerdo |
 | Número | GDO-083-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32790 (2012-04-04)\|La Gaceta 32790]] del 2012-04-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32790 (2012-04-04) - Dispensas de edictos matrimoniales (7)\|La Gaceta 32790]] del 2012-04-04 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. GDO-063-2011, GDO-079-2011, GDO-080-2011, GDO-081-2011, GDO-082-2011, GDO-083-2011, y GDO-089-2011. |
 

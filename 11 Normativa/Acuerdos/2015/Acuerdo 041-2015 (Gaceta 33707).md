@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 041-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33707
 gaceta_fecha: "2015-04-17"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33707 (2015-04-17)|La Gaceta 33707]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33707 (2015-04-17) - Derogación parcial Decreto 278-2013 +2|La Gaceta 33707]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. 041-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150417-33707/download"
@@ -21,7 +21,7 @@ huella: "bf90537c61f1ed84"
 | Tipo de acto | Acuerdo |
 | Número | 041-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33707 (2015-04-17)\|La Gaceta 33707]] del 2015-04-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33707 (2015-04-17) - Derogación parcial Decreto 278-2013 +2\|La Gaceta 33707]] del 2015-04-17 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 041-2015 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 33-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35029
 gaceta_fecha: "2019-08-22"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35029 (2019-08-22)|La Gaceta 35029]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35029 (2019-08-22) - Reforma Ley Marco de Protección Social +8|La Gaceta 35029]]"
 paginas: "A. 5 - 6"
 sumario: "Decretos Nos. 106-2018 16-2019, 19-2019, 33-2019, 34-2019, 38-2019, 55-2019, 59-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190822-35029/download"
@@ -21,7 +21,7 @@ huella: "ab85d0afac1ed801"
 | Tipo de acto | Decreto |
 | Número | 33-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35029 (2019-08-22)\|La Gaceta 35029]] del 2019-08-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35029 (2019-08-22) - Reforma Ley Marco de Protección Social +8\|La Gaceta 35029]] del 2019-08-22 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Decretos Nos. 106-2018 16-2019, 19-2019, 33-2019, 34-2019, 38-2019, 55-2019, 59-2019 |
 

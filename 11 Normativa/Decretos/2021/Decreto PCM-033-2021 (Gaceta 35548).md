@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-033-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35548
 gaceta_fecha: "2021-03-19"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35548 (2021-03-19)|La Gaceta 35548]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35548 (2021-03-19) - Reforma Reglamento de Cajas Chicas +3|La Gaceta 35548]]"
 paginas: "A. 7 - 10"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210319-35548/download"
@@ -21,7 +21,7 @@ huella: "bc103f35c50da794"
 | Tipo de acto | Decreto |
 | Número | PCM-033-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35548 (2021-03-19)\|La Gaceta 35548]] del 2021-03-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35548 (2021-03-19) - Reforma Reglamento de Cajas Chicas +3\|La Gaceta 35548]] del 2021-03-19 |
 | Páginas | A. 7 - 10 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

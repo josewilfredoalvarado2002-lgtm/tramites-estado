@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 071-2017"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34404
 gaceta_fecha: "2017-07-31"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34404 (2017-07-31)|La Gaceta 34404]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34404 (2017-07-31) - Monitoreo pesquero de pepino de mar +4|La Gaceta 34404]]"
 paginas: "A. 13 - 15"
 sumario: "Acuerdos Nos. 240-2017, 241-2017; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo No. 071-2017; TRIBUNAL SUPREMO ELECTORAL: Acuerdo Número 11-2017; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 60-A-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170731-34404/download"
@@ -21,7 +21,7 @@ huella: "38817668e6a71b1c"
 | Tipo de acto | Acuerdo |
 | Número | 071-2017 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34404 (2017-07-31)\|La Gaceta 34404]] del 2017-07-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34404 (2017-07-31) - Monitoreo pesquero de pepino de mar +4\|La Gaceta 34404]] del 2017-07-31 |
 | Páginas | A. 13 - 15 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 240-2017, 241-2017; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo No. 071-2017; TRIBUNAL SUPREMO ELECTORAL: Acuerdo Número 11-2017; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 60-A-2017 |
 

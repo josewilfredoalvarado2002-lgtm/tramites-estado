@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 170-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36602
 gaceta_fecha: "2024-08-02"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36602 (2024-08-02)|La Gaceta 36602]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36602 (2024-08-02) - Reglamento Caja Chica, Partidos Políticos +2|La Gaceta 36602]]"
 paginas: "A. 9"
 sumario: "Acuerdo Ejecutivo No. 170-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240802-36602/download"
@@ -21,7 +21,7 @@ huella: "5ce55f4fd30ae36f"
 | Tipo de acto | Acuerdo |
 | Número | 170-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36602 (2024-08-02)\|La Gaceta 36602]] del 2024-08-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36602 (2024-08-02) - Reglamento Caja Chica, Partidos Políticos +2\|La Gaceta 36602]] del 2024-08-02 |
 | Páginas | A. 9 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 170-2024 |
 

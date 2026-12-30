@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 37142
 gaceta_fecha: "2026-05-15"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37142 (2026-05-15)|La Gaceta 37142]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37142 (2026-05-15) - Reforma Ley Orgánica del Presupuesto +2|La Gaceta 37142]]"
 paginas: "A. 1"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260515-37142/download"
@@ -21,7 +21,7 @@ huella: "7816e659af252a39"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37142 (2026-05-15)\|La Gaceta 37142]] del 2026-05-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37142 (2026-05-15) - Reforma Ley Orgánica del Presupuesto +2\|La Gaceta 37142]] del 2026-05-15 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

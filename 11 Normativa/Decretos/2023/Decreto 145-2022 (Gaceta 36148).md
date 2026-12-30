@@ -6,7 +6,7 @@ titulo: "DECRETO No. 145-2022"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36148
 gaceta_fecha: "2023-02-06"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36148 (2023-02-06)|La Gaceta 36148]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36148 (2023-02-06) - Convenio PRONADERS-171-2021, Lempira|La Gaceta 36148]]"
 paginas: "A. 1 - 36"
 sumario: "Decreto No. 145-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230206-36148/download"
@@ -21,7 +21,7 @@ huella: "cc43d9886b0f8079"
 | Tipo de acto | Decreto |
 | Número | 145-2022 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36148 (2023-02-06)\|La Gaceta 36148]] del 2023-02-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36148 (2023-02-06) - Convenio PRONADERS-171-2021, Lempira\|La Gaceta 36148]] del 2023-02-06 |
 | Páginas | A. 1 - 36 |
 | Según el sumario de La Gaceta | Decreto No. 145-2022 |
 

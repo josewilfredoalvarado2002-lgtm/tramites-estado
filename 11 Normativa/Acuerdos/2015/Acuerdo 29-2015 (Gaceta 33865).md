@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 29-2015"
 emisor: "EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33865
 gaceta_fecha: "2015-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33865 (2015-10-24)|La Gaceta 33865]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33865 (2015-10-24) - Avisos judiciales +4|La Gaceta 33865]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 28-2015 y 29-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151024-33865/download"
@@ -21,7 +21,7 @@ huella: "cb1ebe982b260d7b"
 | Tipo de acto | Acuerdo |
 | Número | 29-2015 |
 | Emisor | EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33865 (2015-10-24)\|La Gaceta 33865]] del 2015-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33865 (2015-10-24) - Avisos judiciales +4\|La Gaceta 33865]] del 2015-10-24 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 28-2015 y 29-2015. |
 

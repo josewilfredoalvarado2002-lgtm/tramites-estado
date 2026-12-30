@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 360-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 36076
 gaceta_fecha: "2022-11-14"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36076 (2022-11-14)|La Gaceta 36076]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36076 (2022-11-14) - Encargado de Unidad de Planificación +12|La Gaceta 36076]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdo Ejecutivo No. 360-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221114-36076/download"
@@ -21,7 +21,7 @@ huella: "9e9d617386c5644d"
 | Tipo de acto | Acuerdo |
 | Número | 360-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36076 (2022-11-14)\|La Gaceta 36076]] del 2022-11-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36076 (2022-11-14) - Encargado de Unidad de Planificación +12\|La Gaceta 36076]] del 2022-11-14 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 360-2022 |
 

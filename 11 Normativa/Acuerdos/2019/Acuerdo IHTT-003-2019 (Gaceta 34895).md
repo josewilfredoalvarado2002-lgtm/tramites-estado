@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO IHTT-003-2019"
 emisor: "Instituto Hondureño del Transporte Terrestre"
 gaceta_numero: 34895
 gaceta_fecha: "2019-03-14"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34895 (2019-03-14)|La Gaceta 34895]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34895 (2019-03-14) - Reglamento del Comité de Control Interno, SAG +3|La Gaceta 34895]]"
 paginas: "A. 11 - 20"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190314-34895/download"
@@ -21,7 +21,7 @@ huella: "a8e3c2662e7dd1dc"
 | Tipo de acto | Acuerdo |
 | Número | IHTT-003-2019 |
 | Emisor | Instituto Hondureño del Transporte Terrestre |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34895 (2019-03-14)\|La Gaceta 34895]] del 2019-03-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34895 (2019-03-14) - Reglamento del Comité de Control Interno, SAG +3\|La Gaceta 34895]] del 2019-03-14 |
 | Páginas | A. 11 - 20 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

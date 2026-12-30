@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 1538"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32671
 gaceta_fecha: "2011-11-17"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32671 (2011-11-17)|La Gaceta 32671]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32671 (2011-11-17) - Préstamo del BID +1|La Gaceta 32671]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo Ejecutivo Número 1526 yAcuerdo No. 1538."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111117-32671/download"
@@ -21,7 +21,7 @@ huella: "c3c0b773fc620594"
 | Tipo de acto | Acuerdo |
 | Número | 1538 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32671 (2011-11-17)\|La Gaceta 32671]] del 2011-11-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32671 (2011-11-17) - Préstamo del BID +1\|La Gaceta 32671]] del 2011-11-17 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 1526 yAcuerdo No. 1538. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 162"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34619
 gaceta_fecha: "2018-04-19"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34619 (2018-04-19)|La Gaceta 34619]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34619 (2018-04-19) - Reforma Reglamento de Emisión de Bonos +1|La Gaceta 34619]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ejecutivo No. 155-2018, 162"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180419-34619/download"
@@ -21,7 +21,7 @@ huella: "3bd72988673ee746"
 | Tipo de acto | Acuerdo |
 | Número | 162 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34619 (2018-04-19)\|La Gaceta 34619]] del 2018-04-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34619 (2018-04-19) - Reforma Reglamento de Emisión de Bonos +1\|La Gaceta 34619]] del 2018-04-19 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 155-2018, 162 |
 

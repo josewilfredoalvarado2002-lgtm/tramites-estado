@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 136-2024"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36709
 gaceta_fecha: "2024-12-07"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36709 (2024-12-07)|La Gaceta 36709]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36709 (2024-12-07) - Centro de Atención Primera Infancia +2|La Gaceta 36709]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdos Ministeriales Nos. 136-2024, 137-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241207-36709/download"
@@ -21,7 +21,7 @@ huella: "4404ccaea05e1d65"
 | Tipo de acto | Acuerdo |
 | Número | 136-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36709 (2024-12-07)\|La Gaceta 36709]] del 2024-12-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36709 (2024-12-07) - Centro de Atención Primera Infancia +2\|La Gaceta 36709]] del 2024-12-07 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 136-2024, 137-2024 |
 

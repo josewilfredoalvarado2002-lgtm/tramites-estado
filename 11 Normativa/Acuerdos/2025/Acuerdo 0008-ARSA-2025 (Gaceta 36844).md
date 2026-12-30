@@ -6,12 +6,12 @@ titulo: "ACUERDO NÚMERO 0008-ARSA-2025"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36844
 gaceta_fecha: "2025-05-22"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36844 (2025-05-22)|La Gaceta 36844]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36844 (2025-05-22) - Proyecto Mercados Saludables|La Gaceta 36844]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Número 0008-ARSA-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250522-36844/download"
-extraido: "2026-11-10"
-huella: "a101b6103fdeaa75"
+extraido: "2026-12-28"
+huella: "3958a40ed357fd2a"
 ---
 <!-- portal:inicio -->
 # ACUERDO NÚMERO 0008-ARSA-2025
@@ -21,7 +21,7 @@ huella: "a101b6103fdeaa75"
 | Tipo de acto | Acuerdo |
 | Número | 0008-ARSA-2025 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36844 (2025-05-22)\|La Gaceta 36844]] del 2025-05-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36844 (2025-05-22) - Proyecto Mercados Saludables\|La Gaceta 36844]] del 2025-05-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número 0008-ARSA-2025 |
 
@@ -55,7 +55,9 @@ PRIMERO: Aprobar la implementación del proyecto denominado “MERCADOS SALUDABL
 
 SEGUNDO: Con el fin de lograr el cumplimiento de las necesidades y requerimientos que sustentarán la implementación del presente proyecto, se instituyen las siguientes categorías para el cálculo de las cuotas de recuperación, detalladas en la tabla siguiente:
 
-CUOTA DE RECUPERACIÓN POR REPOSICIÓN, MODIFICACIÓN O CUOTA DE RECUPERACIÓN LICENCIA NUEVA Y RENOVACIÓN CLASE I Establecimientos con tamaños menores a cuatro metros cuadrados (4 m²) que comercialicen frutas y verduras.
+CUOTA DE RECUPERACIÓN POR REPOSICIÓN, MODIFICACIÓN O CUOTA DE RECUPERACIÓN LICENCIA NUEVA DÍAS HÁBILES DE RESOLUCIÓN DESCRIPCIÓN VALIDEZ DE LA LICENCIA Y RENOVACIÓN CLASE I Establecimientos con tamaños menores a cuatro metros cuadrados (4 m²) que comercialicen frutas y verduras.
+
+CORRECCIÓN
 
 40
 
@@ -63,7 +65,7 @@ EXONERADO
 
 L. 200
 
-DOS (2) CLASE II
+DOS (2) AÑOS CLASE II
 
 Abarroterías, Panaderías, Establecimientos que comercialicen frutas y verduras mayor a (4 m²), cárnicos, avícolas, lácteos, pescadería, mariscos, u otros que realicen actividades similares, vísceras, comedores y otros de interés sanitario.
 
@@ -79,7 +81,7 @@ Los establecimientos de interés sanitario descritos en el cuadro anterior que c
 
 Se excluyen del programa, aunque se encuentren en el interior o en las periferias de los mercados, los siguientes establecimientos:
 
-Farmacias, puestos de venta de medicamentos, bodegas de alimentos y bebidas o establecimientos que no cumplan con la categorización antes descrita, debiendo realizar el trámite correspondiente a su respectiva clase y categoría según las regulaciones de la ARSA.
+Farmacias, puestos de venta de medicamentos, bodegas de alimentos y bebidas o establecimientos que no cumplan con la categorización antes descrita, debiendo realizar el trámite AÑOS correspondiente a su respectiva clase y categoría según las regulaciones de la ARSA.
 
 Se podrán realizar varias modificaciones a la licencia sanitaria por un valor de doscientos lempiras (L 200.00) en una sola solicitud. Cada solicitud adicional tendrá un valor de doscientos lempiras (L 200.00).
 

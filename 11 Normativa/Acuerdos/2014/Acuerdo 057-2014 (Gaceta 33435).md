@@ -6,12 +6,13 @@ titulo: "ACUERDO NÚMERO 057-2014"
 emisor: "Instituto Hondureño de Turismo"
 gaceta_numero: 33435
 gaceta_fecha: "2014-05-24"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33435 (2014-05-24)|La Gaceta 33435]]"
-paginas: "A. 2 - 7"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33435 (2014-05-24) - Renuncias de autoridades municipales +1|La Gaceta 33435]]"
+paginas: "A. 2 - 4"
 sumario: "Acuerdo Número 057-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140524-33435/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "f3104d0f47f564ea"
+aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---
 <!-- portal:inicio -->
 # ACUERDO NÚMERO 057-2014
@@ -21,9 +22,11 @@ huella: "f3104d0f47f564ea"
 | Tipo de acto | Acuerdo |
 | Número | 057-2014 |
 | Emisor | Instituto Hondureño de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33435 (2014-05-24)\|La Gaceta 33435]] del 2014-05-24 |
-| Páginas | A. 2 - 7 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33435 (2014-05-24) - Renuncias de autoridades municipales +1\|La Gaceta 33435]] del 2014-05-24 |
+| Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número 057-2014 |
+
+> [!warning] El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo.
 
 ## Texto
 

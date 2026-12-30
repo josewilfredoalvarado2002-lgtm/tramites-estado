@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34019
 gaceta_fecha: "2016-04-28"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34019 (2016-04-28)|La Gaceta 34019]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34019 (2016-04-28) - Personalidad agua Ojo de Agua y Los Patios +1|La Gaceta 34019]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160428-34019/download"
@@ -21,7 +21,7 @@ huella: "ef3c9b440afa80c4"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34019 (2016-04-28)\|La Gaceta 34019]] del 2016-04-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34019 (2016-04-28) - Personalidad agua Ojo de Agua y Los Patios +1\|La Gaceta 34019]] del 2016-04-28 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

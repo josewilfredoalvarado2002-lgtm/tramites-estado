@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 402/2013"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33280
 gaceta_fecha: "2013-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33280 (2013-11-16)|La Gaceta 33280]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33280 (2013-11-16) - Ventanilla Única de Exoneraciones +2|La Gaceta 33280]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdos Números: 402/2013 y 524-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131116-33280/download"
@@ -21,7 +21,7 @@ huella: "1154376d7342682d"
 | Tipo de acto | Acuerdo |
 | Número | 402/2013 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33280 (2013-11-16)\|La Gaceta 33280]] del 2013-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33280 (2013-11-16) - Ventanilla Única de Exoneraciones +2\|La Gaceta 33280]] del 2013-11-16 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Números: 402/2013 y 524-2013. |
 

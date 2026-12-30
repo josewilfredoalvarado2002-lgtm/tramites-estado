@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 163-SEP-2022"
 emisor: "Presidencia"
 gaceta_numero: 36064
 gaceta_fecha: "2022-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36064 (2022-10-31)|La Gaceta 36064]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36064 (2022-10-31) - Reforma Ley del FHIS +5|La Gaceta 36064]]"
 paginas: "A. 6"
 sumario: "Acuerdo Ejecutivo número 163-SEP-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221031-36064/download"
@@ -21,7 +21,7 @@ huella: "97d26c2d61fff4b0"
 | Tipo de acto | Acuerdo |
 | Número | 163-SEP-2022 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36064 (2022-10-31)\|La Gaceta 36064]] del 2022-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36064 (2022-10-31) - Reforma Ley del FHIS +5\|La Gaceta 36064]] del 2022-10-31 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 163-SEP-2022 |
 

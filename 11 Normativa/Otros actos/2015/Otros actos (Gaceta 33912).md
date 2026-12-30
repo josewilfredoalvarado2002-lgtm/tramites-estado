@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 33912
 gaceta_fecha: "2015-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33912 (2015-12-18)|La Gaceta 33912]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33912 (2015-12-18) - Reglamento Licencias No Comerciales +3|La Gaceta 33912]]"
 paginas: "A. 1 - 68"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151218-33912/download"
@@ -21,7 +21,7 @@ huella: "819fdf645426e24d"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33912 (2015-12-18)\|La Gaceta 33912]] del 2015-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33912 (2015-12-18) - Reglamento Licencias No Comerciales +3\|La Gaceta 33912]] del 2015-12-18 |
 | Páginas | A. 1 - 68 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

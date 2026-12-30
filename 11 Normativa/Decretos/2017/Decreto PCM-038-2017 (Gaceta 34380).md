@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-038-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34380
 gaceta_fecha: "2017-07-03"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34380 (2017-07-03)|La Gaceta 34380]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34380 (2017-07-03) - Ley de Alimentación Escolar +5|La Gaceta 34380]]"
 paginas: "A. 16 - 18"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170703-34380/download"
@@ -21,7 +21,7 @@ huella: "a6b0cf4d452bd602"
 | Tipo de acto | Decreto |
 | Número | PCM-038-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34380 (2017-07-03)\|La Gaceta 34380]] del 2017-07-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34380 (2017-07-03) - Ley de Alimentación Escolar +5\|La Gaceta 34380]] del 2017-07-03 |
 | Páginas | A. 16 - 18 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

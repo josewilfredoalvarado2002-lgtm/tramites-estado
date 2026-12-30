@@ -6,7 +6,7 @@ titulo: "DECRETO No. 192-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32762
 gaceta_fecha: "2012-03-02"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32762 (2012-03-02)|La Gaceta 32762]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32762 (2012-03-02) - Contrato supervisión carretera a Catacamas +1|La Gaceta 32762]]"
 paginas: "A. 1 - 9"
 sumario: "Decreto No.192-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120302-32762/download"
@@ -21,7 +21,7 @@ huella: "09ce11b610086743"
 | Tipo de acto | Decreto |
 | Número | 192-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32762 (2012-03-02)\|La Gaceta 32762]] del 2012-03-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32762 (2012-03-02) - Contrato supervisión carretera a Catacamas +1\|La Gaceta 32762]] del 2012-03-02 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Decreto No.192-2011 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 287-2016"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33999
 gaceta_fecha: "2016-04-04"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33999 (2016-04-04)|La Gaceta 33999]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33999 (2016-04-04) - Convenio de compra de maíz, sorgo y soya +4|La Gaceta 33999]]"
 paginas: "A. 7 - 11"
 sumario: "Acuerdos Nos. 1996-15, 1997-15, 287-2016 306-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160404-33999/download"
@@ -21,7 +21,7 @@ huella: "906672c81108749a"
 | Tipo de acto | Acuerdo |
 | Número | 287-2016 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33999 (2016-04-04)\|La Gaceta 33999]] del 2016-04-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33999 (2016-04-04) - Convenio de compra de maíz, sorgo y soya +4\|La Gaceta 33999]] del 2016-04-04 |
 | Páginas | A. 7 - 11 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 1996-15, 1997-15, 287-2016 306-2016. |
 

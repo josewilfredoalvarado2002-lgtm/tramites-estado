@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-071-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33556
 gaceta_fecha: "2014-10-15"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33556 (2014-10-15)|La Gaceta 33556]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33556 (2014-10-15) - Reforma Reglamento de Inversión de Pensiones +2|La Gaceta 33556]]"
 paginas: "A. 1 - 3"
 sumario: "PODER EJECUTIVO DECRETO EJECUTIVO NÚMEROPCM-071-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141015-33556/download"
@@ -21,7 +21,7 @@ huella: "dab55b070765f5a8"
 | Tipo de acto | Decreto |
 | Número | PCM-071-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33556 (2014-10-15)\|La Gaceta 33556]] del 2014-10-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33556 (2014-10-15) - Reforma Reglamento de Inversión de Pensiones +2\|La Gaceta 33556]] del 2014-10-15 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | PODER EJECUTIVO DECRETO EJECUTIVO NÚMEROPCM-071-2014. |
 

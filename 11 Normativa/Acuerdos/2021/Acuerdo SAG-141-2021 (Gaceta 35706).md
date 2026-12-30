@@ -6,7 +6,7 @@ titulo: "ACUERDO N. SAG-141-2021"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 35706
 gaceta_fecha: "2021-09-02"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35706 (2021-09-02)|La Gaceta 35706]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35706 (2021-09-02) - Reglamento Comité de Riesgo Aduanero +3|La Gaceta 35706]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo N. SAG-141-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210902-35706/download"
@@ -21,7 +21,7 @@ huella: "5fe9450f84ba01af"
 | Tipo de acto | Acuerdo |
 | Número | SAG-141-2021 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35706 (2021-09-02)\|La Gaceta 35706]] del 2021-09-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35706 (2021-09-02) - Reglamento Comité de Riesgo Aduanero +3\|La Gaceta 35706]] del 2021-09-02 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo N. SAG-141-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-07-2025"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 36735
 gaceta_fecha: "2025-01-09"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36735 (2025-01-09)|La Gaceta 36735]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36735 (2025-01-09) - Tasas progresivas Impuesto Sobre la Renta +1|La Gaceta 36735]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Número SAR-07-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250109-36735/download"
@@ -21,7 +21,7 @@ huella: "919c1405f93da758"
 | Tipo de acto | Acuerdo |
 | Número | SAR-07-2025 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36735 (2025-01-09)\|La Gaceta 36735]] del 2025-01-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36735 (2025-01-09) - Tasas progresivas Impuesto Sobre la Renta +1\|La Gaceta 36735]] del 2025-01-09 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número SAR-07-2025 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 144-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35268
 gaceta_fecha: "2020-05-30"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35268 (2020-05-30)|La Gaceta 35268]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35268 (2020-05-30) - Nombramientos y cancelaciones (7)|La Gaceta 35268]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos. 141-2019, 142-2019,143-2019, 144-2019, 145-2019, 146-2019,147-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200530-35268-2/download"
@@ -21,7 +21,7 @@ huella: "3212f22092611464"
 | Tipo de acto | Acuerdo |
 | Número | 144-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35268 (2020-05-30)\|La Gaceta 35268]] del 2020-05-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35268 (2020-05-30) - Nombramientos y cancelaciones (7)\|La Gaceta 35268]] del 2020-05-30 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 141-2019, 142-2019,143-2019, 144-2019, 145-2019, 146-2019,147-2019 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-152-2022"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 36076
 gaceta_fecha: "2022-11-14"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36076 (2022-11-14)|La Gaceta 36076]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36076 (2022-11-14) - Encargado de Unidad de Planificación +12|La Gaceta 36076]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. SEN-152-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221114-36076/download"
@@ -21,7 +21,7 @@ huella: "945746e4d1f58f86"
 | Tipo de acto | Acuerdo |
 | Número | SEN-152-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36076 (2022-11-14)\|La Gaceta 36076]] del 2022-11-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36076 (2022-11-14) - Encargado de Unidad de Planificación +12\|La Gaceta 36076]] del 2022-11-14 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. SEN-152-2022 |
 

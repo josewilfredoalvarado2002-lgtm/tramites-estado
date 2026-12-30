@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 344-14"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33757
 gaceta_fecha: "2015-06-16"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33757 (2015-06-16)|La Gaceta 33757]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33757 (2015-06-16) - Convenio de compra de maíz blanco +3|La Gaceta 33757]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 251-15, 344-14, 445-15 y 464-15."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150616-33757/download"
@@ -21,7 +21,7 @@ huella: "f40f25d87cf0c2ad"
 | Tipo de acto | Acuerdo |
 | Número | 344-14 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33757 (2015-06-16)\|La Gaceta 33757]] del 2015-06-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33757 (2015-06-16) - Convenio de compra de maíz blanco +3\|La Gaceta 33757]] del 2015-06-16 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 251-15, 344-14, 445-15 y 464-15. |
 

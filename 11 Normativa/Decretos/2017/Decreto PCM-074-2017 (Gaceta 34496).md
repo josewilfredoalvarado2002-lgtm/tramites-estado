@@ -5,12 +5,12 @@ numero: "PCM-074-2017"
 titulo: "DECRETO EJECUTIVO PCM-074-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34496
-gaceta_fecha: "2017-10-20"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34496 (2017-10-20)|La Gaceta 34496]]"
+gaceta_fecha: "2017-11-20"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34496 (2017-11-20) - Emergencia en el sistema de salud +1|La Gaceta 34496]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdo No. 400-2017; PODER EJECUTIVO: Decreto Ejecutivo PCM-074-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171020-34496/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "bad2e0ec1c3c3336"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "bad2e0ec1c3c3336"
 | Tipo de acto | Decreto |
 | Número | PCM-074-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34496 (2017-10-20)\|La Gaceta 34496]] del 2017-10-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34496 (2017-11-20) - Emergencia en el sistema de salud +1\|La Gaceta 34496]] del 2017-11-20 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 400-2017; PODER EJECUTIVO: Decreto Ejecutivo PCM-074-2017 |
 
@@ -127,7 +127,7 @@ La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus client
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34496 del 2017-10-20, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171020-34496/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34496 del 2017-11-20, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171020-34496/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

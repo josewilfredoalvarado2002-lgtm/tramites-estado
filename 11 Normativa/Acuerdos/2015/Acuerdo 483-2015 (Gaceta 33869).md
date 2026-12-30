@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 483-2015"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33869
 gaceta_fecha: "2015-10-29"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33869 (2015-10-29)|La Gaceta 33869]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33869 (2015-10-29) - Ley contra la Violencia en Estadios +1|La Gaceta 33869]]"
 paginas: "A. 17 - 20"
 sumario: "Decreto No. 68-2015; SECRETARÍA DE FINANZAS: Acuerdo Ejecutivo Número 483-2015.Acuerdos Nos.: 517-2015, 520-2015 y 521-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151029-33869/download"
@@ -21,7 +21,7 @@ huella: "c361d1f8c691114e"
 | Tipo de acto | Acuerdo |
 | Número | 483-2015 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33869 (2015-10-29)\|La Gaceta 33869]] del 2015-10-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33869 (2015-10-29) - Ley contra la Violencia en Estadios +1\|La Gaceta 33869]] del 2015-10-29 |
 | Páginas | A. 17 - 20 |
 | Según el sumario de La Gaceta | Decreto No. 68-2015; SECRETARÍA DE FINANZAS: Acuerdo Ejecutivo Número 483-2015.Acuerdos Nos.: 517-2015, 520-2015 y 521-2015. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-010-2012"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32786
 gaceta_fecha: "2012-03-30"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32786 (2012-03-30)|La Gaceta 32786]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32786 (2012-03-30) - Plan de Ahorro de Combustibles y Energía +5|La Gaceta 32786]]"
 paginas: "A. 2 - 9"
 sumario: "PODER EJECUTIVOPCM-010-2012 Decreta: Aprobar el Plan Estratégico para la Gestión y Ahorro de Combustibles y Energía Eléctrica (en adelante el Plan), el cual está contenido como Anexo I al presente Decreto."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120330-32786/download"
@@ -21,7 +21,7 @@ huella: "afc176420058c0f2"
 | Tipo de acto | Decreto |
 | Número | PCM-010-2012 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32786 (2012-03-30)\|La Gaceta 32786]] del 2012-03-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32786 (2012-03-30) - Plan de Ahorro de Combustibles y Energía +5\|La Gaceta 32786]] del 2012-03-30 |
 | Páginas | A. 2 - 9 |
 | Según el sumario de La Gaceta | PODER EJECUTIVOPCM-010-2012 Decreta: Aprobar el Plan Estratégico para la Gestión y Ahorro de Combustibles y Energía Eléctrica (en adelante el Plan), el cual está contenido como Anexo I al presente Decreto. |
 

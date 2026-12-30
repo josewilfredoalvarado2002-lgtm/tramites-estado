@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 098-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35091
 gaceta_fecha: "2019-11-06"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35091 (2019-11-06)|La Gaceta 35091]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35091 (2019-11-06) - Licencias de importación de cebolla +2|La Gaceta 35091]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ministerial número 098-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191106-35091/download"
@@ -21,7 +21,7 @@ huella: "336e19eed3564efc"
 | Tipo de acto | Acuerdo |
 | Número | 098-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35091 (2019-11-06)\|La Gaceta 35091]] del 2019-11-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35091 (2019-11-06) - Licencias de importación de cebolla +2\|La Gaceta 35091]] del 2019-11-06 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número 098-2019 |
 

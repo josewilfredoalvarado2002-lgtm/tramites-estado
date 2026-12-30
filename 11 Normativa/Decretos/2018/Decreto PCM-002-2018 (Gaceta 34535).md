@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-002-2018"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34535
 gaceta_fecha: "2018-01-06"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34535 (2018-01-06)|La Gaceta 34535]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34535 (2018-01-06) - Contratación por emergencia en Seguridad +2|La Gaceta 34535]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto Ejecutivo número PCM-002-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180106-34535/download"
@@ -21,7 +21,7 @@ huella: "c8b24cea3d606de0"
 | Tipo de acto | Decreto |
 | Número | PCM-002-2018 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34535 (2018-01-06)\|La Gaceta 34535]] del 2018-01-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34535 (2018-01-06) - Contratación por emergencia en Seguridad +2\|La Gaceta 34535]] del 2018-01-06 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-002-2018 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 141-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34939
 gaceta_fecha: "2019-05-09"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34939 (2019-05-09)|La Gaceta 34939]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34939 (2019-05-09) - Supervisión carretera a Goascorán|La Gaceta 34939]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 141-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190509-34939/download"
@@ -21,7 +21,7 @@ huella: "1406a61ab72b64ae"
 | Tipo de acto | Decreto |
 | Número | 141-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34939 (2019-05-09)\|La Gaceta 34939]] del 2019-05-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34939 (2019-05-09) - Supervisión carretera a Goascorán\|La Gaceta 34939]] del 2019-05-09 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 141-2018 |
 

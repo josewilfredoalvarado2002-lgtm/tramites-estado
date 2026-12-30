@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 277-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37128
 gaceta_fecha: "2026-04-28"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37128 (2026-04-28)|La Gaceta 37128]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37128 (2026-04-28) - Estructura de Inspección de Trabajo +3|La Gaceta 37128]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 277-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260428-37128/download"
@@ -21,7 +21,7 @@ huella: "2bd8794e606fa7fe"
 | Tipo de acto | Acuerdo |
 | Número | 277-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37128 (2026-04-28)\|La Gaceta 37128]] del 2026-04-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37128 (2026-04-28) - Estructura de Inspección de Trabajo +3\|La Gaceta 37128]] del 2026-04-28 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 277-2026 |
 

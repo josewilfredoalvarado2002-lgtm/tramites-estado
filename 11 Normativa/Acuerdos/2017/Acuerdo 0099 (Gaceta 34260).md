@@ -5,12 +5,12 @@ numero: "0099"
 titulo: "ACUERDO EJECUTIVO No. 0099"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34260
-gaceta_fecha: "2017-02-07"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34260 (2017-02-07)|La Gaceta 34260]]"
+gaceta_fecha: "2017-02-08"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34260 (2017-02-08) - Reglamento de Certificación Militar +1|La Gaceta 34260]]"
 paginas: "A. 8 - 12"
 sumario: "Acuerdo Ejecutivo No. 0099"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170207-34260/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "f89476535cc1118a"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "f89476535cc1118a"
 | Tipo de acto | Acuerdo |
 | Número | 0099 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34260 (2017-02-07)\|La Gaceta 34260]] del 2017-02-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34260 (2017-02-08) - Reglamento de Certificación Militar +1\|La Gaceta 34260]] del 2017-02-08 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 0099 |
 
@@ -135,7 +135,7 @@ Teléfono: 25519910. principal, costado Oeste A-8 y A-9 del Campo AGACH Tel.: 44
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34260 del 2017-02-07, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20170207-34260/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34260 del 2017-02-08, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20170207-34260/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

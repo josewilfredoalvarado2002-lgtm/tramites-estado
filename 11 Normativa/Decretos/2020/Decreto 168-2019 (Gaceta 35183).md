@@ -6,7 +6,7 @@ titulo: "DECRETO No. 168-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35183
 gaceta_fecha: "2020-02-24"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35183 (2020-02-24)|La Gaceta 35183]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35183 (2020-02-24) - Reglamento Ley de Inspección de Trabajo +1|La Gaceta 35183]]"
 paginas: "A. 13 - 20"
 sumario: "Decreto No. 168-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200224-35183/download"
@@ -21,7 +21,7 @@ huella: "dbea3f4c8fe8eb8e"
 | Tipo de acto | Decreto |
 | Número | 168-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35183 (2020-02-24)\|La Gaceta 35183]] del 2020-02-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35183 (2020-02-24) - Reglamento Ley de Inspección de Trabajo +1\|La Gaceta 35183]] del 2020-02-24 |
 | Páginas | A. 13 - 20 |
 | Según el sumario de La Gaceta | Decreto No. 168-2019 |
 

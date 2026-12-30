@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 011-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35829
 gaceta_fecha: "2022-01-22"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35829 (2022-01-22)|La Gaceta 35829]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35829 (2022-01-22) - Procedimiento de cambio de representante|La Gaceta 35829]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 011-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220122-35829/download"
@@ -21,7 +21,7 @@ huella: "b185cecbb0b489f3"
 | Tipo de acto | Acuerdo |
 | Número | 011-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35829 (2022-01-22)\|La Gaceta 35829]] del 2022-01-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35829 (2022-01-22) - Procedimiento de cambio de representante\|La Gaceta 35829]] del 2022-01-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 011-2022 |
 

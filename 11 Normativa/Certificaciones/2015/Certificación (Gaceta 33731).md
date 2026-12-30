@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33731
 gaceta_fecha: "2015-05-16"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33731 (2015-05-16)|La Gaceta 33731]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33731 (2015-05-16) - Reforma Reglamento de Emisión de Bonos +2|La Gaceta 33731]]"
 paginas: "A. 7 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150516-33731/download"
@@ -21,7 +21,7 @@ huella: "94b830b7a75e870e"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33731 (2015-05-16)\|La Gaceta 33731]] del 2015-05-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33731 (2015-05-16) - Reforma Reglamento de Emisión de Bonos +2\|La Gaceta 33731]] del 2015-05-16 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

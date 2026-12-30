@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 090-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33840
 gaceta_fecha: "2015-09-22"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33840 (2015-09-22)|La Gaceta 33840]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33840 (2015-09-22) - Reserva de información de negociación +1|La Gaceta 33840]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 090-2015 y 092-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150922-33840/download"
@@ -21,7 +21,7 @@ huella: "ece90bd471a0cb48"
 | Tipo de acto | Acuerdo |
 | Número | 090-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33840 (2015-09-22)\|La Gaceta 33840]] del 2015-09-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33840 (2015-09-22) - Reserva de información de negociación +1\|La Gaceta 33840]] del 2015-09-22 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 090-2015 y 092-2015. |
 

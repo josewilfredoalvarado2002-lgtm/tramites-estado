@@ -6,7 +6,7 @@ titulo: "DECRETO No. 52-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37121
 gaceta_fecha: "2026-04-20"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37121 (2026-04-20)|La Gaceta 37121]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37121 (2026-04-20) - Proyecto de Presupuesto Reformulado 2026 +1|La Gaceta 37121]]"
 paginas: "A. 7 - 8"
 sumario: "Decreto No. 52-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260420-37121/download"
@@ -21,7 +21,7 @@ huella: "4ca38e141d4cc4eb"
 | Tipo de acto | Decreto |
 | Número | 52-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37121 (2026-04-20)\|La Gaceta 37121]] del 2026-04-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37121 (2026-04-20) - Proyecto de Presupuesto Reformulado 2026 +1\|La Gaceta 37121]] del 2026-04-20 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 52-2026 |
 

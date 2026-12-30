@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 884-2014"
 emisor: "No consta en la fuente"
 gaceta_numero: 33418
 gaceta_fecha: "2014-05-05"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33418 (2014-05-05)|La Gaceta 33418]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33418 (2014-05-05) - Reglamento Asamblea Oficiales Superiores +1|La Gaceta 33418]]"
 paginas: "A. 1 - 7"
 sumario: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN884-2014 Acuerda: REGLAMENTO INTERNO DE LA ASAMBLEA DE OFICIALES SUPERIORES."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140505-33418/download"
@@ -21,7 +21,7 @@ huella: "7e8460914449558e"
 | Tipo de acto | Acuerdo |
 | Número | 884-2014 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33418 (2014-05-05)\|La Gaceta 33418]] del 2014-05-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33418 (2014-05-05) - Reglamento Asamblea Oficiales Superiores +1\|La Gaceta 33418]] del 2014-05-05 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN884-2014 Acuerda: REGLAMENTO INTERNO DE LA ASAMBLEA DE OFICIALES SUPERIORES. |
 

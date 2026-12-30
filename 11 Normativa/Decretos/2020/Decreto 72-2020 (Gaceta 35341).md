@@ -6,7 +6,7 @@ titulo: "DECRETO No. 72-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35341
 gaceta_fecha: "2020-08-12"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35341 (2020-08-12)|La Gaceta 35341]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35341 (2020-08-12) - Medidas temporales para hemodiálisis +3|La Gaceta 35341]]"
 paginas: "A. 6 - 8"
 sumario: "Decretos Nos. 65-2020, 67-2020, 72-2020, 97-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200812-35341/download"
@@ -21,7 +21,7 @@ huella: "8b5a7dc927640a0d"
 | Tipo de acto | Decreto |
 | Número | 72-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35341 (2020-08-12)\|La Gaceta 35341]] del 2020-08-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35341 (2020-08-12) - Medidas temporales para hemodiálisis +3\|La Gaceta 35341]] del 2020-08-12 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Decretos Nos. 65-2020, 67-2020, 72-2020, 97-2020 |
 

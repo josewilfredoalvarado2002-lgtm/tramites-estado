@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 126-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 36071
 gaceta_fecha: "2022-11-08"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36071 (2022-11-08)|La Gaceta 36071]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36071 (2022-11-08) - Aplicación Acuerdo SAG-283-2022|La Gaceta 36071]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ministerial número 126-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221108-36071/download"
@@ -21,7 +21,7 @@ huella: "ed486fe5cef847b6"
 | Tipo de acto | Acuerdo |
 | Número | 126-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36071 (2022-11-08)\|La Gaceta 36071]] del 2022-11-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36071 (2022-11-08) - Aplicación Acuerdo SAG-283-2022\|La Gaceta 36071]] del 2022-11-08 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número 126-2022 |
 

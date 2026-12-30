@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0016-PE-2011"
 emisor: "Secretaría de Educación"
 gaceta_numero: 32576
 gaceta_fecha: "2011-07-25"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32576 (2011-07-25)|La Gaceta 32576]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32576 (2011-07-25) - Reglamento Ley Educación Pública +12|La Gaceta 32576]]"
 paginas: "A. 5 - 20"
 sumario: "Acuerdo Ejecutivo No. 0016-PE-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110725-32576/download"
@@ -21,7 +21,7 @@ huella: "1d6e91d67d97375d"
 | Tipo de acto | Acuerdo |
 | Número | 0016-PE-2011 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32576 (2011-07-25)\|La Gaceta 32576]] del 2011-07-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32576 (2011-07-25) - Reglamento Ley Educación Pública +12\|La Gaceta 32576]] del 2011-07-25 |
 | Páginas | A. 5 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 0016-PE-2011. |
 

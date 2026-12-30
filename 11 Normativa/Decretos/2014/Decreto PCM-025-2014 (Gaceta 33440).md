@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO PCM-025-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33440
 gaceta_fecha: "2014-05-30"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33440 (2014-05-30)|La Gaceta 33440]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33440 (2014-05-30) - Creación del IDECOAS +4|La Gaceta 33440]]"
 paginas: "A. 12 - 14"
 sumario: "Decretos Ejecutivos Nos. PCM-013-2014, PCM-024-2014 y PCM-025-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140530-33440/download"
@@ -21,7 +21,7 @@ huella: "b20b4157d11c689c"
 | Tipo de acto | Decreto |
 | Número | PCM-025-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33440 (2014-05-30)\|La Gaceta 33440]] del 2014-05-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33440 (2014-05-30) - Creación del IDECOAS +4\|La Gaceta 33440]] del 2014-05-30 |
 | Páginas | A. 12 - 14 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos. PCM-013-2014, PCM-024-2014 y PCM-025-2014 |
 

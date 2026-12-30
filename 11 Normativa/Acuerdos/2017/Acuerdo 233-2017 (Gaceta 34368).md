@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 233-2017"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34368
 gaceta_fecha: "2017-06-19"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34368 (2017-06-19)|La Gaceta 34368]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34368 (2017-06-19) - Reglamento de Ayudas Económicas de SEFIN +5|La Gaceta 34368]]"
 paginas: "A. 12 - 16"
 sumario: "Acuerdos números 322-2017, 233-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170619-34368/download"
@@ -21,7 +21,7 @@ huella: "73bca3b3fc7038d0"
 | Tipo de acto | Acuerdo |
 | Número | 233-2017 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34368 (2017-06-19)\|La Gaceta 34368]] del 2017-06-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34368 (2017-06-19) - Reglamento de Ayudas Económicas de SEFIN +5\|La Gaceta 34368]] del 2017-06-19 |
 | Páginas | A. 12 - 16 |
 | Según el sumario de La Gaceta | Acuerdos números 322-2017, 233-2017 |
 

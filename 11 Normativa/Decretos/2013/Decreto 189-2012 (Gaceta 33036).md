@@ -6,7 +6,7 @@ titulo: "DECRETO NÚMERO 189-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33036
 gaceta_fecha: "2013-01-28"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33036 (2013-01-28)|La Gaceta 33036]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33036 (2013-01-28) - Delegaciones de firma +4|La Gaceta 33036]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 189-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130128-33036/download"
@@ -21,7 +21,7 @@ huella: "3106e450f3a74c54"
 | Tipo de acto | Decreto |
 | Número | 189-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33036 (2013-01-28)\|La Gaceta 33036]] del 2013-01-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33036 (2013-01-28) - Delegaciones de firma +4\|La Gaceta 33036]] del 2013-01-28 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 189-2012 |
 

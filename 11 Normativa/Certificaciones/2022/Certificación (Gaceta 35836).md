@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35836
 gaceta_fecha: "2022-01-31"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35836 (2022-01-31)|La Gaceta 35836]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35836 (2022-01-31) - Personalidad jurídica agua El Achiote|La Gaceta 35836]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220131-35836/download"
@@ -21,7 +21,7 @@ huella: "08244e05cb276c67"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35836 (2022-01-31)\|La Gaceta 35836]] del 2022-01-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35836 (2022-01-31) - Personalidad jurídica agua El Achiote\|La Gaceta 35836]] del 2022-01-31 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Reglamento del Plan de Arbitrios de la 
 emisor: "UNIVERSIDAD DE DEFENSA"
 gaceta_numero: 37264
 gaceta_fecha: "2026-10-07"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37264 (2026-10-07)|La Gaceta 37264]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37264 (2026-10-07) - Plan de Arbitrios Universidad de Defensa|La Gaceta 37264]]"
 paginas: "A. 1 - 24"
 sumario: "Reglamento del Plan de Arbitrios de la Universidad de Defensa de Honduras"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261007-37264/download"
-extraido: "2026-11-14"
-huella: "a01f86814f38aac4"
+extraido: "2026-12-28"
+huella: "d6e4eaea89944921"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Reglamento del Plan de Arbitrios de la Universidad de Defensa de Honduras
@@ -21,7 +21,7 @@ huella: "a01f86814f38aac4"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | UNIVERSIDAD DE DEFENSA |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37264 (2026-10-07)\|La Gaceta 37264]] del 2026-10-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37264 (2026-10-07) - Plan de Arbitrios Universidad de Defensa\|La Gaceta 37264]] del 2026-10-07 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Reglamento del Plan de Arbitrios de la Universidad de Defensa de Honduras |
 
@@ -219,7 +219,7 @@ Incluye: Tasa de matrícula, inducción a la vida universitaria, carnet estudian
 
 L500.00
 
-SCT-004
+SCT-003 SCT-004
 
 Curso propedéutico L250.00
 
@@ -227,11 +227,17 @@ SCT-005
 
 Matrícula por Periodo – estudiantes nacionales de ingreso regular L300.00 SCT-006 Matrícula por Periodo – estudiantes extranjeros de ingreso regular L500.00 Matrícula por Periodo – segunda carrera - estudiantes nacionales egresados de universidades públicas incluyendo UDH.
 
+SCT-007
+
+L400.00
+
 SCT-008
 
 Reingreso de estudiantes nacionales postergados L350.00 SCT-009 Reingreso de estudiantes extranjeros postergados L650.00 SCT-010 Laboratorios y/o Talleres estudiantes nacionales y extranjeros L300.00 Gastos de Graduación Incluye: Derecho de graduación, expediente, alquiler de toga, certificación de estudios, solvencias, emisión de título, gafete y publicación.
 
-Tasa:
+SCT-011
+
+L5,000.00 Tasa:
 
 Nivel de Grado Sistema Cerrado (Licenciaturas e Ingenierías) Ítem Descripción Tarifa SCG-001 Matrícula Inicial I Periodo – estudiantes hondureños de primer ingreso.
 
@@ -247,7 +253,11 @@ L750.00 Matrícula Inicial I Periodo – segunda carrera – estudiantes naciona
 
 Incluye:Tasa de matrícula, inducción a la vida universitaria, carnet estudiantil.
 
-L600.00 Tasa:
+L600.00
+
+SCG-003
+
+Tasa:
 
 Nivel de Grado Sistema Cerrado (Licenciaturas e Ingenierías) SCG-004 Curso propedéutico L300.00 SCG-005 Matrícula por Periodo – estudiantes nacionales de ingreso regular L300.00 SCG-006 Matrícula por Periodo – estudiantes extranjeros de ingreso regular L550.00 SCG-007 Matrícula por Periodo – segunda carrera - estudiantes nacionales egresados de universidades públicas incluyendo UDH.
 
@@ -257,7 +267,9 @@ SCG-008
 
 Reingreso de estudiantes nacionales postergados L400.00 SCG-009 Reingreso de estudiantes extranjeros postergados L700.00 SCG-010 Laboratorios y/o Talleres estudiantes nacionales y extranjeros L300.00 Gastos de Graduación Incluye: Derecho de graduación, expediente, alquiler de toga, certificación de estudios, solvencias, emisión de título, gafete y publicación.
 
-Tasa:
+SCG-011
+
+L7,000.00 Tasa:
 
 Nivel de Posgrado Sistema Cerrado (Especialidad) Ítem Descripción Tarifa SCE-001 Matrícula Inicial – estudiantes hondureños de primer ingreso Incluye: Tasa de matrícula, inducción a la vida universitaria, carnet estudiantil.
 
@@ -273,17 +285,21 @@ SCE-003
 
 Reingreso de estudiantes nacionales L3,500.00 SCE-004 Reingreso de estudiantes extranjeros L6,000.00 SCE-005 Seminarios / Talleres / Laboratorios estudiantes nacionales y extranjeros L500.00 SCE-006 Curso Propedéutico L350.00 SCE-007 Cuotas o mensualidad Art. 10 SCE-008 Defensa de Trabajo de Investigación o Tesis Extraordinaria L1,000.00 SCE-009 Defensa de Trabajo de Investigación o Tesis Extemporánea L1,500.00 Gastos de Graduación Incluye: Derecho de graduación, expediente, alquiler de toga, certificación de estudios, solvencias, emisión de título, gafete y publicación.
 
-Tasa:
+SCE-010
+
+L7,600.00 Tasa:
 
 Nivel de Posgrado Sistema Cerrado (Maestría) Ítem Descripción Tarifa SCM-001 Matrícula Inicial – estudiantes hondureños de primer ingreso Incluye: Tasa de matrícula, inducción a la vida universitaria, carnet estudiantil.
 
-L3,500.00 Incluye: Tasa de matrícula, inducción a la vida universitaria, carnet estudiantil.
+L3,500.00 SCM-002 Matrícula Inicial – estudiantes extranjeros primer ingreso Incluye: Tasa de matrícula, inducción a la vida universitaria, carnet estudiantil.
 
 L6,000.00 Tasa:
 
 Nivel de Posgrado Sistema Cerrado (Maestría) SCM-003 Reingreso de estudiantes nacionales L4,000.00 SCM-004 Reingreso de estudiantes extranjeros L6,500.00 SCM-005 Seminarios / Talleres / Laboratorios estudiantes nacionales y extranjeros L500.00 SCM-006 Curso Propedéutico L400.00 SCM-007 Cuotas o mensualidad Art. 10 SCM-008 Defensa de Trabajo de Investigación o Tesis Extraordinaria L1,500.00 SCM-009 Defensa de Trabajo de Investigación o Tesis Extemporánea L2,000.00 Gastos de Graduación Incluye: Derecho de graduación, expediente, alquiler de toga, certificación de estudios, solvencias, emisión de título, gafete y publicación.
 
-Tasa:
+SCM-010
+
+L8,800.00 Tasa:
 
 Educación Continua Sistema Cerrado (Diplomados, Seminarios, Simposios) Ítem Descripción Tarifa SCC-001 Matrícula estudiantes nacionales y extranjeros L750.00 SCC-002 Cuotas o mensualidad Art. 10 SCC-003 Gastos de clausura Incluye: Certificación de estudios, solvencias, emisión de título.
 
@@ -309,7 +325,7 @@ Incluye: Tasa de matrícula, inducción a la vida universitaria, carnet estudian
 
 L550.00
 
-SAT-004
+SAT-003 SAT-004
 
 Curso propedéutico L250.00
 
@@ -321,11 +337,13 @@ Educación Técnica Sistema Abierto (Técnico Superior, Técnico Universitario o
 
 L400.00
 
-SAT-008
+SAT-007 SAT-008
 
 Reingreso de estudiantes nacionales postergados L400.00 SAT-009 Reingreso de estudiantes extranjeros postergados L700.00 SAT-010 Laboratorios y/o Talleres estudiantes nacionales y extranjeros L300.00 Gastos de Graduación Incluye: Derecho de graduación, expediente, alquiler de toga, certificación de estudios, solvencias, emisión de título, gafete y publicación.
 
-Tasa:
+SAT-011
+
+L5,000.00 Tasa:
 
 Nivel de Grado Sistema Abierto (Licenciaturas) Ítem Descripción Tarifa SAL-001 Matrícula Inicial I Periodo – estudiantes hondureños de primer ingreso.
 
@@ -343,7 +361,7 @@ Incluye:Tasa de matrícula, inducción a la vida universitaria, carnet estudiant
 
 L700.00
 
-SAL-004
+SAL-003 SAL-004
 
 Curso propedéutico L300.00
 
@@ -357,7 +375,9 @@ SAL-008
 
 Reingreso de estudiantes nacionales postergados L400.00 SAL-009 Reingreso de estudiantes extranjeros postergados L700.00 SAL-010 Laboratorios y/o Talleres estudiantes nacionales y extranjeros L300.00 Gastos de Graduación Incluye: Derecho de graduación, expediente, alquiler de toga, certificación de estudios, solvencias, emisión de título, gafete y publicación.
 
-Tasa:
+SAL-011
+
+L7,000.00 Tasa:
 
 Nivel de Grado Sistema Abierto (Ingenierías) Ítem Descripción Tarifa SAI-001 Matrícula Inicial I Periodo – estudiantes hondureños de primer ingreso.
 
@@ -375,7 +395,7 @@ Incluye: Tasa de matrícula, inducción a la vida universitaria, carnet estudian
 
 L900.00
 
-SAI-004
+SAI-003 SAI-004
 
 Curso propedéutico L350.00
 
@@ -389,7 +409,9 @@ SAI-008
 
 Reingreso de estudiantes nacionales postergados L400.00 SAI-009 Reingreso de estudiantes extranjeros postergados L700.00 SAI-010 Laboratorios y/o Talleres estudiantes nacionales y extranjeros L350.00 Gastos de Graduación Incluye: Derecho de graduación, expediente, alquiler de toga, certificación de estudios, solvencias, emisión de título, gafete y publicación.
 
-Tasa:
+SAI-011
+
+L7,000.00 Tasa:
 
 Nivel de Posgrado Sistema Abierto (Especialidad) Ítem Descripción Tarifa SAE-001 Matrícula Inicial – estudiantes hondureños de primer ingreso Incluye: Tasa de matrícula, inducción a la vida universitaria, carnet estudiantil.
 
@@ -407,15 +429,19 @@ Reingreso de estudiantes nacionales L3,500.00 SAE-004 Reingreso de estudiantes e
 
 Nivel de Posgrado Sistema Abierto (Especialidad) Gastos de Graduación Incluye: Derecho de graduación, expediente, alquiler de toga, certificación de estudios, solvencias, emisión de título, gafete y publicación.
 
-Tasa:
+SAE-010
+
+L7,600.00 Tasa:
 
 Nivel de Posgrado Sistema Abierto (Maestría) Ítem Descripción Tarifa SAM-001 Matrícula Inicial – estudiantes hondureños de primer ingreso Incluye: Tasa de matrícula, inducción a la vida universitaria, carnet estudiantil.
 
-L4,100.00 Incluye: Tasa de matrícula, inducción a la vida universitaria, carnet estudiantil.
+L4,100.00 SAM-002 Matrícula Inicial – estudiantes extranjeros primer ingreso Incluye: Tasa de matrícula, inducción a la vida universitaria, carnet estudiantil.
 
 L6,000.00 SAM-003 Reingreso de estudiantes nacionales L4,500.00 SAM-004 Reingreso de estudiantes extranjeros L6,500.00 SAM-005 Seminarios / Talleres / Laboratorios estudiantes nacionales y extranjeros L500.00 SAM-006 Curso Propedéutico L450.00 SAM-007 Cuotas o mensualidad Art. 10 SAM-008 Defensa de Trabajo de Investigación o Tesis Extraordinaria L1,500.00 SAM-009 Defensa de Trabajo de Investigación o Tesis Extemporánea L2,000.00 Gastos de Graduación Incluye: Derecho de graduación, expediente, alquiler de toga, certificación de estudios, solvencias, emisión de título, gafete y publicación.
 
-Tasa:
+SAM-010
+
+L8,800.00 Tasa:
 
 Nivel de Posgrado Sistema Abierto (Doctorado) Ítem Descripción Tarifa SAD-001 Matrícula Inicial – estudiantes hondureños de primer ingreso Incluye: Tasa de matrícula, inducción a la vida universitaria, carnet estudiantil.
 
@@ -697,7 +723,7 @@ Artículo 39.- El presente Plan de Arbitrios deja sin valor y efecto el Plan de 
 
 Dado en la Universidad de Defensa de Honduras, a los 20 días del mes de febrero del año 2026, bajo Acuerdo No 6096-410-2026 del Consejo de Educación Superior (CES).
 
-PRESIDENTE CSU-UDH SECRETARIO CSU-UDH EMPRESA NACIONAL DE ARTES GRÁFICAS CONOCEMOS DEL TEMA, MÁS DE LO QUE IMAGINAS SOBRE REVISTAS BROCHUR VOLANTES BANNER EMPASTAR LIBROS tus ideas, LAs diseñamos y plasmamos el concepto con creatividad y lo imprimimos al formato que mas te guste www.enag.gob.hn Empresa Nacional de Artes Gráficas gaceta digital@enag.gob.hn www.lagaceta.hn Avance Próxima Edición Pendiente Próxima Edición...
+PRESIDENTE CSU-UDH SECRETARIO CSU-UDH EMPRESA NACIONAL DE ARTES GRÁFICAS CONOCEMOS DEL TEMA, MÁS DE LO QUE IMAGINAS SOBRE REVISTAS BROCHUR VOLANTES BANNER EMPASTAR LIBROS tus ideas, LAs diseñamos y plasmamos el concepto con creatividad y lo imprimimos al formato que mas te guste www.enag.gob.hn www.lagaceta.hn Empresa Nacional de Artes Gráficas gaceta digital@enag.gob.hn Avance Próxima Edición Pendiente Próxima Edición...
 
 CENTROS DE DISTRIBUCIÓN:
 

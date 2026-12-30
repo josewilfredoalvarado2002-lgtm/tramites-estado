@@ -6,7 +6,7 @@ titulo: "DECRETO No. 74-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35728
 gaceta_fecha: "2021-09-25"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35728 (2021-09-25)|La Gaceta 35728]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35728 (2021-09-25) - Reforma Decreto 112-2019, Hospital Escuela +1|La Gaceta 35728]]"
 paginas: "A. 1 - 56"
 sumario: "Decretos Nos. 74-2021, 81-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210925-35728/download"
@@ -21,7 +21,7 @@ huella: "a0c0937bdad45bb9"
 | Tipo de acto | Decreto |
 | Número | 74-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35728 (2021-09-25)\|La Gaceta 35728]] del 2021-09-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35728 (2021-09-25) - Reforma Decreto 112-2019, Hospital Escuela +1\|La Gaceta 35728]] del 2021-09-25 |
 | Páginas | A. 1 - 56 |
 | Según el sumario de La Gaceta | Decretos Nos. 74-2021, 81-2021 |
 

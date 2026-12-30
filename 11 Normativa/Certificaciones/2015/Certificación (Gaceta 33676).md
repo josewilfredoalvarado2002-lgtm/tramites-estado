@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "SECRETARÍA DE ESTADO EN LOSDESPACHOS DE DERECHOSHUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33676
 gaceta_fecha: "2015-03-07"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33676 (2015-03-07)|La Gaceta 33676]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33676 (2015-03-07) - Personalidad agua San Lorenzo, Tomalá|La Gaceta 33676]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación No. 1671-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150307-33676/download"
@@ -21,7 +21,7 @@ huella: "337f4884ced4d6ce"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE ESTADO EN LOSDESPACHOS DE DERECHOSHUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33676 (2015-03-07)\|La Gaceta 33676]] del 2015-03-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33676 (2015-03-07) - Personalidad agua San Lorenzo, Tomalá\|La Gaceta 33676]] del 2015-03-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación No. 1671-2014 |
 

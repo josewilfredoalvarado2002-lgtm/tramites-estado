@@ -6,12 +6,12 @@ titulo: "ACUERDO No. 063-2017"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 34303
 gaceta_fecha: "2017-03-30"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34303 (2017-03-30)|La Gaceta 34303]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34303 (2017-03-30) - Contratos de consultoría en emergencia (6)|La Gaceta 34303]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Nos. 063-2017, 064-2017, 065-2017 066-2017, 067-2017, 068-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170330-34303/download"
-extraido: "2026-11-15"
-huella: "af1bacf33fa83350"
+extraido: "2026-12-28"
+huella: "59fd3347ff2e75ab"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 063-2017
@@ -21,11 +21,21 @@ huella: "af1bacf33fa83350"
 | Tipo de acto | Acuerdo |
 | Número | 063-2017 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34303 (2017-03-30)\|La Gaceta 34303]] del 2017-03-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34303 (2017-03-30) - Contratos de consultoría en emergencia (6)\|La Gaceta 34303]] del 2017-03-30 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 063-2017, 064-2017, 065-2017 066-2017, 067-2017, 068-2017 |
 
 ## Texto
+
+Tegucigalpa, M.D.C., 13 Feb., 2017
+
+EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+
+CONSIDERANDO: Que el Presidente de la República en Consejo de Secretarios de Estado, en fecha veintiocho de septiembre del año dos mil dieciséis, emitió el Decreto Ejecutivo Número PCM-069-2016, publicado en el Diario Oficial “La Gaceta” No. 34149, mediante el cual declaró Situación de Emergencia a Nivel de once (11) Departamentos de la República de Honduras.
+
+CONSIDERANDO: Que el Decreto Ejecutivo Número PCM-069-2016, se ejecutará bajo la coordinación de la Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG), con un monto estimado hasta de DOSCIENTOS MILLONES DE LEMPIRAS (L.200,000,000.00). Estos recursos procederán del Fideicomiso para la Reactivación del Sector Agroalimentario y de la Economía de Honduras (FIRSA).
+
+CONSIDERANDO: Que los Contratos suscritos en Situación de Emergencia requieren la aprobación posterior del Presidente de la República.
 
 POR TANTO:
 

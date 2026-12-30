@@ -2,32 +2,34 @@
 tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "406-2017"
-titulo: "Según el sumario de La Gaceta: Acuerdo No. 406-2017"
-emisor: "SECRETARÍA DE AGRICULTURA Y GANADERÍA"
+titulo: "ACUERDO No. 406-2017"
+emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34601
 gaceta_fecha: "2018-03-24"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34601 (2018-03-24)|La Gaceta 34601]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34601 (2018-03-24) - Contrato en estanques de cosecha de agua|La Gaceta 34601]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 406-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180324-34601/download"
-extraido: "2026-11-15"
-huella: "bc63c1de7e036ac6"
+extraido: "2026-12-28"
+huella: "6ac2350ee2e4b6b2"
 ---
 <!-- portal:inicio -->
-# Según el sumario de La Gaceta: Acuerdo No. 406-2017
+# ACUERDO No. 406-2017
 
 | Dato | Valor |
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 406-2017 |
-| Emisor | SECRETARÍA DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34601 (2018-03-24)\|La Gaceta 34601]] del 2018-03-24 |
+| Emisor | Secretaría de Agricultura y Ganadería |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34601 (2018-03-24) - Contrato en estanques de cosecha de agua\|La Gaceta 34601]] del 2018-03-24 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 406-2017 |
 
 ## Texto
 
-y Ganadería Tegucigalpa, M.D.C., 06 Nov. 2017 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+Tegucigalpa, M.D.C., 06 Nov. 2017
+
+EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
 
 CONSIDERANDO: Que el Presidente de la República en Consejo de Secretarios de Estado, en fecha veintiocho de septiembre del año dos mil dieciséis, emitió el Decreto Ejecutivo Número PCM-069-2016, Publicado en el Diario Oficial “La Gaceta” No. 34149, mediante el cual declaró Situación de Emergencia a Nivel de once (11) Departamentos de la República de Honduras.
 

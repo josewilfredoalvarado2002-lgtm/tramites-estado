@@ -6,7 +6,7 @@ titulo: "DECRETO No. 265-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37290
 gaceta_fecha: "2026-11-09"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37290 (2026-11-09)|La Gaceta 37290]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37290 (2026-11-09) - Ley de Traspaso del Terreno San Marcos +11|La Gaceta 37290]]"
 paginas: "A. 33 - 36"
 sumario: "Decreto No. 236-2026, 237-2026, 2382026, 239-2026, 240-2026, 241-2026, 2422026, 243-2026, 248-2026, 249-2026, 2512026, 265-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261109-37290/download"
@@ -21,7 +21,7 @@ huella: "e10956e1dd18089e"
 | Tipo de acto | Decreto |
 | Número | 265-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37290 (2026-11-09)\|La Gaceta 37290]] del 2026-11-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37290 (2026-11-09) - Ley de Traspaso del Terreno San Marcos +11\|La Gaceta 37290]] del 2026-11-09 |
 | Páginas | A. 33 - 36 |
 | Según el sumario de La Gaceta | Decreto No. 236-2026, 237-2026, 2382026, 239-2026, 240-2026, 241-2026, 2422026, 243-2026, 248-2026, 249-2026, 2512026, 265-2026 |
 

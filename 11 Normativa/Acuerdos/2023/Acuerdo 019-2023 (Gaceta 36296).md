@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 019-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE (SIT)"
 gaceta_numero: 36296
 gaceta_fecha: "2023-08-01"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36296 (2023-08-01)|La Gaceta 36296]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36296 (2023-08-01) - Obra de pavimentación, Marale|La Gaceta 36296]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial No. 019-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230801-36296/download"
@@ -21,7 +21,7 @@ huella: "1d3683b3efb7cc8d"
 | Tipo de acto | Acuerdo |
 | Número | 019-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE (SIT) |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36296 (2023-08-01)\|La Gaceta 36296]] del 2023-08-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36296 (2023-08-01) - Obra de pavimentación, Marale\|La Gaceta 36296]] del 2023-08-01 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 019-2023 |
 

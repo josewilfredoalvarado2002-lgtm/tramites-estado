@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. STSS-006-2019"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 34840
 gaceta_fecha: "2019-01-09"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34840 (2019-01-09)|La Gaceta 34840]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34840 (2019-01-09) - Reforma Ley Orgánica del Poder Legislativo +4|La Gaceta 34840]]"
 paginas: "A. 11 - 28"
 sumario: "Acuerdo Ejecutivo No. STSS-006-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190109-34840/download"
@@ -21,7 +21,7 @@ huella: "51511bd05c6efe98"
 | Tipo de acto | Acuerdo |
 | Número | STSS-006-2019 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34840 (2019-01-09)\|La Gaceta 34840]] del 2019-01-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34840 (2019-01-09) - Reforma Ley Orgánica del Poder Legislativo +4\|La Gaceta 34840]] del 2019-01-09 |
 | Páginas | A. 11 - 28 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. STSS-006-2019 |
 

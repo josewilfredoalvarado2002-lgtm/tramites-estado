@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 78-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36889
 gaceta_fecha: "2025-07-14"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36889 (2025-07-14)|La Gaceta 36889]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36889 (2025-07-14) - Reglamento Operativo de Fondos, Niñez +2|La Gaceta 36889]]"
 paginas: "A. 2"
 sumario: "Acuerdos Ejecutivos Nos. 77-2025, 78-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250714-36889/download"
@@ -21,7 +21,7 @@ huella: "2a5bddd5695bead2"
 | Tipo de acto | Acuerdo |
 | Número | 78-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36889 (2025-07-14)\|La Gaceta 36889]] del 2025-07-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36889 (2025-07-14) - Reglamento Operativo de Fondos, Niñez +2\|La Gaceta 36889]] del 2025-07-14 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 77-2025, 78-2025 |
 

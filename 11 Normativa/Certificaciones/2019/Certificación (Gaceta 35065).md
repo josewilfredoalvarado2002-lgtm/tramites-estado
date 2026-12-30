@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 35065
 gaceta_fecha: "2019-10-04"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35065 (2019-10-04)|La Gaceta 35065]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35065 (2019-10-04) - Personalidad agua Quebradona, Ocotepeque|La Gaceta 35065]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191004-35065/download"
@@ -21,7 +21,7 @@ huella: "a3314404b4861a07"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35065 (2019-10-04)\|La Gaceta 35065]] del 2019-10-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35065 (2019-10-04) - Personalidad agua Quebradona, Ocotepeque\|La Gaceta 35065]] del 2019-10-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

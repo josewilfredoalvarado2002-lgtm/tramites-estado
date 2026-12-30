@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO- 025-2018"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34690
 gaceta_fecha: "2018-07-12"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34690 (2018-07-12)|La Gaceta 34690]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34690 (2018-07-12) - Gastos de representación de la AHAC +1|La Gaceta 34690]]"
 paginas: "A. 3 - 104"
 sumario: "Acuerdo S.D.N. No. 008-2018; INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdo número-025-2018; ALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL: Certificación “Acuerdo No. 021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180712-34690/download"
@@ -21,7 +21,7 @@ huella: "cbc6d32ae50362e2"
 | Tipo de acto | Acuerdo |
 | Número | 025-2018 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34690 (2018-07-12)\|La Gaceta 34690]] del 2018-07-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34690 (2018-07-12) - Gastos de representación de la AHAC +1\|La Gaceta 34690]] del 2018-07-12 |
 | Páginas | A. 3 - 104 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 008-2018; INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdo número-025-2018; ALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL: Certificación “Acuerdo No. 021 |
 

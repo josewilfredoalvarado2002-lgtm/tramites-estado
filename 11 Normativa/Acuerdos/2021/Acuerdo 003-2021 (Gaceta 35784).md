@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 003-2021"
 emisor: "SISTEMA NACIONAL DE EMERGENCIAS"
 gaceta_numero: 35784
 gaceta_fecha: "2021-11-29"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35784 (2021-11-29)|La Gaceta 35784]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35784 (2021-11-29) - Reglamento Interno, Sistema de Emergencias +1|La Gaceta 35784]]"
 paginas: "A. 1 - 36"
 sumario: "Acuerdo No. 003-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211129-35784/download"
@@ -21,7 +21,7 @@ huella: "83a6593a0d1961d7"
 | Tipo de acto | Acuerdo |
 | Número | 003-2021 |
 | Emisor | SISTEMA NACIONAL DE EMERGENCIAS |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35784 (2021-11-29)\|La Gaceta 35784]] del 2021-11-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35784 (2021-11-29) - Reglamento Interno, Sistema de Emergencias +1\|La Gaceta 35784]] del 2021-11-29 |
 | Páginas | A. 1 - 36 |
 | Según el sumario de La Gaceta | Acuerdo No. 003-2021 |
 

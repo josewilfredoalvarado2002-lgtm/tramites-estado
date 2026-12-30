@@ -6,7 +6,7 @@ titulo: "DECRETO No. 15-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33095
 gaceta_fecha: "2013-04-10"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33095 (2013-04-10)|La Gaceta 33095]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33095 (2013-04-10) - Venta de inmueble donado +2|La Gaceta 33095]]"
 paginas: "A. 1 - 5"
 sumario: "PODER LEGISLATIVO15-2013 Decreta: Aprobar en todas y cada una de sus partes el ACUERDO No. 000718, que contiene la MODIFICACIÓN No. 3 AL CONTRATO DE CONSULTORÍA PARA LA SUPERVISIÓN DE LASOBRAS DE MEJORAMIENTO Y PAVIMENTACIÓN NUEVA EN EL CAMINO: DOS CAMINOS - EL MILAGRO - EL CRIQUE."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130410-33095/download"
@@ -21,7 +21,7 @@ huella: "c76b72cea4d2ba1a"
 | Tipo de acto | Decreto |
 | Número | 15-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33095 (2013-04-10)\|La Gaceta 33095]] del 2013-04-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33095 (2013-04-10) - Venta de inmueble donado +2\|La Gaceta 33095]] del 2013-04-10 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO15-2013 Decreta: Aprobar en todas y cada una de sus partes el ACUERDO No. 000718, que contiene la MODIFICACIÓN No. 3 AL CONTRATO DE CONSULTORÍA PARA LA SUPERVISIÓN DE LASOBRAS DE MEJORAMIENTO Y PAVIMENTACIÓN NUEVA EN EL CAMINO: DOS CAMINOS - EL MILAGRO - EL CRIQUE. |
 

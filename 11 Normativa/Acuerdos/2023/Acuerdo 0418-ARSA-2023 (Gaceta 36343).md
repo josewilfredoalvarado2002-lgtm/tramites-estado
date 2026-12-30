@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "0418-ARSA-2023"
 titulo: "ACUERDO No. 0418-ARSA-2023"
-emisor: "AGENCIA DE REGULACIÓN SANITARIA ARSA"
+emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36343
 gaceta_fecha: "2023-09-26"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36343 (2023-09-26)|La Gaceta 36343]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36343 (2023-09-26) - Reglamento Sanitario Productos Farmacéuticos|La Gaceta 36343]]"
 paginas: "A. 1 - 60"
 sumario: "Acuerdo No. 0418-ARSA-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230926-36343/download"
-extraido: "2026-11-14"
+extraido: "2026-12-28"
 huella: "c704dc68c913b920"
 ---
 <!-- portal:inicio -->
@@ -20,8 +20,8 @@ huella: "c704dc68c913b920"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 0418-ARSA-2023 |
-| Emisor | AGENCIA DE REGULACIÓN SANITARIA ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36343 (2023-09-26)\|La Gaceta 36343]] del 2023-09-26 |
+| Emisor | Agencia de Regulación Sanitaria ARSA |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36343 (2023-09-26) - Reglamento Sanitario Productos Farmacéuticos\|La Gaceta 36343]] del 2023-09-26 |
 | Páginas | A. 1 - 60 |
 | Según el sumario de La Gaceta | Acuerdo No. 0418-ARSA-2023 |
 

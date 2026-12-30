@@ -6,7 +6,7 @@ titulo: "DECRETO No. 84-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34204
 gaceta_fecha: "2016-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34204 (2016-12-05)|La Gaceta 34204]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34204 (2016-12-05) - Contrato 114-2014 de energía +3|La Gaceta 34204]]"
 paginas: "A. 1 - 62"
 sumario: "Decreto No. 84-2016; SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdos Nos. 487-2016, 488-2016; SECRETARÍA DE FINANZAS: Acuerdo No. 464"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161205-34204/download"
@@ -21,7 +21,7 @@ huella: "5f4ffa1d5ed5bdb3"
 | Tipo de acto | Decreto |
 | Número | 84-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34204 (2016-12-05)\|La Gaceta 34204]] del 2016-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34204 (2016-12-05) - Contrato 114-2014 de energía +3\|La Gaceta 34204]] del 2016-12-05 |
 | Páginas | A. 1 - 62 |
 | Según el sumario de La Gaceta | Decreto No. 84-2016; SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdos Nos. 487-2016, 488-2016; SECRETARÍA DE FINANZAS: Acuerdo No. 464 |
 

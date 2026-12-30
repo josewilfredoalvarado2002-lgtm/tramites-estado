@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-053-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33288
 gaceta_fecha: "2013-11-26"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33288 (2013-11-26)|La Gaceta 33288]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33288 (2013-11-26) - Comisión para Personas Desplazadas +4|La Gaceta 33288]]"
 paginas: "A. 1 - 6"
 sumario: "PODER EJECUTIVOPCM-053-2013 Decreta: Crear la Comisión Interinstitucional para la Protección de las Personas Desplazadas por la Violencia, la cual tendrá como objeto impulsar la formulación depolíticas y la adopción de medidas para la prevención del desplazamiento forzado por laviolencia, así como para la atención, protección y soluciones para las personas desplazadas y sus familiares."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131126-33288/download"
@@ -21,7 +21,7 @@ huella: "8973bd82a7213dde"
 | Tipo de acto | Decreto |
 | Número | PCM-053-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33288 (2013-11-26)\|La Gaceta 33288]] del 2013-11-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33288 (2013-11-26) - Comisión para Personas Desplazadas +4\|La Gaceta 33288]] del 2013-11-26 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | PODER EJECUTIVOPCM-053-2013 Decreta: Crear la Comisión Interinstitucional para la Protección de las Personas Desplazadas por la Violencia, la cual tendrá como objeto impulsar la formulación depolíticas y la adopción de medidas para la prevención del desplazamiento forzado por laviolencia, así como para la atención, protección y soluciones para las personas desplazadas y sus familiares. |
 

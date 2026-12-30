@@ -6,12 +6,12 @@ titulo: "ACUERDO S.D.M. NO. 006-2016"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 34007
 gaceta_fecha: "2016-04-13"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34007 (2016-04-13)|La Gaceta 34007]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34007 (2016-04-13) - Reglamento Fondo de Inversión Militares|La Gaceta 34007]]"
 paginas: "A. 1 - 10"
 sumario: "Acuerdo S.D.M. No. 006-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160413-34007-2/download"
-extraido: "2026-11-15"
-huella: "7a3821868dd4b2b0"
+extraido: "2026-12-28"
+huella: "3c349c270e603466"
 ---
 <!-- portal:inicio -->
 # ACUERDO S.D.M. NO. 006-2016
@@ -21,7 +21,7 @@ huella: "7a3821868dd4b2b0"
 | Tipo de acto | Acuerdo |
 | Número | 006-2016 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34007 (2016-04-13)\|La Gaceta 34007]] del 2016-04-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34007 (2016-04-13) - Reglamento Fondo de Inversión Militares\|La Gaceta 34007]] del 2016-04-13 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Acuerdo S.D.M. No. 006-2016 |
 
@@ -592,6 +592,12 @@ LA CEIBA SAN PEDRO SULA CHOLUTECA
 La Ceiba, Atlántida, Salida a Puerto Cortés, Centro Comercial Choluteca, Choluteca, barrio Solares Nuevos, Ave. Colón, “Los Castaños”. barrio La Esperanza, calle edificio Pina, 2a. planta, Aptos.
 
 Teléfono: 25519910. principal, costado Oeste A-8 y A-9 del Campo AGACH Tel.: 443-4484 Tel.: 782-0881 La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus clientes el servicio en versión digital a nivel nacional e internacional en su página web www.lagaceta.hn Para mayor información llamar al Tel.: 2230-1339 o al correo: gacetadigitalhn@gmail.com Contamos con:
+
+1. Suscripción por seis meses Lps. 1,000.00
+
+2. Suscripción por 1 año Lps. 2,000.00
+
+3. Servicio de consulta en línea.
 
 ## Fuente
 

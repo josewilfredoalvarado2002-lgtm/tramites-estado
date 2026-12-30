@@ -6,7 +6,7 @@ titulo: "DECRETO No. 48-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33738
 gaceta_fecha: "2015-05-25"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33738 (2015-05-25)|La Gaceta 33738]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33738 (2015-05-25) - Contrata de aguas a vapor, Choloma +5|La Gaceta 33738]]"
 paginas: "A. 5 - 21"
 sumario: "Decreto No. 45-2015 y 48-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150525-33738/download"
@@ -21,7 +21,7 @@ huella: "75b5e95e4732db08"
 | Tipo de acto | Decreto |
 | Número | 48-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33738 (2015-05-25)\|La Gaceta 33738]] del 2015-05-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33738 (2015-05-25) - Contrata de aguas a vapor, Choloma +5\|La Gaceta 33738]] del 2015-05-25 |
 | Páginas | A. 5 - 21 |
 | Según el sumario de La Gaceta | Decreto No. 45-2015 y 48-2015. |
 

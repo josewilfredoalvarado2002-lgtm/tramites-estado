@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 002-2011"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 32475
 gaceta_fecha: "2011-03-24"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32475 (2011-03-24)|La Gaceta 32475]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32475 (2011-03-24) - Monitoreo del caracol gigante +2|La Gaceta 32475]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo No. 002-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110324-32475/download"
@@ -21,7 +21,7 @@ huella: "d514a3e9d1833357"
 | Tipo de acto | Acuerdo |
 | Número | 002-2011 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32475 (2011-03-24)\|La Gaceta 32475]] del 2011-03-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32475 (2011-03-24) - Monitoreo del caracol gigante +2\|La Gaceta 32475]] del 2011-03-24 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 002-2011. |
 

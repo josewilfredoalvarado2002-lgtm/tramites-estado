@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 006-2018"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 34598
 gaceta_fecha: "2018-03-21"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34598 (2018-03-21)|La Gaceta 34598]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34598 (2018-03-21) - Condecoraciones del Congreso Nacional +2|La Gaceta 34598]]"
 paginas: "A. 5 - 12"
 sumario: "Acuerdo S.D.N. No. 006-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180321-34598/download"
@@ -21,7 +21,7 @@ huella: "6d91558a338a0172"
 | Tipo de acto | Acuerdo |
 | Número | 006-2018 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34598 (2018-03-21)\|La Gaceta 34598]] del 2018-03-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34598 (2018-03-21) - Condecoraciones del Congreso Nacional +2\|La Gaceta 34598]] del 2018-03-21 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 006-2018 |
 

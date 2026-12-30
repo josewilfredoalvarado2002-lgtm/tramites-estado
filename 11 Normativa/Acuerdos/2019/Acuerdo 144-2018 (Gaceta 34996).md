@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 144-2018"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34996
 gaceta_fecha: "2019-07-15"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34996 (2019-07-15)|La Gaceta 34996]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34996 (2019-07-15) - Subcomisión de Titulación de la Mosquitia +6|La Gaceta 34996]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdos Nos. 055-2018, 144-2018, 145-2018, 153-2018, 085-2018, 088-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190715-34996/download"
@@ -21,7 +21,7 @@ huella: "97ad78f104ee65dc"
 | Tipo de acto | Acuerdo |
 | Número | 144-2018 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34996 (2019-07-15)\|La Gaceta 34996]] del 2019-07-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34996 (2019-07-15) - Subcomisión de Titulación de la Mosquitia +6\|La Gaceta 34996]] del 2019-07-15 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 055-2018, 144-2018, 145-2018, 153-2018, 085-2018, 088-2018 |
 

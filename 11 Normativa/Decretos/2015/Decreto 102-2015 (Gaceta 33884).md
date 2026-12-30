@@ -6,7 +6,7 @@ titulo: "DECRETO No. 102-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33884
 gaceta_fecha: "2015-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33884 (2015-11-16)|La Gaceta 33884]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33884 (2015-11-16) - Convenio de Montreal, transporte aéreo +3|La Gaceta 33884]]"
 paginas: "A. 1 - 10"
 sumario: "Decreto No. 102-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151116-33884-2/download"
@@ -21,7 +21,7 @@ huella: "41d2defb13c935f6"
 | Tipo de acto | Decreto |
 | Número | 102-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33884 (2015-11-16)\|La Gaceta 33884]] del 2015-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33884 (2015-11-16) - Convenio de Montreal, transporte aéreo +3\|La Gaceta 33884]] del 2015-11-16 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Decreto No. 102-2015 |
 

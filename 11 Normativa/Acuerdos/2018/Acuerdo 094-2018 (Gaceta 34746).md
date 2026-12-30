@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 094-2018"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34746
 gaceta_fecha: "2018-09-17"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34746 (2018-09-17)|La Gaceta 34746]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34746 (2018-09-17) - Delegaciones (5)|La Gaceta 34746]]"
 paginas: "A. 7 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180917-34746/download"
@@ -21,7 +21,7 @@ huella: "0ffe33dfeb453d69"
 | Tipo de acto | Acuerdo |
 | Número | 094-2018 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34746 (2018-09-17)\|La Gaceta 34746]] del 2018-09-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34746 (2018-09-17) - Delegaciones (5)\|La Gaceta 34746]] del 2018-09-17 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

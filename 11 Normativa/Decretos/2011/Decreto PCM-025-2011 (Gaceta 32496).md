@@ -6,12 +6,12 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-025-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32496
 gaceta_fecha: "2011-04-19"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32496 (2011-04-19)|La Gaceta 32496]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32496 (2011-04-19) - Instrucción a CONATEL sobre contratos|La Gaceta 32496]]"
 paginas: "A. 1 - 4"
 sumario: "PODER EJECUTIVODECRETO EJECUTIVO NÚMERO PCM-025-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110419-32496/download"
-extraido: "2026-11-15"
-huella: "9d95e24c35f7238d"
+extraido: "2026-12-28"
+huella: "bfaf6f8198079f3e"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO NÚMERO PCM-025-2011
@@ -21,13 +21,21 @@ huella: "9d95e24c35f7238d"
 | Tipo de acto | Decreto |
 | Número | PCM-025-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32496 (2011-04-19)\|La Gaceta 32496]] del 2011-04-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32496 (2011-04-19) - Instrucción a CONATEL sobre contratos\|La Gaceta 32496]] del 2011-04-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER EJECUTIVODECRETO EJECUTIVO NÚMERO PCM-025-2011 |
 
 ## Texto
 
-el desarrollo y evolución tecnológica del Internet ha significado un factor de cambio en la manera y estilo del diario vivir, permitiendo acceder a cualquier información ubicada en cualquier parte del mundo, beneficiando a cualquier sociedad para mejorar su nivel de vida con calidad, con el poder de transformar el uso de la información, el conocimiento y las utilidades que contribuyen al desarrollo económico y social, generando oportunidades para la creación, construcción y preservación de sociedades del conocimiento que integran la Sociedad Global de la Información.
+EL PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA EN CONSEJO DE MINISTROS,
+
+CONSIDERANDO: Que el Presidente de la República tiene a su cargo la suprema dirección y coordinación de la Administración Pública centralizada y descentralizada, la Administración General del Estado y por ende dirigir la política económica y financiera del mismo, pudiendo actuar por sí o en Consejo de Ministros.
+
+CONSIDERANDO: Que es atribución constitucional del Presidente de la República, tomar las medidas que sean necesarias para el mejor funcionamiento de los servicios públicos para cumplir sus fines de progreso social y bienestar general.
+
+CONSIDERANDO: Que es de interés del Estado, la modernización, desarrollo y expansión de los servicios de telecomunicaciones, de manera que satisfagan las necesidades de comunicación de los ciudadanos y provean el sustento necesario para el desarrollo del país.
+
+CONSIDERANDO: Que el Servicio de Internet o Acceso a Redes Informáticas, por su relativo dinamismo y constante innovación tecnológica, además de representar las prestaciones clásicas de ser un medio de información, de comunicación, de difusión de contenidos, de entretenimiento, de aplicaciones interactivas con inmediatez, es actualmente el medio propicio para desarrollar el uso intensivo de las Tecnologías de la Información y la Comunicación (TICs) en beneficio de obtener los servicios de la Sociedad de la Información; consecuentemente, el desarrollo y evolución tecnológica del Internet ha significado un factor de cambio en la manera y estilo del diario vivir, permitiendo acceder a cualquier información ubicada en cualquier parte del mundo, beneficiando a cualquier sociedad para mejorar su nivel de vida con calidad, con el poder de transformar el uso de la información, el conocimiento y las utilidades que contribuyen al desarrollo económico y social, generando oportunidades para la creación, construcción y preservación de sociedades del conocimiento que integran la Sociedad Global de la Información.
 
 CONSIDERANDO: Que en el marco de la iniciativa de la Unión Internacional de Telecomunicaciones (UIT), denominada “Conectar al Mundo”, el Internet se presenta como catalizador para alcanzar las metas de conectividad establecidas en la Cumbre Mundial sobre la Sociedad de la Información y, a su vez, ha determinado la Unión Internacional de Telecomunicaciones (UIT), dentro del marco de esta iniciativa, que “Conectar una Escuela es conectar una Comunidad”, lo cual es posible utilizando las facilidades del Internet en los centros educativos públicos y comunidades ubicadas en zonas rurales, urbano marginales y aisladas, en beneficio de los grupos más vulnerables y menos favorecidos, todo lo cual contribuiría a disminuir la brecha digital existente en estas localidades y la población que las habitan, al facilitarles el acceso a la información a través del uso de las Tecnologías de Información y Comunicación (TICs).
 

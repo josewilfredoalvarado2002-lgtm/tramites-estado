@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN No. ADUANAS-SG-077-2020"
 emisor: "ADMINISTRACIÓN ADUANERA DE HONDURAS"
 gaceta_numero: 35250
 gaceta_fecha: "2020-05-12"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35250 (2020-05-12)|La Gaceta 35250]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35250 (2020-05-12) - Medidas aduaneras por COVID-19|La Gaceta 35250]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación No. Aduanas-SG-077-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200512-35250-2/download"
@@ -21,7 +21,7 @@ huella: "5eade7ba34863e48"
 | Tipo de acto | Certificación |
 | Número | ADUANAS-SG-077-2020 |
 | Emisor | ADMINISTRACIÓN ADUANERA DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35250 (2020-05-12)\|La Gaceta 35250]] del 2020-05-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35250 (2020-05-12) - Medidas aduaneras por COVID-19\|La Gaceta 35250]] del 2020-05-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación No. Aduanas-SG-077-2020 |
 

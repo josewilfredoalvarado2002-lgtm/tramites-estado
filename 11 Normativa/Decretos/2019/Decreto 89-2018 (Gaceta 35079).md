@@ -6,7 +6,7 @@ titulo: "DECRETO No. 89-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 35079
 gaceta_fecha: "2019-10-23"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35079 (2019-10-23)|La Gaceta 35079]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35079 (2019-10-23) - Donación a la Alcaldía de Santa Rita +2|La Gaceta 35079]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos. 89-2018, 134-2018, 85-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191023-35079/download"
@@ -21,7 +21,7 @@ huella: "4c2ff0afda2b8036"
 | Tipo de acto | Decreto |
 | Número | 89-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35079 (2019-10-23)\|La Gaceta 35079]] del 2019-10-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35079 (2019-10-23) - Donación a la Alcaldía de Santa Rita +2\|La Gaceta 35079]] del 2019-10-23 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos. 89-2018, 134-2018, 85-2019 |
 

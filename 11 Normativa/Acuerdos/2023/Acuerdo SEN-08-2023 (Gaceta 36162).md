@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-08-2023"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 36162
 gaceta_fecha: "2023-02-22"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36162 (2023-02-22)|La Gaceta 36162]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36162 (2023-02-22) - Derogación de acuerdos y memorando +3|La Gaceta 36162]]"
 paginas: "A. 16"
 sumario: "Acuerdo No. SEN-08-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230222-36162/download"
@@ -21,7 +21,7 @@ huella: "85e46d8fd7a8162c"
 | Tipo de acto | Acuerdo |
 | Número | SEN-08-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36162 (2023-02-22)\|La Gaceta 36162]] del 2023-02-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36162 (2023-02-22) - Derogación de acuerdos y memorando +3\|La Gaceta 36162]] del 2023-02-22 |
 | Páginas | A. 16 |
 | Según el sumario de La Gaceta | Acuerdo No. SEN-08-2023 |
 

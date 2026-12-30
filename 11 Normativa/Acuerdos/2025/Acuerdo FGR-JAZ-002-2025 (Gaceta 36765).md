@@ -6,7 +6,7 @@ titulo: "ACUERDO No. FGR-JAZ-002-2025"
 emisor: "Ministerio Público"
 gaceta_numero: 36765
 gaceta_fecha: "2025-02-13"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36765 (2025-02-13)|La Gaceta 36765]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36765 (2025-02-13) - Reforma Reglamento Viáticos, Acuerdo FGR|La Gaceta 36765]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo No. FGR-JAZ-002-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250213-36765/download"
@@ -21,7 +21,7 @@ huella: "2a574b45aebb6405"
 | Tipo de acto | Acuerdo |
 | Número | FGR-JAZ-002-2025 |
 | Emisor | Ministerio Público |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36765 (2025-02-13)\|La Gaceta 36765]] del 2025-02-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36765 (2025-02-13) - Reforma Reglamento Viáticos, Acuerdo FGR\|La Gaceta 36765]] del 2025-02-13 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. FGR-JAZ-002-2025 |
 

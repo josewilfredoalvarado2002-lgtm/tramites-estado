@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. 002-2018."
 emisor: "SECRETARÍA DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34539
 gaceta_fecha: "2018-01-11"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34539 (2018-01-11)|La Gaceta 34539]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34539 (2018-01-11) - Pesca artesanal en Laguna de Guaimoreto|La Gaceta 34539]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 002-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180111-34539/download"
-extraido: "2026-11-15"
-huella: "125ee600633c1350"
+extraido: "2026-12-28"
+huella: "8a2bc18ac74180c7"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo No. 002-2018.
@@ -21,13 +21,13 @@ huella: "125ee600633c1350"
 | Tipo de acto | Acuerdo |
 | Número | 002-2018 |
 | Emisor | SECRETARÍA DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34539 (2018-01-11)\|La Gaceta 34539]] del 2018-01-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34539 (2018-01-11) - Pesca artesanal en Laguna de Guaimoreto\|La Gaceta 34539]] del 2018-01-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 002-2018. |
 
 ## Texto
 
-y Ganadería acuerdo No. 002-2018 Tegucigalpa, M.D.C., 02 enero, 2018.
+Secretaría de Agricultura y Ganadería acuerdo No. 002-2018 Tegucigalpa, M.D.C., 02 enero, 2018.
 
 EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA
 

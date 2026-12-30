@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO 012-2019"
 emisor: "Presidencia"
 gaceta_numero: 35133
 gaceta_fecha: "2019-12-26"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35133 (2019-12-26)|La Gaceta 35133]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35133 (2019-12-26) - SENPRENDE en el CONAPROHM +4|La Gaceta 35133]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto Ejecutivo 012-2019 Acuerdo Ejecutivo No. 064-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191226-35133/download"
@@ -21,7 +21,7 @@ huella: "0aced162abac26ce"
 | Tipo de acto | Decreto |
 | Número | 012-2019 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35133 (2019-12-26)\|La Gaceta 35133]] del 2019-12-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35133 (2019-12-26) - SENPRENDE en el CONAPROHM +4\|La Gaceta 35133]] del 2019-12-26 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo 012-2019 Acuerdo Ejecutivo No. 064-2019 |
 

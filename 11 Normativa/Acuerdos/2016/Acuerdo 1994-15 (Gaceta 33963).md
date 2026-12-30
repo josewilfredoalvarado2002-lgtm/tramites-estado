@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1994-15"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33963
 gaceta_fecha: "2016-02-18"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33963 (2016-02-18)|La Gaceta 33963]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33963 (2016-02-18) - Contrato de energía Río Quilio 1 +2|La Gaceta 33963]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No.1994-15"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160218-33963/download"
@@ -21,7 +21,7 @@ huella: "a87898646be90d2e"
 | Tipo de acto | Acuerdo |
 | Número | 1994-15 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33963 (2016-02-18)\|La Gaceta 33963]] del 2016-02-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33963 (2016-02-18) - Contrato de energía Río Quilio 1 +2\|La Gaceta 33963]] del 2016-02-18 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No.1994-15 |
 

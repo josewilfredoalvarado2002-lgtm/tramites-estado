@@ -6,7 +6,7 @@ titulo: "DECRETO No. 134-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35822
 gaceta_fecha: "2022-01-14"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35822 (2022-01-14)|La Gaceta 35822]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35822 (2022-01-14) - Convenio FUNDANIQUEM, segundo nivel +6|La Gaceta 35822]]"
 paginas: "A. 3 - 12"
 sumario: "Decreto No. 87-2021, 134-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220114-35822/download"
@@ -21,7 +21,7 @@ huella: "16b286ef9fffed3f"
 | Tipo de acto | Decreto |
 | Número | 134-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35822 (2022-01-14)\|La Gaceta 35822]] del 2022-01-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35822 (2022-01-14) - Convenio FUNDANIQUEM, segundo nivel +6\|La Gaceta 35822]] del 2022-01-14 |
 | Páginas | A. 3 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 87-2021, 134-2021 |
 

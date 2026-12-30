@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 00409"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34185
 gaceta_fecha: "2016-11-12"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34185 (2016-11-12)|La Gaceta 34185]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34185 (2016-11-12) - Bancos de materiales, Santa Elena-Choluteca +2|La Gaceta 34185]]"
 paginas: "A. 2 - 8"
 sumario: "Acuerdo No. 00409"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161112-34185/download"
@@ -21,7 +21,7 @@ huella: "e098c90679294a1c"
 | Tipo de acto | Acuerdo |
 | Número | 00409 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34185 (2016-11-12)\|La Gaceta 34185]] del 2016-11-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34185 (2016-11-12) - Bancos de materiales, Santa Elena-Choluteca +2\|La Gaceta 34185]] del 2016-11-12 |
 | Páginas | A. 2 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 00409 |
 

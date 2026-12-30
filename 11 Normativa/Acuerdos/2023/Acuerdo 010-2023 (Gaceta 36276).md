@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 010-2023"
 emisor: "PODER JUDICIAL"
 gaceta_numero: 36276
 gaceta_fecha: "2023-07-08"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36276 (2023-07-08)|La Gaceta 36276]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36276 (2023-07-08) - Manual de Identidad Marca, Poder Judicial +2|La Gaceta 36276]]"
 paginas: "A. 7 - 12"
 sumario: "Acuerdo No. CSJ-003-2023; INSTITUTO DE PREVISIÓN SOCIAL DE LOS EMPLEADOS DE LA UNIVERSIDAD NACIONAL AUTÓNOMA DE HONDURAS INPREUNAH: CertificaciónINSTITUTO NACIONAL DE CONSERVACIÓN FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE ICF: Acuerdo No. 010-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230708-36276/download"
@@ -21,7 +21,7 @@ huella: "9e81044ae19ced87"
 | Tipo de acto | Acuerdo |
 | Número | 010-2023 |
 | Emisor | PODER JUDICIAL |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36276 (2023-07-08)\|La Gaceta 36276]] del 2023-07-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36276 (2023-07-08) - Manual de Identidad Marca, Poder Judicial +2\|La Gaceta 36276]] del 2023-07-08 |
 | Páginas | A. 7 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. CSJ-003-2023; INSTITUTO DE PREVISIÓN SOCIAL DE LOS EMPLEADOS DE LA UNIVERSIDAD NACIONAL AUTÓNOMA DE HONDURAS INPREUNAH: CertificaciónINSTITUTO NACIONAL DE CONSERVACIÓN FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE ICF: Acuerdo No. 010-2023 |
 

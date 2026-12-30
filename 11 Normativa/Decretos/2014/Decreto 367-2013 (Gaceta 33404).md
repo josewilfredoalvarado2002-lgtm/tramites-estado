@@ -6,7 +6,7 @@ titulo: "DECRETO No. 367-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33404
 gaceta_fecha: "2014-04-12"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33404 (2014-04-12)|La Gaceta 33404]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33404 (2014-04-12) - Acuerdo de Inversiones con Kuwait|La Gaceta 33404]]"
 paginas: "A. 1 - 8"
 sumario: "PODER LEGISLATIVO367-2013Decreta: Aprobar en todas y cada una de sus partes el ACUERDO EJECUTIVONÚMERO 02-DGTC de fecha 15 de enero de 2013, emitido por la Presidenciade la República por medio de la Secretaría de Estado en el Despacho de RelacionesExteriores."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140412-33404/download"
@@ -21,7 +21,7 @@ huella: "d5bdb6fe7a7448ba"
 | Tipo de acto | Decreto |
 | Número | 367-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33404 (2014-04-12)\|La Gaceta 33404]] del 2014-04-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33404 (2014-04-12) - Acuerdo de Inversiones con Kuwait\|La Gaceta 33404]] del 2014-04-12 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO367-2013Decreta: Aprobar en todas y cada una de sus partes el ACUERDO EJECUTIVONÚMERO 02-DGTC de fecha 15 de enero de 2013, emitido por la Presidenciade la República por medio de la Secretaría de Estado en el Despacho de RelacionesExteriores. |
 

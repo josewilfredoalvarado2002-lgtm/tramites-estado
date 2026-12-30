@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-030-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33764
 gaceta_fecha: "2015-06-24"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33764 (2015-06-24)|La Gaceta 33764]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33764 (2015-06-24) - Reglamento Venta de Mercancías Caídas +4|La Gaceta 33764]]"
 paginas: "A. 9 - 10"
 sumario: "Decretos Ejecutivos Nos.: 006-2015, PCM-020-2015, PCM-030-2015 y Acuerdo Ejecutivo Número 050-A-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150624-33764/download"
@@ -21,7 +21,7 @@ huella: "8931ef321bf596f9"
 | Tipo de acto | Decreto |
 | Número | PCM-030-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33764 (2015-06-24)\|La Gaceta 33764]] del 2015-06-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33764 (2015-06-24) - Reglamento Venta de Mercancías Caídas +4\|La Gaceta 33764]] del 2015-06-24 |
 | Páginas | A. 9 - 10 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.: 006-2015, PCM-020-2015, PCM-030-2015 y Acuerdo Ejecutivo Número 050-A-2014 |
 

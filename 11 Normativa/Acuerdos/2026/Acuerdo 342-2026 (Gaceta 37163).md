@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 342-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37163
 gaceta_fecha: "2026-06-09"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37163 (2026-06-09)|La Gaceta 37163]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37163 (2026-06-09) - Estrategia Nacional de Transparencia +5|La Gaceta 37163]]"
 paginas: "A. 30"
 sumario: "Decreto Ejecutivo Número PCM-011-2026Acuerdos Ejecutivos Nos. 339-2026, 340-2026, 341-2026, 342-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260609-37163/download"
@@ -21,7 +21,7 @@ huella: "5afca90e1e91c94b"
 | Tipo de acto | Acuerdo |
 | Número | 342-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37163 (2026-06-09)\|La Gaceta 37163]] del 2026-06-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37163 (2026-06-09) - Estrategia Nacional de Transparencia +5\|La Gaceta 37163]] del 2026-06-09 |
 | Páginas | A. 30 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-011-2026Acuerdos Ejecutivos Nos. 339-2026, 340-2026, 341-2026, 342-2026 |
 

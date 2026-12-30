@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 375-D-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 36026
 gaceta_fecha: "2022-09-12"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36026 (2022-09-12)|La Gaceta 36026]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36026 (2022-09-12) - Crédito de emergencia al Gobierno +2|La Gaceta 36026]]"
 paginas: "A. 13 - 16"
 sumario: "Acuerdo Ejecutivo número 375-D-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220912-36026/download"
@@ -21,7 +21,7 @@ huella: "36d7b0eee40cdf4e"
 | Tipo de acto | Acuerdo |
 | Número | 375-D-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36026 (2022-09-12)\|La Gaceta 36026]] del 2022-09-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36026 (2022-09-12) - Crédito de emergencia al Gobierno +2\|La Gaceta 36026]] del 2022-09-12 |
 | Páginas | A. 13 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 375-D-2022 |
 

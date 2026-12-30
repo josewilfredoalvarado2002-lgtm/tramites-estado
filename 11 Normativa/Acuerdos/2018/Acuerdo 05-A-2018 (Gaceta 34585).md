@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 05-A-2018"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 34585
 gaceta_fecha: "2018-03-06"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34585 (2018-03-06)|La Gaceta 34585]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34585 (2018-03-06) - Revalidación del Pasaporte Corriente +3|La Gaceta 34585]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 05-A-2018, Acuerdo Ejecutivo No. 065-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180306-34585/download"
@@ -21,7 +21,7 @@ huella: "fa8b3c5d7599b152"
 | Tipo de acto | Acuerdo |
 | Número | 05-A-2018 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34585 (2018-03-06)\|La Gaceta 34585]] del 2018-03-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34585 (2018-03-06) - Revalidación del Pasaporte Corriente +3\|La Gaceta 34585]] del 2018-03-06 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 05-A-2018, Acuerdo Ejecutivo No. 065-2018 |
 

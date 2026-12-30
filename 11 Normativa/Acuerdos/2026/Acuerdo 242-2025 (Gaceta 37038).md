@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 242-2025"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 37038
 gaceta_fecha: "2026-01-08"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37038 (2026-01-08)|La Gaceta 37038]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37038 (2026-01-08) - Préstamo CAF|La Gaceta 37038]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo Número 242-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260108-37038/download"
@@ -21,7 +21,7 @@ huella: "cc4ffe3a40d4de66"
 | Tipo de acto | Acuerdo |
 | Número | 242-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37038 (2026-01-08)\|La Gaceta 37038]] del 2026-01-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37038 (2026-01-08) - Préstamo CAF\|La Gaceta 37038]] del 2026-01-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 242-2025 |
 

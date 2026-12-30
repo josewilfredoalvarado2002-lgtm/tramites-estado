@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 042-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35488
 gaceta_fecha: "2021-01-15"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35488 (2021-01-15)|La Gaceta 35488]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35488 (2021-01-15) - Apertura de dependencias y servicios +2|La Gaceta 35488]]"
 paginas: "A. 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210115-35488/download"
@@ -21,7 +21,7 @@ huella: "1e257b62198d4dbc"
 | Tipo de acto | Acuerdo |
 | Número | 042-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35488 (2021-01-15)\|La Gaceta 35488]] del 2021-01-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35488 (2021-01-15) - Apertura de dependencias y servicios +2\|La Gaceta 35488]] del 2021-01-15 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 02-2018"
 emisor: "SECRETARÍA DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34724
 gaceta_fecha: "2018-08-21"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34724 (2018-08-21)|La Gaceta 34724]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34724 (2018-08-21) - Cartera de proyectos, pobreza extrema +3|La Gaceta 34724]]"
 paginas: "A. 23 - 24"
 sumario: "Acuerdos Nos. 139-2018 y 140-2018.SECRETARÍA DE TURISMO: Acuerdo No. 02-2018.PODER EJECUTIVO: Decreto Ejecutivo número 012-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180821-34724/download"
@@ -21,7 +21,7 @@ huella: "34f2cb55702d158d"
 | Tipo de acto | Acuerdo |
 | Número | 02-2018 |
 | Emisor | SECRETARÍA DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34724 (2018-08-21)\|La Gaceta 34724]] del 2018-08-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34724 (2018-08-21) - Cartera de proyectos, pobreza extrema +3\|La Gaceta 34724]] del 2018-08-21 |
 | Páginas | A. 23 - 24 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 139-2018 y 140-2018.SECRETARÍA DE TURISMO: Acuerdo No. 02-2018.PODER EJECUTIVO: Decreto Ejecutivo número 012-2018 |
 

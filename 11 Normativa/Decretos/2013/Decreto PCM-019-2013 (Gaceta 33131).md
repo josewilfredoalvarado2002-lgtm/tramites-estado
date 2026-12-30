@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-019-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33131
 gaceta_fecha: "2013-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33131 (2013-05-23)|La Gaceta 33131]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33131 (2013-05-23) - Reforma Decreto 229-2011 +10|La Gaceta 33131]]"
 paginas: "A. 3 - 6"
 sumario: "Decreto Ejecutivo Número PCM-019-2013.Acuerdos Ejecutivos Números: 008-2013 y 009-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130523-33131/download"
@@ -21,7 +21,7 @@ huella: "9452c581dabf34ce"
 | Tipo de acto | Decreto |
 | Número | PCM-019-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33131 (2013-05-23)\|La Gaceta 33131]] del 2013-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33131 (2013-05-23) - Reforma Decreto 229-2011 +10\|La Gaceta 33131]] del 2013-05-23 |
 | Páginas | A. 3 - 6 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-019-2013.Acuerdos Ejecutivos Números: 008-2013 y 009-2013. |
 

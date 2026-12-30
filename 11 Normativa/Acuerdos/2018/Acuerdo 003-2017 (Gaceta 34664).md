@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 003-2017"
 emisor: "Agencia de Regulación Sanitaria"
 gaceta_numero: 34664
 gaceta_fecha: "2018-06-12"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34664 (2018-06-12)|La Gaceta 34664]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34664 (2018-06-12) - Delegación de firmas +2|La Gaceta 34664]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo No. 003-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180612-34664/download"
@@ -21,7 +21,7 @@ huella: "cf615553f40f748d"
 | Tipo de acto | Acuerdo |
 | Número | 003-2017 |
 | Emisor | Agencia de Regulación Sanitaria |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34664 (2018-06-12)\|La Gaceta 34664]] del 2018-06-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34664 (2018-06-12) - Delegación de firmas +2\|La Gaceta 34664]] del 2018-06-12 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 003-2017 |
 

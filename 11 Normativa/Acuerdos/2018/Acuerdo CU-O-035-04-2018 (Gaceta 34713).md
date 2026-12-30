@@ -6,7 +6,7 @@ titulo: "ACUERDO No. CU-O-035-04-2018"
 emisor: "UNIVERSIDAD NACIONAL AUTÓNOMA DE HONDURAS (UNAH)"
 gaceta_numero: 34713
 gaceta_fecha: "2018-08-08"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34713 (2018-08-08)|La Gaceta 34713]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34713 (2018-08-08) - Reforma Reglamento de Admisión de la UNAH +3|La Gaceta 34713]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos. CU-O-035-04-2018 y CU-O067-05-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180808-34713/download"
@@ -21,7 +21,7 @@ huella: "53d5827136522352"
 | Tipo de acto | Acuerdo |
 | Número | CU-O-035-04-2018 |
 | Emisor | UNIVERSIDAD NACIONAL AUTÓNOMA DE HONDURAS (UNAH) |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34713 (2018-08-08)\|La Gaceta 34713]] del 2018-08-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34713 (2018-08-08) - Reforma Reglamento de Admisión de la UNAH +3\|La Gaceta 34713]] del 2018-08-08 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. CU-O-035-04-2018 y CU-O067-05-2018. |
 

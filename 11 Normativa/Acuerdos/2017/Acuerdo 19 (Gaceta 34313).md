@@ -6,12 +6,12 @@ titulo: "ACUERDO No. 19"
 emisor: "Dirección de Niñez Adolescencia y Familia DINAF"
 gaceta_numero: 34313
 gaceta_fecha: "2017-04-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34313 (2017-04-11)|La Gaceta 34313]]"
-paginas: "A. 4 - 5"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34313 (2017-04-11) - Bancos de materiales, COVIHONDURAS +2|La Gaceta 34313]]"
+paginas: "A. 4 - 6"
 sumario: "Acuerdo 0119"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170411-34313/download"
-extraido: "2026-11-15"
-huella: "19da38b18a950e1d"
+extraido: "2026-12-28"
+huella: "8f72c654b4fbb20c"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 19
@@ -21,8 +21,8 @@ huella: "19da38b18a950e1d"
 | Tipo de acto | Acuerdo |
 | Número | 19 |
 | Emisor | Dirección de Niñez Adolescencia y Familia DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34313 (2017-04-11)\|La Gaceta 34313]] del 2017-04-11 |
-| Páginas | A. 4 - 5 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34313 (2017-04-11) - Bancos de materiales, COVIHONDURAS +2\|La Gaceta 34313]] del 2017-04-11 |
+| Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Acuerdo 0119 |
 
 ## Texto
@@ -61,7 +61,7 @@ Directora Ejecutiva
 
 MONICA HIDALGO WELCHEZ
 
-Secretaria General,
+Secretaria General, Secretaría de Derechos Humanos, Justicia, Gobernación y Descentralización
 
 ## Fuente
 

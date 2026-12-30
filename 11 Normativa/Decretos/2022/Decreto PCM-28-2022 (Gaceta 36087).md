@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-28-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36087
 gaceta_fecha: "2022-11-26"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36087 (2022-11-26)|La Gaceta 36087]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36087 (2022-11-26) - Asignación de Programas y Proyectos +2|La Gaceta 36087]]"
 paginas: "A. 1 - 6"
 sumario: "Decreto Ejecutivo número PCM-28-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221126-36087/download"
@@ -21,7 +21,7 @@ huella: "4adbdb930b396656"
 | Tipo de acto | Decreto |
 | Número | PCM-28-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36087 (2022-11-26)\|La Gaceta 36087]] del 2022-11-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36087 (2022-11-26) - Asignación de Programas y Proyectos +2\|La Gaceta 36087]] del 2022-11-26 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-28-2022 |
 

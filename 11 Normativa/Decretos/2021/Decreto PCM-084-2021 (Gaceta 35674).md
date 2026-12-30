@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-084-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35674
 gaceta_fecha: "2021-08-01"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35674 (2021-08-01)|La Gaceta 35674]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35674 (2021-08-01) - Prórroga de restricción de derechos|La Gaceta 35674]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-084-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210801-35674/download"
@@ -21,7 +21,7 @@ huella: "4d6a7a9e1924e4ea"
 | Tipo de acto | Decreto |
 | Número | PCM-084-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35674 (2021-08-01)\|La Gaceta 35674]] del 2021-08-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35674 (2021-08-01) - Prórroga de restricción de derechos\|La Gaceta 35674]] del 2021-08-01 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-084-2021 |
 

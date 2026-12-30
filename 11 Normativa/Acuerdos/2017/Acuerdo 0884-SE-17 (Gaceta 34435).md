@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0884-SE-17"
 emisor: "Secretaría de Educación"
 gaceta_numero: 34435
 gaceta_fecha: "2017-09-05"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34435 (2017-09-05)|La Gaceta 34435]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34435 (2017-09-05) - Reglamento de bienes de Educación +2|La Gaceta 34435]]"
 paginas: "A. 2 - 12"
 sumario: "Acuerdo No. 0884-SE-17"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170905-34435/download"
@@ -21,7 +21,7 @@ huella: "2a624d33807a4912"
 | Tipo de acto | Acuerdo |
 | Número | 0884-SE-17 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34435 (2017-09-05)\|La Gaceta 34435]] del 2017-09-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34435 (2017-09-05) - Reglamento de bienes de Educación +2\|La Gaceta 34435]] del 2017-09-05 |
 | Páginas | A. 2 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 0884-SE-17 |
 

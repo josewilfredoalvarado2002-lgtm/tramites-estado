@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SETRASS-227-2026"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 37132
 gaceta_fecha: "2026-05-04"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37132 (2026-05-04)|La Gaceta 37132]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37132 (2026-05-04) - Unidad de Tesorería +1|La Gaceta 37132]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdo No. SETRASS-227-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260504-37132/download"
@@ -21,7 +21,7 @@ huella: "bed6cbfbfbbf3811"
 | Tipo de acto | Acuerdo |
 | Número | SETRASS-227-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37132 (2026-05-04)\|La Gaceta 37132]] del 2026-05-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37132 (2026-05-04) - Unidad de Tesorería +1\|La Gaceta 37132]] del 2026-05-04 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. SETRASS-227-2026 |
 

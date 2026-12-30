@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 026-2023"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRES (ICF)"
 gaceta_numero: 36446
 gaceta_fecha: "2024-01-29"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36446 (2024-01-29)|La Gaceta 36446]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36446 (2024-01-29) - Límites, Parque Nacional Pico Bonito +1|La Gaceta 36446]]"
 paginas: "A. 1 - 13"
 sumario: "Acuerdos No. 026-2023, No. 028-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240129-36446/download"
@@ -21,7 +21,7 @@ huella: "ec5fa8c0d345ec65"
 | Tipo de acto | Acuerdo |
 | Número | 026-2023 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRES (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36446 (2024-01-29)\|La Gaceta 36446]] del 2024-01-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36446 (2024-01-29) - Límites, Parque Nacional Pico Bonito +1\|La Gaceta 36446]] del 2024-01-29 |
 | Páginas | A. 1 - 13 |
 | Según el sumario de La Gaceta | Acuerdos No. 026-2023, No. 028-2023 |
 

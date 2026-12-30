@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1536-A-2010"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32421
 gaceta_fecha: "2011-01-20"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32421 (2011-01-20)|La Gaceta 32421]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32421 (2011-01-20) - Pavimentación Los Próceres, La Ceiba +4|La Gaceta 32421]]"
 paginas: "A. 10"
 sumario: "Acuerdos Nos.: 213-A-2010, 1534-2010y 1536-A-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110120-32421/download"
@@ -21,7 +21,7 @@ huella: "a4e3b13d1b242093"
 | Tipo de acto | Acuerdo |
 | Número | 1536-A-2010 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32421 (2011-01-20)\|La Gaceta 32421]] del 2011-01-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32421 (2011-01-20) - Pavimentación Los Próceres, La Ceiba +4\|La Gaceta 32421]] del 2011-01-20 |
 | Páginas | A. 10 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 213-A-2010, 1534-2010y 1536-A-2010. |
 

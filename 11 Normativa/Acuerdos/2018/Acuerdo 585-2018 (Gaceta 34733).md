@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 585-2018"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34733
 gaceta_fecha: "2018-08-31"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34733 (2018-08-31)|La Gaceta 34733]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34733 (2018-08-31) - Fideicomiso de INVEST-Honduras +2|La Gaceta 34733]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 585-2018; PODER EJECUTIVO: Decreto Ejecutivo número PCM-056-2018, 057-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180831-34733/download"
@@ -21,7 +21,7 @@ huella: "186be89ae78951a4"
 | Tipo de acto | Acuerdo |
 | Número | 585-2018 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34733 (2018-08-31)\|La Gaceta 34733]] del 2018-08-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34733 (2018-08-31) - Fideicomiso de INVEST-Honduras +2\|La Gaceta 34733]] del 2018-08-31 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 585-2018; PODER EJECUTIVO: Decreto Ejecutivo número PCM-056-2018, 057-2018 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33795
 gaceta_fecha: "2015-07-30"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33795 (2015-07-30)|La Gaceta 33795]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33795 (2015-07-30) - Nombramientos +1|La Gaceta 33795]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150730-33795/download"
@@ -21,7 +21,7 @@ huella: "ca855d38a6faf522"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33795 (2015-07-30)\|La Gaceta 33795]] del 2015-07-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33795 (2015-07-30) - Nombramientos +1\|La Gaceta 33795]] del 2015-07-30 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

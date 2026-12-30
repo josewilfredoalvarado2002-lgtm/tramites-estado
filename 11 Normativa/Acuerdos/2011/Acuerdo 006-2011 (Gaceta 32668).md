@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 006-2011"
 emisor: "Secretaría de Recursos Naturales y Ambiente"
 gaceta_numero: 32668
 gaceta_fecha: "2011-11-14"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32668 (2011-11-14)|La Gaceta 32668]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32668 (2011-11-14) - Apoyo a contratos de energía renovable +1|La Gaceta 32668]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo Número 006-2011.SECRETARÍA DE ESTADO EN ELDESPACHO DE OBRAS PÚBLICAS,TRANSPORTE Y VIVIENDA"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111114-32668/download"
@@ -21,7 +21,7 @@ huella: "4612be8384b06479"
 | Tipo de acto | Acuerdo |
 | Número | 006-2011 |
 | Emisor | Secretaría de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32668 (2011-11-14)\|La Gaceta 32668]] del 2011-11-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32668 (2011-11-14) - Apoyo a contratos de energía renovable +1\|La Gaceta 32668]] del 2011-11-14 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 006-2011.SECRETARÍA DE ESTADO EN ELDESPACHO DE OBRAS PÚBLICAS,TRANSPORTE Y VIVIENDA |
 

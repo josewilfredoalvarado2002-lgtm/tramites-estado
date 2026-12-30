@@ -6,7 +6,7 @@ titulo: "DECRETO No. 138-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35161
 gaceta_fecha: "2020-01-29"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35161 (2020-01-29)|La Gaceta 35161]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35161 (2020-01-29) - Préstamo a Municipalidad de Goascorán +1|La Gaceta 35161]]"
 paginas: "A. 31 - 32"
 sumario: "Decreto No. 138-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200129-35161/download"
@@ -21,7 +21,7 @@ huella: "ad39abd7eedb2dce"
 | Tipo de acto | Decreto |
 | Número | 138-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35161 (2020-01-29)\|La Gaceta 35161]] del 2020-01-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35161 (2020-01-29) - Préstamo a Municipalidad de Goascorán +1\|La Gaceta 35161]] del 2020-01-29 |
 | Páginas | A. 31 - 32 |
 | Según el sumario de La Gaceta | Decreto No. 138-2019 |
 

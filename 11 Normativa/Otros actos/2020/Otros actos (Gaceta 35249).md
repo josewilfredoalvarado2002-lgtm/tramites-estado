@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Fe de Errata"
 emisor: "SECRETARÍA DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL"
 gaceta_numero: 35249
 gaceta_fecha: "2020-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35249 (2020-05-11)|La Gaceta 35249]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35249 (2020-05-11) - Fe de errata, reconocimiento de estudios|La Gaceta 35249]]"
 paginas: "A. 1 - 4"
 sumario: "Fe de Errata"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200511-35249/download"
@@ -21,7 +21,7 @@ huella: "134d1b77c7c95e63"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35249 (2020-05-11)\|La Gaceta 35249]] del 2020-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35249 (2020-05-11) - Fe de errata, reconocimiento de estudios\|La Gaceta 35249]] del 2020-05-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Fe de Errata |
 

@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 001-2023-CP/CN"
 emisor: "Poder Legislativo"
 gaceta_numero: 36372
 gaceta_fecha: "2023-11-01"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36372 (2023-11-01)|La Gaceta 36372]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36372 (2023-11-01) - Año de Refundación del Sistema Educativo +1|La Gaceta 36372]]"
 paginas: "A. 7 - 8"
 sumario: "Resolución No. 001-2023-CP/CN"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231101-36372/download"
@@ -21,7 +21,7 @@ huella: "4dd5a30e0cb9cf26"
 | Tipo de acto | Resolución |
 | Número | 001-2023-CP/CN |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36372 (2023-11-01)\|La Gaceta 36372]] del 2023-11-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36372 (2023-11-01) - Año de Refundación del Sistema Educativo +1\|La Gaceta 36372]] del 2023-11-01 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Resolución No. 001-2023-CP/CN |
 

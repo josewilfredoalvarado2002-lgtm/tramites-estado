@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 031-2019"
 emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria"
 gaceta_numero: 34994
 gaceta_fecha: "2019-07-12"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34994 (2019-07-12)|La Gaceta 34994]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34994 (2019-07-12) - Renuncias de funcionarios +5|La Gaceta 34994]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo número 031-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190712-34994/download"
@@ -21,7 +21,7 @@ huella: "0499a047ca0bfb30"
 | Tipo de acto | Acuerdo |
 | Número | 031-2019 |
 | Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34994 (2019-07-12)\|La Gaceta 34994]] del 2019-07-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34994 (2019-07-12) - Renuncias de funcionarios +5\|La Gaceta 34994]] del 2019-07-12 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo número 031-2019 |
 

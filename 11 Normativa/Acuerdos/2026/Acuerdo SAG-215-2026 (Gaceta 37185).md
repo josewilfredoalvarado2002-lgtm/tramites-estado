@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-215-2026"
 emisor: "Secretaría de Estado en el Despacho de Agricultura y Ganadería (SAG)"
 gaceta_numero: 37185
 gaceta_fecha: "2026-07-04"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37185 (2026-07-04)|La Gaceta 37185]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37185 (2026-07-04) - Centro de Estándares Policiales +4|La Gaceta 37185]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. SAG-215-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260704-37185/download"
@@ -21,7 +21,7 @@ huella: "c87f1178b4cbe71c"
 | Tipo de acto | Acuerdo |
 | Número | SAG-215-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Agricultura y Ganadería (SAG) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37185 (2026-07-04)\|La Gaceta 37185]] del 2026-07-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37185 (2026-07-04) - Centro de Estándares Policiales +4\|La Gaceta 37185]] del 2026-07-04 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-215-2026 |
 

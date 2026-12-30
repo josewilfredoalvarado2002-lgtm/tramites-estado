@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 86-2021"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35751
 gaceta_fecha: "2021-10-20"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35751 (2021-10-20)|La Gaceta 35751]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35751 (2021-10-20) - Renovación de Contratos de Usufructo +4|La Gaceta 35751]]"
 paginas: "A. 9"
 sumario: "Acuerdo No. 86-2021, Resolución No. 1091-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211020-35751/download"
@@ -21,7 +21,7 @@ huella: "1d03437ddf9ef107"
 | Tipo de acto | Acuerdo |
 | Número | 86-2021 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35751 (2021-10-20)\|La Gaceta 35751]] del 2021-10-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35751 (2021-10-20) - Renovación de Contratos de Usufructo +4\|La Gaceta 35751]] del 2021-10-20 |
 | Páginas | A. 9 |
 | Según el sumario de La Gaceta | Acuerdo No. 86-2021, Resolución No. 1091-2021 |
 

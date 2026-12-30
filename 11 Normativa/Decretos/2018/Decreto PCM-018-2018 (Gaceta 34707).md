@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-018-2018"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34707
 gaceta_fecha: "2018-08-01"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34707 (2018-08-01)|La Gaceta 34707]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34707 (2018-08-01) - Reforma Presupuesto 2018, artículo 230 +5|La Gaceta 34707]]"
 paginas: "A. 1 - 5"
 sumario: "Decretos Ejecutivos Nos. PCM-018-2018 y PCM-036-2018.PODER LEGISLATIVO: Decretos Nos. 44-2018, 47-2018 y 81-2018.SECRETARÍA DE TURISMO: Acuerdo No. 004-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180801-34707/download"
@@ -21,7 +21,7 @@ huella: "a773f48d44e1ac0f"
 | Tipo de acto | Decreto |
 | Número | PCM-018-2018 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34707 (2018-08-01)\|La Gaceta 34707]] del 2018-08-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34707 (2018-08-01) - Reforma Presupuesto 2018, artículo 230 +5\|La Gaceta 34707]] del 2018-08-01 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos. PCM-018-2018 y PCM-036-2018.PODER LEGISLATIVO: Decretos Nos. 44-2018, 47-2018 y 81-2018.SECRETARÍA DE TURISMO: Acuerdo No. 004-2018. |
 

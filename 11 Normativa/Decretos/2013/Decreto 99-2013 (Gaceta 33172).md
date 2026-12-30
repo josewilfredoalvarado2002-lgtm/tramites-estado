@@ -6,7 +6,7 @@ titulo: "DECRETO No. 99-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33172
 gaceta_fecha: "2013-07-10"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33172 (2013-07-10)|La Gaceta 33172]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33172 (2013-07-10) - Contrato de energía de biomasa 112-2012 +6|La Gaceta 33172]]"
 paginas: "A. 1 - 35"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130710-33172/download"
@@ -21,7 +21,7 @@ huella: "2bf2c274b49b7598"
 | Tipo de acto | Decreto |
 | Número | 99-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33172 (2013-07-10)\|La Gaceta 33172]] del 2013-07-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33172 (2013-07-10) - Contrato de energía de biomasa 112-2012 +6\|La Gaceta 33172]] del 2013-07-10 |
 | Páginas | A. 1 - 35 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

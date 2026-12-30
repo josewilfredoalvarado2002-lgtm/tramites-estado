@@ -6,7 +6,7 @@ titulo: "DECRETO LEGISLATIVO No.221-2012"
 emisor: "No consta en la fuente"
 gaceta_numero: 33153
 gaceta_fecha: "2013-06-18"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33153 (2013-06-18)|La Gaceta 33153]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33153 (2013-06-18) - Reglamento de emisión de bonos +1|La Gaceta 33153]]"
 paginas: "A. 2 - 4"
 sumario: "SECRETARÍA DE FINANZAS235-2013 Acuerda: REGLAMENTO DE LAS CARACTERÍSTICAS, TÉRMINOS Y CONDICIONES DE LA EMISIÓN DE “BONOS GOBIERNO DE HONDURASGDH”, AUTORIZADO MEDIANTE DECRETO LEGISLATIVONo. 221-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130618-33153/download"
@@ -21,7 +21,7 @@ huella: "fe43d53131f78449"
 | Tipo de acto | Decreto |
 | Número | 221-2012 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33153 (2013-06-18)\|La Gaceta 33153]] del 2013-06-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33153 (2013-06-18) - Reglamento de emisión de bonos +1\|La Gaceta 33153]] del 2013-06-18 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | SECRETARÍA DE FINANZAS235-2013 Acuerda: REGLAMENTO DE LAS CARACTERÍSTICAS, TÉRMINOS Y CONDICIONES DE LA EMISIÓN DE “BONOS GOBIERNO DE HONDURASGDH”, AUTORIZADO MEDIANTE DECRETO LEGISLATIVONo. 221-2012. |
 

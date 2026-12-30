@@ -6,7 +6,7 @@ titulo: "DECRETO No. 205-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33254
 gaceta_fecha: "2013-10-16"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33254 (2013-10-16)|La Gaceta 33254]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33254 (2013-10-16) - Estrategia Nacional Propiedad Intelectual +8|La Gaceta 33254]]"
 paginas: "A. 1 - 2"
 sumario: "PODER LEGISLATIVO205-2013 Decreta: Declarar Zona Arqueológica Nacional “EL SITIO ARQUEOLÓGICO DE YARUMELA, ubicado en el departamento de La Paz."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131016-33254/download"
@@ -21,7 +21,7 @@ huella: "20d2f6a2f25cc6dd"
 | Tipo de acto | Decreto |
 | Número | 205-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33254 (2013-10-16)\|La Gaceta 33254]] del 2013-10-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33254 (2013-10-16) - Estrategia Nacional Propiedad Intelectual +8\|La Gaceta 33254]] del 2013-10-16 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO205-2013 Decreta: Declarar Zona Arqueológica Nacional “EL SITIO ARQUEOLÓGICO DE YARUMELA, ubicado en el departamento de La Paz. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 067-2023"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36302
 gaceta_fecha: "2023-08-08"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36302 (2023-08-08)|La Gaceta 36302]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36302 (2023-08-08) - Prórroga Acuerdo 110-2020 +3|La Gaceta 36302]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdo Ministerial No. 067-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230808-36302/download"
@@ -21,7 +21,7 @@ huella: "4484265ac7c9af93"
 | Tipo de acto | Acuerdo |
 | Número | 067-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36302 (2023-08-08)\|La Gaceta 36302]] del 2023-08-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36302 (2023-08-08) - Prórroga Acuerdo 110-2020 +3\|La Gaceta 36302]] del 2023-08-08 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 067-2023 |
 

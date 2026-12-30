@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 041-2019"
 emisor: "Presidencia de la República"
 gaceta_numero: 34975
 gaceta_fecha: "2019-06-20"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34975 (2019-06-20)|La Gaceta 34975]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34975 (2019-06-20) - Tratado de Libre Comercio con Corea +3|La Gaceta 34975]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo No. 041-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190620-34975/download"
@@ -21,7 +21,7 @@ huella: "68077687bc3accd9"
 | Tipo de acto | Acuerdo |
 | Número | 041-2019 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34975 (2019-06-20)\|La Gaceta 34975]] del 2019-06-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34975 (2019-06-20) - Tratado de Libre Comercio con Corea +3\|La Gaceta 34975]] del 2019-06-20 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 041-2019 |
 

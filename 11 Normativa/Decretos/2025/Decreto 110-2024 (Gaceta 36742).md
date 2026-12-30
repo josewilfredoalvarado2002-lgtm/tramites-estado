@@ -6,7 +6,7 @@ titulo: "DECRETO No. 110-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36742
 gaceta_fecha: "2025-01-17"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36742 (2025-01-17)|La Gaceta 36742]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36742 (2025-01-17) - Nombre del Aeropuerto de La Ceiba|La Gaceta 36742]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 110-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250117-36742/download"
@@ -21,7 +21,7 @@ huella: "2945b7a244ef67da"
 | Tipo de acto | Decreto |
 | Número | 110-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36742 (2025-01-17)\|La Gaceta 36742]] del 2025-01-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36742 (2025-01-17) - Nombre del Aeropuerto de La Ceiba\|La Gaceta 36742]] del 2025-01-17 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 110-2024 |
 

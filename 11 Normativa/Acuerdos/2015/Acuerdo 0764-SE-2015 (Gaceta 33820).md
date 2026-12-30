@@ -5,12 +5,12 @@ numero: "0764-SE-2015"
 titulo: "ACUERDO No. 0764-SE-2015"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33820
-gaceta_fecha: "2015-08-22"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33820 (2015-08-22)|La Gaceta 33820]]"
+gaceta_fecha: "2015-08-28"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33820 (2015-08-28) - Planes del Bachillerato en Diseño Gráfico|La Gaceta 33820]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150822-33820/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "c30ec0cc1d0c149c"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "c30ec0cc1d0c149c"
 | Tipo de acto | Acuerdo |
 | Número | 0764-SE-2015 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33820 (2015-08-22)\|La Gaceta 33820]] del 2015-08-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33820 (2015-08-28) - Planes del Bachillerato en Diseño Gráfico\|La Gaceta 33820]] del 2015-08-28 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
@@ -99,7 +99,7 @@ SECRETARIA GENERAL, LA EMPRESA NACIONAL DE ARTES GRÁFICAS no es responsable del
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 33820 del 2015-08-22, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20150822-33820/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 33820 del 2015-08-28, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20150822-33820/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

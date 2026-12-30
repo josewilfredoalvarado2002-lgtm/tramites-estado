@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-061-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35671
 gaceta_fecha: "2021-07-29"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35671 (2021-07-29)|La Gaceta 35671]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35671 (2021-07-29) - Distritos Turísticos (2)|La Gaceta 35671]]"
 paginas: "A. 1 - 6"
 sumario: "Decretos Ejecutivos números PCM-061-2021, 062-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210729-35671/download"
@@ -21,7 +21,7 @@ huella: "30341e2b7e44f661"
 | Tipo de acto | Decreto |
 | Número | PCM-061-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35671 (2021-07-29)\|La Gaceta 35671]] del 2021-07-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35671 (2021-07-29) - Distritos Turísticos (2)\|La Gaceta 35671]] del 2021-07-29 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-061-2021, 062-2021 |
 

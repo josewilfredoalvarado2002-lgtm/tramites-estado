@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL SEN-28-2024"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 36524
 gaceta_fecha: "2024-05-03"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36524 (2024-05-03)|La Gaceta 36524]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36524 (2024-05-03) - Sanciones en Actividades Nucleares|La Gaceta 36524]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo Ministerial SEN-28-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240503-36524/download"
@@ -21,7 +21,7 @@ huella: "087a44cfd4c64ac6"
 | Tipo de acto | Acuerdo |
 | Número | SEN-28-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36524 (2024-05-03)\|La Gaceta 36524]] del 2024-05-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36524 (2024-05-03) - Sanciones en Actividades Nucleares\|La Gaceta 36524]] del 2024-05-03 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial SEN-28-2024 |
 

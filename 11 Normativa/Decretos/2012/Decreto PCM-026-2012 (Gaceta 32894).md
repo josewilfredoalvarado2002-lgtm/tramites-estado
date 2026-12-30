@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-026-2012"
 emisor: "Presidencia de la República"
 gaceta_numero: 32894
 gaceta_fecha: "2012-08-09"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32894 (2012-08-09)|La Gaceta 32894]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32894 (2012-08-09) - Reforma Reglamento del Poder Ejecutivo +1|La Gaceta 32894]]"
 paginas: "A. 4 - 8"
 sumario: "Decretos Ejecutivos Números PCM-020-2012 y PCM-026-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120809-32894/download"
@@ -21,7 +21,7 @@ huella: "610c489d2b84e333"
 | Tipo de acto | Decreto |
 | Número | PCM-026-2012 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32894 (2012-08-09)\|La Gaceta 32894]] del 2012-08-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32894 (2012-08-09) - Reforma Reglamento del Poder Ejecutivo +1\|La Gaceta 32894]] del 2012-08-09 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números PCM-020-2012 y PCM-026-2012. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 11/2022.- Sesión No.3981 del 28 de julio de 2022.-"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35992
 gaceta_fecha: "2022-08-03"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35992 (2022-08-03)|La Gaceta 35992]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35992 (2022-08-03) - Reforma normativa del Mercado de Divisas|La Gaceta 35992]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. 11/2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220803-35992/download"
@@ -21,7 +21,7 @@ huella: "ca7c184008d17902"
 | Tipo de acto | Acuerdo |
 | Número | 11/2022 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35992 (2022-08-03)\|La Gaceta 35992]] del 2022-08-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35992 (2022-08-03) - Reforma normativa del Mercado de Divisas\|La Gaceta 35992]] del 2022-08-03 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 11/2022 |
 

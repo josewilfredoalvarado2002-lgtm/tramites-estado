@@ -6,12 +6,12 @@ titulo: "DECRETO No. 225-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33275
 gaceta_fecha: "2013-11-11"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33275 (2013-11-11)|La Gaceta 33275]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33275 (2013-11-11) - Contrato supervisión colonia San Francisco|La Gaceta 33275]]"
 paginas: "A. 1 - 12"
 sumario: "PODER LEGISLATIVO225-2013 Decreta: Aprobar en todas y cada una de sus partes LA MODIFICACIÓN No. 6AL CONTRATO DE SUPERVISIÓN DEL PROYECTO CONSTRUCCIÓN Y PAVIMENTACIÓN DE LAS CALLES DE ACCESO A LA COLONIA SAN FRANCISCO, EN LA CIUDAD DE TEGUCIGALPA, DEPARTAMENTO DE FRANCISCO MORAZÁN."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131111-33275/download"
-extraido: "2026-11-15"
-huella: "2a642f0bd99431f4"
+extraido: "2026-12-28"
+huella: "61233baa3eb108b6"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 225-2013
@@ -21,13 +21,19 @@ huella: "2a642f0bd99431f4"
 | Tipo de acto | Decreto |
 | Número | 225-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33275 (2013-11-11)\|La Gaceta 33275]] del 2013-11-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33275 (2013-11-11) - Contrato supervisión colonia San Francisco\|La Gaceta 33275]] del 2013-11-11 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO225-2013 Decreta: Aprobar en todas y cada una de sus partes LA MODIFICACIÓN No. 6AL CONTRATO DE SUPERVISIÓN DEL PROYECTO CONSTRUCCIÓN Y PAVIMENTACIÓN DE LAS CALLES DE ACCESO A LA COLONIA SAN FRANCISCO, EN LA CIUDAD DE TEGUCIGALPA, DEPARTAMENTO DE FRANCISCO MORAZÁN. |
 
 ## Texto
 
-sus efectos al siguiente periodo de Gobierno de la República .
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que debido a diferentes causas tales como las precipitaciones que produjeron daños en las obras en ejecución, lo que obligó a realizar obras complementarias no contratadas, entre ellas de limpieza de escombros; la falta de disponibilidad financiera y otros factores que derivaron en la ampliación del contrato de la empresa constructora del Proyecto de Construcción y Pavimentación de calles de acceso a la Colonia San Francisco, en la ciudad de Tegucigalpa, Francisco Morazán, es necesaria la Modificación No. 6 al correspondiente Contrato de Supervisión.
+
+CONSIDERANDO: Que de conformidad con el
+
+Artículo 205, Atribución 19) de la Constitución de la República, es potestad al Congreso Nacional aprobar o improbar los contratos que lleven involucrados exenciones, incentivos y concesiones fiscales, o cualquier otro contrato que haya de producir o prolongar sus efectos al siguiente periodo de Gobierno de la República .
 
 CONSIDERANDO: Que es competencia del Congreso Nacional crear, decretar, interpretar, reformar y derogar las leyes.
 

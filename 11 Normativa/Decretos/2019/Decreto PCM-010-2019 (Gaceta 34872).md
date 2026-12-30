@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-010-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34872
 gaceta_fecha: "2019-02-15"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34872 (2019-02-15)|La Gaceta 34872]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34872 (2019-02-15) - Recursos para obligaciones de COALIANZA +5|La Gaceta 34872]]"
 paginas: "A. 5 - 8"
 sumario: "Decreto Ejecutivo número PCM-010-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190215-34872/download"
@@ -21,7 +21,7 @@ huella: "7b91ada69b9bf07e"
 | Tipo de acto | Decreto |
 | Número | PCM-010-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34872 (2019-02-15)\|La Gaceta 34872]] del 2019-02-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34872 (2019-02-15) - Recursos para obligaciones de COALIANZA +5\|La Gaceta 34872]] del 2019-02-15 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-010-2019 |
 

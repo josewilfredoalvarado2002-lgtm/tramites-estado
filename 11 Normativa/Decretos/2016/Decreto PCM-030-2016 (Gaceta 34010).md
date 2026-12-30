@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-030-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34010
 gaceta_fecha: "2016-04-18"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34010 (2016-04-18)|La Gaceta 34010]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34010 (2016-04-18) - Sustitución de Fiduciaria por BANADESA +3|La Gaceta 34010]]"
 paginas: "A. 4 - 10"
 sumario: "Decreto Ejecutivo Número PCM-030-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160418-34010-2/download"
@@ -21,7 +21,7 @@ huella: "63ddd540671d152b"
 | Tipo de acto | Decreto |
 | Número | PCM-030-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34010 (2016-04-18)\|La Gaceta 34010]] del 2016-04-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34010 (2016-04-18) - Sustitución de Fiduciaria por BANADESA +3\|La Gaceta 34010]] del 2016-04-18 |
 | Páginas | A. 4 - 10 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-030-2016 |
 

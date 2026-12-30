@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-060-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33531
 gaceta_fecha: "2014-09-13"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33531 (2014-09-13)|La Gaceta 33531]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33531 (2014-09-13) - Proyecto de Presupuesto General 2015 +2|La Gaceta 33531]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto Ejecutivo Número PCM-060-2014. A. 1-2; SECRETARÍA DE DESARROLLO E INCLUSIÓN SOCIAL: Acuerdo Ministerial No. 071-2014.SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo Ministerial No. 286-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140913-33531/download"
@@ -21,7 +21,7 @@ huella: "4a421cd97dd3663d"
 | Tipo de acto | Decreto |
 | Número | PCM-060-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33531 (2014-09-13)\|La Gaceta 33531]] del 2014-09-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33531 (2014-09-13) - Proyecto de Presupuesto General 2015 +2\|La Gaceta 33531]] del 2014-09-13 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-060-2014. A. 1-2; SECRETARÍA DE DESARROLLO E INCLUSIÓN SOCIAL: Acuerdo Ministerial No. 071-2014.SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo Ministerial No. 286-2014. |
 

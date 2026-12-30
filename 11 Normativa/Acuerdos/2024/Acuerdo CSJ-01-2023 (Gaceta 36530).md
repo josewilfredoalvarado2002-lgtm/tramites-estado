@@ -6,7 +6,7 @@ titulo: "ACUERDO No. CSJ 01-2023"
 emisor: "No consta en la fuente"
 gaceta_numero: 36530
 gaceta_fecha: "2024-05-10"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36530 (2024-05-10)|La Gaceta 36530]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36530 (2024-05-10) - Reglamento Registro Deudores Alimentarios +1|La Gaceta 36530]]"
 paginas: "A. 1 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240510-36530/download"
@@ -21,7 +21,7 @@ huella: "40a6434f35eb3a88"
 | Tipo de acto | Acuerdo |
 | Número | CSJ-01-2023 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36530 (2024-05-10)\|La Gaceta 36530]] del 2024-05-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36530 (2024-05-10) - Reglamento Registro Deudores Alimentarios +1\|La Gaceta 36530]] del 2024-05-10 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

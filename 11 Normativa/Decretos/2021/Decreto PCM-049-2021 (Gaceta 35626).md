@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-049-2021"
 emisor: "PODER EJECUTVO"
 gaceta_numero: 35626
 gaceta_fecha: "2021-06-12"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35626 (2021-06-12)|La Gaceta 35626]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35626 (2021-06-12) - Ley de la ARSA +1|La Gaceta 35626]]"
 paginas: "A. 1 - 9"
 sumario: "Decreto Ejecutivo número PCM-049-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210612-35626/download"
@@ -21,7 +21,7 @@ huella: "8baf11fa64728fb7"
 | Tipo de acto | Decreto |
 | Número | PCM-049-2021 |
 | Emisor | PODER EJECUTVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35626 (2021-06-12)\|La Gaceta 35626]] del 2021-06-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35626 (2021-06-12) - Ley de la ARSA +1\|La Gaceta 35626]] del 2021-06-12 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-049-2021 |
 

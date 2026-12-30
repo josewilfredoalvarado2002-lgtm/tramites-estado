@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 43-2021"
 emisor: "SECRETARIA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 35624
 gaceta_fecha: "2021-06-10"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35624 (2021-06-10)|La Gaceta 35624]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35624 (2021-06-10) - Decisión 40, TLC Centroamérica-Chile +2|La Gaceta 35624]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 43-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210610-35624/download"
@@ -21,7 +21,7 @@ huella: "c58b003adf0c2fb7"
 | Tipo de acto | Acuerdo |
 | Número | 43-2021 |
 | Emisor | SECRETARIA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35624 (2021-06-10)\|La Gaceta 35624]] del 2021-06-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35624 (2021-06-10) - Decisión 40, TLC Centroamérica-Chile +2\|La Gaceta 35624]] del 2021-06-10 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 43-2021 |
 

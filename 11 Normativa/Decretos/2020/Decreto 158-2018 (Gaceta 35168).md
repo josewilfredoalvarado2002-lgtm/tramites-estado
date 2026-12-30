@@ -6,7 +6,7 @@ titulo: "DECRETO No. 158-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 35168
 gaceta_fecha: "2020-02-06"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35168 (2020-02-06)|La Gaceta 35168]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35168 (2020-02-06) - Agencia Estratégica de Proyectos, AEPAS-H +2|La Gaceta 35168]]"
 paginas: "A. 22 - 24"
 sumario: "Decretos Nos. 79-2018, 158-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200206-35168/download"
@@ -21,7 +21,7 @@ huella: "5b8578b2628a014b"
 | Tipo de acto | Decreto |
 | Número | 158-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35168 (2020-02-06)\|La Gaceta 35168]] del 2020-02-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35168 (2020-02-06) - Agencia Estratégica de Proyectos, AEPAS-H +2\|La Gaceta 35168]] del 2020-02-06 |
 | Páginas | A. 22 - 24 |
 | Según el sumario de La Gaceta | Decretos Nos. 79-2018, 158-2018 |
 

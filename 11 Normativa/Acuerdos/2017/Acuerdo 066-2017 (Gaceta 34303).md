@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "066-2017"
 titulo: "ACUERDO No. 066-2017"
-emisor: "Secretaría de Estado en"
+emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 34303
 gaceta_fecha: "2017-03-30"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34303 (2017-03-30)|La Gaceta 34303]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34303 (2017-03-30) - Contratos de consultoría en emergencia (6)|La Gaceta 34303]]"
 paginas: "A. 9 - 11"
 sumario: "Acuerdos Nos. 063-2017, 064-2017, 065-2017 066-2017, 067-2017, 068-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170330-34303/download"
-extraido: "2026-11-15"
-huella: "0f2b702ce20a203f"
+extraido: "2026-12-28"
+huella: "9de9c57cdb5dbb17"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 066-2017
@@ -20,8 +20,8 @@ huella: "0f2b702ce20a203f"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 066-2017 |
-| Emisor | Secretaría de Estado en |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34303 (2017-03-30)\|La Gaceta 34303]] del 2017-03-30 |
+| Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34303 (2017-03-30) - Contratos de consultoría en emergencia (6)\|La Gaceta 34303]] del 2017-03-30 |
 | Páginas | A. 9 - 11 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 063-2017, 064-2017, 065-2017 066-2017, 067-2017, 068-2017 |
 
@@ -39,7 +39,7 @@ CONSIDERANDO: Que los Contratos suscritos en Situación de Emergencia requieren 
 
 POR TANTO:
 
-En uso de las facultades y en aplicación de los Artículos 245 numeral 11), de la Constitución de la República; Artículos 11, 29, 116, 118, 119 numeral 2) y 122 de la Ley General de la Estado; Artículo 80 del Decreto Ejecutivo PCM-008-97 del Reglamento de Organización, Funcionamiento y Competencias del Poder Ejecutivo; y, el Decreto Ejecutivo PCM-069-2016.
+En uso de las facultades y en aplicación de los Artículos 245 numeral 11), de la Constitución de la República; Artículos 11, 29, 116, 118, 119 numeral 2) y 122 de la Ley General de la Administración Pública; Artículo 9 de la Ley de Contratación del Estado; Artículo 80 del Decreto Ejecutivo PCM-008-97 del Reglamento de Organización, Funcionamiento y Competencias del Poder Ejecutivo; y, el Decreto Ejecutivo PCM-069-2016.
 
 ACUERDA:
 

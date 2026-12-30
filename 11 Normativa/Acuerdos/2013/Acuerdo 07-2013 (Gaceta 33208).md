@@ -6,7 +6,7 @@ titulo: "ACUERDO No.07/2013.- Sesión No.3478 del 1 de"
 emisor: "BANCO CENTRAL DE HONDURAS"
 gaceta_numero: 33208
 gaceta_fecha: "2013-08-21"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33208 (2013-08-21)|La Gaceta 33208]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33208 (2013-08-21) - Reforma Reglamento Mercado de Divisas +2|La Gaceta 33208]]"
 paginas: "A. 32 - 36"
 sumario: "Acuerdo No. 07/2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130821-33208/download"
@@ -21,7 +21,7 @@ huella: "d5deb181a8e5f834"
 | Tipo de acto | Acuerdo |
 | Número | 07/2013 |
 | Emisor | BANCO CENTRAL DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33208 (2013-08-21)\|La Gaceta 33208]] del 2013-08-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33208 (2013-08-21) - Reforma Reglamento Mercado de Divisas +2\|La Gaceta 33208]] del 2013-08-21 |
 | Páginas | A. 32 - 36 |
 | Según el sumario de La Gaceta | Acuerdo No. 07/2013. |
 

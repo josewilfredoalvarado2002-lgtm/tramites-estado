@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 481-SEP-2024"
 emisor: "Presidencia"
 gaceta_numero: 36708
 gaceta_fecha: "2024-12-06"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36708 (2024-12-06)|La Gaceta 36708]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36708 (2024-12-06) - Delegaciones (4)|La Gaceta 36708]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Número 481-SEP-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241206-36708/download"
@@ -21,7 +21,7 @@ huella: "fb57a7ec59f07be8"
 | Tipo de acto | Acuerdo |
 | Número | 481-SEP-2024 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36708 (2024-12-06)\|La Gaceta 36708]] del 2024-12-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36708 (2024-12-06) - Delegaciones (4)\|La Gaceta 36708]] del 2024-12-06 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Número 481-SEP-2024 |
 

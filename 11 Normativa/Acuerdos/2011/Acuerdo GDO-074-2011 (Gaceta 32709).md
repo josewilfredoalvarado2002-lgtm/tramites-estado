@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-074-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32709
 gaceta_fecha: "2011-12-31"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32709 (2011-12-31)|La Gaceta 32709]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32709 (2011-12-31) - Cancelación en el Cuerpo de Bomberos +2|La Gaceta 32709]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdos Nos. 71-2011, 73-2011, GDO 075-2011, GDO-074-2011 y N=01-KGDSB-2011. (58-2011 y 260 B-12)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111231-32709/download"
@@ -21,7 +21,7 @@ huella: "afc732656e0a2cee"
 | Tipo de acto | Acuerdo |
 | Número | GDO-074-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32709 (2011-12-31)\|La Gaceta 32709]] del 2011-12-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32709 (2011-12-31) - Cancelación en el Cuerpo de Bomberos +2\|La Gaceta 32709]] del 2011-12-31 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 71-2011, 73-2011, GDO 075-2011, GDO-074-2011 y N=01-KGDSB-2011. (58-2011 y 260 B-12). |
 

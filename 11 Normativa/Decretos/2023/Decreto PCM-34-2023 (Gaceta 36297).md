@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 34-2023"
 emisor: "No consta en la fuente"
 gaceta_numero: 36297
 gaceta_fecha: "2023-08-02"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36297 (2023-08-02)|La Gaceta 36297]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36297 (2023-08-02) - Compra directa de maíz, IHMA +4|La Gaceta 36297]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230802-36297/download"
@@ -21,7 +21,7 @@ huella: "216d9e54215e49fa"
 | Tipo de acto | Decreto |
 | Número | PCM-34-2023 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36297 (2023-08-02)\|La Gaceta 36297]] del 2023-08-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36297 (2023-08-02) - Compra directa de maíz, IHMA +4\|La Gaceta 36297]] del 2023-08-02 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO FRG-011-2016"
 emisor: "Ministerio Público"
 gaceta_numero: 34028
 gaceta_fecha: "2016-05-09"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34028 (2016-05-09)|La Gaceta 34028]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34028 (2016-05-09) - Reforma Reglamento Carrera del MP +2|La Gaceta 34028]]"
 paginas: "A. 1 - 113"
 sumario: "Acuerdo FRG-011-2016, FRG-012-2016, FRG-013-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160509-34028/download"
@@ -21,7 +21,7 @@ huella: "34ac462b28f1f95a"
 | Tipo de acto | Acuerdo |
 | Número | FRG-011-2016 |
 | Emisor | Ministerio Público |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34028 (2016-05-09)\|La Gaceta 34028]] del 2016-05-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34028 (2016-05-09) - Reforma Reglamento Carrera del MP +2\|La Gaceta 34028]] del 2016-05-09 |
 | Páginas | A. 1 - 113 |
 | Según el sumario de La Gaceta | Acuerdo FRG-011-2016, FRG-012-2016, FRG-013-2016 |
 

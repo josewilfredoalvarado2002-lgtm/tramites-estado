@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "77-2023"
 titulo: "ACUERDO EJECUTIVO No. 77-2023"
-emisor: "PODER EJECUTIVO"
+emisor: "Poder Ejecutivo"
 gaceta_numero: 36271
 gaceta_fecha: "2023-07-03"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36271 (2023-07-03)|La Gaceta 36271]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36271 (2023-07-03) - Reglamento de Ingreso sin Visa|La Gaceta 36271]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No. 77-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230703-36271/download"
-extraido: "2026-11-14"
+extraido: "2026-12-28"
 huella: "70cd3f1a350216ad"
 ---
 <!-- portal:inicio -->
@@ -20,8 +20,8 @@ huella: "70cd3f1a350216ad"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 77-2023 |
-| Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36271 (2023-07-03)\|La Gaceta 36271]] del 2023-07-03 |
+| Emisor | Poder Ejecutivo |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36271 (2023-07-03) - Reglamento de Ingreso sin Visa\|La Gaceta 36271]] del 2023-07-03 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 77-2023 |
 

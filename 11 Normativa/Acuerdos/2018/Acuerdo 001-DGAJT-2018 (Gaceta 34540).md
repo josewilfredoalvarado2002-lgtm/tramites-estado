@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 001-DGAJT-2018"
 emisor: "Secretaría de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 34540
 gaceta_fecha: "2018-01-12"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34540 (2018-01-12)|La Gaceta 34540]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34540 (2018-01-12) - Tasas del Impuesto Sobre la Renta 2018 +1|La Gaceta 34540]]"
 paginas: "A. 5 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180112-34540/download"
@@ -21,7 +21,7 @@ huella: "5c7d7aa90df9bb80"
 | Tipo de acto | Acuerdo |
 | Número | 001-DGAJT-2018 |
 | Emisor | Secretaría de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34540 (2018-01-12)\|La Gaceta 34540]] del 2018-01-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34540 (2018-01-12) - Tasas del Impuesto Sobre la Renta 2018 +1\|La Gaceta 34540]] del 2018-01-12 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

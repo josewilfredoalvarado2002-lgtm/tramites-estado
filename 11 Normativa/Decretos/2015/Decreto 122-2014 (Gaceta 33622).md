@@ -6,7 +6,7 @@ titulo: "DECRETO No. 122-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33622
 gaceta_fecha: "2015-01-03"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33622 (2015-01-03)|La Gaceta 33622]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33622 (2015-01-03) - Contrato supervisión CA11, Copán +1|La Gaceta 33622]]"
 paginas: "A. 1 - 7"
 sumario: "Decretos Nos.: 122-2014 y 123-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150103-33622/download"
@@ -21,7 +21,7 @@ huella: "be7cdc30629cb55f"
 | Tipo de acto | Decreto |
 | Número | 122-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33622 (2015-01-03)\|La Gaceta 33622]] del 2015-01-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33622 (2015-01-03) - Contrato supervisión CA11, Copán +1\|La Gaceta 33622]] del 2015-01-03 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decretos Nos.: 122-2014 y 123-2014 |
 

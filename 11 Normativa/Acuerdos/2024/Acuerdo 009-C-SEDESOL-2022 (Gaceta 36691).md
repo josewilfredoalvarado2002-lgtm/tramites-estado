@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 009-C-SEDESOL-2022"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Social"
 gaceta_numero: 36691
 gaceta_fecha: "2024-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36691 (2024-11-16)|La Gaceta 36691]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36691 (2024-11-16) - Reglamento del Fondo de Beneficio Social +1|La Gaceta 36691]]"
 paginas: "A. 1 - 10"
 sumario: "Acuerdo Ministerial No. 009-C-SEDESOL-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241116-36691/download"
@@ -21,7 +21,7 @@ huella: "aba8a6d94534f1cc"
 | Tipo de acto | Acuerdo |
 | Número | 009-C-SEDESOL-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Social |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36691 (2024-11-16)\|La Gaceta 36691]] del 2024-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36691 (2024-11-16) - Reglamento del Fondo de Beneficio Social +1\|La Gaceta 36691]] del 2024-11-16 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 009-C-SEDESOL-2022 |
 

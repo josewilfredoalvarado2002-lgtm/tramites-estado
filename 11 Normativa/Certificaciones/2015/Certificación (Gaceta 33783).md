@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33783
 gaceta_fecha: "2015-07-16"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33783 (2015-07-16)|La Gaceta 33783]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33783 (2015-07-16) - Rectificación de personalidad jurídica|La Gaceta 33783]]"
 paginas: "A. 1 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150716-33783/download"
@@ -21,7 +21,7 @@ huella: "8983a1a5a1342b53"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33783 (2015-07-16)\|La Gaceta 33783]] del 2015-07-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33783 (2015-07-16) - Rectificación de personalidad jurídica\|La Gaceta 33783]] del 2015-07-16 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

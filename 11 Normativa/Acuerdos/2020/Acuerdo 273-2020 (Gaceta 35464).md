@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 273-2020"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 35464
 gaceta_fecha: "2020-12-19"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35464 (2020-12-19)|La Gaceta 35464]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35464 (2020-12-19) - Salón José Manuel Capellín, DINAF +4|La Gaceta 35464]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos. 273-2020, 276-2020, 278-2020, 280-2020, 281-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201219-35464/download"
@@ -21,7 +21,7 @@ huella: "86b62aa0c79d1400"
 | Tipo de acto | Acuerdo |
 | Número | 273-2020 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35464 (2020-12-19)\|La Gaceta 35464]] del 2020-12-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35464 (2020-12-19) - Salón José Manuel Capellín, DINAF +4\|La Gaceta 35464]] del 2020-12-19 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 273-2020, 276-2020, 278-2020, 280-2020, 281-2020 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 521-A-2017"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34408
 gaceta_fecha: "2017-08-04"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34408 (2017-08-04)|La Gaceta 34408]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34408 (2017-08-04) - Reforma Ley de Tarjetas de Crédito +5|La Gaceta 34408]]"
 paginas: "A. 22 - 25"
 sumario: "Decreto No. 8-2017, 57-2017, 52-2017; SECRETARÍA DE FINANZAS: Acuerdos Ejecutivos números: 357-2017, 521-A-2017 Acuerdo número 519; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdo No. 239-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170804-34408/download"
@@ -21,7 +21,7 @@ huella: "8af12369a68014d0"
 | Tipo de acto | Acuerdo |
 | Número | 521-A-2017 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34408 (2017-08-04)\|La Gaceta 34408]] del 2017-08-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34408 (2017-08-04) - Reforma Ley de Tarjetas de Crédito +5\|La Gaceta 34408]] del 2017-08-04 |
 | Páginas | A. 22 - 25 |
 | Según el sumario de La Gaceta | Decreto No. 8-2017, 57-2017, 52-2017; SECRETARÍA DE FINANZAS: Acuerdos Ejecutivos números: 357-2017, 521-A-2017 Acuerdo número 519; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdo No. 239-2017 |
 

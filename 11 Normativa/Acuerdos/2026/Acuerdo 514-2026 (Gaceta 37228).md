@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 514-2026"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 37228
 gaceta_fecha: "2026-08-24"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37228 (2026-08-24)|La Gaceta 37228]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37228 (2026-08-24) - Normas para el Cierre Contable 2026|La Gaceta 37228]]"
 paginas: "A. 1 - 24"
 sumario: "Acuerdo Número 514-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260824-37228/download"
@@ -21,7 +21,7 @@ huella: "7be94e7f334e783c"
 | Tipo de acto | Acuerdo |
 | Número | 514-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37228 (2026-08-24)\|La Gaceta 37228]] del 2026-08-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37228 (2026-08-24) - Normas para el Cierre Contable 2026\|La Gaceta 37228]] del 2026-08-24 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Acuerdo Número 514-2026 |
 

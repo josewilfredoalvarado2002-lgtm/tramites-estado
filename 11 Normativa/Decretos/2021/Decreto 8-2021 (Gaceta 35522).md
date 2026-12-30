@@ -6,7 +6,7 @@ titulo: "DECRETO No. 8-2021"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35522
 gaceta_fecha: "2021-02-20"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35522 (2021-02-20)|La Gaceta 35522]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35522 (2021-02-20) - Reforma Ley de Vacuna contra COVID-19|La Gaceta 35522]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 8-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210220-35522/download"
@@ -21,7 +21,7 @@ huella: "c99844fbef2c0f93"
 | Tipo de acto | Decreto |
 | Número | 8-2021 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35522 (2021-02-20)\|La Gaceta 35522]] del 2021-02-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35522 (2021-02-20) - Reforma Ley de Vacuna contra COVID-19\|La Gaceta 35522]] del 2021-02-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 8-2021 |
 

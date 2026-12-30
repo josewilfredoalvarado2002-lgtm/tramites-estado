@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 88-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33193
 gaceta_fecha: "2013-08-03"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33193 (2013-08-03)|La Gaceta 33193]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33193 (2013-08-03) - Reglamento Comité de Normas Internacionales +2|La Gaceta 33193]]"
 paginas: "A. 1"
 sumario: "Acuerdo No.: 88-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130803-33193/download"
@@ -21,7 +21,7 @@ huella: "579cde7118e57cc9"
 | Tipo de acto | Acuerdo |
 | Número | 88-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33193 (2013-08-03)\|La Gaceta 33193]] del 2013-08-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33193 (2013-08-03) - Reglamento Comité de Normas Internacionales +2\|La Gaceta 33193]] del 2013-08-03 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo No.: 88-2013. |
 

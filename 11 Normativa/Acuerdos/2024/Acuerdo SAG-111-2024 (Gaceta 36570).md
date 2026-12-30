@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-111-2024"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36570
 gaceta_fecha: "2024-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36570 (2024-06-26)|La Gaceta 36570]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36570 (2024-06-26) - Creación de la Unidad de Género +7|La Gaceta 36570]]"
 paginas: "A. 9 - 11"
 sumario: "Acuerdo No. SAG-111-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240626-36570/download"
@@ -21,7 +21,7 @@ huella: "d087c60bfa75e1c6"
 | Tipo de acto | Acuerdo |
 | Número | SAG-111-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36570 (2024-06-26)\|La Gaceta 36570]] del 2024-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36570 (2024-06-26) - Creación de la Unidad de Género +7\|La Gaceta 36570]] del 2024-06-26 |
 | Páginas | A. 9 - 11 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-111-2024 |
 

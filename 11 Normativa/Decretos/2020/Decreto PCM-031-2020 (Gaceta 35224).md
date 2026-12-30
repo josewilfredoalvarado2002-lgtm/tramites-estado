@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-031-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35224
 gaceta_fecha: "2020-04-11"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35224 (2020-04-11)|La Gaceta 35224]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35224 (2020-04-11) - Prórroga de restricción de derechos +1|La Gaceta 35224]]"
 paginas: "A. 1 - 15"
 sumario: "Decreto Ejecutivo número PCM-031-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200411-35224/download"
@@ -21,7 +21,7 @@ huella: "a2f1f210a575fbaa"
 | Tipo de acto | Decreto |
 | Número | PCM-031-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35224 (2020-04-11)\|La Gaceta 35224]] del 2020-04-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35224 (2020-04-11) - Prórroga de restricción de derechos +1\|La Gaceta 35224]] del 2020-04-11 |
 | Páginas | A. 1 - 15 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-031-2020 |
 

@@ -6,12 +6,12 @@ titulo: "ACUERDO No. 021-2015"
 emisor: "Instituto de Conservación Forestal ICF"
 gaceta_numero: 33912
 gaceta_fecha: "2015-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33912 (2015-12-18)|La Gaceta 33912]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33912 (2015-12-18) - Reglamento Licencias No Comerciales +3|La Gaceta 33912]]"
 paginas: "A. 72 - 73"
 sumario: "Acuerdo No. 021-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151218-33912/download"
-extraido: "2026-11-15"
-huella: "0db046f3eebf2a5b"
+extraido: "2026-12-28"
+huella: "40cf83ac16f1e807"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 021-2015
@@ -21,7 +21,7 @@ huella: "0db046f3eebf2a5b"
 | Tipo de acto | Acuerdo |
 | Número | 021-2015 |
 | Emisor | Instituto de Conservación Forestal ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33912 (2015-12-18)\|La Gaceta 33912]] del 2015-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33912 (2015-12-18) - Reglamento Licencias No Comerciales +3\|La Gaceta 33912]] del 2015-12-18 |
 | Páginas | A. 72 - 73 |
 | Según el sumario de La Gaceta | Acuerdo No. 021-2015. |
 
@@ -34,6 +34,8 @@ CONSIDERANDO: Que la Ley Forestal Áreas Protegidas y Vida Silvestre aprobada me
 CONSIDERANDO: Que el Instituto Nacional de Conservación Forestal, Áreas Protegidas y Vida Silvestre, es responsable de administrar las áreas protegidas y la vida silvestre, de conformidad con la normativa estipulada en la Ley Forestal, Áreas Protegidas y Vida Silvestre, sus reglamentos, así como en las leyes especiales contenidas en los decretos de declaratorias de las áreas protegidas, convenios y tratados internacionales aprobados y ratificados por Honduras, los cuales forman parte de nuestro marco jurídico interno y vigente.
 
 CONSIDERANDO: Que la Ley Forestal Áreas Protegidas y Vida Silvestre (Decreto 98-2007) establece en su artículo 113 que es obligación del Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF) la elaboración y actualización de los planes de manejo y planes operativos de las áreas protegidas y vida silvestre públicas así como, la vigilancia del adecuado cumplimiento de los mismos, ya sea en forma directa o a través de terceros.
+
+CONSIDERANDO: Que el plan de manejo de un área protegida constituye un instrumento técnico legal y operativo que establece los objetivos, estrategias y normativa de uso de los recursos naturales en sus diferentes zonas, incluyendo la programación e inversiones necesariás, alianzas y otros, todo esto enmarcado sobre la base legal del área protegida, procesos de consulta con los beneficiarios y en respuesta a las amenazas priorizadas dentro de cada área protegida en particular.
 
 CONSIDERANDO: Que el plan de manejo es necesario para mantener la sostenibilidad del área protegida, para lograr la integridad ecológica de los ecosistemas existentes en el subsistema de Áreas Protegidas de la zona Sur de Honduras (SAPZsurH), facilitando el accionar en la investigación científica, educación ambiental, recreación, turismo y el manejo participativo de los recursos naturales siempre que sean compatibles con la conservación de las áreas protegidas que conforman este subsistema.
 

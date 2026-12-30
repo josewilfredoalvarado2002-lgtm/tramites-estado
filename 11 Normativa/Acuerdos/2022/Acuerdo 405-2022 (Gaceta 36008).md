@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 405-2022"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 36008
 gaceta_fecha: "2022-08-22"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36008 (2022-08-22)|La Gaceta 36008]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36008 (2022-08-22) - Delegación, Control de Franquicias +2|La Gaceta 36008]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo número 405-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220822-36008/download"
@@ -21,7 +21,7 @@ huella: "845b54045edc2135"
 | Tipo de acto | Acuerdo |
 | Número | 405-2022 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36008 (2022-08-22)\|La Gaceta 36008]] del 2022-08-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36008 (2022-08-22) - Delegación, Control de Franquicias +2\|La Gaceta 36008]] del 2022-08-22 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 405-2022 |
 

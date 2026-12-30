@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. CPAT-047-2016"
 emisor: "Administración Tributaria"
 gaceta_numero: 34081
 gaceta_fecha: "2016-07-09"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34081 (2016-07-09)|La Gaceta 34081]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34081 (2016-07-09) - Renovación de licencias ORACLE +2|La Gaceta 34081]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo No. CPAT-047-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160709-34081/download"
@@ -21,7 +21,7 @@ huella: "a51eaecc9ff4de6d"
 | Tipo de acto | Acuerdo |
 | Número | CPAT-047-2016 |
 | Emisor | Administración Tributaria |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34081 (2016-07-09)\|La Gaceta 34081]] del 2016-07-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34081 (2016-07-09) - Renovación de licencias ORACLE +2\|La Gaceta 34081]] del 2016-07-09 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. CPAT-047-2016 |
 

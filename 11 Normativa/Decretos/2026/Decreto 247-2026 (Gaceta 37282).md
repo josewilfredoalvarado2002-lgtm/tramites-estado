@@ -6,7 +6,7 @@ titulo: "DECRETO No. 247-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37282
 gaceta_fecha: "2026-10-30"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37282 (2026-10-30)|La Gaceta 37282]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37282 (2026-10-30) - Ley contra asociaciones terroristas y maras +3|La Gaceta 37282]]"
 paginas: "A. 1 - 8"
 sumario: "Decretos Nos. 247-2026, 258-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261030-37282/download"
@@ -21,7 +21,7 @@ huella: "7bdd5a6e4f49e4fb"
 | Tipo de acto | Decreto |
 | Número | 247-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37282 (2026-10-30)\|La Gaceta 37282]] del 2026-10-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37282 (2026-10-30) - Ley contra asociaciones terroristas y maras +3\|La Gaceta 37282]] del 2026-10-30 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decretos Nos. 247-2026, 258-2026 |
 

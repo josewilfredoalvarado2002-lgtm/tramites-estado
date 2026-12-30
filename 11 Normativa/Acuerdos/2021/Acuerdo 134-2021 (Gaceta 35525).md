@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 134-2021"
 emisor: "Dirección de Niñez Adolescencia y Familia"
 gaceta_numero: 35525
 gaceta_fecha: "2021-02-23"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35525 (2021-02-23)|La Gaceta 35525]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35525 (2021-02-23) - Delegaciones (3)|La Gaceta 35525]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Nos. 134-2021, 135-2021, 136-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210223-35525/download"
@@ -21,7 +21,7 @@ huella: "2a97742faa31a8d0"
 | Tipo de acto | Acuerdo |
 | Número | 134-2021 |
 | Emisor | Dirección de Niñez Adolescencia y Familia |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35525 (2021-02-23)\|La Gaceta 35525]] del 2021-02-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35525 (2021-02-23) - Delegaciones (3)\|La Gaceta 35525]] del 2021-02-23 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 134-2021, 135-2021, 136-2021 |
 

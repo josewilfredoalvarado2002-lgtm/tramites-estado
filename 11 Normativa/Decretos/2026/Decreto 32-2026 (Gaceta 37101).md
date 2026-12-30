@@ -6,7 +6,7 @@ titulo: "DECRETO No. 32-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37101
 gaceta_fecha: "2026-03-23"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37101 (2026-03-23)|La Gaceta 37101]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37101 (2026-03-23) - Préstamo BID 6018-BL-HO|La Gaceta 37101]]"
 paginas: "A. 1 - 100"
 sumario: "Decreto No. 32-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260323-37101/download"
@@ -21,7 +21,7 @@ huella: "713e9e6c2269e68b"
 | Tipo de acto | Decreto |
 | Número | 32-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37101 (2026-03-23)\|La Gaceta 37101]] del 2026-03-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37101 (2026-03-23) - Préstamo BID 6018-BL-HO\|La Gaceta 37101]] del 2026-03-23 |
 | Páginas | A. 1 - 100 |
 | Según el sumario de La Gaceta | Decreto No. 32-2026 |
 

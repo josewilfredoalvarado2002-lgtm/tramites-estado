@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Estado en el Despacho de Gobernación y Justicia"
 gaceta_numero: 34046
 gaceta_fecha: "2016-05-30"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34046 (2016-05-30)|La Gaceta 34046]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34046 (2016-05-30) - Reglamento de Tarifas Provisionales +3|La Gaceta 34046]]"
 paginas: "A. 11 - 13"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160530-34046/download"
@@ -21,7 +21,7 @@ huella: "2adb7bdc013da06e"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Estado en el Despacho de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34046 (2016-05-30)\|La Gaceta 34046]] del 2016-05-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34046 (2016-05-30) - Reglamento de Tarifas Provisionales +3\|La Gaceta 34046]] del 2016-05-30 |
 | Páginas | A. 11 - 13 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

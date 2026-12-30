@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 034-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33288
 gaceta_fecha: "2013-11-26"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33288 (2013-11-26)|La Gaceta 33288]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33288 (2013-11-26) - Comisión para Personas Desplazadas +4|La Gaceta 33288]]"
 paginas: "A. 6 - 7"
 sumario: "ACUERDO EJECUTIVO NÚMERO034-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131126-33288/download"
@@ -21,7 +21,7 @@ huella: "6bea75845928a8e8"
 | Tipo de acto | Acuerdo |
 | Número | 034-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33288 (2013-11-26)\|La Gaceta 33288]] del 2013-11-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33288 (2013-11-26) - Comisión para Personas Desplazadas +4\|La Gaceta 33288]] del 2013-11-26 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | ACUERDO EJECUTIVO NÚMERO034-2013 |
 

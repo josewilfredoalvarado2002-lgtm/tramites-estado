@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 013-15"
 emisor: "Instituto de Conservación Forestal ICF"
 gaceta_numero: 33787
 gaceta_fecha: "2015-07-21"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33787 (2015-07-21)|La Gaceta 33787]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33787 (2015-07-21) - Tasa de costos por medidas del ICF +2|La Gaceta 33787]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 013-15 y 017-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150721-33787/download"
@@ -21,7 +21,7 @@ huella: "bc77d89ea84f4a13"
 | Tipo de acto | Acuerdo |
 | Número | 013-15 |
 | Emisor | Instituto de Conservación Forestal ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33787 (2015-07-21)\|La Gaceta 33787]] del 2015-07-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33787 (2015-07-21) - Tasa de costos por medidas del ICF +2\|La Gaceta 33787]] del 2015-07-21 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 013-15 y 017-2015. |
 

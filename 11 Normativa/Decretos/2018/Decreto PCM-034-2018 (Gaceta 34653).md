@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-034-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34653
 gaceta_fecha: "2018-05-30"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34653 (2018-05-30)|La Gaceta 34653]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34653 (2018-05-30) - Fideicomiso de INVEST-Honduras +2|La Gaceta 34653]]"
 paginas: "A. 6 - 9"
 sumario: "Decretos Ejecutivos números PCM-033-2018, PCM-034-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180530-34653/download"
@@ -21,7 +21,7 @@ huella: "35a87efdc84c85fe"
 | Tipo de acto | Decreto |
 | Número | PCM-034-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34653 (2018-05-30)\|La Gaceta 34653]] del 2018-05-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34653 (2018-05-30) - Fideicomiso de INVEST-Honduras +2\|La Gaceta 34653]] del 2018-05-30 |
 | Páginas | A. 6 - 9 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-033-2018, PCM-034-2018 |
 

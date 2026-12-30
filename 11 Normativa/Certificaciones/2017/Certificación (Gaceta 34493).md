@@ -5,13 +5,13 @@ numero: "No consta en la fuente"
 titulo: "CERTIFICACIÓN"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34493
-gaceta_fecha: "2017-10-16"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34493 (2017-10-16)|La Gaceta 34493]]"
+gaceta_fecha: "2017-11-16"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34493 (2017-11-16) - Personalidad agua Las Camelias +1|La Gaceta 34493]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación No. 1651-2017Certificación del Acuerdo No. 72-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171016-34493/download"
-extraido: "2026-11-15"
-huella: "70aa718fa60d8c7b"
+extraido: "2026-12-28"
+huella: "48c9c27e5c56b19f"
 ---
 <!-- portal:inicio -->
 # CERTIFICACIÓN
@@ -21,7 +21,7 @@ huella: "70aa718fa60d8c7b"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34493 (2017-10-16)\|La Gaceta 34493]] del 2017-10-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34493 (2017-11-16) - Personalidad agua Las Camelias +1\|La Gaceta 34493]] del 2017-11-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación No. 1651-2017Certificación del Acuerdo No. 72-2017 |
 
@@ -42,6 +42,10 @@ RESULTA: Que a la solicitud se le dio el trámite de ley habiéndose mandado oí
 CONSIDERANDO: Que la JUNTA ADMINISTRADORA DE AGUA POTABLE Y SANEAMIENTO DE LAS COMUNIDADES DE CAMELIAS, CONSUELO Y GUAYAMBRE, se crea como asociación civil de beneficio mutuo, cuyas disposiciones estatutarias no contrarían las leyes del país, el orden público, la moral y las buenas costumbres por lo que es procedente acceder a lo solicitado.
 
 CONSIDERANDO: La presente resolución no le da validez, a cualquier disposición contendido en los Estatutos, que sea contraria a la Constitución de la República y a las Leyes.
+
+POR TANTO:
+
+El Secretario de Estado en los Despachos de Derechos Humanos, Justicia, Gobernación y Descentralización, en uso de sus facultades y en aplicación a lo establecido en los Artículos 18 de la Ley Marco del Sector Agua Potable y Saneamiento; 34, 35, 36, 37, 38 y 39 del Reglamento General de la Ley Marco del Sector de Agua Potable y Saneamiento, 245 numeral 40 de la Constitución de la República; 29 reformado mediante Decreto 266-2013 publicado en fecha 23 de enero de 2014; 26 numeral 2); 116 y 120 de la Ley General de la Administración Pública; 56 y 58 del Código Civil; 24, 25 Procedimiento 25 y 83 de la Ley de Procedimiento Administrativo; Acuerdo Ministerial No. 410-2016 de fecha 15 de junio de 2016.
 
 RESUELVE:
 
@@ -209,7 +213,7 @@ RICARDO ALFREDO MONTES NÁJERA SECRETARIO GENERAL
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34493 del 2017-10-16, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171016-34493/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34493 del 2017-11-16, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171016-34493/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

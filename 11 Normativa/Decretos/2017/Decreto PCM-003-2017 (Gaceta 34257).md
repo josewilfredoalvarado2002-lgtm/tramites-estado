@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-003-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34257
 gaceta_fecha: "2017-02-04"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34257 (2017-02-04)|La Gaceta 34257]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34257 (2017-02-04) - Programa de Becas Honduras 20-20 +3|La Gaceta 34257]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Ejecutivos números PCM-003-2017, 008-2017, 013-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170204-34257/download"
@@ -21,7 +21,7 @@ huella: "c86751823f2de74e"
 | Tipo de acto | Decreto |
 | Número | PCM-003-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34257 (2017-02-04)\|La Gaceta 34257]] del 2017-02-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34257 (2017-02-04) - Programa de Becas Honduras 20-20 +3\|La Gaceta 34257]] del 2017-02-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-003-2017, 008-2017, 013-2017 |
 

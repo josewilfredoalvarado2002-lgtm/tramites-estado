@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 192-SEP-2022"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36121
 gaceta_fecha: "2023-01-05"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36121 (2023-01-05)|La Gaceta 36121]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36121 (2023-01-05) - Prórroga de arrendamiento, Tepeyac|La Gaceta 36121]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo Ejecutivo 192-SEP-2022; SECRETARIA DE ESTADO EN LOS DESPACHOS DEINFRAESTRUCTURA Y TRANSPORTE (SIT)Acuerdo 0058"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230105-36121/download"
@@ -21,7 +21,7 @@ huella: "c913610a9c7bcdd4"
 | Tipo de acto | Acuerdo |
 | Número | 192-SEP-2022 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36121 (2023-01-05)\|La Gaceta 36121]] del 2023-01-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36121 (2023-01-05) - Prórroga de arrendamiento, Tepeyac\|La Gaceta 36121]] del 2023-01-05 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 192-SEP-2022; SECRETARIA DE ESTADO EN LOS DESPACHOS DEINFRAESTRUCTURA Y TRANSPORTE (SIT)Acuerdo 0058 |
 

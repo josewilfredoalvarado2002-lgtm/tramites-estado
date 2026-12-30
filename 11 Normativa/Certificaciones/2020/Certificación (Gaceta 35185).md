@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "ADMINISTRACIÓN ADUANERA DE HONDURAS"
 gaceta_numero: 35185
 gaceta_fecha: "2020-02-26"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35185 (2020-02-26)|La Gaceta 35185]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35185 (2020-02-26) - Certificación de acuerdo de Aduanas +2|La Gaceta 35185]]"
 paginas: "A. 1 - 2"
 sumario: "Certificación del Acuerdo No. ADUANAS-DE-12-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200226-35185/download"
@@ -21,7 +21,7 @@ huella: "c7ae7debf77bdf16"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | ADMINISTRACIÓN ADUANERA DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35185 (2020-02-26)\|La Gaceta 35185]] del 2020-02-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35185 (2020-02-26) - Certificación de acuerdo de Aduanas +2\|La Gaceta 35185]] del 2020-02-26 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Certificación del Acuerdo No. ADUANAS-DE-12-2020 |
 

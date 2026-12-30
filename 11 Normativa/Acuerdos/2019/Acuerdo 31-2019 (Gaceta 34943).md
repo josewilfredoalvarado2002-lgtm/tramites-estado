@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 31-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34943
 gaceta_fecha: "2019-05-14"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34943 (2019-05-14)|La Gaceta 34943]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34943 (2019-05-14) - Reglamento Juntas Locales del CONAPREV +1|La Gaceta 34943]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo Ejecutivo No. 31-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190514-34943/download"
@@ -21,7 +21,7 @@ huella: "753a60040fecc95d"
 | Tipo de acto | Acuerdo |
 | Número | 31-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34943 (2019-05-14)\|La Gaceta 34943]] del 2019-05-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34943 (2019-05-14) - Reglamento Juntas Locales del CONAPREV +1\|La Gaceta 34943]] del 2019-05-14 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 31-2019 |
 

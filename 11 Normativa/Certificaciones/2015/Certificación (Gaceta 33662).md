@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33662
 gaceta_fecha: "2015-02-19"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33662 (2015-02-19)|La Gaceta 33662]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33662 (2015-02-19) - Reforma Estatutos Sociedad Sampedrana|La Gaceta 33662]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150219-33662/download"
@@ -21,7 +21,7 @@ huella: "e76bf2316074f744"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33662 (2015-02-19)\|La Gaceta 33662]] del 2015-02-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33662 (2015-02-19) - Reforma Estatutos Sociedad Sampedrana\|La Gaceta 33662]] del 2015-02-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

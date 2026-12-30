@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 128-2020"
 emisor: "SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 35441
 gaceta_fecha: "2020-11-26"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35441 (2020-11-26)|La Gaceta 35441]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35441 (2020-11-26) - Nombramientos y cancelaciones (4)|La Gaceta 35441]]"
 paginas: "A. 1"
 sumario: "Acuerdos Nos. 128-2020, 129-2020, 130-2020, 131-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201126-35441/download"
@@ -21,7 +21,7 @@ huella: "75e4550b6d65f2d1"
 | Tipo de acto | Acuerdo |
 | Número | 128-2020 |
 | Emisor | SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35441 (2020-11-26)\|La Gaceta 35441]] del 2020-11-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35441 (2020-11-26) - Nombramientos y cancelaciones (4)\|La Gaceta 35441]] del 2020-11-26 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 128-2020, 129-2020, 130-2020, 131-2020 |
 

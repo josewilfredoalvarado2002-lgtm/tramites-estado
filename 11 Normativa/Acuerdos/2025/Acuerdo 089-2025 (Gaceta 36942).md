@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 089-2025"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36942
 gaceta_fecha: "2025-09-13"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36942 (2025-09-13)|La Gaceta 36942]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36942 (2025-09-13) - Proyecto de Presupuesto General 2026 +1|La Gaceta 36942]]"
 paginas: "A. 7 - 8"
 sumario: "Decreto Ejecutivo Número PCM 27-2025; SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO: Acuerdo Ministerial No. 089-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250913-36942/download"
@@ -21,7 +21,7 @@ huella: "eb5683756dc2afaf"
 | Tipo de acto | Acuerdo |
 | Número | 089-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36942 (2025-09-13)\|La Gaceta 36942]] del 2025-09-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36942 (2025-09-13) - Proyecto de Presupuesto General 2026 +1\|La Gaceta 36942]] del 2025-09-13 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 27-2025; SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO: Acuerdo Ministerial No. 089-2025 |
 

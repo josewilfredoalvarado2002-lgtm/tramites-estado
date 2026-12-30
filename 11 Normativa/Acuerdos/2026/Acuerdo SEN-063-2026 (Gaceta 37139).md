@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. SEN-063-2026"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 37139
 gaceta_fecha: "2026-05-12"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37139 (2026-05-12)|La Gaceta 37139]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37139 (2026-05-12) - Reglamento Negociación de Valores +1|La Gaceta 37139]]"
 paginas: "A. 1 - 9"
 sumario: "Acuerdo Ejecutivo No. SEN-063-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260512-37139/download"
@@ -21,7 +21,7 @@ huella: "8546e1bcf3bcda44"
 | Tipo de acto | Acuerdo |
 | Número | SEN-063-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37139 (2026-05-12)\|La Gaceta 37139]] del 2026-05-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37139 (2026-05-12) - Reglamento Negociación de Valores +1\|La Gaceta 37139]] del 2026-05-12 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. SEN-063-2026 |
 

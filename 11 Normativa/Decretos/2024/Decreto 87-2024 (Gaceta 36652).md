@@ -6,7 +6,7 @@ titulo: "DECRETO No. 87-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36652
 gaceta_fecha: "2024-09-28"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36652 (2024-09-28)|La Gaceta 36652]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36652 (2024-09-28) - Sesiones Ordinarias del Congreso Nacional +3|La Gaceta 36652]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 87-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240928-36652/download"
@@ -21,7 +21,7 @@ huella: "d6325d5ff94bcda5"
 | Tipo de acto | Decreto |
 | Número | 87-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36652 (2024-09-28)\|La Gaceta 36652]] del 2024-09-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36652 (2024-09-28) - Sesiones Ordinarias del Congreso Nacional +3\|La Gaceta 36652]] del 2024-09-28 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 87-2024 |
 

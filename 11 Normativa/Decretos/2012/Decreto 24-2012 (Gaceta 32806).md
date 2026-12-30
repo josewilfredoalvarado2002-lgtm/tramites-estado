@@ -6,12 +6,12 @@ titulo: "DECRETO No. 24-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32806
 gaceta_fecha: "2012-04-27"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32806 (2012-04-27)|La Gaceta 32806]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32806 (2012-04-27) - Interpretación Ley Alianza Público-Privada +2|La Gaceta 32806]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 24-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120427-32806/download"
-extraido: "2026-11-15"
-huella: "cda05416e155e728"
+extraido: "2026-12-28"
+huella: "e33892897f381c0a"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 24-2012
@@ -21,11 +21,21 @@ huella: "cda05416e155e728"
 | Tipo de acto | Decreto |
 | Número | 24-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32806 (2012-04-27)\|La Gaceta 32806]] del 2012-04-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32806 (2012-04-27) - Interpretación Ley Alianza Público-Privada +2\|La Gaceta 32806]] del 2012-04-27 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 24-2012. |
 
 ## Texto
+
+El Congreso Nacional,
+
+CONSIDERANDO: Que es la alta prioridad para el Estado de Honduras propiciar condiciones que permitan la implementación expedita de procesos de inversión en proyectos de naturaleza pública, que garanticen el goce de mejores servicios públicos e infraestructura para la población hondureña y el comercio y transporte de bienes y mercancías.
+
+CONSIDERANDO: Que el Estado de Honduras a través del Plan de Nación ha priorizado la generación masiva de empleo como eje central del desarrollo integral del país, para lo cual la ejecución de proyectos bajo el esquema de participación público - privada es un vehículo idóneo; así como la promoción de las grandes inversiones a través del desarrollo de megaproyectos.
+
+CONSIDERANDO: Que el Congreso Nacional de Honduras en aplicación de la Constitución de la República, asume como su obligación aprobar leyes que aseguren al pueblo, un nivel de bienestar acorde con sus expectativas de una vida digna, segura y saludable, que mejore en cada generación y que para ello, es imprescindible comenzar en el presente a construir el bienestar del futuro.
+
+CONSIDERANDO: Que de conformidad con el Artículo 205 atribución 1) de la Constitución de la República corresponde al Congreso Nacional las atribuciones de crear, decretar, interpretar, reformar y derogar las leyes.
 
 POR TANTO,
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-192-2010"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32464
 gaceta_fecha: "2011-03-11"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32464 (2011-03-11)|La Gaceta 32464]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32464 (2011-03-11) - Reglamento de Compras Locales +4|La Gaceta 32464]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: GDO-182-2010, GDO190-2010, GDO-191-2010, GDO-192-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110311-32464/download"
@@ -21,7 +21,7 @@ huella: "9c3aa0dc34afecc1"
 | Tipo de acto | Acuerdo |
 | Número | GDO-192-2010 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32464 (2011-03-11)\|La Gaceta 32464]] del 2011-03-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32464 (2011-03-11) - Reglamento de Compras Locales +4\|La Gaceta 32464]] del 2011-03-11 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-182-2010, GDO190-2010, GDO-191-2010, GDO-192-2010. |
 

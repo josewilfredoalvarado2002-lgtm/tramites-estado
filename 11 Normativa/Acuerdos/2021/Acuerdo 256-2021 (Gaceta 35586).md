@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 256-2021"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35586
 gaceta_fecha: "2021-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35586 (2021-04-29)|La Gaceta 35586]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35586 (2021-04-29) - Ley Especial de Vacunas y Tratamientos +2|La Gaceta 35586]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdo Ejecutivo número 256-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210429-35586/download"
@@ -21,7 +21,7 @@ huella: "e8fcab100c9b2b59"
 | Tipo de acto | Acuerdo |
 | Número | 256-2021 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35586 (2021-04-29)\|La Gaceta 35586]] del 2021-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35586 (2021-04-29) - Ley Especial de Vacunas y Tratamientos +2\|La Gaceta 35586]] del 2021-04-29 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 256-2021 |
 

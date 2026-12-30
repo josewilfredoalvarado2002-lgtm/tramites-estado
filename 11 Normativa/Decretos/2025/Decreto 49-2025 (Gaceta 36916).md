@@ -6,7 +6,7 @@ titulo: "DECRETO No. 49-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 36916
 gaceta_fecha: "2025-08-14"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36916 (2025-08-14)|La Gaceta 36916]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36916 (2025-08-14) - Ley Especial Elecciones Generales 2025 +6|La Gaceta 36916]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Nos. 49-2025, 50-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250814-36916/download"
@@ -21,7 +21,7 @@ huella: "73e4e832bfd70fa6"
 | Tipo de acto | Decreto |
 | Número | 49-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36916 (2025-08-14)\|La Gaceta 36916]] del 2025-08-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36916 (2025-08-14) - Ley Especial Elecciones Generales 2025 +6\|La Gaceta 36916]] del 2025-08-14 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos. 49-2025, 50-2025 |
 

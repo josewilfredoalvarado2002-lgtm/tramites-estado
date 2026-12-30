@@ -6,7 +6,7 @@ titulo: "DECRETO No.12-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33085
 gaceta_fecha: "2013-03-26"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33085 (2013-03-26)|La Gaceta 33085]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33085 (2013-03-26) - Crédito para el Hospital de Occidente|La Gaceta 33085]]"
 paginas: "A. 1 - 20"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130326-33085/download"
@@ -21,7 +21,7 @@ huella: "cb07c44bdf48eec4"
 | Tipo de acto | Decreto |
 | Número | 12-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33085 (2013-03-26)\|La Gaceta 33085]] del 2013-03-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33085 (2013-03-26) - Crédito para el Hospital de Occidente\|La Gaceta 33085]] del 2013-03-26 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

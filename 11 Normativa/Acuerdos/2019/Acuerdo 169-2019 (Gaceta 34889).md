@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 169-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34889
 gaceta_fecha: "2019-03-07"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34889 (2019-03-07)|La Gaceta 34889]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34889 (2019-03-07) - Reclasificación de información reservada +4|La Gaceta 34889]]"
 paginas: "A. 4 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190307-34889/download"
@@ -21,7 +21,7 @@ huella: "b928af19ddfbab39"
 | Tipo de acto | Acuerdo |
 | Número | 169-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34889 (2019-03-07)\|La Gaceta 34889]] del 2019-03-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34889 (2019-03-07) - Reclasificación de información reservada +4\|La Gaceta 34889]] del 2019-03-07 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

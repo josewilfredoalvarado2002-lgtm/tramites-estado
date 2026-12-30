@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 01-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36142
 gaceta_fecha: "2023-01-30"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36142 (2023-01-30)|La Gaceta 36142]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36142 (2023-01-30) - Resolución COMIECO 468-2022 +4|La Gaceta 36142]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto Ejecutivo Número 01-2023; SECRETARIA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO: Acuerdos Ministeriales Nos. 012-2023, 013-2023, 014-2023, 016-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230130-36142/download"
@@ -21,7 +21,7 @@ huella: "6a7092ca57ba35dd"
 | Tipo de acto | Decreto |
 | Número | 01-2023 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36142 (2023-01-30)\|La Gaceta 36142]] del 2023-01-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36142 (2023-01-30) - Resolución COMIECO 468-2022 +4\|La Gaceta 36142]] del 2023-01-30 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 01-2023; SECRETARIA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO: Acuerdos Ministeriales Nos. 012-2023, 013-2023, 014-2023, 016-2023 |
 

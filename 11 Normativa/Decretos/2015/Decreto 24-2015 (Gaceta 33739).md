@@ -6,7 +6,7 @@ titulo: "DECRETO No. 24-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33739
 gaceta_fecha: "2015-05-26"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33739 (2015-05-26)|La Gaceta 33739]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33739 (2015-05-26) - Reforma Decreto PCM-067-2014, vivienda +3|La Gaceta 33739]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 24-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150526-33739/download"
@@ -21,7 +21,7 @@ huella: "eaaad41e280ac4d4"
 | Tipo de acto | Decreto |
 | Número | 24-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33739 (2015-05-26)\|La Gaceta 33739]] del 2015-05-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33739 (2015-05-26) - Reforma Decreto PCM-067-2014, vivienda +3\|La Gaceta 33739]] del 2015-05-26 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 24-2015. |
 

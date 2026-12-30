@@ -6,7 +6,7 @@ titulo: "DECRETO No. 64-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33824
 gaceta_fecha: "2015-09-02"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33824 (2015-09-02)|La Gaceta 33824]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33824 (2015-09-02) - Suspensión de concursos docentes +1|La Gaceta 33824]]"
 paginas: "A. 3 - 8"
 sumario: "Decreto No. 64-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150902-33824/download"
@@ -21,7 +21,7 @@ huella: "4dabeac5c3d28ad8"
 | Tipo de acto | Decreto |
 | Número | 64-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33824 (2015-09-02)\|La Gaceta 33824]] del 2015-09-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33824 (2015-09-02) - Suspensión de concursos docentes +1\|La Gaceta 33824]] del 2015-09-02 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 64-2015 |
 

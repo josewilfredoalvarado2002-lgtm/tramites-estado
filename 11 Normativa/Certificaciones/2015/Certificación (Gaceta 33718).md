@@ -6,7 +6,7 @@ titulo: "CERTIFICACION"
 emisor: "No consta en la fuente"
 gaceta_numero: 33718
 gaceta_fecha: "2015-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33718 (2015-04-30)|La Gaceta 33718]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33718 (2015-04-30) - Ley Profesiones No Financieras Designadas +17|La Gaceta 33718]]"
 paginas: "A. 43 - 44"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150430-33718/download"
@@ -21,7 +21,7 @@ huella: "b9f5f2ac905f1a24"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33718 (2015-04-30)\|La Gaceta 33718]] del 2015-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33718 (2015-04-30) - Ley Profesiones No Financieras Designadas +17\|La Gaceta 33718]] del 2015-04-30 |
 | Páginas | A. 43 - 44 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

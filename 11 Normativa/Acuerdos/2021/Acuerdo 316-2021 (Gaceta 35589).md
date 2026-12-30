@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 316-2021"
 emisor: "No consta en la fuente"
 gaceta_numero: 35589
 gaceta_fecha: "2021-05-04"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35589 (2021-05-04)|La Gaceta 35589]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35589 (2021-05-04) - Elección de Auditora del TSC +4|La Gaceta 35589]]"
 paginas: "A. 4 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210504-35589/download"
@@ -21,7 +21,7 @@ huella: "9b0d926a408cc0ca"
 | Tipo de acto | Acuerdo |
 | Número | 316-2021 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35589 (2021-05-04)\|La Gaceta 35589]] del 2021-05-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35589 (2021-05-04) - Elección de Auditora del TSC +4\|La Gaceta 35589]] del 2021-05-04 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

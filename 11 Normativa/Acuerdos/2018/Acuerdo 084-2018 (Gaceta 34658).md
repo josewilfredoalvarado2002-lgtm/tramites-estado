@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 084-2018"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34658
 gaceta_fecha: "2018-06-05"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34658 (2018-06-05)|La Gaceta 34658]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34658 (2018-06-05) - Convenio de compra de granos básicos +1|La Gaceta 34658]]"
 paginas: "A. 1 - 11"
 sumario: "Acuerdo No. 084-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180605-34658/download"
@@ -21,7 +21,7 @@ huella: "b90b9ce8515195b1"
 | Tipo de acto | Acuerdo |
 | Número | 084-2018 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34658 (2018-06-05)\|La Gaceta 34658]] del 2018-06-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34658 (2018-06-05) - Convenio de compra de granos básicos +1\|La Gaceta 34658]] del 2018-06-05 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | Acuerdo No. 084-2018 |
 

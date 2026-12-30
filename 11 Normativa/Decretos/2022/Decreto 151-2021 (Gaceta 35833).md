@@ -6,7 +6,7 @@ titulo: "DECRETO No. 151-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35833
 gaceta_fecha: "2022-01-27"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35833 (2022-01-27)|La Gaceta 35833]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35833 (2022-01-27) - Reforma Presupuesto General 2022 +1|La Gaceta 35833]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 151-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220127-35833/download"
@@ -21,7 +21,7 @@ huella: "926f82512c1b5537"
 | Tipo de acto | Decreto |
 | Número | 151-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35833 (2022-01-27)\|La Gaceta 35833]] del 2022-01-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35833 (2022-01-27) - Reforma Presupuesto General 2022 +1\|La Gaceta 35833]] del 2022-01-27 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 151-2021 |
 

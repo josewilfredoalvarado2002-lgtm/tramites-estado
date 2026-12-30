@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-049-2010"
 emisor: "Presidencia de la República"
 gaceta_numero: 32443
 gaceta_fecha: "2011-02-15"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32443 (2011-02-15)|La Gaceta 32443]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32443 (2011-02-15) - Reformas constitucionales, Poder Judicial +7|La Gaceta 32443]]"
 paginas: "A. 5 - 7"
 sumario: "PRESIDENCIA DE LA REPÚBLICAPCM-049-2010Decreta: En consonancia con el Decreto Ejecutivo Número PCM-042-2010 de fecha cinco de octubre de 2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110215-32443/download"
@@ -21,7 +21,7 @@ huella: "ee95fad3d6009e03"
 | Tipo de acto | Decreto |
 | Número | PCM-049-2010 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32443 (2011-02-15)\|La Gaceta 32443]] del 2011-02-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32443 (2011-02-15) - Reformas constitucionales, Poder Judicial +7\|La Gaceta 32443]] del 2011-02-15 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | PRESIDENCIA DE LA REPÚBLICAPCM-049-2010Decreta: En consonancia con el Decreto Ejecutivo Número PCM-042-2010 de fecha cinco de octubre de 2010. |
 

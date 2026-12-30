@@ -6,7 +6,7 @@ titulo: "DECRETO No. 179-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32701
 gaceta_fecha: "2011-12-22"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32701 (2011-12-22)|La Gaceta 32701]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32701 (2011-12-22) - Ley del INPREMA +28|La Gaceta 32701]]"
 paginas: "A. 113"
 sumario: "Decretos Nos.: 247-2011, 245-2011, 216 2011, 197-2011, 196-2011, 194-2011, 179-2011, 186-2011, 177-2011,176 2011, 172-2011, 171-2011, 169-2011, 158-2011, 149-2011 y 139-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111222-32701/download"
@@ -21,7 +21,7 @@ huella: "3fe6e6ea671f78e3"
 | Tipo de acto | Decreto |
 | Número | 179-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32701 (2011-12-22)\|La Gaceta 32701]] del 2011-12-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32701 (2011-12-22) - Ley del INPREMA +28\|La Gaceta 32701]] del 2011-12-22 |
 | Páginas | A. 113 |
 | Según el sumario de La Gaceta | Decretos Nos.: 247-2011, 245-2011, 216 2011, 197-2011, 196-2011, 194-2011, 179-2011, 186-2011, 177-2011,176 2011, 172-2011, 171-2011, 169-2011, 158-2011, 149-2011 y 139-2011. |
 

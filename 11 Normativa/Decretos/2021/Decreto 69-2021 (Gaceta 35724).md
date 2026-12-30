@@ -6,12 +6,12 @@ titulo: "DECRETO No. 69-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35724
 gaceta_fecha: "2021-09-21"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35724 (2021-09-21)|La Gaceta 35724]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35724 (2021-09-21) - Supervisión Anillo Periférico-La Vega +1|La Gaceta 35724]]"
 paginas: "A. 5 - 20"
 sumario: "Decreto No. 69-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210921-35724/download"
-extraido: "2026-11-14"
-huella: "995302f5d6a21c64"
+extraido: "2026-12-28"
+huella: "15c3c8191db280ee"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 69-2021
@@ -21,7 +21,7 @@ huella: "995302f5d6a21c64"
 | Tipo de acto | Decreto |
 | Número | 69-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35724 (2021-09-21)\|La Gaceta 35724]] del 2021-09-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35724 (2021-09-21) - Supervisión Anillo Periférico-La Vega +1\|La Gaceta 35724]] del 2021-09-21 |
 | Páginas | A. 5 - 20 |
 | Según el sumario de La Gaceta | Decreto No. 69-2021 |
 
@@ -205,7 +205,7 @@ En testimonio de lo cual las partes firmamos la presente Modificación de contra
 
 (F Y S) (F Y S)
 
-_______________________ Nasry Juan Asfura Zablah Contratante
+_______________________ Nasry Juan Asfura Zablah Alcalde Municipal Contratante
 
 #### Artículo 2
 
@@ -217,7 +217,9 @@ CONCURSO PÚBLICO No. CPuNO-016-
 
 AMDC-311-2017
 
-Nosotros, Nasry Juan Asfura Zablah, mayor de edad, casado, empresario, hondureño y de este domicilio, portador de la Tarjeta de Identidad 0801-1958-03886, actuando en mi condición de Alcalde Municipal del Distrito Central, nombrado para tal cargo mediante Acta Especial de Juramentación número GDFM 004-2018 de fecha diecinueve (19) de enero del año Dos Mil Dieciocho (2018), quien para los efectos legales de esta modificación se denominará “EL CONTRATANTE” CONSULTOR” por una parte y ROBERTO ENRRIQUE INESTROZA URRUTIA, Hondureño y de este domicilio, con Tarjeta de Identidad No. 0801-1933-00794 compareciendo autorizado para la firma de contratos de la firma consultora Saybe y Asociados, S. de R.L., condición que acredita legalmente mediante Poder Especial para Suscripción de Contratos otorgado mediante Testimonio de Escritura Pública No. 4 de fecha quince (15) de abril del año mil novecientos ochenta (1980), autorizada por el Abogado y Notario Efraín Moncada Silva, quien en lo sucesivo y para efectos de esta modificación se denominará “EL CONSULTOR” por la otra parte, hemos acordado celebrar la presente Modificación No. 2 al Contrato “SUPERVISION DE LA CONSTRUCCION DEL EDIFICIO AMDC/AER, CON CODIGO 1540”, Concurso Público No. CPuNO-016-AMDC-311-2017 de acuerdo a los términos siguientes:
+Nosotros, Nasry Juan Asfura Zablah, mayor de edad, casado, empresario, hondureño y de este domicilio, portador de la Tarjeta de Identidad 0801-1958-03886, actuando en mi condición de Alcalde Municipal del Distrito Central, nombrado para tal cargo mediante Acta Especial de Juramentación número GDFM 004-2018 de fecha diecinueve (19) de enero del año Dos Mil Dieciocho (2018), quien para los efectos legales de esta modificación se denominará “EL CONTRATANTE” ____________________________ José Francisco Saybe Handal Saybe y Asociados, S. de R.L.
+
+CONSULTOR” por una parte y ROBERTO ENRRIQUE INESTROZA URRUTIA, Hondureño y de este domicilio, con Tarjeta de Identidad No. 0801-1933-00794 compareciendo autorizado para la firma de contratos de la firma consultora Saybe y Asociados, S. de R.L., condición que acredita legalmente mediante Poder Especial para Suscripción de Contratos otorgado mediante Testimonio de Escritura Pública No. 4 de fecha quince (15) de abril del año mil novecientos ochenta (1980), autorizada por el Abogado y Notario Efraín Moncada Silva, quien en lo sucesivo y para efectos de esta modificación se denominará “EL CONSULTOR” por la otra parte, hemos acordado celebrar la presente Modificación No. 2 al Contrato “SUPERVISION DE LA CONSTRUCCION DEL EDIFICIO AMDC/AER, CON CODIGO 1540”, Concurso Público No. CPuNO-016-AMDC-311-2017 de acuerdo a los términos siguientes:
 
 DEFINICIONES. - Siempre que en la presente modificación se empleen los siguientes términos, se entenderá que significan lo que se expresa a continuación:
 
@@ -353,7 +355,7 @@ En testimonio de lo cual las partes firmamos la presente Modificación de contra
 
 (F Y S) (F Y S)
 
-_______________________ Nasry Juan Asfura Zablah Contratante
+_______________________ Nasry Juan Asfura Zablah Alcalde Municipal Contratante
 
 #### Artículo 3
 
@@ -361,7 +363,7 @@ ARTÍCULO 3.- El presente Decreto entrará en vigencia a partir del día de su p
 
 Dado en la ciudad de Tegucigalpa, municipio del Distrito Central, en la Sesión celebrada por el Congreso Nacional de manera Virtual, a los Doce días del mes de agosto del dos mil veintiuno.
 
-MARIO ALONSO PÉREZ LÓPEZ PRESIDENTE JOSÉ TOMÁS ZAMBRANO MOLINA SECRETARIO Saybe y Asociados, S. de R.L.
+MARIO ALONSO PÉREZ LÓPEZ PRESIDENTE JOSÉ TOMÁS ZAMBRANO MOLINA SECRETARIO ____________________________ Roberto Enrrique Inestroza Urrutia Saybe y Asociados, S. de R.L.
 
 CONSULTOR” ROSSEL RENÁN INESTROZA MARTÍNEZ SECRETARIO
 

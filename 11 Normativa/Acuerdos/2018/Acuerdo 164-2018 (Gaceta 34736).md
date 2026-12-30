@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 164-2018"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 34736
 gaceta_fecha: "2018-09-04"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34736 (2018-09-04)|La Gaceta 34736]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34736 (2018-09-04) - Reglamento Almacenes Generales de Depósito +6|La Gaceta 34736]]"
 paginas: "A. 22 - 28"
 sumario: "Acuerdo No. 164-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180904-34736/download"
@@ -21,7 +21,7 @@ huella: "6f7286dc3042960d"
 | Tipo de acto | Acuerdo |
 | Número | 164-2018 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34736 (2018-09-04)\|La Gaceta 34736]] del 2018-09-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34736 (2018-09-04) - Reglamento Almacenes Generales de Depósito +6\|La Gaceta 34736]] del 2018-09-04 |
 | Páginas | A. 22 - 28 |
 | Según el sumario de La Gaceta | Acuerdo No. 164-2018 |
 

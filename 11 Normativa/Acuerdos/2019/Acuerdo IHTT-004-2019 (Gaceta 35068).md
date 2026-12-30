@@ -6,7 +6,7 @@ titulo: "ACUERDO No. IHTT-004-2019"
 emisor: "Instituto Hondureño del Transporte Terrestre"
 gaceta_numero: 35068
 gaceta_fecha: "2019-10-08"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35068 (2019-10-08)|La Gaceta 35068]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35068 (2019-10-08) - Ley Especial de Gente de Mar +2|La Gaceta 35068]]"
 paginas: "A. 14 - 16"
 sumario: "Acuerdo No. IHTT-004-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191008-35068/download"
@@ -21,7 +21,7 @@ huella: "1e8bbe2b0815a0e6"
 | Tipo de acto | Acuerdo |
 | Número | IHTT-004-2019 |
 | Emisor | Instituto Hondureño del Transporte Terrestre |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35068 (2019-10-08)\|La Gaceta 35068]] del 2019-10-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35068 (2019-10-08) - Ley Especial de Gente de Mar +2\|La Gaceta 35068]] del 2019-10-08 |
 | Páginas | A. 14 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. IHTT-004-2019 |
 

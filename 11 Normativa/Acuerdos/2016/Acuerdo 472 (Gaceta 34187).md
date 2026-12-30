@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 472"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34187
 gaceta_fecha: "2016-11-15"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34187 (2016-11-15)|La Gaceta 34187]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34187 (2016-11-15) - Reforma Ley Fortalecimiento Ingresos +3|La Gaceta 34187]]"
 paginas: "A. 3"
 sumario: "Decreto No. 134-2016; SECRETARÍA DE FINANZAS: Acuerdo No. 469, 472,SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo No. 00410"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161115-34187/download"
@@ -21,7 +21,7 @@ huella: "c7301a030f7dde33"
 | Tipo de acto | Acuerdo |
 | Número | 472 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34187 (2016-11-15)\|La Gaceta 34187]] del 2016-11-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34187 (2016-11-15) - Reforma Ley Fortalecimiento Ingresos +3\|La Gaceta 34187]] del 2016-11-15 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Decreto No. 134-2016; SECRETARÍA DE FINANZAS: Acuerdo No. 469, 472,SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo No. 00410 |
 

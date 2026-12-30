@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 038-2010"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN Y JUSTICIA"
 gaceta_numero: 32470
 gaceta_fecha: "2011-03-18"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32470 (2011-03-18)|La Gaceta 32470]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32470 (2011-03-18) - Reforma Reglamento del Ministerio Público +6|La Gaceta 32470]]"
 paginas: "A. 24"
 sumario: "Acuerdos Nos.: 037-2010, 038-2010 y 039-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110318-32470-2/download"
@@ -21,7 +21,7 @@ huella: "9e8d6fc9dfc461c9"
 | Tipo de acto | Acuerdo |
 | Número | 038-2010 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN Y JUSTICIA |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32470 (2011-03-18)\|La Gaceta 32470]] del 2011-03-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32470 (2011-03-18) - Reforma Reglamento del Ministerio Público +6\|La Gaceta 32470]] del 2011-03-18 |
 | Páginas | A. 24 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 037-2010, 038-2010 y 039-2010. |
 

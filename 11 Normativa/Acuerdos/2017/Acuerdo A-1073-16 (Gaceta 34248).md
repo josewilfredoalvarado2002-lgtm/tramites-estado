@@ -6,7 +6,7 @@ titulo: "ACUERDO No. A-1073-16"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34248
 gaceta_fecha: "2017-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34248 (2017-01-25)|La Gaceta 34248]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34248 (2017-01-25) - Reglamento Decreto 26-2016, tiburón +2|La Gaceta 34248]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. A-1073-16"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170125-34248/download"
@@ -21,7 +21,7 @@ huella: "3c66e72d047f5615"
 | Tipo de acto | Acuerdo |
 | Número | A-1073-16 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34248 (2017-01-25)\|La Gaceta 34248]] del 2017-01-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34248 (2017-01-25) - Reglamento Decreto 26-2016, tiburón +2\|La Gaceta 34248]] del 2017-01-25 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. A-1073-16 |
 

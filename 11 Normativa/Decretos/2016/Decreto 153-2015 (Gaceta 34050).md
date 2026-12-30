@@ -6,7 +6,7 @@ titulo: "DECRETO No. 153-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 34050
 gaceta_fecha: "2016-06-03"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34050 (2016-06-03)|La Gaceta 34050]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34050 (2016-06-03) - Readecuación de deuda de Tela +1|La Gaceta 34050]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 153-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160603-34050/download"
@@ -21,7 +21,7 @@ huella: "c2e526f7c894800c"
 | Tipo de acto | Decreto |
 | Número | 153-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34050 (2016-06-03)\|La Gaceta 34050]] del 2016-06-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34050 (2016-06-03) - Readecuación de deuda de Tela +1\|La Gaceta 34050]] del 2016-06-03 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 153-2015. |
 

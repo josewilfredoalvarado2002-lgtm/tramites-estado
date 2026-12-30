@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 484-2023"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36333
 gaceta_fecha: "2023-09-13"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36333 (2023-09-13)|La Gaceta 36333]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36333 (2023-09-13) - Delegaciones (2)|La Gaceta 36333]]"
 paginas: "A. 1 - 11"
 sumario: "Acuerdo No. 484-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230913-36333/download"
@@ -21,7 +21,7 @@ huella: "4ed0e3135c928de1"
 | Tipo de acto | Acuerdo |
 | Número | 484-2023 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36333 (2023-09-13)\|La Gaceta 36333]] del 2023-09-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36333 (2023-09-13) - Delegaciones (2)\|La Gaceta 36333]] del 2023-09-13 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | Acuerdo No. 484-2023 |
 

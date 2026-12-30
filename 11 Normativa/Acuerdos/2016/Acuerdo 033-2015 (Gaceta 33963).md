@@ -6,7 +6,7 @@ titulo: "ACUERDO 033-2015"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Areas Protegidas y Vida Silvestre"
 gaceta_numero: 33963
 gaceta_fecha: "2016-02-18"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33963 (2016-02-18)|La Gaceta 33963]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33963 (2016-02-18) - Contrato de energía Río Quilio 1 +2|La Gaceta 33963]]"
 paginas: "A. 13 - 16"
 sumario: "Acuerdo. 033-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160218-33963/download"
@@ -21,7 +21,7 @@ huella: "317e2fd63d0aa04f"
 | Tipo de acto | Acuerdo |
 | Número | 033-2015 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Areas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33963 (2016-02-18)\|La Gaceta 33963]] del 2016-02-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33963 (2016-02-18) - Contrato de energía Río Quilio 1 +2\|La Gaceta 33963]] del 2016-02-18 |
 | Páginas | A. 13 - 16 |
 | Según el sumario de La Gaceta | Acuerdo. 033-2015 |
 

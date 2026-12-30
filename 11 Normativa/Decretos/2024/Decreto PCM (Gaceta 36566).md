@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 18-2024"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36566
 gaceta_fecha: "2024-06-21"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36566 (2024-06-21)|La Gaceta 36566]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36566 (2024-06-21) - Seguridad de personas privadas de libertad|La Gaceta 36566]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número PCM 18-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240621-36566/download"
@@ -21,7 +21,7 @@ huella: "893069f8c9fd230d"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36566 (2024-06-21)\|La Gaceta 36566]] del 2024-06-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36566 (2024-06-21) - Seguridad de personas privadas de libertad\|La Gaceta 36566]] del 2024-06-21 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 18-2024 |
 

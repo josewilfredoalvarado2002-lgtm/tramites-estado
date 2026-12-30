@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NUMERO PCM-006-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35489
 gaceta_fecha: "2021-01-16"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35489 (2021-01-16)|La Gaceta 35489]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35489 (2021-01-16) - Contratación directa de INVEST-H +1|La Gaceta 35489]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-006-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210116-35489/download"
@@ -21,7 +21,7 @@ huella: "0378c01b87059c43"
 | Tipo de acto | Decreto |
 | Número | PCM-006-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35489 (2021-01-16)\|La Gaceta 35489]] del 2021-01-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35489 (2021-01-16) - Contratación directa de INVEST-H +1\|La Gaceta 35489]] del 2021-01-16 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-006-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 541-2015"
 emisor: "No consta en la fuente"
 gaceta_numero: 33830
 gaceta_fecha: "2015-09-09"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33830 (2015-09-09)|La Gaceta 33830]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33830 (2015-09-09) - Reforma Decreto PCM-003-2014 +1|La Gaceta 33830]]"
 paginas: "A. 3 - 4"
 sumario: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA “DINAF”Acuerdo No. 541-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150909-33830/download"
@@ -21,7 +21,7 @@ huella: "8a3eb1040b5016b1"
 | Tipo de acto | Acuerdo |
 | Número | 541-2015 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33830 (2015-09-09)\|La Gaceta 33830]] del 2015-09-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33830 (2015-09-09) - Reforma Decreto PCM-003-2014 +1\|La Gaceta 33830]] del 2015-09-09 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA “DINAF”Acuerdo No. 541-2015 |
 

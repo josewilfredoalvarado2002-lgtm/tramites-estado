@@ -6,7 +6,7 @@ titulo: "ACUERDO No. FGR-006-2022"
 emisor: "FISCALÍA GENERAL DE LA REPÚBLICA"
 gaceta_numero: 36032
 gaceta_fecha: "2022-09-20"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36032 (2022-09-20)|La Gaceta 36032]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36032 (2022-09-20) - Cátedra Morazánica +2|La Gaceta 36032]]"
 paginas: "A. 49 - 85"
 sumario: "Acuerdos Nos. FGR-005-2022, FGR-006-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220920-36032/download"
@@ -21,7 +21,7 @@ huella: "7e0ff0bf3ae696c7"
 | Tipo de acto | Acuerdo |
 | Número | FGR-006-2022 |
 | Emisor | FISCALÍA GENERAL DE LA REPÚBLICA |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36032 (2022-09-20)\|La Gaceta 36032]] del 2022-09-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36032 (2022-09-20) - Cátedra Morazánica +2\|La Gaceta 36032]] del 2022-09-20 |
 | Páginas | A. 49 - 85 |
 | Según el sumario de La Gaceta | Acuerdos Nos. FGR-005-2022, FGR-006-2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-010-2022"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 35844
 gaceta_fecha: "2022-02-09"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35844 (2022-02-09)|La Gaceta 35844]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35844 (2022-02-09) - Techo de importación de cebolla +1|La Gaceta 35844]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo No. SEN-010-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220209-35844/download"
@@ -21,7 +21,7 @@ huella: "a111f4cd17e7dcd9"
 | Tipo de acto | Acuerdo |
 | Número | SEN-010-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35844 (2022-02-09)\|La Gaceta 35844]] del 2022-02-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35844 (2022-02-09) - Techo de importación de cebolla +1\|La Gaceta 35844]] del 2022-02-09 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. SEN-010-2022 |
 

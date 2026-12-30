@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 075-SEDIS-2018"
 emisor: "Secretaría de Desarrollo e Inclusión Social"
 gaceta_numero: 34749
 gaceta_fecha: "2018-09-20"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34749 (2018-09-20)|La Gaceta 34749]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34749 (2018-09-20) - Comisión de Transformación de Educación +3|La Gaceta 34749]]"
 paginas: "A. 4"
 sumario: "Acuerdo Ministerial número 075-SEDIS-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180920-34749/download"
@@ -21,7 +21,7 @@ huella: "a596aa408771acdf"
 | Tipo de acto | Acuerdo |
 | Número | 075-SEDIS-2018 |
 | Emisor | Secretaría de Desarrollo e Inclusión Social |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34749 (2018-09-20)\|La Gaceta 34749]] del 2018-09-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34749 (2018-09-20) - Comisión de Transformación de Educación +3\|La Gaceta 34749]] del 2018-09-20 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número 075-SEDIS-2018 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-109-2025"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36913
 gaceta_fecha: "2025-08-11"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36913 (2025-08-11)|La Gaceta 36913]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36913 (2025-08-11) - Reforma Reglamento Ley de la Policía Militar +2|La Gaceta 36913]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdos Nos. SAG-104-2025, SAG-109-2025."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250811-36913/download"
@@ -21,7 +21,7 @@ huella: "647787b9acf9e6b6"
 | Tipo de acto | Acuerdo |
 | Número | SAG-109-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36913 (2025-08-11)\|La Gaceta 36913]] del 2025-08-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36913 (2025-08-11) - Reforma Reglamento Ley de la Policía Militar +2\|La Gaceta 36913]] del 2025-08-11 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SAG-104-2025, SAG-109-2025. |
 

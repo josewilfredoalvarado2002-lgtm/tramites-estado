@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Corte Suprema de Justicia Sala Constitucional Honduras, C.A"
 gaceta_numero: 36062
 gaceta_fecha: "2022-10-28"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36062 (2022-10-28)|La Gaceta 36062]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36062 (2022-10-28) - Manual Operativo de Transferencias, PROASOL +2|La Gaceta 36062]]"
 paginas: "A. 11 - 28"
 sumario: "Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221028-36062/download"
@@ -21,7 +21,7 @@ huella: "8724698f7b93d6cb"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Corte Suprema de Justicia Sala Constitucional Honduras, C.A |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36062 (2022-10-28)\|La Gaceta 36062]] del 2022-10-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36062 (2022-10-28) - Manual Operativo de Transferencias, PROASOL +2\|La Gaceta 36062]] del 2022-10-28 |
 | Páginas | A. 11 - 28 |
 | Según el sumario de La Gaceta | Certificación |
 

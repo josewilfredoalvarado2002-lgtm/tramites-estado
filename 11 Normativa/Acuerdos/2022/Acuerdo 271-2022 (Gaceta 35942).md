@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUITVO No. 271-2022"
 emisor: "Presidencia de la Repúlica de Honduras"
 gaceta_numero: 35942
 gaceta_fecha: "2022-06-06"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35942 (2022-06-06)|La Gaceta 35942]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35942 (2022-06-06) - Reforma Reglamento Mercado de Divisas +10|La Gaceta 35942]]"
 paginas: "A. 2"
 sumario: "Acuerdo Ejecutivo No. 271-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220606-35942/download"
@@ -21,7 +21,7 @@ huella: "d7d5590f07f708d2"
 | Tipo de acto | Acuerdo |
 | Número | 271-2022 |
 | Emisor | Presidencia de la Repúlica de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35942 (2022-06-06)\|La Gaceta 35942]] del 2022-06-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35942 (2022-06-06) - Reforma Reglamento Mercado de Divisas +10\|La Gaceta 35942]] del 2022-06-06 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 271-2022 |
 

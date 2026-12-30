@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1089-15"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33839
 gaceta_fecha: "2015-09-21"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33839 (2015-09-21)|La Gaceta 33839]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33839 (2015-09-21) - Reglamento de Centros de Drogodependencia +1|La Gaceta 33839]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdo No. 1089-15."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150921-33839/download"
@@ -21,7 +21,7 @@ huella: "393d6b3f6ca3a508"
 | Tipo de acto | Acuerdo |
 | Número | 1089-15 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33839 (2015-09-21)\|La Gaceta 33839]] del 2015-09-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33839 (2015-09-21) - Reglamento de Centros de Drogodependencia +1\|La Gaceta 33839]] del 2015-09-21 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 1089-15. |
 

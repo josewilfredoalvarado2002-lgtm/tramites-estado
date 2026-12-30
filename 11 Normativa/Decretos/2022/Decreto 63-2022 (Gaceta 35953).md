@@ -6,7 +6,7 @@ titulo: "DECRETO No. 63-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 35953
 gaceta_fecha: "2022-06-18"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35953 (2022-06-18)|La Gaceta 35953]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35953 (2022-06-18) - Heroína Nacional, Berta Cáceres +2|La Gaceta 35953]]"
 paginas: "A. 3 - 4"
 sumario: "Decretos Legislativos Nos. 62-2022, 63-2022, 65-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220618-35953/download"
@@ -21,7 +21,7 @@ huella: "ed9b15a858534f99"
 | Tipo de acto | Decreto |
 | Número | 63-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35953 (2022-06-18)\|La Gaceta 35953]] del 2022-06-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35953 (2022-06-18) - Heroína Nacional, Berta Cáceres +2\|La Gaceta 35953]] del 2022-06-18 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decretos Legislativos Nos. 62-2022, 63-2022, 65-2022 |
 

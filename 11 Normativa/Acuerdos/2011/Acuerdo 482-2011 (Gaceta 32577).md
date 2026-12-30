@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 482-2011"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32577
 gaceta_fecha: "2011-07-26"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32577 (2011-07-26)|La Gaceta 32577]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32577 (2011-07-26) - Prórroga del arancel cero al frijol rojo +5|La Gaceta 32577]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Nos.: 332-2011, 482-2011, 489-2011, 497-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110726-32577/download"
@@ -21,7 +21,7 @@ huella: "3d184bd0e3aac9d6"
 | Tipo de acto | Acuerdo |
 | Número | 482-2011 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32577 (2011-07-26)\|La Gaceta 32577]] del 2011-07-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32577 (2011-07-26) - Prórroga del arancel cero al frijol rojo +5\|La Gaceta 32577]] del 2011-07-26 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 332-2011, 482-2011, 489-2011, 497-2011. |
 

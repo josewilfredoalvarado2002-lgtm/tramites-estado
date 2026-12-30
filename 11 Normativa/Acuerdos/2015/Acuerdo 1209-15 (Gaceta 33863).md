@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1209-15"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33863
 gaceta_fecha: "2015-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33863 (2015-10-22)|La Gaceta 33863]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33863 (2015-10-22) - Reglamento de Corredores Biológicos +4|La Gaceta 33863]]"
 paginas: "A. 12 - 13"
 sumario: "Acuerdo No. 0632-2015..SECRETARÍA DE ESTADO EN LOSDESPACHOS DE AGRICULTURAY GANADERÍA: Acuerdos Nos.: A902-15, 903-15, 1209-15, 1119-15."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151022-33863/download"
@@ -21,7 +21,7 @@ huella: "505d92e3b5ebca46"
 | Tipo de acto | Acuerdo |
 | Número | 1209-15 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33863 (2015-10-22)\|La Gaceta 33863]] del 2015-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33863 (2015-10-22) - Reglamento de Corredores Biológicos +4\|La Gaceta 33863]] del 2015-10-22 |
 | Páginas | A. 12 - 13 |
 | Según el sumario de La Gaceta | Acuerdo No. 0632-2015..SECRETARÍA DE ESTADO EN LOSDESPACHOS DE AGRICULTURAY GANADERÍA: Acuerdos Nos.: A902-15, 903-15, 1209-15, 1119-15. |
 

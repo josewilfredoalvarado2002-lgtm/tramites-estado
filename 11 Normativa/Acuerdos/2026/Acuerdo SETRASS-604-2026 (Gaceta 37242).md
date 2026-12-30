@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO SETRASS-604-2026"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 37242
 gaceta_fecha: "2026-09-09"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37242 (2026-09-09)|La Gaceta 37242]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37242 (2026-09-09) - Ajuste Salarial de Servidores Públicos +1|La Gaceta 37242]]"
 paginas: "A. 3 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260909-37242/download"
@@ -21,7 +21,7 @@ huella: "b66c8b44a3793582"
 | Tipo de acto | Acuerdo |
 | Número | SETRASS-604-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37242 (2026-09-09)\|La Gaceta 37242]] del 2026-09-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37242 (2026-09-09) - Ajuste Salarial de Servidores Públicos +1\|La Gaceta 37242]] del 2026-09-09 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

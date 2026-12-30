@@ -6,7 +6,7 @@ titulo: "ACUERDO No.05/2022.- Sesión No.3963 del 31 de marzo"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35904
 gaceta_fecha: "2022-04-23"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35904 (2022-04-23)|La Gaceta 35904]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35904 (2022-04-23) - Truncamiento de cheques, segunda etapa +1|La Gaceta 35904]]"
 paginas: "A. 1 - 10"
 sumario: "Acuerdos Nos. 05/2022, 06/2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220423-35904/download"
@@ -21,7 +21,7 @@ huella: "72230e629501201e"
 | Tipo de acto | Acuerdo |
 | Número | 05/2022 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35904 (2022-04-23)\|La Gaceta 35904]] del 2022-04-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35904 (2022-04-23) - Truncamiento de cheques, segunda etapa +1\|La Gaceta 35904]] del 2022-04-23 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 05/2022, 06/2022 |
 

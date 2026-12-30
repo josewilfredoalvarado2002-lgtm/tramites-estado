@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 15-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36549
 gaceta_fecha: "2024-06-01"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36549 (2024-06-01)|La Gaceta 36549]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36549 (2024-06-01) - Reforma Decreto PCM-061-2013 +1|La Gaceta 36549]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240601-36549/download"
@@ -21,7 +21,7 @@ huella: "b8bf9aabbbd025e9"
 | Tipo de acto | Decreto |
 | Número | PCM-15-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36549 (2024-06-01)\|La Gaceta 36549]] del 2024-06-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36549 (2024-06-01) - Reforma Decreto PCM-061-2013 +1\|La Gaceta 36549]] del 2024-06-01 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

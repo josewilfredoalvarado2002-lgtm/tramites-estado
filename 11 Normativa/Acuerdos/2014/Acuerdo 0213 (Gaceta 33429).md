@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0213"
 emisor: "Secretaría de Estado Infraestructura y Servicios Públicos “INSEP”"
 gaceta_numero: 33429
 gaceta_fecha: "2014-05-17"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33429 (2014-05-17)|La Gaceta 33429]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33429 (2014-05-17) - Reglamento de Equipos y Desechos PCB +8|La Gaceta 33429]]"
 paginas: "A. 91 - 96"
 sumario: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS “INSEP”.Acuerdo No. 0213."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140517-33429/download"
@@ -21,7 +21,7 @@ huella: "f2da6f6d3a9c1e98"
 | Tipo de acto | Acuerdo |
 | Número | 0213 |
 | Emisor | Secretaría de Estado Infraestructura y Servicios Públicos “INSEP” |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33429 (2014-05-17)\|La Gaceta 33429]] del 2014-05-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33429 (2014-05-17) - Reglamento de Equipos y Desechos PCB +8\|La Gaceta 33429]] del 2014-05-17 |
 | Páginas | A. 91 - 96 |
 | Según el sumario de La Gaceta | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS “INSEP”.Acuerdo No. 0213. |
 

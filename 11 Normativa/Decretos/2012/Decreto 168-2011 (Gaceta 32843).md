@@ -6,7 +6,7 @@ titulo: "DECRETO No. 168-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32843
 gaceta_fecha: "2012-06-11"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32843 (2012-06-11)|La Gaceta 32843]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32843 (2012-06-11) - Reglamento Interno de Personal, Secretaría +3|La Gaceta 32843]]"
 paginas: "A. 1 - 7"
 sumario: "Decretos Nos.: 168-2011 y 170-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120611-32843/download"
@@ -21,7 +21,7 @@ huella: "1387b5f80db75028"
 | Tipo de acto | Decreto |
 | Número | 168-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32843 (2012-06-11)\|La Gaceta 32843]] del 2012-06-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32843 (2012-06-11) - Reglamento Interno de Personal, Secretaría +3\|La Gaceta 32843]] del 2012-06-11 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decretos Nos.: 168-2011 y 170-2011. |
 

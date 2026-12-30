@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 7-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36995
 gaceta_fecha: "2025-11-17"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36995 (2025-11-17)|La Gaceta 36995]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36995 (2025-11-17) - Personalidad jurídica agua San José Montaña|La Gaceta 36995]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 7-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251117-36995/download"
@@ -21,7 +21,7 @@ huella: "d6e89d9d4a3a68c3"
 | Tipo de acto | Resolución |
 | Número | 7-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36995 (2025-11-17)\|La Gaceta 36995]] del 2025-11-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36995 (2025-11-17) - Personalidad jurídica agua San José Montaña\|La Gaceta 36995]] del 2025-11-17 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 7-2025 |
 

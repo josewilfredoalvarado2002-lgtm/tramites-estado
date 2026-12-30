@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 20-A-2015"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33793
 gaceta_fecha: "2015-07-28"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33793 (2015-07-28)|La Gaceta 33793]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33793 (2015-07-28) - Nombramientos y cancelaciones (2)|La Gaceta 33793]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 20-A-2015 y 25-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150728-33793/download"
@@ -21,7 +21,7 @@ huella: "b4f2586017d3662a"
 | Tipo de acto | Acuerdo |
 | Número | 20-A-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33793 (2015-07-28)\|La Gaceta 33793]] del 2015-07-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33793 (2015-07-28) - Nombramientos y cancelaciones (2)\|La Gaceta 33793]] del 2015-07-28 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 20-A-2015 y 25-2015. |
 

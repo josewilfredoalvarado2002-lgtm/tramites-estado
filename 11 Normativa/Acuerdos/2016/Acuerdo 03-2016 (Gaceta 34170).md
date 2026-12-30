@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 03/2016.- Sesión No. 3644 del"
 emisor: "BANCO CENTRAL DE HONDURAS"
 gaceta_numero: 34170
 gaceta_fecha: "2016-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34170 (2016-10-26)|La Gaceta 34170]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34170 (2016-10-26) - Reglamento de Compensación Electrónica +3|La Gaceta 34170]]"
 paginas: "A. 7 - 16"
 sumario: "Acuerdo No. 03/2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161026-34170/download"
@@ -21,7 +21,7 @@ huella: "e27b27017bc77dd4"
 | Tipo de acto | Acuerdo |
 | Número | 03/2016 |
 | Emisor | BANCO CENTRAL DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34170 (2016-10-26)\|La Gaceta 34170]] del 2016-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34170 (2016-10-26) - Reglamento de Compensación Electrónica +3\|La Gaceta 34170]] del 2016-10-26 |
 | Páginas | A. 7 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 03/2016 |
 

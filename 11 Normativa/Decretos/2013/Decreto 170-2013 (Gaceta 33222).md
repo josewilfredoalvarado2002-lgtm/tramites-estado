@@ -6,7 +6,7 @@ titulo: "DECRETO No. 170-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33222
 gaceta_fecha: "2013-09-06"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33222 (2013-09-06)|La Gaceta 33222]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33222 (2013-09-06) - Ley Régimen de Aportaciones Privadas (RAP) +7|La Gaceta 33222]]"
 paginas: "A. 67"
 sumario: "Decretos Nos.: 107-2013, 120-2013, 170-2013, 173-2013, 176-2013 y 196-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130906-33222/download"
@@ -21,7 +21,7 @@ huella: "25e19a4419e39762"
 | Tipo de acto | Decreto |
 | Número | 170-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33222 (2013-09-06)\|La Gaceta 33222]] del 2013-09-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33222 (2013-09-06) - Ley Régimen de Aportaciones Privadas (RAP) +7\|La Gaceta 33222]] del 2013-09-06 |
 | Páginas | A. 67 |
 | Según el sumario de La Gaceta | Decretos Nos.: 107-2013, 120-2013, 170-2013, 173-2013, 176-2013 y 196-2013. |
 

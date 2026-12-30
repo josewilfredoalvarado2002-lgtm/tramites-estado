@@ -6,7 +6,7 @@ titulo: "ACUERDO 072-2012"
 emisor: "Secretaria 27 A. 2012"
 gaceta_numero: 32909
 gaceta_fecha: "2012-08-27"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32909 (2012-08-27)|La Gaceta 32909]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32909 (2012-08-27) - Fórmula de precio del gas LPG +4|La Gaceta 32909]]"
 paginas: "A. 3 - 5"
 sumario: "Acuerdo No. 072-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120827-32909/download"
@@ -21,7 +21,7 @@ huella: "e59dfa136f2ea639"
 | Tipo de acto | Acuerdo |
 | Número | 072-2012 |
 | Emisor | Secretaria 27 A. 2012 |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32909 (2012-08-27)\|La Gaceta 32909]] del 2012-08-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32909 (2012-08-27) - Fórmula de precio del gas LPG +4\|La Gaceta 32909]] del 2012-08-27 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 072-2012. |
 

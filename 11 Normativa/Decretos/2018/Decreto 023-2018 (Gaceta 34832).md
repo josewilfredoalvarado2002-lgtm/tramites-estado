@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO No. 023-2018"
 emisor: "Presidencia de la República"
 gaceta_numero: 34832
 gaceta_fecha: "2018-12-29"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34832 (2018-12-29)|La Gaceta 34832]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34832 (2018-12-29) - Gratificación a miembros de Fuerzas Armadas +3|La Gaceta 34832]]"
 paginas: "A. 30 - 33"
 sumario: "Acuerdo No. 5952-2018.PRESIDENCIA DE LA REPÚBLICA: Decreto Ejecutivo No. 023-2018.SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo Número 144-2018.PODER LEGISLATIVO: Decreto 171-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181229-34832/download"
@@ -21,7 +21,7 @@ huella: "490d93f51622acb1"
 | Tipo de acto | Decreto |
 | Número | 023-2018 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34832 (2018-12-29)\|La Gaceta 34832]] del 2018-12-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34832 (2018-12-29) - Gratificación a miembros de Fuerzas Armadas +3\|La Gaceta 34832]] del 2018-12-29 |
 | Páginas | A. 30 - 33 |
 | Según el sumario de La Gaceta | Acuerdo No. 5952-2018.PRESIDENCIA DE LA REPÚBLICA: Decreto Ejecutivo No. 023-2018.SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo Número 144-2018.PODER LEGISLATIVO: Decreto 171-2018 |
 

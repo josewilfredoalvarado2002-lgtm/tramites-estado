@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 068-2012"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32921
 gaceta_fecha: "2012-09-10"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32921 (2012-09-10)|La Gaceta 32921]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32921 (2012-09-10) - Reforma Acuerdo 0113-2003, subsidio vivienda +2|La Gaceta 32921]]"
 paginas: "A. 3"
 sumario: "Acuerdo Ministerial No. 068-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120910-32921/download"
@@ -21,7 +21,7 @@ huella: "6d575e5d3fbb8370"
 | Tipo de acto | Acuerdo |
 | Número | 068-2012 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32921 (2012-09-10)\|La Gaceta 32921]] del 2012-09-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32921 (2012-09-10) - Reforma Acuerdo 0113-2003, subsidio vivienda +2\|La Gaceta 32921]] del 2012-09-10 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 068-2012. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 149-2017"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34342
 gaceta_fecha: "2017-05-19"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34342 (2017-05-19)|La Gaceta 34342]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34342 (2017-05-19) - Reforma Decreto PCM-050-2014 +4|La Gaceta 34342]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 149-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170519-34342/download"
@@ -21,7 +21,7 @@ huella: "c568d30c0c3804d0"
 | Tipo de acto | Acuerdo |
 | Número | 149-2017 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34342 (2017-05-19)\|La Gaceta 34342]] del 2017-05-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34342 (2017-05-19) - Reforma Decreto PCM-050-2014 +4\|La Gaceta 34342]] del 2017-05-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 149-2017 |
 

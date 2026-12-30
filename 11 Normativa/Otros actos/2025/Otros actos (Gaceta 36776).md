@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos DNII Nos. 012-2025, 013-2025, 
 emisor: "DIRECCIÓN NACIONAL DE INVESTIGACIÓN E INTELIGENCIA"
 gaceta_numero: 36776
 gaceta_fecha: "2025-02-26"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36776 (2025-02-26)|La Gaceta 36776]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36776 (2025-02-26) - Programa Instrucción Seguridad de Aviación|La Gaceta 36776]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdos DNII Nos. 012-2025, 013-2025, 014-2025, 015-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250226-36776/download"
@@ -21,7 +21,7 @@ huella: "2ff518544607fbce"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | DIRECCIÓN NACIONAL DE INVESTIGACIÓN E INTELIGENCIA |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36776 (2025-02-26)\|La Gaceta 36776]] del 2025-02-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36776 (2025-02-26) - Programa Instrucción Seguridad de Aviación\|La Gaceta 36776]] del 2025-02-26 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdos DNII Nos. 012-2025, 013-2025, 014-2025, 015-2025 |
 

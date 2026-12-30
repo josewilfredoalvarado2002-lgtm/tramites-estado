@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 225-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35438
 gaceta_fecha: "2020-11-23"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35438 (2020-11-23)|La Gaceta 35438]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35438 (2020-11-23) - Prórroga de contingentes RD-CAFTA 2021 +2|La Gaceta 35438]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdos Ministeriales No. 225-2020, 227-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201123-35438/download"
@@ -21,7 +21,7 @@ huella: "b0acd4e4daab34e4"
 | Tipo de acto | Acuerdo |
 | Número | 225-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35438 (2020-11-23)\|La Gaceta 35438]] del 2020-11-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35438 (2020-11-23) - Prórroga de contingentes RD-CAFTA 2021 +2\|La Gaceta 35438]] del 2020-11-23 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales No. 225-2020, 227-2020 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 214-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37274
 gaceta_fecha: "2026-10-20"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37274 (2026-10-20)|La Gaceta 37274]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37274 (2026-10-20) - Monumento a la Paz, monumento nacional +8|La Gaceta 37274]]"
 paginas: "A. 18 - 20"
 sumario: "Decretos Nos. 202-2026, 205-2026, 206-2026, 210-2026, 211-2026, 214-2026, 217-2026, 218-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261020-37274/download"
@@ -21,7 +21,7 @@ huella: "2be7f7ddda029f93"
 | Tipo de acto | Decreto |
 | Número | 214-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37274 (2026-10-20)\|La Gaceta 37274]] del 2026-10-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37274 (2026-10-20) - Monumento a la Paz, monumento nacional +8\|La Gaceta 37274]] del 2026-10-20 |
 | Páginas | A. 18 - 20 |
 | Según el sumario de La Gaceta | Decretos Nos. 202-2026, 205-2026, 206-2026, 210-2026, 211-2026, 214-2026, 217-2026, 218-2026 |
 

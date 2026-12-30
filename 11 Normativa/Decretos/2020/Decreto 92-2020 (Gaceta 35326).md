@@ -6,7 +6,7 @@ titulo: "DECRETO No. 92-2020"
 emisor: "Poder legislativo"
 gaceta_numero: 35326
 gaceta_fecha: "2020-07-27"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35326 (2020-07-27)|La Gaceta 35326]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35326 (2020-07-27) - Medidas por crisis de finanzas públicas +2|La Gaceta 35326]]"
 paginas: "A. 25 - 28"
 sumario: "Decretos Legislativos Nos. 89-2020, 92-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200727-35326/download"
@@ -21,7 +21,7 @@ huella: "b5ff74027a92e702"
 | Tipo de acto | Decreto |
 | Número | 92-2020 |
 | Emisor | Poder legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35326 (2020-07-27)\|La Gaceta 35326]] del 2020-07-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35326 (2020-07-27) - Medidas por crisis de finanzas públicas +2\|La Gaceta 35326]] del 2020-07-27 |
 | Páginas | A. 25 - 28 |
 | Según el sumario de La Gaceta | Decretos Legislativos Nos. 89-2020, 92-2020 |
 

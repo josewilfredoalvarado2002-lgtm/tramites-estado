@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 34233
 gaceta_fecha: "2017-01-07"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34233 (2017-01-07)|La Gaceta 34233]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34233 (2017-01-07) - Personalidad acueducto La Gruta|La Gaceta 34233]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170107-34233/download"
@@ -21,7 +21,7 @@ huella: "11ac4545419ba188"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34233 (2017-01-07)\|La Gaceta 34233]] del 2017-01-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34233 (2017-01-07) - Personalidad acueducto La Gruta\|La Gaceta 34233]] del 2017-01-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 854-2024"
 emisor: "Secretaría de Estado en los Despachos de Infraestructura y Transporte"
 gaceta_numero: 36717
 gaceta_fecha: "2024-12-17"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36717 (2024-12-17)|La Gaceta 36717]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36717 (2024-12-17) - Reforma Reglamento del Presupuesto +8|La Gaceta 36717]]"
 paginas: "A. 25 - 32"
 sumario: "Acuerdo Ejecutivo No. 854-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241217-36717/download"
@@ -21,7 +21,7 @@ huella: "24b75ffa7a958ea7"
 | Tipo de acto | Acuerdo |
 | Número | 854-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Infraestructura y Transporte |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36717 (2024-12-17)\|La Gaceta 36717]] del 2024-12-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36717 (2024-12-17) - Reforma Reglamento del Presupuesto +8\|La Gaceta 36717]] del 2024-12-17 |
 | Páginas | A. 25 - 32 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 854-2024 |
 

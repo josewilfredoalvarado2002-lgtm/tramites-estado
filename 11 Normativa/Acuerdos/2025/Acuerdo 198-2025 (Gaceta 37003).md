@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 198-2025"
 emisor: "PROGRAMA NACIONAL DE DESARROLLO RURAL SOSTENIBLE (PRONADERS)"
 gaceta_numero: 37003
 gaceta_fecha: "2025-11-26"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37003 (2025-11-26)|La Gaceta 37003]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37003 (2025-11-26) - Normas de Personal del PRONADERS|La Gaceta 37003]]"
 paginas: "A. 1 - 24"
 sumario: "Acuerdo No. 198-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251126-37003/download"
@@ -21,7 +21,7 @@ huella: "589bbe186ee6fc66"
 | Tipo de acto | Acuerdo |
 | Número | 198-2025 |
 | Emisor | PROGRAMA NACIONAL DE DESARROLLO RURAL SOSTENIBLE (PRONADERS) |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37003 (2025-11-26)\|La Gaceta 37003]] del 2025-11-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37003 (2025-11-26) - Normas de Personal del PRONADERS\|La Gaceta 37003]] del 2025-11-26 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Acuerdo No. 198-2025 |
 

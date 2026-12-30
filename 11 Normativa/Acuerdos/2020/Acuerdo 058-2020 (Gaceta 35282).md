@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "058-2020"
 titulo: "ACUERDO NÚMERO 058-2020"
-emisor: "Secretaría de Desarrollo"
+emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35282
 gaceta_fecha: "2020-06-13"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35282 (2020-06-13)|La Gaceta 35282]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35282 (2020-06-13) - Licencias de importación de cebolla +2|La Gaceta 35282]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo Ministeriale No. 056-2020, Acuerdo No. 058-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200613-35282/download"
-extraido: "2026-11-14"
-huella: "f6c16a16e350e0c9"
+extraido: "2026-12-28"
+huella: "520c7473c33482d1"
 ---
 <!-- portal:inicio -->
 # ACUERDO NÚMERO 058-2020
@@ -20,8 +20,8 @@ huella: "f6c16a16e350e0c9"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 058-2020 |
-| Emisor | Secretaría de Desarrollo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35282 (2020-06-13)\|La Gaceta 35282]] del 2020-06-13 |
+| Emisor | Secretaría de Desarrollo Económico |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35282 (2020-06-13) - Licencias de importación de cebolla +2\|La Gaceta 35282]] del 2020-06-13 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministeriale No. 056-2020, Acuerdo No. 058-2020 |
 
@@ -37,7 +37,7 @@ CONSIDERANDO: Que la apertura de los contingentes por Desabasto de Arroz Granza 
 
 CONSIDERANDO: Que mediante Decreto Ejecutivo Número PCM-005-2020, publicado en el Diario Oficial La Gaceta el 10 de febrero de 2020 y su reformas, determinan Estado de Emergencia Sanitaria en todo el territorio nacional, debido al COVID-19.
 
-CONSIDERANDO: Que en el mes de abril de 2020, la Agroindustria Arrocera Nacional (ANAMH y Molinos Independientes), presentan solicitud de adelantar la apertura de un Contingente de Desabasto de Arroz Granza para el año 2020, debido a las circunstancias provocadas por la crisis de la pandemia mundial del COVID-19 y poder garantizar el abastecimiento del arroz en el mercado nacional, asimismo, de Desarrollo Económico (SDE), procedieron hacer el análisis técnico de las condiciones de oferta y la demanda nacional estimada de arroz granza para el año del 2020.
+CONSIDERANDO: Que en el mes de abril de 2020, la Agroindustria Arrocera Nacional (ANAMH y Molinos Independientes), presentan solicitud de adelantar la apertura de un Contingente de Desabasto de Arroz Granza para el año 2020, debido a las circunstancias provocadas por la crisis de la pandemia mundial del COVID-19 y poder garantizar el abastecimiento del arroz en el mercado nacional, asimismo, mantener el precio al consumidor final, por consiguiente la Secretaría de Agricultura y Ganadería (SAG) y la Secretaría de Desarrollo Económico (SDE), procedieron hacer el análisis técnico de las condiciones de oferta y la demanda nacional estimada de arroz granza para el año del 2020.
 
 CONSIDERANDO: Que en fecha 15 y 20 de mayo de 2020, mediante videoconferencia zoom se reunió la Comisión de Seguimiento de Desabasto de Arroz Granza, establecida en el
 

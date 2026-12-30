@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 039-2019"
 emisor: "SAG-SENASASERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA"
 gaceta_numero: 35015
 gaceta_fecha: "2019-08-06"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35015 (2019-08-06)|La Gaceta 35015]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35015 (2019-08-06) - Reglamento Comité de Coordinación, Finanzas +4|La Gaceta 35015]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 039-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190806-35015/download"
@@ -21,7 +21,7 @@ huella: "739eab1280b5a602"
 | Tipo de acto | Acuerdo |
 | Número | 039-2019 |
 | Emisor | SAG-SENASASERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35015 (2019-08-06)\|La Gaceta 35015]] del 2019-08-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35015 (2019-08-06) - Reglamento Comité de Coordinación, Finanzas +4\|La Gaceta 35015]] del 2019-08-06 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 039-2019 |
 

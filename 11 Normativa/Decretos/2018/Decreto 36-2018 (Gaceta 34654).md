@@ -6,7 +6,7 @@ titulo: "DECRETO No. 36-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34654
 gaceta_fecha: "2018-05-31"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34654 (2018-05-31)|La Gaceta 34654]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34654 (2018-05-31) - Traspaso de inmueble y sesiones del Congreso +2|La Gaceta 34654]]"
 paginas: "A. 15 - 16"
 sumario: "Decreto No. 36-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180531-34654/download"
@@ -21,7 +21,7 @@ huella: "2b8bc07e87157ac3"
 | Tipo de acto | Decreto |
 | Número | 36-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34654 (2018-05-31)\|La Gaceta 34654]] del 2018-05-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34654 (2018-05-31) - Traspaso de inmueble y sesiones del Congreso +2\|La Gaceta 34654]] del 2018-05-31 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 36-2018 |
 

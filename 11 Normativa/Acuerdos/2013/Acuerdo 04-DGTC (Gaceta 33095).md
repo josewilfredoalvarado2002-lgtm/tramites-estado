@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 04-DGTC"
 emisor: "Secretaría de Relaciones Exteriores"
 gaceta_numero: 33095
 gaceta_fecha: "2013-04-10"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33095 (2013-04-10)|La Gaceta 33095]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33095 (2013-04-10) - Venta de inmueble donado +2|La Gaceta 33095]]"
 paginas: "A. 5 - 7"
 sumario: "Acuerdo No. 04-DGTC."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130410-33095/download"
@@ -21,7 +21,7 @@ huella: "68f88c595a2c488e"
 | Tipo de acto | Acuerdo |
 | Número | 04-DGTC |
 | Emisor | Secretaría de Relaciones Exteriores |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33095 (2013-04-10)\|La Gaceta 33095]] del 2013-04-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33095 (2013-04-10) - Venta de inmueble donado +2\|La Gaceta 33095]] del 2013-04-10 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | Acuerdo No. 04-DGTC. |
 

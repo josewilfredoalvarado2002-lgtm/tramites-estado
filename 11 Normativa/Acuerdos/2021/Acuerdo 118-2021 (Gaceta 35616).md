@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 118-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35616
 gaceta_fecha: "2021-06-02"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35616 (2021-06-02)|La Gaceta 35616]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35616 (2021-06-02) - Reforma Decreto PCM-077-2020 +3|La Gaceta 35616]]"
 paginas: "A. 19 - 24"
 sumario: "Acuerdo Ministerial No. 118-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210602-35616/download"
@@ -21,7 +21,7 @@ huella: "0ea19c0dfc5c20bf"
 | Tipo de acto | Acuerdo |
 | Número | 118-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35616 (2021-06-02)\|La Gaceta 35616]] del 2021-06-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35616 (2021-06-02) - Reforma Decreto PCM-077-2020 +3\|La Gaceta 35616]] del 2021-06-02 |
 | Páginas | A. 19 - 24 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 118-2021 |
 

@@ -6,12 +6,12 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 041-A-DP-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33150
 gaceta_fecha: "2013-06-14"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33150 (2013-06-14)|La Gaceta 33150]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33150 (2013-06-14) - Reforma Presupuesto General 2013 +3|La Gaceta 33150]]"
 paginas: "A. 15 - 16"
 sumario: "Acuerdos Ejecutivos Números: 041-DP-2013 y 041-A-DP-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130614-33150/download"
-extraido: "2026-11-15"
-huella: "b889d82e635cb1ac"
+extraido: "2026-12-28"
+huella: "b25146ad3ba3b9ae"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO NÚMERO 041-A-DP-2013
@@ -21,7 +21,7 @@ huella: "b889d82e635cb1ac"
 | Tipo de acto | Acuerdo |
 | Número | 041-A-DP-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33150 (2013-06-14)\|La Gaceta 33150]] del 2013-06-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33150 (2013-06-14) - Reforma Presupuesto General 2013 +3\|La Gaceta 33150]] del 2013-06-14 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números: 041-DP-2013 y 041-A-DP-2013. |
 
@@ -49,7 +49,7 @@ PRIMERO: Aprobar el siguiente:
 
 #### Artículo 1
 
-ARTÍCULO 1.- Concepto. La Comisión de Vigilancia de Seguridad Alimentaria y Nutricional (COVISAN) es el órgano
+ARTÍCULO 1.- Concepto. La Comisión de Vigilancia de Seguridad Alimentaria y Nutricional (COVISAN) es el órgano encargado de la supervisión de la realización progresiva del derecho a la alimentación, lo que implica definir objetivos verificables y con un plazo de tiempo determinado así como datos de referencia para los mismos, con miras a supervisar el progreso en la realización de este derecho.
 
 #### Artículo 2
 

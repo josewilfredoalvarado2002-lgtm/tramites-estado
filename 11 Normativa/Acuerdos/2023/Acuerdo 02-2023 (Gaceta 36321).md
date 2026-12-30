@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL 02-2023"
 emisor: "Secretaría de Asuntos de la Mujer (SEMUJER)"
 gaceta_numero: 36321
 gaceta_fecha: "2023-08-30"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36321 (2023-08-30)|La Gaceta 36321]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36321 (2023-08-30) - Reglamento Mesa de Presupuesto y Género +3|La Gaceta 36321]]"
 paginas: "A. 4 - 7"
 sumario: "Acuerdos Ministeriales Nos. 01-2023, 02-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230830-36321/download"
@@ -21,7 +21,7 @@ huella: "5eda9b601d9d88aa"
 | Tipo de acto | Acuerdo |
 | Número | 02-2023 |
 | Emisor | Secretaría de Asuntos de la Mujer (SEMUJER) |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36321 (2023-08-30)\|La Gaceta 36321]] del 2023-08-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36321 (2023-08-30) - Reglamento Mesa de Presupuesto y Género +3\|La Gaceta 36321]] del 2023-08-30 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 01-2023, 02-2023 |
 

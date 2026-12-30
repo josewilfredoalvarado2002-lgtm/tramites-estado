@@ -6,12 +6,12 @@ titulo: "DECRETO No. 81-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32601
 gaceta_fecha: "2011-08-23"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32601 (2011-08-23)|La Gaceta 32601]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32601 (2011-08-23) - Estatuto Regiones Especiales de Desarrollo +1|La Gaceta 32601]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos.: 81-2011 y 123-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110823-32601/download"
-extraido: "2026-11-15"
-huella: "344b8b88df248be7"
+extraido: "2026-12-28"
+huella: "9416e0cfe45a2b72"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 81-2011
@@ -21,11 +21,21 @@ huella: "344b8b88df248be7"
 | Tipo de acto | Decreto |
 | Número | 81-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32601 (2011-08-23)\|La Gaceta 32601]] del 2011-08-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32601 (2011-08-23) - Estatuto Regiones Especiales de Desarrollo +1\|La Gaceta 32601]] del 2011-08-23 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos.: 81-2011 y 123-2011 |
 
 ## Texto
+
+El Congreso Nacional:
+
+CONSIDERANDO: Que el Sistema Económico por mandato constitucional se fundamenta en el respeto de principios que potencian el aprovechamiento de los recursos, la dignificación del trabajo y las condiciones que propicien el desarrollo del bienestar como medio para dignificar a la persona humana.
+
+CONSIDERANDO: Que la educación y la práctica de la democracia y la participación de los ciudadanos y ciudadanas en los asuntos del Estado, son factores determinantes en las condiciones del desarrollo.
+
+CONSIDERANDO: Que la región que comprende al Departamento de Valle, presenta condiciones especiales de desarrollo, sobre las cuales el Estado debe potenciar las condiciones que permitan el aprovechamiento de oportunidades de desarrollo enfocadas al mejoramiento de la calidad y el bienestar de las personas por medio de la educación y la participación ciudadana.
+
+CONSIDERANDO: Que corresponde al Congreso Nacional la potestad constitucional de crear, decretar, reformar, derogar e interpretar las leyes.
 
 POR TANTO,
 

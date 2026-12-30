@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 008-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36210
 gaceta_fecha: "2023-04-22"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36210 (2023-04-22)|La Gaceta 36210]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36210 (2023-04-22) - Contratación Directa, Defensa Nacional|La Gaceta 36210]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo Número 008-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230422-36210/download"
@@ -21,7 +21,7 @@ huella: "b69851e894c3703a"
 | Tipo de acto | Acuerdo |
 | Número | 008-2023 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36210 (2023-04-22)\|La Gaceta 36210]] del 2023-04-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36210 (2023-04-22) - Contratación Directa, Defensa Nacional\|La Gaceta 36210]] del 2023-04-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 008-2023 |
 

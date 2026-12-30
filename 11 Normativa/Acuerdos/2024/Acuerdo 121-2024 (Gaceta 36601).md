@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 121-2024"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36601
 gaceta_fecha: "2024-08-01"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36601 (2024-08-01)|La Gaceta 36601]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36601 (2024-08-01) - Manejo de pesquería del Caracol Gigante +1|La Gaceta 36601]]"
 paginas: "A. 14 - 24"
 sumario: "Acuerdos Ministeriales Nos. SAG-117-2024, 121-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240801-36601/download"
@@ -21,7 +21,7 @@ huella: "492f0d8088da2efc"
 | Tipo de acto | Acuerdo |
 | Número | 121-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36601 (2024-08-01)\|La Gaceta 36601]] del 2024-08-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36601 (2024-08-01) - Manejo de pesquería del Caracol Gigante +1\|La Gaceta 36601]] del 2024-08-01 |
 | Páginas | A. 14 - 24 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. SAG-117-2024, 121-2024 |
 

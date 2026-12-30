@@ -6,7 +6,7 @@ titulo: "DECRETO No. 88-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32847
 gaceta_fecha: "2012-06-15"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32847 (2012-06-15)|La Gaceta 32847]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32847 (2012-06-15) - Reforma artículos 71 y 92 de la Constitución +5|La Gaceta 32847]]"
 paginas: "A. 29 - 32"
 sumario: "Decretos Nos.: 52-2012, 62-2012, 72-2012,79-2012, 83-2012 y 88-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120615-32847/download"
@@ -21,7 +21,7 @@ huella: "b6081e6a17af838f"
 | Tipo de acto | Decreto |
 | Número | 88-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32847 (2012-06-15)\|La Gaceta 32847]] del 2012-06-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32847 (2012-06-15) - Reforma artículos 71 y 92 de la Constitución +5\|La Gaceta 32847]] del 2012-06-15 |
 | Páginas | A. 29 - 32 |
 | Según el sumario de La Gaceta | Decretos Nos.: 52-2012, 62-2012, 72-2012,79-2012, 83-2012 y 88-2012. |
 

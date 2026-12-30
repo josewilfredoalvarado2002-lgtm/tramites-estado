@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 120-2014"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33376
 gaceta_fecha: "2014-03-11"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33376 (2014-03-11)|La Gaceta 33376]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33376 (2014-03-11) - Convenio de Crédito con UniCredit Bank +3|La Gaceta 33376]]"
 paginas: "A. 11 - 15"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140311-33376/download"
@@ -21,7 +21,7 @@ huella: "983560d5c6c1bea9"
 | Tipo de acto | Acuerdo |
 | Número | 120-2014 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33376 (2014-03-11)\|La Gaceta 33376]] del 2014-03-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33376 (2014-03-11) - Convenio de Crédito con UniCredit Bank +3\|La Gaceta 33376]] del 2014-03-11 |
 | Páginas | A. 11 - 15 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

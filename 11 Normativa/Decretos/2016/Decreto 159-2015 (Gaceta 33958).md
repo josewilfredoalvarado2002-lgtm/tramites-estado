@@ -6,7 +6,7 @@ titulo: "DECRETO No. 159-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33958
 gaceta_fecha: "2016-02-12"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33958 (2016-02-12)|La Gaceta 33958]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33958 (2016-02-12) - Supervisión carretera Catacamas-Río Tinto|La Gaceta 33958]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No.159-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160212-33958/download"
@@ -21,7 +21,7 @@ huella: "e11c318820d79383"
 | Tipo de acto | Decreto |
 | Número | 159-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33958 (2016-02-12)\|La Gaceta 33958]] del 2016-02-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33958 (2016-02-12) - Supervisión carretera Catacamas-Río Tinto\|La Gaceta 33958]] del 2016-02-12 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No.159-2015 |
 

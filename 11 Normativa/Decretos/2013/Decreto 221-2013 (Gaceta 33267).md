@@ -6,7 +6,7 @@ titulo: "DECRETO No. 221-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33267
 gaceta_fecha: "2013-11-01"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33267 (2013-11-01)|La Gaceta 33267]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33267 (2013-11-01) - Ley Nacional Renal +4|La Gaceta 33267]]"
 paginas: "A. 4 - 6"
 sumario: "PODER LEGISLATIVO200-2013Decreta: LEY NACIONAL RENAL. 221-2013Decreta: Aprobar el Presupuesto de Ingresos y Egresos de la Empresa de Correos de Honduras (HONDUCOR)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131101-33267/download"
@@ -21,7 +21,7 @@ huella: "db4cb0c99167f917"
 | Tipo de acto | Decreto |
 | Número | 221-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33267 (2013-11-01)\|La Gaceta 33267]] del 2013-11-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33267 (2013-11-01) - Ley Nacional Renal +4\|La Gaceta 33267]] del 2013-11-01 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO200-2013Decreta: LEY NACIONAL RENAL. 221-2013Decreta: Aprobar el Presupuesto de Ingresos y Egresos de la Empresa de Correos de Honduras (HONDUCOR). |
 

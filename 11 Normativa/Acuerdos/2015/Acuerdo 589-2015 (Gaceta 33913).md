@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 589-2015"
 emisor: "DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 33913
 gaceta_fecha: "2015-12-19"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33913 (2015-12-19)|La Gaceta 33913]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33913 (2015-12-19) - Exportación de frijol rojo +3|La Gaceta 33913]]"
 paginas: "A. 6"
 sumario: "Acuerdo No. 589-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151219-33913/download"
@@ -21,7 +21,7 @@ huella: "d9bd9d89839fff09"
 | Tipo de acto | Acuerdo |
 | Número | 589-2015 |
 | Emisor | DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33913 (2015-12-19)\|La Gaceta 33913]] del 2015-12-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33913 (2015-12-19) - Exportación de frijol rojo +3\|La Gaceta 33913]] del 2015-12-19 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Acuerdo No. 589-2015 |
 

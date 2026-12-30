@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 376-2023"
 emisor: "Secretaría de Estado en los Despachos de Recursos Naturales y Ambiente"
 gaceta_numero: 36260
 gaceta_fecha: "2023-06-21"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36260 (2023-06-21)|La Gaceta 36260]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36260 (2023-06-21) - Restricción de licencias ambientales +5|La Gaceta 36260]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ministeriales Nos. 322-2023, 355-2023, 376-2023, Acuerdo No. 399-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230621-36260/download"
@@ -21,7 +21,7 @@ huella: "afd4ad468094216e"
 | Tipo de acto | Acuerdo |
 | Número | 376-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36260 (2023-06-21)\|La Gaceta 36260]] del 2023-06-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36260 (2023-06-21) - Restricción de licencias ambientales +5\|La Gaceta 36260]] del 2023-06-21 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 322-2023, 355-2023, 376-2023, Acuerdo No. 399-2023 |
 

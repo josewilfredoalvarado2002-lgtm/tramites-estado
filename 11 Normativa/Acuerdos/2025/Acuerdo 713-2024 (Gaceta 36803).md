@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 713-2024"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36803
 gaceta_fecha: "2025-03-29"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36803 (2025-03-29)|La Gaceta 36803]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36803 (2025-03-29) - Reforma Acuerdo 203-2024, financiamiento|La Gaceta 36803]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Número 713-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250329-36803/download"
@@ -21,7 +21,7 @@ huella: "3582120042dfb4b6"
 | Tipo de acto | Acuerdo |
 | Número | 713-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36803 (2025-03-29)\|La Gaceta 36803]] del 2025-03-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36803 (2025-03-29) - Reforma Acuerdo 203-2024, financiamiento\|La Gaceta 36803]] del 2025-03-29 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número 713-2024 |
 

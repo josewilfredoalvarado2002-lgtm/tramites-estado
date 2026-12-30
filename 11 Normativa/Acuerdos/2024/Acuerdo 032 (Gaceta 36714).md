@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. 032"
 emisor: "Alcaldía Municipal del Distrito Central"
 gaceta_numero: 36714
 gaceta_fecha: "2024-12-13"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36714 (2024-12-13)|La Gaceta 36714]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36714 (2024-12-13) - Reglamento Interno de Transparencia +2|La Gaceta 36714]]"
 paginas: "A. 21 - 23"
 sumario: "Certificaciones, Acuerdos Nos. 032, 033"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241213-36714/download"
@@ -21,7 +21,7 @@ huella: "31aa0a72ded68f96"
 | Tipo de acto | Acuerdo |
 | Número | 032 |
 | Emisor | Alcaldía Municipal del Distrito Central |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36714 (2024-12-13)\|La Gaceta 36714]] del 2024-12-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36714 (2024-12-13) - Reglamento Interno de Transparencia +2\|La Gaceta 36714]] del 2024-12-13 |
 | Páginas | A. 21 - 23 |
 | Según el sumario de La Gaceta | Certificaciones, Acuerdos Nos. 032, 033 |
 

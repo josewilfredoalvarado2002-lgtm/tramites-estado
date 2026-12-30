@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SG-SEDESPA-021-2025"
 emisor: "Secretaría de Estado para el Desarrollo y Seguimiento de Proyectos y Acuerdos"
 gaceta_numero: 36914
 gaceta_fecha: "2025-08-12"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36914 (2025-08-12)|La Gaceta 36914]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36914 (2025-08-12) - Delegación en Gerente Administrativo +4|La Gaceta 36914]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdos Nos. DM-SEDESPA-01-2025, SG-SEDESPA-001-2025,SG-SEDESPA-002-2025,SG-SEDESPA-003-2025,SG-SEDESPA-021-2025."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250812-36914/download"
@@ -21,7 +21,7 @@ huella: "3266b1ca6e703ff1"
 | Tipo de acto | Acuerdo |
 | Número | SG-SEDESPA-021-2025 |
 | Emisor | Secretaría de Estado para el Desarrollo y Seguimiento de Proyectos y Acuerdos |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36914 (2025-08-12)\|La Gaceta 36914]] del 2025-08-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36914 (2025-08-12) - Delegación en Gerente Administrativo +4\|La Gaceta 36914]] del 2025-08-12 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Nos. DM-SEDESPA-01-2025, SG-SEDESPA-001-2025,SG-SEDESPA-002-2025,SG-SEDESPA-003-2025,SG-SEDESPA-021-2025. |
 

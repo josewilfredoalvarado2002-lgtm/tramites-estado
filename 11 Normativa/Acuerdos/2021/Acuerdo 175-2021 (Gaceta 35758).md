@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 175-2021"
 emisor: "SECRETARIA DE DESARROLLO ECÓNOMICO"
 gaceta_numero: 35758
 gaceta_fecha: "2021-10-29"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35758 (2021-10-29)|La Gaceta 35758]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35758 (2021-10-29) - Contingentes arancelarios 2022 +5|La Gaceta 35758]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ministeriales Nos. 175-2021, 176-2021, 177-2021, 178-2021, 179-2021, 180-2021."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211029-35758/download"
@@ -21,7 +21,7 @@ huella: "986da6bb0e8c0189"
 | Tipo de acto | Acuerdo |
 | Número | 175-2021 |
 | Emisor | SECRETARIA DE DESARROLLO ECÓNOMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35758 (2021-10-29)\|La Gaceta 35758]] del 2021-10-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35758 (2021-10-29) - Contingentes arancelarios 2022 +5\|La Gaceta 35758]] del 2021-10-29 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 175-2021, 176-2021, 177-2021, 178-2021, 179-2021, 180-2021. |
 

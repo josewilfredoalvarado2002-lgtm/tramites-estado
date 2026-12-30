@@ -6,7 +6,7 @@ titulo: "ACUERDO No. TJE-001-2022"
 emisor: "Tribunal de Justicia Electoral"
 gaceta_numero: 36060
 gaceta_fecha: "2022-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36060 (2022-10-26)|La Gaceta 36060]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36060 (2022-10-26) - Reforma Reglamento Técnico Bioseguridad +1|La Gaceta 36060]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. TJE-001-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221026-36060/download"
@@ -21,7 +21,7 @@ huella: "eeedddd7c8690756"
 | Tipo de acto | Acuerdo |
 | Número | TJE-001-2022 |
 | Emisor | Tribunal de Justicia Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36060 (2022-10-26)\|La Gaceta 36060]] del 2022-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36060 (2022-10-26) - Reforma Reglamento Técnico Bioseguridad +1\|La Gaceta 36060]] del 2022-10-26 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. TJE-001-2022 |
 

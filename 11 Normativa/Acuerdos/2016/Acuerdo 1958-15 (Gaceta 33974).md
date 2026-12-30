@@ -6,7 +6,7 @@ titulo: "ACUERDO No.1958-15"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33974
 gaceta_fecha: "2016-03-02"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33974 (2016-03-02)|La Gaceta 33974]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33974 (2016-03-02) - Bancos de materiales, CAABSA +1|La Gaceta 33974]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo No. 1958-15"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160302-33974/download"
@@ -21,7 +21,7 @@ huella: "f3e506614d10bf18"
 | Tipo de acto | Acuerdo |
 | Número | 1958-15 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33974 (2016-03-02)\|La Gaceta 33974]] del 2016-03-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33974 (2016-03-02) - Bancos de materiales, CAABSA +1\|La Gaceta 33974]] del 2016-03-02 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 1958-15 |
 

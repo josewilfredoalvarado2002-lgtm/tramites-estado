@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 213-2023"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36476
 gaceta_fecha: "2024-03-04"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36476 (2024-03-04)|La Gaceta 36476]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36476 (2024-03-04) - Nombramiento Secretario Ejecutivo del CNI +2|La Gaceta 36476]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 213-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240304-36476/download"
@@ -21,7 +21,7 @@ huella: "ff08d82f3fea464c"
 | Tipo de acto | Acuerdo |
 | Número | 213-2023 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36476 (2024-03-04)\|La Gaceta 36476]] del 2024-03-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36476 (2024-03-04) - Nombramiento Secretario Ejecutivo del CNI +2\|La Gaceta 36476]] del 2024-03-04 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 213-2023 |
 

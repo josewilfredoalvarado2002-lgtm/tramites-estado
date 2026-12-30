@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 653-2021"
 emisor: "DIRECCION DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 35745
 gaceta_fecha: "2021-10-13"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35745 (2021-10-13)|La Gaceta 35745]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35745 (2021-10-13) - Iniciativa de Ley, Sentencia de 1992 +4|La Gaceta 35745]]"
 paginas: "A. 10 - 11"
 sumario: "Acuerdos Nos. 653-2021, 654-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211013-35745/download"
@@ -21,7 +21,7 @@ huella: "e352688936656b06"
 | Tipo de acto | Acuerdo |
 | Número | 653-2021 |
 | Emisor | DIRECCION DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35745 (2021-10-13)\|La Gaceta 35745]] del 2021-10-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35745 (2021-10-13) - Iniciativa de Ley, Sentencia de 1992 +4\|La Gaceta 35745]] del 2021-10-13 |
 | Páginas | A. 10 - 11 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 653-2021, 654-2021 |
 

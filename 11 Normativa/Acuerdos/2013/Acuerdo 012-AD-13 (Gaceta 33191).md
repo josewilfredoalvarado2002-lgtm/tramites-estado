@@ -6,7 +6,7 @@ titulo: "ACUERDO 012/AD/13"
 emisor: "Secretaría de Relaciones Exteriores"
 gaceta_numero: 33191
 gaceta_fecha: "2013-08-01"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33191 (2013-08-01)|La Gaceta 33191]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33191 (2013-08-01) - Interpretación Ley de Previsión Militar +3|La Gaceta 33191]]"
 paginas: "A. 14 - 16"
 sumario: "Acuerdo 012/AD/13."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130801-33191/download"
@@ -21,7 +21,7 @@ huella: "7d0a178e72e7205f"
 | Tipo de acto | Acuerdo |
 | Número | 012/AD/13 |
 | Emisor | Secretaría de Relaciones Exteriores |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33191 (2013-08-01)\|La Gaceta 33191]] del 2013-08-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33191 (2013-08-01) - Interpretación Ley de Previsión Militar +3\|La Gaceta 33191]] del 2013-08-01 |
 | Páginas | A. 14 - 16 |
 | Según el sumario de La Gaceta | Acuerdo 012/AD/13. |
 

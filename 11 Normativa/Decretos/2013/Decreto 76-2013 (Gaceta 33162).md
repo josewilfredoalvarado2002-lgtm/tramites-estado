@@ -6,7 +6,7 @@ titulo: "DECRETO No. 76-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33162
 gaceta_fecha: "2013-06-28"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33162 (2013-06-28)|La Gaceta 33162]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33162 (2013-06-28) - Contrato de energía ENEE 131-2012 +2|La Gaceta 33162]]"
 paginas: "A. 1 - 77"
 sumario: "PODER LEGISLATIVO76-2013 Decreta: Aprobar en todas y cada una de suspartes el Contrato de Suministro de EnergíaEléctrica No. 131-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130628-33162/download"
@@ -21,7 +21,7 @@ huella: "331bf05729fc892a"
 | Tipo de acto | Decreto |
 | Número | 76-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33162 (2013-06-28)\|La Gaceta 33162]] del 2013-06-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33162 (2013-06-28) - Contrato de energía ENEE 131-2012 +2\|La Gaceta 33162]] del 2013-06-28 |
 | Páginas | A. 1 - 77 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO76-2013 Decreta: Aprobar en todas y cada una de suspartes el Contrato de Suministro de EnergíaEléctrica No. 131-2012. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 61"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33002
 gaceta_fecha: "2012-12-16"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33002 (2012-12-16)|La Gaceta 33002]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33002 (2012-12-16) - Dispensas de edictos matrimoniales (4)|La Gaceta 33002]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: GDFM 12-2012, GDFM 13-2012, 61 y GDFM 14-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121216-33002/download"
@@ -21,7 +21,7 @@ huella: "6dd3af039a4170dc"
 | Tipo de acto | Acuerdo |
 | Número | 61 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33002 (2012-12-16)\|La Gaceta 33002]] del 2012-12-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33002 (2012-12-16) - Dispensas de edictos matrimoniales (4)\|La Gaceta 33002]] del 2012-12-16 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDFM 12-2012, GDFM 13-2012, 61 y GDFM 14-2012 |
 

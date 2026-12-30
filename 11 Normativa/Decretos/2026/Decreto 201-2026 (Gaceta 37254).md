@@ -6,7 +6,7 @@ titulo: "DECRETO No. 201-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37254
 gaceta_fecha: "2026-09-24"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37254 (2026-09-24)|La Gaceta 37254]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37254 (2026-09-24) - Reforma Presupuesto General 2026|La Gaceta 37254]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 201-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260924-37254/download"
@@ -21,7 +21,7 @@ huella: "057a37a2142291e8"
 | Tipo de acto | Decreto |
 | Número | 201-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37254 (2026-09-24)\|La Gaceta 37254]] del 2026-09-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37254 (2026-09-24) - Reforma Presupuesto General 2026\|La Gaceta 37254]] del 2026-09-24 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 201-2026 |
 

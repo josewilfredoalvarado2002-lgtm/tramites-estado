@@ -6,7 +6,7 @@ titulo: "ACUERDO DGMM No. 021-2015"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 33825
 gaceta_fecha: "2015-09-03"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33825 (2015-09-03)|La Gaceta 33825]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33825 (2015-09-03) - Reglamento Monitoreo de Embarcaciones +2|La Gaceta 33825]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdos DGMM Nos.: 021-2015, 022-2015 y 023-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150903-33825/download"
@@ -21,7 +21,7 @@ huella: "5be6d557dd7ef2a5"
 | Tipo de acto | Acuerdo |
 | Número | 021-2015 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33825 (2015-09-03)\|La Gaceta 33825]] del 2015-09-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33825 (2015-09-03) - Reglamento Monitoreo de Embarcaciones +2\|La Gaceta 33825]] del 2015-09-03 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdos DGMM Nos.: 021-2015, 022-2015 y 023-2015. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 103-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33161
 gaceta_fecha: "2013-06-27"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33161 (2013-06-27)|La Gaceta 33161]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33161 (2013-06-27) - Estrategia Interinstitucional de Seguridad +1|La Gaceta 33161]]"
 paginas: "A. 1 - 6"
 sumario: "PODER LEGISLATIVO103-2013 Decreta: LEY ESTRATEGIA INTERINSTITUCIONAL EN SEGURIDAD Y TOMA INTEGRAL GUBERNAMENTAL DE RESPUESTA ESPECIAL DE SEGURIDAD (TIGRES)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130627-33161/download"
@@ -21,7 +21,7 @@ huella: "b881f78e0b244e90"
 | Tipo de acto | Decreto |
 | Número | 103-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33161 (2013-06-27)\|La Gaceta 33161]] del 2013-06-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33161 (2013-06-27) - Estrategia Interinstitucional de Seguridad +1\|La Gaceta 33161]] del 2013-06-27 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO103-2013 Decreta: LEY ESTRATEGIA INTERINSTITUCIONAL EN SEGURIDAD Y TOMA INTEGRAL GUBERNAMENTAL DE RESPUESTA ESPECIAL DE SEGURIDAD (TIGRES). |
 

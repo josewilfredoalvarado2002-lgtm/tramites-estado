@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-51-2023"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 36302
 gaceta_fecha: "2023-08-08"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36302 (2023-08-08)|La Gaceta 36302]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36302 (2023-08-08) - Prórroga Acuerdo 110-2020 +3|La Gaceta 36302]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos No. SEN-51-2023, SEN-59-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230808-36302/download"
@@ -21,7 +21,7 @@ huella: "572599d535b3b01d"
 | Tipo de acto | Acuerdo |
 | Número | SEN-51-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36302 (2023-08-08)\|La Gaceta 36302]] del 2023-08-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36302 (2023-08-08) - Prórroga Acuerdo 110-2020 +3\|La Gaceta 36302]] del 2023-08-08 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos No. SEN-51-2023, SEN-59-2023 |
 

@@ -6,12 +6,12 @@ titulo: "ACUERDO No. IDECOAS-FHIS-003-2016"
 emisor: "Instituto de Desarrollo Comunitario, Agua y Saneamiento"
 gaceta_numero: 34156
 gaceta_fecha: "2016-10-07"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34156 (2016-10-07)|La Gaceta 34156]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34156 (2016-10-07) - Manual de Proyectos por la Comunidad +2|La Gaceta 34156]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No.IDECOAS-FHIS-003-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161007-34156/download"
-extraido: "2026-11-15"
-huella: "fc4168318b613fbb"
+extraido: "2026-12-28"
+huella: "504347552cf0266c"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. IDECOAS-FHIS-003-2016
@@ -21,11 +21,19 @@ huella: "fc4168318b613fbb"
 | Tipo de acto | Acuerdo |
 | Número | IDECOAS-FHIS-003-2016 |
 | Emisor | Instituto de Desarrollo Comunitario, Agua y Saneamiento |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34156 (2016-10-07)\|La Gaceta 34156]] del 2016-10-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34156 (2016-10-07) - Manual de Proyectos por la Comunidad +2\|La Gaceta 34156]] del 2016-10-07 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No.IDECOAS-FHIS-003-2016. |
 
 ## Texto
+
+En la ciudad de Tegucigalpa, municipio del Distrito Central, a los trece días del mes de septiembre del año dos mil dieciséis.
+
+El Ministro Director del INSTITUTO DE DESARROLLO COMUNITARIO, AGUA Y SANEAMIENTO (IDECOAS), en uso de sus atribuciones que la ley le confiere, emite el siguiente acuerdo de delegación:
+
+CONSIDERANDO: Que mediante Decreto Legislativo No. 12-90, de fecha 22 de febrero de 1990, publicado en el Diario Oficial “La Gaceta”, el viernes 2 de marzo de 1990, en la Gaceta No. 26,075, se crea la Ley del Fondo Hondureño de Inversión Social (FHIS), que entre otras, tiene la competencia de ejecutar préstamos blandos y ejecutar Programas.
+
+CONSIDERANDO: Que mediante los Decretos Ejecutivos Números PCM-001-2014 NÚMERO PCM-013-2014, el PRESIDENTE DE LA REPÚBLICA, en Consejo de Ministros, crea el INSTITUTO DE DESARROLLO COMUNITARIO DE AGUA Y SANEAMIENTO (IDECOAS), ordenando la integración de los organismos de PRONADERS, SANAR Y FHIS. Que según acuerdo No. 30-2014, de fecha 31 de enero del año 2014, el Presidente Constitucional de la República, NOMBRÓ, en el cargo de Director del Instituto de Desarrollo Comunitario, Agua y Saneamiento (IDECOAS), así mismo como Director del Programa Nacional Rural y Urbano Sostenible (PRONADERS) y Director Ejecutivo del FONDO HONDUREÑO DE INVERSION SOCIAL (FHIS) al ciudadano MARIO RENÉ PINEDA VALLE.
 
 CONSIDERANDO: Que es función del Director Ejecutivo del FHIS, en este caso del Ministro-Director IDECOAS/FHIS dirigir el Funcionamiento de la Institución.
 

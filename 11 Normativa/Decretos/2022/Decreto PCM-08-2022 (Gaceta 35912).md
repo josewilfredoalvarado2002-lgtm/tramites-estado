@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-08-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35912
 gaceta_fecha: "2022-05-02"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35912 (2022-05-02)|La Gaceta 35912]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35912 (2022-05-02) - Emergencia Sanitaria 2022 +12|La Gaceta 35912]]"
 paginas: "A. 16 - 30"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220502-35912-2/download"
@@ -21,7 +21,7 @@ huella: "2145f8ba7431b949"
 | Tipo de acto | Decreto |
 | Número | PCM-08-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35912 (2022-05-02)\|La Gaceta 35912]] del 2022-05-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35912 (2022-05-02) - Emergencia Sanitaria 2022 +12\|La Gaceta 35912]] del 2022-05-02 |
 | Páginas | A. 16 - 30 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

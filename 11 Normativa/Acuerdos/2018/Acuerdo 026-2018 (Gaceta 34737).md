@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO - 026-2018"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34737
 gaceta_fecha: "2018-09-05"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34737 (2018-09-05)|La Gaceta 34737]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34737 (2018-09-05) - Financiamiento del IHCAFE +3|La Gaceta 34737]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo número-026-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180905-34737/download"
@@ -21,7 +21,7 @@ huella: "12edd9b42e586c08"
 | Tipo de acto | Acuerdo |
 | Número | 026-2018 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34737 (2018-09-05)\|La Gaceta 34737]] del 2018-09-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34737 (2018-09-05) - Financiamiento del IHCAFE +3\|La Gaceta 34737]] del 2018-09-05 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo número-026-2018 |
 

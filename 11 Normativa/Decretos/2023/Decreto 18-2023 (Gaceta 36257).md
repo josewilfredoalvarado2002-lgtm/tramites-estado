@@ -6,7 +6,7 @@ titulo: "DECRETO No. 18-2023"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36257
 gaceta_fecha: "2023-06-17"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36257 (2023-06-17)|La Gaceta 36257]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36257 (2023-06-17) - Reconocimientos del Congreso Nacional +5|La Gaceta 36257]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos. 18-2023, 29-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230617-36257/download"
@@ -21,7 +21,7 @@ huella: "aa2a166c83946e3a"
 | Tipo de acto | Decreto |
 | Número | 18-2023 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36257 (2023-06-17)\|La Gaceta 36257]] del 2023-06-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36257 (2023-06-17) - Reconocimientos del Congreso Nacional +5\|La Gaceta 36257]] del 2023-06-17 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos. 18-2023, 29-2023 |
 

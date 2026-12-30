@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 818-2021"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35768
 gaceta_fecha: "2021-11-10"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35768 (2021-11-10)|La Gaceta 35768]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35768 (2021-11-10) - Préstamo BCIE +1|La Gaceta 35768]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo Número 818-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211110-35768/download"
@@ -21,7 +21,7 @@ huella: "137b6451701368d0"
 | Tipo de acto | Acuerdo |
 | Número | 818-2021 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35768 (2021-11-10)\|La Gaceta 35768]] del 2021-11-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35768 (2021-11-10) - Préstamo BCIE +1\|La Gaceta 35768]] del 2021-11-10 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 818-2021 |
 

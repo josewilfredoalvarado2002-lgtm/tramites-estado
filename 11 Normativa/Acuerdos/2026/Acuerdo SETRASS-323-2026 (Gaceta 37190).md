@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SETRASS-323-2026"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 37190
 gaceta_fecha: "2026-07-10"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37190 (2026-07-10)|La Gaceta 37190]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37190 (2026-07-10) - Reglamento Certificación Normativa Laboral +3|La Gaceta 37190]]"
 paginas: "A. 54 - 60"
 sumario: "Acuerdo No. SETRASS-323-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260710-37190/download"
@@ -21,7 +21,7 @@ huella: "356369f04d7b12d8"
 | Tipo de acto | Acuerdo |
 | Número | SETRASS-323-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37190 (2026-07-10)\|La Gaceta 37190]] del 2026-07-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37190 (2026-07-10) - Reglamento Certificación Normativa Laboral +3\|La Gaceta 37190]] del 2026-07-10 |
 | Páginas | A. 54 - 60 |
 | Según el sumario de La Gaceta | Acuerdo No. SETRASS-323-2026 |
 

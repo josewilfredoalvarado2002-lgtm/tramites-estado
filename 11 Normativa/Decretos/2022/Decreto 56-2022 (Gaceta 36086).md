@@ -6,7 +6,7 @@ titulo: "DECRETO No. 56-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36086
 gaceta_fecha: "2022-11-25"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36086 (2022-11-25)|La Gaceta 36086]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36086 (2022-11-25) - Alquiler de oficinas, Ciudad Mujer +1|La Gaceta 36086]]"
 paginas: "A. 1 - 6"
 sumario: "Decreto No. 56-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221125-36086/download"
@@ -21,7 +21,7 @@ huella: "82ff6c87120b4cd8"
 | Tipo de acto | Decreto |
 | Número | 56-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36086 (2022-11-25)\|La Gaceta 36086]] del 2022-11-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36086 (2022-11-25) - Alquiler de oficinas, Ciudad Mujer +1\|La Gaceta 36086]] del 2022-11-25 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decreto No. 56-2022 |
 

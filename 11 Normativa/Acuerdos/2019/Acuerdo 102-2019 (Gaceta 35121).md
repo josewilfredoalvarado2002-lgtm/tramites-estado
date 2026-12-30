@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 102-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35121
 gaceta_fecha: "2019-12-11"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35121 (2019-12-11)|La Gaceta 35121]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35121 (2019-12-11) - Modificación presupuestaria del ICF +5|La Gaceta 35121]]"
 paginas: "A. 8 - 9"
 sumario: "Acuerdos Ministeriales Nos. 100-2019, 101-2019, 102-2019, 110-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191211-35121/download"
@@ -21,7 +21,7 @@ huella: "5d887d3a43da9fb4"
 | Tipo de acto | Acuerdo |
 | Número | 102-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35121 (2019-12-11)\|La Gaceta 35121]] del 2019-12-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35121 (2019-12-11) - Modificación presupuestaria del ICF +5\|La Gaceta 35121]] del 2019-12-11 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 100-2019, 101-2019, 102-2019, 110-2019 |
 

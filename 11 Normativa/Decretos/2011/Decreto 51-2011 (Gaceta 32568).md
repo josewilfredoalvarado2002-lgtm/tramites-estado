@@ -6,7 +6,7 @@ titulo: "DECRETO No. 51-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32568
 gaceta_fecha: "2011-07-15"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32568 (2011-07-15)|La Gaceta 32568]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32568 (2011-07-15) - Promoción y protección de la inversión|La Gaceta 32568]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 51-2011 Decreta: Ley para la Promoción yProtección de Inversiones."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110715-32568/download"
@@ -21,7 +21,7 @@ huella: "dd4c489e7b9e0390"
 | Tipo de acto | Decreto |
 | Número | 51-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32568 (2011-07-15)\|La Gaceta 32568]] del 2011-07-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32568 (2011-07-15) - Promoción y protección de la inversión\|La Gaceta 32568]] del 2011-07-15 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 51-2011 Decreta: Ley para la Promoción yProtección de Inversiones. |
 

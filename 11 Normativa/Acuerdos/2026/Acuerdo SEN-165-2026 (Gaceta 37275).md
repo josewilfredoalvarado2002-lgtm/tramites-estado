@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-165-2026"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 37275
 gaceta_fecha: "2026-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37275 (2026-10-22)|La Gaceta 37275]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37275 (2026-10-22) - Reforma Ley Congreso Nacional Infantil +8|La Gaceta 37275]]"
 paginas: "A. 21 - 23"
 sumario: "Acuerdo No. SEN-165-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261022-37275/download"
@@ -21,7 +21,7 @@ huella: "df6a84ca32e17b52"
 | Tipo de acto | Acuerdo |
 | Número | SEN-165-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37275 (2026-10-22)\|La Gaceta 37275]] del 2026-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37275 (2026-10-22) - Reforma Ley Congreso Nacional Infantil +8\|La Gaceta 37275]] del 2026-10-22 |
 | Páginas | A. 21 - 23 |
 | Según el sumario de La Gaceta | Acuerdo No. SEN-165-2026 |
 

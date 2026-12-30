@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 920-2022"
 emisor: "Secretaría de Estado en los Despachos de Recursos Naturales, Ambiente y Minas"
 gaceta_numero: 36007
 gaceta_fecha: "2022-08-20"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36007 (2022-08-20)|La Gaceta 36007]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36007 (2022-08-20) - Nombramiento de Subsecretario de Estado +3|La Gaceta 36007]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo Ministerial No. 920-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220820-36007/download"
@@ -21,7 +21,7 @@ huella: "6bc81947d64ac069"
 | Tipo de acto | Acuerdo |
 | Número | 920-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Recursos Naturales, Ambiente y Minas |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36007 (2022-08-20)\|La Gaceta 36007]] del 2022-08-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36007 (2022-08-20) - Nombramiento de Subsecretario de Estado +3\|La Gaceta 36007]] del 2022-08-20 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 920-2022 |
 

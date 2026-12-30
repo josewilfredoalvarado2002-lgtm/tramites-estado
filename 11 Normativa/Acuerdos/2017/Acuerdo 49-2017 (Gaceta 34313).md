@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "49-2017"
 titulo: "ACUERDO No. 49-2017"
-emisor: "Secretaría de Derechos Gobernación y Descentralización"
+emisor: "SECRETARÍA DE DERECHOS HUMANOS JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34313
 gaceta_fecha: "2017-04-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34313 (2017-04-11)|La Gaceta 34313]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34313 (2017-04-11) - Bancos de materiales, COVIHONDURAS +2|La Gaceta 34313]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo No. 49-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170411-34313/download"
-extraido: "2026-11-15"
-huella: "847a5084678612d6"
+extraido: "2026-12-28"
+huella: "928ec0563311e24d"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 49-2017
@@ -20,8 +20,8 @@ huella: "847a5084678612d6"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 49-2017 |
-| Emisor | Secretaría de Derechos Gobernación y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34313 (2017-04-11)\|La Gaceta 34313]] del 2017-04-11 |
+| Emisor | SECRETARÍA DE DERECHOS HUMANOS JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34313 (2017-04-11) - Bancos de materiales, COVIHONDURAS +2\|La Gaceta 34313]] del 2017-04-11 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 49-2017 |
 
@@ -37,7 +37,7 @@ CONSIDERANDO: Que corresponde a la Secretaría de Estado en los Despachos de Der
 
 POR TANTO;
 
-En uso de sus facultades de que fue investido por el Presidente de la República mediante Acuerdo Ejecutivo 031-2015 de fecha 01 de junio del año 2015, y en aplicación de los Artículos 245 atribución lla y 248 la Ley General de la Administración Pública.
+En uso de sus facultades de que fue investido por el Presidente de la República mediante Acuerdo Ejecutivo 031-2015 de fecha 01 de junio del año 2015, y en aplicación de los Artículos 245 atribución lla y 248 de la Constitución de la República; 11, 116, 118 y 119 de la Ley General de la Administración Pública.
 
 ACUERDA:
 
@@ -53,9 +53,9 @@ Dado en la ciudad Tegucigalpa, municipio del Distrito Central, a los (03) días 
 
 JORGE RAMÓN HERNÁNDEZ ALCERRO SECRETARIO DE ESTADO COORDINADOR GENERAL DE GOBIERNOO Por delegación del Presidente de la República, Acuerdo Ejecutivo No. 031-2015, vigente desde su publicación en el Diario Oficial “La Gaceta” el 25 de noviembre de 2015 HÉCTOR LEONEL AYALA ALVARENGA SECRETARIO DE ESTADO EN LOS DESPECHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN ________ La EMPRESA NACIONAL DE ARTES GRÁFICAS le ofrece los siguientes servicios:
 
-24 17
+13 24 17
 
-TARJETAS DE PRESENTACIÓN FOLLETOS TRIFOLIOS FORMAS CONTINUAS AFICHES FACTURAS CARÁTULAS DE ESCRITURAS CALENDARIOS EMPASTES DE LIBROS REVISTAS.
+TARJETAS DE PRESENTACIÓN LIBROS FOLLETOS TRIFOLIOS FORMAS CONTINUAS AFICHES FACTURAS CARÁTULAS DE ESCRITURAS CALENDARIOS EMPASTES DE LIBROS REVISTAS.
 
 Avance Próxima Edición Suplementos
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-046-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33801
 gaceta_fecha: "2015-08-06"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33801 (2015-08-06)|La Gaceta 33801]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33801 (2015-08-06) - Reforma Código del Notariado +4|La Gaceta 33801]]"
 paginas: "A. 8 - 9"
 sumario: "Decretos Ejecutivos Números:PCM-038-2015, PCM-046-2015 y PCM-049-2015. A. 6-17"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150806-33801/download"
@@ -21,7 +21,7 @@ huella: "fd0cf5c68fd96eb0"
 | Tipo de acto | Decreto |
 | Número | PCM-046-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33801 (2015-08-06)\|La Gaceta 33801]] del 2015-08-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33801 (2015-08-06) - Reforma Código del Notariado +4\|La Gaceta 33801]] del 2015-08-06 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números:PCM-038-2015, PCM-046-2015 y PCM-049-2015. A. 6-17 |
 

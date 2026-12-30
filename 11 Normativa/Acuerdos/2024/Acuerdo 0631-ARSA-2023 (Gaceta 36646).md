@@ -6,12 +6,12 @@ titulo: "ACUERDO No. 0631-ARSA-2023"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36646
 gaceta_fecha: "2024-09-21"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36646 (2024-09-21)|La Gaceta 36646]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36646 (2024-09-21) - Reglamento Sanitario Dispositivos Médicos|La Gaceta 36646]]"
 paginas: "A. 1 - 76"
 sumario: "Acuerdo No. 0631-ARSA-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240921-36646/download"
-extraido: "2026-11-14"
-huella: "0f21284d085e2bab"
+extraido: "2026-12-28"
+huella: "e9097ab343a98441"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 0631-ARSA-2023
@@ -21,7 +21,7 @@ huella: "0f21284d085e2bab"
 | Tipo de acto | Acuerdo |
 | Número | 0631-ARSA-2023 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36646 (2024-09-21)\|La Gaceta 36646]] del 2024-09-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36646 (2024-09-21) - Reglamento Sanitario Dispositivos Médicos\|La Gaceta 36646]] del 2024-09-21 |
 | Páginas | A. 1 - 76 |
 | Según el sumario de La Gaceta | Acuerdo No. 0631-ARSA-2023 |
 
@@ -52,6 +52,8 @@ ACUERDA:
 PRIMERO: Aprobar en todas y cada una de sus partes el “REGLAMENTO PARA EL CONTROL SANITARIO DE DISPOSITIVOS MÉDICOS Y OTROS DISPOSITIVOS DE INTERÉS SANITARIO” que literalmente dice:
 
 ÍNDICE
+
+TÍTULO I DISPOSICIONES PRELIMINARES
 
 CAPÍTULO ÚNICO GENERALIDADES REGLAMENTARIAS
 
@@ -1019,7 +1021,7 @@ e. Datos de la empresa que será distribuidora dentro del territorio nacional:
 
 i. Nombre. ii. Dirección exacta. iii. Correo electrónico. iv. Número de teléfono.
 
-v. Número de Licencia Sanitaria vigente. vi. Nombre del representante legal del distribuidor. vii. En caso detener la exclusividad de representación o distribución, presentar el documento que lo acredite como tal.
+v. Número de Licencia Sanitaria vigente. vi. Nombre del representante legal del distribuidor. vii. En caso detenerla exclusividad de representación o distribución, presentar el documento que lo acredite como tal.
 
 f. Nombre comercial del dispositivo médico (nombre que aparece en la etiqueta).
 

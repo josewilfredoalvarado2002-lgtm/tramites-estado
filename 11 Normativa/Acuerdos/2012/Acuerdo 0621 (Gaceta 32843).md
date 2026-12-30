@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0621"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32843
 gaceta_fecha: "2012-06-11"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32843 (2012-06-11)|La Gaceta 32843]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32843 (2012-06-11) - Reglamento Interno de Personal, Secretaría +3|La Gaceta 32843]]"
 paginas: "A. 19 - 20"
 sumario: "Acuerdo Ejecutivo No. 0621"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120611-32843/download"
@@ -21,7 +21,7 @@ huella: "6ba7f489f61a5d97"
 | Tipo de acto | Acuerdo |
 | Número | 0621 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32843 (2012-06-11)\|La Gaceta 32843]] del 2012-06-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32843 (2012-06-11) - Reglamento Interno de Personal, Secretaría +3\|La Gaceta 32843]] del 2012-06-11 |
 | Páginas | A. 19 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 0621 |
 

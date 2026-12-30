@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 216"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34360
 gaceta_fecha: "2017-06-09"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34360 (2017-06-09)|La Gaceta 34360]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34360 (2017-06-09) - Modificación presupuestaria de la SAG +6|La Gaceta 34360]]"
 paginas: "A. 9"
 sumario: "Acuerdos números: 192, 197, Acuerdo Ejecutivo 209-A, 216, 225-A"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170609-34360/download"
@@ -21,7 +21,7 @@ huella: "686ac562dca13649"
 | Tipo de acto | Acuerdo |
 | Número | 216 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34360 (2017-06-09)\|La Gaceta 34360]] del 2017-06-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34360 (2017-06-09) - Modificación presupuestaria de la SAG +6\|La Gaceta 34360]] del 2017-06-09 |
 | Páginas | A. 9 |
 | Según el sumario de La Gaceta | Acuerdos números: 192, 197, Acuerdo Ejecutivo 209-A, 216, 225-A |
 

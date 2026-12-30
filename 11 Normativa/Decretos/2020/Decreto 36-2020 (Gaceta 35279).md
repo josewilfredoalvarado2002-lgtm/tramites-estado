@@ -6,7 +6,7 @@ titulo: "DECRETO No. 36-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35279
 gaceta_fecha: "2020-06-10"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35279 (2020-06-10)|La Gaceta 35279]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35279 (2020-06-10) - Reforma Código Procesal Penal, artículo 184 +2|La Gaceta 35279]]"
 paginas: "A. 9 - 12"
 sumario: "Decretos Nos. 27-2020, 36-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200610-35279/download"
@@ -21,7 +21,7 @@ huella: "f40761fb4321d660"
 | Tipo de acto | Decreto |
 | Número | 36-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35279 (2020-06-10)\|La Gaceta 35279]] del 2020-06-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35279 (2020-06-10) - Reforma Código Procesal Penal, artículo 184 +2\|La Gaceta 35279]] del 2020-06-10 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Decretos Nos. 27-2020, 36-2020 |
 

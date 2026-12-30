@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "455-B-2016"
 titulo: "ACUERDO No. 455-B-2016"
-emisor: "Secretaría de Derechos Gobernación y Descentralización"
+emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34284
 gaceta_fecha: "2017-03-08"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34284 (2017-03-08)|La Gaceta 34284]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34284 (2017-03-08) - Reforma Ley del Impuesto sobre Ventas +18|La Gaceta 34284]]"
 paginas: "A. 12"
 sumario: "Acuerdos Nos. 20-2016, 194-2016, 388-C-2016, 388-D-2016, 388-E-2016, 392-A-2016, 396-A2016, 406-A-2016, 406-B-2016, 425-2016, 426-2016, 427-2016, 427-B-2016, 427-C-2016, 444-2016, 445-A-2016, 455-B-2016,455-C-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170308-34284/download"
-extraido: "2026-11-15"
-huella: "e1f9b763985bb36a"
+extraido: "2026-12-28"
+huella: "86a644d6ed6aefb5"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 455-B-2016
@@ -20,8 +20,8 @@ huella: "e1f9b763985bb36a"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 455-B-2016 |
-| Emisor | Secretaría de Derechos Gobernación y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34284 (2017-03-08)\|La Gaceta 34284]] del 2017-03-08 |
+| Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34284 (2017-03-08) - Reforma Ley del Impuesto sobre Ventas +18\|La Gaceta 34284]] del 2017-03-08 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 20-2016, 194-2016, 388-C-2016, 388-D-2016, 388-E-2016, 392-A-2016, 396-A2016, 406-A-2016, 406-B-2016, 425-2016, 426-2016, 427-2016, 427-B-2016, 427-C-2016, 444-2016, 445-A-2016, 455-B-2016,455-C-2016 |
 
@@ -49,7 +49,7 @@ Secretario de Estado
 
 RICARDO ALFREDO MONTES NÁJERA
 
-Secretario General Gobernación y Descentralización
+Secretario General Secretaría de Derechos Humanos, Justicia, Gobernación y Descentralización
 
 ## Fuente
 

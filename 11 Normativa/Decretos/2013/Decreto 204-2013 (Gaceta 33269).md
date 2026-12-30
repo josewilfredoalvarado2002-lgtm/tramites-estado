@@ -6,7 +6,7 @@ titulo: "DECRETO No. 204-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33269
 gaceta_fecha: "2013-11-04"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33269 (2013-11-04)|La Gaceta 33269]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33269 (2013-11-04) - Préstamo BCIE 2075|La Gaceta 33269]]"
 paginas: "A. 1 - 28"
 sumario: "PODER LEGISLATIVO204-2013 Decreta: Aprobar en todas y cada una de las partes el Contrato de PréstamoDirecto No. 2075, suscrito el 28 de junio de 2013, entre el BANCO CENTROAMERICANO DE INTEGRACIÓN ECONÓMICA (BCIE), en su condición de Prestamista, y el GOBIERNO DE LA REPÚBLICA DE HONDURAS, en su condición de Prestatario del Financiamiento, de hasta un monto de TRESCIENTOS MILLONES DE DÓLARES DE LOSESTADOS UNIDOS DE AMÉRICA (US$ 300,000,000.00)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131104-33269/download"
@@ -21,7 +21,7 @@ huella: "ed9d8a59f4db4028"
 | Tipo de acto | Decreto |
 | Número | 204-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33269 (2013-11-04)\|La Gaceta 33269]] del 2013-11-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33269 (2013-11-04) - Préstamo BCIE 2075\|La Gaceta 33269]] del 2013-11-04 |
 | Páginas | A. 1 - 28 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO204-2013 Decreta: Aprobar en todas y cada una de las partes el Contrato de PréstamoDirecto No. 2075, suscrito el 28 de junio de 2013, entre el BANCO CENTROAMERICANO DE INTEGRACIÓN ECONÓMICA (BCIE), en su condición de Prestamista, y el GOBIERNO DE LA REPÚBLICA DE HONDURAS, en su condición de Prestatario del Financiamiento, de hasta un monto de TRESCIENTOS MILLONES DE DÓLARES DE LOSESTADOS UNIDOS DE AMÉRICA (US$ 300,000,000.00) |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 003-SG-2024"
 emisor: "Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 36558
 gaceta_fecha: "2024-06-12"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36558 (2024-06-12)|La Gaceta 36558]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36558 (2024-06-12) - Certificación de la Corte Suprema +2|La Gaceta 36558]]"
 paginas: "A. 16"
 sumario: "Acuerdo No. 003-SG-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240612-36558/download"
@@ -21,7 +21,7 @@ huella: "30a52824365376ee"
 | Tipo de acto | Acuerdo |
 | Número | 003-SG-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36558 (2024-06-12)\|La Gaceta 36558]] del 2024-06-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36558 (2024-06-12) - Certificación de la Corte Suprema +2\|La Gaceta 36558]] del 2024-06-12 |
 | Páginas | A. 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 003-SG-2024 |
 

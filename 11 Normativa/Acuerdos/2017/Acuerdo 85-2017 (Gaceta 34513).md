@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 85-2017"
 emisor: "SECRETARÍA DE EDUCACIÓN"
 gaceta_numero: 34513
 gaceta_fecha: "2017-12-09"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34513 (2017-12-09)|La Gaceta 34513]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34513 (2017-12-09) - Ajustes salariales y transferencias +8|La Gaceta 34513]]"
 paginas: "A. 43 - 44"
 sumario: "Acuerdos Nos. 1284-SE-2017, 1285-SE-2017,1286-SE-2017, 1287-SE-2017, 1288-SE-2017, 289-SE-2017; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo Número 044-A-2017; SECRETARÍA DE FINANZAS: Acuerdo Ejecutivo No. 671-A-2017; DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA, DINAF: Acuerdo Ejecutivo No. 85-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171209-34513/download"
@@ -21,7 +21,7 @@ huella: "beb637128170370a"
 | Tipo de acto | Acuerdo |
 | Número | 85-2017 |
 | Emisor | SECRETARÍA DE EDUCACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34513 (2017-12-09)\|La Gaceta 34513]] del 2017-12-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34513 (2017-12-09) - Ajustes salariales y transferencias +8\|La Gaceta 34513]] del 2017-12-09 |
 | Páginas | A. 43 - 44 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 1284-SE-2017, 1285-SE-2017,1286-SE-2017, 1287-SE-2017, 1288-SE-2017, 289-SE-2017; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo Número 044-A-2017; SECRETARÍA DE FINANZAS: Acuerdo Ejecutivo No. 671-A-2017; DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA, DINAF: Acuerdo Ejecutivo No. 85-2017 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 61-A-2017"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34423
 gaceta_fecha: "2017-08-22"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34423 (2017-08-22)|La Gaceta 34423]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34423 (2017-08-22) - Nombramientos y cancelaciones (10)|La Gaceta 34423]]"
 paginas: "A. 5"
 sumario: "Acuerdos Nos. 53-A-2017, 55-2017, 57-2017, 58-2017, 59-2017, 60-2017, 61-A-2017, 77-2017, 79-2017, 89-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170822-34423/download"
@@ -21,7 +21,7 @@ huella: "fe3b485a4d0bac1d"
 | Tipo de acto | Acuerdo |
 | Número | 61-A-2017 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34423 (2017-08-22)\|La Gaceta 34423]] del 2017-08-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34423 (2017-08-22) - Nombramientos y cancelaciones (10)\|La Gaceta 34423]] del 2017-08-22 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 53-A-2017, 55-2017, 57-2017, 58-2017, 59-2017, 60-2017, 61-A-2017, 77-2017, 79-2017, 89-2017 |
 

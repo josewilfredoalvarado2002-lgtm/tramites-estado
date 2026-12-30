@@ -6,7 +6,7 @@ titulo: "DECRETO No. 45-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36541
 gaceta_fecha: "2024-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36541 (2024-05-23)|La Gaceta 36541]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36541 (2024-05-23) - Ratificación Decreto PCM-09-2024|La Gaceta 36541]]"
 paginas: "A. 1 - 16"
 sumario: "Decreto No. 45-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240523-36541/download"
@@ -21,7 +21,7 @@ huella: "638e12713758be7f"
 | Tipo de acto | Decreto |
 | Número | 45-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36541 (2024-05-23)\|La Gaceta 36541]] del 2024-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36541 (2024-05-23) - Ratificación Decreto PCM-09-2024\|La Gaceta 36541]] del 2024-05-23 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 45-2024 |
 

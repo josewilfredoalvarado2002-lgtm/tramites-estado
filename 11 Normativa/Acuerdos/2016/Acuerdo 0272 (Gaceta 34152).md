@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0272"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34152
 gaceta_fecha: "2016-10-01"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34152 (2016-10-01)|La Gaceta 34152]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34152 (2016-10-01) - Asignaciones a INSEP, Presupuesto 2016 +1|La Gaceta 34152]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdos Ejecutivos Nos.: 00256-A y 0272."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161001-34152/download"
@@ -21,7 +21,7 @@ huella: "13fab1ce90ccaec9"
 | Tipo de acto | Acuerdo |
 | Número | 0272 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34152 (2016-10-01)\|La Gaceta 34152]] del 2016-10-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34152 (2016-10-01) - Asignaciones a INSEP, Presupuesto 2016 +1\|La Gaceta 34152]] del 2016-10-01 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 00256-A y 0272. |
 

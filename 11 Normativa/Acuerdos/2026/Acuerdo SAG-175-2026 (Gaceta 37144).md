@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-175-2026"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG)"
 gaceta_numero: 37144
 gaceta_fecha: "2026-05-18"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37144 (2026-05-18)|La Gaceta 37144]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37144 (2026-05-18) - Condecoración Cruz de Comendador +1|La Gaceta 37144]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. SAG-175-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260518-37144/download"
@@ -21,7 +21,7 @@ huella: "e6d7f02cc57325ef"
 | Tipo de acto | Acuerdo |
 | Número | SAG-175-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37144 (2026-05-18)\|La Gaceta 37144]] del 2026-05-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37144 (2026-05-18) - Condecoración Cruz de Comendador +1\|La Gaceta 37144]] del 2026-05-18 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-175-2026 |
 

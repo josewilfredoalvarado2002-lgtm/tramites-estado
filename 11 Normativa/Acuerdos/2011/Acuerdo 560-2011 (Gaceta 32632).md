@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 560-2011"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32632
 gaceta_fecha: "2011-09-29"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32632 (2011-09-29)|La Gaceta 32632]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32632 (2011-09-29) - Importación de arroz pilado +2|La Gaceta 32632]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. 550-2011.Acuerdo No. 560-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110929-32632/download"
@@ -21,7 +21,7 @@ huella: "a29e3a2cb227478a"
 | Tipo de acto | Acuerdo |
 | Número | 560-2011 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32632 (2011-09-29)\|La Gaceta 32632]] del 2011-09-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32632 (2011-09-29) - Importación de arroz pilado +2\|La Gaceta 32632]] del 2011-09-29 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 550-2011.Acuerdo No. 560-2011. |
 

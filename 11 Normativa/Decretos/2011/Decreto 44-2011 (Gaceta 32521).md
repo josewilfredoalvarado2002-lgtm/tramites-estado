@@ -6,7 +6,7 @@ titulo: "DECRETO No.44-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32521
 gaceta_fecha: "2011-05-21"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32521 (2011-05-21)|La Gaceta 32521]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32521 (2011-05-21) - Suscripción de préstamo con un banco +6|La Gaceta 32521]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 44-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110521-32521/download"
@@ -21,7 +21,7 @@ huella: "58a1b3a58b426bb4"
 | Tipo de acto | Decreto |
 | Número | 44-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32521 (2011-05-21)\|La Gaceta 32521]] del 2011-05-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32521 (2011-05-21) - Suscripción de préstamo con un banco +6\|La Gaceta 32521]] del 2011-05-21 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 44-2011. |
 

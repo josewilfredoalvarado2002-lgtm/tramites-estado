@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 003-2015"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 33862
 gaceta_fecha: "2015-10-20"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33862 (2015-10-20)|La Gaceta 33862]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33862 (2015-10-20) - Reglamento Transporte Material Radiactivo +4|La Gaceta 33862]]"
 paginas: "A. 11 - 50"
 sumario: "Acuerdos Nos.: 399-2015, 417-2015 y 710-2014.SECRETARÍA DE ENERGÍA,RECURSOS NATURALES, AMBIENTE Y MINAS: Acuerdos Ejecutivos Nos.: 003-2015, 004-2015 y 005-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151020-33862/download"
@@ -21,7 +21,7 @@ huella: "87110beb46544a49"
 | Tipo de acto | Acuerdo |
 | Número | 003-2015 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33862 (2015-10-20)\|La Gaceta 33862]] del 2015-10-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33862 (2015-10-20) - Reglamento Transporte Material Radiactivo +4\|La Gaceta 33862]] del 2015-10-20 |
 | Páginas | A. 11 - 50 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 399-2015, 417-2015 y 710-2014.SECRETARÍA DE ENERGÍA,RECURSOS NATURALES, AMBIENTE Y MINAS: Acuerdos Ejecutivos Nos.: 003-2015, 004-2015 y 005-2015. |
 

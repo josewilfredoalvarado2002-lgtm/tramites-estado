@@ -6,7 +6,7 @@ titulo: "DECRETO No. 192-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35494
 gaceta_fecha: "2021-01-22"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35494 (2021-01-22)|La Gaceta 35494]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35494 (2021-01-22) - Reforma de la Constitución +2|La Gaceta 35494]]"
 paginas: "A. 11 - 12"
 sumario: "Decreto No. 192-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210122-35494/download"
@@ -21,7 +21,7 @@ huella: "76c91c9288f4665f"
 | Tipo de acto | Decreto |
 | Número | 192-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35494 (2021-01-22)\|La Gaceta 35494]] del 2021-01-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35494 (2021-01-22) - Reforma de la Constitución +2\|La Gaceta 35494]] del 2021-01-22 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 192-2020 |
 

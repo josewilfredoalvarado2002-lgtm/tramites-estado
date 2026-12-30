@@ -6,7 +6,7 @@ titulo: "DECRETO No. 95-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36052
 gaceta_fecha: "2022-10-15"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36052 (2022-10-15)|La Gaceta 36052]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36052 (2022-10-15) - Auditoría externa, préstamo BID 5008-BL|La Gaceta 36052]]"
 paginas: "A. 1 - 48"
 sumario: "Decreto No. 95-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221015-36052/download"
@@ -21,7 +21,7 @@ huella: "65a70397f1dae44c"
 | Tipo de acto | Decreto |
 | Número | 95-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36052 (2022-10-15)\|La Gaceta 36052]] del 2022-10-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36052 (2022-10-15) - Auditoría externa, préstamo BID 5008-BL\|La Gaceta 36052]] del 2022-10-15 |
 | Páginas | A. 1 - 48 |
 | Según el sumario de La Gaceta | Decreto No. 95-2022 |
 

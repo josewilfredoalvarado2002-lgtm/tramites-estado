@@ -6,7 +6,7 @@ titulo: "ACUERDO DGMM No. 38/2014"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 33618
 gaceta_fecha: "2014-12-29"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33618 (2014-12-29)|La Gaceta 33618]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33618 (2014-12-29) - Competencia Imagen País +8|La Gaceta 33618]]"
 paginas: "A. 17 - 20"
 sumario: "Acuerdo DGMM No. 38/2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141229-33618/download"
@@ -21,7 +21,7 @@ huella: "1a2b0300570b4fb5"
 | Tipo de acto | Acuerdo |
 | Número | 38/2014 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33618 (2014-12-29)\|La Gaceta 33618]] del 2014-12-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33618 (2014-12-29) - Competencia Imagen País +8\|La Gaceta 33618]] del 2014-12-29 |
 | Páginas | A. 17 - 20 |
 | Según el sumario de La Gaceta | Acuerdo DGMM No. 38/2014. |
 

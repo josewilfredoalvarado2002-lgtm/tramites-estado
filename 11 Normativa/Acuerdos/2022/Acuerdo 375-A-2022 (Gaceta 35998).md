@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 375-A-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35998
 gaceta_fecha: "2022-08-10"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35998 (2022-08-10)|La Gaceta 35998]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35998 (2022-08-10) - Derogación Reglamento Juntas de Concurso +4|La Gaceta 35998]]"
 paginas: "A. 8 - 9"
 sumario: "Acuerdos Ejecutivos Nos. 375-A-2022, 375-B-2022, 390-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220810-35998/download"
@@ -21,7 +21,7 @@ huella: "10e3ec41aca27cef"
 | Tipo de acto | Acuerdo |
 | Número | 375-A-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35998 (2022-08-10)\|La Gaceta 35998]] del 2022-08-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35998 (2022-08-10) - Derogación Reglamento Juntas de Concurso +4\|La Gaceta 35998]] del 2022-08-10 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 375-A-2022, 375-B-2022, 390-2022 |
 

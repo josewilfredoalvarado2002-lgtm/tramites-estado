@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 86-2023"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36329
 gaceta_fecha: "2023-09-08"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36329 (2023-09-08)|La Gaceta 36329]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36329 (2023-09-08) - Proyecto de Presupuesto General 2024 +10|La Gaceta 36329]]"
 paginas: "A. 18"
 sumario: "Acuerdos Ejecutivos Nos. 86-2023, 90-2023, 91-2023, 185-2023, 192-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230908-36329/download"
@@ -21,7 +21,7 @@ huella: "e7b596d4aa623cdf"
 | Tipo de acto | Acuerdo |
 | Número | 86-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36329 (2023-09-08)\|La Gaceta 36329]] del 2023-09-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36329 (2023-09-08) - Proyecto de Presupuesto General 2024 +10\|La Gaceta 36329]] del 2023-09-08 |
 | Páginas | A. 18 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 86-2023, 90-2023, 91-2023, 185-2023, 192-2023 |
 

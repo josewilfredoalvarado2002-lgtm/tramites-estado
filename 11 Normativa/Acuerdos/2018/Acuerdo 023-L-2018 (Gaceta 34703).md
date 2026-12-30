@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 023-L-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34703
 gaceta_fecha: "2018-07-27"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34703 (2018-07-27)|La Gaceta 34703]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34703 (2018-07-27) - Elección de Procuradora General +2|La Gaceta 34703]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180727-34703/download"
@@ -21,7 +21,7 @@ huella: "771bc0afb134b67a"
 | Tipo de acto | Acuerdo |
 | Número | 023-L-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34703 (2018-07-27)\|La Gaceta 34703]] del 2018-07-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34703 (2018-07-27) - Elección de Procuradora General +2\|La Gaceta 34703]] del 2018-07-27 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

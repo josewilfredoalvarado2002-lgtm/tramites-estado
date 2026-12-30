@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 023-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37211
 gaceta_fecha: "2026-08-04"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37211 (2026-08-04)|La Gaceta 37211]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37211 (2026-08-04) - Integrantes de la Asamblea del FONAC +3|La Gaceta 37211]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número 023-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260804-37211/download"
@@ -21,7 +21,7 @@ huella: "b071ac58709c28f9"
 | Tipo de acto | Decreto |
 | Número | 023-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37211 (2026-08-04)\|La Gaceta 37211]] del 2026-08-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37211 (2026-08-04) - Integrantes de la Asamblea del FONAC +3\|La Gaceta 37211]] del 2026-08-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 023-2026 |
 

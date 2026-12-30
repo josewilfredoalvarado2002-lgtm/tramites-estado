@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0610"
 emisor: "SECRETARIA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 gaceta_numero: 33432
 gaceta_fecha: "2014-05-21"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33432 (2014-05-21)|La Gaceta 33432]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33432 (2014-05-21) - Ampliación de contratos de desechos sólidos +2|La Gaceta 33432]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdo No. 0610."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140521-33432/download"
@@ -21,7 +21,7 @@ huella: "7a0f697c9a8f5683"
 | Tipo de acto | Acuerdo |
 | Número | 0610 |
 | Emisor | SECRETARIA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33432 (2014-05-21)\|La Gaceta 33432]] del 2014-05-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33432 (2014-05-21) - Ampliación de contratos de desechos sólidos +2\|La Gaceta 33432]] del 2014-05-21 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 0610. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-062-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33871
 gaceta_fecha: "2015-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33871 (2015-10-31)|La Gaceta 33871]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33871 (2015-10-31) - Ajustes al presupuesto por sequía +3|La Gaceta 33871]]"
 paginas: "A. 6 - 8"
 sumario: "Decretos Ejecutivos Números:PCM-048-2015, PCM-059-2015, PCM-062-2015 y PCM-067-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151031-33871/download"
@@ -21,7 +21,7 @@ huella: "86fa14d0fc89d9f6"
 | Tipo de acto | Decreto |
 | Número | PCM-062-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33871 (2015-10-31)\|La Gaceta 33871]] del 2015-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33871 (2015-10-31) - Ajustes al presupuesto por sequía +3\|La Gaceta 33871]] del 2015-10-31 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números:PCM-048-2015, PCM-059-2015, PCM-062-2015 y PCM-067-2015. |
 

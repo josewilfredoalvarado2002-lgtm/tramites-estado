@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33671
 gaceta_fecha: "2015-03-02"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33671 (2015-03-02)|La Gaceta 33671]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33671 (2015-03-02) - Modificación temporal de aranceles +5|La Gaceta 33671]]"
 paginas: "A. 10 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150302-33671/download"
@@ -21,7 +21,7 @@ huella: "9e5aead1035e5791"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33671 (2015-03-02)\|La Gaceta 33671]] del 2015-03-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33671 (2015-03-02) - Modificación temporal de aranceles +5\|La Gaceta 33671]] del 2015-03-02 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

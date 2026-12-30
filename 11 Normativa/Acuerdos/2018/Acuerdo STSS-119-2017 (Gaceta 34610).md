@@ -2,34 +2,32 @@
 tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "STSS-119-2017"
-titulo: "Según el sumario de La Gaceta: Acuerdo No. STSS-119-2017"
-emisor: "SECRETARÍA DE TRABAJO Y SEGURIDAD SOCIAL"
+titulo: "ACUERDO No. STSS-119-2017"
+emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 34610
 gaceta_fecha: "2018-04-07"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34610 (2018-04-07)|La Gaceta 34610]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34610 (2018-04-07) - Estructura de Inspección del Trabajo|La Gaceta 34610]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. STSS-119-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180407-34610/download"
-extraido: "2026-11-15"
-huella: "048bc6590fe3832c"
+extraido: "2026-12-28"
+huella: "d015c155da71a8f9"
 ---
 <!-- portal:inicio -->
-# Según el sumario de La Gaceta: Acuerdo No. STSS-119-2017
+# ACUERDO No. STSS-119-2017
 
 | Dato | Valor |
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | STSS-119-2017 |
-| Emisor | SECRETARÍA DE TRABAJO Y SEGURIDAD SOCIAL |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34610 (2018-04-07)\|La Gaceta 34610]] del 2018-04-07 |
+| Emisor | Secretaría de Trabajo y Seguridad Social |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34610 (2018-04-07) - Estructura de Inspección del Trabajo\|La Gaceta 34610]] del 2018-04-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. STSS-119-2017 |
 
 ## Texto
 
-Seguridad Social
-
-LA SECRETARÍA DE TRABAJO Y SEGURIDAD
+LA SECRETARÍA DE TRABAJO Y SEGURIDAD SOCIAL
 
 CONSIDERANDO: Que esta Secretaría de Estado en consonancia con lo establecido por el Gobierno de la República, tiene como prioridad establecer las bases para simplificar y racionalizar los procedimientos admi­ nistrativos a fin de garantizar que los mismos se realicen con apego a las normas de economía, celeridad, eficacia y espíritu de servicio, logrando la pronta y efectiva sa­ tisfacción de los interesados
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-060-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33445
 gaceta_fecha: "2014-06-05"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33445 (2014-06-05)|La Gaceta 33445]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33445 (2014-06-05) - Ley para la Generación de Empleo +1|La Gaceta 33445]]"
 paginas: "A. 1 - 23"
 sumario: "Decreto Ejecutivo Número PCM-060-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140605-33445/download"
@@ -21,7 +21,7 @@ huella: "ff9cec6e176e0552"
 | Tipo de acto | Decreto |
 | Número | PCM-060-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33445 (2014-06-05)\|La Gaceta 33445]] del 2014-06-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33445 (2014-06-05) - Ley para la Generación de Empleo +1\|La Gaceta 33445]] del 2014-06-05 |
 | Páginas | A. 1 - 23 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-060-2013 |
 

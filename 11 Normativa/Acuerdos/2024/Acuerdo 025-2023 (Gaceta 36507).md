@@ -6,7 +6,7 @@ titulo: "ACUERDO-025-2023"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF)"
 gaceta_numero: 36507
 gaceta_fecha: "2024-04-12"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36507 (2024-04-12)|La Gaceta 36507]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36507 (2024-04-12) - Ruta turística de Comayagua +1|La Gaceta 36507]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdo-025-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240412-36507/download"
@@ -21,7 +21,7 @@ huella: "7e5991a1f2cb6a2b"
 | Tipo de acto | Acuerdo |
 | Número | 025-2023 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36507 (2024-04-12)\|La Gaceta 36507]] del 2024-04-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36507 (2024-04-12) - Ruta turística de Comayagua +1\|La Gaceta 36507]] del 2024-04-12 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdo-025-2023 |
 

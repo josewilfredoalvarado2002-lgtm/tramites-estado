@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-167-2024"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36664
 gaceta_fecha: "2024-10-15"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36664 (2024-10-15)|La Gaceta 36664]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36664 (2024-10-15) - Veda de huevos de tortuga golfina +1|La Gaceta 36664]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo Ministerial No. 0550-2024; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdo No. SAG-167-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241015-36664/download"
@@ -21,7 +21,7 @@ huella: "88574ae3d7e6ec94"
 | Tipo de acto | Acuerdo |
 | Número | SAG-167-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36664 (2024-10-15)\|La Gaceta 36664]] del 2024-10-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36664 (2024-10-15) - Veda de huevos de tortuga golfina +1\|La Gaceta 36664]] del 2024-10-15 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 0550-2024; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdo No. SAG-167-2024 |
 

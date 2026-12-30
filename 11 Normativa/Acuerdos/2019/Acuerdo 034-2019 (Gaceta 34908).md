@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 034-2019"
 emisor: "Presidencia de la República"
 gaceta_numero: 34908
 gaceta_fecha: "2019-03-29"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34908 (2019-03-29)|La Gaceta 34908]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34908 (2019-03-29) - Acta con las Centrales Obreras +6|La Gaceta 34908]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo Ejecutivo No. 034-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190329-34908/download"
@@ -21,7 +21,7 @@ huella: "64b8100b2f24f392"
 | Tipo de acto | Acuerdo |
 | Número | 034-2019 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34908 (2019-03-29)\|La Gaceta 34908]] del 2019-03-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34908 (2019-03-29) - Acta con las Centrales Obreras +6\|La Gaceta 34908]] del 2019-03-29 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 034-2019 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 023-SP-2018"
 emisor: "Presidencia"
 gaceta_numero: 34860
 gaceta_fecha: "2019-02-01"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34860 (2019-02-01)|La Gaceta 34860]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34860 (2019-02-01) - Contrato de ampliación para Tercer Ciclo +1|La Gaceta 34860]]"
 paginas: "A. 12"
 sumario: "Acuerdo número 023-SP-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190201-34860/download"
@@ -21,7 +21,7 @@ huella: "6acbd28a762c72df"
 | Tipo de acto | Acuerdo |
 | Número | 023-SP-2018 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34860 (2019-02-01)\|La Gaceta 34860]] del 2019-02-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34860 (2019-02-01) - Contrato de ampliación para Tercer Ciclo +1\|La Gaceta 34860]] del 2019-02-01 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | Acuerdo número 023-SP-2018 |
 

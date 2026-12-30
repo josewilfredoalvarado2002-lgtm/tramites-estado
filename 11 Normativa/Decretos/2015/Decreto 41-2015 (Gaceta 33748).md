@@ -6,7 +6,7 @@ titulo: "DECRETO No. 41-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33748
 gaceta_fecha: "2015-06-05"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33748 (2015-06-05)|La Gaceta 33748]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33748 (2015-06-05) - Aval del Estado, Energías Solares|La Gaceta 33748]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 41-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150605-33748/download"
@@ -21,7 +21,7 @@ huella: "33cb765220177bfd"
 | Tipo de acto | Decreto |
 | Número | 41-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33748 (2015-06-05)\|La Gaceta 33748]] del 2015-06-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33748 (2015-06-05) - Aval del Estado, Energías Solares\|La Gaceta 33748]] del 2015-06-05 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 41-2015. |
 

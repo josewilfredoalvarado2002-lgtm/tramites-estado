@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01"
 emisor: "Corte Suprema de Justicia"
 gaceta_numero: 32475
 gaceta_fecha: "2011-03-24"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32475 (2011-03-24)|La Gaceta 32475]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32475 (2011-03-24) - Monitoreo del caracol gigante +2|La Gaceta 32475]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ejecutivo 0170-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110324-32475/download"
@@ -21,7 +21,7 @@ huella: "dffa65341dd8a310"
 | Tipo de acto | Acuerdo |
 | Número | 01 |
 | Emisor | Corte Suprema de Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32475 (2011-03-24)\|La Gaceta 32475]] del 2011-03-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32475 (2011-03-24) - Monitoreo del caracol gigante +2\|La Gaceta 32475]] del 2011-03-24 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 0170-2011. |
 

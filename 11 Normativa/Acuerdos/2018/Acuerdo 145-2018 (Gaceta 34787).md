@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 145-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34787
 gaceta_fecha: "2018-11-06"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34787 (2018-11-06)|La Gaceta 34787]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34787 (2018-11-06) - Fondos del Programa Bono Vida Mejor +5|La Gaceta 34787]]"
 paginas: "A. 2"
 sumario: "Acuerdo número 121-2018, 145-2018,146-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181106-34787/download"
@@ -21,7 +21,7 @@ huella: "9f80c31745f93152"
 | Tipo de acto | Acuerdo |
 | Número | 145-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34787 (2018-11-06)\|La Gaceta 34787]] del 2018-11-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34787 (2018-11-06) - Fondos del Programa Bono Vida Mejor +5\|La Gaceta 34787]] del 2018-11-06 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdo número 121-2018, 145-2018,146-2018 |
 

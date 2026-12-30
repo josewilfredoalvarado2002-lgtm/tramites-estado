@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 025-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35637
 gaceta_fecha: "2021-06-24"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35637 (2021-06-24)|La Gaceta 35637]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35637 (2021-06-24) - Emergencia Climática +5|La Gaceta 35637]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo Ejecutivo número 025-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210624-35637/download"
@@ -21,7 +21,7 @@ huella: "a11290edb1dcfd84"
 | Tipo de acto | Acuerdo |
 | Número | 025-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35637 (2021-06-24)\|La Gaceta 35637]] del 2021-06-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35637 (2021-06-24) - Emergencia Climática +5\|La Gaceta 35637]] del 2021-06-24 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 025-2021 |
 

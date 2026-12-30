@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Decreto"
 numero: "141-2017"
 titulo: "DECRETO No. 141-2017"
-emisor: "PODER LEGISLATIVO"
+emisor: "Poder Legislativo"
 gaceta_numero: 34546
 gaceta_fecha: "2018-01-19"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34546 (2018-01-19)|La Gaceta 34546]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34546 (2018-01-19) - Presupuesto General 2018 +3|La Gaceta 34546]]"
 paginas: "A. 1 - 82"
 sumario: "Decreto No. 141-2017Decreta: Apruébese como estimación de Ingresos de la Administración Central para el Ejercicio Fiscal 2018, la suma de CIENTO CUARENTA MIL SETECIENTOS CINCUENTA MILLONES QUINIENTOS CUARENTA Y NUEVE MIL DOSCIENTOS CUARENTA Y TRES LEMPIRAS EXACTOS (L140,750,549,243.00)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180119-34546/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "f9128eed4f256899"
 ---
 <!-- portal:inicio -->
@@ -20,8 +20,8 @@ huella: "f9128eed4f256899"
 | --- | --- |
 | Tipo de acto | Decreto |
 | Número | 141-2017 |
-| Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34546 (2018-01-19)\|La Gaceta 34546]] del 2018-01-19 |
+| Emisor | Poder Legislativo |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34546 (2018-01-19) - Presupuesto General 2018 +3\|La Gaceta 34546]] del 2018-01-19 |
 | Páginas | A. 1 - 82 |
 | Según el sumario de La Gaceta | Decreto No. 141-2017Decreta: Apruébese como estimación de Ingresos de la Administración Central para el Ejercicio Fiscal 2018, la suma de CIENTO CUARENTA MIL SETECIENTOS CINCUENTA MILLONES QUINIENTOS CUARENTA Y NUEVE MIL DOSCIENTOS CUARENTA Y TRES LEMPIRAS EXACTOS (L140,750,549,243.00). |
 

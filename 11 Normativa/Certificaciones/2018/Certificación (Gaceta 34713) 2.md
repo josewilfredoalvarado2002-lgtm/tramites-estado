@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Universidad Nacional Autónoma de Honduras (UNAH)"
 gaceta_numero: 34713
 gaceta_fecha: "2018-08-08"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34713 (2018-08-08)|La Gaceta 34713]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34713 (2018-08-08) - Reforma Reglamento de Admisión de la UNAH +3|La Gaceta 34713]]"
 paginas: "A. 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180808-34713/download"
@@ -21,7 +21,7 @@ huella: "eee84404a7d54beb"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Universidad Nacional Autónoma de Honduras (UNAH) |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34713 (2018-08-08)\|La Gaceta 34713]] del 2018-08-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34713 (2018-08-08) - Reforma Reglamento de Admisión de la UNAH +3\|La Gaceta 34713]] del 2018-08-08 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 013-2017"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 34437
 gaceta_fecha: "2017-09-07"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34437 (2017-09-07)|La Gaceta 34437]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34437 (2017-09-07) - Administración de aeródromos por la AHAC +4|La Gaceta 34437]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo S.D.N. No. 013-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170907-34437/download"
@@ -21,7 +21,7 @@ huella: "6c97f225c5ab0e4d"
 | Tipo de acto | Acuerdo |
 | Número | 013-2017 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34437 (2017-09-07)\|La Gaceta 34437]] del 2017-09-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34437 (2017-09-07) - Administración de aeródromos por la AHAC +4\|La Gaceta 34437]] del 2017-09-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 013-2017 |
 

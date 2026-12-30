@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 004-2019"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 35098
 gaceta_fecha: "2019-11-14"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35098 (2019-11-14)|La Gaceta 35098]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35098 (2019-11-14) - Contratación directa de Seguridad +1|La Gaceta 35098]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdo Ejecutivo No. 004-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191114-35098/download"
@@ -21,7 +21,7 @@ huella: "3299d15d80d1d3d0"
 | Tipo de acto | Acuerdo |
 | Número | 004-2019 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35098 (2019-11-14)\|La Gaceta 35098]] del 2019-11-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35098 (2019-11-14) - Contratación directa de Seguridad +1\|La Gaceta 35098]] del 2019-11-14 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 004-2019 |
 

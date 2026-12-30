@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 136-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35655
 gaceta_fecha: "2021-07-13"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35655 (2021-07-13)|La Gaceta 35655]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35655 (2021-07-13) - Reforma Reglamento Fondo de Garantía Mipymes +3|La Gaceta 35655]]"
 paginas: "A. 21 - 23"
 sumario: "Acuerdo Ministerial No. 136-2021, 137-2021, 138-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210713-35655/download"
@@ -21,7 +21,7 @@ huella: "c94101a0312af5c1"
 | Tipo de acto | Acuerdo |
 | Número | 136-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35655 (2021-07-13)\|La Gaceta 35655]] del 2021-07-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35655 (2021-07-13) - Reforma Reglamento Fondo de Garantía Mipymes +3\|La Gaceta 35655]] del 2021-07-13 |
 | Páginas | A. 21 - 23 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 136-2021, 137-2021, 138-2021 |
 

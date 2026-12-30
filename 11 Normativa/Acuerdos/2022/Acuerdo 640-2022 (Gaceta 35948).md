@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 640-2022"
 emisor: "ENERGÍA, RECURSOS NATURALES AMBIENTE Y MINAS"
 gaceta_numero: 35948
 gaceta_fecha: "2022-06-13"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35948 (2022-06-13)|La Gaceta 35948]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35948 (2022-06-13) - Representante en Contrato de Operación +2|La Gaceta 35948]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ministeriales Nos.640-2022, 641-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220613-35948/download"
@@ -21,7 +21,7 @@ huella: "3e98b4511b986449"
 | Tipo de acto | Acuerdo |
 | Número | 640-2022 |
 | Emisor | ENERGÍA, RECURSOS NATURALES AMBIENTE Y MINAS |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35948 (2022-06-13)\|La Gaceta 35948]] del 2022-06-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35948 (2022-06-13) - Representante en Contrato de Operación +2\|La Gaceta 35948]] del 2022-06-13 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos.640-2022, 641-2022 |
 

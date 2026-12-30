@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 070-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35559
 gaceta_fecha: "2021-03-30"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35559 (2021-03-30)|La Gaceta 35559]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35559 (2021-03-30) - Encargada del Sistema de la Calidad +2|La Gaceta 35559]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ministeriales Nos. 066-2021, 067-2021, 070-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210330-35559/download"
@@ -21,7 +21,7 @@ huella: "2ee7a6c5e2e8e47c"
 | Tipo de acto | Acuerdo |
 | Número | 070-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35559 (2021-03-30)\|La Gaceta 35559]] del 2021-03-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35559 (2021-03-30) - Encargada del Sistema de la Calidad +2\|La Gaceta 35559]] del 2021-03-30 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 066-2021, 067-2021, 070-2021 |
 

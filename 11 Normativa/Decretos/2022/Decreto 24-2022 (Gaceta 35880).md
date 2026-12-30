@@ -6,7 +6,7 @@ titulo: "DECRETO No. 24-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 35880
 gaceta_fecha: "2022-03-23"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35880 (2022-03-23)|La Gaceta 35880]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35880 (2022-03-23) - Elección de Consejero del CNE +1|La Gaceta 35880]]"
 paginas: "A. 3 - 4"
 sumario: "Decretos Nos. 23-2022, 24-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220323-35880/download"
@@ -21,7 +21,7 @@ huella: "e5262fb6aaec240e"
 | Tipo de acto | Decreto |
 | Número | 24-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35880 (2022-03-23)\|La Gaceta 35880]] del 2022-03-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35880 (2022-03-23) - Elección de Consejero del CNE +1\|La Gaceta 35880]] del 2022-03-23 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos. 23-2022, 24-2022 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Estado en el Despacho de Gobernación y Justicia"
 gaceta_numero: 34193
 gaceta_fecha: "2016-11-22"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34193 (2016-11-22)|La Gaceta 34193]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34193 (2016-11-22) - Reforma Reglamento Ley de Aeronáutica Civil +8|La Gaceta 34193]]"
 paginas: "A. 22 - 24"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161122-34193/download"
@@ -21,7 +21,7 @@ huella: "53ca61dd9672d1ea"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Estado en el Despacho de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34193 (2016-11-22)\|La Gaceta 34193]] del 2016-11-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34193 (2016-11-22) - Reforma Reglamento Ley de Aeronáutica Civil +8\|La Gaceta 34193]] del 2016-11-22 |
 | Páginas | A. 22 - 24 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

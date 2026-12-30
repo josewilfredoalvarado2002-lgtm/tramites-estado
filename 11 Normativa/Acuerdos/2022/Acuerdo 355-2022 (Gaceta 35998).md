@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 355-2022"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35998
 gaceta_fecha: "2022-08-10"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35998 (2022-08-10)|La Gaceta 35998]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35998 (2022-08-10) - Derogación Reglamento Juntas de Concurso +4|La Gaceta 35998]]"
 paginas: "A. 13 - 32"
 sumario: "Acuerdo No. 355-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220810-35998/download"
@@ -21,7 +21,7 @@ huella: "9f08a120288dce53"
 | Tipo de acto | Acuerdo |
 | Número | 355-2022 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35998 (2022-08-10)\|La Gaceta 35998]] del 2022-08-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35998 (2022-08-10) - Derogación Reglamento Juntas de Concurso +4\|La Gaceta 35998]] del 2022-08-10 |
 | Páginas | A. 13 - 32 |
 | Según el sumario de La Gaceta | Acuerdo No. 355-2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-174-2021"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 35776
 gaceta_fecha: "2021-11-19"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35776 (2021-11-19)|La Gaceta 35776]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35776 (2021-11-19) - Vigencia de la Tarjeta de Identidad +2|La Gaceta 35776]]"
 paginas: "A. 1 - 19"
 sumario: "Acuerdo No. SAG-174-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211119-35776/download"
@@ -21,7 +21,7 @@ huella: "82c1414e962e1772"
 | Tipo de acto | Acuerdo |
 | Número | SAG-174-2021 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35776 (2021-11-19)\|La Gaceta 35776]] del 2021-11-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35776 (2021-11-19) - Vigencia de la Tarjeta de Identidad +2\|La Gaceta 35776]] del 2021-11-19 |
 | Páginas | A. 1 - 19 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-174-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 116-2019"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 35003
 gaceta_fecha: "2019-07-23"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35003 (2019-07-23)|La Gaceta 35003]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35003 (2019-07-23) - Derogación cláusula del Acuerdo 022-2019 +1|La Gaceta 35003]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Nos. 115-2019, 116-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190723-35003/download"
@@ -21,7 +21,7 @@ huella: "980c2c536e082fc3"
 | Tipo de acto | Acuerdo |
 | Número | 116-2019 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35003 (2019-07-23)\|La Gaceta 35003]] del 2019-07-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35003 (2019-07-23) - Derogación cláusula del Acuerdo 022-2019 +1\|La Gaceta 35003]] del 2019-07-23 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 115-2019, 116-2019 |
 

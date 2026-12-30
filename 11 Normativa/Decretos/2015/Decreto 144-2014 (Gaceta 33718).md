@@ -6,7 +6,7 @@ titulo: "DECRETO No. 144-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33718
 gaceta_fecha: "2015-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33718 (2015-04-30)|La Gaceta 33718]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33718 (2015-04-30) - Ley Profesiones No Financieras Designadas +17|La Gaceta 33718]]"
 paginas: "A. 9 - 34"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150430-33718/download"
@@ -21,7 +21,7 @@ huella: "07b78624a5c2e30f"
 | Tipo de acto | Decreto |
 | Número | 144-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33718 (2015-04-30)\|La Gaceta 33718]] del 2015-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33718 (2015-04-30) - Ley Profesiones No Financieras Designadas +17\|La Gaceta 33718]] del 2015-04-30 |
 | Páginas | A. 9 - 34 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

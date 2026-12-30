@@ -6,7 +6,7 @@ titulo: "ACUERDO OPCE No. 019-2026"
 emisor: "OFICINA PRESIDENCIAL DE COMERCIO EXTERIOR (OPCE)"
 gaceta_numero: 37256
 gaceta_fecha: "2026-09-26"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37256 (2026-09-26)|La Gaceta 37256]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37256 (2026-09-26) - Ley contra Terrorismo, Maras y Pandillas +8|La Gaceta 37256]]"
 paginas: "A. 8 - 11"
 sumario: "Acuerdos OPCE Nos. 017-2026, 0182026, 019-2026, 020-2026, 021-2026, 022-2026, 023-2026, 024-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260926-37256/download"
@@ -21,7 +21,7 @@ huella: "c10c21c629d9ed2e"
 | Tipo de acto | Acuerdo |
 | Número | 019-2026 |
 | Emisor | OFICINA PRESIDENCIAL DE COMERCIO EXTERIOR (OPCE) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37256 (2026-09-26)\|La Gaceta 37256]] del 2026-09-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37256 (2026-09-26) - Ley contra Terrorismo, Maras y Pandillas +8\|La Gaceta 37256]] del 2026-09-26 |
 | Páginas | A. 8 - 11 |
 | Según el sumario de La Gaceta | Acuerdos OPCE Nos. 017-2026, 0182026, 019-2026, 020-2026, 021-2026, 022-2026, 023-2026, 024-2026 |
 

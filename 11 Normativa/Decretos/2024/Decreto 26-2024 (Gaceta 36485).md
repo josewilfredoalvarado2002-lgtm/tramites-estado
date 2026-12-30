@@ -6,7 +6,7 @@ titulo: "DECRETO No. 26-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36485
 gaceta_fecha: "2024-03-14"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36485 (2024-03-14)|La Gaceta 36485]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36485 (2024-03-14) - Préstamo JICA HO-C3|La Gaceta 36485]]"
 paginas: "A. 1 - 16"
 sumario: "Decreto No. 26-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240314-36485/download"
@@ -21,7 +21,7 @@ huella: "c7cec32ac6e15267"
 | Tipo de acto | Decreto |
 | Número | 26-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36485 (2024-03-14)\|La Gaceta 36485]] del 2024-03-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36485 (2024-03-14) - Préstamo JICA HO-C3\|La Gaceta 36485]] del 2024-03-14 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 26-2024 |
 

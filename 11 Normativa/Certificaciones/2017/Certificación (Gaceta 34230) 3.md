@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Tribunal Superior de Cuentas"
 gaceta_numero: 34230
 gaceta_fecha: "2017-01-04"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34230 (2017-01-04)|La Gaceta 34230]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34230 (2017-01-04) - Estructura Tribunal Superior de Cuentas +2|La Gaceta 34230]]"
 paginas: "A. 8 - 12"
 sumario: "Certificación A."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170104-34230/download"
@@ -21,7 +21,7 @@ huella: "09c6bb9292ab7c98"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Tribunal Superior de Cuentas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34230 (2017-01-04)\|La Gaceta 34230]] del 2017-01-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34230 (2017-01-04) - Estructura Tribunal Superior de Cuentas +2\|La Gaceta 34230]] del 2017-01-04 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Certificación A. |
 

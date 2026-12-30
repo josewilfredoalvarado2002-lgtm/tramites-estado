@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No 028-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE (SIT)"
 gaceta_numero: 36305
 gaceta_fecha: "2023-08-11"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36305 (2023-08-11)|La Gaceta 36305]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36305 (2023-08-11) - Obra de rehabilitación de carretera +1|La Gaceta 36305]]"
 paginas: "A. 1 - 7"
 sumario: "Acuerdo Ministerial No. 028-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230811-36305/download"
@@ -21,7 +21,7 @@ huella: "52bc01ab862aa5b6"
 | Tipo de acto | Acuerdo |
 | Número | 028-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE (SIT) |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36305 (2023-08-11)\|La Gaceta 36305]] del 2023-08-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36305 (2023-08-11) - Obra de rehabilitación de carretera +1\|La Gaceta 36305]] del 2023-08-11 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 028-2023 |
 

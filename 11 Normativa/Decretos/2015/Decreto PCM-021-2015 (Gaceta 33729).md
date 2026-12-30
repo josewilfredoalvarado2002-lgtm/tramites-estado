@@ -6,12 +6,12 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-021-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33729
 gaceta_fecha: "2015-05-14"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33729 (2015-05-14)|La Gaceta 33729]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33729 (2015-05-14) - Reforma Ley del INJUPEMP +3|La Gaceta 33729]]"
 paginas: "A. 33 - 37"
 sumario: "Decretos Ejecutivos Nos: PCM-017-2015,PCM-018-2015 y PCM-021-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150514-33729/download"
-extraido: "2026-11-15"
-huella: "8ae5b9b843dfd97e"
+extraido: "2026-12-28"
+huella: "a274b43ba29f6e9d"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO NÚMERO PCM-021-2015
@@ -21,7 +21,7 @@ huella: "8ae5b9b843dfd97e"
 | Tipo de acto | Decreto |
 | Número | PCM-021-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33729 (2015-05-14)\|La Gaceta 33729]] del 2015-05-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33729 (2015-05-14) - Reforma Ley del INJUPEMP +3\|La Gaceta 33729]] del 2015-05-14 |
 | Páginas | A. 33 - 37 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos: PCM-017-2015,PCM-018-2015 y PCM-021-2015. |
 
@@ -200,6 +200,12 @@ LA CEIBA SAN PEDRO SULA CHOLUTECA
 La Ceiba, Atlántida, Salida a Puerto Cortés, Centro Comercial Choluteca, Choluteca, barrio Solares Nuevos, Ave. Colón, “Los Castaños”. barrio La Esperanza, calle edificio Pina, 2a. planta, Aptos.
 
 Teléfono: 25519910. principal, costado Oeste A-8 y A-9 del Campo AGACH Tel.: 443-4484 Tel.: 782-0881 La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus clientes el servicio en versión digital a nivel nacional e internacional en su página web www.lagaceta.hn Para mayor información llamar al Tel.: 2230-1339 o al correo: gacetadigitalhn@gmail.com Contamos con:
+
+1. Suscripción por seis meses Lps. 1,000.00
+
+2. Suscripción por 1 año Lps. 2,000.00
+
+3. Servicio de consulta en línea.
 
 ## Fuente
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 127-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35631
 gaceta_fecha: "2021-06-18"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35631 (2021-06-18)|La Gaceta 35631]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35631 (2021-06-18) - Secretaria de Recursos Naturales y Ambiente +2|La Gaceta 35631]]"
 paginas: "A. 8"
 sumario: "Acuerdo Ministerial No. 127-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210618-35631/download"
@@ -21,7 +21,7 @@ huella: "93d23941171c6bae"
 | Tipo de acto | Acuerdo |
 | Número | 127-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35631 (2021-06-18)\|La Gaceta 35631]] del 2021-06-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35631 (2021-06-18) - Secretaria de Recursos Naturales y Ambiente +2\|La Gaceta 35631]] del 2021-06-18 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 127-2021 |
 

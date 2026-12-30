@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34900
 gaceta_fecha: "2019-03-20"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34900 (2019-03-20)|La Gaceta 34900]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34900 (2019-03-20) - Personalidad agua Cartagua, Copán|La Gaceta 34900]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190320-34900/download"
@@ -21,7 +21,7 @@ huella: "1ed0752ebadd556f"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34900 (2019-03-20)\|La Gaceta 34900]] del 2019-03-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34900 (2019-03-20) - Personalidad agua Cartagua, Copán\|La Gaceta 34900]] del 2019-03-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

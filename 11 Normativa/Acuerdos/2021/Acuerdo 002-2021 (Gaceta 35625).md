@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 002-2021"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Areas Protegidas y Vida Silvestre"
 gaceta_numero: 35625
 gaceta_fecha: "2021-06-11"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35625 (2021-06-11)|La Gaceta 35625]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35625 (2021-06-11) - Derogación Acuerdo 023-2018 +3|La Gaceta 35625]]"
 paginas: "A. 3 - 22"
 sumario: "Acuerdo No. 002-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210611-35625/download"
@@ -21,7 +21,7 @@ huella: "c66c660b97ecee45"
 | Tipo de acto | Acuerdo |
 | Número | 002-2021 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Areas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35625 (2021-06-11)\|La Gaceta 35625]] del 2021-06-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35625 (2021-06-11) - Derogación Acuerdo 023-2018 +3\|La Gaceta 35625]] del 2021-06-11 |
 | Páginas | A. 3 - 22 |
 | Según el sumario de La Gaceta | Acuerdo No. 002-2021 |
 

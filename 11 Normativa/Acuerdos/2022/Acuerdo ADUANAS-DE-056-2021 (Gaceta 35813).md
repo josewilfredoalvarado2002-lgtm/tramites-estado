@@ -6,7 +6,7 @@ titulo: "ACUERDO No. ADUANAS-DE-056-2021"
 emisor: "ADUANAS-ADMINISTRACIÓN ADUANERA DE HONDURAS"
 gaceta_numero: 35813
 gaceta_fecha: "2022-01-04"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35813 (2022-01-04)|La Gaceta 35813]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35813 (2022-01-04) - Derogación Acuerdo Ejecutivo 110-2021 +8|La Gaceta 35813]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Nos. ADUANAS-DE-056-2021, 057-2021, 058-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220104-35813/download"
@@ -21,7 +21,7 @@ huella: "525d183f32049b48"
 | Tipo de acto | Acuerdo |
 | Número | ADUANAS-DE-056-2021 |
 | Emisor | ADUANAS-ADMINISTRACIÓN ADUANERA DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35813 (2022-01-04)\|La Gaceta 35813]] del 2022-01-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35813 (2022-01-04) - Derogación Acuerdo Ejecutivo 110-2021 +8\|La Gaceta 35813]] del 2022-01-04 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. ADUANAS-DE-056-2021, 057-2021, 058-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 118-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36957
 gaceta_fecha: "2025-10-02"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36957 (2025-10-02)|La Gaceta 36957]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36957 (2025-10-02) - Nombramiento, Consejo Nacional Inversiones +2|La Gaceta 36957]]"
 paginas: "A. 1"
 sumario: "Acuerdo Ejecutivo Número 118-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251002-36957/download"
@@ -21,7 +21,7 @@ huella: "15b7ca6306a1d0d0"
 | Tipo de acto | Acuerdo |
 | Número | 118-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36957 (2025-10-02)\|La Gaceta 36957]] del 2025-10-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36957 (2025-10-02) - Nombramiento, Consejo Nacional Inversiones +2\|La Gaceta 36957]] del 2025-10-02 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 118-2025 |
 

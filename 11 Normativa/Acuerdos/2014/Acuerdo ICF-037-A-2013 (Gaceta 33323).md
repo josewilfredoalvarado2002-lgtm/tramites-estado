@@ -6,12 +6,12 @@ titulo: "ACUERDO ICF-037-A-2013."
 emisor: "DE PROCEDIMIENTOS PARA LA CERTIFICACIÓN Y REGISTRO DE RESERVAS NATURALES PRIVADAS"
 gaceta_numero: 33323
 gaceta_fecha: "2014-01-08"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33323 (2014-01-08)|La Gaceta 33323]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33323 (2014-01-08) - Convenios de Comanejo en Áreas Protegidas +5|La Gaceta 33323]]"
 paginas: "A. 24 - 58"
 sumario: "Acuerdos Nos.:034-A-2013, 035-A-2013, 036-A-2013, y ICF-037-A-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140108-33323/download"
-extraido: "2026-11-15"
-huella: "24311a7aeca66739"
+extraido: "2026-12-28"
+huella: "dc7fbeff53761086"
 ---
 <!-- portal:inicio -->
 # ACUERDO ICF-037-A-2013.
@@ -21,7 +21,7 @@ huella: "24311a7aeca66739"
 | Tipo de acto | Acuerdo |
 | Número | ICF-037-A-2013 |
 | Emisor | DE PROCEDIMIENTOS PARA LA CERTIFICACIÓN Y REGISTRO DE RESERVAS NATURALES PRIVADAS |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33323 (2014-01-08)\|La Gaceta 33323]] del 2014-01-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33323 (2014-01-08) - Convenios de Comanejo en Áreas Protegidas +5\|La Gaceta 33323]] del 2014-01-08 |
 | Páginas | A. 24 - 58 |
 | Según el sumario de La Gaceta | Acuerdos Nos.:034-A-2013, 035-A-2013, 036-A-2013, y ICF-037-A-2013. |
 
@@ -493,7 +493,9 @@ Resultado La administración del área protegida conoce el estado de implementac
 
 Escala Calificación Calificación Descripción 4 Se implementó al menos el 90% de las actividades del cronograma del Plan Operativo y se evalúa su impacto 3 Se implementó al menos el 75% de las actividades del cronograma del Plan Operativo 2 Se implementó al menos el 50% de las actividades del cronograma del Plan Operativo 1 No se implementó el Plan Operativo o se ejecutaron acciones aisladas AAD7. Plan de Manejo de Residuos Objetivo Medir la implementación de un Plan de Manejo de Residuos en el área protegida Definición del indicador Este indicador mide la existencia e implementación de un plan de manejo de los residuos generados dentro de la jurisdicción del área protegida.
 
-Justificación Un área protegida no escapa al manejo inadecuado de los residuos, más si consideramos aquellas que tienen dentro de su territorio asentamientos humanos. Este manejo inadecuado de residuos puede resultar en la generación de un conjunto de impactos ambientales sobre el medio ambiente, considerando que un área protegida por definición es un lugar que no debe ser alterado significativamente por la actividad humana, ya que representa un Este plan debe contemplar entre otros temas: 1cumplir con las regulaciones ambientales vigentes; 2eliminar o minimizar los impactos generados por los residuos en el ambiente del área protegida y la salud de la población; 3reducir los costos asociados con el manejo de los residuos y la protección al medio ambiente;
+Justificación Un área protegida no escapa al manejo inadecuado de los residuos, más si consideramos aquellas que tienen dentro de su territorio asentamientos humanos. Este manejo inadecuado de residuos puede resultar en la generación de un conjunto de impactos ambientales sobre el medio ambiente, considerando que un área protegida por definición es un lugar que no debe ser alterado significativamente por la actividad humana, ya que representa un ambiente único de la diversidad biológica del país. Es por esta y otras razones que toda área protegida debería contar con un Plan de Manejo de Residuos Sólidos, Líquidos y cuando se requiera Gaseosos, el cual debe ser entendido como un plan que contiene acciones que deberán complementarse con la finalidad de prevenir y/o minimizar los impactos ambientales que se pueden ocasionar por el inadecuado manejo de los residuos dentro del área.
+
+Este plan debe contemplar entre otros temas: 1cumplir con las regulaciones ambientales vigentes; 2eliminar o minimizar los impactos generados por los residuos en el ambiente del área protegida y la salud de la población; 3reducir los costos asociados con el manejo de los residuos y la protección al medio ambiente;
 
 4realizar inventarios y monitorear los desechos generados en las diferentes actividades que se dan en el área protegida; 5proponer la disposición de los desechos de acuerdo a la legislación nacional; y, 6monitorear adecuadamente el plan de manejo de residuos para asegurar su cumplimiento.
 

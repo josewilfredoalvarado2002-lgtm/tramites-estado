@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-141-2015"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 33831
 gaceta_fecha: "2015-09-10"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33831 (2015-09-10)|La Gaceta 33831]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33831 (2015-09-10) - Reglamento de Agencias de Empleo Privadas|La Gaceta 33831]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo No. STSS-141-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150910-33831/download"
@@ -21,7 +21,7 @@ huella: "246f6a5190fcc1bc"
 | Tipo de acto | Acuerdo |
 | Número | STSS-141-2015 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33831 (2015-09-10)\|La Gaceta 33831]] del 2015-09-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33831 (2015-09-10) - Reglamento de Agencias de Empleo Privadas\|La Gaceta 33831]] del 2015-09-10 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. STSS-141-2015. |
 

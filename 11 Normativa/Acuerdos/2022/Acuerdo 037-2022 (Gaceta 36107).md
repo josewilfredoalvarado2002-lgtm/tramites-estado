@@ -6,7 +6,7 @@ titulo: "ACUERDO 037-2022"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF"
 gaceta_numero: 36107
 gaceta_fecha: "2022-12-20"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36107 (2022-12-20)|La Gaceta 36107]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36107 (2022-12-20) - Reglamento del Técnico Forestal +1|La Gaceta 36107]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 037-2022,Acuerdo Institucional No. 039-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221220-36107/download"
@@ -21,7 +21,7 @@ huella: "59baf3f71c7cae8e"
 | Tipo de acto | Acuerdo |
 | Número | 037-2022 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36107 (2022-12-20)\|La Gaceta 36107]] del 2022-12-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36107 (2022-12-20) - Reglamento del Técnico Forestal +1\|La Gaceta 36107]] del 2022-12-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 037-2022,Acuerdo Institucional No. 039-2022 |
 

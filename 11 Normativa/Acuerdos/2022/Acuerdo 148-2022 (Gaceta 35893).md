@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 148-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35893
 gaceta_fecha: "2022-04-07"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35893 (2022-04-07)|La Gaceta 35893]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35893 (2022-04-07) - Nombramientos y cancelaciones (6)|La Gaceta 35893]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdos Ejecutivos Nos. 110-2022, 111-2022, 130-2022, 141-2022, 142-2022, 148-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220407-35893/download"
@@ -21,7 +21,7 @@ huella: "0202159d5eb0b994"
 | Tipo de acto | Acuerdo |
 | Número | 148-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35893 (2022-04-07)\|La Gaceta 35893]] del 2022-04-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35893 (2022-04-07) - Nombramientos y cancelaciones (6)\|La Gaceta 35893]] del 2022-04-07 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 110-2022, 111-2022, 130-2022, 141-2022, 142-2022, 148-2022 |
 

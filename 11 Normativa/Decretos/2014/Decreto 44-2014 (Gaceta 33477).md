@@ -6,7 +6,7 @@ titulo: "DECRETO No. 44-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33477
 gaceta_fecha: "2014-07-12"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33477 (2014-07-12)|La Gaceta 33477]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33477 (2014-07-12) - Reglamento Centros de Aprendizaje Tutorial +2|La Gaceta 33477]]"
 paginas: "A. 27 - 28"
 sumario: "Acuerdo No. 1017-SE-2014; PODER LEGISLATIVO: Decretos Nos.: 29-2014 y 44-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140712-33477/download"
@@ -21,7 +21,7 @@ huella: "50fa6836b2dad8b5"
 | Tipo de acto | Decreto |
 | Número | 44-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33477 (2014-07-12)\|La Gaceta 33477]] del 2014-07-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33477 (2014-07-12) - Reglamento Centros de Aprendizaje Tutorial +2\|La Gaceta 33477]] del 2014-07-12 |
 | Páginas | A. 27 - 28 |
 | Según el sumario de La Gaceta | Acuerdo No. 1017-SE-2014; PODER LEGISLATIVO: Decretos Nos.: 29-2014 y 44-2014 |
 

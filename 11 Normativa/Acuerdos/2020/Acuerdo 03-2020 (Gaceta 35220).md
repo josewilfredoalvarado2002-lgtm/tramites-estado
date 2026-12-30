@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 03/2020.- Sesión No.3827 del 6 de abril"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35220
 gaceta_fecha: "2020-04-07"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35220 (2020-04-07)|La Gaceta 35220]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35220 (2020-04-07) - Reforma Reglamento Valores Gubernamentales +1|La Gaceta 35220]]"
 paginas: "A. 8 - 24"
 sumario: "Acuerdo No. 03/2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200407-35220/download"
@@ -21,7 +21,7 @@ huella: "1cdcd94cb8e8a59e"
 | Tipo de acto | Acuerdo |
 | Número | 03/2020 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35220 (2020-04-07)\|La Gaceta 35220]] del 2020-04-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35220 (2020-04-07) - Reforma Reglamento Valores Gubernamentales +1\|La Gaceta 35220]] del 2020-04-07 |
 | Páginas | A. 8 - 24 |
 | Según el sumario de La Gaceta | Acuerdo No. 03/2020 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 09-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36764
 gaceta_fecha: "2025-02-12"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36764 (2025-02-12)|La Gaceta 36764]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36764 (2025-02-12) - Programa de Vivienda Astros Catrachos +1|La Gaceta 36764]]"
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250212-36764/download"
@@ -21,7 +21,7 @@ huella: "382ddea5d13fb799"
 | Tipo de acto | Decreto |
 | Número | PCM-09-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36764 (2025-02-12)\|La Gaceta 36764]] del 2025-02-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36764 (2025-02-12) - Programa de Vivienda Astros Catrachos +1\|La Gaceta 36764]] del 2025-02-12 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

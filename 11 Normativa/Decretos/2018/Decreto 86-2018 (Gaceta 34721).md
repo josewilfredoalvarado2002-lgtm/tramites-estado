@@ -6,7 +6,7 @@ titulo: "DECRETO No. 86-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34721
 gaceta_fecha: "2018-08-17"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34721 (2018-08-17)|La Gaceta 34721]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34721 (2018-08-17) - Reforma Presupuesto General 2018 +5|La Gaceta 34721]]"
 paginas: "A. 13 - 16"
 sumario: "Acuerdos Ministeriales Nos. 1402-2018 y 1403-2018.SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 307-2017; PODER LEGISLATIVO: Decretos Números 48-2018, 85-2018 y 86-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180817-34721/download"
@@ -21,7 +21,7 @@ huella: "3ca02d490fb835fa"
 | Tipo de acto | Decreto |
 | Número | 86-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34721 (2018-08-17)\|La Gaceta 34721]] del 2018-08-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34721 (2018-08-17) - Reforma Presupuesto General 2018 +5\|La Gaceta 34721]] del 2018-08-17 |
 | Páginas | A. 13 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 1402-2018 y 1403-2018.SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 307-2017; PODER LEGISLATIVO: Decretos Números 48-2018, 85-2018 y 86-2018 |
 

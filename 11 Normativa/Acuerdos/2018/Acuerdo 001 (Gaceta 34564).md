@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 001"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34564
 gaceta_fecha: "2018-02-09"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34564 (2018-02-09)|La Gaceta 34564]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34564 (2018-02-09) - Reforma Regl. Ley de Transporte Terrestre +2|La Gaceta 34564]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo Ejecutivo No. 001-SEDIS-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180209-34564/download"
@@ -21,7 +21,7 @@ huella: "fa5a173e19d17012"
 | Tipo de acto | Acuerdo |
 | Número | 001 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34564 (2018-02-09)\|La Gaceta 34564]] del 2018-02-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34564 (2018-02-09) - Reforma Regl. Ley de Transporte Terrestre +2\|La Gaceta 34564]] del 2018-02-09 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 001-SEDIS-2018 |
 

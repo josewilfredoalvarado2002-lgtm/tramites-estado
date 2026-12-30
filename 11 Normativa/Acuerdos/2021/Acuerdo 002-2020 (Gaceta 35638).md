@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 002-2020"
 emisor: "Secretaría de Recursos Naturales y Ambiente"
 gaceta_numero: 35638
 gaceta_fecha: "2021-06-25"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35638 (2021-06-25)|La Gaceta 35638]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35638 (2021-06-25) - Reglamento de Arqueo para Embarcaciones +1|La Gaceta 35638]]"
 paginas: "A. 17 - 40"
 sumario: "Acuerdo Ejecutivo No. 002-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210625-35638/download"
@@ -21,7 +21,7 @@ huella: "f6ccbbad00ff9d0c"
 | Tipo de acto | Acuerdo |
 | Número | 002-2020 |
 | Emisor | Secretaría de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35638 (2021-06-25)\|La Gaceta 35638]] del 2021-06-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35638 (2021-06-25) - Reglamento de Arqueo para Embarcaciones +1\|La Gaceta 35638]] del 2021-06-25 |
 | Páginas | A. 17 - 40 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 002-2020 |
 

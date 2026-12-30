@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-050-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35023
 gaceta_fecha: "2019-08-15"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35023 (2019-08-15)|La Gaceta 35023]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35023 (2019-08-15) - Programa Con Chamba Vivís Mejor +4|La Gaceta 35023]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190815-35023/download"
@@ -21,7 +21,7 @@ huella: "16def5c611cf1deb"
 | Tipo de acto | Decreto |
 | Número | PCM-050-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35023 (2019-08-15)\|La Gaceta 35023]] del 2019-08-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35023 (2019-08-15) - Programa Con Chamba Vivís Mejor +4\|La Gaceta 35023]] del 2019-08-15 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

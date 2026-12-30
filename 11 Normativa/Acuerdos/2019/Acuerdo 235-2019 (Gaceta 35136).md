@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 235-2019"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 35136
 gaceta_fecha: "2019-12-30"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35136 (2019-12-30)|La Gaceta 35136]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35136 (2019-12-30) - Centros Regionales, Escuelas Normales +7|La Gaceta 35136]]"
 paginas: "A. 8 - 10"
 sumario: "Acuerdos Nos. 203-2019-A, 230-2019-A 234-2019, 235-2019, 236-2019, 237-2019,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191230-35136/download"
@@ -21,7 +21,7 @@ huella: "308938c020bdd119"
 | Tipo de acto | Acuerdo |
 | Número | 235-2019 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35136 (2019-12-30)\|La Gaceta 35136]] del 2019-12-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35136 (2019-12-30) - Centros Regionales, Escuelas Normales +7\|La Gaceta 35136]] del 2019-12-30 |
 | Páginas | A. 8 - 10 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 203-2019-A, 230-2019-A 234-2019, 235-2019, 236-2019, 237-2019, |
 

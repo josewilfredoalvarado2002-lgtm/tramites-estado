@@ -6,7 +6,7 @@ titulo: "ACUERDO MUNICIPAL - AMR-01-2019"
 emisor: "Alcaldía Municipal de Roatán, Islas de la Bahía"
 gaceta_numero: 34890
 gaceta_fecha: "2019-03-08"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34890 (2019-03-08)|La Gaceta 34890]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34890 (2019-03-08) - Reglamento de Comités de Control Interno +2|La Gaceta 34890]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdo Municipal-AMR-01-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190308-34890/download"
@@ -21,7 +21,7 @@ huella: "2a9cde4efa277965"
 | Tipo de acto | Acuerdo |
 | Número | AMR-01-2019 |
 | Emisor | Alcaldía Municipal de Roatán, Islas de la Bahía |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34890 (2019-03-08)\|La Gaceta 34890]] del 2019-03-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34890 (2019-03-08) - Reglamento de Comités de Control Interno +2\|La Gaceta 34890]] del 2019-03-08 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Municipal-AMR-01-2019 |
 

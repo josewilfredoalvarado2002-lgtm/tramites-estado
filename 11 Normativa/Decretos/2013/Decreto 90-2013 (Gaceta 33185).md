@@ -6,12 +6,12 @@ titulo: "DECRETO No. 90-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33185
 gaceta_fecha: "2013-07-25"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33185 (2013-07-25)|La Gaceta 33185]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33185 (2013-07-25) - Política de Educación Alternativa No Formal +2|La Gaceta 33185]]"
 paginas: "A. 1 - 57"
 sumario: "PODER LEGISLATIVO90-2013 Decreta: Aprobar en todas y cada una de sus partesel CONTRATO DE OPERACIÓN PARA LA EXPLORACIÓN Y SUBSIGUIENTE EXPLOTACIÓN DE HIDROCARBUROSEN ZONA MARÍTIMA DE LA REPÚBLICA DE HONDURAS."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130725-33185/download"
-extraido: "2026-11-15"
-huella: "0d616a629166a132"
+extraido: "2026-12-28"
+huella: "0330c58bca1bbea3"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 90-2013
@@ -21,13 +21,17 @@ huella: "0d616a629166a132"
 | Tipo de acto | Decreto |
 | Número | 90-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33185 (2013-07-25)\|La Gaceta 33185]] del 2013-07-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33185 (2013-07-25) - Política de Educación Alternativa No Formal +2\|La Gaceta 33185]] del 2013-07-25 |
 | Páginas | A. 1 - 57 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO90-2013 Decreta: Aprobar en todas y cada una de sus partesel CONTRATO DE OPERACIÓN PARA LA EXPLORACIÓN Y SUBSIGUIENTE EXPLOTACIÓN DE HIDROCARBUROSEN ZONA MARÍTIMA DE LA REPÚBLICA DE HONDURAS. |
 
 ## Texto
 
-del consumo nacional, garantizar la seguridad energética y aportar nuevos e importantes recursos financieros para impulsar sostenidamente el desarrollo humano de la Nación hondureña.
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que la Constitución de la República de Honduras y la Ley de Hidrocarburos establecen que son del dominio directo, inalienable e imprescriptible del Estado hondureño los yacimientos de petróleo, Gas Natural y demás recursos, cualquiera que sea su ubicación incluyendo, el mar territorial, la zona contigua, la zona económica exclusiva, y la plataforma continental hondureña; declaran de necesidad y utilidad pública la explotación técnica y racional de esos recursos naturales no renovables, para aplicar sus ingresos y beneficios al logro de los objetivos estratégicos del proceso de desarrollo integral, conforme a la Ley para el Establecimiento de una Visión de País y la Adopción de un Plan de Nación para Honduras.
+
+CONSIDERANDO: Que el Estado de Honduras ha priorizado, como una necesidad nacional de interés público, la exploración y subsiguiente explotación de potenciales fuentes de petróleo o Gas Natural cuya producción, en un marco ambientalmente sustentable, pueda abastecer las necesidades del consumo nacional, garantizar la seguridad energética y aportar nuevos e importantes recursos financieros para impulsar sostenidamente el desarrollo humano de la Nación hondureña.
 
 CONSIDERANDO: Que el Estado, a través de la Secretaría en los Despachos de Recursos Naturales y Ambiente (SERNA) podrá, de conformidad con las disposiciones establecidas en la Ley de Hidrocarburos y leyes complementarias, autorizar o negociar y celebrar contratos de operación con empresas extranjeras reconocidas internacionalmente por su especialización, experiencia, responsabilidad social corporativa, capacidad técnica, legal y financiera para llevar a cabo la exploración y eventual explotación de petróleo y Gas Natural.
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 190-2024"
 emisor: "Secretaría de Estado en el Despacho de Defensa Nacional"
 gaceta_numero: 36672
 gaceta_fecha: "2024-10-25"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36672 (2024-10-25)|La Gaceta 36672]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36672 (2024-10-25) - Plan de Solución Contra el Crimen|La Gaceta 36672]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No. 190-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241025-36672/download"
@@ -21,7 +21,7 @@ huella: "90de9982c2dd964b"
 | Tipo de acto | Acuerdo |
 | Número | 190-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36672 (2024-10-25)\|La Gaceta 36672]] del 2024-10-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36672 (2024-10-25) - Plan de Solución Contra el Crimen\|La Gaceta 36672]] del 2024-10-25 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 190-2024 |
 

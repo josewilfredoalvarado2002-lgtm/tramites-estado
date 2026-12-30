@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMEROPCM-021-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33146
 gaceta_fecha: "2013-06-10"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33146 (2013-06-10)|La Gaceta 33146]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33146 (2013-06-10) - Reforma Ley de Eficiencia de los Ingresos +3|La Gaceta 33146]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130610-33146/download"
@@ -21,7 +21,7 @@ huella: "eecf5061ba843b15"
 | Tipo de acto | Decreto |
 | Número | PCM-021-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33146 (2013-06-10)\|La Gaceta 33146]] del 2013-06-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33146 (2013-06-10) - Reforma Ley de Eficiencia de los Ingresos +3\|La Gaceta 33146]] del 2013-06-10 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

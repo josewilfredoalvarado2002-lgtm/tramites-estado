@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 067-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35997
 gaceta_fecha: "2022-08-09"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35997 (2022-08-09)|La Gaceta 35997]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35997 (2022-08-09) - Licencias de importación de cebolla|La Gaceta 35997]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial número 067-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220809-35997/download"
@@ -21,7 +21,7 @@ huella: "c70b39bb84cdc01f"
 | Tipo de acto | Acuerdo |
 | Número | 067-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35997 (2022-08-09)\|La Gaceta 35997]] del 2022-08-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35997 (2022-08-09) - Licencias de importación de cebolla\|La Gaceta 35997]] del 2022-08-09 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número 067-2022 |
 

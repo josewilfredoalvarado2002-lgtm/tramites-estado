@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SCGG-001-401-2015"
 emisor: "Secretaría de Coordinación General de Gobierno"
 gaceta_numero: 33944
 gaceta_fecha: "2016-01-27"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33944 (2016-01-27)|La Gaceta 33944]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33944 (2016-01-27) - Escala salarial del Servicio Civil 2016 +1|La Gaceta 33944]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo No. SCGG-001-401-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160127-33944/download"
@@ -21,7 +21,7 @@ huella: "16f3fbbd3cbaee6f"
 | Tipo de acto | Acuerdo |
 | Número | SCGG-001-401-2015 |
 | Emisor | Secretaría de Coordinación General de Gobierno |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33944 (2016-01-27)\|La Gaceta 33944]] del 2016-01-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33944 (2016-01-27) - Escala salarial del Servicio Civil 2016 +1\|La Gaceta 33944]] del 2016-01-27 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. SCGG-001-401-2015 |
 

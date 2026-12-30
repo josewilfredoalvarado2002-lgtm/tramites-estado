@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 460-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35015
 gaceta_fecha: "2019-08-06"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35015 (2019-08-06)|La Gaceta 35015]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35015 (2019-08-06) - Reglamento Comité de Coordinación, Finanzas +4|La Gaceta 35015]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdo No. 321-2019Acuerdo número: 459-2019, Acuerdo No. 460-2019Acuerdo número: 475-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190806-35015/download"
@@ -21,7 +21,7 @@ huella: "a2beaca8db83bb08"
 | Tipo de acto | Acuerdo |
 | Número | 460-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35015 (2019-08-06)\|La Gaceta 35015]] del 2019-08-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35015 (2019-08-06) - Reglamento Comité de Coordinación, Finanzas +4\|La Gaceta 35015]] del 2019-08-06 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdo No. 321-2019Acuerdo número: 459-2019, Acuerdo No. 460-2019Acuerdo número: 475-2019 |
 

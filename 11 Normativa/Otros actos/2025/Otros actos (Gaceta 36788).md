@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 36788
 gaceta_fecha: "2025-03-12"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36788 (2025-03-12)|La Gaceta 36788]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36788 (2025-03-12) - Delegaciones (3)|La Gaceta 36788]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250312-36788/download"
@@ -21,7 +21,7 @@ huella: "97ebc9f4b868cbb9"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36788 (2025-03-12)\|La Gaceta 36788]] del 2025-03-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36788 (2025-03-12) - Delegaciones (3)\|La Gaceta 36788]] del 2025-03-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

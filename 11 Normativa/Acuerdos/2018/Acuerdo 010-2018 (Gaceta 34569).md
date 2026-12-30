@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. 010-2018"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34569
 gaceta_fecha: "2018-02-15"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34569 (2018-02-15)|La Gaceta 34569]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34569 (2018-02-15) - Registro de Exonerados del Sector Financiero|La Gaceta 34569]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 010-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180215-34569/download"
@@ -21,7 +21,7 @@ huella: "6ef712be6f9e8ccd"
 | Tipo de acto | Acuerdo |
 | Número | 010-2018 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34569 (2018-02-15)\|La Gaceta 34569]] del 2018-02-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34569 (2018-02-15) - Registro de Exonerados del Sector Financiero\|La Gaceta 34569]] del 2018-02-15 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 010-2018 |
 

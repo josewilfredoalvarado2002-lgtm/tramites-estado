@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 789-2018"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34782
 gaceta_fecha: "2018-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34782 (2018-10-31)|La Gaceta 34782]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34782 (2018-10-31) - Financiamiento del BID +1|La Gaceta 34782]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo número: 756-2018 Acuerdo Ejecutivo número 789-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181031-34782/download"
@@ -21,7 +21,7 @@ huella: "722ec757235b5b04"
 | Tipo de acto | Acuerdo |
 | Número | 789-2018 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34782 (2018-10-31)\|La Gaceta 34782]] del 2018-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34782 (2018-10-31) - Financiamiento del BID +1\|La Gaceta 34782]] del 2018-10-31 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo número: 756-2018 Acuerdo Ejecutivo número 789-2018 |
 

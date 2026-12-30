@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 016-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35847
 gaceta_fecha: "2022-02-12"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35847 (2022-02-12)|La Gaceta 35847]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35847 (2022-02-12) - Acuerdo COMIECO 01-2021, Hoja de Ruta +1|La Gaceta 35847]]"
 paginas: "A. 6 - 12"
 sumario: "Acuerdos Ministeriales Nos. 015-2022, 016-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220212-35847/download"
@@ -21,7 +21,7 @@ huella: "92c6cfa151946618"
 | Tipo de acto | Acuerdo |
 | Número | 016-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35847 (2022-02-12)\|La Gaceta 35847]] del 2022-02-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35847 (2022-02-12) - Acuerdo COMIECO 01-2021, Hoja de Ruta +1\|La Gaceta 35847]] del 2022-02-12 |
 | Páginas | A. 6 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 015-2022, 016-2022 |
 

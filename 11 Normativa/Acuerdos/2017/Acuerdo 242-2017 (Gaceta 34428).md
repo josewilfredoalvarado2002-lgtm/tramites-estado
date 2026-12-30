@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 242-2017"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34428
 gaceta_fecha: "2017-08-28"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34428 (2017-08-28)|La Gaceta 34428]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34428 (2017-08-28) - Normas para el Cierre Contable 2017 +1|La Gaceta 34428]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 242-2017; SECRETARÍA DE FINANZAS: Acuerdo No. 537-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170828-34428/download"
@@ -21,7 +21,7 @@ huella: "1a4bf1b1c343bb43"
 | Tipo de acto | Acuerdo |
 | Número | 242-2017 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34428 (2017-08-28)\|La Gaceta 34428]] del 2017-08-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34428 (2017-08-28) - Normas para el Cierre Contable 2017 +1\|La Gaceta 34428]] del 2017-08-28 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 242-2017; SECRETARÍA DE FINANZAS: Acuerdo No. 537-2017 |
 

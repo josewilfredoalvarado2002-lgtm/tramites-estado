@@ -6,7 +6,7 @@ titulo: "DECRETO No. 45-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 37047
 gaceta_fecha: "2026-01-19"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37047 (2026-01-19)|La Gaceta 37047]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37047 (2026-01-19) - Reforma Ley de Protección al Adulto Mayor +8|La Gaceta 37047]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 45-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260119-37047/download"
@@ -21,7 +21,7 @@ huella: "89e9ce372e3dc3ab"
 | Tipo de acto | Decreto |
 | Número | 45-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37047 (2026-01-19)\|La Gaceta 37047]] del 2026-01-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37047 (2026-01-19) - Reforma Ley de Protección al Adulto Mayor +8\|La Gaceta 37047]] del 2026-01-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 45-2025 |
 

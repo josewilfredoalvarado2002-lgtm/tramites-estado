@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 125-2018"
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 34779
 gaceta_fecha: "2018-10-27"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34779 (2018-10-27)|La Gaceta 34779]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34779 (2018-10-27) - Reglamento de Registro de Ultramar +1|La Gaceta 34779]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 125-2018; DIRECCIÓN GENERAL DE MARINA MERCANTE: Acuerdo Ejecutivo DGMM-014-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181027-34779/download"
@@ -21,7 +21,7 @@ huella: "a7276688114dea04"
 | Tipo de acto | Acuerdo |
 | Número | 125-2018 |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34779 (2018-10-27)\|La Gaceta 34779]] del 2018-10-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34779 (2018-10-27) - Reglamento de Registro de Ultramar +1\|La Gaceta 34779]] del 2018-10-27 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 125-2018; DIRECCIÓN GENERAL DE MARINA MERCANTE: Acuerdo Ejecutivo DGMM-014-2018 |
 

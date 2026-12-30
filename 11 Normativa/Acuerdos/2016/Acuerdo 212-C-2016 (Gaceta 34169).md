@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 212-C-2016"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34169
 gaceta_fecha: "2016-10-25"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34169 (2016-10-25)|La Gaceta 34169]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34169 (2016-10-25) - Modificación presupuestaria 2016 +14|La Gaceta 34169]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos. 193-2016, 212-A-2016, 212-B-2016, 212-C-2016, 212-D-2016, 241-A-2016, 241-B-2016, 405-A-2016, 413-2016428-2016, 434-2016, 436-2016, 443-2016,445-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161025-34169/download"
@@ -21,7 +21,7 @@ huella: "a83edac0265454ee"
 | Tipo de acto | Acuerdo |
 | Número | 212-C-2016 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34169 (2016-10-25)\|La Gaceta 34169]] del 2016-10-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34169 (2016-10-25) - Modificación presupuestaria 2016 +14\|La Gaceta 34169]] del 2016-10-25 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 193-2016, 212-A-2016, 212-B-2016, 212-C-2016, 212-D-2016, 241-A-2016, 241-B-2016, 405-A-2016, 413-2016428-2016, 434-2016, 436-2016, 443-2016,445-2016. |
 

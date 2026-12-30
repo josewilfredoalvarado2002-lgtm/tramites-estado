@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 339"
 emisor: "Secretaría de Estado en el Despacho de Cultura"
 gaceta_numero: 35071
 gaceta_fecha: "2019-10-11"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35071 (2019-10-11)|La Gaceta 35071]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35071 (2019-10-11) - Reforma Ley de Transporte Terrestre +6|La Gaceta 35071]]"
 paginas: "A. 20"
 sumario: "Acuerdo No. 339"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191011-35071/download"
@@ -21,7 +21,7 @@ huella: "4101318d18da1eb3"
 | Tipo de acto | Acuerdo |
 | Número | 339 |
 | Emisor | Secretaría de Estado en el Despacho de Cultura |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35071 (2019-10-11)\|La Gaceta 35071]] del 2019-10-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35071 (2019-10-11) - Reforma Ley de Transporte Terrestre +6\|La Gaceta 35071]] del 2019-10-11 |
 | Páginas | A. 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 339 |
 

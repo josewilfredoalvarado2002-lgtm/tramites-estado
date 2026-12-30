@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 179-2018"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34850
 gaceta_fecha: "2019-01-21"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34850 (2019-01-21)|La Gaceta 34850]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34850 (2019-01-21) - Licencias de importación de cebolla +10|La Gaceta 34850]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos. 169-2018, 179-2018, 183-2018, 189-2018, 190-2018, Acuerdo Ejecutivo No. 193-2018 y Acuerdos Nos. 194-2018, 196-2018, 197-2018, 201-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190121-34850/download"
@@ -21,7 +21,7 @@ huella: "cb0154ae6f1cc246"
 | Tipo de acto | Acuerdo |
 | Número | 179-2018 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34850 (2019-01-21)\|La Gaceta 34850]] del 2019-01-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34850 (2019-01-21) - Licencias de importación de cebolla +10\|La Gaceta 34850]] del 2019-01-21 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 169-2018, 179-2018, 183-2018, 189-2018, 190-2018, Acuerdo Ejecutivo No. 193-2018 y Acuerdos Nos. 194-2018, 196-2018, 197-2018, 201-2018 |
 

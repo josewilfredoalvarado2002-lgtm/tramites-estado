@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 383-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 36087
 gaceta_fecha: "2022-11-26"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36087 (2022-11-26)|La Gaceta 36087]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36087 (2022-11-26) - Asignación de Programas y Proyectos +2|La Gaceta 36087]]"
 paginas: "A. 7 - 8"
 sumario: "Aacuerdos Ejecutivos Nos. 334-2022, 383-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221126-36087/download"
@@ -21,7 +21,7 @@ huella: "0500421e57e50544"
 | Tipo de acto | Acuerdo |
 | Número | 383-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36087 (2022-11-26)\|La Gaceta 36087]] del 2022-11-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36087 (2022-11-26) - Asignación de Programas y Proyectos +2\|La Gaceta 36087]] del 2022-11-26 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Aacuerdos Ejecutivos Nos. 334-2022, 383-2022 |
 

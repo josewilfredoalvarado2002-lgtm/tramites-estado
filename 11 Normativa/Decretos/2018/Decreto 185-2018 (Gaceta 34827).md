@@ -6,7 +6,7 @@ titulo: "DECRETO No. 185-2018"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34827
 gaceta_fecha: "2018-12-22"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34827 (2018-12-22)|La Gaceta 34827]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34827 (2018-12-22) - Reforma Decreto Ejecutivo 012-2018 +1|La Gaceta 34827]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 185-2018.PODER EJECUTIVO: Decreto Ejecutivo número 031-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181222-34827/download"
@@ -21,7 +21,7 @@ huella: "33d6cd5dd9fdd8b2"
 | Tipo de acto | Decreto |
 | Número | 185-2018 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34827 (2018-12-22)\|La Gaceta 34827]] del 2018-12-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34827 (2018-12-22) - Reforma Decreto Ejecutivo 012-2018 +1\|La Gaceta 34827]] del 2018-12-22 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 185-2018.PODER EJECUTIVO: Decreto Ejecutivo número 031-2018 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 35-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32928
 gaceta_fecha: "2012-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32928 (2012-09-19)|La Gaceta 32928]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32928 (2012-09-19) - Reglamento Inversiones de Aseguradoras +5|La Gaceta 32928]]"
 paginas: "A. 1"
 sumario: "Acuerdo No. 35-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120919-32928/download"
@@ -21,7 +21,7 @@ huella: "10fe62ea9cbd48ed"
 | Tipo de acto | Acuerdo |
 | Número | 35-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32928 (2012-09-19)\|La Gaceta 32928]] del 2012-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32928 (2012-09-19) - Reglamento Inversiones de Aseguradoras +5\|La Gaceta 32928]] del 2012-09-19 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo No. 35-2012. |
 

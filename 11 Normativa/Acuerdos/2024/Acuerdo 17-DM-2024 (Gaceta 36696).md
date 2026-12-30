@@ -6,7 +6,7 @@ titulo: "ACUERDO 17-DM-2024"
 emisor: "Dirección de Gestión Por Resultados DIGER"
 gaceta_numero: 36696
 gaceta_fecha: "2024-11-22"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36696 (2024-11-22)|La Gaceta 36696]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36696 (2024-11-22) - Reglamento Interno de la DIGER +1|La Gaceta 36696]]"
 paginas: "A. 69 - 100"
 sumario: "Acuerdo 17-DM-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241122-36696/download"
@@ -21,7 +21,7 @@ huella: "43fa4a247c127bd2"
 | Tipo de acto | Acuerdo |
 | Número | 17-DM-2024 |
 | Emisor | Dirección de Gestión Por Resultados DIGER |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36696 (2024-11-22)\|La Gaceta 36696]] del 2024-11-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36696 (2024-11-22) - Reglamento Interno de la DIGER +1\|La Gaceta 36696]] del 2024-11-22 |
 | Páginas | A. 69 - 100 |
 | Según el sumario de La Gaceta | Acuerdo 17-DM-2024 |
 

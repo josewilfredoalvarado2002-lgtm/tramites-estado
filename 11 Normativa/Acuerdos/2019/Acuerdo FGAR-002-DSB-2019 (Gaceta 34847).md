@@ -6,7 +6,7 @@ titulo: "ACUERDO No. FGAR-002-DSB-2019"
 emisor: "Ministerio Público"
 gaceta_numero: 34847
 gaceta_fecha: "2019-01-17"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34847 (2019-01-17)|La Gaceta 34847]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34847 (2019-01-17) - Reforma Decreto PCM-071-2018 +5|La Gaceta 34847]]"
 paginas: "A. 17 - 27"
 sumario: "Acuerdos Números FGAR-002-DSB-2019 y FGAR-003-DSB-2019."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190117-34847/download"
@@ -21,7 +21,7 @@ huella: "c65c39e7e02bf230"
 | Tipo de acto | Acuerdo |
 | Número | FGAR-002-DSB-2019 |
 | Emisor | Ministerio Público |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34847 (2019-01-17)\|La Gaceta 34847]] del 2019-01-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34847 (2019-01-17) - Reforma Decreto PCM-071-2018 +5\|La Gaceta 34847]] del 2019-01-17 |
 | Páginas | A. 17 - 27 |
 | Según el sumario de La Gaceta | Acuerdos Números FGAR-002-DSB-2019 y FGAR-003-DSB-2019. |
 

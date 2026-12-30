@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 135-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35643
 gaceta_fecha: "2021-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35643 (2021-06-30)|La Gaceta 35643]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35643 (2021-06-30) - Ampliación presupuestaria de Salud +3|La Gaceta 35643]]"
 paginas: "A. 16"
 sumario: "Acuerdo Ministerial No. 135-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210630-35643/download"
@@ -21,7 +21,7 @@ huella: "433a69e4397e8b9d"
 | Tipo de acto | Acuerdo |
 | Número | 135-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35643 (2021-06-30)\|La Gaceta 35643]] del 2021-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35643 (2021-06-30) - Ampliación presupuestaria de Salud +3\|La Gaceta 35643]] del 2021-06-30 |
 | Páginas | A. 16 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 135-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1873-SE-2015"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33936
 gaceta_fecha: "2016-01-18"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33936 (2016-01-18)|La Gaceta 33936]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33936 (2016-01-18) - Plan de Estudios Bachillerato Internacional +6|La Gaceta 33936]]"
 paginas: "A. 10 - 14"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160118-33936/download"
@@ -21,7 +21,7 @@ huella: "d5179066a6cf5543"
 | Tipo de acto | Acuerdo |
 | Número | 1873-SE-2015 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33936 (2016-01-18)\|La Gaceta 33936]] del 2016-01-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33936 (2016-01-18) - Plan de Estudios Bachillerato Internacional +6\|La Gaceta 33936]] del 2016-01-18 |
 | Páginas | A. 10 - 14 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

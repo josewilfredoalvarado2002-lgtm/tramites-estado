@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 018-SEP-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36962
 gaceta_fecha: "2025-10-09"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36962 (2025-10-09)|La Gaceta 36962]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36962 (2025-10-09) - Contingentes arancelarios +3|La Gaceta 36962]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo Ejecutivo Número 018-SEP-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251009-36962/download"
@@ -21,7 +21,7 @@ huella: "cf7e651cfc207803"
 | Tipo de acto | Acuerdo |
 | Número | 018-SEP-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36962 (2025-10-09)\|La Gaceta 36962]] del 2025-10-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36962 (2025-10-09) - Contingentes arancelarios +3\|La Gaceta 36962]] del 2025-10-09 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 018-SEP-2025 |
 

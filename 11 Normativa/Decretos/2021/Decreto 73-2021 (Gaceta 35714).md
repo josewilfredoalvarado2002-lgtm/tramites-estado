@@ -6,7 +6,7 @@ titulo: "DECRETO No. 73-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35714
 gaceta_fecha: "2021-09-10"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35714 (2021-09-10)|La Gaceta 35714]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35714 (2021-09-10) - Interpretación Decreto 8-2020 +5|La Gaceta 35714]]"
 paginas: "A. 7 - 12"
 sumario: "Decretos Nos. 73-2021, 75-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210910-35714/download"
@@ -21,7 +21,7 @@ huella: "83999731cd8b285d"
 | Tipo de acto | Decreto |
 | Número | 73-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35714 (2021-09-10)\|La Gaceta 35714]] del 2021-09-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35714 (2021-09-10) - Interpretación Decreto 8-2020 +5\|La Gaceta 35714]] del 2021-09-10 |
 | Páginas | A. 7 - 12 |
 | Según el sumario de La Gaceta | Decretos Nos. 73-2021, 75-2021 |
 

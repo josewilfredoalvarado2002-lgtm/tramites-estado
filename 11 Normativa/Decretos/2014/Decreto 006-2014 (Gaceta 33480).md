@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO No. 006-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33480
 gaceta_fecha: "2014-07-16"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33480 (2014-07-16)|La Gaceta 33480]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33480 (2014-07-16) - Reglamento de Junta Nominadora +6|La Gaceta 33480]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdos Ejecutivos Nos.: 006-2014, 007-2014 y 008-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140716-33480/download"
@@ -21,7 +21,7 @@ huella: "e64efdc54e30c5ca"
 | Tipo de acto | Decreto |
 | Número | 006-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33480 (2014-07-16)\|La Gaceta 33480]] del 2014-07-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33480 (2014-07-16) - Reglamento de Junta Nominadora +6\|La Gaceta 33480]] del 2014-07-16 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 006-2014, 007-2014 y 008-2014. |
 

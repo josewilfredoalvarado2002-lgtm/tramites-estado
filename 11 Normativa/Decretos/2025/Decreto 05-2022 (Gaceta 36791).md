@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 05-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36791
 gaceta_fecha: "2025-03-15"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36791 (2025-03-15)|La Gaceta 36791]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36791 (2025-03-15) - Contratación directa, Guardia de Honor +1|La Gaceta 36791]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto Ejecutivo Número 05-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250315-36791/download"
@@ -21,7 +21,7 @@ huella: "8c0a790386448b0a"
 | Tipo de acto | Decreto |
 | Número | 05-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36791 (2025-03-15)\|La Gaceta 36791]] del 2025-03-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36791 (2025-03-15) - Contratación directa, Guardia de Honor +1\|La Gaceta 36791]] del 2025-03-15 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 05-2022 |
 

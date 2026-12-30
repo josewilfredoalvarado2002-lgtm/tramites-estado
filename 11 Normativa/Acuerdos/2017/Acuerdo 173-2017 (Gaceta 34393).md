@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 173-2017"
 emisor: "SAG-SENASASERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA"
 gaceta_numero: 34393
 gaceta_fecha: "2017-07-18"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34393 (2017-07-18)|La Gaceta 34393]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34393 (2017-07-18) - Autorización al Procurador General|La Gaceta 34393]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No. 173-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170718-34393/download"
@@ -21,7 +21,7 @@ huella: "94cc95d357ada626"
 | Tipo de acto | Acuerdo |
 | Número | 173-2017 |
 | Emisor | SAG-SENASASERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34393 (2017-07-18)\|La Gaceta 34393]] del 2017-07-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34393 (2017-07-18) - Autorización al Procurador General\|La Gaceta 34393]] del 2017-07-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 173-2017 |
 

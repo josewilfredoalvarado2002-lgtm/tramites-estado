@@ -6,7 +6,7 @@ titulo: "DECRETO No. 001-2018"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 34767
 gaceta_fecha: "2018-10-13"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34767 (2018-10-13)|La Gaceta 34767]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34767 (2018-10-13) - Fideicomiso de Seguridad en BANHPROVI|La Gaceta 34767]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 001-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181013-34767/download"
@@ -21,7 +21,7 @@ huella: "e62a62f3e7d1f40d"
 | Tipo de acto | Decreto |
 | Número | 001-2018 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34767 (2018-10-13)\|La Gaceta 34767]] del 2018-10-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34767 (2018-10-13) - Fideicomiso de Seguridad en BANHPROVI\|La Gaceta 34767]] del 2018-10-13 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 001-2018. |
 

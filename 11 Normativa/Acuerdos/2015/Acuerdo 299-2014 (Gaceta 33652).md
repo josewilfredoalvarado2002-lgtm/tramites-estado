@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 299-2014"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33652
 gaceta_fecha: "2015-02-07"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33652 (2015-02-07)|La Gaceta 33652]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33652 (2015-02-07) - Reglamento Operativo de Transferencias +6|La Gaceta 33652]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdos Nos.: 294-2014, 295-2014,296-2014, 297-2014, 298-2014, y 299-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150207-33652/download"
@@ -21,7 +21,7 @@ huella: "7c698c18cec2490e"
 | Tipo de acto | Acuerdo |
 | Número | 299-2014 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33652 (2015-02-07)\|La Gaceta 33652]] del 2015-02-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33652 (2015-02-07) - Reglamento Operativo de Transferencias +6\|La Gaceta 33652]] del 2015-02-07 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 294-2014, 295-2014,296-2014, 297-2014, 298-2014, y 299-2014. |
 

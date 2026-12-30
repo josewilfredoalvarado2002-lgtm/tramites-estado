@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "0767-A"
 titulo: "ACUERDO EJECUTIVO NÚMERO 0767-A"
-emisor: "SECRETARÍA DE FINANZAS"
+emisor: "Secretaría de Finanzas"
 gaceta_numero: 32938
 gaceta_fecha: "2012-10-01"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32938 (2012-10-01)|La Gaceta 32938]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32938 (2012-10-01) - Préstamo con el KfW +9|La Gaceta 32938]]"
 paginas: "A. 5"
 sumario: "Acuerdos Ejecutivos.: 0711, 0713-2012, 0766-2012, 0795-2012, 0766-A y 0767-A.Acuerdos Nos.: 0764-2012-A, 0765-2012-A."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121001-32938/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "bd919c64a1161726"
 ---
 <!-- portal:inicio -->
@@ -20,8 +20,8 @@ huella: "bd919c64a1161726"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 0767-A |
-| Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32938 (2012-10-01)\|La Gaceta 32938]] del 2012-10-01 |
+| Emisor | Secretaría de Finanzas |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32938 (2012-10-01) - Préstamo con el KfW +9\|La Gaceta 32938]] del 2012-10-01 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos.: 0711, 0713-2012, 0766-2012, 0795-2012, 0766-A y 0767-A.Acuerdos Nos.: 0764-2012-A, 0765-2012-A. |
 

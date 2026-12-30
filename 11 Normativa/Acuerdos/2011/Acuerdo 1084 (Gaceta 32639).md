@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 1084"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32639
 gaceta_fecha: "2011-10-08"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32639 (2011-10-08)|La Gaceta 32639]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32639 (2011-10-08) - Préstamo temporal con BANHPROVI +3|La Gaceta 32639]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 1084."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111008-32639/download"
@@ -21,7 +21,7 @@ huella: "000c969c00852f89"
 | Tipo de acto | Acuerdo |
 | Número | 1084 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32639 (2011-10-08)\|La Gaceta 32639]] del 2011-10-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32639 (2011-10-08) - Préstamo temporal con BANHPROVI +3\|La Gaceta 32639]] del 2011-10-08 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 1084. |
 

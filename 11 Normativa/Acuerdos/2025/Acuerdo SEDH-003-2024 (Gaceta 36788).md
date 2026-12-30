@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. SEDH-003-2024"
 emisor: "Secretaría de Estado en el Despacho de Derechos Humanos"
 gaceta_numero: 36788
 gaceta_fecha: "2025-03-12"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36788 (2025-03-12)|La Gaceta 36788]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36788 (2025-03-12) - Delegaciones (3)|La Gaceta 36788]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdo Ejecutivo No. SEDH-003-2024}"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250312-36788/download"
@@ -21,7 +21,7 @@ huella: "85ab31b838e68dd2"
 | Tipo de acto | Acuerdo |
 | Número | SEDH-003-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Derechos Humanos |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36788 (2025-03-12)\|La Gaceta 36788]] del 2025-03-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36788 (2025-03-12) - Delegaciones (3)\|La Gaceta 36788]] del 2025-03-12 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. SEDH-003-2024} |
 

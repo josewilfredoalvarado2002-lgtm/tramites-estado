@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 508-2011"
 emisor: "Secretaría de Estado Interior y Población"
 gaceta_numero: 33003
 gaceta_fecha: "2012-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33003 (2012-12-18)|La Gaceta 33003]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33003 (2012-12-18) - Dispensas de edictos matrimoniales (4)|La Gaceta 33003]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: GDFM 15-2012, 12/2011, 014 y 508-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121218-33003/download"
@@ -21,7 +21,7 @@ huella: "4a0965153daad0fb"
 | Tipo de acto | Acuerdo |
 | Número | 508-2011 |
 | Emisor | Secretaría de Estado Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33003 (2012-12-18)\|La Gaceta 33003]] del 2012-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33003 (2012-12-18) - Dispensas de edictos matrimoniales (4)\|La Gaceta 33003]] del 2012-12-18 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDFM 15-2012, 12/2011, 014 y 508-2011. |
 

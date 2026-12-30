@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-399-2016"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 34180
 gaceta_fecha: "2016-11-07"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34180 (2016-11-07)|La Gaceta 34180]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34180 (2016-11-07) - Ascensos en Cuerpo de Bomberos +6|La Gaceta 34180]]"
 paginas: "A. 7 - 10"
 sumario: "Acuerdos Ejecutivos Nos. 21-2015, 22-2015, 232015, 24-2015, 65-2016; SECRETARÍA DE TRABAJO YSEGURIDAD SOCIAL: Acuerdo No. STSS-399-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161107-34180/download"
@@ -21,7 +21,7 @@ huella: "5b355078ffd6f1fc"
 | Tipo de acto | Acuerdo |
 | Número | STSS-399-2016 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34180 (2016-11-07)\|La Gaceta 34180]] del 2016-11-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34180 (2016-11-07) - Ascensos en Cuerpo de Bomberos +6\|La Gaceta 34180]] del 2016-11-07 |
 | Páginas | A. 7 - 10 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 21-2015, 22-2015, 232015, 24-2015, 65-2016; SECRETARÍA DE TRABAJO YSEGURIDAD SOCIAL: Acuerdo No. STSS-399-2016 |
 

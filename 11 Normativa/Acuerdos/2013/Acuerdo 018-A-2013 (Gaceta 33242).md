@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 018-A-2013"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 33242
 gaceta_fecha: "2013-09-30"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33242 (2013-09-30)|La Gaceta 33242]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33242 (2013-09-30) - Reglamento de Encefalopatía Bovina +3|La Gaceta 33242]]"
 paginas: "A. 17"
 sumario: "Acuerdo No. 018-A-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130930-33242/download"
@@ -21,7 +21,7 @@ huella: "0dcb488682b53cc6"
 | Tipo de acto | Acuerdo |
 | Número | 018-A-2013 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33242 (2013-09-30)\|La Gaceta 33242]] del 2013-09-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33242 (2013-09-30) - Reglamento de Encefalopatía Bovina +3\|La Gaceta 33242]] del 2013-09-30 |
 | Páginas | A. 17 |
 | Según el sumario de La Gaceta | Acuerdo No. 018-A-2013. |
 

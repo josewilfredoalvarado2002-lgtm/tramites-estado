@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 74-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36478
 gaceta_fecha: "2024-03-06"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36478 (2024-03-06)|La Gaceta 36478]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36478 (2024-03-06) - Gabinete Sectorial de Inversión Pública +2|La Gaceta 36478]]"
 paginas: "A. 8"
 sumario: "Acuerdos Ejecutivos Nos. 73-2024, 74-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240306-36478/download"
@@ -21,7 +21,7 @@ huella: "179c123f22f5b277"
 | Tipo de acto | Acuerdo |
 | Número | 74-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36478 (2024-03-06)\|La Gaceta 36478]] del 2024-03-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36478 (2024-03-06) - Gabinete Sectorial de Inversión Pública +2\|La Gaceta 36478]] del 2024-03-06 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 73-2024, 74-2024 |
 

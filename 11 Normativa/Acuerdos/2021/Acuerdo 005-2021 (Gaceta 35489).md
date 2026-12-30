@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 005-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35489
 gaceta_fecha: "2021-01-16"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35489 (2021-01-16)|La Gaceta 35489]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35489 (2021-01-16) - Contratación directa de INVEST-H +1|La Gaceta 35489]]"
 paginas: "A. 9 - 16"
 sumario: "Acuerdo No. 005-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210116-35489/download"
@@ -21,7 +21,7 @@ huella: "a7b21ee28f6abb23"
 | Tipo de acto | Acuerdo |
 | Número | 005-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35489 (2021-01-16)\|La Gaceta 35489]] del 2021-01-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35489 (2021-01-16) - Contratación directa de INVEST-H +1\|La Gaceta 35489]] del 2021-01-16 |
 | Páginas | A. 9 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 005-2021 |
 

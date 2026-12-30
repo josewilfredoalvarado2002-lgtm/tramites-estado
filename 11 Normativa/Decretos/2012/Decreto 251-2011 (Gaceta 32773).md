@@ -6,12 +6,12 @@ titulo: "DECRETO No. 251-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32773
 gaceta_fecha: "2012-03-15"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32773 (2012-03-15)|La Gaceta 32773]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32773 (2012-03-15) - Contrato supervisión CA-5 Norte, Sección I +1|La Gaceta 32773]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto No. 251-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120315-32773/download"
-extraido: "2026-11-15"
-huella: "a7bb04fae8e9b462"
+extraido: "2026-12-28"
+huella: "91d01e965f013942"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 251-2011
@@ -21,13 +21,29 @@ huella: "a7bb04fae8e9b462"
 | Tipo de acto | Decreto |
 | Número | 251-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32773 (2012-03-15)\|La Gaceta 32773]] del 2012-03-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32773 (2012-03-15) - Contrato supervisión CA-5 Norte, Sección I +1\|La Gaceta 32773]] del 2012-03-15 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto No. 251-2011. |
 
 ## Texto
 
-representante del Estado de Honduras y el Ingeniero Amílcar René Girón Vásquez, actuando en su condición de representante del Consorcio de firmas Consultoras: Asociación de Profesionales S.A. de C.V. (ASP Consultores)- INYPSA, suscrito en la Ciudad de Tegucigalpa, Municipio del Distrito Central a los doce de Mayo del Dos Mil Once, que literalmente dice:
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que de conformidad con el Artículo 205, numeral 19) de la Constitución de la República, corresponde al Congreso Nacional aprobar o improbar los contratos que lleven involucrados exenciones, incentivos y concesiones fiscales, o cualquier otro contrato que hay de producir o prolongar sus efectos al siguiente periodo de Gobierno de la República.
+
+CONSIDERANDO: Que en virtud de la suspensión de desembolsos para el proyecto: Programa del Mejoramiento del Corredor Atlántico Plan Puebla Panamá (Tramos de la Carretera CA -5 NORTE, SECCIÓN No. 1, Desvío Villa de San Antonio Libramiento de Comayagua, y a la consecuente suspensión del Contrato de servicio de consultoría, es necesario ampliar el mismo.
+
+POR TANTO,
+
+DECRETA:
+
+#### Artículo 1
+
+ARTÍCULO 1.- Aprobar en todas y cada una de sus partes la MODIFICACIÓN No. 1 CONTRATO DE SERVICIOS DE CONSULTORÍA PARA LA SUPERVISIÓN DEL PROYECTO PROGRAMA DE MEJORAMIENTO DEL CORREDOR ATLÁNTICO DEL PLAN PUEBLA PANAMÁ (TRAMOS DE LA CARRETERA CA5- NORTE). SECCIÓN I: DESVÍO VILLA DE SAN ANTONIO – LIBRAMIENTO DE COMAYAGUA, por un monto de Nueve Millones Ciento Tres Mil Ochocientos Veintiséis Lempiras con Veinticinco Centavos (L. 9,103,826.25) equivalentes a Cuatrocientos Ochenta y Un Mil Ochocientos Ocho Dólares con 84/100 (US$. 481,808.84), incrementando el contrato original a un monto de Treinta y Un Mil Millones Doscientos Cuarenta y Ocho Mil Cuatrocientos Cuarenta y Un Lempiras con 76/100 (L.
+
+31,248,441.76), equivalente a Un Millón Seiscientos Cincuenta y Tres Mil Setecientos Ochenta y Cinco Dólares con 47/100 (US$.
+
+1,653,785.47) suscrito entre el Licenciado Miguel Rodrigo Pastor, actuando en su condición de Secretario de Estado en los Despachos de Obras Públicas, Trasporte y Vivienda (SOPTRAVI) y por ende representante del Estado de Honduras y el Ingeniero Amílcar René Girón Vásquez, actuando en su condición de representante del Consorcio de firmas Consultoras: Asociación de Profesionales S.A. de C.V. (ASP Consultores)- INYPSA, suscrito en la Ciudad de Tegucigalpa, Municipio del Distrito Central a los doce de Mayo del Dos Mil Once, que literalmente dice:
 
 “SECRETARÍA DE ESTADO EN LOS DESPACHOS DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA (SOPTRAVI). MODIFICACIÓN No. 1, CONTRATO DE SERVICIOS DE CONSULTORÍA PARA SUPERVISIÓN DEL PROYECTO: PROGRAMA DE MEJORAMIENTO DEL CORREDOR ATLÁNTICO DEL PLAN PUEBLA PANAMÁ (TRAMOS DE LA CARRETERA CA-5 NORTE). SECCIÓN I: DESVÍO VILLA DE SAN ANTONIO – LIBRAMIENTO DE COMAYAGUA.
 

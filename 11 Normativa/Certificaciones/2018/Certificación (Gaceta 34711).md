@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34711
 gaceta_fecha: "2018-08-06"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34711 (2018-08-06)|La Gaceta 34711]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34711 (2018-08-06) - Nombramiento de personal +1|La Gaceta 34711]]"
 paginas: "A. 2 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180806-34711/download"
@@ -21,7 +21,7 @@ huella: "afc52d00feec2664"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34711 (2018-08-06)\|La Gaceta 34711]] del 2018-08-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34711 (2018-08-06) - Nombramiento de personal +1\|La Gaceta 34711]] del 2018-08-06 |
 | Páginas | A. 2 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

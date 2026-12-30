@@ -6,12 +6,12 @@ titulo: "ACUERDO NÚMERO 444-2013"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33312
 gaceta_fecha: "2013-12-24"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33312 (2013-12-24)|La Gaceta 33312]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33312 (2013-12-24) - Restitución de fracción de terreno|La Gaceta 33312]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Nos.: 444-2013 y 655."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131224-33312/download"
-extraido: "2026-11-15"
-huella: "ff29a24271bf384a"
+extraido: "2026-12-28"
+huella: "676bcafb9688c9b2"
 ---
 <!-- portal:inicio -->
 # ACUERDO NÚMERO 444-2013
@@ -21,11 +21,21 @@ huella: "ff29a24271bf384a"
 | Tipo de acto | Acuerdo |
 | Número | 444-2013 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33312 (2013-12-24)\|La Gaceta 33312]] del 2013-12-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33312 (2013-12-24) - Restitución de fracción de terreno\|La Gaceta 33312]] del 2013-12-24 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 444-2013 y 655. |
 
 ## Texto
+
+Tegucigalpa, M.D.C., 08 de agosto de 2013 EL PRESIDENTE DE LA REPÚBLICA
+
+CONSIDERANDO: Que el Artículo 245 de la Constitución de la República de Honduras en su numeral 11, establece que: “Es atribución del Presidente de la República emitir acuerdos y decretos y expedir reglamentos y resoluciones conforme a Ley” y el Artículo 11 de la Ley General de la Administración Pública estatuye que el Presidente de la República tiene a su cargo la suprema dirección y coordinación de la Administración Pública centralizada y descentralizada.
+
+CONSIDERANDO: Que el Decreto Legislativo 274-2010, de fecha 13 de enero de 2011 que contiene la Ley de la Dirección General de Bienes Nacionales, en sus Artículos 4 numeral 2) y 4), Artículo 7 de la misma Ley establecen;
+
+“Son funciones de la Dirección General de Bienes Nacionales respecto a la administración de los bienes nacionales: …Autorizar y registrar las altas, bajas, transferencias, donaciones, permutas y la venta en pública subasta de bienes fiscales; …Intervenir en todas las actuaciones administrativas del Sector Público que originen movimientos fiscales”; y en su Artículo 7 primer párrafo establece que: “En todo acto que signifique compra, venta, donación, permuta, transferencia, indemnización y concesión de bienes inmuebles del Estado, intervendrá la Dirección General de Bienes Nacionales.”
+
+CONSIDERANDO: Que el Centro Regional de Educación Ambiental (CREA) fue creado bajo la dependencia de la Secretaría de Educación, mediante Acuerdo No. 0050 del 07 de julio de 2005 y está ubicado en el Municipio de Arenal, departamento de Yoro.
 
 CONSIDERANDO: Que en el año dos mil seis la Secretaría de Estado en el Despacho de Educación, por medio de la Dirección Departamental de Yoro, realizó las gestiones para obtener un terreno en el Municipio de Arenales, Departamento de Yoro, donde actualmente funciona el Centro Regional de Educación Ambiental (CREA) en vista que en la Región mencionada se tenía la enorme necesidad de establecer mecanismos eficaces para la protección de las especies en peligro de extinción que en el territorio existen, como instaurar los elementos precisos para la enseñanza de los mismos, por medio de personal debidamente calificado e instruido.
 

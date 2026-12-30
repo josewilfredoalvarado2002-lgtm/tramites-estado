@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 519"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33263
 gaceta_fecha: "2013-10-28"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33263 (2013-10-28)|La Gaceta 33263]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33263 (2013-10-28) - Reglamento Comisión contra el Contrabando +4|La Gaceta 33263]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdo No.: 511.Acuerdos Ejecutivos Nos.: 519, 525 y 537."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131028-33263-2/download"
@@ -21,7 +21,7 @@ huella: "d53ef81295d9b48d"
 | Tipo de acto | Acuerdo |
 | Número | 519 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33263 (2013-10-28)\|La Gaceta 33263]] del 2013-10-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33263 (2013-10-28) - Reglamento Comisión contra el Contrabando +4\|La Gaceta 33263]] del 2013-10-28 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No.: 511.Acuerdos Ejecutivos Nos.: 519, 525 y 537. |
 

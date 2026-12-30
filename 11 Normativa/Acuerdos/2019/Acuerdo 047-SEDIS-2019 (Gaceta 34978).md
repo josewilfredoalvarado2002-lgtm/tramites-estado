@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 047-SEDIS-2019"
 emisor: "Secretaría de Desarrollo e Inclusión Social"
 gaceta_numero: 34978
 gaceta_fecha: "2019-06-24"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34978 (2019-06-24)|La Gaceta 34978]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34978 (2019-06-24) - Manual del componente Guías de Familia|La Gaceta 34978]]"
 paginas: "A. 1 - 32"
 sumario: "Acuerdo Ministerial número 047-SEDIS-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190624-34978/download"
@@ -21,7 +21,7 @@ huella: "33e292574dbd53c9"
 | Tipo de acto | Acuerdo |
 | Número | 047-SEDIS-2019 |
 | Emisor | Secretaría de Desarrollo e Inclusión Social |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34978 (2019-06-24)\|La Gaceta 34978]] del 2019-06-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34978 (2019-06-24) - Manual del componente Guías de Familia\|La Gaceta 34978]] del 2019-06-24 |
 | Páginas | A. 1 - 32 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número 047-SEDIS-2019 |
 

@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "1459-12"
 titulo: "ACUERDO No. 1459-12"
-emisor: "Secretaría de Estado Agricultura y Ganadería"
+emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33384
 gaceta_fecha: "2014-03-20"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33384 (2014-03-20)|La Gaceta 33384]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33384 (2014-03-20) - Addendum al Convenio de granos básicos +4|La Gaceta 33384]]"
 paginas: "A. 11 - 16"
 sumario: "Acuerdos Nos.: 355-2013, 399-13, 430-13, A-900-13 y 1459-12."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140320-33384/download"
-extraido: "2026-11-15"
-huella: "bac2ca7051d0168d"
+extraido: "2026-12-28"
+huella: "f1f34d8790aef10c"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 1459-12
@@ -20,8 +20,8 @@ huella: "bac2ca7051d0168d"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 1459-12 |
-| Emisor | Secretaría de Estado Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33384 (2014-03-20)\|La Gaceta 33384]] del 2014-03-20 |
+| Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33384 (2014-03-20) - Addendum al Convenio de granos básicos +4\|La Gaceta 33384]] del 2014-03-20 |
 | Páginas | A. 11 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 355-2013, 399-13, 430-13, A-900-13 y 1459-12. |
 
@@ -35,7 +35,7 @@ CONSIDERANDO: Que es prioridad del Gobierno de la República, fomentar la eficie
 
 CONSIDERANDO: Que en fecha 07 de septiembre de 1999, fue aprobado por el Consejo de Desarrollo Agrícola (CODA), el Convenio para las Negociaciones de una Alianza Estratégica de Compra y Venta de Granos Básicos, entre la Asociación Nacional de Avicultores de Honduras (ANAVIH), la Agroindustria Avícola, la Federación Nacional de Agricultores y Ganaderos de Honduras (FENAGH), Asociación Nacional de Productores de Granos Básicos de Honduras (PROGRANO), la Asociación de Productores de Granos de Olancho (APROGRABO), Consejo Nacional Campesino (CNC) y el Consejo Coordinador de Organizaciones Campesinas de Honduras (COCOCH) y en representación del Gobierno de la República, las Secretarías de Estado en los Despachos de Agricultura y Ganadería (SAG) y la Secretaría de Estado en los Despachos de Industria y Comercio (SIC), mediante el cual se establece un mecanismo de importación de maíz amarillo US.No. 2 clasificado en la partida arancelaria SAC 1005.90.20.
 
-CONSIDERANDO: Que en fecha 7 de octubre de 2004, fue suscrito la Renovación al Convenio para las Negociaciones de una Alianza Estratégica de Compra y Venta de Granos Básicos, entre la Asociación Nacional de Avicultores de Honduras (ANAVIH), Productores Avícolas de Honduras (PROAVIH), Derivados de Maíz de Honduras, S.A, (DEMAHSA), PROINCESA, Asociación Hondureña de Productores de Alimentos Balanceados (AHPROABA), FENAGH, PROGRANO, Asociación de Productores de Granos Básicos de Olancho (APROGRABO), Consejo Nacional Campesino (CNC) y el Consejo Coordinador de
+CONSIDERANDO: Que en fecha 7 de octubre de 2004, fue suscrito la Renovación al Convenio para las Negociaciones de una Alianza Estratégica de Compra y Venta de Granos Básicos, entre la Asociación Nacional de Avicultores de Honduras (ANAVIH), Productores Avícolas de Honduras (PROAVIH), Derivados de Maíz de Honduras, S.A, (DEMAHSA), PROINCESA, Asociación Hondureña de Productores de Alimentos Balanceados (AHPROABA), FENAGH, PROGRANO, Asociación de Productores de Granos Básicos de Olancho (APROGRABO), Consejo Nacional Campesino (CNC) y el Consejo Coordinador de Organizaciones Campesinas de Honduras (COCOCH), modificado mediante Primer Addendum, Segundo Addendum, Tercer Addendum, de fechas 28 de diciembre 2004, 14 de noviembre de 2006 y 10 de octubre de 2007; respectivamente.
 
 CONSIDERANDO: Que en fecha 02 septiembre de 2009, se suscribió la Renovación del Convenio para las Negociaciones de una Alianza Estratégica de Compra y Venta de Granos Básicos entre la Industria de Harinas de Maíz Blanco y Alimentos para Consumo Humano (DEHMASA, IMSA, BACHOSA, DINANT), Federación Nacional de Agricultores y Ganaderos de Honduras (FENAGH), Asociación Nacional de Productores de Granos Básicos de Honduras (PROGRANO), la Asociación de Productores de Granos Básicos de Olancho (APROGRABO) Consejo Nacional Campesino (CNC) y el Consejo Coordinador de Organizaciones Campesinas de Honduras (COCOCH) y por el Gobierno de la República las Secretarías de Agricultura y Ganadería (SAG) e Industria y Comercio (SIC), elevado Acuerdo Ejecutivo No. 736-2009 y modificado mediante Primer Addendum de fecha 13 septiembre de 2010, Acuerdo A-830-2010 y Segundo Addendum de fecha 30 de agosto de 2011, Acuerdo No. 1186-11.
 

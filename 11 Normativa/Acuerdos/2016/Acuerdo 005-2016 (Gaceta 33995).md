@@ -6,7 +6,7 @@ titulo: "ACUERDO DGMM No. 005-2016"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 33995
 gaceta_fecha: "2016-03-30"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33995 (2016-03-30)|La Gaceta 33995]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33995 (2016-03-30) - Ley de Transporte Terrestre +4|La Gaceta 33995]]"
 paginas: "A. 78 - 80"
 sumario: "Acuerdo DGMM No. 005-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160330-33995/download"
@@ -21,7 +21,7 @@ huella: "e938ab70b44491fa"
 | Tipo de acto | Acuerdo |
 | Número | 005-2016 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33995 (2016-03-30)\|La Gaceta 33995]] del 2016-03-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33995 (2016-03-30) - Ley de Transporte Terrestre +4\|La Gaceta 33995]] del 2016-03-30 |
 | Páginas | A. 78 - 80 |
 | Según el sumario de La Gaceta | Acuerdo DGMM No. 005-2016 |
 

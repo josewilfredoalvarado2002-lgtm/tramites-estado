@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-116-2019"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 34951
 gaceta_fecha: "2019-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34951 (2019-05-23)|La Gaceta 34951]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34951 (2019-05-23) - Supervisión de Hidroeléctrica Patuca III +8|La Gaceta 34951]]"
 paginas: "A. 25"
 sumario: "Acuerdos Nos. STSS-116-2019, 117-2019, 119-2019, 124-2019, 125-2019, 126-2019, 134-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190523-34951/download"
@@ -21,7 +21,7 @@ huella: "e2023a7edaa79d9c"
 | Tipo de acto | Acuerdo |
 | Número | STSS-116-2019 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34951 (2019-05-23)\|La Gaceta 34951]] del 2019-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34951 (2019-05-23) - Supervisión de Hidroeléctrica Patuca III +8\|La Gaceta 34951]] del 2019-05-23 |
 | Páginas | A. 25 |
 | Según el sumario de La Gaceta | Acuerdos Nos. STSS-116-2019, 117-2019, 119-2019, 124-2019, 125-2019, 126-2019, 134-2019 |
 

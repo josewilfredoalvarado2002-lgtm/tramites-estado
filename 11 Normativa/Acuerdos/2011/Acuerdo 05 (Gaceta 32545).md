@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 05"
 emisor: "Corte Suprema de Justicia"
 gaceta_numero: 32545
 gaceta_fecha: "2011-06-18"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32545 (2011-06-18)|La Gaceta 32545]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32545 (2011-06-18) - Reglamento Ejecución Presupuestaria Judicial +2|La Gaceta 32545]]"
 paginas: "A. 15 - 20"
 sumario: "Acuerdos Nos.: A-190-2011 y A-200 2011.CORTE SUPREMA DE JUSTICIA: Acuerdo No.05."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110618-32545/download"
@@ -21,7 +21,7 @@ huella: "e5ce0c6290272285"
 | Tipo de acto | Acuerdo |
 | Número | 05 |
 | Emisor | Corte Suprema de Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32545 (2011-06-18)\|La Gaceta 32545]] del 2011-06-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32545 (2011-06-18) - Reglamento Ejecución Presupuestaria Judicial +2\|La Gaceta 32545]] del 2011-06-18 |
 | Páginas | A. 15 - 20 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: A-190-2011 y A-200 2011.CORTE SUPREMA DE JUSTICIA: Acuerdo No.05. |
 

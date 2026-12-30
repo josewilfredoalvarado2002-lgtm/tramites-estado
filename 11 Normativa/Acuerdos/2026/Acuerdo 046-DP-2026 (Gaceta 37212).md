@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 046-DP-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37212
 gaceta_fecha: "2026-08-05"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37212 (2026-08-05)|La Gaceta 37212]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37212 (2026-08-05) - Reglamento del Servicio de Emprendimiento +2|La Gaceta 37212]]"
 paginas: "A. 1 - 18"
 sumario: "Acuerdo Ejecutivo Número 046-DP-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260805-37212/download"
@@ -21,7 +21,7 @@ huella: "fed0f6871af4e6f6"
 | Tipo de acto | Acuerdo |
 | Número | 046-DP-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37212 (2026-08-05)\|La Gaceta 37212]] del 2026-08-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37212 (2026-08-05) - Reglamento del Servicio de Emprendimiento +2\|La Gaceta 37212]] del 2026-08-05 |
 | Páginas | A. 1 - 18 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 046-DP-2026 |
 

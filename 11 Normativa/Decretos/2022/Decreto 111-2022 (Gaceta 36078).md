@@ -6,7 +6,7 @@ titulo: "DECRETO No. 111-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36078
 gaceta_fecha: "2022-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36078 (2022-11-16)|La Gaceta 36078]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36078 (2022-11-16) - Reforma Ley del Cuerpo de Bomberos +4|La Gaceta 36078]]"
 paginas: "A. 3 - 5"
 sumario: "Decretos Nos. 94-2022, 111-2022, 112-2022, 116-2022, 120-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221116-36078/download"
@@ -21,7 +21,7 @@ huella: "78d8ed964ad6c509"
 | Tipo de acto | Decreto |
 | Número | 111-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36078 (2022-11-16)\|La Gaceta 36078]] del 2022-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36078 (2022-11-16) - Reforma Ley del Cuerpo de Bomberos +4\|La Gaceta 36078]] del 2022-11-16 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | Decretos Nos. 94-2022, 111-2022, 112-2022, 116-2022, 120-2022 |
 

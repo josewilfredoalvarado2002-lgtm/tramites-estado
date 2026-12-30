@@ -6,7 +6,7 @@ titulo: "DECRETO No. 62-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34073
 gaceta_fecha: "2016-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34073 (2016-06-30)|La Gaceta 34073]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34073 (2016-06-30) - Ampliación presupuestaria de personal +6|La Gaceta 34073]]"
 paginas: "A. 7 - 8"
 sumario: "Decreto No. 62-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160630-34073/download"
@@ -21,7 +21,7 @@ huella: "227a4951a38c4796"
 | Tipo de acto | Decreto |
 | Número | 62-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34073 (2016-06-30)\|La Gaceta 34073]] del 2016-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34073 (2016-06-30) - Ampliación presupuestaria de personal +6\|La Gaceta 34073]] del 2016-06-30 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 62-2016 |
 

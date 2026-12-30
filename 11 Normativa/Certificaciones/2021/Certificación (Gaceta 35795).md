@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 35795
 gaceta_fecha: "2021-12-11"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35795 (2021-12-11)|La Gaceta 35795]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35795 (2021-12-11) - Plan de Incentivos del Bicentenario +1|La Gaceta 35795]]"
 paginas: "A. 9 - 116"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211211-35795/download"
@@ -21,7 +21,7 @@ huella: "832d32ab66d6e361"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35795 (2021-12-11)\|La Gaceta 35795]] del 2021-12-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35795 (2021-12-11) - Plan de Incentivos del Bicentenario +1\|La Gaceta 35795]] del 2021-12-11 |
 | Páginas | A. 9 - 116 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

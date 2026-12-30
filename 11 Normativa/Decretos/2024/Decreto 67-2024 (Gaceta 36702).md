@@ -6,12 +6,12 @@ titulo: "DECRETO No. 67-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36702
 gaceta_fecha: "2024-11-29"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36702 (2024-11-29)|La Gaceta 36702]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36702 (2024-11-29) - Modelo de Despachos Judiciales Abiertos +2|La Gaceta 36702]]"
 paginas: "A. 10 - 36"
 sumario: "Decreto No. 67-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241129-36702/download"
-extraido: "2026-11-14"
-huella: "505da2cc3f48bcdf"
+extraido: "2026-12-28"
+huella: "df898ebb85ec0843"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 67-2024
@@ -21,7 +21,7 @@ huella: "505da2cc3f48bcdf"
 | Tipo de acto | Decreto |
 | Número | 67-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36702 (2024-11-29)\|La Gaceta 36702]] del 2024-11-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36702 (2024-11-29) - Modelo de Despachos Judiciales Abiertos +2\|La Gaceta 36702]] del 2024-11-29 |
 | Páginas | A. 10 - 36 |
 | Según el sumario de La Gaceta | Decreto No. 67-2024 |
 
@@ -177,7 +177,7 @@ Maquinaria Tipo
 
 EXCAVADORA COMPACTA
 
-Marca John Deere Modelo 26P Nueva Motor Tipo Yanmar 3TNV80F Nivel de emisiones EPA Tier 4 Arreglo 3 cilindros en línea, desplazamiento 1.6l Potencia Bruta 14,9 kW (20,0HP) a 2500 RPM Zapatas de hule de 12 in Cadenas Velocidades (baja) 2,9 km/h (alta) 4.5 km/h De giro 9.1 rpm Freno de giro Aplicado por resorte liberado por presión de aceite Centro cerrado de 2 bombas de desplazamiento variable y una de engranaje fijo Total costo:
+Marca John Deere Modelo 26P Nueva Motor Tipo Yanmar 3TNV80F Nivel de emisiones EPA Tier 4 Arreglo 3 cilindros en línea, desplazamiento 1.6l Potencia Bruta 14,9 kW (20,0HP) a 2500 RPM Zapatas de hule de 12 in Tren de Potencia y Cadenas Velocidades (baja) 2,9 km/h (alta) 4.5 km/h De giro 9.1 rpm Freno de giro Aplicado por resorte liberado por presión de aceite Centro cerrado de 2 bombas de Sistema Hidráulico desplazamiento variable y una de Tipo engranaje fijo Total costo:
 
 $44,000.00 L1,254,880.00
 
@@ -193,7 +193,7 @@ Maquinaria Pesada tipo
 
 MOTONIVELADORA SOBRE ORUGAS
 
-Marca John Deere Modelo 620P Motor Fabricante y modelo Power Tech Plus de 6,8l Tier 3 de la EPA / Etapa III A de la fuera de carretera UE Cilindros 6 Cilindrada 6,8l (414 in3) Potencia del motor Par máximo neto 915 N m (675 lbft) Reserva de Par neto 46% Aspiración turbo alimentada con enfriador de aire de carga Lubricación Filtro enroscable y enfriador integral de caudal completo Tren de Potencia Transmisión directa John Deere, PowerShift Plus TM, cambio sobre la marcha modulado, cambio de Marcha Basado en los Eventos (EBS), pedal de avance gradual.
+Marca John Deere Modelo 620P Motor Fabricante y modelo Power Tech Plus de 6,8l Tier 3 de la EPA / Etapa III A de la Normas de emisiones fuera de carretera UE Cilindros 6 Cilindrada 6,8l (414 in3) Potencia del motor Par máximo neto 915 N m (675 lbft) Reserva de Par neto 46% Aspiración turbo alimentada con enfriador de aire de carga Lubricación Filtro enroscable y enfriador integral de caudal completo Tren de Potencia Transmisión directa John Deere, PowerShift Plus TM, cambio sobre la marcha modulado, cambio de Marcha Basado en los Eventos (EBS), pedal de avance gradual.
 
 Total costo:
 
@@ -407,7 +407,7 @@ Maquinaria Pesada tipo
 
 MOTONIVELADORA SOBRE ORUGAS
 
-Marca John Deere Modelo 620P Motor Fabricante y modelo Power Tech Plus de 6,8l Tier 3 de la EPA / Etapa III A de la fuera de carretera UE Cilindros 6 Cilindrada 6,8l (414 in3) Potencia del motor Par máximo neto 915 N m (675 lbft) Reserva de Par neto 46% Aspiración turbo alimentada con enfriador de aire de carga Lubricación Filtro enroscable y enfriador integral de caudal completo Tren de Potencia Transmisión directa John Deere, PowerShift Plus TM, cambio sobre la marcha modulado, cambio de Marcha Basado en los Eventos (EBS), pedal de avance gradual.
+Marca John Deere Modelo 620P Motor Fabricante y modelo Power Tech Plus de 6,8l Tier 3 de la EPA / Etapa III A de la Normas de emisiones fuera de carretera UE Cilindros 6 Cilindrada 6,8l (414 in3) Potencia del motor Par máximo neto 915 N m (675 lbft) Reserva de Par neto 46% Aspiración turbo alimentada con enfriador de aire de carga Lubricación Filtro enroscable y enfriador integral de caudal completo Tren de Potencia Transmisión directa John Deere, PowerShift Plus TM, cambio sobre la marcha modulado, cambio de Marcha Basado en los Eventos (EBS), pedal de avance gradual.
 
 Total costo:
 
@@ -419,7 +419,17 @@ ARTÍCULO 21.- Exonerar a la MUNICIPALIDAD DE LA CEIBA, DEPARTAMENTO DE ATLÁNTI
 
 A.- Factura Proforma CAMOSA No. 230000014-2024 CAM:
 
-ELEMENTOS DESCRIPCIÓN VOLQUETA MEZCLADORA DE tipo CONCRETO Marca UD Modelo QUESTER CWE 6x4 rigid con mezclador de concreto 8m3 (10.5 y3) Sleeper Cab (Cab- SLP) / Calm White / color Motor GHBE-330Hp turbo intercooler (D8A330) Freno de motor ENGINE COMPRESSION AND EXHAUST BRAKE (EBR-CEB) Tandem axle with hub reduction (RTH2611) / RAT 5.24:1 / CMT Distancia entre ejes 3,700 mm Leaf (FSS-LEAF) 8,000 Kg delantera (tipo / capacidad) Leaf (RSS-LEAF) 26,000 Kg Trasera (tipo / capacidad) 315 litros (Left) Combustible (material / capacidad) Llanta / neumáticos 295 / 80 R22.5 Garantía 1 año sin límite de recorrido mas un año ó 200,000 km para tren de fuerza Mixer LIEBHERR con capacidad de 8m3 (10.5 y3) Total costo:
+ELEMENTOS DESCRIPCIÓN VOLQUETA MEZCLADORA DE
+
+Maquinaria Pesada tipo
+
+CONCRETO
+
+Marca UD Modelo
+
+QUESTER CWE
+
+6x4 rigid con mezclador de concreto 8m3 (10.5 y3) Sleeper Cab (Cab- SLP) / Calm White Cabina / transmisión / color Motor GHBE-330Hp turbo intercooler (D8A330) Freno de motor ENGINE COMPRESSION AND EXHAUST BRAKE (EBR-CEB) Tandem axle with hub reduction Eje trasero / (RTH2611) / RAT 5.24:1 relacion diferencial / CMT Distancia entre ejes 3,700 mm Leaf (FSS-LEAF) 8,000 Kg Suspensión delantera (tipo / capacidad) Leaf (RSS-LEAF) 26,000 Kg Suspensión Trasera (tipo / capacidad) 315 litros (Left) Tanque de Combustible (material / capacidad) Llanta / neumáticos 295 / 80 R22.5 Garantía 1 año sin límite de recorrido mas un año ó 200,000 km para tren de fuerza Mixer LIEBHERR con capacidad de 8m3 (10.5 y3) Total costo:
 
 L3,793,160.00
 
@@ -435,7 +445,7 @@ Maquinaria Pesada tipo
 
 VOLQUETA CON MEZCLADOR DE CONCRETO
 
-Marca UD Modelo QUESTER CWE 6x4 rigid con mezclador de concreto 8m3 (10.5 y3) Sleeper Cab (Cab- SLP) / Calm /color White Motor GHBE-330Hp turbo intercooler (D8A330) ENGINE COMPRESSION AND EXHAUST BRAKE (EBR-CEB) Tandem axle with hub reduction (RTH2611) / RAT 5.24:1 Distancia entre ejes 3,700 mm Leaf (FSS-LEAF) 8,000 Kg (tipo / capacidad) Leaf (RSS-LEAF) 26,000 Kg (tipo / capacidad) 315 litros (Left) Combustible (material / capacidad) Llanta / neumáticos 295 / 80 R22.5 Garantía 1 año sin límite de recorrido mas un año ó 200,000 km para tren de fuerza Mixer LIEBHERR con capacidad de 8m3 (10.5 y3) Total costo:
+Marca UD Modelo QUESTER CWE 6x4 rigid con mezclador de concreto 8m3 (10.5 y3) Sleeper Cab (Cab- SLP) / Calm Cabina / transmisión /color White Motor GHBE-330Hp turbo intercooler (D8A330) ENGINE COMPRESSION AND Freno de motor EXHAUST BRAKE (EBR-CEB) Tandem axle with hub reduction Eje trasero / relacion (RTH2611) / RAT 5.24:1 diferencial / CMT Distancia entre ejes 3,700 mm Leaf (FSS-LEAF) 8,000 Kg Suspensión delantera (tipo / capacidad) Leaf (RSS-LEAF) 26,000 Kg Suspensión Trasera (tipo / capacidad) 315 litros (Left) Tanque de Combustible (material / capacidad) Llanta / neumáticos 295 / 80 R22.5 Garantía 1 año sin límite de recorrido mas un año ó 200,000 km para tren de fuerza Mixer LIEBHERR con capacidad de 8m3 (10.5 y3) Total costo:
 
 L3,793,160.00
 

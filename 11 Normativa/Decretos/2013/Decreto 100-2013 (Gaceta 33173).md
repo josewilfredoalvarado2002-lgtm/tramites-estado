@@ -6,7 +6,7 @@ titulo: "DECRETO No. 100-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33173
 gaceta_fecha: "2013-07-11"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33173 (2013-07-11)|La Gaceta 33173]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33173 (2013-07-11) - Contrato de energía de carbón 130-2012|La Gaceta 33173]]"
 paginas: "A. 1 - 44"
 sumario: "PODER LEGISLATIVO100-2013 Decreta: Aprobar en todas y cada una de sus partes el CONTRATO No.130-2012, PARA EL SUMINISTRO DE ENERGÍA ELÉCTRICA, utilizando como fuente energética el Carbón Mineral, enviado por el Poder Ejecutivo a través de la Secretaría de Estado en los Despachos de Recursos Naturales y Ambiente (SERNA).Decreto No. 98-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130711-33173/download"
@@ -21,7 +21,7 @@ huella: "b3d975c1830cb8a4"
 | Tipo de acto | Decreto |
 | Número | 100-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33173 (2013-07-11)\|La Gaceta 33173]] del 2013-07-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33173 (2013-07-11) - Contrato de energía de carbón 130-2012\|La Gaceta 33173]] del 2013-07-11 |
 | Páginas | A. 1 - 44 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO100-2013 Decreta: Aprobar en todas y cada una de sus partes el CONTRATO No.130-2012, PARA EL SUMINISTRO DE ENERGÍA ELÉCTRICA, utilizando como fuente energética el Carbón Mineral, enviado por el Poder Ejecutivo a través de la Secretaría de Estado en los Despachos de Recursos Naturales y Ambiente (SERNA).Decreto No. 98-2013. |
 

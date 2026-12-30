@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 416-2017"
 emisor: "SECRETARÍA DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34603
 gaceta_fecha: "2018-03-27"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34603 (2018-03-27)|La Gaceta 34603]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34603 (2018-03-27) - Contrato en estanques de cosecha de agua|La Gaceta 34603]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 416-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180327-34603/download"
@@ -21,7 +21,7 @@ huella: "ea47f05d452148cf"
 | Tipo de acto | Acuerdo |
 | Número | 416-2017 |
 | Emisor | SECRETARÍA DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34603 (2018-03-27)\|La Gaceta 34603]] del 2018-03-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34603 (2018-03-27) - Contrato en estanques de cosecha de agua\|La Gaceta 34603]] del 2018-03-27 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 416-2017 |
 

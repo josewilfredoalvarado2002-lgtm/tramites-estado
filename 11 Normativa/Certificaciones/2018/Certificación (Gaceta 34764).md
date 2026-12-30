@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 34764
 gaceta_fecha: "2018-10-09"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34764 (2018-10-09)|La Gaceta 34764]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34764 (2018-10-09) - Delegaciones del Fiscal General +1|La Gaceta 34764]]"
 paginas: "A. 6 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181009-34764/download"
@@ -21,7 +21,7 @@ huella: "0671e27345b5d433"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34764 (2018-10-09)\|La Gaceta 34764]] del 2018-10-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34764 (2018-10-09) - Delegaciones del Fiscal General +1\|La Gaceta 34764]] del 2018-10-09 |
 | Páginas | A. 6 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

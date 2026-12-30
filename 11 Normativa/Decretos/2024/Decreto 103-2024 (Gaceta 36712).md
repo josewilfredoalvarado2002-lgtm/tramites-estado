@@ -6,7 +6,7 @@ titulo: "DECRETO No. 103-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36712
 gaceta_fecha: "2024-12-11"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36712 (2024-12-11)|La Gaceta 36712]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36712 (2024-12-11) - Ascensos en la Policía Nacional|La Gaceta 36712]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 103-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241211-36712/download"
@@ -21,7 +21,7 @@ huella: "a01b88c594ffe038"
 | Tipo de acto | Decreto |
 | Número | 103-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36712 (2024-12-11)\|La Gaceta 36712]] del 2024-12-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36712 (2024-12-11) - Ascensos en la Policía Nacional\|La Gaceta 36712]] del 2024-12-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 103-2024 |
 

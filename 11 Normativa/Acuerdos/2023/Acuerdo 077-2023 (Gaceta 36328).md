@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No.077-2023"
 emisor: "Secretaría de Estado en el Desacho de Desarrollo Económico"
 gaceta_numero: 36328
 gaceta_fecha: "2023-09-07"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36328 (2023-09-07)|La Gaceta 36328]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36328 (2023-09-07) - Delegación, Regional Nor-Occidental|La Gaceta 36328]]"
 paginas: "A. 1 - 76"
 sumario: "Acuerdo Ministerial No. 077-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230907-36328/download"
@@ -21,7 +21,7 @@ huella: "87bcac7def6e04ba"
 | Tipo de acto | Acuerdo |
 | Número | 077-2023 |
 | Emisor | Secretaría de Estado en el Desacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36328 (2023-09-07)\|La Gaceta 36328]] del 2023-09-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36328 (2023-09-07) - Delegación, Regional Nor-Occidental\|La Gaceta 36328]] del 2023-09-07 |
 | Páginas | A. 1 - 76 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 077-2023 |
 

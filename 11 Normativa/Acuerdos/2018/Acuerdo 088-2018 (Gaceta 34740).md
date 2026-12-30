@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 088-2018"
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 34740
 gaceta_fecha: "2018-09-08"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34740 (2018-09-08)|La Gaceta 34740]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34740 (2018-09-08) - Licencias de importación de cebolla|La Gaceta 34740]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo número 088-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180908-34740/download"
@@ -21,7 +21,7 @@ huella: "c6ad08e39eefd934"
 | Tipo de acto | Acuerdo |
 | Número | 088-2018 |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34740 (2018-09-08)\|La Gaceta 34740]] del 2018-09-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34740 (2018-09-08) - Licencias de importación de cebolla\|La Gaceta 34740]] del 2018-09-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo número 088-2018 |
 

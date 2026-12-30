@@ -6,7 +6,7 @@ titulo: "ACUERDO OPCE No. 018-2026"
 emisor: "No consta en la fuente"
 gaceta_numero: 37256
 gaceta_fecha: "2026-09-26"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37256 (2026-09-26)|La Gaceta 37256]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37256 (2026-09-26) - Ley contra Terrorismo, Maras y Pandillas +8|La Gaceta 37256]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260926-37256/download"
@@ -21,7 +21,7 @@ huella: "068c434a46fa87af"
 | Tipo de acto | Acuerdo |
 | Número | 018-2026 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37256 (2026-09-26)\|La Gaceta 37256]] del 2026-09-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37256 (2026-09-26) - Ley contra Terrorismo, Maras y Pandillas +8\|La Gaceta 37256]] del 2026-09-26 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

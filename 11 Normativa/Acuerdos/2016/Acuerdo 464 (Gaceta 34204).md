@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 464"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34204
 gaceta_fecha: "2016-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34204 (2016-12-05)|La Gaceta 34204]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34204 (2016-12-05) - Contrato 114-2014 de energía +3|La Gaceta 34204]]"
 paginas: "A. 64"
 sumario: "Decreto No. 84-2016; SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdos Nos. 487-2016, 488-2016; SECRETARÍA DE FINANZAS: Acuerdo No. 464"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161205-34204/download"
@@ -21,7 +21,7 @@ huella: "b43cefb32821516a"
 | Tipo de acto | Acuerdo |
 | Número | 464 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34204 (2016-12-05)\|La Gaceta 34204]] del 2016-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34204 (2016-12-05) - Contrato 114-2014 de energía +3\|La Gaceta 34204]] del 2016-12-05 |
 | Páginas | A. 64 |
 | Según el sumario de La Gaceta | Decreto No. 84-2016; SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdos Nos. 487-2016, 488-2016; SECRETARÍA DE FINANZAS: Acuerdo No. 464 |
 

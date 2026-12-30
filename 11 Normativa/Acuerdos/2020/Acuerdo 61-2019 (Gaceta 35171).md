@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 61-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35171
 gaceta_fecha: "2020-02-10"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35171 (2020-02-10)|La Gaceta 35171]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35171 (2020-02-10) - Emergencia Sanitaria Nacional +8|La Gaceta 35171]]"
 paginas: "A. 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200210-35171/download"
@@ -21,7 +21,7 @@ huella: "752beeab4473f123"
 | Tipo de acto | Acuerdo |
 | Número | 61-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35171 (2020-02-10)\|La Gaceta 35171]] del 2020-02-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35171 (2020-02-10) - Emergencia Sanitaria Nacional +8\|La Gaceta 35171]] del 2020-02-10 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

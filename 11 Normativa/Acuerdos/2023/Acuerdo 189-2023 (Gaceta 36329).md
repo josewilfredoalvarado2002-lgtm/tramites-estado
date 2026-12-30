@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 189-2023"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36329
 gaceta_fecha: "2023-09-08"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36329 (2023-09-08)|La Gaceta 36329]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36329 (2023-09-08) - Proyecto de Presupuesto General 2024 +10|La Gaceta 36329]]"
 paginas: "A. 16 - 17"
 sumario: "Decretos Ejecutivos NúmerosPCM 38-2023, PCM 39-2023, Acuerdos Ejecutivos Nos. 93-2023, 188-2023,189-2023, 197-2023."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230908-36329/download"
@@ -21,7 +21,7 @@ huella: "f710bff759bb5dce"
 | Tipo de acto | Acuerdo |
 | Número | 189-2023 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36329 (2023-09-08)\|La Gaceta 36329]] del 2023-09-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36329 (2023-09-08) - Proyecto de Presupuesto General 2024 +10\|La Gaceta 36329]] del 2023-09-08 |
 | Páginas | A. 16 - 17 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos NúmerosPCM 38-2023, PCM 39-2023, Acuerdos Ejecutivos Nos. 93-2023, 188-2023,189-2023, 197-2023. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 142-2020"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35429
 gaceta_fecha: "2020-11-14"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35429 (2020-11-14)|La Gaceta 35429]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35429 (2020-11-14) - Ley de Asistencia Humanitaria Internacional +2|La Gaceta 35429]]"
 paginas: "A. 16 - 20"
 sumario: "Acuerdo No. 142-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201114-35429/download"
@@ -21,7 +21,7 @@ huella: "7ad44351882c1cac"
 | Tipo de acto | Acuerdo |
 | Número | 142-2020 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35429 (2020-11-14)\|La Gaceta 35429]] del 2020-11-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35429 (2020-11-14) - Ley de Asistencia Humanitaria Internacional +2\|La Gaceta 35429]] del 2020-11-14 |
 | Páginas | A. 16 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 142-2020 |
 

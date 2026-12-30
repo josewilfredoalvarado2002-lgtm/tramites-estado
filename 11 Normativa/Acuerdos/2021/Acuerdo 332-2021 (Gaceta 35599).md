@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 332-2021"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA (DINAF)"
 gaceta_numero: 35599
 gaceta_fecha: "2021-05-14"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35599 (2021-05-14)|La Gaceta 35599]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35599 (2021-05-14) - Reforma Ley Elecciones Primarias 2021 +5|La Gaceta 35599]]"
 paginas: "A. 8 - 9"
 sumario: "Acuerdo No. 332-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210514-35599/download"
@@ -21,7 +21,7 @@ huella: "59072d49d91fd0e6"
 | Tipo de acto | Acuerdo |
 | Número | 332-2021 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA (DINAF) |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35599 (2021-05-14)\|La Gaceta 35599]] del 2021-05-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35599 (2021-05-14) - Reforma Ley Elecciones Primarias 2021 +5\|La Gaceta 35599]] del 2021-05-14 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Acuerdo No. 332-2021 |
 

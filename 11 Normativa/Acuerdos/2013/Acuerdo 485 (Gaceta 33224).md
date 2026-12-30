@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 485"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33224
 gaceta_fecha: "2013-09-09"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33224 (2013-09-09)|La Gaceta 33224]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33224 (2013-09-09) - Anulación Acuerdo Ejecutivo 372-2013 +4|La Gaceta 33224]]"
 paginas: "A. 22 - 24"
 sumario: "Acuerdos Nos.: 190, 190-A, 450-2013 268.Acuerdos Ejecutivos Nos. 450-2013 y 485."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130909-33224/download"
@@ -21,7 +21,7 @@ huella: "a95b3f8b8c622439"
 | Tipo de acto | Acuerdo |
 | Número | 485 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33224 (2013-09-09)\|La Gaceta 33224]] del 2013-09-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33224 (2013-09-09) - Anulación Acuerdo Ejecutivo 372-2013 +4\|La Gaceta 33224]] del 2013-09-09 |
 | Páginas | A. 22 - 24 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 190, 190-A, 450-2013 268.Acuerdos Ejecutivos Nos. 450-2013 y 485. |
 

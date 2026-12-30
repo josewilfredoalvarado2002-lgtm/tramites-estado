@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 15-2016"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33979
 gaceta_fecha: "2016-03-08"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33979 (2016-03-08)|La Gaceta 33979]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33979 (2016-03-08) - Dirección Policial de Investigaciones +3|La Gaceta 33979]]"
 paginas: "A. 5"
 sumario: "Acuerdos Nos. 15-2016, 16-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160308-33979/download"
@@ -21,7 +21,7 @@ huella: "93f15e9a6290bfc6"
 | Tipo de acto | Acuerdo |
 | Número | 15-2016 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33979 (2016-03-08)\|La Gaceta 33979]] del 2016-03-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33979 (2016-03-08) - Dirección Policial de Investigaciones +3\|La Gaceta 33979]] del 2016-03-08 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 15-2016, 16-2016 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 018-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37168
 gaceta_fecha: "2026-06-15"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37168 (2026-06-15)|La Gaceta 37168]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37168 (2026-06-15) - Estructura Oficina de Comercio Exterior +3|La Gaceta 37168]]"
 paginas: "A. 8 - 14"
 sumario: "Acuerdo Ejecutivo Número 037-DP-2026Decretos Ejecutivos Números 017-2026, 018-2026,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260615-37168/download"
@@ -21,7 +21,7 @@ huella: "04b543bd906456a5"
 | Tipo de acto | Decreto |
 | Número | 018-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37168 (2026-06-15)\|La Gaceta 37168]] del 2026-06-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37168 (2026-06-15) - Estructura Oficina de Comercio Exterior +3\|La Gaceta 37168]] del 2026-06-15 |
 | Páginas | A. 8 - 14 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 037-DP-2026Decretos Ejecutivos Números 017-2026, 018-2026, |
 

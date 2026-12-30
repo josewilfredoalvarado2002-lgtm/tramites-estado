@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 0837"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32993
 gaceta_fecha: "2012-12-06"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32993 (2012-12-06)|La Gaceta 32993]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32993 (2012-12-06) - Préstamo del BCIE +3|La Gaceta 32993]]"
 paginas: "A. 2"
 sumario: "Acuerdos Ejecutivos Nos.: 0828 y 0837."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121206-32993/download"
@@ -21,7 +21,7 @@ huella: "3b9dce0c93246c31"
 | Tipo de acto | Acuerdo |
 | Número | 0837 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32993 (2012-12-06)\|La Gaceta 32993]] del 2012-12-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32993 (2012-12-06) - Préstamo del BCIE +3\|La Gaceta 32993]] del 2012-12-06 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 0828 y 0837. |
 

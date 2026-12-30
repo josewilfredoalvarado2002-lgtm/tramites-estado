@@ -6,7 +6,7 @@ titulo: "DECRETO No. 74-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32873
 gaceta_fecha: "2012-07-16"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32873 (2012-07-16)|La Gaceta 32873]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32873 (2012-07-16) - Reforma Código Penal, artículo 333-A +2|La Gaceta 32873]]"
 paginas: "A. 3 - 4"
 sumario: "Decretos Nos.: 49-2012, 68-2012 y 74-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120716-32873/download"
@@ -21,7 +21,7 @@ huella: "66cbbf76a97850e7"
 | Tipo de acto | Decreto |
 | Número | 74-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32873 (2012-07-16)\|La Gaceta 32873]] del 2012-07-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32873 (2012-07-16) - Reforma Código Penal, artículo 333-A +2\|La Gaceta 32873]] del 2012-07-16 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos.: 49-2012, 68-2012 y 74-2012. |
 

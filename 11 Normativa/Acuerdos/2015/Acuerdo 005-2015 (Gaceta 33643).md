@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 005-2015"
 emisor: "Dirección General de la"
 gaceta_numero: 33643
 gaceta_fecha: "2015-01-28"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33643 (2015-01-28)|La Gaceta 33643]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33643 (2015-01-28) - Acuerdo Marco de la Cadena de Aguacate +1|La Gaceta 33643]]"
 paginas: "A. 12"
 sumario: "Acuerdo No. 005-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150128-33643/download"
@@ -21,7 +21,7 @@ huella: "bf0e2b614f9f9783"
 | Tipo de acto | Acuerdo |
 | Número | 005-2015 |
 | Emisor | Dirección General de la |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33643 (2015-01-28)\|La Gaceta 33643]] del 2015-01-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33643 (2015-01-28) - Acuerdo Marco de la Cadena de Aguacate +1\|La Gaceta 33643]] del 2015-01-28 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 005-2015. |
 

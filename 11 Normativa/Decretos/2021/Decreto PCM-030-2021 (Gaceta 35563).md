@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-030-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35563
 gaceta_fecha: "2021-04-06"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35563 (2021-04-06)|La Gaceta 35563]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35563 (2021-04-06) - Reforma Reglamento Ley de Cooperativas +2|La Gaceta 35563]]"
 paginas: "A. 12 - 16"
 sumario: "Decreto Ejecutivo número PCM-030-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210406-35563/download"
@@ -21,7 +21,7 @@ huella: "a9604dd0755a179f"
 | Tipo de acto | Decreto |
 | Número | PCM-030-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35563 (2021-04-06)\|La Gaceta 35563]] del 2021-04-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35563 (2021-04-06) - Reforma Reglamento Ley de Cooperativas +2\|La Gaceta 35563]] del 2021-04-06 |
 | Páginas | A. 12 - 16 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-030-2021 |
 

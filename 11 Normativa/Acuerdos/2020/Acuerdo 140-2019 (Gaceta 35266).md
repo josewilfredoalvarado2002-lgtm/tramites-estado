@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 140-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35266
 gaceta_fecha: "2020-05-28"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35266 (2020-05-28)|La Gaceta 35266]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35266 (2020-05-28) - Nombramientos y cancelaciones (6)|La Gaceta 35266]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos. 138-2019, 140-2019, 151-2019, 152-2019, 34-A-2020, 34-B-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200528-35266/download"
@@ -21,7 +21,7 @@ huella: "003dedf637a3ad31"
 | Tipo de acto | Acuerdo |
 | Número | 140-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35266 (2020-05-28)\|La Gaceta 35266]] del 2020-05-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35266 (2020-05-28) - Nombramientos y cancelaciones (6)\|La Gaceta 35266]] del 2020-05-28 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 138-2019, 140-2019, 151-2019, 152-2019, 34-A-2020, 34-B-2020 |
 

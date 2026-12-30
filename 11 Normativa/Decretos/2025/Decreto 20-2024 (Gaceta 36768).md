@@ -6,7 +6,7 @@ titulo: "DECRETO No. 20-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36768
 gaceta_fecha: "2025-02-17"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36768 (2025-02-17)|La Gaceta 36768]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36768 (2025-02-17) - Refugio de Vida Silvestre Suyapa +2|La Gaceta 36768]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Nos. 20-2024, 57-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250217-36768/download"
@@ -21,7 +21,7 @@ huella: "41baae372232066e"
 | Tipo de acto | Decreto |
 | Número | 20-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36768 (2025-02-17)\|La Gaceta 36768]] del 2025-02-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36768 (2025-02-17) - Refugio de Vida Silvestre Suyapa +2\|La Gaceta 36768]] del 2025-02-17 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos. 20-2024, 57-2024 |
 

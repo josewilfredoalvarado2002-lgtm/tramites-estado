@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 179-2017"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 34379
 gaceta_fecha: "2017-07-01"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34379 (2017-07-01)|La Gaceta 34379]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34379 (2017-07-01) - Contratos de embalses de agua (4)|La Gaceta 34379]]"
 paginas: "A. 10 - 14"
 sumario: "Acuerdos Nos. 162-2017, 163-2017, 179-2017, 180-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170701-34379/download"
@@ -21,7 +21,7 @@ huella: "ad0e28143dfd15b5"
 | Tipo de acto | Acuerdo |
 | Número | 179-2017 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34379 (2017-07-01)\|La Gaceta 34379]] del 2017-07-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34379 (2017-07-01) - Contratos de embalses de agua (4)\|La Gaceta 34379]] del 2017-07-01 |
 | Páginas | A. 10 - 14 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 162-2017, 163-2017, 179-2017, 180-2017 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 03-2013"
 emisor: "Presidencia de la República"
 gaceta_numero: 33046
 gaceta_fecha: "2013-02-08"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33046 (2013-02-08)|La Gaceta 33046]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33046 (2013-02-08) - Reforma Decreto Ejecutivo 02-2013 +1|La Gaceta 33046]]"
 paginas: "A. 2 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130208-33046/download"
@@ -21,7 +21,7 @@ huella: "e925d1cb389753d2"
 | Tipo de acto | Decreto |
 | Número | 03-2013 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33046 (2013-02-08)\|La Gaceta 33046]] del 2013-02-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33046 (2013-02-08) - Reforma Decreto Ejecutivo 02-2013 +1\|La Gaceta 33046]] del 2013-02-08 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

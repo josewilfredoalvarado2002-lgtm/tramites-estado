@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Poder Legislativo"
 gaceta_numero: 36158
 gaceta_fecha: "2023-02-17"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36158 (2023-02-17)|La Gaceta 36158]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36158 (2023-02-17) - Elección de Magistrados de la CSJ +15|La Gaceta 36158]]"
 paginas: "A. 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230217-36158/download"
@@ -21,7 +21,7 @@ huella: "212bc08f533ee665"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36158 (2023-02-17)\|La Gaceta 36158]] del 2023-02-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36158 (2023-02-17) - Elección de Magistrados de la CSJ +15\|La Gaceta 36158]] del 2023-02-17 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

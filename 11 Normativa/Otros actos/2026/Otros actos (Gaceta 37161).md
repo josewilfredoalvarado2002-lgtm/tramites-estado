@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Ministerial N.º367-2026; Certi
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE RECURSOS NATURALES Y AMBIENTE (SERNA)"
 gaceta_numero: 37161
 gaceta_fecha: "2026-06-06"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37161 (2026-06-06)|La Gaceta 37161]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37161 (2026-06-06) - Delegación en Secretario General|La Gaceta 37161]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo Ministerial N.º367-2026; Certificaciones, Resoluciones CD-89-14-05/2026, CD-90-14-05/2026; AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260606-37161/download"
-extraido: "2026-11-14"
-huella: "d26deddfd9b97184"
+extraido: "2026-12-28"
+huella: "3233f30a24b3c1aa"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo Ministerial N.º367-2026; Certificaciones, Resoluciones CD-89-14-05/2026, CD-90-14-05/2026; AVANCE
@@ -21,7 +21,7 @@ huella: "d26deddfd9b97184"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE RECURSOS NATURALES Y AMBIENTE (SERNA) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37161 (2026-06-06)\|La Gaceta 37161]] del 2026-06-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37161 (2026-06-06) - Delegación en Secretario General\|La Gaceta 37161]] del 2026-06-06 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial N.º367-2026; Certificaciones, Resoluciones CD-89-14-05/2026, CD-90-14-05/2026; AVANCE |
 
@@ -32,8 +32,6 @@ Secretaría de Estado en los Despachos de Recursos Naturales y Ambiente (SERNA) 
 CONSIDERANDO: De conformidad con los principios de eficiencia, eficacia, celeridad y desconcentración administrativa que rigen la función pública, es necesario optimizar la gestión interna de esta Secretaría de Estado.
 
 CONSIDERANDO: Es facultad de los Secretarios de Estado, emitir acuerdos en asuntos de su competencia, así como aquellas decisiones de carácter particular que se adopten fuera de los procedimientos en que los particulares intervengan como parte interesada.
-
-AVANCE
 
 CONSIDERANDO: Que los artículos 33 y 36 numeral 19 de la Ley General de la Administración Pública facultan a los Secretarios de Estado a delegar en el Secretario General de su dependencia, cualquiera de sus atribuciones.
 
@@ -447,7 +445,9 @@ CAPÍTULO II DEL COMITÉ DE ACTIVOS, PASIVOS E INVERSIONES
 
 #### Artículo 6
 
-Artículo 6. El Comité, quedará conformado de la siguiente manera: del Banhprovi Cargo en Comité Condición en Votación 1 Presidente Ejecutivo Presidente del Comité Con voz y voto 2 Gerente Miembro Con voz y voto 3 Subgerente de Operaciones 4 Consejero Propietario Invitado Eventual Con voz y sin voto 5 Jefe Departamento de Finanzas 6 Asesor de la Presidencia Invitado Permanente Con voz y sin voto 7 Subgerente de Negocios Invitado Permanente Invitado Permanente Con voz y sin voto Cartera Invitado Permanente Con voz y sin voto Riesgos 10 Jefe Departamento Jurídico Invitado Permanente Con voz y sin voto
+Artículo 6. El Comité, quedará conformado de la siguiente manera: del Banhprovi Cargo en Comité Condición en No.
+
+Cargo en Estructura Votación 1 Presidente Ejecutivo Presidente del Comité Con voz y voto 2 Gerente Miembro Con voz y voto 3 Subgerente de Operaciones Miembro Con voz y voto 4 Consejero Propietario Invitado Eventual Con voz y sin voto 5 Jefe Departamento de Finanzas Secretario Con voz y sin voto 6 Asesor de la Presidencia Invitado Permanente Con voz y sin voto 7 Subgerente de Negocios Invitado Con voz y sin voto Permanente Invitado Permanente Con voz y sin voto 8 Jefe Departamento de Cartera Invitado Permanente Con voz y sin voto 9 Jefe Departamento de Riesgos 10 Jefe Departamento Jurídico Invitado Permanente Con voz y sin voto
 
 CAPÍTULO III DE LOS MIEMBROS DEL COMITÉ DE ACTIVOS, PASIVOS E INVERSIONES
 

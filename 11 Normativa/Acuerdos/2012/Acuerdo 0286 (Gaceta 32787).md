@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0286"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32787
 gaceta_fecha: "2012-03-31"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32787 (2012-03-31)|La Gaceta 32787]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32787 (2012-03-31) - Derogación Acuerdo 1788-2011 de Finanzas +2|La Gaceta 32787]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 1343-2011, 0326 y 0286."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120331-32787/download"
@@ -21,7 +21,7 @@ huella: "8ae798ae25fccfbe"
 | Tipo de acto | Acuerdo |
 | Número | 0286 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32787 (2012-03-31)\|La Gaceta 32787]] del 2012-03-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32787 (2012-03-31) - Derogación Acuerdo 1788-2011 de Finanzas +2\|La Gaceta 32787]] del 2012-03-31 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 1343-2011, 0326 y 0286. |
 

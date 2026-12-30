@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 128-2022"
 emisor: "DIRECCIÓN DE LA NIÑEZ, ADOLESCENCIA Y FAMILIA"
 gaceta_numero: 35886
 gaceta_fecha: "2022-03-30"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35886 (2022-03-30)|La Gaceta 35886]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35886 (2022-03-30) - Delegaciones (8)|La Gaceta 35886]]"
 paginas: "A. 5 - 7"
 sumario: "Acuerdos Ejecutivos de Delegación Nos. 125-2022, 126-2022,Acuerdos Nos. 128-2022, 130-2022, 132-2022, 133-2022, 134-2022, 135-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220330-35886/download"
@@ -21,7 +21,7 @@ huella: "ba2e84f50a83e613"
 | Tipo de acto | Acuerdo |
 | Número | 128-2022 |
 | Emisor | DIRECCIÓN DE LA NIÑEZ, ADOLESCENCIA Y FAMILIA |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35886 (2022-03-30)\|La Gaceta 35886]] del 2022-03-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35886 (2022-03-30) - Delegaciones (8)\|La Gaceta 35886]] del 2022-03-30 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos de Delegación Nos. 125-2022, 126-2022,Acuerdos Nos. 128-2022, 130-2022, 132-2022, 133-2022, 134-2022, 135-2022 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 001-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35819
 gaceta_fecha: "2022-01-11"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35819 (2022-01-11)|La Gaceta 35819]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35819 (2022-01-11) - Reglamento Comisión Escalafón Diplomático +3|La Gaceta 35819]]"
 paginas: "A. 25 - 31"
 sumario: "Decreto Ejecutivo número PCM-001-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220111-35819/download"
@@ -21,7 +21,7 @@ huella: "2e5fd9aa2e8cc0bc"
 | Tipo de acto | Decreto |
 | Número | PCM-001-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35819 (2022-01-11)\|La Gaceta 35819]] del 2022-01-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35819 (2022-01-11) - Reglamento Comisión Escalafón Diplomático +3\|La Gaceta 35819]] del 2022-01-11 |
 | Páginas | A. 25 - 31 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-001-2022 |
 

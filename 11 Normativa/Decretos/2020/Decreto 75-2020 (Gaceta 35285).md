@@ -6,7 +6,7 @@ titulo: "DECRETO No. 75-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35285
 gaceta_fecha: "2020-06-16"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35285 (2020-06-16)|La Gaceta 35285]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35285 (2020-06-16) - Prórroga Interventora Penitenciaria +2|La Gaceta 35285]]"
 paginas: "A. 9 - 16"
 sumario: "Decreto No. 75-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200616-35285/download"
@@ -21,7 +21,7 @@ huella: "8a82e3dc54b8b650"
 | Tipo de acto | Decreto |
 | Número | 75-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35285 (2020-06-16)\|La Gaceta 35285]] del 2020-06-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35285 (2020-06-16) - Prórroga Interventora Penitenciaria +2\|La Gaceta 35285]] del 2020-06-16 |
 | Páginas | A. 9 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 75-2020 |
 

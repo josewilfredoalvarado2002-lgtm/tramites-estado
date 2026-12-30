@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 879-SEDESOL-2026"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Social"
 gaceta_numero: 37317
 gaceta_fecha: "2026-12-10"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37317 (2026-12-10)|La Gaceta 37317]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37317 (2026-12-10) - Contratación directa del SAR +11|La Gaceta 37317]]"
 paginas: "A. 37 - 48"
 sumario: "Acuerdo Ministerial No. 879-SEDESOL-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261210-37317/download"
@@ -21,7 +21,7 @@ huella: "2e9d519f90231ea7"
 | Tipo de acto | Acuerdo |
 | Número | 879-SEDESOL-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Social |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37317 (2026-12-10)\|La Gaceta 37317]] del 2026-12-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37317 (2026-12-10) - Contratación directa del SAR +11\|La Gaceta 37317]] del 2026-12-10 |
 | Páginas | A. 37 - 48 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 879-SEDESOL-2026 |
 

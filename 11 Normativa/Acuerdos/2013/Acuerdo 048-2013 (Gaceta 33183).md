@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 048-2013"
 emisor: "Secretaría de Estado en el Despacho de Cultura, Artes y Deportes"
 gaceta_numero: 33183
 gaceta_fecha: "2013-07-23"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33183 (2013-07-23)|La Gaceta 33183]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33183 (2013-07-23) - Sanciones por no informar a la DEI +2|La Gaceta 33183]]"
 paginas: "A. 1"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130723-33183/download"
@@ -21,7 +21,7 @@ huella: "0cf0e28fa02137a6"
 | Tipo de acto | Acuerdo |
 | Número | 048-2013 |
 | Emisor | Secretaría de Estado en el Despacho de Cultura, Artes y Deportes |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33183 (2013-07-23)\|La Gaceta 33183]] del 2013-07-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33183 (2013-07-23) - Sanciones por no informar a la DEI +2\|La Gaceta 33183]] del 2013-07-23 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

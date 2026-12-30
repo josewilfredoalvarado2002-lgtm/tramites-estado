@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 35814
 gaceta_fecha: "2022-01-05"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35814 (2022-01-05)|La Gaceta 35814]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35814 (2022-01-05) - Reforma Manual para la Transparencia +3|La Gaceta 35814]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220105-35814/download"
@@ -21,7 +21,7 @@ huella: "ac024f99af2983de"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35814 (2022-01-05)\|La Gaceta 35814]] del 2022-01-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35814 (2022-01-05) - Reforma Manual para la Transparencia +3\|La Gaceta 35814]] del 2022-01-05 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

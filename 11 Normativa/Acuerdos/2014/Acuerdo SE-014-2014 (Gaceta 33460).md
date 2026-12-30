@@ -6,7 +6,7 @@ titulo: "ACUERDO SE-014-2014"
 emisor: "Instituto de Acceso a la Información Pública"
 gaceta_numero: 33460
 gaceta_fecha: "2014-06-23"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33460 (2014-06-23)|La Gaceta 33460]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33460 (2014-06-23) - Derogación parcial Reglamento Transporte +1|La Gaceta 33460]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo SE-014-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140623-33460/download"
@@ -21,7 +21,7 @@ huella: "1a07fbd9fc970c4a"
 | Tipo de acto | Acuerdo |
 | Número | SE-014-2014 |
 | Emisor | Instituto de Acceso a la Información Pública |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33460 (2014-06-23)\|La Gaceta 33460]] del 2014-06-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33460 (2014-06-23) - Derogación parcial Reglamento Transporte +1\|La Gaceta 33460]] del 2014-06-23 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo SE-014-2014. |
 

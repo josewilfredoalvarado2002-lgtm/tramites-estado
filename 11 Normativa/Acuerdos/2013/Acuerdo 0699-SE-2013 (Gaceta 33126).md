@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0699-SE-2013"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33126
 gaceta_fecha: "2013-05-17"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33126 (2013-05-17)|La Gaceta 33126]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33126 (2013-05-17) - Reforma Código Procesal Penal, artículo 184 +3|La Gaceta 33126]]"
 paginas: "A. 8 - 20"
 sumario: "Acuerdos Nos.: 0699-SE-2013 y 0700-SE2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130517-33126/download"
@@ -21,7 +21,7 @@ huella: "1e1def3c266cd84f"
 | Tipo de acto | Acuerdo |
 | Número | 0699-SE-2013 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33126 (2013-05-17)\|La Gaceta 33126]] del 2013-05-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33126 (2013-05-17) - Reforma Código Procesal Penal, artículo 184 +3\|La Gaceta 33126]] del 2013-05-17 |
 | Páginas | A. 8 - 20 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 0699-SE-2013 y 0700-SE2013. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0552-SE-2021"
 emisor: "Secretaría de Educación"
 gaceta_numero: 35706
 gaceta_fecha: "2021-09-02"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35706 (2021-09-02)|La Gaceta 35706]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35706 (2021-09-02) - Reglamento Comité de Riesgo Aduanero +3|La Gaceta 35706]]"
 paginas: "A. 25 - 44"
 sumario: "Acuerdo Ejecutivo No. 0552-SE-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210902-35706/download"
@@ -21,7 +21,7 @@ huella: "961318c48dcc91db"
 | Tipo de acto | Acuerdo |
 | Número | 0552-SE-2021 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35706 (2021-09-02)\|La Gaceta 35706]] del 2021-09-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35706 (2021-09-02) - Reglamento Comité de Riesgo Aduanero +3\|La Gaceta 35706]] del 2021-09-02 |
 | Páginas | A. 25 - 44 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 0552-SE-2021 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 127-2022"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36165
 gaceta_fecha: "2023-02-25"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36165 (2023-02-25)|La Gaceta 36165]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36165 (2023-02-25) - Contrato de semáforos, sistema BTR|La Gaceta 36165]]"
 paginas: "A. 1 - 992"
 sumario: "Decreto No. 127-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230225-36165/download"
@@ -21,7 +21,7 @@ huella: "43d2b0aa7c7e65e4"
 | Tipo de acto | Decreto |
 | Número | 127-2022 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36165 (2023-02-25)\|La Gaceta 36165]] del 2023-02-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36165 (2023-02-25) - Contrato de semáforos, sistema BTR\|La Gaceta 36165]] del 2023-02-25 |
 | Páginas | A. 1 - 992 |
 | Según el sumario de La Gaceta | Decreto No. 127-2022 |
 

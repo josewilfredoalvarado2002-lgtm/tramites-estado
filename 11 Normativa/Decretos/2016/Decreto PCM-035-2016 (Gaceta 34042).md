@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-035-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34042
 gaceta_fecha: "2016-05-25"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34042 (2016-05-25)|La Gaceta 34042]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34042 (2016-05-25) - Fase II del Proyecto Patuca III +1|La Gaceta 34042]]"
 paginas: "A. 4 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160525-34042/download"
@@ -21,7 +21,7 @@ huella: "5d8f9b366845678b"
 | Tipo de acto | Decreto |
 | Número | PCM-035-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34042 (2016-05-25)\|La Gaceta 34042]] del 2016-05-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34042 (2016-05-25) - Fase II del Proyecto Patuca III +1\|La Gaceta 34042]] del 2016-05-25 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

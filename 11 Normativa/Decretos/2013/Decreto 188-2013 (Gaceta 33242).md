@@ -6,7 +6,7 @@ titulo: "DECRETO No. 188-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33242
 gaceta_fecha: "2013-09-30"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33242 (2013-09-30)|La Gaceta 33242]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33242 (2013-09-30) - Reglamento de Encefalopatía Bovina +3|La Gaceta 33242]]"
 paginas: "A. 7 - 17"
 sumario: "188-2013 Decreta: Aprobar en todas y cada una de sus partes LA MODIFICACION No. 5 AL CONTRATO DE CONSTRUCCION DELPROYECTO: PAVIMENTACION DE LA CARRETERA CATACAMAS – RÍO TINTO."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130930-33242/download"
@@ -21,7 +21,7 @@ huella: "92eb3204dac09778"
 | Tipo de acto | Decreto |
 | Número | 188-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33242 (2013-09-30)\|La Gaceta 33242]] del 2013-09-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33242 (2013-09-30) - Reglamento de Encefalopatía Bovina +3\|La Gaceta 33242]] del 2013-09-30 |
 | Páginas | A. 7 - 17 |
 | Según el sumario de La Gaceta | 188-2013 Decreta: Aprobar en todas y cada una de sus partes LA MODIFICACION No. 5 AL CONTRATO DE CONSTRUCCION DELPROYECTO: PAVIMENTACION DE LA CARRETERA CATACAMAS – RÍO TINTO. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 556-A"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34662
 gaceta_fecha: "2018-06-09"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34662 (2018-06-09)|La Gaceta 34662]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34662 (2018-06-09) - Delegaciones (2)|La Gaceta 34662]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdos Nos. 302-2018, 556-A"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180609-34662/download"
@@ -21,7 +21,7 @@ huella: "a3f48cd0a73fd48f"
 | Tipo de acto | Acuerdo |
 | Número | 556-A |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34662 (2018-06-09)\|La Gaceta 34662]] del 2018-06-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34662 (2018-06-09) - Delegaciones (2)\|La Gaceta 34662]] del 2018-06-09 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 302-2018, 556-A |
 

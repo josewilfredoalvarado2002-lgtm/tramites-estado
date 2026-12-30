@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM-062-2017.
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34455
 gaceta_fecha: "2017-09-29"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34455 (2017-09-29)|La Gaceta 34455]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34455 (2017-09-29) - Fondo para Renovación de Cilindros|La Gaceta 34455]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto Ejecutivo Número PCM-062-2017.; Decreto No. 93-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170929-34455/download"
-extraido: "2026-11-15"
-huella: "eb67167f51535277"
+extraido: "2026-12-28"
+huella: "7d0fe7c239c5eb5a"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM-062-2017.; Decreto No. 93-2017.
@@ -21,15 +21,13 @@ huella: "eb67167f51535277"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34455 (2017-09-29)\|La Gaceta 34455]] del 2017-09-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34455 (2017-09-29) - Fondo para Renovación de Cilindros\|La Gaceta 34455]] del 2017-09-29 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-062-2017.; Decreto No. 93-2017. |
 
 ## Texto
 
-decreto ejecutivo número pcm-062-2017
-
-EL PRESIDENTE DE LA REPÚBLICA EN CONSEJO DE SECRETARIOS DE ESTADO,
+Poder Ejecutivo decreto ejecutivo número pcm-062-2017 EL PRESIDENTE DE LA REPÚBLICA EN CONSEJO DE SECRETARIOS DE ESTADO,
 
 CONSIDERANDO: Que el Gobierno de la República mediante Decreto Legislativo No. 94 del 28 de abril de 1983 y su Reglamento, está facultado para revisar la estructura de precios de los combustibles derivados del petróleo conforme a las variables externas e internas con el objeto de facilitar el suministro, almacenamiento y distribución de los combustibles derivados del petróleo.
 

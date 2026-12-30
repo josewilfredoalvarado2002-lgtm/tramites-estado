@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 91-2019"
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 35087
 gaceta_fecha: "2019-11-01"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35087 (2019-11-01)|La Gaceta 35087]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35087 (2019-11-01) - Resoluciones del COMIECO|La Gaceta 35087]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial No. 91-2019."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191101-35087/download"
@@ -21,7 +21,7 @@ huella: "7a022aac36d15969"
 | Tipo de acto | Acuerdo |
 | Número | 91-2019 |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35087 (2019-11-01)\|La Gaceta 35087]] del 2019-11-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35087 (2019-11-01) - Resoluciones del COMIECO\|La Gaceta 35087]] del 2019-11-01 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 91-2019. |
 

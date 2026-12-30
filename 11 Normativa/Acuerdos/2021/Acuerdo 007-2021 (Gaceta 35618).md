@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 007-2021"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 35618
 gaceta_fecha: "2021-06-04"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35618 (2021-06-04)|La Gaceta 35618]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35618 (2021-06-04) - Préstamo BCIE 2271 +2|La Gaceta 35618]]"
 paginas: "A. 49 - 51"
 sumario: "Acuerdo Ejecutivo número 007-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210604-35618/download"
@@ -21,7 +21,7 @@ huella: "3eae08f8d4c5802e"
 | Tipo de acto | Acuerdo |
 | Número | 007-2021 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35618 (2021-06-04)\|La Gaceta 35618]] del 2021-06-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35618 (2021-06-04) - Préstamo BCIE 2271 +2\|La Gaceta 35618]] del 2021-06-04 |
 | Páginas | A. 49 - 51 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 007-2021 |
 

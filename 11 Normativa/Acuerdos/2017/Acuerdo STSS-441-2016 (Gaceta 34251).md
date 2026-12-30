@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-441-2016"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 34251
 gaceta_fecha: "2017-01-28"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34251 (2017-01-28)|La Gaceta 34251]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34251 (2017-01-28) - Reforma Reglamento sobre Trabajo Infantil +2|La Gaceta 34251]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo No. STSS-441-2016 A. 1-6"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170128-34251/download"
@@ -21,7 +21,7 @@ huella: "31e8ef14b7d28180"
 | Tipo de acto | Acuerdo |
 | Número | STSS-441-2016 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34251 (2017-01-28)\|La Gaceta 34251]] del 2017-01-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34251 (2017-01-28) - Reforma Reglamento sobre Trabajo Infantil +2\|La Gaceta 34251]] del 2017-01-28 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo No. STSS-441-2016 A. 1-6 |
 

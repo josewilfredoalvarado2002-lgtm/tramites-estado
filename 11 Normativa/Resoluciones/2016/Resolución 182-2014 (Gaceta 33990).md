@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: ECRETARÍA DE DERECHOS HUMANOS, JUSTIC
 emisor: "No consta en la fuente"
 gaceta_numero: 33990
 gaceta_fecha: "2016-03-21"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33990 (2016-03-21)|La Gaceta 33990]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33990 (2016-03-21) - Personalidad agua El Cortés y Potrerillos|La Gaceta 33990]]"
 paginas: "A. 1 - 8"
 sumario: "ECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN.Resolución No. 182-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160321-33990/download"
@@ -21,7 +21,7 @@ huella: "54a28fbad5844da2"
 | Tipo de acto | Resolución |
 | Número | 182-2014 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33990 (2016-03-21)\|La Gaceta 33990]] del 2016-03-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33990 (2016-03-21) - Personalidad agua El Cortés y Potrerillos\|La Gaceta 33990]] del 2016-03-21 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | ECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN.Resolución No. 182-2014 |
 

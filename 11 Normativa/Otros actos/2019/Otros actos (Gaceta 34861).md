@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34861
 gaceta_fecha: "2019-02-02"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34861 (2019-02-02)|La Gaceta 34861]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34861 (2019-02-02) - Normativa de Recolección de Datos, SAPP +1|La Gaceta 34861]]"
 paginas: "A. 1 - 23"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190202-34861/download"
-extraido: "2026-11-15"
-huella: "5618d6413c2e5595"
+extraido: "2026-12-28"
+huella: "931587acc8ad072a"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,17 +21,13 @@ huella: "5618d6413c2e5595"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34861 (2019-02-02)\|La Gaceta 34861]] del 2019-02-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34861 (2019-02-02) - Normativa de Recolección de Datos, SAPP +1\|La Gaceta 34861]] del 2019-02-02 |
 | Páginas | A. 1 - 23 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
 
-ACTA No. 074-SAPP/20/11/2018
-
-ACUERDO NÚMERO DOS (2)
-
-VISTO, el antecedente que acredita el cumplimiento del requisito establecido en el artículo 81 del Reglamento de la Ley de Promoción de la Alianza Público Privada, de publicar en la página WEB la “Normativa del Sistema de Recolección de Datos de la Superintendencia de Alianza Público Privada (SRD-SAPP)” con el fin de recibir los comentarios y sugerencias de los interesados, Normativa que contiene disposiciones de obligatorio cumplimiento para que los Agentes sujetos a la competencia Regulatoria de la Superintendencia transfieran al Sistema de Informática de la Superintendencia, la información generada en sus operaciones; los Superintendentes considerando que los comentarios y sugerencias que fueron expresados por los interesados en el término de la publicación no tienen carácter vinculante ni dan lugar al inicio de un procedimiento administrativo, aplicando lo dispuesto en el numeral 8 del artículo 23 de la Ley de Promoción de la Alianza Público Privada y artículo 84 de su Reglamento General, por unanimidad
+Superintendencia de Alianza Público Privada ACTA No. 074-SAPP/20/11/2018 ACUERDO NÚMERO DOS (2) VISTO, el antecedente que acredita el cumplimiento del requisito establecido en el artículo 81 del Reglamento de la Ley de Promoción de la Alianza Público Privada, de publicar en la página WEB la “Normativa del Sistema de Recolección de Datos de la Superintendencia de Alianza Público Privada (SRD-SAPP)” con el fin de recibir los comentarios y sugerencias de los interesados, Normativa que contiene disposiciones de obligatorio cumplimiento para que los Agentes sujetos a la competencia Regulatoria de la Superintendencia transfieran al Sistema de Informática de la Superintendencia, la información generada en sus operaciones; los Superintendentes considerando que los comentarios y sugerencias que fueron expresados por los interesados en el término de la publicación no tienen carácter vinculante ni dan lugar al inicio de un procedimiento administrativo, aplicando lo dispuesto en el numeral 8 del artículo 23 de la Ley de Promoción de la Alianza Público Privada y artículo 84 de su Reglamento General, por unanimidad
 
 ACUERDAN: Primero.- APROBAR la siguiente “NORMATIVA DEL SISTEMA DE RECOLECCIÓN DE DATOS DE LA SUPERINTENDENCIA DE ALIANZA PUBLICO PRIVADA (SRD-SAPP)”:
 

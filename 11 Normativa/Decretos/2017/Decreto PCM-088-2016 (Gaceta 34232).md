@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-088-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34232
 gaceta_fecha: "2017-01-06"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34232 (2017-01-06)|La Gaceta 34232]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34232 (2017-01-06) - Expropiación Colonia San Juan del Norte +1|La Gaceta 34232]]"
 paginas: "A. 4 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170106-34232/download"
@@ -21,7 +21,7 @@ huella: "8eb74a4bf0956aa9"
 | Tipo de acto | Decreto |
 | Número | PCM-088-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34232 (2017-01-06)\|La Gaceta 34232]] del 2017-01-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34232 (2017-01-06) - Expropiación Colonia San Juan del Norte +1\|La Gaceta 34232]] del 2017-01-06 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

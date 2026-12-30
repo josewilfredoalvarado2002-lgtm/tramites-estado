@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 3735-SE-2024"
 emisor: "Secretaría de Estado en el Despacho de Educación"
 gaceta_numero: 36733
 gaceta_fecha: "2025-01-07"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36733 (2025-01-07)|La Gaceta 36733]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36733 (2025-01-07) - Reforma Acuerdo 1801-SE-2022, Matrícula +2|La Gaceta 36733]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Nos. 3735-SE-2024, 4235-SE-2024, 4655-SE-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250107-36733/download"
@@ -21,7 +21,7 @@ huella: "a72064acfade5961"
 | Tipo de acto | Acuerdo |
 | Número | 3735-SE-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36733 (2025-01-07)\|La Gaceta 36733]] del 2025-01-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36733 (2025-01-07) - Reforma Acuerdo 1801-SE-2022, Matrícula +2\|La Gaceta 36733]] del 2025-01-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 3735-SE-2024, 4235-SE-2024, 4655-SE-2024 |
 

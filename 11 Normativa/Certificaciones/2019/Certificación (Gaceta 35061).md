@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35061
 gaceta_fecha: "2019-09-28"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35061 (2019-09-28)|La Gaceta 35061]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35061 (2019-09-28) - Personalidad agua El Tránsito, Ocotepeque|La Gaceta 35061]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190928-35061/download"
@@ -21,7 +21,7 @@ huella: "d46e1d148b5a65ef"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35061 (2019-09-28)\|La Gaceta 35061]] del 2019-09-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35061 (2019-09-28) - Personalidad agua El Tránsito, Ocotepeque\|La Gaceta 35061]] del 2019-09-28 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

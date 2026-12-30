@@ -6,7 +6,7 @@ titulo: "DECRETO No. 190-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37263
 gaceta_fecha: "2026-10-06"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37263 (2026-10-06)|La Gaceta 37263]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37263 (2026-10-06) - Acuerdo Internacional del Café de 2022 +1|La Gaceta 37263]]"
 paginas: "A. 1 - 33"
 sumario: "Decretos Nos. 190-2026, 207-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261006-37263/download"
@@ -21,7 +21,7 @@ huella: "10b08224bb53b593"
 | Tipo de acto | Decreto |
 | Número | 190-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37263 (2026-10-06)\|La Gaceta 37263]] del 2026-10-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37263 (2026-10-06) - Acuerdo Internacional del Café de 2022 +1\|La Gaceta 37263]] del 2026-10-06 |
 | Páginas | A. 1 - 33 |
 | Según el sumario de La Gaceta | Decretos Nos. 190-2026, 207-2026 |
 

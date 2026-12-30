@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-005-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33379
 gaceta_fecha: "2014-03-14"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33379 (2014-03-14)|La Gaceta 33379]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33379 (2014-03-14) - Interpretación sobre seguridad privada +2|La Gaceta 33379]]"
 paginas: "A. 4 - 8"
 sumario: "Decreto Ejecutivo Número PCM-005-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140314-33379/download"
@@ -21,7 +21,7 @@ huella: "382365cc03c910e4"
 | Tipo de acto | Decreto |
 | Número | PCM-005-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33379 (2014-03-14)\|La Gaceta 33379]] del 2014-03-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33379 (2014-03-14) - Interpretación sobre seguridad privada +2\|La Gaceta 33379]] del 2014-03-14 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-005-2014. |
 

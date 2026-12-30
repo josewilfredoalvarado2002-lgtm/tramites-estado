@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 32673
 gaceta_fecha: "2011-11-19"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32673 (2011-11-19)|La Gaceta 32673]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32673 (2011-11-19) - Personalidad jurídica Iglesia Peniel|La Gaceta 32673]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111119-32673/download"
@@ -21,7 +21,7 @@ huella: "5b517f3c1234eccc"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32673 (2011-11-19)\|La Gaceta 32673]] del 2011-11-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32673 (2011-11-19) - Personalidad jurídica Iglesia Peniel\|La Gaceta 32673]] del 2011-11-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

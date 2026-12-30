@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 017-2020"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 35541
 gaceta_fecha: "2021-03-11"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35541 (2021-03-11)|La Gaceta 35541]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35541 (2021-03-11) - Comisión de Revisión Agrícola del Tratado +1|La Gaceta 35541]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo número 017-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210311-35541/download"
@@ -21,7 +21,7 @@ huella: "9bee9c0693efcb46"
 | Tipo de acto | Acuerdo |
 | Número | 017-2020 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35541 (2021-03-11)\|La Gaceta 35541]] del 2021-03-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35541 (2021-03-11) - Comisión de Revisión Agrícola del Tratado +1\|La Gaceta 35541]] del 2021-03-11 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo número 017-2020 |
 

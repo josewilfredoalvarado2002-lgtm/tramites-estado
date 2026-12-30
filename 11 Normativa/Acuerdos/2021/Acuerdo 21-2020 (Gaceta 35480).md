@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "21/2020"
 titulo: "ACUERDO No.21/2020.- Sesión No.3873 del 28 de diciembre"
-emisor: "BANCO CENTRAL DE HONDURAS"
+emisor: "Banco Central de Honduras"
 gaceta_numero: 35480
 gaceta_fecha: "2021-01-07"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35480 (2021-01-07)|La Gaceta 35480]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35480 (2021-01-07) - Reforma Reglamento Fondo de Garantía|La Gaceta 35480]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo No. 21/2020."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210107-35480/download"
-extraido: "2026-11-14"
-huella: "44e98283c0aab791"
+extraido: "2026-12-28"
+huella: "6aaaea9cb7307f7b"
 ---
 <!-- portal:inicio -->
 # ACUERDO No.21/2020.- Sesión No.3873 del 28 de diciembre
@@ -20,8 +20,8 @@ huella: "44e98283c0aab791"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 21/2020 |
-| Emisor | BANCO CENTRAL DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35480 (2021-01-07)\|La Gaceta 35480]] del 2021-01-07 |
+| Emisor | Banco Central de Honduras |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35480 (2021-01-07) - Reforma Reglamento Fondo de Garantía\|La Gaceta 35480]] del 2021-01-07 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 21/2020. |
 
@@ -649,9 +649,9 @@ HUGO DANIEL HERRERA CARDONA
 
 Secretario La EMPRESA NACIONAL DE ARTES GRÁFICAS le ofrece los siguientes servicios:
 
-24 17
+13 24 17
 
-TARJETAS DE PRESENTACIÓN FOLLETOS TRIFOLIOS FORMAS CONTINUAS AFICHES FACTURAS CARÁTULAS DE ESCRITURAS CALENDARIOS EMPASTES DE LIBROS REVISTAS.
+TARJETAS DE PRESENTACIÓN LIBROS FOLLETOS TRIFOLIOS FORMAS CONTINUAS AFICHES FACTURAS CARÁTULAS DE ESCRITURAS CALENDARIOS EMPASTES DE LIBROS REVISTAS.
 
 ## Fuente
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 212-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34940
 gaceta_fecha: "2019-05-10"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34940 (2019-05-10)|La Gaceta 34940]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34940 (2019-05-10) - Código Penal +2|La Gaceta 34940]]"
 paginas: "A. 141"
 sumario: "Acuerdo No. 212-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190510-34940/download"
@@ -21,7 +21,7 @@ huella: "8bf90b7e2ee02dfe"
 | Tipo de acto | Acuerdo |
 | Número | 212-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34940 (2019-05-10)\|La Gaceta 34940]] del 2019-05-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34940 (2019-05-10) - Código Penal +2\|La Gaceta 34940]] del 2019-05-10 |
 | Páginas | A. 141 |
 | Según el sumario de La Gaceta | Acuerdo No. 212-2018 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 103-2025"
 emisor: "Secretaría de Estado en los Despachos de Desarrollo Económico"
 gaceta_numero: 36966
 gaceta_fecha: "2025-10-13"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36966 (2025-10-13)|La Gaceta 36966]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36966 (2025-10-13) - Plataforma SOL, exportación de frijol +2|La Gaceta 36966]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdos Ministeriales Nos. 101-2025,102-2025, 103-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251013-36966/download"
@@ -21,7 +21,7 @@ huella: "10df14df57a25eaa"
 | Tipo de acto | Acuerdo |
 | Número | 103-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36966 (2025-10-13)\|La Gaceta 36966]] del 2025-10-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36966 (2025-10-13) - Plataforma SOL, exportación de frijol +2\|La Gaceta 36966]] del 2025-10-13 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 101-2025,102-2025, 103-2025 |
 

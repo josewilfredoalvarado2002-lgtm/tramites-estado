@@ -6,7 +6,7 @@ titulo: "ACUERDO DE DELEGACIÓN No. 300-DINAF-2023"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA (DINAF)"
 gaceta_numero: 36360
 gaceta_fecha: "2023-10-17"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36360 (2023-10-17)|La Gaceta 36360]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36360 (2023-10-17) - Derogación de acuerdo de delegación +3|La Gaceta 36360]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdos de Delegación Nos. 297-A-DINAF-2023, 300-DINAF-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231017-36360/download"
@@ -21,7 +21,7 @@ huella: "320cdbc2d8a6624b"
 | Tipo de acto | Acuerdo |
 | Número | 300-DINAF-2023 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA (DINAF) |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36360 (2023-10-17)\|La Gaceta 36360]] del 2023-10-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36360 (2023-10-17) - Derogación de acuerdo de delegación +3\|La Gaceta 36360]] del 2023-10-17 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdos de Delegación Nos. 297-A-DINAF-2023, 300-DINAF-2023 |
 

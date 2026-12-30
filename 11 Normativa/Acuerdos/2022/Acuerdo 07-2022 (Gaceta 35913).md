@@ -6,7 +6,7 @@ titulo: "ACUERDO No.07/2022.- Sesión No.3964 del 7 de abril"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35913
 gaceta_fecha: "2022-05-03"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35913 (2022-05-03)|La Gaceta 35913]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35913 (2022-05-03) - Reglamento de Fondos de Bomberos +3|La Gaceta 35913]]"
 paginas: "A. 2 - 8"
 sumario: "Acuerdo No. 07/2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220503-35913/download"
@@ -21,7 +21,7 @@ huella: "f4a1f87f5e9c763c"
 | Tipo de acto | Acuerdo |
 | Número | 07/2022 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35913 (2022-05-03)\|La Gaceta 35913]] del 2022-05-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35913 (2022-05-03) - Reglamento de Fondos de Bomberos +3\|La Gaceta 35913]] del 2022-05-03 |
 | Páginas | A. 2 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 07/2022 |
 

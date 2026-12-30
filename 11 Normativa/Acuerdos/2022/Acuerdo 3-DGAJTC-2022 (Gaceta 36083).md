@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 3-DGAJTC-2022"
 emisor: "Secretaría de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 36083
 gaceta_fecha: "2022-11-22"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36083 (2022-11-22)|La Gaceta 36083]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36083 (2022-11-22) - Ley de la Ruta Maya +2|La Gaceta 36083]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ejecutivo No. 3-DGAJTC-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221122-36083/download"
@@ -21,7 +21,7 @@ huella: "bc6ee679f8e1ebe3"
 | Tipo de acto | Acuerdo |
 | Número | 3-DGAJTC-2022 |
 | Emisor | Secretaría de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36083 (2022-11-22)\|La Gaceta 36083]] del 2022-11-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36083 (2022-11-22) - Ley de la Ruta Maya +2\|La Gaceta 36083]] del 2022-11-22 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 3-DGAJTC-2022 |
 

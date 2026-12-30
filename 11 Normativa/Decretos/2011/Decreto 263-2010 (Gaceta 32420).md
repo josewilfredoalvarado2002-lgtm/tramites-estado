@@ -6,7 +6,7 @@ titulo: "DECRETO No. 263-2010"
 emisor: "Poder Legislativo"
 gaceta_numero: 32420
 gaceta_fecha: "2011-01-19"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32420 (2011-01-19)|La Gaceta 32420]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32420 (2011-01-19) - Reforma Ley de la CNBS +4|La Gaceta 32420]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos.: 263-2010, 265-2010 y 267-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110119-32420/download"
@@ -21,7 +21,7 @@ huella: "b2ce13e0a0803f96"
 | Tipo de acto | Decreto |
 | Número | 263-2010 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32420 (2011-01-19)\|La Gaceta 32420]] del 2011-01-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32420 (2011-01-19) - Reforma Ley de la CNBS +4\|La Gaceta 32420]] del 2011-01-19 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos.: 263-2010, 265-2010 y 267-2010. |
 

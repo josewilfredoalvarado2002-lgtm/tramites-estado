@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 294-2021"
 emisor: "Dirección de Niñez Adolescencia y Familia"
 gaceta_numero: 35554
 gaceta_fecha: "2021-03-25"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35554 (2021-03-25)|La Gaceta 35554]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35554 (2021-03-25) - Documentos digitales en la SIECA +3|La Gaceta 35554]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdos Nos. 293-2021, 294-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210325-35554/download"
@@ -21,7 +21,7 @@ huella: "a8b3d6b2a68756e0"
 | Tipo de acto | Acuerdo |
 | Número | 294-2021 |
 | Emisor | Dirección de Niñez Adolescencia y Familia |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35554 (2021-03-25)\|La Gaceta 35554]] del 2021-03-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35554 (2021-03-25) - Documentos digitales en la SIECA +3\|La Gaceta 35554]] del 2021-03-25 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 293-2021, 294-2021 |
 

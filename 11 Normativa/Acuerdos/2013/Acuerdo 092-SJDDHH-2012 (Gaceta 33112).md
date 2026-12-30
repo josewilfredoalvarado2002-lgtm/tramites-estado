@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 092-SJDDHH-2012"
 emisor: "Secretaría de Estado en los Despachos de Justicia y Derechos Humanos"
 gaceta_numero: 33112
 gaceta_fecha: "2013-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33112 (2013-04-30)|La Gaceta 33112]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33112 (2013-04-30) - Reglamento Técnico del pollo congelado +5|La Gaceta 33112]]"
 paginas: "A. 7 - 8"
 sumario: "Transcripción de Acuerdos Ejecutivos Números: 002-SJDH-2013, 092-SJDDHH-2012, 003-SJDH-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130430-33112/download"
@@ -21,7 +21,7 @@ huella: "40deb1f9c5f54ba7"
 | Tipo de acto | Acuerdo |
 | Número | 092-SJDDHH-2012 |
 | Emisor | Secretaría de Estado en los Despachos de Justicia y Derechos Humanos |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33112 (2013-04-30)\|La Gaceta 33112]] del 2013-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33112 (2013-04-30) - Reglamento Técnico del pollo congelado +5\|La Gaceta 33112]] del 2013-04-30 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Transcripción de Acuerdos Ejecutivos Números: 002-SJDH-2013, 092-SJDDHH-2012, 003-SJDH-2013. |
 

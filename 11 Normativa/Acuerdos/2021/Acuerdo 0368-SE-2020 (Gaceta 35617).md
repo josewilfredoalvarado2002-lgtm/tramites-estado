@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0368-SE-2020"
 emisor: "Secretaría de Educación"
 gaceta_numero: 35617
 gaceta_fecha: "2021-06-03"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35617 (2021-06-03)|La Gaceta 35617]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35617 (2021-06-03) - Financiamiento del Banco Mundial +4|La Gaceta 35617]]"
 paginas: "A. 5 - 16"
 sumario: "Acuerdo No. 0368-SE-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210603-35617/download"
@@ -21,7 +21,7 @@ huella: "352cdc973decf489"
 | Tipo de acto | Acuerdo |
 | Número | 0368-SE-2020 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35617 (2021-06-03)\|La Gaceta 35617]] del 2021-06-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35617 (2021-06-03) - Financiamiento del Banco Mundial +4\|La Gaceta 35617]] del 2021-06-03 |
 | Páginas | A. 5 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 0368-SE-2020 |
 

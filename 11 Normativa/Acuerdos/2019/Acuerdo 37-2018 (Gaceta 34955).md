@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 37-2018"
 emisor: "SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 34955
 gaceta_fecha: "2019-05-28"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34955 (2019-05-28)|La Gaceta 34955]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34955 (2019-05-28) - Aeronaves de Brasil para Defensa +14|La Gaceta 34955]]"
 paginas: "A. 1"
 sumario: "Acuerdos Nos. 37-2018, 38-2018, 39-2018, 40-2018, 40-A-2018, 41-2018, 42-2018, 45-2018, 46-2018, 47-2018, 92-2018, 107-2018, 211-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190528-34955/download"
@@ -21,7 +21,7 @@ huella: "18dd732fda7172ae"
 | Tipo de acto | Acuerdo |
 | Número | 37-2018 |
 | Emisor | SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34955 (2019-05-28)\|La Gaceta 34955]] del 2019-05-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34955 (2019-05-28) - Aeronaves de Brasil para Defensa +14\|La Gaceta 34955]] del 2019-05-28 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 37-2018, 38-2018, 39-2018, 40-2018, 40-A-2018, 41-2018, 42-2018, 45-2018, 46-2018, 47-2018, 92-2018, 107-2018, 211-2018 |
 

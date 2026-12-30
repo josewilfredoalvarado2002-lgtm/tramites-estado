@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO No. 015-2018"
 emisor: "Secretaría de Coordinación General de Gobierno"
 gaceta_numero: 34884
 gaceta_fecha: "2019-03-01"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34884 (2019-03-01)|La Gaceta 34884]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34884 (2019-03-01) - Reglamento Especial de Tarifas Mínimas +5|La Gaceta 34884]]"
 paginas: "A. 5 - 10"
 sumario: "Decreto Ejecutivo No. 015-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190301-34884/download"
@@ -21,7 +21,7 @@ huella: "5227e736a9173586"
 | Tipo de acto | Decreto |
 | Número | 015-2018 |
 | Emisor | Secretaría de Coordinación General de Gobierno |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34884 (2019-03-01)\|La Gaceta 34884]] del 2019-03-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34884 (2019-03-01) - Reglamento Especial de Tarifas Mínimas +5\|La Gaceta 34884]] del 2019-03-01 |
 | Páginas | A. 5 - 10 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo No. 015-2018 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 02-2015"
 emisor: "PODER JUDICIAL"
 gaceta_numero: 33792
 gaceta_fecha: "2015-07-27"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33792 (2015-07-27)|La Gaceta 33792]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33792 (2015-07-27) - Interpretación Reglamento de la Judicatura +2|La Gaceta 33792]]"
 paginas: "A. 23 - 24"
 sumario: "Acuerdo No. 02-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150727-33792/download"
@@ -21,7 +21,7 @@ huella: "c9b9657d9e15d0ec"
 | Tipo de acto | Acuerdo |
 | Número | 02-2015 |
 | Emisor | PODER JUDICIAL |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33792 (2015-07-27)\|La Gaceta 33792]] del 2015-07-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33792 (2015-07-27) - Interpretación Reglamento de la Judicatura +2\|La Gaceta 33792]] del 2015-07-27 |
 | Páginas | A. 23 - 24 |
 | Según el sumario de La Gaceta | Acuerdo No. 02-2015. |
 

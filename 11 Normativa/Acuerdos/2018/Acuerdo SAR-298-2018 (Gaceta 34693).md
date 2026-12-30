@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-298-2018"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 34693
 gaceta_fecha: "2018-07-16"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34693 (2018-07-16)|La Gaceta 34693]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34693 (2018-07-16) - Reforma Reglamento Ley de Camaricultura +1|La Gaceta 34693]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ejecutivo No. 007-2018; SERVICIO DE ADMINISTRACIÓN DE RENTAS: Acuerdo número SAR-298-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180716-34693/download"
@@ -21,7 +21,7 @@ huella: "6260529c3b752a60"
 | Tipo de acto | Acuerdo |
 | Número | SAR-298-2018 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34693 (2018-07-16)\|La Gaceta 34693]] del 2018-07-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34693 (2018-07-16) - Reforma Reglamento Ley de Camaricultura +1\|La Gaceta 34693]] del 2018-07-16 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 007-2018; SERVICIO DE ADMINISTRACIÓN DE RENTAS: Acuerdo número SAR-298-2018 |
 

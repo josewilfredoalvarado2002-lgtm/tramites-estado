@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-139-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35471
 gaceta_fecha: "2020-12-28"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35471 (2020-12-28)|La Gaceta 35471]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35471 (2020-12-28) - Reforma Código Tributario +5|La Gaceta 35471]]"
 paginas: "A. 7 - 10"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201228-35471/download"
@@ -21,7 +21,7 @@ huella: "f47563398e8532b9"
 | Tipo de acto | Decreto |
 | Número | PCM-139-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35471 (2020-12-28)\|La Gaceta 35471]] del 2020-12-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35471 (2020-12-28) - Reforma Código Tributario +5\|La Gaceta 35471]] del 2020-12-28 |
 | Páginas | A. 7 - 10 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

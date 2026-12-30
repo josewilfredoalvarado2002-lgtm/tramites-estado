@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1041-SE-11"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33137
 gaceta_fecha: "2013-05-30"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33137 (2013-05-30)|La Gaceta 33137]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33137 (2013-05-30) - Préstamo BCIE 2101 +3|La Gaceta 33137]]"
 paginas: "A. 31"
 sumario: "Acuerdo No. 1041-SE-11."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130530-33137/download"
@@ -21,7 +21,7 @@ huella: "64442f6c001fa69e"
 | Tipo de acto | Acuerdo |
 | Número | 1041-SE-11 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33137 (2013-05-30)\|La Gaceta 33137]] del 2013-05-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33137 (2013-05-30) - Préstamo BCIE 2101 +3\|La Gaceta 33137]] del 2013-05-30 |
 | Páginas | A. 31 |
 | Según el sumario de La Gaceta | Acuerdo No. 1041-SE-11. |
 

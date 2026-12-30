@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 052-SEN-2021"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 35799
 gaceta_fecha: "2021-12-16"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35799 (2021-12-16)|La Gaceta 35799]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35799 (2021-12-16) - Derogación Acuerdo INHGEOMIN 23-10-2021 +4|La Gaceta 35799]]"
 paginas: "A. 4 - 6"
 sumario: "Acuerdos Nos. 051-SEN-2021, 052-SEN-2021, SEN-091-2021,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211216-35799/download"
@@ -21,7 +21,7 @@ huella: "5db16a058b16f113"
 | Tipo de acto | Acuerdo |
 | Número | 052-SEN-2021 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35799 (2021-12-16)\|La Gaceta 35799]] del 2021-12-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35799 (2021-12-16) - Derogación Acuerdo INHGEOMIN 23-10-2021 +4\|La Gaceta 35799]] del 2021-12-16 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 051-SEN-2021, 052-SEN-2021, SEN-091-2021, |
 

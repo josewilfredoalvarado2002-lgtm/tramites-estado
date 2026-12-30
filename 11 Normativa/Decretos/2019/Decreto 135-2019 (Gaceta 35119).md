@@ -6,7 +6,7 @@ titulo: "DECRETO No. 135-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35119
 gaceta_fecha: "2019-12-09"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35119 (2019-12-09)|La Gaceta 35119]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35119 (2019-12-09) - Contratación directa de la CREE +1|La Gaceta 35119]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 135-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191209-35119/download"
@@ -21,7 +21,7 @@ huella: "1dc0e145227f68b9"
 | Tipo de acto | Decreto |
 | Número | 135-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35119 (2019-12-09)\|La Gaceta 35119]] del 2019-12-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35119 (2019-12-09) - Contratación directa de la CREE +1\|La Gaceta 35119]] del 2019-12-09 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 135-2019 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-039-2012"
 emisor: "Presidencia de la República"
 gaceta_numero: 32957
 gaceta_fecha: "2012-10-25"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32957 (2012-10-25)|La Gaceta 32957]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32957 (2012-10-25) - Vehículos del Estado para el TSE +6|La Gaceta 32957]]"
 paginas: "A. 4 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121025-32957/download"
@@ -21,7 +21,7 @@ huella: "27e05346361c452b"
 | Tipo de acto | Decreto |
 | Número | PCM-039-2012 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32957 (2012-10-25)\|La Gaceta 32957]] del 2012-10-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32957 (2012-10-25) - Vehículos del Estado para el TSE +6\|La Gaceta 32957]] del 2012-10-25 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

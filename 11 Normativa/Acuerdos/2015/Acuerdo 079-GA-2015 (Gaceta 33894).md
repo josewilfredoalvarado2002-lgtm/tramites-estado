@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 079-GA/2015"
 emisor: "Secretaría de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 33894
 gaceta_fecha: "2015-11-27"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33894 (2015-11-27)|La Gaceta 33894]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33894 (2015-11-27) - Reforma Reglamento Mercado de Divisas +2|La Gaceta 33894]]"
 paginas: "A. 14"
 sumario: "Acuerdo No. 079-GA/2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151127-33894/download"
@@ -21,7 +21,7 @@ huella: "7d58576202216717"
 | Tipo de acto | Acuerdo |
 | Número | 079-GA/2015 |
 | Emisor | Secretaría de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33894 (2015-11-27)\|La Gaceta 33894]] del 2015-11-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33894 (2015-11-27) - Reforma Reglamento Mercado de Divisas +2\|La Gaceta 33894]] del 2015-11-27 |
 | Páginas | A. 14 |
 | Según el sumario de La Gaceta | Acuerdo No. 079-GA/2015. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO SDN No. 082-2021"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 35803
 gaceta_fecha: "2021-12-21"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35803 (2021-12-21)|La Gaceta 35803]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35803 (2021-12-21) - Reforma Decreto PCM-082-2021, EXPO 2020 +2|La Gaceta 35803]]"
 paginas: "A. 16"
 sumario: "Acuerdo SDN No. 082-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211221-35803/download"
@@ -21,7 +21,7 @@ huella: "e567b218ceac273b"
 | Tipo de acto | Acuerdo |
 | Número | 082-2021 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35803 (2021-12-21)\|La Gaceta 35803]] del 2021-12-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35803 (2021-12-21) - Reforma Decreto PCM-082-2021, EXPO 2020 +2\|La Gaceta 35803]] del 2021-12-21 |
 | Páginas | A. 16 |
 | Según el sumario de La Gaceta | Acuerdo SDN No. 082-2021 |
 

@@ -5,12 +5,12 @@ numero: "116-2017"
 titulo: "ACUERDO MINISTERIAL No. 116-2017"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34501
-gaceta_fecha: "2017-10-25"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34501 (2017-10-25)|La Gaceta 34501]]"
+gaceta_fecha: "2017-11-25"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34501 (2017-11-25) - Resoluciones del COMIECO +2|La Gaceta 34501]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdos Ministeriales Nos. 114-2017, 115-2017, 116-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171025-34501/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "2317d5b40d1a5392"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "2317d5b40d1a5392"
 | Tipo de acto | Acuerdo |
 | Número | 116-2017 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34501 (2017-10-25)\|La Gaceta 34501]] del 2017-10-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34501 (2017-11-25) - Resoluciones del COMIECO +2\|La Gaceta 34501]] del 2017-11-25 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 114-2017, 115-2017, 116-2017 |
 
@@ -91,7 +91,7 @@ La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus client
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34501 del 2017-10-25, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171025-34501/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34501 del 2017-11-25, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171025-34501/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

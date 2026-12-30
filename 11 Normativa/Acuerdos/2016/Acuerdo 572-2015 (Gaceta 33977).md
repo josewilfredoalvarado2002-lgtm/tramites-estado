@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 572-2015"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33977
 gaceta_fecha: "2016-03-05"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33977 (2016-03-05)|La Gaceta 33977]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33977 (2016-03-05) - Modelo de Contabilidad Gubernamental NICSP +2|La Gaceta 33977]]"
 paginas: "A. 1 - 98"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160305-33977/download"
@@ -21,7 +21,7 @@ huella: "0fb3adce940ee9ea"
 | Tipo de acto | Acuerdo |
 | Número | 572-2015 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33977 (2016-03-05)\|La Gaceta 33977]] del 2016-03-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33977 (2016-03-05) - Modelo de Contabilidad Gubernamental NICSP +2\|La Gaceta 33977]] del 2016-03-05 |
 | Páginas | A. 1 - 98 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 88-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36894
 gaceta_fecha: "2025-07-19"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36894 (2025-07-19)|La Gaceta 36894]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36894 (2025-07-19) - Prórroga de nombramiento, INPREMA +7|La Gaceta 36894]]"
 paginas: "A. 5"
 sumario: "Acuerdos Ejecutivos Nos. 85-2025,86-2025, 88-2025, 93-2025,Acuerdo No. 301-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250719-36894/download"
@@ -21,7 +21,7 @@ huella: "b2667552d632805a"
 | Tipo de acto | Acuerdo |
 | Número | 88-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36894 (2025-07-19)\|La Gaceta 36894]] del 2025-07-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36894 (2025-07-19) - Prórroga de nombramiento, INPREMA +7\|La Gaceta 36894]] del 2025-07-19 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 85-2025,86-2025, 88-2025, 93-2025,Acuerdo No. 301-2025 |
 

@@ -6,12 +6,12 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 067-DP-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32497
 gaceta_fecha: "2011-04-20"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32497 (2011-04-20)|La Gaceta 32497]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32497 (2011-04-20) - Reforma Reglamento Bono 10 Mil|La Gaceta 32497]]"
 paginas: "A. 1 - 24"
 sumario: "PODER EJECUTIVO067-DP-2011 Acuerda: Reformar el “REGLAMENTODE OPERACIONES DEL PROGRAMA PRESIDENCIAL DE SALUD, EDUCACIÓN Y NUTRICIÓN “BONO 10,000”; reformas que fueron aprobadas po el Gabinete Social, el que en adelante deberá leerse en su totalidad."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110420-32497/download"
-extraido: "2026-11-15"
-huella: "e0ee591498839c75"
+extraido: "2026-12-28"
+huella: "7f17e5a824415bde"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO NÚMERO 067-DP-2011
@@ -21,13 +21,17 @@ huella: "e0ee591498839c75"
 | Tipo de acto | Acuerdo |
 | Número | 067-DP-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32497 (2011-04-20)\|La Gaceta 32497]] del 2011-04-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32497 (2011-04-20) - Reforma Reglamento Bono 10 Mil\|La Gaceta 32497]] del 2011-04-20 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | PODER EJECUTIVO067-DP-2011 Acuerda: Reformar el “REGLAMENTODE OPERACIONES DEL PROGRAMA PRESIDENCIAL DE SALUD, EDUCACIÓN Y NUTRICIÓN “BONO 10,000”; reformas que fueron aprobadas po el Gabinete Social, el que en adelante deberá leerse en su totalidad. |
 
 ## Texto
 
-de Nación para Honduras (Decreto Legislativo No. 286-2009, publicado en “La Gaceta” Diario Oficial de la República de fecha 2 de febrero de 2010 y, su Fe de Errata publicada en “La Gaceta” Diario Oficial de la República de fecha 7 de mayo 2010); particularmente en lo relacionado con el desarrollo humano y la reducción de la pobreza.
+LA DESIGNADA A LA PRESIDENCIA DE LA REPÚBLICA, ENCARGADA DE LA SECRETARÍA DE ESTADO DEL DESPACHO PRESIDENCIAL
+
+CONSIDERANDO: Que mediante Decreto Ejecutivo Número PCM-010-2010, de fecha trece (13) de abril de dos mil diez (2010), publicado en “La Gaceta”, Diario Oficial de la República de Honduras en fecha catorce (14) de mayo de dos mil diez (2010), se crea el Programa Presidencial de Salud, Educación y Nutrición denominado “Bono 10,000”, con el propósito de contribuir con la ruptura del ciclo intergeneracional de la pobreza a través de la creación de oportunidades y desarrollo de capacidades y competencias en educación, salud y nutrición para las familias en extrema pobreza, el cual está adscrito a la Secretaría de Estado del Despacho Presidencial, reformado mediante Decreto Ejecutivo Número PCM-024-2010, de fecha veintidós (22) de junio de dos mil diez (2010), publicado en “La Gaceta”, Diario Oficial de la República de Honduras en fecha veintinueve (29) de junio de dos mil diez (2010).
+
+CONSIDERANDO: Que el Programa Presidencial de Salud, Educación y Nutrición denominado “Bono 10,000”, contiene los lineamientos normativos, técnicos y operativos bajo los cuales se establecen las estrategias, los procesos y actividades que permitirán al Gobierno de la República de Honduras, mediante este mecanismo de protección social, ir en el camino del cumplimiento de las metas establecidas en la Ley para el Establecimiento de una Visión de País y la Adopción de un Plan de Nación para Honduras (Decreto Legislativo No. 286-2009, publicado en “La Gaceta” Diario Oficial de la República de fecha 2 de febrero de 2010 y, su Fe de Errata publicada en “La Gaceta” Diario Oficial de la República de fecha 7 de mayo 2010); particularmente en lo relacionado con el desarrollo humano y la reducción de la pobreza.
 
 CONSIDERANDO: Que los Artículos 5 y 6 del Decreto de creación del Programa Presidencial de Salud, Educación y Nutrición denominado “Bono 10,000” y su reforma, establecen que la Secretaría de Estado del Despacho Presidencial deberá emitir Acuerdo Ejecutivo reglamentando el funcionamiento del mismo, previa aprobación de dicho reglamento por parte del Gabinete Social.
 

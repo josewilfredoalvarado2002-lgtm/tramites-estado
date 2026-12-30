@@ -6,7 +6,7 @@ titulo: "DECRETO No. 167-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35474
 gaceta_fecha: "2020-12-31"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35474 (2020-12-31)|La Gaceta 35474]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35474 (2020-12-31) - Reglamento de Personal de la Presidencia +5|La Gaceta 35474]]"
 paginas: "A. 18 - 22"
 sumario: "Decretos Nos. 26-2020, 167-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201231-35474/download"
@@ -21,7 +21,7 @@ huella: "6ae0d83a823779ce"
 | Tipo de acto | Decreto |
 | Número | 167-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35474 (2020-12-31)\|La Gaceta 35474]] del 2020-12-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35474 (2020-12-31) - Reglamento de Personal de la Presidencia +5\|La Gaceta 35474]] del 2020-12-31 |
 | Páginas | A. 18 - 22 |
 | Según el sumario de La Gaceta | Decretos Nos. 26-2020, 167-2020 |
 

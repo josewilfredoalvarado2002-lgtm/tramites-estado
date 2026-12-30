@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Tribunal Superior de Cuentas"
 gaceta_numero: 34840
 gaceta_fecha: "2019-01-09"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34840 (2019-01-09)|La Gaceta 34840]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34840 (2019-01-09) - Reforma Ley Orgánica del Poder Legislativo +4|La Gaceta 34840]]"
 paginas: "A. 30"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190109-34840/download"
@@ -21,7 +21,7 @@ huella: "38cff4929d2b7a04"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Tribunal Superior de Cuentas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34840 (2019-01-09)\|La Gaceta 34840]] del 2019-01-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34840 (2019-01-09) - Reforma Ley Orgánica del Poder Legislativo +4\|La Gaceta 34840]] del 2019-01-09 |
 | Páginas | A. 30 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

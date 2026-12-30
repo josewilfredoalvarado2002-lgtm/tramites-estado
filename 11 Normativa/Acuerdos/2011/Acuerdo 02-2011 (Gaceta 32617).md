@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "02-2011"
 titulo: "ACUERDO No. 02-2011"
-emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN Y JUSTICIA"
+emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32617
 gaceta_fecha: "2011-09-10"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32617 (2011-09-10)|La Gaceta 32617]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32617 (2011-09-10) - Suspensión Ley Carrera Adm. Municipal +7|La Gaceta 32617]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdos Nos.: 324-2010, 01-2011 y 02-2011. (03-2010, 03-2011,04-2011, 05-2011 y 06-2011 B-38, 39 y 40)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110910-32617/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "25420f0c71a0ffc5"
 ---
 <!-- portal:inicio -->
@@ -20,8 +20,8 @@ huella: "25420f0c71a0ffc5"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 02-2011 |
-| Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN Y JUSTICIA |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32617 (2011-09-10)\|La Gaceta 32617]] del 2011-09-10 |
+| Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32617 (2011-09-10) - Suspensión Ley Carrera Adm. Municipal +7\|La Gaceta 32617]] del 2011-09-10 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 324-2010, 01-2011 y 02-2011. (03-2010, 03-2011,04-2011, 05-2011 y 06-2011 B-38, 39 y 40). |
 

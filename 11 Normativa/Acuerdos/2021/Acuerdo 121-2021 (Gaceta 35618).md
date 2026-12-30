@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL 121-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35618
 gaceta_fecha: "2021-06-04"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35618 (2021-06-04)|La Gaceta 35618]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35618 (2021-06-04) - Préstamo BCIE 2271 +2|La Gaceta 35618]]"
 paginas: "A. 52"
 sumario: "Acuerdo Ministerial No. 121-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210604-35618/download"
@@ -21,7 +21,7 @@ huella: "aad6738aa325b18f"
 | Tipo de acto | Acuerdo |
 | Número | 121-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35618 (2021-06-04)\|La Gaceta 35618]] del 2021-06-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35618 (2021-06-04) - Préstamo BCIE 2271 +2\|La Gaceta 35618]] del 2021-06-04 |
 | Páginas | A. 52 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 121-2021 |
 

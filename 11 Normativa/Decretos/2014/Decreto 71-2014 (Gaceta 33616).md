@@ -6,7 +6,7 @@ titulo: "DECRETO No. 71-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33616
 gaceta_fecha: "2014-12-26"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33616 (2014-12-26)|La Gaceta 33616]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33616 (2014-12-26) - Ley Venta de Productos Agropecuarios Tóxicos +1|La Gaceta 33616]]"
 paginas: "A. 3 - 4"
 sumario: "Decretos Nos.: 56-2014 y 71-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141226-33616/download"
@@ -21,7 +21,7 @@ huella: "5d27299dc9faddf9"
 | Tipo de acto | Decreto |
 | Número | 71-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33616 (2014-12-26)\|La Gaceta 33616]] del 2014-12-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33616 (2014-12-26) - Ley Venta de Productos Agropecuarios Tóxicos +1\|La Gaceta 33616]] del 2014-12-26 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos.: 56-2014 y 71-2014. |
 

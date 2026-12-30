@@ -6,7 +6,7 @@ titulo: "DECRETO No. 65-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32886
 gaceta_fecha: "2012-07-31"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32886 (2012-07-31)|La Gaceta 32886]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32886 (2012-07-31) - Tratado Libre Comercio México-Centroamérica|La Gaceta 32886]]"
 paginas: "A. 1 - 484"
 sumario: "PODER LEGISLATIVOA.65-2012 Decreta: Aprobar en todas y cada una de sus partes el TRATADO DE LIBRE COMERCIO ENTRE LOS ESTADOS UNIDOS MEXICANOS Y LAS REPÚBLICAS DE COSTA RICA, EL SALVADOR, GUATEMALA, HONDURAS Y NICARAGUA"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120731-32886/download"
@@ -21,7 +21,7 @@ huella: "a1fd212cc93a88eb"
 | Tipo de acto | Decreto |
 | Número | 65-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32886 (2012-07-31)\|La Gaceta 32886]] del 2012-07-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32886 (2012-07-31) - Tratado Libre Comercio México-Centroamérica\|La Gaceta 32886]] del 2012-07-31 |
 | Páginas | A. 1 - 484 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVOA.65-2012 Decreta: Aprobar en todas y cada una de sus partes el TRATADO DE LIBRE COMERCIO ENTRE LOS ESTADOS UNIDOS MEXICANOS Y LAS REPÚBLICAS DE COSTA RICA, EL SALVADOR, GUATEMALA, HONDURAS Y NICARAGUA |
 

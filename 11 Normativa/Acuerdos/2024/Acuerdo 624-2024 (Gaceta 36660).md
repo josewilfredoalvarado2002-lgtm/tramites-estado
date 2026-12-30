@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 624-2024"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36660
 gaceta_fecha: "2024-10-09"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36660 (2024-10-09)|La Gaceta 36660]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36660 (2024-10-09) - Reglamento Negociación de Valores +13|La Gaceta 36660]]"
 paginas: "A. 5 - 9"
 sumario: "Acuerdo Ejecutivo No. 187-2024; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdos Ejecutivos Nos. 172-2024, 183-2024, 189-2024, 197-2024, 198-2024, 199-2024 SECRETARÍA DE ESTADO EN EL DESPACHO DE FINANZAS: Acuerdo Ejecutivo Número 624-2024,Acuerdos Números 629-2024, 630-2024, 631-2024, 632-2024, 633-2024; SECRETARÍA DE ESTADO EN EL DESPACHO DE ENERGÍA Acuerdo Ejecutivo No. SEN-106-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241009-36660/download"
@@ -21,7 +21,7 @@ huella: "edfc136490ad0462"
 | Tipo de acto | Acuerdo |
 | Número | 624-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36660 (2024-10-09)\|La Gaceta 36660]] del 2024-10-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36660 (2024-10-09) - Reglamento Negociación de Valores +13\|La Gaceta 36660]] del 2024-10-09 |
 | Páginas | A. 5 - 9 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 187-2024; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdos Ejecutivos Nos. 172-2024, 183-2024, 189-2024, 197-2024, 198-2024, 199-2024 SECRETARÍA DE ESTADO EN EL DESPACHO DE FINANZAS: Acuerdo Ejecutivo Número 624-2024,Acuerdos Números 629-2024, 630-2024, 631-2024, 632-2024, 633-2024; SECRETARÍA DE ESTADO EN EL DESPACHO DE ENERGÍA Acuerdo Ejecutivo No. SEN-106-2024 |
 

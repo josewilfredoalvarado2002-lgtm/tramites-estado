@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 11-2013"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 33291
 gaceta_fecha: "2013-11-29"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33291 (2013-11-29)|La Gaceta 33291]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33291 (2013-11-29) - Nombramiento en el ERSAPS|La Gaceta 33291]]"
 paginas: "A. 1 - 4"
 sumario: "SECRETARÍA DE ESTADO EN EL DESPACHO DE SALUD11-2013 Acuerda: Nombrar como miembro integrante del “Ente Regulador de los Servicios de AguaPotable y Saneamiento”, al ciudadano: LUIS FERNANDO BONILLA ÁVILA, en sustitución del ciudadano Luis Moncada Gross"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131129-33291/download"
@@ -21,7 +21,7 @@ huella: "1e9d4d2fc43f661c"
 | Tipo de acto | Acuerdo |
 | Número | 11-2013 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33291 (2013-11-29)\|La Gaceta 33291]] del 2013-11-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33291 (2013-11-29) - Nombramiento en el ERSAPS\|La Gaceta 33291]] del 2013-11-29 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | SECRETARÍA DE ESTADO EN EL DESPACHO DE SALUD11-2013 Acuerda: Nombrar como miembro integrante del “Ente Regulador de los Servicios de AguaPotable y Saneamiento”, al ciudadano: LUIS FERNANDO BONILLA ÁVILA, en sustitución del ciudadano Luis Moncada Gross |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 002-2017"
 emisor: "SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS"
 gaceta_numero: 34576
 gaceta_fecha: "2018-02-23"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34576 (2018-02-23)|La Gaceta 34576]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34576 (2018-02-23) - Prórroga Decreto 172-2016, UNA +3|La Gaceta 34576]]"
 paginas: "A. 53 - 76"
 sumario: "Acuerdo Ejecutivo número 002-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180223-34576/download"
@@ -21,7 +21,7 @@ huella: "fc21b7457260919e"
 | Tipo de acto | Acuerdo |
 | Número | 002-2017 |
 | Emisor | SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34576 (2018-02-23)\|La Gaceta 34576]] del 2018-02-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34576 (2018-02-23) - Prórroga Decreto 172-2016, UNA +3\|La Gaceta 34576]] del 2018-02-23 |
 | Páginas | A. 53 - 76 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 002-2017 |
 

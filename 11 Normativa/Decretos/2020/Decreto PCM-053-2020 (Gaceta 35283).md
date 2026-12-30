@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-053-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35283
 gaceta_fecha: "2020-06-14"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35283 (2020-06-14)|La Gaceta 35283]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35283 (2020-06-14) - Prórroga de restricción de garantías|La Gaceta 35283]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-053-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200614-35283/download"
@@ -21,7 +21,7 @@ huella: "5daa4ab8cb6dc190"
 | Tipo de acto | Decreto |
 | Número | PCM-053-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35283 (2020-06-14)\|La Gaceta 35283]] del 2020-06-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35283 (2020-06-14) - Prórroga de restricción de garantías\|La Gaceta 35283]] del 2020-06-14 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-053-2020 |
 

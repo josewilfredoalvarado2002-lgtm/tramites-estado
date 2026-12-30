@@ -6,7 +6,7 @@ titulo: "DECRETO No. 329-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37307
 gaceta_fecha: "2026-11-28"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37307 (2026-11-28)|La Gaceta 37307]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37307 (2026-11-28) - Reforma Presupuesto General 2026|La Gaceta 37307]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 329-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261128-37307/download"
@@ -21,7 +21,7 @@ huella: "b2f51db4dfd9c595"
 | Tipo de acto | Decreto |
 | Número | 329-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37307 (2026-11-28)\|La Gaceta 37307]] del 2026-11-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37307 (2026-11-28) - Reforma Presupuesto General 2026\|La Gaceta 37307]] del 2026-11-28 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 329-2026 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 008-2016"
 emisor: "SECRETARÍA DE ENERGÍA RECURSOSNATURALES, AMBIENTE Y MINAS"
 gaceta_numero: 34145
 gaceta_fecha: "2016-09-23"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34145 (2016-09-23)|La Gaceta 34145]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34145 (2016-09-23) - Escritura de remedida, El Progreso +1|La Gaceta 34145]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No.008-2016; SECRETARÍA DE DERECHOS HUMANOSJUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Resolución No. 1376-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160923-34145/download"
@@ -21,7 +21,7 @@ huella: "e77e7069463e13d4"
 | Tipo de acto | Acuerdo |
 | Número | 008-2016 |
 | Emisor | SECRETARÍA DE ENERGÍA RECURSOSNATURALES, AMBIENTE Y MINAS |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34145 (2016-09-23)\|La Gaceta 34145]] del 2016-09-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34145 (2016-09-23) - Escritura de remedida, El Progreso +1\|La Gaceta 34145]] del 2016-09-23 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No.008-2016; SECRETARÍA DE DERECHOS HUMANOSJUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Resolución No. 1376-2015 |
 

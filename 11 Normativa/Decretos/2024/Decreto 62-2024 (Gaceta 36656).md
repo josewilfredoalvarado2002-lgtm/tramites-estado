@@ -6,7 +6,7 @@ titulo: "DECRETO No. 62-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36656
 gaceta_fecha: "2024-10-04"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36656 (2024-10-04)|La Gaceta 36656]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36656 (2024-10-04) - Ley Sede del Foro de Presidentes +1|La Gaceta 36656]]"
 paginas: "A. 1 - 5"
 sumario: "Decretos Nos. 62-2024, 69-2024,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241004-36656/download"
@@ -21,7 +21,7 @@ huella: "8344d6a99b9b7063"
 | Tipo de acto | Decreto |
 | Número | 62-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36656 (2024-10-04)\|La Gaceta 36656]] del 2024-10-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36656 (2024-10-04) - Ley Sede del Foro de Presidentes +1\|La Gaceta 36656]] del 2024-10-04 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decretos Nos. 62-2024, 69-2024, |
 

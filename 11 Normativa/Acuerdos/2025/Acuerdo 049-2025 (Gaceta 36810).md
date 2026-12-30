@@ -6,12 +6,12 @@ titulo: "ACUERDO S.D.N. No. 049-2025"
 emisor: "Secretaría de Estado en el Despacho de Defensa Nacional"
 gaceta_numero: 36810
 gaceta_fecha: "2025-04-07"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36810 (2025-04-07)|La Gaceta 36810]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36810 (2025-04-07) - Reglamento Comando de Apoyo, Ecosistemas|La Gaceta 36810]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo S.D.N. No. 049-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250407-36810/download"
-extraido: "2026-11-14"
-huella: "a4fac51f67ef58a9"
+extraido: "2026-12-28"
+huella: "7c80ae32550d503d"
 ---
 <!-- portal:inicio -->
 # ACUERDO S.D.N. No. 049-2025
@@ -21,7 +21,7 @@ huella: "a4fac51f67ef58a9"
 | Tipo de acto | Acuerdo |
 | Número | 049-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36810 (2025-04-07)\|La Gaceta 36810]] del 2025-04-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36810 (2025-04-07) - Reglamento Comando de Apoyo, Ecosistemas\|La Gaceta 36810]] del 2025-04-07 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 049-2025 |
 
@@ -32,8 +32,6 @@ LA SECRETARÍA DE ESTADO EN EL DESPACHO DE DEFENSA NACIONAL
 CONSIDERANDO (01): Que el artículo 272 de la Constitución de la República establece “Las Fuerzas Armadas de Honduras, son una institución nacional de carácter permanente, esencialmente profesional, apolítica, obediente y no deliberante. Se instituyen para defender la integridad territorial y la soberanía de la República, mantener la paz, el imperio de la Constitución, los principios del libre sufragio y la alternabilidad en el ejercicio de la Presidencia de la República”.
 
 CONSIDERANDO (02): Que el artículo 274 de la Constitución de la República establece “Las Fuerzas Armadas estarán sujetas a las disposiciones de su Ley Constitutiva y a las demás leyes y reglamentos que regulen su funcionamiento. Cooperarán con las Secretarías de Estado y demás Instituciones, a pedimento de éstas, en labores de alfabetización, educación, agricultura, protección del ambiente, vialidad, comunicaciones, sanidad y reforma agraria”.
-
-AVANCE
 
 CONSIDERANDO (03): Que el artículo 340 de la Constitución de la República establece “Se declara de utilidad y necesidad pública, la explotación técnica y racional de los recursos naturales de la nación. El Estado reglamentará su aprovechamiento, de acuerdo con el interés social y fijará las condiciones de su otorgamiento a los particulares.
 

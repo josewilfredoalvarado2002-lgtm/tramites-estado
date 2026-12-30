@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 011-2023"
 emisor: "Secretaría de Estado en los Despachos de Infraestructura y Transporte (SIT)"
 gaceta_numero: 36311
 gaceta_fecha: "2023-08-18"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36311 (2023-08-18)|La Gaceta 36311]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36311 (2023-08-18) - Reforma Acuerdo DGMM 018-2015 +1|La Gaceta 36311]]"
 paginas: "A. 8 - 12"
 sumario: "Acuerdo Ministerial No. 011-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230818-36311/download"
@@ -21,7 +21,7 @@ huella: "65cf1cc357111b88"
 | Tipo de acto | Acuerdo |
 | Número | 011-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Infraestructura y Transporte (SIT) |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36311 (2023-08-18)\|La Gaceta 36311]] del 2023-08-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36311 (2023-08-18) - Reforma Acuerdo DGMM 018-2015 +1\|La Gaceta 36311]] del 2023-08-18 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 011-2023 |
 

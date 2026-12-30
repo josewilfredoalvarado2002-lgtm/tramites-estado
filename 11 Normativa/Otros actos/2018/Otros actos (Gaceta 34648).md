@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34648
 gaceta_fecha: "2018-05-24"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34648 (2018-05-24)|La Gaceta 34648]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34648 (2018-05-24) - Reglamento Tarifas de Marina Mercante +2|La Gaceta 34648]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180524-34648/download"
-extraido: "2026-11-15"
-huella: "79a20c59c55386a1"
+extraido: "2026-12-28"
+huella: "4f3f1b1419e1c014"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,13 +21,13 @@ huella: "79a20c59c55386a1"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34648 (2018-05-24)\|La Gaceta 34648]] del 2018-05-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34648 (2018-05-24) - Reglamento Tarifas de Marina Mercante +2\|La Gaceta 34648]] del 2018-05-24 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
 
-Marina Mercante
+Dirección General de la Marina Mercante
 
 REGLAMENTO DE SERVICIOS Y TARIFAS DE LA DIRECCIÓN GENERAL DE LA MARINA MERCANTE TABLA DE CONTENIDO
 

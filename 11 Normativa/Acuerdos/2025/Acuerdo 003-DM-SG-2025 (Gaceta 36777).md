@@ -6,7 +6,7 @@ titulo: "ACUERDO 003-DM/SG-2025"
 emisor: "Dirección de Gestión Por Resultados DIGER"
 gaceta_numero: 36777
 gaceta_fecha: "2025-02-27"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36777 (2025-02-27)|La Gaceta 36777]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36777 (2025-02-27) - Uso de vehículos del Estado +5|La Gaceta 36777]]"
 paginas: "A. 17 - 20"
 sumario: "Acuerdo 003-DM/SG-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250227-36777/download"
@@ -21,7 +21,7 @@ huella: "8f3e46e71fda7c1e"
 | Tipo de acto | Acuerdo |
 | Número | 003-DM/SG-2025 |
 | Emisor | Dirección de Gestión Por Resultados DIGER |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36777 (2025-02-27)\|La Gaceta 36777]] del 2025-02-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36777 (2025-02-27) - Uso de vehículos del Estado +5\|La Gaceta 36777]] del 2025-02-27 |
 | Páginas | A. 17 - 20 |
 | Según el sumario de La Gaceta | Acuerdo 003-DM/SG-2025 |
 

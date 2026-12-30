@@ -6,12 +6,12 @@ titulo: "DECRETO No. 113-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35807
 gaceta_fecha: "2021-12-27"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35807 (2021-12-27)|La Gaceta 35807]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35807 (2021-12-27) - Reglamento Ley de Protección al Consumidor +2|La Gaceta 35807]]"
 paginas: "A. 29 - 32"
 sumario: "Decretos Nos. 113-2021, 124-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211227-35807/download"
-extraido: "2026-11-14"
-huella: "df5f49978471910d"
+extraido: "2026-12-28"
+huella: "94c5adfe659024e9"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 113-2021
@@ -21,7 +21,7 @@ huella: "df5f49978471910d"
 | Tipo de acto | Decreto |
 | Número | 113-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35807 (2021-12-27)\|La Gaceta 35807]] del 2021-12-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35807 (2021-12-27) - Reglamento Ley de Protección al Consumidor +2\|La Gaceta 35807]] del 2021-12-27 |
 | Páginas | A. 29 - 32 |
 | Según el sumario de La Gaceta | Decretos Nos. 113-2021, 124-2021 |
 
@@ -51,7 +51,7 @@ ARTÍCULO 1.- AUTORIZACIÓN DEL COBRO DE TARIFA A CARGO DE LOS USUARIOS DE LOS S
 
 ARTÍCULO 2.- TARIFA. Se establece como tarifa a cargo de los usuarios de los servicios de inspección de seguridad de la carga de contenedores en Puerto Cortés los valores de conformidad con la siguiente tabla:
 
-COSTOS A CARGO DEL ADUANERO CONCEPTO IMPORTACIONES EXPORTACIONES ESPECIFICACIÓN CARGO ESPECIFICACIÓN CARGO US$ 5 Vehículos Usados Cualquier Marca US$ 40 Cualquier Marca US$ 40 COSTO A CARGO DEL NAVIERO CONCEPTO IMPORTACIONES EXPORTACIONES ESPECIFICACIÓN CARGO ESPECIFICACIÓN CARGO Módulo Vacío Destinado para una compañía exportadora US$ 0 Módulo Lleno o Vacío
+COSTOS A CARGO DEL ADUANERO CONCEPTO IMPORTACIONES EXPORTACIONES ESPECIFICACIÓN CARGO ESPECIFICACIÓN CARGO Módulos Llenos US$ 5 Materia Prima Mercancía General Vehículos Usados Cualquier Producto US$ 5 US$ 15 Cualquier Marca US$ 40 Cualquier Marca US$ 40 COSTO A CARGO DEL NAVIERO CONCEPTO IMPORTACIONES EXPORTACIONES ESPECIFICACIÓN CARGO ESPECIFICACIÓN CARGO Módulo Vacío Destinado para una compañía exportadora US$ 0 Otros US$ 5 Carga Internacional en tránsito General US$ 14 US$ 0 Módulo Lleno o Vacío Módulo Lleno o Vacío US$ 10
 
 #### Artículo 3
 

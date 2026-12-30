@@ -6,7 +6,7 @@ titulo: "DECRETO No. 84-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34598
 gaceta_fecha: "2018-03-21"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34598 (2018-03-21)|La Gaceta 34598]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34598 (2018-03-21) - Condecoraciones del Congreso Nacional +2|La Gaceta 34598]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 84-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180321-34598/download"
@@ -21,7 +21,7 @@ huella: "2a9fcd5e3aecd63e"
 | Tipo de acto | Decreto |
 | Número | 84-2017 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34598 (2018-03-21)\|La Gaceta 34598]] del 2018-03-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34598 (2018-03-21) - Condecoraciones del Congreso Nacional +2\|La Gaceta 34598]] del 2018-03-21 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 84-2017 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 71-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32608
 gaceta_fecha: "2011-08-31"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32608 (2011-08-31)|La Gaceta 32608]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32608 (2011-08-31) - Contratos de supervisión vial (2)|La Gaceta 32608]]"
 paginas: "A. 1 - 7"
 sumario: "Decreto No. 71-2011 y 61-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110831-32608/download"
@@ -21,7 +21,7 @@ huella: "8072c201e2cbd8fe"
 | Tipo de acto | Decreto |
 | Número | 71-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32608 (2011-08-31)\|La Gaceta 32608]] del 2011-08-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32608 (2011-08-31) - Contratos de supervisión vial (2)\|La Gaceta 32608]] del 2011-08-31 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decreto No. 71-2011 y 61-2011. |
 

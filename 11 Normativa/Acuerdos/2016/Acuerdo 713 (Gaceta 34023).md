@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 713"
 emisor: "Secretaría de Salud"
 gaceta_numero: 34023
 gaceta_fecha: "2016-05-03"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34023 (2016-05-03)|La Gaceta 34023]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34023 (2016-05-03) - Reforma Decreto PCM-36-2014 +6|La Gaceta 34023]]"
 paginas: "A. 16"
 sumario: "Acuerdos Nos. 686, 713, 714."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160503-34023/download"
@@ -21,7 +21,7 @@ huella: "6daf837e4e71ded6"
 | Tipo de acto | Acuerdo |
 | Número | 713 |
 | Emisor | Secretaría de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34023 (2016-05-03)\|La Gaceta 34023]] del 2016-05-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34023 (2016-05-03) - Reforma Decreto PCM-36-2014 +6\|La Gaceta 34023]] del 2016-05-03 |
 | Páginas | A. 16 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 686, 713, 714. |
 

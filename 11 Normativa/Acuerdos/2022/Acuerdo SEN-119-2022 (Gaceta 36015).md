@@ -6,7 +6,7 @@ titulo: "ACUERDO SEN-119-2022"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 36015
 gaceta_fecha: "2022-08-30"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36015 (2022-08-30)|La Gaceta 36015]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36015 (2022-08-30) - Reforma Acuerdo SEN-001-2020|La Gaceta 36015]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo SEN-119-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220830-36015/download"
@@ -21,7 +21,7 @@ huella: "38347718cbc2a36f"
 | Tipo de acto | Acuerdo |
 | Número | SEN-119-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36015 (2022-08-30)\|La Gaceta 36015]] del 2022-08-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36015 (2022-08-30) - Reforma Acuerdo SEN-001-2020\|La Gaceta 36015]] del 2022-08-30 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo SEN-119-2022 |
 

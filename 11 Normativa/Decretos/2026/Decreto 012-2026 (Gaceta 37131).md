@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 012-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37131
 gaceta_fecha: "2026-05-02"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37131 (2026-05-02)|La Gaceta 37131]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37131 (2026-05-02) - Subsidio a gasolina y diésel +4|La Gaceta 37131]]"
 paginas: "A. 7 - 11"
 sumario: "Decretos Ejecutivos Números 011-2026, 012-2026, 013-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260502-37131/download"
@@ -21,7 +21,7 @@ huella: "249506081a470bcc"
 | Tipo de acto | Decreto |
 | Número | 012-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37131 (2026-05-02)\|La Gaceta 37131]] del 2026-05-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37131 (2026-05-02) - Subsidio a gasolina y diésel +4\|La Gaceta 37131]] del 2026-05-02 |
 | Páginas | A. 7 - 11 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números 011-2026, 012-2026, 013-2026 |
 

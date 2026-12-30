@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 001-SEDH-2020"
 emisor: "Secretaría de Derechos Humanos"
 gaceta_numero: 35439
 gaceta_fecha: "2020-11-24"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35439 (2020-11-24)|La Gaceta 35439]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35439 (2020-11-24) - Facultades a la PGR ante la Corte IDH|La Gaceta 35439]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201124-35439/download"
@@ -21,7 +21,7 @@ huella: "9fae0cef2d375162"
 | Tipo de acto | Acuerdo |
 | Número | 001-SEDH-2020 |
 | Emisor | Secretaría de Derechos Humanos |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35439 (2020-11-24)\|La Gaceta 35439]] del 2020-11-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35439 (2020-11-24) - Facultades a la PGR ante la Corte IDH\|La Gaceta 35439]] del 2020-11-24 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

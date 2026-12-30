@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0988-SE-2019"
 emisor: "Secretaría de Educación"
 gaceta_numero: 35082
 gaceta_fecha: "2019-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35082 (2019-10-26)|La Gaceta 35082]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35082 (2019-10-26) - Reforma Manual de Puestos Docentes +5|La Gaceta 35082]]"
 paginas: "A. 7 - 16"
 sumario: "Acuerdo No. 0988-SE-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191026-35082/download"
@@ -21,7 +21,7 @@ huella: "84b79a9897bba8f3"
 | Tipo de acto | Acuerdo |
 | Número | 0988-SE-2019 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35082 (2019-10-26)\|La Gaceta 35082]] del 2019-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35082 (2019-10-26) - Reforma Manual de Puestos Docentes +5\|La Gaceta 35082]] del 2019-10-26 |
 | Páginas | A. 7 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 0988-SE-2019 |
 

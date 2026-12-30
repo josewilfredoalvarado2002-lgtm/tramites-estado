@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Ministerial Número002-AM-SJDH-
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE JUSTICIA Y DERECHOS HUMANOS"
 gaceta_numero: 33306
 gaceta_fecha: "2013-12-17"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33306 (2013-12-17)|La Gaceta 33306]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33306 (2013-12-17) - Delegación en Recursos Humanos, licencias|La Gaceta 33306]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial Número002-AM-SJDH-2013.; Otros.; AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131217-33306/download"
-extraido: "2026-11-15"
-huella: "06d16c7f6ca4ff3b"
+extraido: "2026-12-28"
+huella: "98cfb1d00353de92"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo Ministerial Número002-AM-SJDH-2013.; Otros.; AVANCE
@@ -21,7 +21,7 @@ huella: "06d16c7f6ca4ff3b"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE JUSTICIA Y DERECHOS HUMANOS |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33306 (2013-12-17)\|La Gaceta 33306]] del 2013-12-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33306 (2013-12-17) - Delegación en Recursos Humanos, licencias\|La Gaceta 33306]] del 2013-12-17 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial Número002-AM-SJDH-2013.; Otros.; AVANCE |
 
@@ -29,7 +29,13 @@ huella: "06d16c7f6ca4ff3b"
 
 Secretaría de Estado en los Despachos de Justicia y Derechos Humanos
 
-ACUERDO MINISTERIAL NÚMERO de Decretos, Acuerdos, Resoluciones o Providencias, teniendo la administración la potestad de ejecutarlos a través de sus órganos competentes.
+ACUERDO MINISTERIAL NÚMERO 002-AM-SJDH-2013 LA SECRETARÍA DE ESTADO EN LOS DESPACHOS DE JUSTICIA Y DERECHOS HUMANOS
+
+CONSIDERANDO: Que las Secretarías de Estado están a cargo de los(as) Secretarios(as) de Estado, quienes son colaboradores del Presidente de la República, encargados(as) de orientar, dirigir, coordinar, supervisar y controlar las actividades de sus respectivos Despachos.
+
+CONSIDERANDO: Que la Secretaría de Estado en los Despachos de Justicia y Derechos Humanos tiene como misión “Ser la institución que impulsa el cumplimiento de las responsabilidades nacionales e internacionales del Estado en Justicia y Derechos Humanos, sobre la base de la armonización del marco jurídico nacional, las políticas públicas y la generación de una cultura de respeto a los derechos humanos, fundamentadas en la persona como base del desarrollo social y democrático para dignificar la condición de vida de la población en general.”
+
+CONSIDERANDO: Que nuestra normativa jurídica vigente expresamente determina que los actos de los órganos de la Administración Pública adoptarán la forma de Decretos, Acuerdos, Resoluciones o Providencias, teniendo la administración la potestad de ejecutarlos a través de sus órganos competentes.
 
 CONSIDERANDO: Que la Sub Gerencia de Recursos Humanos, como parte de la Gerencia Administrativa, es el órgano encargado de los asuntos relativos a la tramitación de las diferentes acciones que sobre la administración de recursos humanos de las instituciones se dicten o ejecuten, para lograr con ello el éxito organizacional, que permita hacerle frente a los desafíos que la misma se imponga.
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 001-2014"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 33345
 gaceta_fecha: "2014-02-03"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33345 (2014-02-03)|La Gaceta 33345]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33345 (2014-02-03) - Contrato de Préstamo 001-2013 de la SAG +2|La Gaceta 33345]]"
 paginas: "A. 19 - 20"
 sumario: "Acuerdo Número 001-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140203-33345/download"
@@ -21,7 +21,7 @@ huella: "7ada8117c327ff6d"
 | Tipo de acto | Acuerdo |
 | Número | 001-2014 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33345 (2014-02-03)\|La Gaceta 33345]] del 2014-02-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33345 (2014-02-03) - Contrato de Préstamo 001-2013 de la SAG +2\|La Gaceta 33345]] del 2014-02-03 |
 | Páginas | A. 19 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Número 001-2014. |
 

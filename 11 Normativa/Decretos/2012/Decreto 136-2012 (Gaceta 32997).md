@@ -6,7 +6,7 @@ titulo: "DECRETO No. 136-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32997
 gaceta_fecha: "2012-12-11"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32997 (2012-12-11)|La Gaceta 32997]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32997 (2012-12-11) - Préstamo a Esquipulas del Norte +5|La Gaceta 32997]]"
 paginas: "A. 1"
 sumario: "Decreto No. 136-2012; SECRETARÍA DEL INTERIOR Y POBLACIÓN: Acuerdos Nos.: 22-2012, 23-2012, 24 2012 , 25-2012 y 21-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121211-32997/download"
@@ -21,7 +21,7 @@ huella: "4df5242fc91753ed"
 | Tipo de acto | Decreto |
 | Número | 136-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32997 (2012-12-11)\|La Gaceta 32997]] del 2012-12-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32997 (2012-12-11) - Préstamo a Esquipulas del Norte +5\|La Gaceta 32997]] del 2012-12-11 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Decreto No. 136-2012; SECRETARÍA DEL INTERIOR Y POBLACIÓN: Acuerdos Nos.: 22-2012, 23-2012, 24 2012 , 25-2012 y 21-2012. |
 

@@ -6,12 +6,12 @@ titulo: "DECRETO No. 13-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33062
 gaceta_fecha: "2013-02-27"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33062 (2013-02-27)|La Gaceta 33062]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33062 (2013-02-27) - Reforma Ley Constitutiva Fuerzas Armadas +10|La Gaceta 33062]]"
 paginas: "A. 66 - 77"
 sumario: "Decretos Nos.: 3-2013, 5-2013, 6-2013, 7-2013, 8-2013, 13-2013, 60-2012, 193-2012 y 230-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130227-33062/download"
-extraido: "2026-11-15"
-huella: "b6652b9a35a1dc8c"
+extraido: "2026-12-28"
+huella: "a06509638671b736"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 13-2013
@@ -21,7 +21,7 @@ huella: "b6652b9a35a1dc8c"
 | Tipo de acto | Decreto |
 | Número | 13-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33062 (2013-02-27)\|La Gaceta 33062]] del 2013-02-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33062 (2013-02-27) - Reforma Ley Constitutiva Fuerzas Armadas +10\|La Gaceta 33062]] del 2013-02-27 |
 | Páginas | A. 66 - 77 |
 | Según el sumario de La Gaceta | Decretos Nos.: 3-2013, 5-2013, 6-2013, 7-2013, 8-2013, 13-2013, 60-2012, 193-2012 y 230-2012. |
 
@@ -43,7 +43,11 @@ DECRETA:
 
 #### Artículo 1
 
-ARTÍCULO 1.- Aprobar en todas y cada una de las partes el Convenio Financiero No. 5192-HN, suscrito el 18 de Diciembre de 2012, entre el Banco Mundial (BM), en su condición de Prestamista y la República de Honduras, en su calidad de “SECRETARÍA DE ESTADO EN EL DESPACHO DE FINANZAS. CRÉDITO NÚMERO 5192–HN. Convenio Financiero. (Proyecto Municipios Más Seguros) Entre. LA REPÚBLICA DE HONDURAS Y LA ASOCIACIÓN INTERNACIONAL PARA EL DESARROLLO, con Fecha 18 de Diciembre de 2012. ACUERDO DE FINANCIAMIENTO Convenio, con fecha 18 de Diciembre 2012, entre LA REPÚBLICA DE HONDURAS (“el Receptor”) y LA ASOCIACIÓN INTERNACIONAL PARA EL DESARROLLO (“la Asociación”). El Receptor y la Asociación acuerdan lo siguiente: ARTÍCULO I --- CONDICIONES GENERALES; DEFINICIONES. 1.01 Las Condiciones Generales (según lo definido en el Apéndice de este Convenio) constituye parte integral de este Convenio.1.02 A menos que el contexto requiera lo contrario, los términos en mayúscula utilizados en este Convenio tienen sus significados adscritos en las Condiciones Generales o en el Apéndice de este Convenio.
+ARTÍCULO 1.- Aprobar en todas y cada una de las partes el Convenio Financiero No. 5192-HN, suscrito el 18 de Diciembre de 2012, entre el Banco Mundial (BM), en su condición de Prestamista y la República de Honduras, en su calidad de Prestatario del financiamiento, de hasta un monto NUEVE MILLONES OCHOCIENTOS MIL DERECHOS ESPECIALES DE GIRO (DEG.9,800,000.00), fondos destinados a financiar la ejecución del “PROYECTOS MUNICIPIOS MÁS SEGUROS”, que literalmente dice:
+
+“SECRETARÍA DE ESTADO EN EL DESPACHO DE
+
+FINANZAS. CRÉDITO NÚMERO 5192–HN. Convenio Financiero. (Proyecto Municipios Más Seguros) Entre. LA REPÚBLICA DE HONDURAS Y LA ASOCIACIÓN INTERNACIONAL PARA EL DESARROLLO, con Fecha 18 de Diciembre de 2012. ACUERDO DE FINANCIAMIENTO Convenio, con fecha 18 de Diciembre 2012, entre LA REPÚBLICA DE HONDURAS (“el Receptor”) y LA ASOCIACIÓN INTERNACIONAL PARA EL DESARROLLO (“la Asociación”). El Receptor y la Asociación acuerdan lo siguiente: ARTÍCULO I --- CONDICIONES GENERALES; DEFINICIONES. 1.01 Las Condiciones Generales (según lo definido en el Apéndice de este Convenio) constituye parte integral de este Convenio.1.02 A menos que el contexto requiera lo contrario, los términos en mayúscula utilizados en este Convenio tienen sus significados adscritos en las Condiciones Generales o en el Apéndice de este Convenio.
 
 ARTÍCULO II --- FINANCIAMIENTO. 2.01 La Asociación acuerda extender al Receptor, según los términos y condiciones establecidos o referidos en este Convenio, un crédito por un monto equivalente a nueve millones ochocientos mil Derechos Especiales de Giro (DEG. 9,800,000) (variante, “Crédito” y “Financiamiento”) para asistir en el financiamiento del Proyecto descrito en el Programa 1 de este Convenio (“el Proyecto”). 2.02 El Receptor podrá efectuar retiros de los recursos del Financiamiento conforme a lo establecido en la Sección IV del Programa 2 de este Convenio. 2.03 La Máxima Tasa de Compromiso pagadera por parte del Receptor del Saldo del financiamiento no desembolsado deberá ser la mitad de uno por ciento (1/2 de 1%) por año. 2.04 El Cargo por Servicio pagadero por parte del Receptor por el saldo del Crédito desembolsado será equivalente a tres cuartos de uno por ciento (3/4 de 1 %) por año. 2.05 El cargo por intereses pagadero por parte del Receptor sobre el Saldo del Crédito Desembolsado será equivalente a uno y un cuarto por ciento (1.25%) por año. 2.06 Las Fechas de Pago son el 15 de Abril y 15 de Octubre de cada año. 2.07 El monto principal del Crédito deberá ser reembolsado conforme al programa de reembolso establecido en el Programa 3 de este Convenio. 2.08 La Moneda de Pago es en Dólares de los Estados Unidos. ARTÍCULO III --- PROYECTO. 3.01 El Receptor declara su compromiso con los objetivos del Proyecto.
 

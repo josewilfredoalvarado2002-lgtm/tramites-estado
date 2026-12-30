@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 474-2022"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 36061
 gaceta_fecha: "2022-10-27"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36061 (2022-10-27)|La Gaceta 36061]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36061 (2022-10-27) - Préstamo BCIE +3|La Gaceta 36061]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdo número 474-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221027-36061/download"
@@ -21,7 +21,7 @@ huella: "da4c40f895a3d64f"
 | Tipo de acto | Acuerdo |
 | Número | 474-2022 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36061 (2022-10-27)\|La Gaceta 36061]] del 2022-10-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36061 (2022-10-27) - Préstamo BCIE +3\|La Gaceta 36061]] del 2022-10-27 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdo número 474-2022 |
 

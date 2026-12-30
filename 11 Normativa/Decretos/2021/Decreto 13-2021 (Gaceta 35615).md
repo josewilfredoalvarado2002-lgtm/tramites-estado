@@ -6,7 +6,7 @@ titulo: "DECRETO No. 13-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35615
 gaceta_fecha: "2021-06-01"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35615 (2021-06-01)|La Gaceta 35615]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35615 (2021-06-01) - Reforma Ley de Auxilio al Sector Productivo +1|La Gaceta 35615]]"
 paginas: "A. 7 - 12"
 sumario: "Decreto No. 13-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210601-35615/download"
@@ -21,7 +21,7 @@ huella: "dda9ba7c998939e0"
 | Tipo de acto | Decreto |
 | Número | 13-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35615 (2021-06-01)\|La Gaceta 35615]] del 2021-06-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35615 (2021-06-01) - Reforma Ley de Auxilio al Sector Productivo +1\|La Gaceta 35615]] del 2021-06-01 |
 | Páginas | A. 7 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 13-2021 |
 

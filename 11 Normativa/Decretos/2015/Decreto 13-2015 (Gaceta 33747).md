@@ -6,7 +6,7 @@ titulo: "DECRETO No. 13-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33747
 gaceta_fecha: "2015-06-04"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33747 (2015-06-04)|La Gaceta 33747]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33747 (2015-06-04) - Contrato 183-2014 de energía|La Gaceta 33747]]"
 paginas: "A. 1 - 60"
 sumario: "Decreto No. 13-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150604-33747/download"
@@ -21,7 +21,7 @@ huella: "0279cbc10c4e46f3"
 | Tipo de acto | Decreto |
 | Número | 13-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33747 (2015-06-04)\|La Gaceta 33747]] del 2015-06-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33747 (2015-06-04) - Contrato 183-2014 de energía\|La Gaceta 33747]] del 2015-06-04 |
 | Páginas | A. 1 - 60 |
 | Según el sumario de La Gaceta | Decreto No. 13-2015. |
 

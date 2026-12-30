@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Ejecutivo Número PCM 30-2025"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36967
 gaceta_fecha: "2025-10-14"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36967 (2025-10-14)|La Gaceta 36967]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36967 (2025-10-14) - Antigüedad laboral de personal por contrato|La Gaceta 36967]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ejecutivo Número PCM 30-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251014-36967/download"
@@ -21,7 +21,7 @@ huella: "7443f1ddcd539725"
 | Tipo de acto | Acuerdo |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36967 (2025-10-14)\|La Gaceta 36967]] del 2025-10-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36967 (2025-10-14) - Antigüedad laboral de personal por contrato\|La Gaceta 36967]] del 2025-10-14 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número PCM 30-2025 |
 

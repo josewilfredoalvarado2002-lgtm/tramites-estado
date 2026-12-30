@@ -6,7 +6,7 @@ titulo: "DECRETO No. 157-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36127
 gaceta_fecha: "2023-01-12"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36127 (2023-01-12)|La Gaceta 36127]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36127 (2023-01-12) - Presupuesto General 2023|La Gaceta 36127]]"
 paginas: "A. 1 - 176"
 sumario: "Decreto No. 157-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230112-36127/download"
@@ -21,7 +21,7 @@ huella: "d194385c188e5f80"
 | Tipo de acto | Decreto |
 | Número | 157-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36127 (2023-01-12)\|La Gaceta 36127]] del 2023-01-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36127 (2023-01-12) - Presupuesto General 2023\|La Gaceta 36127]] del 2023-01-12 |
 | Páginas | A. 1 - 176 |
 | Según el sumario de La Gaceta | Decreto No. 157-2022 |
 

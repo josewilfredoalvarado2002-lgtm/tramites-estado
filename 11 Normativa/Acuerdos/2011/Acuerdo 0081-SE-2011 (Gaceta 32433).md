@@ -6,7 +6,7 @@ titulo: "ACUERDONo. 0081-SE-2011"
 emisor: "Secretaría de Educación"
 gaceta_numero: 32433
 gaceta_fecha: "2011-02-03"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32433 (2011-02-03)|La Gaceta 32433]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32433 (2011-02-03) - Decisiones del TLC con Colombia +1|La Gaceta 32433]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdo No. 0081-SE-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110203-32433/download"
@@ -21,7 +21,7 @@ huella: "e5cb1abeec9ce81f"
 | Tipo de acto | Acuerdo |
 | Número | 0081-SE-2011 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32433 (2011-02-03)\|La Gaceta 32433]] del 2011-02-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32433 (2011-02-03) - Decisiones del TLC con Colombia +1\|La Gaceta 32433]] del 2011-02-03 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 0081-SE-2011. |
 

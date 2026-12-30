@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-180-2026"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG)"
 gaceta_numero: 37155
 gaceta_fecha: "2026-05-30"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37155 (2026-05-30)|La Gaceta 37155]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37155 (2026-05-30) - Convenio de Granos Básicos (2)|La Gaceta 37155]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Nos. SAG-180-2026, SAG-181-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260530-37155/download"
@@ -21,7 +21,7 @@ huella: "3589821028b3befa"
 | Tipo de acto | Acuerdo |
 | Número | SAG-180-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37155 (2026-05-30)\|La Gaceta 37155]] del 2026-05-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37155 (2026-05-30) - Convenio de Granos Básicos (2)\|La Gaceta 37155]] del 2026-05-30 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SAG-180-2026, SAG-181-2026 |
 

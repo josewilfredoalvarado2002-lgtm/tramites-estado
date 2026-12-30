@@ -6,12 +6,12 @@ titulo: "ACUERDO NÚMERO 013-2018"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34597
 gaceta_fecha: "2018-03-20"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34597 (2018-03-20)|La Gaceta 34597]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34597 (2018-03-20) - Zona de regularización, Parque Nacional|La Gaceta 34597]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo número 013-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180320-34597/download"
-extraido: "2026-11-15"
-huella: "20b5ef3fcc52509b"
+extraido: "2026-12-28"
+huella: "4b451876bc347182"
 ---
 <!-- portal:inicio -->
 # ACUERDO NÚMERO 013-2018
@@ -21,7 +21,7 @@ huella: "20b5ef3fcc52509b"
 | Tipo de acto | Acuerdo |
 | Número | 013-2018 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34597 (2018-03-20)\|La Gaceta 34597]] del 2018-03-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34597 (2018-03-20) - Zona de regularización, Parque Nacional\|La Gaceta 34597]] del 2018-03-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo número 013-2018 |
 
@@ -32,8 +32,6 @@ CONSIDERANDO: Que de conformidad con la Ley Forestal, Áreas Protegidas y Vida S
 CONSIDERANDO: El Área Protegida “Parque Nacional La Tigra”, fue declarada como área protegida mediante Decreto Legislativo 87-87, se encuentra localizado entre los municipios de Cantarranas, Valle de Ángeles, Santa Lucía, Talanga y Distrito Central, todos en el departamento de Francisco Morazán, área de la cual se declara a regularizar una extensión superficial de DIEZ MIL QUINIENTOS SETENTA Y SIETE PUNTO CERO OCHO HECTÁREAS (10,577.08 HA), de las cuales SIETE MIL SEISCIENTOS NOVENTA Y DOS HECTÁREAS (7,692 HA) corresponden a la zona núcleo y DOS MIL OCHOCIENTOS OCHENTA Y CINCO PUNTO CERO OCHO HECTÁREAS (2,885.08) pertenecen a la zona de amortiguamiento.
 
 CONSIDERANDO: Que la Ley de Propiedad (Decreto No. 82-2004) declara prioridad nacional la regularización y solución de conflictos sobre la tenencia, posesión y propiedad de bienes inmuebles, la incorporación de los mismos al catastro nacional, la titulación, inscripción en los registros de la propiedad inmueble y en el caso específico de los bosques nacionales, áreas protegidas y parques nacionales, determinando en su artículo N. 71 estas áreas como zonas sujetas a regímenes especiales ordenando la regularización de los predios ubicados dentro de las mismas, enfatizando que le corresponde exclusivamente al ICF, realizar los procedimientos de regularización de la ocupación, uso y goce de todas las tierras forestales públicas y áreas protegidas comprendidas en el territorio nacional.
-
-AVANCE
 
 CONSIDERANDO: Que la Ley de Reforma Agraria en su artículo 13 inciso d), dispone que LOS PARQUES Y BOSQUES NACIONALES, LAS RESERVAS FORESTALES Y LAS ZONAS PROTEGIDAS y las superficies sujetas a procesos de reforestación, NO SE DESTINARÁN A LA REALIZACIÓN DE LA REFORMA AGRARIA.
 

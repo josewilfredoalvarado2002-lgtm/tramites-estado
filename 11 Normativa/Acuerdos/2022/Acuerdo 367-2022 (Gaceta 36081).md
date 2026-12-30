@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 367-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 36081
 gaceta_fecha: "2022-11-19"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36081 (2022-11-19)|La Gaceta 36081]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36081 (2022-11-19) - Nombramientos y cancelaciones (4)|La Gaceta 36081]]"
 paginas: "A. 2"
 sumario: "Acuerdos Ejecutivos Nos. 184-2022, 367-2022, 445-2022, 446-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221119-36081/download"
@@ -21,7 +21,7 @@ huella: "96c2dfd1411b4d98"
 | Tipo de acto | Acuerdo |
 | Número | 367-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36081 (2022-11-19)\|La Gaceta 36081]] del 2022-11-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36081 (2022-11-19) - Nombramientos y cancelaciones (4)\|La Gaceta 36081]] del 2022-11-19 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 184-2022, 367-2022, 445-2022, 446-2022 |
 

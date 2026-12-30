@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1397-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 37059
 gaceta_fecha: "2026-02-02"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37059 (2026-02-02)|La Gaceta 37059]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37059 (2026-02-02) - Personalidad jurídica agua Tierra Hueca|La Gaceta 37059]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 1397-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260202-37059/download"
@@ -21,7 +21,7 @@ huella: "5c246caa33ad6a1b"
 | Tipo de acto | Resolución |
 | Número | 1397-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37059 (2026-02-02)\|La Gaceta 37059]] del 2026-02-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37059 (2026-02-02) - Personalidad jurídica agua Tierra Hueca\|La Gaceta 37059]] del 2026-02-02 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1397-2025 |
 

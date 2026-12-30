@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 61-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36553
 gaceta_fecha: "2024-06-06"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36553 (2024-06-06)|La Gaceta 36553]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36553 (2024-06-06) - Ley de Bebidas Energizantes +2|La Gaceta 36553]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo Número 61-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240606-36553/download"
@@ -21,7 +21,7 @@ huella: "50257e628673d140"
 | Tipo de acto | Acuerdo |
 | Número | 61-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36553 (2024-06-06)\|La Gaceta 36553]] del 2024-06-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36553 (2024-06-06) - Ley de Bebidas Energizantes +2\|La Gaceta 36553]] del 2024-06-06 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 61-2024 |
 

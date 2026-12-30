@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDFM 24-2011"
 emisor: "No consta en la fuente"
 gaceta_numero: 32817
 gaceta_fecha: "2012-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32817 (2012-05-11)|La Gaceta 32817]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32817 (2012-05-11) - Reglamento Clínicas Móviles Escolares +5|La Gaceta 32817]]"
 paginas: "A. 3 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120511-32817/download"
@@ -21,7 +21,7 @@ huella: "65be7471f1a82a38"
 | Tipo de acto | Acuerdo |
 | Número | GDFM-24-2011 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32817 (2012-05-11)\|La Gaceta 32817]] del 2012-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32817 (2012-05-11) - Reglamento Clínicas Móviles Escolares +5\|La Gaceta 32817]] del 2012-05-11 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

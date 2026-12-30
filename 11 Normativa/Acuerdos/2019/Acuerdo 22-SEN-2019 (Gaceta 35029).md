@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 22-SEN-2019"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 35029
 gaceta_fecha: "2019-08-22"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35029 (2019-08-22)|La Gaceta 35029]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35029 (2019-08-22) - Reforma Ley Marco de Protección Social +8|La Gaceta 35029]]"
 paginas: "A. 15 - 16"
 sumario: "Acuerdo No. 22-SEN-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190822-35029/download"
@@ -21,7 +21,7 @@ huella: "cd86c408f4a4df9f"
 | Tipo de acto | Acuerdo |
 | Número | 22-SEN-2019 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35029 (2019-08-22)\|La Gaceta 35029]] del 2019-08-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35029 (2019-08-22) - Reforma Ley Marco de Protección Social +8\|La Gaceta 35029]] del 2019-08-22 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 22-SEN-2019 |
 

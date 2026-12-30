@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-002-2012"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32771
 gaceta_fecha: "2012-03-13"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32771 (2012-03-13)|La Gaceta 32771]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32771 (2012-03-13) - Golfo de Fonseca, Región Modelo|La Gaceta 32771]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número PCM-002-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120313-32771/download"
@@ -21,7 +21,7 @@ huella: "ae99af7a8ceaa344"
 | Tipo de acto | Decreto |
 | Número | PCM-002-2012 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32771 (2012-03-13)\|La Gaceta 32771]] del 2012-03-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32771 (2012-03-13) - Golfo de Fonseca, Región Modelo\|La Gaceta 32771]] del 2012-03-13 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-002-2012. |
 

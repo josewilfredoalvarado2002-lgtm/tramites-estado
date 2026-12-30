@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 05-2015"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33647
 gaceta_fecha: "2015-02-02"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33647 (2015-02-02)|La Gaceta 33647]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33647 (2015-02-02) - Nombramientos y cancelaciones (4)|La Gaceta 33647]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: 03-2015, 05-2015, 06-2015 y 07-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150202-33647/download"
@@ -21,7 +21,7 @@ huella: "b50bce774b829134"
 | Tipo de acto | Acuerdo |
 | Número | 05-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33647 (2015-02-02)\|La Gaceta 33647]] del 2015-02-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33647 (2015-02-02) - Nombramientos y cancelaciones (4)\|La Gaceta 33647]] del 2015-02-02 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 03-2015, 05-2015, 06-2015 y 07-2015. |
 

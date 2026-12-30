@@ -6,7 +6,7 @@ titulo: "DECRETO No. 108-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32926
 gaceta_fecha: "2012-09-17"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32926 (2012-09-17)|La Gaceta 32926]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32926 (2012-09-17) - Convenio de Cooperación con Alemania|La Gaceta 32926]]"
 paginas: "A. 1 - 15"
 sumario: "PODER LEGISLATIVO108-2012 Decreta: Aprobar el Convenio de Cooperación Financiera suscrito entre el Gobierno de la República Federal de Alemania y el Gobierno de la República de Honduras en fecha 15 de noviembre de 2007."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120917-32926/download"
@@ -21,7 +21,7 @@ huella: "639b34b1d59809ad"
 | Tipo de acto | Decreto |
 | Número | 108-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32926 (2012-09-17)\|La Gaceta 32926]] del 2012-09-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32926 (2012-09-17) - Convenio de Cooperación con Alemania\|La Gaceta 32926]] del 2012-09-17 |
 | Páginas | A. 1 - 15 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO108-2012 Decreta: Aprobar el Convenio de Cooperación Financiera suscrito entre el Gobierno de la República Federal de Alemania y el Gobierno de la República de Honduras en fecha 15 de noviembre de 2007. |
 

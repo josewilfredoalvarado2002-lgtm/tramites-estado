@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 959-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 37011
 gaceta_fecha: "2025-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37011 (2025-12-05)|La Gaceta 37011]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37011 (2025-12-05) - Personalidad jurídica agua El Edén|La Gaceta 37011]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 959-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251205-37011/download"
@@ -21,7 +21,7 @@ huella: "6da034474c786c80"
 | Tipo de acto | Resolución |
 | Número | 959-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37011 (2025-12-05)\|La Gaceta 37011]] del 2025-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37011 (2025-12-05) - Personalidad jurídica agua El Edén\|La Gaceta 37011]] del 2025-12-05 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 959-2025 |
 

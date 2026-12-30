@@ -6,7 +6,7 @@ titulo: "DECRETO No. 62-2023"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36437
 gaceta_fecha: "2024-01-18"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36437 (2024-01-18)|La Gaceta 36437]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36437 (2024-01-18) - Presupuesto General 2024|La Gaceta 36437]]"
 paginas: "A. 1 - 156"
 sumario: "Decreto No. 62-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240118-36437/download"
@@ -21,7 +21,7 @@ huella: "29400a0484083982"
 | Tipo de acto | Decreto |
 | Número | 62-2023 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36437 (2024-01-18)\|La Gaceta 36437]] del 2024-01-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36437 (2024-01-18) - Presupuesto General 2024\|La Gaceta 36437]] del 2024-01-18 |
 | Páginas | A. 1 - 156 |
 | Según el sumario de La Gaceta | Decreto No. 62-2023 |
 

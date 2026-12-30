@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO PCM 52-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33540
 gaceta_fecha: "2014-09-25"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33540 (2014-09-25)|La Gaceta 33540]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33540 (2014-09-25) - Ampliación Decreto PCM-007-2014|La Gaceta 33540]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo PCM 52-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140925-33540/download"
@@ -21,7 +21,7 @@ huella: "1ede71a2888395b8"
 | Tipo de acto | Decreto |
 | Número | 52-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33540 (2014-09-25)\|La Gaceta 33540]] del 2014-09-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33540 (2014-09-25) - Ampliación Decreto PCM-007-2014\|La Gaceta 33540]] del 2014-09-25 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo PCM 52-2014. |
 

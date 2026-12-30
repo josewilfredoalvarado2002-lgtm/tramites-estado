@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 266-2021"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 35584
 gaceta_fecha: "2021-04-27"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35584 (2021-04-27)|La Gaceta 35584]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35584 (2021-04-27) - Ampliación presupuestaria institucional|La Gaceta 35584]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo número 266-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210427-35584/download"
@@ -21,7 +21,7 @@ huella: "aaaff2283aa0256a"
 | Tipo de acto | Acuerdo |
 | Número | 266-2021 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35584 (2021-04-27)\|La Gaceta 35584]] del 2021-04-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35584 (2021-04-27) - Ampliación presupuestaria institucional\|La Gaceta 35584]] del 2021-04-27 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 266-2021 |
 

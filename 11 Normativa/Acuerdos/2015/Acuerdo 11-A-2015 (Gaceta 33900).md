@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 11-A-2015"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33900
 gaceta_fecha: "2015-12-04"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33900 (2015-12-04)|La Gaceta 33900]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33900 (2015-12-04) - Intervención del SENASA +2|La Gaceta 33900]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdo No. 11-A-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151204-33900/download"
@@ -21,7 +21,7 @@ huella: "1526c523fe1a0baa"
 | Tipo de acto | Acuerdo |
 | Número | 11-A-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33900 (2015-12-04)\|La Gaceta 33900]] del 2015-12-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33900 (2015-12-04) - Intervención del SENASA +2\|La Gaceta 33900]] del 2015-12-04 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 11-A-2015. |
 

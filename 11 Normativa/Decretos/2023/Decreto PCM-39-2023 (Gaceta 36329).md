@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 39-2023"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36329
 gaceta_fecha: "2023-09-08"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36329 (2023-09-08)|La Gaceta 36329]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36329 (2023-09-08) - Proyecto de Presupuesto General 2024 +10|La Gaceta 36329]]"
 paginas: "A. 6 - 14"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230908-36329/download"
@@ -21,7 +21,7 @@ huella: "a591faddcf0dcc62"
 | Tipo de acto | Decreto |
 | Número | PCM-39-2023 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36329 (2023-09-08)\|La Gaceta 36329]] del 2023-09-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36329 (2023-09-08) - Proyecto de Presupuesto General 2024 +10\|La Gaceta 36329]] del 2023-09-08 |
 | Páginas | A. 6 - 14 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

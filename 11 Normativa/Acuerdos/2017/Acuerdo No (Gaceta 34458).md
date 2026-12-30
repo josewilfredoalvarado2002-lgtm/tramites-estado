@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Número No. 091-2017."
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 34458
 gaceta_fecha: "2017-10-04"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34458 (2017-10-04)|La Gaceta 34458]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34458 (2017-10-04) - Licencias de importación de cebolla|La Gaceta 34458]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Número No. 091-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171004-34458/download"
-extraido: "2026-11-15"
-huella: "0261abbd6c6fa52e"
+extraido: "2026-12-28"
+huella: "05eb3aef662e14ad"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo Número No. 091-2017.
@@ -21,13 +21,13 @@ huella: "0261abbd6c6fa52e"
 | Tipo de acto | Acuerdo |
 | Número | No |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34458 (2017-10-04)\|La Gaceta 34458]] del 2017-10-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34458 (2017-10-04) - Licencias de importación de cebolla\|La Gaceta 34458]] del 2017-10-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número No. 091-2017. |
 
 ## Texto
 
-Económico acuerdo número No. 091-2017 Tegucigalpa, MDC, 22 de septiembre de 2017 EL SECRETARIO DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO
+Secretaría de Desarrollo Económico acuerdo número No. 091-2017 Tegucigalpa, MDC, 22 de septiembre de 2017 EL SECRETARIO DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO
 
 CONSIDERANDO: Que es competencia de la Secretaría de Estado en el Despacho de Desarrollo Económico, la formulación y ejecución de políticas relacionadas con los mecanismos internos de comercialización de bienes y servicios y asegurar condiciones adecuadas de abastecimiento, en coordinación con los demás organismos gubernamentales que correspondan.
 

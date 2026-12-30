@@ -6,7 +6,7 @@ titulo: "ACUERDO No.01/2018.- Sesión No.3711 del 24 de"
 emisor: "Secretaría del Directorio"
 gaceta_numero: 34563
 gaceta_fecha: "2018-02-08"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34563 (2018-02-08)|La Gaceta 34563]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34563 (2018-02-08) - Reglamento Mercado Organizado de Divisas|La Gaceta 34563]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 01/2018.- Sesión No. 3711"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180208-34563/download"
@@ -21,7 +21,7 @@ huella: "686707c1b4b8a645"
 | Tipo de acto | Acuerdo |
 | Número | 01/2018 |
 | Emisor | Secretaría del Directorio |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34563 (2018-02-08)\|La Gaceta 34563]] del 2018-02-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34563 (2018-02-08) - Reglamento Mercado Organizado de Divisas\|La Gaceta 34563]] del 2018-02-08 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 01/2018.- Sesión No. 3711 |
 

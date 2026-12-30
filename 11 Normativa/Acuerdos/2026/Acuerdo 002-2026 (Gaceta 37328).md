@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 002-2026"
 emisor: "Secretaría de Estado en el Despacho de Seguridad"
 gaceta_numero: 37328
 gaceta_fecha: "2026-12-23"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37328 (2026-12-23)|La Gaceta 37328]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37328 (2026-12-23) - Ascensos en la Policía Nacional (3)|La Gaceta 37328]]"
 paginas: "A. 4 - 10"
 sumario: "Acuerdos Ejecutivos 002-2026, 003-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261223-37328/download"
@@ -21,7 +21,7 @@ huella: "1f6374764b0b32ec"
 | Tipo de acto | Acuerdo |
 | Número | 002-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37328 (2026-12-23)\|La Gaceta 37328]] del 2026-12-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37328 (2026-12-23) - Ascensos en la Policía Nacional (3)\|La Gaceta 37328]] del 2026-12-23 |
 | Páginas | A. 4 - 10 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos 002-2026, 003-2026 |
 

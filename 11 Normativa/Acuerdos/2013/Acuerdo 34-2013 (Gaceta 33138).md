@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 34-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33138
 gaceta_fecha: "2013-05-31"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33138 (2013-05-31)|La Gaceta 33138]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33138 (2013-05-31) - Reforma Decreto 175-2008, fondos BANHPROVI +10|La Gaceta 33138]]"
 paginas: "A. 32"
 sumario: "Acuerdos Nos.: 31-2013, 32-2013,33-2013, 33-A-2013, 34-2013, 35-2013,37-2013 y 61-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130531-33138/download"
@@ -21,7 +21,7 @@ huella: "cd674f1faa5c77e3"
 | Tipo de acto | Acuerdo |
 | Número | 34-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33138 (2013-05-31)\|La Gaceta 33138]] del 2013-05-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33138 (2013-05-31) - Reforma Decreto 175-2008, fondos BANHPROVI +10\|La Gaceta 33138]] del 2013-05-31 |
 | Páginas | A. 32 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 31-2013, 32-2013,33-2013, 33-A-2013, 34-2013, 35-2013,37-2013 y 61-2013 |
 

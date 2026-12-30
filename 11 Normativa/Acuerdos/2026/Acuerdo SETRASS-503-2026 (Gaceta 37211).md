@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. SETRASS-503-2026"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 37211
 gaceta_fecha: "2026-08-04"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37211 (2026-08-04)|La Gaceta 37211]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37211 (2026-08-04) - Integrantes de la Asamblea del FONAC +3|La Gaceta 37211]]"
 paginas: "A. 10 - 20"
 sumario: "Acuerdo Ejecutivo No. SETRASS-503-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260804-37211/download"
@@ -21,7 +21,7 @@ huella: "24385ba60c3f5631"
 | Tipo de acto | Acuerdo |
 | Número | SETRASS-503-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37211 (2026-08-04)\|La Gaceta 37211]] del 2026-08-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37211 (2026-08-04) - Integrantes de la Asamblea del FONAC +3\|La Gaceta 37211]] del 2026-08-04 |
 | Páginas | A. 10 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. SETRASS-503-2026 |
 

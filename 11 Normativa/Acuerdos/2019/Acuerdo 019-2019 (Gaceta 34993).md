@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 019-2019"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34993
 gaceta_fecha: "2019-07-11"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34993 (2019-07-11)|La Gaceta 34993]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34993 (2019-07-11) - Reducción del gasto público +1|La Gaceta 34993]]"
 paginas: "A. 6 - 12"
 sumario: "Acuerdo No. 019-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190711-34993/download"
@@ -21,7 +21,7 @@ huella: "fedf48bb036c17cc"
 | Tipo de acto | Acuerdo |
 | Número | 019-2019 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34993 (2019-07-11)\|La Gaceta 34993]] del 2019-07-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34993 (2019-07-11) - Reducción del gasto público +1\|La Gaceta 34993]] del 2019-07-11 |
 | Páginas | A. 6 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 019-2019 |
 

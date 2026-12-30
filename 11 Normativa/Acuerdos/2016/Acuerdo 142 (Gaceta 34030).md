@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 142"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34030
 gaceta_fecha: "2016-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34030 (2016-05-11)|La Gaceta 34030]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34030 (2016-05-11) - Cooperación con Banco Europeo de Inversiones +1|La Gaceta 34030]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo Número 142."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160511-34030/download"
@@ -21,7 +21,7 @@ huella: "85059e2fed73ee11"
 | Tipo de acto | Acuerdo |
 | Número | 142 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34030 (2016-05-11)\|La Gaceta 34030]] del 2016-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34030 (2016-05-11) - Cooperación con Banco Europeo de Inversiones +1\|La Gaceta 34030]] del 2016-05-11 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 142. |
 

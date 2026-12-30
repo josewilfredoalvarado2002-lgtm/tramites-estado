@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 0990"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32606
 gaceta_fecha: "2011-08-29"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32606 (2011-08-29)|La Gaceta 32606]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32606 (2011-08-29) - Reglamento de emisión de bonos +6|La Gaceta 32606]]"
 paginas: "A. 4"
 sumario: "Acuerdos Ejecutivos Nos.: 0920, 0960,0990, 1053 y 1059.SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110829-32606/download"
@@ -21,7 +21,7 @@ huella: "b51bd8db9e2a6adb"
 | Tipo de acto | Acuerdo |
 | Número | 0990 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32606 (2011-08-29)\|La Gaceta 32606]] del 2011-08-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32606 (2011-08-29) - Reglamento de emisión de bonos +6\|La Gaceta 32606]] del 2011-08-29 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 0920, 0960,0990, 1053 y 1059.SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA |
 

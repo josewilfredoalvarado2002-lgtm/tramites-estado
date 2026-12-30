@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 135-2024"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36710
 gaceta_fecha: "2024-12-09"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36710 (2024-12-09)|La Gaceta 36710]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36710 (2024-12-09) - Delegaciones (3)|La Gaceta 36710]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo Ministerial No. 135-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241209-36710/download"
@@ -21,7 +21,7 @@ huella: "6a1fef474115335e"
 | Tipo de acto | Acuerdo |
 | Número | 135-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36710 (2024-12-09)\|La Gaceta 36710]] del 2024-12-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36710 (2024-12-09) - Delegaciones (3)\|La Gaceta 36710]] del 2024-12-09 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 135-2024 |
 

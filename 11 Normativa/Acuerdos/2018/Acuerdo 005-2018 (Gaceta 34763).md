@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 005-2018"
 emisor: "Secretaría de Turismo"
 gaceta_numero: 34763
 gaceta_fecha: "2018-10-08"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34763 (2018-10-08)|La Gaceta 34763]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34763 (2018-10-08) - Contrato 069-2014 de energía +1|La Gaceta 34763]]"
 paginas: "A. 63 - 64"
 sumario: "Decreto No. 101-2016.SECRETARÍA DE TURISMO: Acuerdo No. 005-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181008-34763/download"
@@ -21,7 +21,7 @@ huella: "da0e2aafe6c7e8d9"
 | Tipo de acto | Acuerdo |
 | Número | 005-2018 |
 | Emisor | Secretaría de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34763 (2018-10-08)\|La Gaceta 34763]] del 2018-10-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34763 (2018-10-08) - Contrato 069-2014 de energía +1\|La Gaceta 34763]] del 2018-10-08 |
 | Páginas | A. 63 - 64 |
 | Según el sumario de La Gaceta | Decreto No. 101-2016.SECRETARÍA DE TURISMO: Acuerdo No. 005-2018. |
 

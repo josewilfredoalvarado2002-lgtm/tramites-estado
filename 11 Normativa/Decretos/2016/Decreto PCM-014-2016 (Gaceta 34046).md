@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-014-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34046
 gaceta_fecha: "2016-05-30"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34046 (2016-05-30)|La Gaceta 34046]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34046 (2016-05-30) - Reglamento de Tarifas Provisionales +3|La Gaceta 34046]]"
 paginas: "A. 4 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160530-34046/download"
@@ -21,7 +21,7 @@ huella: "d104f4617e2a51e5"
 | Tipo de acto | Decreto |
 | Número | PCM-014-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34046 (2016-05-30)\|La Gaceta 34046]] del 2016-05-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34046 (2016-05-30) - Reglamento de Tarifas Provisionales +3\|La Gaceta 34046]] del 2016-05-30 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

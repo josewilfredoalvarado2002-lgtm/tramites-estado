@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO-018-2017"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas Y Vida Silvestre (ICF)"
 gaceta_numero: 34438
 gaceta_fecha: "2017-09-08"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34438 (2017-09-08)|La Gaceta 34438]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34438 (2017-09-08) - Modelo Nacional de Salud +4|La Gaceta 34438]]"
 paginas: "A. 69 - 70"
 sumario: "Acuerdo Número-018-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170908-34438/download"
@@ -21,7 +21,7 @@ huella: "77e8aaa5bbe2996a"
 | Tipo de acto | Acuerdo |
 | Número | 018-2017 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas Y Vida Silvestre (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34438 (2017-09-08)\|La Gaceta 34438]] del 2017-09-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34438 (2017-09-08) - Modelo Nacional de Salud +4\|La Gaceta 34438]] del 2017-09-08 |
 | Páginas | A. 69 - 70 |
 | Según el sumario de La Gaceta | Acuerdo Número-018-2017 |
 

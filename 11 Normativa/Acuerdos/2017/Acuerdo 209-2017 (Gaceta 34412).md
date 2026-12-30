@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 209-2017"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34412
 gaceta_fecha: "2017-08-09"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34412 (2017-08-09)|La Gaceta 34412]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34412 (2017-08-09) - Contrato de emergencia 022-2016 +3|La Gaceta 34412]]"
 paginas: "A. 2 - 5"
 sumario: "Acuerdo Ejecutivo número 033-A-2017; SECRETARÍA DE AGRICULTURA Y GANADERÍA: Acuerdos Nos. 209-2017, 215-2017; SECRETARÍA DE SEGURIDAD: Acuerdo número 2874-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170809-34412/download"
@@ -21,7 +21,7 @@ huella: "0afe85d3158b45f1"
 | Tipo de acto | Acuerdo |
 | Número | 209-2017 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34412 (2017-08-09)\|La Gaceta 34412]] del 2017-08-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34412 (2017-08-09) - Contrato de emergencia 022-2016 +3\|La Gaceta 34412]] del 2017-08-09 |
 | Páginas | A. 2 - 5 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 033-A-2017; SECRETARÍA DE AGRICULTURA Y GANADERÍA: Acuerdos Nos. 209-2017, 215-2017; SECRETARÍA DE SEGURIDAD: Acuerdo número 2874-2017 |
 

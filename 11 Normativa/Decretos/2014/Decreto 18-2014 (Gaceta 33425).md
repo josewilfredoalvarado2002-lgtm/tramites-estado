@@ -6,7 +6,7 @@ titulo: "DECRETO No. 18-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33425
 gaceta_fecha: "2014-05-13"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33425 (2014-05-13)|La Gaceta 33425]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33425 (2014-05-13) - Reforma Ley de Fondos de Garantía Recíproca +2|La Gaceta 33425]]"
 paginas: "A. 1 - 2"
 sumario: "PODER LEGISLATIVO18-2014 Decreta: Elíjese como COMISIONADO NACIONAL DE LOS DERECHOS HUMANOS, al ciudadano HÉCTOR ROBERTO HERRERA CÁCERES."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140513-33425/download"
@@ -21,7 +21,7 @@ huella: "52402254b9db9859"
 | Tipo de acto | Decreto |
 | Número | 18-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33425 (2014-05-13)\|La Gaceta 33425]] del 2014-05-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33425 (2014-05-13) - Reforma Ley de Fondos de Garantía Recíproca +2\|La Gaceta 33425]] del 2014-05-13 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO18-2014 Decreta: Elíjese como COMISIONADO NACIONAL DE LOS DERECHOS HUMANOS, al ciudadano HÉCTOR ROBERTO HERRERA CÁCERES. |
 

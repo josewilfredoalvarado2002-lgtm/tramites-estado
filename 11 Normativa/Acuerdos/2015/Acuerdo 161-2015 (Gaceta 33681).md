@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 161-2015"
 emisor: "SEDIS- DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA"
 gaceta_numero: 33681
 gaceta_fecha: "2015-03-13"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33681 (2015-03-13)|La Gaceta 33681]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33681 (2015-03-13) - Delegación en Secretaría General|La Gaceta 33681]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No. 161-2015.SECRETARÍA DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Certificación No. 1144-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150313-33681/download"
@@ -21,7 +21,7 @@ huella: "9b6c8481069e640b"
 | Tipo de acto | Acuerdo |
 | Número | 161-2015 |
 | Emisor | SEDIS- DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33681 (2015-03-13)\|La Gaceta 33681]] del 2015-03-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33681 (2015-03-13) - Delegación en Secretaría General\|La Gaceta 33681]] del 2015-03-13 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 161-2015.SECRETARÍA DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Certificación No. 1144-2014. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 10-2020"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35157
 gaceta_fecha: "2020-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35157 (2020-01-25)|La Gaceta 35157]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35157 (2020-01-25) - Reforma Código Tributario, artículo 70 +6|La Gaceta 35157]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdo No. 624-2019, 10-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200125-35157/download"
@@ -21,7 +21,7 @@ huella: "d69ca27e21a4ee4c"
 | Tipo de acto | Acuerdo |
 | Número | 10-2020 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35157 (2020-01-25)\|La Gaceta 35157]] del 2020-01-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35157 (2020-01-25) - Reforma Código Tributario, artículo 70 +6\|La Gaceta 35157]] del 2020-01-25 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdo No. 624-2019, 10-2020 |
 

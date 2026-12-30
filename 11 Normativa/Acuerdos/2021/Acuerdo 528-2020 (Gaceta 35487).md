@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 528-2020"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35487
 gaceta_fecha: "2021-01-14"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35487 (2021-01-14)|La Gaceta 35487]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35487 (2021-01-14) - Reforma Ley de Ingresos Complementarios +2|La Gaceta 35487]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdo No. 528-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210114-35487/download"
@@ -21,7 +21,7 @@ huella: "0af356657d076242"
 | Tipo de acto | Acuerdo |
 | Número | 528-2020 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35487 (2021-01-14)\|La Gaceta 35487]] del 2021-01-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35487 (2021-01-14) - Reforma Ley de Ingresos Complementarios +2\|La Gaceta 35487]] del 2021-01-14 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdo No. 528-2020 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 009-2014"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 33462
 gaceta_fecha: "2014-06-25"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33462 (2014-06-25)|La Gaceta 33462]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33462 (2014-06-25) - Zona de regularización Villa Santa|La Gaceta 33462]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Número 009-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140625-33462/download"
@@ -21,7 +21,7 @@ huella: "edba12918813203a"
 | Tipo de acto | Acuerdo |
 | Número | 009-2014 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33462 (2014-06-25)\|La Gaceta 33462]] del 2014-06-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33462 (2014-06-25) - Zona de regularización Villa Santa\|La Gaceta 33462]] del 2014-06-25 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número 009-2014 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 022-2014"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 33556
 gaceta_fecha: "2014-10-15"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33556 (2014-10-15)|La Gaceta 33556]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33556 (2014-10-15) - Reforma Reglamento de Inversión de Pensiones +2|La Gaceta 33556]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Número 022-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141015-33556/download"
@@ -21,7 +21,7 @@ huella: "7e774def85c4e844"
 | Tipo de acto | Acuerdo |
 | Número | 022-2014 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33556 (2014-10-15)\|La Gaceta 33556]] del 2014-10-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33556 (2014-10-15) - Reforma Reglamento de Inversión de Pensiones +2\|La Gaceta 33556]] del 2014-10-15 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número 022-2014. |
 

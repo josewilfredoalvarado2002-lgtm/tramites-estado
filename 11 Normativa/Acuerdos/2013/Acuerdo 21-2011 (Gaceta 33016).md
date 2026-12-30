@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 21/2011"
 emisor: "Secretaría de Estado Interior y Población"
 gaceta_numero: 33016
 gaceta_fecha: "2013-01-04"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33016 (2013-01-04)|La Gaceta 33016]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33016 (2013-01-04) - Dispensas de edictos matrimoniales (3)|La Gaceta 33016]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdos Nos.: 523-2011, 527-2011 y 21/2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130104-33016/download"
@@ -21,7 +21,7 @@ huella: "63a14a3f2a5bc1de"
 | Tipo de acto | Acuerdo |
 | Número | 21/2011 |
 | Emisor | Secretaría de Estado Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33016 (2013-01-04)\|La Gaceta 33016]] del 2013-01-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33016 (2013-01-04) - Dispensas de edictos matrimoniales (3)\|La Gaceta 33016]] del 2013-01-04 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 523-2011, 527-2011 y 21/2011. |
 

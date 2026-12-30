@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 03-2017"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 34287
 gaceta_fecha: "2017-03-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34287 (2017-03-11)|La Gaceta 34287]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34287 (2017-03-11) - Reglamento de Observación Electoral +9|La Gaceta 34287]]"
 paginas: "A. 6 - 10"
 sumario: "Acuerdo No. 03-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170311-34287/download"
@@ -21,7 +21,7 @@ huella: "0db915898d172b58"
 | Tipo de acto | Acuerdo |
 | Número | 03-2017 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34287 (2017-03-11)\|La Gaceta 34287]] del 2017-03-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34287 (2017-03-11) - Reglamento de Observación Electoral +9\|La Gaceta 34287]] del 2017-03-11 |
 | Páginas | A. 6 - 10 |
 | Según el sumario de La Gaceta | Acuerdo No. 03-2017 |
 

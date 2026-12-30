@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01-CEDC-2014"
 emisor: "Secretaría de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 33371
 gaceta_fecha: "2014-03-05"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33371 (2014-03-05)|La Gaceta 33371]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33371 (2014-03-05) - Reglamento del Gobierno Estudiantil +2|La Gaceta 33371]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 01-CEDC-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140305-33371/download"
@@ -21,7 +21,7 @@ huella: "0d360fc79c855d49"
 | Tipo de acto | Acuerdo |
 | Número | 01-CEDC-2014 |
 | Emisor | Secretaría de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33371 (2014-03-05)\|La Gaceta 33371]] del 2014-03-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33371 (2014-03-05) - Reglamento del Gobierno Estudiantil +2\|La Gaceta 33371]] del 2014-03-05 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 01-CEDC-2014 |
 

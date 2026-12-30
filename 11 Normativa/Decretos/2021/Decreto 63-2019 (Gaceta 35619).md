@@ -6,7 +6,7 @@ titulo: "DECRETO No. 63-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35619
 gaceta_fecha: "2021-06-05"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35619 (2021-06-05)|La Gaceta 35619]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35619 (2021-06-05) - Gobernadores ante organismos financieros +4|La Gaceta 35619]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 63-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210605-35619/download"
@@ -21,7 +21,7 @@ huella: "09fbe8f557bd8bf4"
 | Tipo de acto | Decreto |
 | Número | 63-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35619 (2021-06-05)\|La Gaceta 35619]] del 2021-06-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35619 (2021-06-05) - Gobernadores ante organismos financieros +4\|La Gaceta 35619]] del 2021-06-05 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 63-2019 |
 

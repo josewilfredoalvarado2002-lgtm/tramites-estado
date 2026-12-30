@@ -6,7 +6,7 @@ titulo: "ACUERDO DGMM No. 008-2017"
 emisor: "DIRECCIÓN GENERAL DE LA MARINA MERCANTE"
 gaceta_numero: 34426
 gaceta_fecha: "2017-08-25"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34426 (2017-08-25)|La Gaceta 34426]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34426 (2017-08-25) - Reglamento de Propaganda Electoral +1|La Gaceta 34426]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo DGMM No. 008-2017; TRIBUNAL SUPREMO ELECTORAL: Acuerdo No. 14-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170825-34426/download"
@@ -21,7 +21,7 @@ huella: "ad2cc4dae374abf8"
 | Tipo de acto | Acuerdo |
 | Número | 008-2017 |
 | Emisor | DIRECCIÓN GENERAL DE LA MARINA MERCANTE |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34426 (2017-08-25)\|La Gaceta 34426]] del 2017-08-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34426 (2017-08-25) - Reglamento de Propaganda Electoral +1\|La Gaceta 34426]] del 2017-08-25 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo DGMM No. 008-2017; TRIBUNAL SUPREMO ELECTORAL: Acuerdo No. 14-2017 |
 

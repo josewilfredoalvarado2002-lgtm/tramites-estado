@@ -6,7 +6,7 @@ titulo: "DECRETO No. 226-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37284
 gaceta_fecha: "2026-11-02"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37284 (2026-11-02)|La Gaceta 37284]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37284 (2026-11-02) - Amnistía Tributaria|La Gaceta 37284]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 226-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261102-37284/download"
@@ -21,7 +21,7 @@ huella: "37d464797ccb0f3f"
 | Tipo de acto | Decreto |
 | Número | 226-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37284 (2026-11-02)\|La Gaceta 37284]] del 2026-11-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37284 (2026-11-02) - Amnistía Tributaria\|La Gaceta 37284]] del 2026-11-02 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 226-2026 |
 

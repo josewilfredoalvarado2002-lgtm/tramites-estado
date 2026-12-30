@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 088-A-2018"
 emisor: "Presidencia"
 gaceta_numero: 34868
 gaceta_fecha: "2019-02-11"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34868 (2019-02-11)|La Gaceta 34868]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34868 (2019-02-11) - Reforma Decreto 65-2015, Puerto Cortés +11|La Gaceta 34868]]"
 paginas: "A. 54 - 55"
 sumario: "Acuerdos Ejecutivos números 088-2018, 088-A-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190211-34868/download"
@@ -21,7 +21,7 @@ huella: "aa088df6b7e3b29e"
 | Tipo de acto | Acuerdo |
 | Número | 088-A-2018 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34868 (2019-02-11)\|La Gaceta 34868]] del 2019-02-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34868 (2019-02-11) - Reforma Decreto 65-2015, Puerto Cortés +11\|La Gaceta 34868]] del 2019-02-11 |
 | Páginas | A. 54 - 55 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 088-2018, 088-A-2018 |
 

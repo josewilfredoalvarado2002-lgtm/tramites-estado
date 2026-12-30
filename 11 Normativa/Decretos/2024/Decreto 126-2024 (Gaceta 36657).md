@@ -6,7 +6,7 @@ titulo: "DECRETO No. 126-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36657
 gaceta_fecha: "2024-10-05"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36657 (2024-10-05)|La Gaceta 36657]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36657 (2024-10-05) - Reforma Ley Estatuto Trabajadores Sociales +1|La Gaceta 36657]]"
 paginas: "A. 4 - 8"
 sumario: "Decretos Nos. 34-2024, 126-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241005-36657/download"
@@ -21,7 +21,7 @@ huella: "f199278dafff52cc"
 | Tipo de acto | Decreto |
 | Número | 126-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36657 (2024-10-05)\|La Gaceta 36657]] del 2024-10-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36657 (2024-10-05) - Reforma Ley Estatuto Trabajadores Sociales +1\|La Gaceta 36657]] del 2024-10-05 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Decretos Nos. 34-2024, 126-2024 |
 

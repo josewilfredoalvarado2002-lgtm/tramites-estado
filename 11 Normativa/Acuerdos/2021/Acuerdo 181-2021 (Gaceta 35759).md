@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 181-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35759
 gaceta_fecha: "2021-10-30"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35759 (2021-10-30)|La Gaceta 35759]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35759 (2021-10-30) - Modificación de medida de salvaguardia +2|La Gaceta 35759]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo No. 181-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211030-35759/download"
@@ -21,7 +21,7 @@ huella: "8148b0d5339059eb"
 | Tipo de acto | Acuerdo |
 | Número | 181-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35759 (2021-10-30)\|La Gaceta 35759]] del 2021-10-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35759 (2021-10-30) - Modificación de medida de salvaguardia +2\|La Gaceta 35759]] del 2021-10-30 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 181-2021 |
 

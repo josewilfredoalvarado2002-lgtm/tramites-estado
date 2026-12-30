@@ -6,7 +6,7 @@ titulo: "DECRETO No. 215-2010"
 emisor: "Poder Legislativo"
 gaceta_numero: 32426
 gaceta_fecha: "2011-01-26"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32426 (2011-01-26)|La Gaceta 32426]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32426 (2011-01-26) - Tratado Cultural y Educativo +1|La Gaceta 32426]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Nos.: 215-2010, y 217-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110126-32426/download"
@@ -21,7 +21,7 @@ huella: "20a690f9ff9cbab8"
 | Tipo de acto | Decreto |
 | Número | 215-2010 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32426 (2011-01-26)\|La Gaceta 32426]] del 2011-01-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32426 (2011-01-26) - Tratado Cultural y Educativo +1\|La Gaceta 32426]] del 2011-01-26 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos.: 215-2010, y 217-2010. |
 

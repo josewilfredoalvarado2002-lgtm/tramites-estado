@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 980-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33020
 gaceta_fecha: "2013-01-09"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33020 (2013-01-09)|La Gaceta 33020]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33020 (2013-01-09) - Dispensas de edictos matrimoniales (3)|La Gaceta 33020]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 980-2011, 977-2011 y 1014-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130109-33020/download"
@@ -21,7 +21,7 @@ huella: "6b939ddc9bb6ce71"
 | Tipo de acto | Acuerdo |
 | Número | 980-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33020 (2013-01-09)\|La Gaceta 33020]] del 2013-01-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33020 (2013-01-09) - Dispensas de edictos matrimoniales (3)\|La Gaceta 33020]] del 2013-01-09 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 980-2011, 977-2011 y 1014-2011. |
 

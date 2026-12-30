@@ -6,7 +6,7 @@ titulo: "DECRETO No. 42-2019"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34941
 gaceta_fecha: "2019-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34941 (2019-05-11)|La Gaceta 34941]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34941 (2019-05-11) - Reglamento de Viviendas Fiscales +4|La Gaceta 34941]]"
 paginas: "A. 1 - 26"
 sumario: "Decreto No. 42-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190511-34941/download"
@@ -21,7 +21,7 @@ huella: "7996341e35ec560a"
 | Tipo de acto | Decreto |
 | Número | 42-2019 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34941 (2019-05-11)\|La Gaceta 34941]] del 2019-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34941 (2019-05-11) - Reglamento de Viviendas Fiscales +4\|La Gaceta 34941]] del 2019-05-11 |
 | Páginas | A. 1 - 26 |
 | Según el sumario de La Gaceta | Decreto No. 42-2019 |
 

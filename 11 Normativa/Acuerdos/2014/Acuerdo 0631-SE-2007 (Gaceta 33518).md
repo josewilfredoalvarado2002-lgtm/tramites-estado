@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0631-SE-2007"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33518
 gaceta_fecha: "2014-08-29"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33518 (2014-08-29)|La Gaceta 33518]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33518 (2014-08-29) - Reglamento Matrícula Gratis|La Gaceta 33518]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140829-33518/download"
@@ -21,7 +21,7 @@ huella: "14db22724e6d8ed5"
 | Tipo de acto | Acuerdo |
 | Número | 0631-SE-2007 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33518 (2014-08-29)\|La Gaceta 33518]] del 2014-08-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33518 (2014-08-29) - Reglamento Matrícula Gratis\|La Gaceta 33518]] del 2014-08-29 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

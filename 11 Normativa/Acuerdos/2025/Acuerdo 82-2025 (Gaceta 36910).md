@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 82-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36910
 gaceta_fecha: "2025-08-07"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36910 (2025-08-07)|La Gaceta 36910]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36910 (2025-08-07) - Nombramientos y cancelaciones (5)|La Gaceta 36910]]"
 paginas: "A. 4"
 sumario: "Acuerdos Ejecutivos Nos. 82-2025, 111-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250807-36910/download"
@@ -21,7 +21,7 @@ huella: "386bb6c1175acd95"
 | Tipo de acto | Acuerdo |
 | Número | 82-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36910 (2025-08-07)\|La Gaceta 36910]] del 2025-08-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36910 (2025-08-07) - Nombramientos y cancelaciones (5)\|La Gaceta 36910]] del 2025-08-07 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 82-2025, 111-2025 |
 

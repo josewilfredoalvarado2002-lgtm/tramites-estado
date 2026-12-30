@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 470-2020"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35431
 gaceta_fecha: "2020-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35431 (2020-11-16)|La Gaceta 35431]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35431 (2020-11-16) - Reforma Decreto PCM-061-2020 +7|La Gaceta 35431]]"
 paginas: "A. 14 - 15"
 sumario: "Acuerdos Ejecutivos números 468-2020, 469-2020, 470-2020, 471-2020, Acuerdonúmero 480-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201116-35431/download"
@@ -21,7 +21,7 @@ huella: "00e3ca5cb52a1590"
 | Tipo de acto | Acuerdo |
 | Número | 470-2020 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35431 (2020-11-16)\|La Gaceta 35431]] del 2020-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35431 (2020-11-16) - Reforma Decreto PCM-061-2020 +7\|La Gaceta 35431]] del 2020-11-16 |
 | Páginas | A. 14 - 15 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 468-2020, 469-2020, 470-2020, 471-2020, Acuerdonúmero 480-2020 |
 

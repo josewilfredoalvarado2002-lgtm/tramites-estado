@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL N° 206-2026"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE RECURSOS NATURALES Y AMBIENTE (SERNA)"
 gaceta_numero: 37120
 gaceta_fecha: "2026-04-18"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37120 (2026-04-18)|La Gaceta 37120]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37120 (2026-04-18) - Representantes del sector turismo, CANATURH +1|La Gaceta 37120]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdo Ministerial N°. 206-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260418-37120/download"
@@ -21,7 +21,7 @@ huella: "b0c5afa9f3060f52"
 | Tipo de acto | Acuerdo |
 | Número | 206-2026 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE RECURSOS NATURALES Y AMBIENTE (SERNA) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37120 (2026-04-18)\|La Gaceta 37120]] del 2026-04-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37120 (2026-04-18) - Representantes del sector turismo, CANATURH +1\|La Gaceta 37120]] del 2026-04-18 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial N°. 206-2026 |
 

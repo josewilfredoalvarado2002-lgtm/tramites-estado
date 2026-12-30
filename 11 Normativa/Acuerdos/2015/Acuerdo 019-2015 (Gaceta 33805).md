@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 019-2015"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 33805
 gaceta_fecha: "2015-08-12"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33805 (2015-08-12)|La Gaceta 33805]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33805 (2015-08-12) - Reforma Reglamento Declaración Conjunta +7|La Gaceta 33805]]"
 paginas: "A. 17 - 20"
 sumario: "Acuerdos Números: 018-2015 y 019-2015. A.10-18"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150812-33805/download"
@@ -21,7 +21,7 @@ huella: "ae07443359c72c39"
 | Tipo de acto | Acuerdo |
 | Número | 019-2015 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33805 (2015-08-12)\|La Gaceta 33805]] del 2015-08-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33805 (2015-08-12) - Reforma Reglamento Declaración Conjunta +7\|La Gaceta 33805]] del 2015-08-12 |
 | Páginas | A. 17 - 20 |
 | Según el sumario de La Gaceta | Acuerdos Números: 018-2015 y 019-2015. A.10-18 |
 

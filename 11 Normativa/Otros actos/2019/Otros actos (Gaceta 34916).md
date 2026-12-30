@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34916
 gaceta_fecha: "2019-04-08"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34916 (2019-04-08)|La Gaceta 34916]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34916 (2019-04-08) - Delegaciones (3)|La Gaceta 34916]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190408-34916/download"
@@ -21,7 +21,7 @@ huella: "c460ca2d4356e096"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34916 (2019-04-08)\|La Gaceta 34916]] del 2019-04-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34916 (2019-04-08) - Delegaciones (3)\|La Gaceta 34916]] del 2019-04-08 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

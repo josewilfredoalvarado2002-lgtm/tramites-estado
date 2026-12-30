@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. 05-2024"
 emisor: "Consejo Nacional Electoral CNE"
 gaceta_numero: 36583
 gaceta_fecha: "2024-07-11"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36583 (2024-07-11)|La Gaceta 36583]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36583 (2024-07-11) - Cargos a elección, Primarias 2025|La Gaceta 36583]]"
 paginas: "A. 1 - 12"
 sumario: "Certificación, Acuerdo No. 05-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240711-36583/download"
@@ -21,7 +21,7 @@ huella: "044a6fb3a2c7cad0"
 | Tipo de acto | Acuerdo |
 | Número | 05-2024 |
 | Emisor | Consejo Nacional Electoral CNE |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36583 (2024-07-11)\|La Gaceta 36583]] del 2024-07-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36583 (2024-07-11) - Cargos a elección, Primarias 2025\|La Gaceta 36583]] del 2024-07-11 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo No. 05-2024 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33162
 gaceta_fecha: "2013-06-28"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33162 (2013-06-28)|La Gaceta 33162]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33162 (2013-06-28) - Contrato de energía ENEE 131-2012 +2|La Gaceta 33162]]"
 paginas: "A. 92"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130628-33162/download"
@@ -21,7 +21,7 @@ huella: "f5bdab23f7d06467"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33162 (2013-06-28)\|La Gaceta 33162]] del 2013-06-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33162 (2013-06-28) - Contrato de energía ENEE 131-2012 +2\|La Gaceta 33162]] del 2013-06-28 |
 | Páginas | A. 92 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 9-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 33962
 gaceta_fecha: "2016-02-17"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33962 (2016-02-17)|La Gaceta 33962]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33962 (2016-02-17) - Reglamento Ley de Centros de Llamadas +3|La Gaceta 33962]]"
 paginas: "A. 14 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160217-33962/download"
@@ -21,7 +21,7 @@ huella: "002bdf4b3d475095"
 | Tipo de acto | Decreto |
 | Número | 9-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33962 (2016-02-17)\|La Gaceta 33962]] del 2016-02-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33962 (2016-02-17) - Reglamento Ley de Centros de Llamadas +3\|La Gaceta 33962]] del 2016-02-17 |
 | Páginas | A. 14 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

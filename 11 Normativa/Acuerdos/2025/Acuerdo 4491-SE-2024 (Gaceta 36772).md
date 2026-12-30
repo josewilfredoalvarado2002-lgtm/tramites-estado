@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 4491-SE-2024"
 emisor: "Secretaría de Estado en el Despacho de Educación"
 gaceta_numero: 36772
 gaceta_fecha: "2025-02-21"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36772 (2025-02-21)|La Gaceta 36772]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36772 (2025-02-21) - Bachillerato Virtual en Ciencias +3|La Gaceta 36772]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo No. 4491-SE-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250221-36772/download"
@@ -21,7 +21,7 @@ huella: "685a0a6b93c7fbeb"
 | Tipo de acto | Acuerdo |
 | Número | 4491-SE-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36772 (2025-02-21)\|La Gaceta 36772]] del 2025-02-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36772 (2025-02-21) - Bachillerato Virtual en Ciencias +3\|La Gaceta 36772]] del 2025-02-21 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 4491-SE-2024 |
 

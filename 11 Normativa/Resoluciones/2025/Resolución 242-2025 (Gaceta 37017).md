@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 242-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 37017
 gaceta_fecha: "2025-12-12"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37017 (2025-12-12)|La Gaceta 37017]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37017 (2025-12-12) - Personalidad jurídica agua Plan del Jocote|La Gaceta 37017]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 242-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251212-37017/download"
@@ -21,7 +21,7 @@ huella: "8f1c14a94d5aa16a"
 | Tipo de acto | Resolución |
 | Número | 242-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37017 (2025-12-12)\|La Gaceta 37017]] del 2025-12-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37017 (2025-12-12) - Personalidad jurídica agua Plan del Jocote\|La Gaceta 37017]] del 2025-12-12 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 242-2025 |
 

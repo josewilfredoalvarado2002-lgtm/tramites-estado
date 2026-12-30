@@ -6,7 +6,7 @@ titulo: "DECRETO No. 3-2023"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36169
 gaceta_fecha: "2023-03-02"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36169 (2023-03-02)|La Gaceta 36169]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36169 (2023-03-02) - Ratificación Decreto PCM-01-2023|La Gaceta 36169]]"
 paginas: "A. 1 - 24"
 sumario: "Decreto No. 3-2023; COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA CREE: Acuerdos CREE-01-2023, 03-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230302-36169/download"
@@ -21,7 +21,7 @@ huella: "a7e93fc441a2c3ba"
 | Tipo de acto | Decreto |
 | Número | 3-2023 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36169 (2023-03-02)\|La Gaceta 36169]] del 2023-03-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36169 (2023-03-02) - Ratificación Decreto PCM-01-2023\|La Gaceta 36169]] del 2023-03-02 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Decreto No. 3-2023; COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA CREE: Acuerdos CREE-01-2023, 03-2023 |
 

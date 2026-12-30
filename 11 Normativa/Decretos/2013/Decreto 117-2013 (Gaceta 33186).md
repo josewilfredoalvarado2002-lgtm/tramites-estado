@@ -6,12 +6,12 @@ titulo: "DECRETO No. 117-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33186
 gaceta_fecha: "2013-07-26"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33186 (2013-07-26)|La Gaceta 33186]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33186 (2013-07-26) - Reconocimiento Honoris Mortum +11|La Gaceta 33186]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos.: 117-2013, 134-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130726-33186/download"
-extraido: "2026-11-15"
-huella: "81723ad635054f93"
+extraido: "2026-12-28"
+huella: "9f2c4da1c1e48290"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 117-2013
@@ -21,13 +21,21 @@ huella: "81723ad635054f93"
 | Tipo de acto | Decreto |
 | Número | 117-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33186 (2013-07-26)\|La Gaceta 33186]] del 2013-07-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33186 (2013-07-26) - Reconocimiento Honoris Mortum +11\|La Gaceta 33186]] del 2013-07-26 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos.: 117-2013, 134-2013. |
 
 ## Texto
 
-y su corazón por lo que el citado distinguido caballero representó, en su momento, en el país.
+EL CONGRESO NACIONAL:
+
+CONSIDERANDO: Que el Arquitecto MARIO VALENZUELA, fue un ciudadano ejemplar que ofrendó su vida por nuestro país, con importantes obras en temas torales del desarrollo nacional.
+
+CONSIDERANDO: Que la ejemplar trayectoria del Arquitecto MARIO VALENZUELA era transmitir y desarrollar el saber con el propósito de formar ingenieros civiles de excelencia, creativos, críticos y sensibles a los problemas de la sociedad, a través de programas estructurados en forma innovadora, actualizados y con modernas metodologías para el desarrollo del proceso enseñanza-aprendizaje.
+
+CONSIDERANDO: Que el Arquitecto MARIO VALENZUELA indicó que debe existir una sincronía a la hora de planificar una construcción, ya que, por ejemplo, los arquitectos deben limitar su labor según el suelo en que se levante una edificación.
+
+CONSIDERANDO: Que el Arquitecto MARIO VALENZUELA, un Ilustre hondureño, quien dejó “grandes obras de legado a Honduras”, es meritorio otorgarle un Reconocimiento Especial a él, por medio de su esposa la señora Ondina Viuda de Valenzuela, como una Presea que estará guardada siempre en su mente y su corazón por lo que el citado distinguido caballero representó, en su momento, en el país.
 
 CONSIDERANDO: Que es competencia del Congreso Nacional, reconocer la ilustre trayectoria de sus ciudadanos.
 

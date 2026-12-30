@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Reglamento de Viáticos y otros gastos 
 emisor: "PATRONATO NACIONAL DE LA INFANCIA"
 gaceta_numero: 37229
 gaceta_fecha: "2026-08-25"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37229 (2026-08-25)|La Gaceta 37229]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37229 (2026-08-25) - Reglamento de Viáticos del PANI|La Gaceta 37229]]"
 paginas: "A. 1 - 8"
 sumario: "Reglamento de Viáticos y otros gastos de viaje para Funcionarios, Empleados y Colaboradores del Patronato Nacional de la Infancia (PANI) OTROS AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260825-37229/download"
-extraido: "2026-11-14"
-huella: "3059eb66396edad7"
+extraido: "2026-12-28"
+huella: "e519900e7cee3b85"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Reglamento de Viáticos y otros gastos de viaje para Funcionarios, Empleados y Colaboradores del Patronato Nacional de la Infancia (PANI) OTROS AVANCE
@@ -21,7 +21,7 @@ huella: "3059eb66396edad7"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | PATRONATO NACIONAL DE LA INFANCIA |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37229 (2026-08-25)\|La Gaceta 37229]] del 2026-08-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37229 (2026-08-25) - Reglamento de Viáticos del PANI\|La Gaceta 37229]] del 2026-08-25 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Reglamento de Viáticos y otros gastos de viaje para Funcionarios, Empleados y Colaboradores del Patronato Nacional de la Infancia (PANI) OTROS AVANCE |
 
@@ -44,8 +44,6 @@ ARTÍCULO 1. Objeto. El presente reglamento tiene por objeto regular las condici
 ARTÍCULO 2. Ámbito de Aplicación. Las disposiciones aquí contenidas son de aplicación obligatoria para:
 
 1. Miembros del Consejo Directivo (CODIPANI), Dirección Ejecutiva y Subdirección Ejecutiva.
-
-AVANCE
 
 2. Funcionarios y Empleados Permanentes, por Contrato o Jornal del PANI.
 
@@ -103,15 +101,23 @@ ARTÍCULO 6. Clasificación Organizacional (Categorías).
 
 Atendiendo a la estructura organizativa del PANI y los lineamientos del Acuerdo Ejecutivo No. 401-2026, el personal se clasifica de la siguiente manera (se omite la Categoría I, exclusiva para Secretarios de Estado):
 
-Cargos Comprendidos Categoría I (Altos funcionarios) Alta Dirección y Gobernanza Miembros CODIPANI.
+Cargos Comprendidos Categoría Categoría I (Altos funcionarios) Alta Dirección y Gobernanza Miembros CODIPANI.
 
 Categoría II (Directivo) Directivo Director Ejecutivo, Sub Director Ejecutivo, Secretario General.
 
 Gerentes y Asistentes de Gerencia de Imprenta, Comercialización, Administrativa, Financiera y de Recursos Humanos; Jefes de Departamento de Auditoría Interna, Asesoría Legal, Unidad de Relaciones Públicas, Unidad de Planificación, Fondo de Previsión Social y Unidad de Informática; Oficial de Género, Jefes Regionales, Asesores Legales y personal con salario superior a L. 49,438.20.
 
-Personal de los Departamentos dependientes de las Gerencias y Jefaturas y de las Oficinas Regionales de San Pedro Sula, Choluteca, La Ceiba y Santa Rosa de Copán; así como Planificadores, Contadores, Coordinadores de Publicidad, Supervisores de Zona, Camarógrafos y Supervisores de Sorteos. Excepción: A las personas particulares (DPI, MP, TV) se les asignará esta categoría o la Categoría II en casos excepcionales aprobados por CODIPANI. Además de los niveles indicados, incluye personal permanente no clasificado o de puesto excluidos con sueldo mensual entre L. 22,471.91 a L. 49,438.20.
+Supervisión, Especialistas y Control Fiscal.
 
-Categoría V (Apoyo técnico) Vendedores de Lotería Mayor y Menor, Secretarias, Motoristas y demás, Asistentes Regionales, Personal de Bodega, Mantenimiento y Custodios de Valores.
+Categoría
+
+III
+
+(Ejecutivo) Personal de los Departamentos dependientes de las Gerencias y Jefaturas y de las Oficinas Regionales de San Pedro Sula, Choluteca, La Ceiba y Santa Rosa de Copán; así como Planificadores, Contadores, Coordinadores de Publicidad, Supervisores de Zona, Camarógrafos y Supervisores de Sorteos. Excepción: A las personas particulares (DPI, MP, TV) se les asignará esta categoría o la Categoría II en casos excepcionales aprobados por CODIPANI. Además de los niveles indicados, incluye personal permanente no clasificado o de puesto excluidos con sueldo mensual entre L. 22,471.91 a L. 49,438.20.
+
+Escala Operativa, Logística Categoría IV (Técnico) Categoría V (Apoyo técnico) Vendedores de Lotería Mayor y Menor, Secretarias, Motoristas y demás, Asistentes Regionales, Personal de Bodega, Mantenimiento y Custodios de Valores.
+
+Ventas
 
 #### Artículo 7
 
@@ -155,7 +161,27 @@ ARTÍCULO 10. Viáticos Nacionales (Valores en Lempiras).
 
 ZONA
 
-2 (Corto) I 5,337.08 5,112.36 4,634.83 4,438.20 3,932.58 3,764.04 II 4,634.83 4,438.20 3,932.58 3,764.04 3,230.34 3,089.89 III 3,932.58 3,764.04 3,230.34 3,089.89 2,528.09 2,415.73 IV 3,230.34 3,089.89 2,528.09 2,415.73 1,825.84 1,741.57 V 2,528.09 2,415.73 1,825.84 1,741.57 1,741.57 1,685.39
+2 (Corto) Categoría
+
+ZONA
+
+1 (Corto)
+
+ZONA
+
+1 (Largo)
+
+ZONA
+
+2 (Largo)
+
+ZONA
+
+3 (Corto)
+
+ZONA
+
+3 (Largo) I 5,337.08 5,112.36 4,634.83 4,438.20 3,932.58 3,764.04 II 4,634.83 4,438.20 3,932.58 3,764.04 3,230.34 3,089.89 III 3,932.58 3,764.04 3,230.34 3,089.89 2,528.09 2,415.73 IV 3,230.34 3,089.89 2,528.09 2,415.73 1,825.84 1,741.57 V 2,528.09 2,415.73 1,825.84 1,741.57 1,741.57 1,685.39
 
 #### Artículo 11
 
@@ -277,7 +303,7 @@ ARTÍCULO 23. Resolución de Conflictos. Toda controversia o situación no conte
 
 ARTÍCULO 24. Vigencia. El presente reglamento de viáticos entra en vigencia a partir de su aprobación por CODIPANI, y será publicado en el Diario Oficial “La Gaceta”.
 
-Abogada Vanessa Elizeth Velásquez Díaz Presidenta del CODIPANI Dr. Alex Virgilio Santos Moreno Secretario de CODIPANI EMPRESA NACIONAL DE ARTES GRÁFICAS CONOCEMOS DEL TEMA, MÁS DE LO QUE IMAGINAS SOBRE REVISTAS BROCHUR VOLANTES BANNER EMPASTAR LIBROS tus ideas, LAs diseñamos y plasmamos el concepto con creatividad y lo imprimimos al formato que mas te guste www.enag.gob.hn Empresa Nacional de Artes Gráficas gaceta digital@enag.gob.hn www.lagaceta.hn Avance Próxima Edición Pendiente Próxima Edición CENTROS DE DISTRIBUCIÓN:
+Abogada Vanessa Elizeth Velásquez Díaz Presidenta del CODIPANI Dr. Alex Virgilio Santos Moreno Secretario de CODIPANI EMPRESA NACIONAL DE ARTES GRÁFICAS CONOCEMOS DEL TEMA, MÁS DE LO QUE IMAGINAS SOBRE REVISTAS BROCHUR VOLANTES BANNER EMPASTAR LIBROS tus ideas, LAs diseñamos y plasmamos el concepto con creatividad y lo imprimimos al formato que mas te guste www.enag.gob.hn www.lagaceta.hn Empresa Nacional de Artes Gráficas gaceta digital@enag.gob.hn Avance Próxima Edición Pendiente Próxima Edición CENTROS DE DISTRIBUCIÓN:
 
 TEGUCIGALPA
 

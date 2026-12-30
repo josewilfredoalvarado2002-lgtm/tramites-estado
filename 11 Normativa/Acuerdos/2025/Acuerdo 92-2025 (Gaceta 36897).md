@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 92-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36897
 gaceta_fecha: "2025-07-23"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36897 (2025-07-23)|La Gaceta 36897]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36897 (2025-07-23) - Nombramientos en la ENP +2|La Gaceta 36897]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos Nos.92-2025, 97-2025, 103-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250723-36897/download"
@@ -21,7 +21,7 @@ huella: "17fd3a580fedae06"
 | Tipo de acto | Acuerdo |
 | Número | 92-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36897 (2025-07-23)\|La Gaceta 36897]] del 2025-07-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36897 (2025-07-23) - Nombramientos en la ENP +2\|La Gaceta 36897]] del 2025-07-23 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.92-2025, 97-2025, 103-2025 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1591-2022"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36898
 gaceta_fecha: "2025-07-24"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36898 (2025-07-24)|La Gaceta 36898]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36898 (2025-07-24) - Personalidad jurídica agua Los Hidalgos|La Gaceta 36898]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 1591-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250724-36898/download"
@@ -21,7 +21,7 @@ huella: "0fb102d8ecf0d67b"
 | Tipo de acto | Resolución |
 | Número | 1591-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36898 (2025-07-24)\|La Gaceta 36898]] del 2025-07-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36898 (2025-07-24) - Personalidad jurídica agua Los Hidalgos\|La Gaceta 36898]] del 2025-07-24 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1591-2022 |
 

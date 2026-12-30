@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 66A-SRH"
 emisor: "Secretaría de Relaciones Exteriores"
 gaceta_numero: 32911
 gaceta_fecha: "2012-08-29"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32911 (2012-08-29)|La Gaceta 32911]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32911 (2012-08-29) - Pagos a la Comisión de Reforma a la Seguridad +3|La Gaceta 32911]]"
 paginas: "A. 1 - 2"
 sumario: "SECRETARÍA DE RELACIONESEXTERIORES66A-SRH: Acuerda: Autorizar a la Secretaría de Estadoen el Despacho de Relaciones Exteriores,para que haciendo uso del presupuesto que ha sido asignado para ese efecto, realice lospagos de los miembros de la Comisión de Reforma a la Seguridad Pública y al resto de personal que se integre a ésta para la consecución de los trascendentales fines para los cuales fue creada."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120829-32911/download"
@@ -21,7 +21,7 @@ huella: "2c01ce1e8cc454cd"
 | Tipo de acto | Acuerdo |
 | Número | 66A-SRH |
 | Emisor | Secretaría de Relaciones Exteriores |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32911 (2012-08-29)\|La Gaceta 32911]] del 2012-08-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32911 (2012-08-29) - Pagos a la Comisión de Reforma a la Seguridad +3\|La Gaceta 32911]] del 2012-08-29 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | SECRETARÍA DE RELACIONESEXTERIORES66A-SRH: Acuerda: Autorizar a la Secretaría de Estadoen el Despacho de Relaciones Exteriores,para que haciendo uso del presupuesto que ha sido asignado para ese efecto, realice lospagos de los miembros de la Comisión de Reforma a la Seguridad Pública y al resto de personal que se integre a ésta para la consecución de los trascendentales fines para los cuales fue creada. |
 

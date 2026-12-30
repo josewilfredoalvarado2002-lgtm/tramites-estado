@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 0437"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32813
 gaceta_fecha: "2012-05-07"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32813 (2012-05-07)|La Gaceta 32813]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32813 (2012-05-07) - Reforma Acuerdo Ejecutivo 1770-2011 +3|La Gaceta 32813]]"
 paginas: "A. 3"
 sumario: "Acuerdos Ejecutivos Números332-2012, 0384 y 0437."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120507-32813/download"
@@ -21,7 +21,7 @@ huella: "bc1f39ef4c746a30"
 | Tipo de acto | Acuerdo |
 | Número | 0437 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32813 (2012-05-07)\|La Gaceta 32813]] del 2012-05-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32813 (2012-05-07) - Reforma Acuerdo Ejecutivo 1770-2011 +3\|La Gaceta 32813]] del 2012-05-07 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números332-2012, 0384 y 0437. |
 

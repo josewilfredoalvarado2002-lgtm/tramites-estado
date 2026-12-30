@@ -6,7 +6,7 @@ titulo: "ACUERDO DE DELEGACIÓN No. DNII-001-2022"
 emisor: "Dirección Nacional de Investigación e Inteligencia"
 gaceta_numero: 35840
 gaceta_fecha: "2022-02-04"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35840 (2022-02-04)|La Gaceta 35840]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35840 (2022-02-04) - Ley Reconstrucción del Estado de Derecho +4|La Gaceta 35840]]"
 paginas: "A. 5"
 sumario: "Acuerdo de Delegación No. DNII-001-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220204-35840/download"
@@ -21,7 +21,7 @@ huella: "7e11076c3d5ca6a2"
 | Tipo de acto | Acuerdo |
 | Número | DNII-001-2022 |
 | Emisor | Dirección Nacional de Investigación e Inteligencia |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35840 (2022-02-04)\|La Gaceta 35840]] del 2022-02-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35840 (2022-02-04) - Ley Reconstrucción del Estado de Derecho +4\|La Gaceta 35840]] del 2022-02-04 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdo de Delegación No. DNII-001-2022 |
 

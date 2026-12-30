@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 15-2015"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33713
 gaceta_fecha: "2015-04-24"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33713 (2015-04-24)|La Gaceta 33713]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33713 (2015-04-24) - Reforma Reglamento Ley de Migración +2|La Gaceta 33713]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdo Ejecutivo Número 15-2015 y 2109-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150424-33713/download"
@@ -21,7 +21,7 @@ huella: "587e5faf89a46d87"
 | Tipo de acto | Acuerdo |
 | Número | 15-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33713 (2015-04-24)\|La Gaceta 33713]] del 2015-04-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33713 (2015-04-24) - Reforma Reglamento Ley de Migración +2\|La Gaceta 33713]] del 2015-04-24 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 15-2015 y 2109-2014 |
 

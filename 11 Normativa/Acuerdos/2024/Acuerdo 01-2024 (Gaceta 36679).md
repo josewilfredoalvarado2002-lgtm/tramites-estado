@@ -6,7 +6,7 @@ titulo: "ACUERDO 01-2024"
 emisor: "PARTIDO LIBERTAD Y REFUNDACIÓN (LIBRE)"
 gaceta_numero: 36679
 gaceta_fecha: "2024-11-02"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36679 (2024-11-02)|La Gaceta 36679]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36679 (2024-11-02) - Procedimiento de Inscripción, LIBRE +2|La Gaceta 36679]]"
 paginas: "A. 6 - 12"
 sumario: "Acuerdo No. 01-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241102-36679/download"
@@ -21,7 +21,7 @@ huella: "ffa8c61c7dabd3ab"
 | Tipo de acto | Acuerdo |
 | Número | 01-2024 |
 | Emisor | PARTIDO LIBERTAD Y REFUNDACIÓN (LIBRE) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36679 (2024-11-02)\|La Gaceta 36679]] del 2024-11-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36679 (2024-11-02) - Procedimiento de Inscripción, LIBRE +2\|La Gaceta 36679]] del 2024-11-02 |
 | Páginas | A. 6 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 01-2024 |
 

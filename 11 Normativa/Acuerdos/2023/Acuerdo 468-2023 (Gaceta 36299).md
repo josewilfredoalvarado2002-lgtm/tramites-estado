@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 468-2023"
 emisor: "Agencia de Regulación Sanitaria (ARSA)"
 gaceta_numero: 36299
 gaceta_fecha: "2023-08-04"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36299 (2023-08-04)|La Gaceta 36299]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36299 (2023-08-04) - Licencias de Pesca Artesanal Avanzada +1|La Gaceta 36299]]"
 paginas: "A. 6 - 15"
 sumario: "Acuerdo No. 468-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230804-36299/download"
@@ -21,7 +21,7 @@ huella: "86642fe703e256ab"
 | Tipo de acto | Acuerdo |
 | Número | 468-2023 |
 | Emisor | Agencia de Regulación Sanitaria (ARSA) |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36299 (2023-08-04)\|La Gaceta 36299]] del 2023-08-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36299 (2023-08-04) - Licencias de Pesca Artesanal Avanzada +1\|La Gaceta 36299]] del 2023-08-04 |
 | Páginas | A. 6 - 15 |
 | Según el sumario de La Gaceta | Acuerdo No. 468-2023 |
 

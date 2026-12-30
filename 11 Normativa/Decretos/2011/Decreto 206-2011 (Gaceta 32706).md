@@ -6,7 +6,7 @@ titulo: "DECRETO No. 206-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32706
 gaceta_fecha: "2011-12-28"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32706 (2011-12-28)|La Gaceta 32706]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32706 (2011-12-28) - Ley del Consejo de la Judicatura +5|La Gaceta 32706]]"
 paginas: "A. 15 - 16"
 sumario: "206-2011 Decreta: Autorizar a la Secretaría de Estadoen el Despacho de Finanzas para realizar las gestiones que sean necesarias a fin deefectuar la contratación de un financiamiento, previo Dictamen de la Secretaría de Finanzas con el UNICREDIT BANK DE AUSTRIA AG."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111228-32706/download"
@@ -21,7 +21,7 @@ huella: "43ef398c4ecdcd8e"
 | Tipo de acto | Decreto |
 | Número | 206-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32706 (2011-12-28)\|La Gaceta 32706]] del 2011-12-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32706 (2011-12-28) - Ley del Consejo de la Judicatura +5\|La Gaceta 32706]] del 2011-12-28 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | 206-2011 Decreta: Autorizar a la Secretaría de Estadoen el Despacho de Finanzas para realizar las gestiones que sean necesarias a fin deefectuar la contratación de un financiamiento, previo Dictamen de la Secretaría de Finanzas con el UNICREDIT BANK DE AUSTRIA AG. |
 

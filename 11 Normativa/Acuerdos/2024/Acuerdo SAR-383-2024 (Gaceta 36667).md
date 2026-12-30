@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-383-2024"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 36667
 gaceta_fecha: "2024-10-18"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36667 (2024-10-18)|La Gaceta 36667]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36667 (2024-10-18) - Ley de Protocolo de Prevención de Suicidio +4|La Gaceta 36667]]"
 paginas: "A. 14 - 16"
 sumario: "Decretos Nos. 66-2024, 79-2024; SERVICIO DE ADMINISTRACIÓN DE RENTAS (SAR)Acuerdo Número SAR-343-2024, SAR-362-2024, SAR-383-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241018-36667/download"
@@ -21,7 +21,7 @@ huella: "d8b35d8037195e6d"
 | Tipo de acto | Acuerdo |
 | Número | SAR-383-2024 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36667 (2024-10-18)\|La Gaceta 36667]] del 2024-10-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36667 (2024-10-18) - Ley de Protocolo de Prevención de Suicidio +4\|La Gaceta 36667]] del 2024-10-18 |
 | Páginas | A. 14 - 16 |
 | Según el sumario de La Gaceta | Decretos Nos. 66-2024, 79-2024; SERVICIO DE ADMINISTRACIÓN DE RENTAS (SAR)Acuerdo Número SAR-343-2024, SAR-362-2024, SAR-383-2024 |
 

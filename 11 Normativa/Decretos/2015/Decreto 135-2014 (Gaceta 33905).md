@@ -6,7 +6,7 @@ titulo: "DECRETO No. 135-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33905
 gaceta_fecha: "2015-12-10"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33905 (2015-12-10)|La Gaceta 33905]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33905 (2015-12-10) - Contrato de energía Río Negro +1|La Gaceta 33905]]"
 paginas: "A. 1 - 11"
 sumario: "Decreto No. 135-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151210-33905/download"
@@ -21,7 +21,7 @@ huella: "0d664a425b0dcbd0"
 | Tipo de acto | Decreto |
 | Número | 135-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33905 (2015-12-10)\|La Gaceta 33905]] del 2015-12-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33905 (2015-12-10) - Contrato de energía Río Negro +1\|La Gaceta 33905]] del 2015-12-10 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | Decreto No. 135-2014. |
 

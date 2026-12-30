@@ -6,7 +6,7 @@ titulo: "ACUERDO No.16/2021.- Sesión No.3943 del 9 de diciembre"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35804
 gaceta_fecha: "2021-12-22"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35804 (2021-12-22)|La Gaceta 35804]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35804 (2021-12-22) - Reforma Reglamento Mercado de Divisas +2|La Gaceta 35804]]"
 paginas: "A. 4 - 12"
 sumario: "Acuerdos Nos. 16/2021, 17/2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211222-35804/download"
@@ -21,7 +21,7 @@ huella: "70de36fdec291cdb"
 | Tipo de acto | Acuerdo |
 | Número | 16/2021 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35804 (2021-12-22)\|La Gaceta 35804]] del 2021-12-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35804 (2021-12-22) - Reforma Reglamento Mercado de Divisas +2\|La Gaceta 35804]] del 2021-12-22 |
 | Páginas | A. 4 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 16/2021, 17/2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 017-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF"
 gaceta_numero: 36807
 gaceta_fecha: "2025-04-03"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36807 (2025-04-03)|La Gaceta 36807]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36807 (2025-04-03) - Departamento de Auditoría Técnica, ICF +1|La Gaceta 36807]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdos Nos. 012-2025, 017-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250403-36807/download"
@@ -21,7 +21,7 @@ huella: "a37427cc8b3d13ed"
 | Tipo de acto | Acuerdo |
 | Número | 017-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36807 (2025-04-03)\|La Gaceta 36807]] del 2025-04-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36807 (2025-04-03) - Departamento de Auditoría Técnica, ICF +1\|La Gaceta 36807]] del 2025-04-03 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 012-2025, 017-2025 |
 

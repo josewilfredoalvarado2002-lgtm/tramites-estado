@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34391
 gaceta_fecha: "2017-07-15"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34391 (2017-07-15)|La Gaceta 34391]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34391 (2017-07-15) - Autorización a COALIANZA para fideicomiso +2|La Gaceta 34391]]"
 paginas: "A. 7 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170715-34391/download"
@@ -21,7 +21,7 @@ huella: "0f0943e3ba7e0eeb"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34391 (2017-07-15)\|La Gaceta 34391]] del 2017-07-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34391 (2017-07-15) - Autorización a COALIANZA para fideicomiso +2\|La Gaceta 34391]] del 2017-07-15 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

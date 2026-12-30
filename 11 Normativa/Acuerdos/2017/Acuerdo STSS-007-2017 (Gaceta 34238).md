@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. STSS-007-2017"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 34238
 gaceta_fecha: "2017-01-13"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34238 (2017-01-13)|La Gaceta 34238]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34238 (2017-01-13) - Salario mínimo 2017 +2|La Gaceta 34238]]"
 paginas: "A. 13 - 20"
 sumario: "Acuerdo Ejecutivo No. STSS-007-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170113-34238/download"
@@ -21,7 +21,7 @@ huella: "3a6686c2ddaafca4"
 | Tipo de acto | Acuerdo |
 | Número | STSS-007-2017 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34238 (2017-01-13)\|La Gaceta 34238]] del 2017-01-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34238 (2017-01-13) - Salario mínimo 2017 +2\|La Gaceta 34238]] del 2017-01-13 |
 | Páginas | A. 13 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. STSS-007-2017 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 003-2016"
 emisor: "Dirección de Niñez Adolescencia y Familia DINAF"
 gaceta_numero: 34058
 gaceta_fecha: "2016-06-13"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34058 (2016-06-13)|La Gaceta 34058]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34058 (2016-06-13) - Reconocimiento y derogatoria de acuerdo +2|La Gaceta 34058]]"
 paginas: "A. 3 - 4"
 sumario: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA, DINAF.Acuerdo Ejecutivo No. 003-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160613-34058/download"
@@ -21,7 +21,7 @@ huella: "0da8a1e47bff25b0"
 | Tipo de acto | Acuerdo |
 | Número | 003-2016 |
 | Emisor | Dirección de Niñez Adolescencia y Familia DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34058 (2016-06-13)\|La Gaceta 34058]] del 2016-06-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34058 (2016-06-13) - Reconocimiento y derogatoria de acuerdo +2\|La Gaceta 34058]] del 2016-06-13 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA, DINAF.Acuerdo Ejecutivo No. 003-2016 |
 

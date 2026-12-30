@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 06-2017"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 34349
 gaceta_fecha: "2017-05-27"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34349 (2017-05-27)|La Gaceta 34349]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34349 (2017-05-27) - Reforma Decreto 130-2012, FESTIMA +1|La Gaceta 34349]]"
 paginas: "A. 4 - 20"
 sumario: "Acuerdo No. 06-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170527-34349-2/download"
@@ -21,7 +21,7 @@ huella: "99854f7e4869159c"
 | Tipo de acto | Acuerdo |
 | Número | 06-2017 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34349 (2017-05-27)\|La Gaceta 34349]] del 2017-05-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34349 (2017-05-27) - Reforma Decreto 130-2012, FESTIMA +1\|La Gaceta 34349]] del 2017-05-27 |
 | Páginas | A. 4 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 06-2017 |
 

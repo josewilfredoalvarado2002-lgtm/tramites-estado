@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-230-2022"
 emisor: "No consta en la fuente"
 gaceta_numero: 36104
 gaceta_fecha: "2022-12-16"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36104 (2022-12-16)|La Gaceta 36104]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36104 (2022-12-16) - Supervisión de Direcciones de Trabajo +44|La Gaceta 36104]]"
 paginas: "A. 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221216-36104/download"
@@ -21,7 +21,7 @@ huella: "08886ac9d96d6c9f"
 | Tipo de acto | Acuerdo |
 | Número | STSS-230-2022 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36104 (2022-12-16)\|La Gaceta 36104]] del 2022-12-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36104 (2022-12-16) - Supervisión de Direcciones de Trabajo +44\|La Gaceta 36104]] del 2022-12-16 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No.10/2021.- Sesión No. 3909 del 1 de julio de 2021.-"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35656
 gaceta_fecha: "2021-07-14"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35656 (2021-07-14)|La Gaceta 35656]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35656 (2021-07-14) - Reforma Reglamento Fondo de Garantía +1|La Gaceta 35656]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo No. 10/2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210714-35656/download"
@@ -21,7 +21,7 @@ huella: "e208016b767528db"
 | Tipo de acto | Acuerdo |
 | Número | 10/2021 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35656 (2021-07-14)\|La Gaceta 35656]] del 2021-07-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35656 (2021-07-14) - Reforma Reglamento Fondo de Garantía +1\|La Gaceta 35656]] del 2021-07-14 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 10/2021 |
 

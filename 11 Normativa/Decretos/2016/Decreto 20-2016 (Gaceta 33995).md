@@ -6,7 +6,7 @@ titulo: "DECRETO No. 20-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 33995
 gaceta_fecha: "2016-03-30"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33995 (2016-03-30)|La Gaceta 33995]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33995 (2016-03-30) - Ley de Transporte Terrestre +4|La Gaceta 33995]]"
 paginas: "A. 77 - 78"
 sumario: "Decreto No.144-2015, 19-2016, 155-2015, 20-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160330-33995/download"
@@ -21,7 +21,7 @@ huella: "7c0b48fdc906c263"
 | Tipo de acto | Decreto |
 | Número | 20-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33995 (2016-03-30)\|La Gaceta 33995]] del 2016-03-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33995 (2016-03-30) - Ley de Transporte Terrestre +4\|La Gaceta 33995]] del 2016-03-30 |
 | Páginas | A. 77 - 78 |
 | Según el sumario de La Gaceta | Decreto No.144-2015, 19-2016, 155-2015, 20-2016. |
 

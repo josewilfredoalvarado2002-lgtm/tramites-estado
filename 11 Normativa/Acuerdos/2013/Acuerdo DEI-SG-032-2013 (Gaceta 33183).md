@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DEI-SG-032-2013"
 emisor: "Dirección Ejecutiva de Ingresos"
 gaceta_numero: 33183
 gaceta_fecha: "2013-07-23"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33183 (2013-07-23)|La Gaceta 33183]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33183 (2013-07-23) - Sanciones por no informar a la DEI +2|La Gaceta 33183]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo No. DEI-SG-032-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130723-33183/download"
@@ -21,7 +21,7 @@ huella: "714a63f8756f7c60"
 | Tipo de acto | Acuerdo |
 | Número | DEI-SG-032-2013 |
 | Emisor | Dirección Ejecutiva de Ingresos |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33183 (2013-07-23)\|La Gaceta 33183]] del 2013-07-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33183 (2013-07-23) - Sanciones por no informar a la DEI +2\|La Gaceta 33183]] del 2013-07-23 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. DEI-SG-032-2013 |
 

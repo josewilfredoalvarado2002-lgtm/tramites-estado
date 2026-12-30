@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-067-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35145
 gaceta_fecha: "2020-01-10"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35145 (2020-01-10)|La Gaceta 35145]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35145 (2020-01-10) - Intervención de la ENEE|La Gaceta 35145]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-067-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200110-35145/download"
@@ -21,7 +21,7 @@ huella: "e8dc0eb278d9be73"
 | Tipo de acto | Decreto |
 | Número | PCM-067-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35145 (2020-01-10)\|La Gaceta 35145]] del 2020-01-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35145 (2020-01-10) - Intervención de la ENEE\|La Gaceta 35145]] del 2020-01-10 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-067-2019 |
 

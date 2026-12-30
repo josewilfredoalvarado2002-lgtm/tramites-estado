@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO PCM 042-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33490
 gaceta_fecha: "2014-07-28"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33490 (2014-07-28)|La Gaceta 33490]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33490 (2014-07-28) - Emergencia en el Corredor Seco +11|La Gaceta 33490]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdos Nos.: 214-2014, 215-2014, 222-2014,229-2014, 234-2014 y 235-2014.PODER EJECUTIVOPCM042-2014.229-2014, 230-2014, 231-2014, 232-2014, 233Decretos Ejecutivos Nos.: PCM 32-2014 y PCM042-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140728-33490/download"
@@ -21,7 +21,7 @@ huella: "44a25d181ba6c42f"
 | Tipo de acto | Decreto |
 | Número | 042-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33490 (2014-07-28)\|La Gaceta 33490]] del 2014-07-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33490 (2014-07-28) - Emergencia en el Corredor Seco +11\|La Gaceta 33490]] del 2014-07-28 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 214-2014, 215-2014, 222-2014,229-2014, 234-2014 y 235-2014.PODER EJECUTIVOPCM042-2014.229-2014, 230-2014, 231-2014, 232-2014, 233Decretos Ejecutivos Nos.: PCM 32-2014 y PCM042-2014. |
 

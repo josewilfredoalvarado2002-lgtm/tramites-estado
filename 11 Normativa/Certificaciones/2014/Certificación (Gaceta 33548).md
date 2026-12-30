@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33548
 gaceta_fecha: "2014-10-06"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33548 (2014-10-06)|La Gaceta 33548]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33548 (2014-10-06) - Personalidad jurídica vecinos de Cedros|La Gaceta 33548]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141006-33548/download"
@@ -21,7 +21,7 @@ huella: "c85ad4b9fada03e2"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33548 (2014-10-06)\|La Gaceta 33548]] del 2014-10-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33548 (2014-10-06) - Personalidad jurídica vecinos de Cedros\|La Gaceta 33548]] del 2014-10-06 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

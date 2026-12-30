@@ -6,7 +6,7 @@ titulo: "DECRETO No. 128-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36101
 gaceta_fecha: "2022-12-13"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36101 (2022-12-13)|La Gaceta 36101]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36101 (2022-12-13) - Arrendamiento de oficinas de Migración|La Gaceta 36101]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 128-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221213-36101/download"
@@ -21,7 +21,7 @@ huella: "9b440aae20a91224"
 | Tipo de acto | Decreto |
 | Número | 128-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36101 (2022-12-13)\|La Gaceta 36101]] del 2022-12-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36101 (2022-12-13) - Arrendamiento de oficinas de Migración\|La Gaceta 36101]] del 2022-12-13 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 128-2022 |
 

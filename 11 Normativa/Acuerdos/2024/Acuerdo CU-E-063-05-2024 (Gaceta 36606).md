@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO N° CU-E-063-05-2024"
 emisor: "Universidad Nacional Autónoma de Honduras"
 gaceta_numero: 36606
 gaceta_fecha: "2024-08-07"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36606 (2024-08-07)|La Gaceta 36606]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36606 (2024-08-07) - Política de Inclusión y Equidad, UNAH|La Gaceta 36606]]"
 paginas: "A. 1 - 24"
 sumario: "Certificación, Acuerdo No CU-E-063-05-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240807-36606/download"
@@ -21,7 +21,7 @@ huella: "d2185be6f2d0c490"
 | Tipo de acto | Acuerdo |
 | Número | CU-E-063-05-2024 |
 | Emisor | Universidad Nacional Autónoma de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36606 (2024-08-07)\|La Gaceta 36606]] del 2024-08-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36606 (2024-08-07) - Política de Inclusión y Equidad, UNAH\|La Gaceta 36606]] del 2024-08-07 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo No CU-E-063-05-2024 |
 

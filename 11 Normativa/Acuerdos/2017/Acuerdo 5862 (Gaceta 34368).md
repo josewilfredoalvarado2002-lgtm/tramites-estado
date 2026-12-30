@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 5862"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE SALUD"
 gaceta_numero: 34368
 gaceta_fecha: "2017-06-19"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34368 (2017-06-19)|La Gaceta 34368]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34368 (2017-06-19) - Reglamento de Ayudas Económicas de SEFIN +5|La Gaceta 34368]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo No. 5862 y 5863"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170619-34368/download"
@@ -21,7 +21,7 @@ huella: "c1405691b5eba186"
 | Tipo de acto | Acuerdo |
 | Número | 5862 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE SALUD |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34368 (2017-06-19)\|La Gaceta 34368]] del 2017-06-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34368 (2017-06-19) - Reglamento de Ayudas Económicas de SEFIN +5\|La Gaceta 34368]] del 2017-06-19 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 5862 y 5863 |
 

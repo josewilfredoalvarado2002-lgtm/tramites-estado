@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 001-2024"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36442
 gaceta_fecha: "2024-01-24"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36442 (2024-01-24)|La Gaceta 36442]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36442 (2024-01-24) - Ascensos en el Cuerpo de Bomberos +14|La Gaceta 36442]]"
 paginas: "A. 13 - 16"
 sumario: "Acuerdo Ejecutivo Número 001-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240124-36442/download"
@@ -21,7 +21,7 @@ huella: "598daa50787efd09"
 | Tipo de acto | Acuerdo |
 | Número | 001-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36442 (2024-01-24)\|La Gaceta 36442]] del 2024-01-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36442 (2024-01-24) - Ascensos en el Cuerpo de Bomberos +14\|La Gaceta 36442]] del 2024-01-24 |
 | Páginas | A. 13 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 001-2024 |
 

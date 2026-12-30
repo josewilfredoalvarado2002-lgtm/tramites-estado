@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 204-2019"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA"
 gaceta_numero: 35074
 gaceta_fecha: "2019-10-16"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35074 (2019-10-16)|La Gaceta 35074]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35074 (2019-10-16) - Préstamo del BID, Agua y Saneamiento +5|La Gaceta 35074]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdos Ejecutivos Nos. 203-2019, 204-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191016-35074/download"
@@ -21,7 +21,7 @@ huella: "c0927319ce4a9c5c"
 | Tipo de acto | Acuerdo |
 | Número | 204-2019 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35074 (2019-10-16)\|La Gaceta 35074]] del 2019-10-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35074 (2019-10-16) - Préstamo del BID, Agua y Saneamiento +5\|La Gaceta 35074]] del 2019-10-16 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 203-2019, 204-2019 |
 

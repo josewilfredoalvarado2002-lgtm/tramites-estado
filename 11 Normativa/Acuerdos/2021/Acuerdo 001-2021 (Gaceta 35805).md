@@ -6,7 +6,7 @@ titulo: "ACUERDO N°. 001-2021"
 emisor: "PRICPHMA"
 gaceta_numero: 35805
 gaceta_fecha: "2021-12-23"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35805 (2021-12-23)|La Gaceta 35805]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35805 (2021-12-23) - Reglamento Movimientos Internos PRICPHMA +1|La Gaceta 35805]]"
 paginas: "A. 8 - 14"
 sumario: "Proyecto de Reglamento para Regular el funcionamiento de los movimientos internos del Pricphma, en los procesos electorales para elegir los organismos de dirección nacional del Pricphma/Acuerdo No. 001-2021/Reforma al Reglamento del Programa de anticipo del veinte por ciento (20%) del Seguro de vida."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211223-35805/download"
@@ -21,7 +21,7 @@ huella: "1f4214d43099f014"
 | Tipo de acto | Acuerdo |
 | Número | 001-2021 |
 | Emisor | PRICPHMA |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35805 (2021-12-23)\|La Gaceta 35805]] del 2021-12-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35805 (2021-12-23) - Reglamento Movimientos Internos PRICPHMA +1\|La Gaceta 35805]] del 2021-12-23 |
 | Páginas | A. 8 - 14 |
 | Según el sumario de La Gaceta | Proyecto de Reglamento para Regular el funcionamiento de los movimientos internos del Pricphma, en los procesos electorales para elegir los organismos de dirección nacional del Pricphma/Acuerdo No. 001-2021/Reforma al Reglamento del Programa de anticipo del veinte por ciento (20%) del Seguro de vida. |
 

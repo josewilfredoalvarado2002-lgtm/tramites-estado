@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 032"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34273
 gaceta_fecha: "2017-02-23"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34273 (2017-02-23)|La Gaceta 34273]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34273 (2017-02-23) - Habilitación de días y horas inhábiles +3|La Gaceta 34273]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos números 003-A, 004, 032, 280-A"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170223-34273/download"
@@ -21,7 +21,7 @@ huella: "2297401c55a04b32"
 | Tipo de acto | Acuerdo |
 | Número | 032 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34273 (2017-02-23)\|La Gaceta 34273]] del 2017-02-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34273 (2017-02-23) - Habilitación de días y horas inhábiles +3\|La Gaceta 34273]] del 2017-02-23 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos números 003-A, 004, 032, 280-A |
 

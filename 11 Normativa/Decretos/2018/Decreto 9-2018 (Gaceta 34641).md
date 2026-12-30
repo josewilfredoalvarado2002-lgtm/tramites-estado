@@ -6,7 +6,7 @@ titulo: "DECRETO No. 9-2018"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34641
 gaceta_fecha: "2018-05-16"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34641 (2018-05-16)|La Gaceta 34641]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34641 (2018-05-16) - Convenio Medio Marino del Gran Caribe|La Gaceta 34641]]"
 paginas: "A. 1 - 44"
 sumario: "Decreto No. 9-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180516-34641/download"
@@ -21,7 +21,7 @@ huella: "d9200b204d4b9d88"
 | Tipo de acto | Decreto |
 | Número | 9-2018 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34641 (2018-05-16)\|La Gaceta 34641]] del 2018-05-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34641 (2018-05-16) - Convenio Medio Marino del Gran Caribe\|La Gaceta 34641]] del 2018-05-16 |
 | Páginas | A. 1 - 44 |
 | Según el sumario de La Gaceta | Decreto No. 9-2018 |
 

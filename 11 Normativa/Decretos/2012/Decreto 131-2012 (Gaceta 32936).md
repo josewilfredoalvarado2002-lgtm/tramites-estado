@@ -6,12 +6,12 @@ titulo: "DECRETO No. 131-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32936
 gaceta_fecha: "2012-09-28"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32936 (2012-09-28)|La Gaceta 32936]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32936 (2012-09-28) - Suspensión Ley Carrera Adm. Municipal +2|La Gaceta 32936]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos.: 131-2012 y 135-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120928-32936/download"
-extraido: "2026-11-15"
-huella: "8c15d38ae5f1ce24"
+extraido: "2026-12-28"
+huella: "081d5632d0d578d2"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 131-2012
@@ -21,13 +21,31 @@ huella: "8c15d38ae5f1ce24"
 | Tipo de acto | Decreto |
 | Número | 131-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32936 (2012-09-28)\|La Gaceta 32936]] del 2012-09-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32936 (2012-09-28) - Suspensión Ley Carrera Adm. Municipal +2\|La Gaceta 32936]] del 2012-09-28 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos.: 131-2012 y 135-2012. |
 
 ## Texto
 
-representantes del Ciudadano Ramón Adolfo Villeda Bermúdez (QDDG.) en sesión solemne.
+CONGRESO NACIONAL,
+
+CONSIDERANDO: Que es atribución del Congreso Nacional, conceder premios y privilegios a los ciudadanos por servicios prestados a la Patria.
+
+CONSIDERANDO: Que el Ciudadano Ramón Adolfo Villeda Bermúdez (QDDG), fue un distinguido hondureño que tuvo una destacada trayectoria, en la profesión de veterinario, en la cultura así como un brillante desempeño tanto público como privado.
+
+CONSIDERANDO: Que honrar al Ciudadano Ramón Adolfo Villeda Bermúdez, es un acto que distingue a este Congreso Nacional.
+
+POR TANTO:
+
+DECRETA:
+
+#### Artículo 1
+
+ARTÍCULO 1.- Otorgar Reconocimiento Póstumo al Doctor RAMÓN ADOLFO VILLEDA BERMÚDEZ (QDDG), por su notable trayectoria impulsando el desarrollo del país y propiciando la formación médica, cultural y social en nuestra querida Honduras. Dicho Reconocimiento es consistente en Medalla de Oro y Pergamino.
+
+#### Artículo 2
+
+ARTÍCULO 2.- El Congreso Nacional, hará entrega del Reconocimiento relacionado en el Artículo precedente al o los representantes del Ciudadano Ramón Adolfo Villeda Bermúdez (QDDG.) en sesión solemne.
 
 #### Artículo 3
 

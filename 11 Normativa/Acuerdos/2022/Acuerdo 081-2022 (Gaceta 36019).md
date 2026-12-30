@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 081-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 36019
 gaceta_fecha: "2022-09-03"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36019 (2022-09-03)|La Gaceta 36019]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36019 (2022-09-03) - Ampliación contingente de leche descremada|La Gaceta 36019]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial número 081-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220903-36019/download"
@@ -21,7 +21,7 @@ huella: "4b413d8fae13eacf"
 | Tipo de acto | Acuerdo |
 | Número | 081-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36019 (2022-09-03)\|La Gaceta 36019]] del 2022-09-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36019 (2022-09-03) - Ampliación contingente de leche descremada\|La Gaceta 36019]] del 2022-09-03 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número 081-2022 |
 

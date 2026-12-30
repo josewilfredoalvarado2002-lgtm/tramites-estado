@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SO-009-2015"
 emisor: "Instituto de Acceso a la"
 gaceta_numero: 33776
 gaceta_fecha: "2015-07-08"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33776 (2015-07-08)|La Gaceta 33776]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33776 (2015-07-08) - Monitoreo pesquero de pepino de mar +2|La Gaceta 33776]]"
 paginas: "A. 9 - 10"
 sumario: "Acuerdos Nos.: SO-035-2015 y SO-009-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150708-33776/download"
@@ -21,7 +21,7 @@ huella: "e8e9ef72e291716d"
 | Tipo de acto | Acuerdo |
 | Número | SO-009-2015 |
 | Emisor | Instituto de Acceso a la |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33776 (2015-07-08)\|La Gaceta 33776]] del 2015-07-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33776 (2015-07-08) - Monitoreo pesquero de pepino de mar +2\|La Gaceta 33776]] del 2015-07-08 |
 | Páginas | A. 9 - 10 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: SO-035-2015 y SO-009-2015. |
 

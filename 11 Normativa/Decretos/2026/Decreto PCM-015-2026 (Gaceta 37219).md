@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-015-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37219
 gaceta_fecha: "2026-08-13"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37219 (2026-08-13)|La Gaceta 37219]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37219 (2026-08-13) - Reglamento de Microempresas, MAMIP +2|La Gaceta 37219]]"
 paginas: "A. 1 - 10"
 sumario: "Decreto Ejecutivo Número PCM-015-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260813-37219/download"
@@ -21,7 +21,7 @@ huella: "58424613b931f33a"
 | Tipo de acto | Decreto |
 | Número | PCM-015-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37219 (2026-08-13)\|La Gaceta 37219]] del 2026-08-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37219 (2026-08-13) - Reglamento de Microempresas, MAMIP +2\|La Gaceta 37219]] del 2026-08-13 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-015-2026 |
 

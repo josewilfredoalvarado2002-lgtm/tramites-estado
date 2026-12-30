@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1215-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36816
 gaceta_fecha: "2025-04-15"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36816 (2025-04-15)|La Gaceta 36816]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36816 (2025-04-15) - Personalidad jurídica agua El Way|La Gaceta 36816]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 1215-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250415-36816/download"
@@ -21,7 +21,7 @@ huella: "1c371a35d1382b73"
 | Tipo de acto | Resolución |
 | Número | 1215-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36816 (2025-04-15)\|La Gaceta 36816]] del 2025-04-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36816 (2025-04-15) - Personalidad jurídica agua El Way\|La Gaceta 36816]] del 2025-04-15 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1215-2024 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 47-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32989
 gaceta_fecha: "2012-12-01"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32989 (2012-12-01)|La Gaceta 32989]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32989 (2012-12-01) - Traslado de feriado de la Hispanidad +7|La Gaceta 32989]]"
 paginas: "A. 1"
 sumario: "Acuerdo No. 47-2012, 2566-2012, 2550 2012, 2551-2012, 2553-2012, 2554-2012, 2556-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121201-32989/download"
@@ -21,7 +21,7 @@ huella: "a990e7762530cec0"
 | Tipo de acto | Acuerdo |
 | Número | 47-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32989 (2012-12-01)\|La Gaceta 32989]] del 2012-12-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32989 (2012-12-01) - Traslado de feriado de la Hispanidad +7\|La Gaceta 32989]] del 2012-12-01 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo No. 47-2012, 2566-2012, 2550 2012, 2551-2012, 2553-2012, 2554-2012, 2556-2012. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 118-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33886
 gaceta_fecha: "2015-11-18"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33886 (2015-11-18)|La Gaceta 33886]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33886 (2015-11-18) - Reglamento Técnico Turismo de Aventura +2|La Gaceta 33886]]"
 paginas: "A. 1 - 31"
 sumario: "Acuerdo No. 118-2015 Reglamento Técnico de CANOPY."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151118-33886/download"
@@ -21,7 +21,7 @@ huella: "87eb9363ab95e963"
 | Tipo de acto | Acuerdo |
 | Número | 118-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33886 (2015-11-18)\|La Gaceta 33886]] del 2015-11-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33886 (2015-11-18) - Reglamento Técnico Turismo de Aventura +2\|La Gaceta 33886]] del 2015-11-18 |
 | Páginas | A. 1 - 31 |
 | Según el sumario de La Gaceta | Acuerdo No. 118-2015 Reglamento Técnico de CANOPY. |
 

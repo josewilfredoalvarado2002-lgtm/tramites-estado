@@ -6,7 +6,7 @@ titulo: "DECRETO No. 85-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36701
 gaceta_fecha: "2024-11-28"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36701 (2024-11-28)|La Gaceta 36701]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36701 (2024-11-28) - Ley Orgánica y Procesal Electoral +1|La Gaceta 36701]]"
 paginas: "A. 8 - 40"
 sumario: "Decreto No. 85-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241128-36701/download"
@@ -21,7 +21,7 @@ huella: "e034f9312e0a83f8"
 | Tipo de acto | Decreto |
 | Número | 85-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36701 (2024-11-28)\|La Gaceta 36701]] del 2024-11-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36701 (2024-11-28) - Ley Orgánica y Procesal Electoral +1\|La Gaceta 36701]] del 2024-11-28 |
 | Páginas | A. 8 - 40 |
 | Según el sumario de La Gaceta | Decreto No. 85-2024 |
 

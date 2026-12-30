@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 446"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33239
 gaceta_fecha: "2013-09-26"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33239 (2013-09-26)|La Gaceta 33239]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33239 (2013-09-26) - Normas para el Cierre Contable 2013 +4|La Gaceta 33239]]"
 paginas: "A. 4 - 12"
 sumario: "Acuerdo No.: 446."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130926-33239/download"
@@ -21,7 +21,7 @@ huella: "6aca11392bb3d1ac"
 | Tipo de acto | Acuerdo |
 | Número | 446 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33239 (2013-09-26)\|La Gaceta 33239]] del 2013-09-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33239 (2013-09-26) - Normas para el Cierre Contable 2013 +4\|La Gaceta 33239]] del 2013-09-26 |
 | Páginas | A. 4 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No.: 446. |
 

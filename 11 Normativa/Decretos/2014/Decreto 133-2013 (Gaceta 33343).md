@@ -6,7 +6,7 @@ titulo: "DECRETO No. 133-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33343
 gaceta_fecha: "2014-01-31"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33343 (2014-01-31)|La Gaceta 33343]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33343 (2014-01-31) - Ley Limitación de Telefonía +10|La Gaceta 33343]]"
 paginas: "A. 2 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140131-33343/download"
@@ -21,7 +21,7 @@ huella: "2004c66fc2a6fdc5"
 | Tipo de acto | Decreto |
 | Número | 133-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33343 (2014-01-31)\|La Gaceta 33343]] del 2014-01-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33343 (2014-01-31) - Ley Limitación de Telefonía +10\|La Gaceta 33343]] del 2014-01-31 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

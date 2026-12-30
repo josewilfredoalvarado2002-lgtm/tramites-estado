@@ -6,7 +6,7 @@ titulo: "DECRETO No. 178-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32998
 gaceta_fecha: "2012-12-12"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32998 (2012-12-12)|La Gaceta 32998]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32998 (2012-12-12) - Programa de Voluntarios de Corea|La Gaceta 32998]]"
 paginas: "A. 1 - 4"
 sumario: "PODER LEGISLATIVO178-2012 Decreta: Aprobar en todas y cada una desus partes el Acuerdo No. 07-DGTC defecha 12 de marzo 2012, enviado por elPoder Ejecutivo a través de la Secretaríade Estado en el Despacho de RelacionesExteriores, mismo que contiene el “ELINTERCAMBIO DE NOTAS ENTRE ELGOBIERNO DE LA REPÚBLICA DEHONDURAS Y EL GOBIERNO DE LAREPÚBLICA DE COREA QUE CONSTITUYE UN ACUERDO SOBRE ELPROGRAMA DE VOLUNTARIOS DEULTRAMAR DE COREA”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121212-32998/download"
@@ -21,7 +21,7 @@ huella: "7336790460c304dd"
 | Tipo de acto | Decreto |
 | Número | 178-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32998 (2012-12-12)\|La Gaceta 32998]] del 2012-12-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32998 (2012-12-12) - Programa de Voluntarios de Corea\|La Gaceta 32998]] del 2012-12-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO178-2012 Decreta: Aprobar en todas y cada una desus partes el Acuerdo No. 07-DGTC defecha 12 de marzo 2012, enviado por elPoder Ejecutivo a través de la Secretaríade Estado en el Despacho de RelacionesExteriores, mismo que contiene el “ELINTERCAMBIO DE NOTAS ENTRE ELGOBIERNO DE LA REPÚBLICA DEHONDURAS Y EL GOBIERNO DE LAREPÚBLICA DE COREA QUE CONSTITUYE UN ACUERDO SOBRE ELPROGRAMA DE VOLUNTARIOS DEULTRAMAR DE COREA”. |
 

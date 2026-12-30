@@ -6,7 +6,7 @@ titulo: "DECRETO No. 223-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33044
 gaceta_fecha: "2013-02-06"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33044 (2013-02-06)|La Gaceta 33044]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33044 (2013-02-06) - Presupuesto General 2013 +3|La Gaceta 33044]]"
 paginas: "A. 1 - 65"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130206-33044/download"
@@ -21,7 +21,7 @@ huella: "e411dc599fcb8a7f"
 | Tipo de acto | Decreto |
 | Número | 223-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33044 (2013-02-06)\|La Gaceta 33044]] del 2013-02-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33044 (2013-02-06) - Presupuesto General 2013 +3\|La Gaceta 33044]] del 2013-02-06 |
 | Páginas | A. 1 - 65 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

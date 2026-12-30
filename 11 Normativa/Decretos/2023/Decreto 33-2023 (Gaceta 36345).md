@@ -6,7 +6,7 @@ titulo: "DECRETO No. 33-2023"
 emisor: "Poder Legislativo"
 gaceta_numero: 36345
 gaceta_fecha: "2023-09-28"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36345 (2023-09-28)|La Gaceta 36345]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36345 (2023-09-28) - Día Nacional del Técnico en Anestesia +3|La Gaceta 36345]]"
 paginas: "A. 7 - 8"
 sumario: "Decretos Legislativos Nos. 32-2023,33-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230928-36345/download"
@@ -21,7 +21,7 @@ huella: "9b33002297fe1f59"
 | Tipo de acto | Decreto |
 | Número | 33-2023 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36345 (2023-09-28)\|La Gaceta 36345]] del 2023-09-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36345 (2023-09-28) - Día Nacional del Técnico en Anestesia +3\|La Gaceta 36345]] del 2023-09-28 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Decretos Legislativos Nos. 32-2023,33-2023 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 180-2018"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34825
 gaceta_fecha: "2018-12-20"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34825 (2018-12-20)|La Gaceta 34825]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34825 (2018-12-20) - Presupuesto General 2019|La Gaceta 34825]]"
 paginas: "A. 1 - 100"
 sumario: "Decreto No. 180-2018 (Presupuesto General de Ingresos y Egresos de la República, Ejercicio Fiscal 2019)SECRETARÍA DE DEFENSA NACIONAL: Certificación del Acuerdo S.D.N.No. 032-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181220-34825/download"
@@ -21,7 +21,7 @@ huella: "b7b6c5b6029ac385"
 | Tipo de acto | Decreto |
 | Número | 180-2018 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34825 (2018-12-20)\|La Gaceta 34825]] del 2018-12-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34825 (2018-12-20) - Presupuesto General 2019\|La Gaceta 34825]] del 2018-12-20 |
 | Páginas | A. 1 - 100 |
 | Según el sumario de La Gaceta | Decreto No. 180-2018 (Presupuesto General de Ingresos y Egresos de la República, Ejercicio Fiscal 2019)SECRETARÍA DE DEFENSA NACIONAL: Certificación del Acuerdo S.D.N.No. 032-2018. |
 

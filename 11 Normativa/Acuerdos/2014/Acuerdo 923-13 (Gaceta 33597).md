@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 923-13"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33597
 gaceta_fecha: "2014-12-03"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33597 (2014-12-03)|La Gaceta 33597]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33597 (2014-12-03) - Acuerdo Marco de la Cadena de Cacao|La Gaceta 33597]]"
 paginas: "A. 1 - 40"
 sumario: "Acuerdo No. 923-13."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141203-33597/download"
@@ -21,7 +21,7 @@ huella: "adb77af6411aec5d"
 | Tipo de acto | Acuerdo |
 | Número | 923-13 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33597 (2014-12-03)\|La Gaceta 33597]] del 2014-12-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33597 (2014-12-03) - Acuerdo Marco de la Cadena de Cacao\|La Gaceta 33597]] del 2014-12-03 |
 | Páginas | A. 1 - 40 |
 | Según el sumario de La Gaceta | Acuerdo No. 923-13. |
 

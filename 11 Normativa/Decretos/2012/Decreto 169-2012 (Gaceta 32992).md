@@ -6,7 +6,7 @@ titulo: "DECRETO No. 169-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32992
 gaceta_fecha: "2012-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32992 (2012-12-05)|La Gaceta 32992]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32992 (2012-12-05) - Reforma Reglamento de Emisión de Bonos +5|La Gaceta 32992]]"
 paginas: "A. 68 - 70"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121205-32992/download"
@@ -21,7 +21,7 @@ huella: "6ad84468440f3a6d"
 | Tipo de acto | Decreto |
 | Número | 169-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32992 (2012-12-05)\|La Gaceta 32992]] del 2012-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32992 (2012-12-05) - Reforma Reglamento de Emisión de Bonos +5\|La Gaceta 32992]] del 2012-12-05 |
 | Páginas | A. 68 - 70 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

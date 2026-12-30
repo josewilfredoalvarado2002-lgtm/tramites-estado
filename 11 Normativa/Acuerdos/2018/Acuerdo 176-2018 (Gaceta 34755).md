@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 176-2018"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 34755
 gaceta_fecha: "2018-09-27"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34755 (2018-09-27)|La Gaceta 34755]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34755 (2018-09-27) - Gastos de representación 2018 +5|La Gaceta 34755]]"
 paginas: "A. 26 - 28"
 sumario: "Acuerdo No. 176-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180927-34755/download"
@@ -21,7 +21,7 @@ huella: "89a6a08b40f0fa4c"
 | Tipo de acto | Acuerdo |
 | Número | 176-2018 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34755 (2018-09-27)\|La Gaceta 34755]] del 2018-09-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34755 (2018-09-27) - Gastos de representación 2018 +5\|La Gaceta 34755]] del 2018-09-27 |
 | Páginas | A. 26 - 28 |
 | Según el sumario de La Gaceta | Acuerdo No. 176-2018. |
 

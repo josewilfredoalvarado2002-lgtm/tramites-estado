@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 340-2015"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33769
 gaceta_fecha: "2015-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33769 (2015-06-30)|La Gaceta 33769]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33769 (2015-06-30) - Asociación en patronatos +2|La Gaceta 33769]]"
 paginas: "A. 3"
 sumario: "Acuerdo Número 340-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150630-33769/download"
@@ -21,7 +21,7 @@ huella: "8fd010666cda5d33"
 | Tipo de acto | Acuerdo |
 | Número | 340-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33769 (2015-06-30)\|La Gaceta 33769]] del 2015-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33769 (2015-06-30) - Asociación en patronatos +2\|La Gaceta 33769]] del 2015-06-30 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdo Número 340-2015 |
 

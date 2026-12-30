@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 771-2021"
 emisor: "Secretaría de Recursos Naturales y Ambiente"
 gaceta_numero: 35651
 gaceta_fecha: "2021-07-09"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35651 (2021-07-09)|La Gaceta 35651]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35651 (2021-07-09) - Protocolo contra el Trabajo Infantil +1|La Gaceta 35651]]"
 paginas: "A. 1 - 65"
 sumario: "Acuerdo Ministerial No. 771-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210709-35651/download"
@@ -21,7 +21,7 @@ huella: "c3e307b5a5174eab"
 | Tipo de acto | Acuerdo |
 | Número | 771-2021 |
 | Emisor | Secretaría de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35651 (2021-07-09)\|La Gaceta 35651]] del 2021-07-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35651 (2021-07-09) - Protocolo contra el Trabajo Infantil +1\|La Gaceta 35651]] del 2021-07-09 |
 | Páginas | A. 1 - 65 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 771-2021 |
 

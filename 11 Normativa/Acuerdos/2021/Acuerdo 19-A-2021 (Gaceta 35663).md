@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 19-A-2021"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35663
 gaceta_fecha: "2021-07-21"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35663 (2021-07-21)|La Gaceta 35663]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35663 (2021-07-21) - Delegado Presidencial en Salud +1|La Gaceta 35663]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. 19-A-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210721-35663/download"
@@ -21,7 +21,7 @@ huella: "bc457e0fba18aa21"
 | Tipo de acto | Acuerdo |
 | Número | 19-A-2021 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35663 (2021-07-21)\|La Gaceta 35663]] del 2021-07-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35663 (2021-07-21) - Delegado Presidencial en Salud +1\|La Gaceta 35663]] del 2021-07-21 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 19-A-2021 |
 

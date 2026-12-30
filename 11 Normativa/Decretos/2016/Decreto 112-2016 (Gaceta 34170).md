@@ -6,7 +6,7 @@ titulo: "DECRETO NO. 112-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34170
 gaceta_fecha: "2016-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34170 (2016-10-26)|La Gaceta 34170]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34170 (2016-10-26) - Reglamento de Compensación Electrónica +3|La Gaceta 34170]]"
 paginas: "A. 5 - 7"
 sumario: "Decreto No. 112-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161026-34170/download"
@@ -21,7 +21,7 @@ huella: "8d3fe87e290e0ca7"
 | Tipo de acto | Decreto |
 | Número | 112-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34170 (2016-10-26)\|La Gaceta 34170]] del 2016-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34170 (2016-10-26) - Reglamento de Compensación Electrónica +3\|La Gaceta 34170]] del 2016-10-26 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | Decreto No. 112-2016 |
 

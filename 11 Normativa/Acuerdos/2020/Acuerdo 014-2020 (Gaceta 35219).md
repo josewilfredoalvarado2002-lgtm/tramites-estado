@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 014-2020"
 emisor: "Presidencia"
 gaceta_numero: 35219
 gaceta_fecha: "2020-04-06"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35219 (2020-04-06)|La Gaceta 35219]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35219 (2020-04-06) - Contratación directa del Gabinete de Defensa|La Gaceta 35219]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo número 014-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200406-35219/download"
@@ -21,7 +21,7 @@ huella: "a2f05243a202d77a"
 | Tipo de acto | Acuerdo |
 | Número | 014-2020 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35219 (2020-04-06)\|La Gaceta 35219]] del 2020-04-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35219 (2020-04-06) - Contratación directa del Gabinete de Defensa\|La Gaceta 35219]] del 2020-04-06 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 014-2020 |
 

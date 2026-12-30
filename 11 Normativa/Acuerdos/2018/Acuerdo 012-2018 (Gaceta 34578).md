@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 012-2018"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34578
 gaceta_fecha: "2018-02-26"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34578 (2018-02-26)|La Gaceta 34578]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34578 (2018-02-26) - Zona de regularización, refugio silvestre +2|La Gaceta 34578]]"
 paginas: "A. 6 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180226-34578-2/download"
@@ -21,7 +21,7 @@ huella: "f29f32814e6b27a5"
 | Tipo de acto | Acuerdo |
 | Número | 012-2018 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34578 (2018-02-26)\|La Gaceta 34578]] del 2018-02-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34578 (2018-02-26) - Zona de regularización, refugio silvestre +2\|La Gaceta 34578]] del 2018-02-26 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 34-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 35923
 gaceta_fecha: "2022-05-14"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35923 (2022-05-14)|La Gaceta 35923]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35923 (2022-05-14) - Tarjeta de Identidad en el extranjero +5|La Gaceta 35923]]"
 paginas: "A. 1 - 7"
 sumario: "Decreto No. 34-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220514-35923/download"
@@ -21,7 +21,7 @@ huella: "e710593a78a4567e"
 | Tipo de acto | Decreto |
 | Número | 34-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35923 (2022-05-14)\|La Gaceta 35923]] del 2022-05-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35923 (2022-05-14) - Tarjeta de Identidad en el extranjero +5\|La Gaceta 35923]] del 2022-05-14 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decreto No. 34-2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 2664-SE-2013"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33311
 gaceta_fecha: "2013-12-23"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33311 (2013-12-23)|La Gaceta 33311]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33311 (2013-12-23) - Pago a Tutores del Programa SAT +2|La Gaceta 33311]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo No. 2617-SE-2013, Acuerdos Ministeriales Nos.: 2639-SE-2013 y No. 2664-SE-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131223-33311/download"
@@ -21,7 +21,7 @@ huella: "373a808efc9df6f4"
 | Tipo de acto | Acuerdo |
 | Número | 2664-SE-2013 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33311 (2013-12-23)\|La Gaceta 33311]] del 2013-12-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33311 (2013-12-23) - Pago a Tutores del Programa SAT +2\|La Gaceta 33311]] del 2013-12-23 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 2617-SE-2013, Acuerdos Ministeriales Nos.: 2639-SE-2013 y No. 2664-SE-2013. |
 

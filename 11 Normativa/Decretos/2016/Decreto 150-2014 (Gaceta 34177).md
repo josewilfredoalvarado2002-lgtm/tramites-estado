@@ -6,7 +6,7 @@ titulo: "DECRETO No. 150-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 34177
 gaceta_fecha: "2016-11-03"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34177 (2016-11-03)|La Gaceta 34177]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34177 (2016-11-03) - Contrato de energía R4E Puerto Cortés|La Gaceta 34177]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 150-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161103-34177/download"
@@ -21,7 +21,7 @@ huella: "a330749af57b29f4"
 | Tipo de acto | Decreto |
 | Número | 150-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34177 (2016-11-03)\|La Gaceta 34177]] del 2016-11-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34177 (2016-11-03) - Contrato de energía R4E Puerto Cortés\|La Gaceta 34177]] del 2016-11-03 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 150-2014 |
 

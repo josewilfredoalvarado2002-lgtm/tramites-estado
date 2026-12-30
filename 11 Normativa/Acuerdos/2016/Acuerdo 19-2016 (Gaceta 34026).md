@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 19-2016"
 emisor: "Secretaría de Derechos Gobernación y Descentralización"
 gaceta_numero: 34026
 gaceta_fecha: "2016-05-06"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34026 (2016-05-06)|La Gaceta 34026]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34026 (2016-05-06) - Delegación en Subsecretario de Finanzas +2|La Gaceta 34026]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos. 19-2016, 20-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160506-34026/download"
@@ -21,7 +21,7 @@ huella: "220517eb2a6050de"
 | Tipo de acto | Acuerdo |
 | Número | 19-2016 |
 | Emisor | Secretaría de Derechos Gobernación y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34026 (2016-05-06)\|La Gaceta 34026]] del 2016-05-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34026 (2016-05-06) - Delegación en Subsecretario de Finanzas +2\|La Gaceta 34026]] del 2016-05-06 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 19-2016, 20-2016 |
 

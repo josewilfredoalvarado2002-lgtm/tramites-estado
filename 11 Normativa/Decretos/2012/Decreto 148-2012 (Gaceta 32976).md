@@ -6,7 +6,7 @@ titulo: "DECRETO No. 148-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32976
 gaceta_fecha: "2012-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32976 (2012-11-16)|La Gaceta 32976]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32976 (2012-11-16) - Contrata de aguas Puringla-Sazagua|La Gaceta 32976]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 148-2012.Decreta: Aprobar en todo y cada una de sus partes la “CONTRATA DE APROVECHAMIENTO DE AGUAS NACIONALES PARA LA GENERACIÓN DE POTENCIA Y ENERGÍA ELÉCTRICA."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121116-32976/download"
@@ -21,7 +21,7 @@ huella: "c71d36da75ab9de1"
 | Tipo de acto | Decreto |
 | Número | 148-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32976 (2012-11-16)\|La Gaceta 32976]] del 2012-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32976 (2012-11-16) - Contrata de aguas Puringla-Sazagua\|La Gaceta 32976]] del 2012-11-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 148-2012.Decreta: Aprobar en todo y cada una de sus partes la “CONTRATA DE APROVECHAMIENTO DE AGUAS NACIONALES PARA LA GENERACIÓN DE POTENCIA Y ENERGÍA ELÉCTRICA. |
 

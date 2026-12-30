@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 208-2021"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35623
 gaceta_fecha: "2021-06-09"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35623 (2021-06-09)|La Gaceta 35623]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35623 (2021-06-09) - Escritura pública del Estado +3|La Gaceta 35623]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos Nos. 208-2021, 314-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210609-35623/download"
@@ -21,7 +21,7 @@ huella: "96fd049df3104b2e"
 | Tipo de acto | Acuerdo |
 | Número | 208-2021 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35623 (2021-06-09)\|La Gaceta 35623]] del 2021-06-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35623 (2021-06-09) - Escritura pública del Estado +3\|La Gaceta 35623]] del 2021-06-09 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 208-2021, 314-2021 |
 

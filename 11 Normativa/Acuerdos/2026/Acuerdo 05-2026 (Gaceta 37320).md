@@ -6,7 +6,7 @@ titulo: "ACUERDO C.G. No. 05-2026"
 emisor: "Secretaría de Estado en el Despacho de Defensa Nacional"
 gaceta_numero: 37320
 gaceta_fecha: "2026-12-14"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37320 (2026-12-14)|La Gaceta 37320]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37320 (2026-12-14) - Ley Apoyo Documental, Trabajo en Extranjero +5|La Gaceta 37320]]"
 paginas: "A. 4 - 16"
 sumario: "Acuerdos C.G. Nos. 05-2026, 06-2026, 07-2026, 008-2026, 09-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261214-37320/download"
@@ -21,7 +21,7 @@ huella: "3faeb126148883fd"
 | Tipo de acto | Acuerdo |
 | Número | 05-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37320 (2026-12-14)\|La Gaceta 37320]] del 2026-12-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37320 (2026-12-14) - Ley Apoyo Documental, Trabajo en Extranjero +5\|La Gaceta 37320]] del 2026-12-14 |
 | Páginas | A. 4 - 16 |
 | Según el sumario de La Gaceta | Acuerdos C.G. Nos. 05-2026, 06-2026, 07-2026, 008-2026, 09-2026 |
 

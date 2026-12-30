@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 50-SEDIS-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33828
 gaceta_fecha: "2015-09-07"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33828 (2015-09-07)|La Gaceta 33828]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33828 (2015-09-07) - Ley del Sistema 911 +1|La Gaceta 33828]]"
 paginas: "A. 8"
 sumario: "Acuerdo Número 50-SEDIS-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150907-33828/download"
@@ -21,7 +21,7 @@ huella: "7462cf3d8138e8f4"
 | Tipo de acto | Acuerdo |
 | Número | 50-SEDIS-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33828 (2015-09-07)\|La Gaceta 33828]] del 2015-09-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33828 (2015-09-07) - Ley del Sistema 911 +1\|La Gaceta 33828]] del 2015-09-07 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdo Número 50-SEDIS-2015 |
 

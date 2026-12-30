@@ -6,7 +6,7 @@ titulo: "ACUERDO COPRISAO No. 43-2019"
 emisor: "COPRISAO"
 gaceta_numero: 34976
 gaceta_fecha: "2019-06-21"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34976 (2019-06-21)|La Gaceta 34976]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34976 (2019-06-21) - Reglamento del Comité de Riesgo Aduanero|La Gaceta 34976]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo COPRISAO No. 43-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190621-34976/download"
@@ -21,7 +21,7 @@ huella: "b8a1f44ff47ee636"
 | Tipo de acto | Acuerdo |
 | Número | 43-2019 |
 | Emisor | COPRISAO |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34976 (2019-06-21)\|La Gaceta 34976]] del 2019-06-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34976 (2019-06-21) - Reglamento del Comité de Riesgo Aduanero\|La Gaceta 34976]] del 2019-06-21 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo COPRISAO No. 43-2019 |
 

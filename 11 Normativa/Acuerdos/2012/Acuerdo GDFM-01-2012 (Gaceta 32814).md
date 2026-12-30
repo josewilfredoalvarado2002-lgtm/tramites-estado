@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDFM 01-2012"
 emisor: "Secretaría de Estado en"
 gaceta_numero: 32814
 gaceta_fecha: "2012-05-08"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32814 (2012-05-08)|La Gaceta 32814]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32814 (2012-05-08) - Delegación de firma de convenios de la ONCAE +3|La Gaceta 32814]]"
 paginas: "A. 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120508-32814/download"
@@ -21,7 +21,7 @@ huella: "6e2c45fbb93b1b7e"
 | Tipo de acto | Acuerdo |
 | Número | GDFM-01-2012 |
 | Emisor | Secretaría de Estado en |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32814 (2012-05-08)\|La Gaceta 32814]] del 2012-05-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32814 (2012-05-08) - Delegación de firma de convenios de la ONCAE +3\|La Gaceta 32814]] del 2012-05-08 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

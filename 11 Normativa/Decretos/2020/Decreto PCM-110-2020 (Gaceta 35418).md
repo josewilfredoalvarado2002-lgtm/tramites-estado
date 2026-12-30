@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-110-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35418
 gaceta_fecha: "2020-11-03"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35418 (2020-11-03)|La Gaceta 35418]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35418 (2020-11-03) - Suspensión del Feriado Morazánico +7|La Gaceta 35418]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-110-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201103-35418/download"
@@ -21,7 +21,7 @@ huella: "783135463604d70f"
 | Tipo de acto | Decreto |
 | Número | PCM-110-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35418 (2020-11-03)\|La Gaceta 35418]] del 2020-11-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35418 (2020-11-03) - Suspensión del Feriado Morazánico +7\|La Gaceta 35418]] del 2020-11-03 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-110-2020 |
 

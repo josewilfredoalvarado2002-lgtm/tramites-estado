@@ -6,7 +6,7 @@ titulo: "DECRETO No. 52-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34068
 gaceta_fecha: "2016-06-24"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34068 (2016-06-24)|La Gaceta 34068]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34068 (2016-06-24) - Unidad de Proyección Social Presidencial +4|La Gaceta 34068]]"
 paginas: "A. 71 - 74"
 sumario: "Decreto No. 52-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160624-34068/download"
@@ -21,7 +21,7 @@ huella: "6c5843e106fbc38f"
 | Tipo de acto | Decreto |
 | Número | 52-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34068 (2016-06-24)\|La Gaceta 34068]] del 2016-06-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34068 (2016-06-24) - Unidad de Proyección Social Presidencial +4\|La Gaceta 34068]] del 2016-06-24 |
 | Páginas | A. 71 - 74 |
 | Según el sumario de La Gaceta | Decreto No. 52-2016 |
 

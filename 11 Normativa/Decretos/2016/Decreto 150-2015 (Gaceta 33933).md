@@ -6,7 +6,7 @@ titulo: "DECRETO No. 150-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33933
 gaceta_fecha: "2016-01-14"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33933 (2016-01-14)|La Gaceta 33933]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33933 (2016-01-14) - Ley del Trabajo para Privados de Libertad +2|La Gaceta 33933]]"
 paginas: "A. 35 - 64"
 sumario: "Decretos Números: 101-2015, 149-2015 y150-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160114-33933/download"
@@ -21,7 +21,7 @@ huella: "25022b3d283c4c2b"
 | Tipo de acto | Decreto |
 | Número | 150-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33933 (2016-01-14)\|La Gaceta 33933]] del 2016-01-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33933 (2016-01-14) - Ley del Trabajo para Privados de Libertad +2\|La Gaceta 33933]] del 2016-01-14 |
 | Páginas | A. 35 - 64 |
 | Según el sumario de La Gaceta | Decretos Números: 101-2015, 149-2015 y150-2015 |
 

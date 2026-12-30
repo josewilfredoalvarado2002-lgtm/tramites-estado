@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 162-2017"
 emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria"
 gaceta_numero: 34365
 gaceta_fecha: "2017-06-15"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34365 (2017-06-15)|La Gaceta 34365]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34365 (2017-06-15) - Reforma Reglamento Consejo del SENASA +2|La Gaceta 34365]]"
 paginas: "A. 4 - 7"
 sumario: "Acuerdo C.D. SENASA No. 001-2017,Acuerdo No. 162-2017,Acuerdo número 163-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170615-34365/download"
@@ -21,7 +21,7 @@ huella: "90ca738609b6943a"
 | Tipo de acto | Acuerdo |
 | Número | 162-2017 |
 | Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34365 (2017-06-15)\|La Gaceta 34365]] del 2017-06-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34365 (2017-06-15) - Reforma Reglamento Consejo del SENASA +2\|La Gaceta 34365]] del 2017-06-15 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | Acuerdo C.D. SENASA No. 001-2017,Acuerdo No. 162-2017,Acuerdo número 163-2017 |
 

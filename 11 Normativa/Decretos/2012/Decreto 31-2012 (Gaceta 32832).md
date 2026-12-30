@@ -6,7 +6,7 @@ titulo: "DECRETO No. 31-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32832
 gaceta_fecha: "2012-05-29"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32832 (2012-05-29)|La Gaceta 32832]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32832 (2012-05-29) - Interpretación Ley de Seguridad Poblacional +6|La Gaceta 32832]]"
 paginas: "A. 6 - 11"
 sumario: "Decretos Nos.: 32-2012, 42-2012, 30-2012, 31-2012, 58-2012, 77-2012 y84-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120529-32832/download"
@@ -21,7 +21,7 @@ huella: "8a61386294efd041"
 | Tipo de acto | Decreto |
 | Número | 31-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32832 (2012-05-29)\|La Gaceta 32832]] del 2012-05-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32832 (2012-05-29) - Interpretación Ley de Seguridad Poblacional +6\|La Gaceta 32832]] del 2012-05-29 |
 | Páginas | A. 6 - 11 |
 | Según el sumario de La Gaceta | Decretos Nos.: 32-2012, 42-2012, 30-2012, 31-2012, 58-2012, 77-2012 y84-2012. |
 

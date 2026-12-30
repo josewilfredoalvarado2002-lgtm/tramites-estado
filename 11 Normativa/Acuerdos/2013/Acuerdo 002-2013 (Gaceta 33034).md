@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 002-2013"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 33034
 gaceta_fecha: "2013-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33034 (2013-01-25)|La Gaceta 33034]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33034 (2013-01-25) - Formatos de patentes de navegación|La Gaceta 33034]]"
 paginas: "A. 1 - 32"
 sumario: "Acuerdo No. 002-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130125-33034/download"
@@ -21,7 +21,7 @@ huella: "e96161fd889737cf"
 | Tipo de acto | Acuerdo |
 | Número | 002-2013 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33034 (2013-01-25)\|La Gaceta 33034]] del 2013-01-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33034 (2013-01-25) - Formatos de patentes de navegación\|La Gaceta 33034]] del 2013-01-25 |
 | Páginas | A. 1 - 32 |
 | Según el sumario de La Gaceta | Acuerdo No. 002-2013. |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. 03-2026"
 emisor: "Consejo Nacional Electoral CNE"
 gaceta_numero: 37129
 gaceta_fecha: "2026-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37129 (2026-04-29)|La Gaceta 37129]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37129 (2026-04-29) - Límites, Refugio de Vida Silvestre Puca +2|La Gaceta 37129]]"
 paginas: "A. 17 - 20"
 sumario: "Primer AvisoCONSEJO NACIONAL ELECTORAL CNE: Certificación, Acuerdo No. 03-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260429-37129/download"
@@ -21,7 +21,7 @@ huella: "ca1d1d71e465d5ee"
 | Tipo de acto | Acuerdo |
 | Número | 03-2026 |
 | Emisor | Consejo Nacional Electoral CNE |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37129 (2026-04-29)\|La Gaceta 37129]] del 2026-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37129 (2026-04-29) - Límites, Refugio de Vida Silvestre Puca +2\|La Gaceta 37129]] del 2026-04-29 |
 | Páginas | A. 17 - 20 |
 | Según el sumario de La Gaceta | Primer AvisoCONSEJO NACIONAL ELECTORAL CNE: Certificación, Acuerdo No. 03-2026 |
 

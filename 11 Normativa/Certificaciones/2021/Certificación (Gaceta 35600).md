@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Superintendencia de Alianza Público Privada SAPP"
 gaceta_numero: 35600
 gaceta_fecha: "2021-05-15"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35600 (2021-05-15)|La Gaceta 35600]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35600 (2021-05-15) - Sanción a Empresa Energía Honduras +1|La Gaceta 35600]]"
 paginas: "A. 1 - 10"
 sumario: "Certificación del Acuerdo número 01-RCAPP-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210515-35600/download"
@@ -21,7 +21,7 @@ huella: "6bc513df0a8e3acd"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Superintendencia de Alianza Público Privada SAPP |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35600 (2021-05-15)\|La Gaceta 35600]] del 2021-05-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35600 (2021-05-15) - Sanción a Empresa Energía Honduras +1\|La Gaceta 35600]] del 2021-05-15 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Certificación del Acuerdo número 01-RCAPP-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 039-2026"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 37149
 gaceta_fecha: "2026-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37149 (2026-05-23)|La Gaceta 37149]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37149 (2026-05-23) - Plataforma SOL, Libro de Quejas|La Gaceta 37149]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial No. 039-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260523-37149/download"
@@ -21,7 +21,7 @@ huella: "6f14d1455159a6c3"
 | Tipo de acto | Acuerdo |
 | Número | 039-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37149 (2026-05-23)\|La Gaceta 37149]] del 2026-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37149 (2026-05-23) - Plataforma SOL, Libro de Quejas\|La Gaceta 37149]] del 2026-05-23 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 039-2026 |
 

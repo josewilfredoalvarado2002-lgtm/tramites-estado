@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 17-2024"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36565
 gaceta_fecha: "2024-06-20"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36565 (2024-06-20)|La Gaceta 36565]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36565 (2024-06-20) - Instituto Nacional de la Memoria Histórica|La Gaceta 36565]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número PCM 17-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240620-36565/download"
@@ -21,7 +21,7 @@ huella: "d77f0806f626973f"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36565 (2024-06-20)\|La Gaceta 36565]] del 2024-06-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36565 (2024-06-20) - Instituto Nacional de la Memoria Histórica\|La Gaceta 36565]] del 2024-06-20 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 17-2024 |
 

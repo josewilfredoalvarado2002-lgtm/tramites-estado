@@ -5,12 +5,12 @@ numero: "27-2017"
 titulo: "ACUERDO No. 27-2017"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIAGOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34312
-gaceta_fecha: "2017-04-09"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34312 (2017-04-09)|La Gaceta 34312]]"
+gaceta_fecha: "2017-04-10"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34312 (2017-04-10) - Habilitación de días y horas inhábiles +2|La Gaceta 34312]]"
 paginas: "A. 6"
 sumario: "Acuerdos Nos. 27-2017 y 28-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170409-34312/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "621cef3e6324ae00"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "621cef3e6324ae00"
 | Tipo de acto | Acuerdo |
 | Número | 27-2017 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIAGOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34312 (2017-04-09)\|La Gaceta 34312]] del 2017-04-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34312 (2017-04-10) - Habilitación de días y horas inhábiles +2\|La Gaceta 34312]] del 2017-04-10 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 27-2017 y 28-2017 |
 
@@ -43,7 +43,7 @@ REINALDO ANTONIO SÁNCHEZ RIVERA SECRETARIO DE ESTADO EN EL DESPACHO DE LA SECRE
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34312 del 2017-04-09, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20170409-34312/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34312 del 2017-04-10, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20170409-34312/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

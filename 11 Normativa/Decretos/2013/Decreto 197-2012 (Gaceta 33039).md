@@ -6,7 +6,7 @@ titulo: "DECRETO No. 197-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33039
 gaceta_fecha: "2013-01-31"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33039 (2013-01-31)|La Gaceta 33039]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33039 (2013-01-31) - Contrato de energía, Platanares +1|La Gaceta 33039]]"
 paginas: "A. 1 - 11"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130131-33039/download"
@@ -21,7 +21,7 @@ huella: "283210a1c8fc3258"
 | Tipo de acto | Decreto |
 | Número | 197-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33039 (2013-01-31)\|La Gaceta 33039]] del 2013-01-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33039 (2013-01-31) - Contrato de energía, Platanares +1\|La Gaceta 33039]] del 2013-01-31 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

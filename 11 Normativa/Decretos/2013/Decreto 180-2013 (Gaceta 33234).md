@@ -6,7 +6,7 @@ titulo: "DECRETO No. 180-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33234
 gaceta_fecha: "2013-09-20"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33234 (2013-09-20)|La Gaceta 33234]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33234 (2013-09-20) - Reconocimiento a labor ambiental +1|La Gaceta 33234]]"
 paginas: "A. 3 - 4"
 sumario: "180-2013 Decreta: Otorgar Reconocimiento Especial y Placa, al ciudadano HÉCTOR MANUEL MIDENCE UMANZOR."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130920-33234-2/download"
@@ -21,7 +21,7 @@ huella: "4759091ae6866f15"
 | Tipo de acto | Decreto |
 | Número | 180-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33234 (2013-09-20)\|La Gaceta 33234]] del 2013-09-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33234 (2013-09-20) - Reconocimiento a labor ambiental +1\|La Gaceta 33234]] del 2013-09-20 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | 180-2013 Decreta: Otorgar Reconocimiento Especial y Placa, al ciudadano HÉCTOR MANUEL MIDENCE UMANZOR. |
 

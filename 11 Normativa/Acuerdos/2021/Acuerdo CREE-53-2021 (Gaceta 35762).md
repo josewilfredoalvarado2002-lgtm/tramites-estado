@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-53-2021"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 35762
 gaceta_fecha: "2021-11-03"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35762 (2021-11-03)|La Gaceta 35762]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35762 (2021-11-03) - Reforma Regl. Operación del Mercado Mayorista +2|La Gaceta 35762]]"
 paginas: "A. 63 - 72"
 sumario: "Acuerdos CREE-50-2021, CREE-51-2021, CREE-53-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211103-35762/download"
@@ -21,7 +21,7 @@ huella: "b99d795b41f40400"
 | Tipo de acto | Acuerdo |
 | Número | CREE-53-2021 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35762 (2021-11-03)\|La Gaceta 35762]] del 2021-11-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35762 (2021-11-03) - Reforma Regl. Operación del Mercado Mayorista +2\|La Gaceta 35762]] del 2021-11-03 |
 | Páginas | A. 63 - 72 |
 | Según el sumario de La Gaceta | Acuerdos CREE-50-2021, CREE-51-2021, CREE-53-2021 |
 

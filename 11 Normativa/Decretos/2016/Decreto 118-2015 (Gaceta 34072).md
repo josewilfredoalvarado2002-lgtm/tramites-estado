@@ -6,7 +6,7 @@ titulo: "DECRETO No. 118-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 34072
 gaceta_fecha: "2016-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34072 (2016-06-29)|La Gaceta 34072]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34072 (2016-06-29) - Reforma Ley Orgánica Junta Nominadora +1|La Gaceta 34072]]"
 paginas: "A. 2 - 4"
 sumario: "Decretos Nos.117-2015, 118-2015 A. 1-3"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160629-34072/download"
@@ -21,7 +21,7 @@ huella: "b0e4fa69fd826a58"
 | Tipo de acto | Decreto |
 | Número | 118-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34072 (2016-06-29)\|La Gaceta 34072]] del 2016-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34072 (2016-06-29) - Reforma Ley Orgánica Junta Nominadora +1\|La Gaceta 34072]] del 2016-06-29 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos.117-2015, 118-2015 A. 1-3 |
 

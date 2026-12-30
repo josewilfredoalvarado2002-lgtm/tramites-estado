@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-012-2020"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 35150
 gaceta_fecha: "2020-01-16"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35150 (2020-01-16)|La Gaceta 35150]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35150 (2020-01-16) - Delegaciones (2)|La Gaceta 35150]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo número SAR-012-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200116-35150/download"
@@ -21,7 +21,7 @@ huella: "b2139a7484ebbdb4"
 | Tipo de acto | Acuerdo |
 | Número | SAR-012-2020 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35150 (2020-01-16)\|La Gaceta 35150]] del 2020-01-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35150 (2020-01-16) - Delegaciones (2)\|La Gaceta 35150]] del 2020-01-16 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo número SAR-012-2020 |
 

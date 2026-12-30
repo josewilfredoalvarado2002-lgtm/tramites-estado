@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 005-2016"
 emisor: "Secretaría de Estado en Los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33940
 gaceta_fecha: "2016-01-22"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33940 (2016-01-22)|La Gaceta 33940]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33940 (2016-01-22) - Modificación Acuerdo A-1549-15, embarcación +1|La Gaceta 33940]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 005-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160122-33940/download"
@@ -21,7 +21,7 @@ huella: "79329cc6a3d05f99"
 | Tipo de acto | Acuerdo |
 | Número | 005-2016 |
 | Emisor | Secretaría de Estado en Los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33940 (2016-01-22)\|La Gaceta 33940]] del 2016-01-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33940 (2016-01-22) - Modificación Acuerdo A-1549-15, embarcación +1\|La Gaceta 33940]] del 2016-01-22 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 005-2016. |
 

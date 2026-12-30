@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 02/2015."
 emisor: "Banco Central de Honduras"
 gaceta_numero: 33838
 gaceta_fecha: "2015-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33838 (2015-09-19)|La Gaceta 33838]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33838 (2015-09-19) - Reforma Reglamento Mercado de Divisas +1|La Gaceta 33838]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdo No. 02/2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150919-33838/download"
@@ -21,7 +21,7 @@ huella: "4dbc0c659e7cd424"
 | Tipo de acto | Acuerdo |
 | Número | 02/2015 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33838 (2015-09-19)\|La Gaceta 33838]] del 2015-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33838 (2015-09-19) - Reforma Reglamento Mercado de Divisas +1\|La Gaceta 33838]] del 2015-09-19 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 02/2015. |
 

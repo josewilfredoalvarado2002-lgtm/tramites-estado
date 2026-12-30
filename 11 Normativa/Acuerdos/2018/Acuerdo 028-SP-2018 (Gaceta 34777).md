@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 028-SP-2018"
 emisor: "Presidencia"
 gaceta_numero: 34777
 gaceta_fecha: "2018-10-25"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34777 (2018-10-25)|La Gaceta 34777]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34777 (2018-10-25) - Director del Programa de Apoyo Presidencial +3|La Gaceta 34777]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo número 028-SP-2018; PROGRAMA DE APOYO A LA PRESIDENCIA: Acuerdos números 01-2018, 02-2018, 03-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181025-34777/download"
@@ -21,7 +21,7 @@ huella: "404810e2aa5868dd"
 | Tipo de acto | Acuerdo |
 | Número | 028-SP-2018 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34777 (2018-10-25)\|La Gaceta 34777]] del 2018-10-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34777 (2018-10-25) - Director del Programa de Apoyo Presidencial +3\|La Gaceta 34777]] del 2018-10-25 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 028-SP-2018; PROGRAMA DE APOYO A LA PRESIDENCIA: Acuerdos números 01-2018, 02-2018, 03-2018 |
 

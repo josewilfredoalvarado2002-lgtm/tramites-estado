@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 97-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35857
 gaceta_fecha: "2022-02-24"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35857 (2022-02-24)|La Gaceta 35857]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35857 (2022-02-24) - Reglamento Registro Propiedad Vehicular +5|La Gaceta 35857]]"
 paginas: "A. 2"
 sumario: "Acuerdos Ejecutivos Nos. 8-2022, 97-2022, 98-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220224-35857/download"
@@ -21,7 +21,7 @@ huella: "09f78eac4329352f"
 | Tipo de acto | Acuerdo |
 | Número | 97-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35857 (2022-02-24)\|La Gaceta 35857]] del 2022-02-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35857 (2022-02-24) - Reglamento Registro Propiedad Vehicular +5\|La Gaceta 35857]] del 2022-02-24 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 8-2022, 97-2022, 98-2022 |
 

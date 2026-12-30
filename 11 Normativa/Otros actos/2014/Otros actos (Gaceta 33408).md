@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: PRIMER COLEGIO PROFESIONAL HONDUREÑO D
 emisor: "No consta en la fuente"
 gaceta_numero: 33408
 gaceta_fecha: "2014-04-22"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33408 (2014-04-22)|La Gaceta 33408]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33408 (2014-04-22) - Reglamento Ley Orgánica del PRICPHMA|La Gaceta 33408]]"
 paginas: "A. 1 - 12"
 sumario: "PRIMER COLEGIO PROFESIONAL HONDUREÑO DE MAESTROS (PRICPHMA).REGLAMENTO DE LA LEY ORGÁNICADEL PRICPHMA."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140422-33408/download"
@@ -21,7 +21,7 @@ huella: "03affcb85e542e20"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33408 (2014-04-22)\|La Gaceta 33408]] del 2014-04-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33408 (2014-04-22) - Reglamento Ley Orgánica del PRICPHMA\|La Gaceta 33408]] del 2014-04-22 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | PRIMER COLEGIO PROFESIONAL HONDUREÑO DE MAESTROS (PRICPHMA).REGLAMENTO DE LA LEY ORGÁNICADEL PRICPHMA. |
 

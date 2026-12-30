@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-62-2023"
 emisor: "Comisión Reguladora de Energía Eléctrica (CREE)"
 gaceta_numero: 36297
 gaceta_fecha: "2023-08-02"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36297 (2023-08-02)|La Gaceta 36297]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36297 (2023-08-02) - Compra directa de maíz, IHMA +4|La Gaceta 36297]]"
 paginas: "A. 12 - 13"
 sumario: "Acuerdo CREE-62-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230802-36297/download"
@@ -21,7 +21,7 @@ huella: "6a8f6b0f84033f2b"
 | Tipo de acto | Acuerdo |
 | Número | CREE-62-2023 |
 | Emisor | Comisión Reguladora de Energía Eléctrica (CREE) |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36297 (2023-08-02)\|La Gaceta 36297]] del 2023-08-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36297 (2023-08-02) - Compra directa de maíz, IHMA +4\|La Gaceta 36297]] del 2023-08-02 |
 | Páginas | A. 12 - 13 |
 | Según el sumario de La Gaceta | Acuerdo CREE-62-2023 |
 

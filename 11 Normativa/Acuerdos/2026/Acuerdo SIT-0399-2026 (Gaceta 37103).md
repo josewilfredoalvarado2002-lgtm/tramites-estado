@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SIT-0399-2026"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE (SIT)"
 gaceta_numero: 37103
 gaceta_fecha: "2026-03-25"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37103 (2026-03-25)|La Gaceta 37103]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37103 (2026-03-25) - Ratificación Acuerdo 001-SRECIDSM-2026 +5|La Gaceta 37103]]"
 paginas: "A. 12 - 20"
 sumario: "Acuerdo No. SIT-0399-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260325-37103/download"
@@ -21,7 +21,7 @@ huella: "9ec1769ffbe8b843"
 | Tipo de acto | Acuerdo |
 | Número | SIT-0399-2026 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE (SIT) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37103 (2026-03-25)\|La Gaceta 37103]] del 2026-03-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37103 (2026-03-25) - Ratificación Acuerdo 001-SRECIDSM-2026 +5\|La Gaceta 37103]] del 2026-03-25 |
 | Páginas | A. 12 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. SIT-0399-2026 |
 

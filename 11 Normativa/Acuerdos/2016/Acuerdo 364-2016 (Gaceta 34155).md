@@ -6,12 +6,12 @@ titulo: "ACUERDO No. 364-2016"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34155
 gaceta_fecha: "2016-10-06"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34155 (2016-10-06)|La Gaceta 34155]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34155 (2016-10-06) - Normas para el Cierre Contable 2016|La Gaceta 34155]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. 364-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161006-34155/download"
-extraido: "2026-11-15"
-huella: "f2c1dbfec94b7ebf"
+extraido: "2026-12-28"
+huella: "823e2766e8c73eff"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 364-2016
@@ -21,13 +21,19 @@ huella: "f2c1dbfec94b7ebf"
 | Tipo de acto | Acuerdo |
 | Número | 364-2016 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34155 (2016-10-06)\|La Gaceta 34155]] del 2016-10-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34155 (2016-10-06) - Normas para el Cierre Contable 2016\|La Gaceta 34155]] del 2016-10-06 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 364-2016. |
 
 ## Texto
 
-centralizará la información para la elaboración de la Rendición de Cuentas que sobre la gestión de la Hacienda Pública el Poder Ejecutivo, a través de la Secretaría de Estado en el Despacho de Finanzas, debe elevar al Poder Legislativo el que incluirá:
+Tegucigalpa, M.D.C., 17 de Agosto de 2016 LA SECRETARIA DE ESTADO EN EL DESPACHO DE FINANZAS
+
+CONSIDERANDO: Que es objeto del Subsistema de Contabilidad Gubernamental, según lo establece el Artículo 96 de la Ley Orgánica del Presupuesto en su Numeral 3, entre otros aspectos, “Producir informes contables y financieros de la gestión financiera pública”.
+
+CONSIDERANDO: Que el Artículo 99 de la misma Ley, ordena que “Anualmente la Contaduría General de la República antes del treinta y uno de Octubre de cada año elaborará y remitirá a todos los Organismos y Entidades Públicas, las Normas para el Cierre Contable del Ejercicio Vigente, indicando fechas, formatos, instrucciones y demás requerimientos que fueren necesarios”.
+
+CONSIDERANDO: Que el Artículo 100 de la precitada Ley, describe que “ La Contaduría General de la República, centralizará la información para la elaboración de la Rendición de Cuentas que sobre la gestión de la Hacienda Pública el Poder Ejecutivo, a través de la Secretaría de Estado en el Despacho de Finanzas, debe elevar al Poder Legislativo el que incluirá:
 
 1. Liquidación del Presupuesto General de Ingresos y Egresos de la República.
 

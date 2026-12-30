@@ -6,7 +6,7 @@ titulo: "ACUERDO DE-029-2022"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 36000
 gaceta_fecha: "2022-08-12"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36000 (2022-08-12)|La Gaceta 36000]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36000 (2022-08-12) - Reforma Reglamento de Tasas del SENASA +1|La Gaceta 36000]]"
 paginas: "A. 15 - 16"
 sumario: "Acuerdo DE-029-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220812-36000/download"
@@ -21,7 +21,7 @@ huella: "5e12c0d05ff5e0a6"
 | Tipo de acto | Acuerdo |
 | Número | DE-029-2022 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36000 (2022-08-12)\|La Gaceta 36000]] del 2022-08-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36000 (2022-08-12) - Reforma Reglamento de Tasas del SENASA +1\|La Gaceta 36000]] del 2022-08-12 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Acuerdo DE-029-2022 |
 

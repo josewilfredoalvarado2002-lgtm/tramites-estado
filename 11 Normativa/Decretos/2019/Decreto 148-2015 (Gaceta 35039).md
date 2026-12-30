@@ -6,7 +6,7 @@ titulo: "DECRETO No. 148-2015"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35039
 gaceta_fecha: "2019-09-03"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35039 (2019-09-03)|La Gaceta 35039]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35039 (2019-09-03) - Contratos de energía 265 y 189-2014 +2|La Gaceta 35039]]"
 paginas: "A. 1 - 64"
 sumario: "Decretos Nos. 148-2015 y 74-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190903-35039/download"
@@ -21,7 +21,7 @@ huella: "e15d57cc48af3d83"
 | Tipo de acto | Decreto |
 | Número | 148-2015 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35039 (2019-09-03)\|La Gaceta 35039]] del 2019-09-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35039 (2019-09-03) - Contratos de energía 265 y 189-2014 +2\|La Gaceta 35039]] del 2019-09-03 |
 | Páginas | A. 1 - 64 |
 | Según el sumario de La Gaceta | Decretos Nos. 148-2015 y 74-2017 |
 

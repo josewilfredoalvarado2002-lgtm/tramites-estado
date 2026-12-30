@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 101-2017."
 emisor: "No consta en la fuente"
 gaceta_numero: 34715
 gaceta_fecha: "2018-08-10"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34715 (2018-08-10)|La Gaceta 34715]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34715 (2018-08-10) - Cancelaciones en el Cuerpo de Bomberos +2|La Gaceta 34715]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180810-34715/download"
@@ -21,7 +21,7 @@ huella: "4b12bfb270c42b26"
 | Tipo de acto | Acuerdo |
 | Número | 101-2017 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34715 (2018-08-10)\|La Gaceta 34715]] del 2018-08-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34715 (2018-08-10) - Cancelaciones en el Cuerpo de Bomberos +2\|La Gaceta 34715]] del 2018-08-10 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

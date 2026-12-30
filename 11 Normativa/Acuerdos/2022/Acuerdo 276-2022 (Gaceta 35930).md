@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 276-2022"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35930
 gaceta_fecha: "2022-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35930 (2022-05-23)|La Gaceta 35930]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35930 (2022-05-23) - Día del Trabajador de la Construcción +4|La Gaceta 35930]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdos Nos. 007-2022, 276-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220523-35930/download"
@@ -21,7 +21,7 @@ huella: "7c6db833cd320cdc"
 | Tipo de acto | Acuerdo |
 | Número | 276-2022 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35930 (2022-05-23)\|La Gaceta 35930]] del 2022-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35930 (2022-05-23) - Día del Trabajador de la Construcción +4\|La Gaceta 35930]] del 2022-05-23 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 007-2022, 276-2022 |
 

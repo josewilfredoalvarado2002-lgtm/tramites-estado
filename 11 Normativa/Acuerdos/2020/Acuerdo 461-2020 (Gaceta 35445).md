@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 461-2020"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35445
 gaceta_fecha: "2020-11-30"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35445 (2020-11-30)|La Gaceta 35445]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35445 (2020-11-30) - Instructivos tributarios (3)|La Gaceta 35445]]"
 paginas: "A. 8 - 18"
 sumario: "Acuerdos No.460-2020, 461-2020, Acuerdo Ministerial No. 485-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201130-35445/download"
@@ -21,7 +21,7 @@ huella: "20ddde82867a638d"
 | Tipo de acto | Acuerdo |
 | Número | 461-2020 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35445 (2020-11-30)\|La Gaceta 35445]] del 2020-11-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35445 (2020-11-30) - Instructivos tributarios (3)\|La Gaceta 35445]] del 2020-11-30 |
 | Páginas | A. 8 - 18 |
 | Según el sumario de La Gaceta | Acuerdos No.460-2020, 461-2020, Acuerdo Ministerial No. 485-2020 |
 

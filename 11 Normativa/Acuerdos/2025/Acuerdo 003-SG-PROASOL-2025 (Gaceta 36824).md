@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 003-SG-PROASOL-2025"
 emisor: "PROGRAMA DE ACCIÓN SOLIDARIA (PROASOL)"
 gaceta_numero: 36824
 gaceta_fecha: "2025-04-28"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36824 (2025-04-28)|La Gaceta 36824]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36824 (2025-04-28) - Reglamento de Transferencias Monetarias|La Gaceta 36824]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo No. 003-SG-PROASOL-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250428-36824/download"
@@ -21,7 +21,7 @@ huella: "e627eabfed03ecee"
 | Tipo de acto | Acuerdo |
 | Número | 003-SG-PROASOL-2025 |
 | Emisor | PROGRAMA DE ACCIÓN SOLIDARIA (PROASOL) |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36824 (2025-04-28)\|La Gaceta 36824]] del 2025-04-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36824 (2025-04-28) - Reglamento de Transferencias Monetarias\|La Gaceta 36824]] del 2025-04-28 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 003-SG-PROASOL-2025 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-119-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35437
 gaceta_fecha: "2020-11-22"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35437 (2020-11-22)|La Gaceta 35437]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35437 (2020-11-22) - Restricción de derechos fundamentales|La Gaceta 35437]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-119-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201122-35437/download"
@@ -21,7 +21,7 @@ huella: "e7383329cf65a1d7"
 | Tipo de acto | Decreto |
 | Número | PCM-119-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35437 (2020-11-22)\|La Gaceta 35437]] del 2020-11-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35437 (2020-11-22) - Restricción de derechos fundamentales\|La Gaceta 35437]] del 2020-11-22 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-119-2020 |
 

@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 248-6/2014. Sesión No. 3523 del 19 de"
 emisor: "BANCO CENTRAL DE HONDURAS"
 gaceta_numero: 33466
 gaceta_fecha: "2014-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33466 (2014-06-30)|La Gaceta 33466]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33466 (2014-06-30) - Contrata de aguas Corral de Piedras +1|La Gaceta 33466]]"
 paginas: "A. 4"
 sumario: "Resolución No. 248-6/2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140630-33466/download"
@@ -21,7 +21,7 @@ huella: "d4776bcf9b4cd845"
 | Tipo de acto | Resolución |
 | Número | 248-6/2014 |
 | Emisor | BANCO CENTRAL DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33466 (2014-06-30)\|La Gaceta 33466]] del 2014-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33466 (2014-06-30) - Contrata de aguas Corral de Piedras +1\|La Gaceta 33466]] del 2014-06-30 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Resolución No. 248-6/2014. |
 

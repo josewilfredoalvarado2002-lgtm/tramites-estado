@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 001-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37160
 gaceta_fecha: "2026-06-05"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37160 (2026-06-05)|La Gaceta 37160]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37160 (2026-06-05) - Contratación directa del INP +3|La Gaceta 37160]]"
 paginas: "A. 4 - 7"
 sumario: "Acuerdo Ejecutivo 036-DP-2026Acuerdo Ejecutivo Número 001-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260605-37160/download"
@@ -21,7 +21,7 @@ huella: "af07fb2675b93de9"
 | Tipo de acto | Acuerdo |
 | Número | 001-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37160 (2026-06-05)\|La Gaceta 37160]] del 2026-06-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37160 (2026-06-05) - Contratación directa del INP +3\|La Gaceta 37160]] del 2026-06-05 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 036-DP-2026Acuerdo Ejecutivo Número 001-2026 |
 

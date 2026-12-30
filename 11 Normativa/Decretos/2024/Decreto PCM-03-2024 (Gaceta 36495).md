@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 03-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36495
 gaceta_fecha: "2024-03-26"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36495 (2024-03-26)|La Gaceta 36495]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36495 (2024-03-26) - Comisión de Sentencias Internacionales +1|La Gaceta 36495]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240326-36495/download"
@@ -21,7 +21,7 @@ huella: "e9706acec5d42688"
 | Tipo de acto | Decreto |
 | Número | PCM-03-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36495 (2024-03-26)\|La Gaceta 36495]] del 2024-03-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36495 (2024-03-26) - Comisión de Sentencias Internacionales +1\|La Gaceta 36495]] del 2024-03-26 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

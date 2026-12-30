@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 161-A-DP-2013"
 emisor: "Secretaría de Estado del Despacho Presidencial"
 gaceta_numero: 33315
 gaceta_fecha: "2013-12-28"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33315 (2013-12-28)|La Gaceta 33315]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33315 (2013-12-28) - Reforma Ley Montaña de Botaderos +5|La Gaceta 33315]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdos Ejecutivos Nos.: 038-A-2013 y 161-A-DP-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131228-33315/download"
@@ -21,7 +21,7 @@ huella: "6fa0df76e427b069"
 | Tipo de acto | Acuerdo |
 | Número | 161-A-DP-2013 |
 | Emisor | Secretaría de Estado del Despacho Presidencial |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33315 (2013-12-28)\|La Gaceta 33315]] del 2013-12-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33315 (2013-12-28) - Reforma Ley Montaña de Botaderos +5\|La Gaceta 33315]] del 2013-12-28 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 038-A-2013 y 161-A-DP-2013. |
 

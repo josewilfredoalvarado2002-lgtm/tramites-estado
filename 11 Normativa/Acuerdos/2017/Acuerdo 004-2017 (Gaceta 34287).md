@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO-004-2017"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF)"
 gaceta_numero: 34287
 gaceta_fecha: "2017-03-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34287 (2017-03-11)|La Gaceta 34287]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34287 (2017-03-11) - Reglamento de Observación Electoral +9|La Gaceta 34287]]"
 paginas: "A. 10 - 16"
 sumario: "Acuerdo número 004-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170311-34287/download"
@@ -21,7 +21,7 @@ huella: "985d84036a929f6d"
 | Tipo de acto | Acuerdo |
 | Número | 004-2017 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34287 (2017-03-11)\|La Gaceta 34287]] del 2017-03-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34287 (2017-03-11) - Reglamento de Observación Electoral +9\|La Gaceta 34287]] del 2017-03-11 |
 | Páginas | A. 10 - 16 |
 | Según el sumario de La Gaceta | Acuerdo número 004-2017 |
 

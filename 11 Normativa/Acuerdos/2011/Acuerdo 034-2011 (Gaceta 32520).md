@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 034-2011"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32520
 gaceta_fecha: "2011-05-20"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32520 (2011-05-20)|La Gaceta 32520]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32520 (2011-05-20) - Precios de los combustibles +15|La Gaceta 32520]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Nos.: 011-2011, 030-2011, 031-2011, 034-2011, 035-2011, 036-2011, 037-2011, 038-2011, 039-2011, 040-2011, 041- 2011, 042-2011, 043-2011, 044-2011, 045-2011 y 323-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110520-32520/download"
@@ -21,7 +21,7 @@ huella: "00d3c072ba4e6071"
 | Tipo de acto | Acuerdo |
 | Número | 034-2011 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32520 (2011-05-20)\|La Gaceta 32520]] del 2011-05-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32520 (2011-05-20) - Precios de los combustibles +15\|La Gaceta 32520]] del 2011-05-20 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 011-2011, 030-2011, 031-2011, 034-2011, 035-2011, 036-2011, 037-2011, 038-2011, 039-2011, 040-2011, 041- 2011, 042-2011, 043-2011, 044-2011, 045-2011 y 323-2011. |
 

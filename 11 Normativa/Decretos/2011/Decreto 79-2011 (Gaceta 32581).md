@@ -6,7 +6,7 @@ titulo: "DECRETO No. 79-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32581
 gaceta_fecha: "2011-07-30"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32581 (2011-07-30)|La Gaceta 32581]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32581 (2011-07-30) - Reforma Decreto 253-2010 +2|La Gaceta 32581]]"
 paginas: "A. 2 - 22"
 sumario: "Decretos Nos.: 76-2011, 79-2011 y 109- 2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110730-32581/download"
@@ -21,7 +21,7 @@ huella: "b475cee5b452235c"
 | Tipo de acto | Decreto |
 | Número | 79-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32581 (2011-07-30)\|La Gaceta 32581]] del 2011-07-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32581 (2011-07-30) - Reforma Decreto 253-2010 +2\|La Gaceta 32581]] del 2011-07-30 |
 | Páginas | A. 2 - 22 |
 | Según el sumario de La Gaceta | Decretos Nos.: 76-2011, 79-2011 y 109- 2011. |
 

@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 85-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36622
 gaceta_fecha: "2024-08-26"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36622 (2024-08-26)|La Gaceta 36622]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36622 (2024-08-26) - Personalidad jurídica agua Buena Vista|La Gaceta 36622]]"
 paginas: "A. 1 - 8"
 sumario: "Resolución No. 85-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240826-36622/download"
@@ -21,7 +21,7 @@ huella: "13a48df0758b62ed"
 | Tipo de acto | Resolución |
 | Número | 85-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36622 (2024-08-26)\|La Gaceta 36622]] del 2024-08-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36622 (2024-08-26) - Personalidad jurídica agua Buena Vista\|La Gaceta 36622]] del 2024-08-26 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Resolución No. 85-2024 |
 

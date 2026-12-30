@@ -6,7 +6,7 @@ titulo: "ACUERDO 005-2015"
 emisor: "SEDIS - DIRECCIÓN DE NIÑEZ,ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 33637
 gaceta_fecha: "2015-01-21"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33637 (2015-01-21)|La Gaceta 33637]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33637 (2015-01-21) - Ley contra el Acoso Escolar +1|La Gaceta 33637]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo No. 005-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150121-33637/download"
@@ -21,7 +21,7 @@ huella: "2dd6fd27472498b7"
 | Tipo de acto | Acuerdo |
 | Número | 005-2015 |
 | Emisor | SEDIS - DIRECCIÓN DE NIÑEZ,ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33637 (2015-01-21)\|La Gaceta 33637]] del 2015-01-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33637 (2015-01-21) - Ley contra el Acoso Escolar +1\|La Gaceta 33637]] del 2015-01-21 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 005-2015. |
 

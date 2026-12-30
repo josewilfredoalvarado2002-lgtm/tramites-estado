@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 033-SEP-2017"
 emisor: "SECRETARÍA DE EDUCACIÓNACUERDOS EJECUTIVOS"
 gaceta_numero: 34358
 gaceta_fecha: "2017-06-07"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34358 (2017-06-07)|La Gaceta 34358]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34358 (2017-06-07) - Derogación de acuerdos ejecutivos +1|La Gaceta 34358]]"
 paginas: "A. 1 - 3"
 sumario: "No. 033-SEP-2017, 036-SEP-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170607-34358/download"
@@ -21,7 +21,7 @@ huella: "32203c7222640f5c"
 | Tipo de acto | Acuerdo |
 | Número | 033-SEP-2017 |
 | Emisor | SECRETARÍA DE EDUCACIÓNACUERDOS EJECUTIVOS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34358 (2017-06-07)\|La Gaceta 34358]] del 2017-06-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34358 (2017-06-07) - Derogación de acuerdos ejecutivos +1\|La Gaceta 34358]] del 2017-06-07 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No. 033-SEP-2017, 036-SEP-2017 |
 

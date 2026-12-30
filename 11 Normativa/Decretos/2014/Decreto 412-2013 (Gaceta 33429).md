@@ -6,7 +6,7 @@ titulo: "DECRETO No. 412-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33429
 gaceta_fecha: "2014-05-17"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33429 (2014-05-17)|La Gaceta 33429]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33429 (2014-05-17) - Reglamento de Equipos y Desechos PCB +8|La Gaceta 33429]]"
 paginas: "A. 72 - 80"
 sumario: "Decretos Nos.: 312-2013, 314-2013, 361-2013, 413-2013, 383-2013 y 412-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140517-33429/download"
@@ -21,7 +21,7 @@ huella: "3e319a33e6949b01"
 | Tipo de acto | Decreto |
 | Número | 412-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33429 (2014-05-17)\|La Gaceta 33429]] del 2014-05-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33429 (2014-05-17) - Reglamento de Equipos y Desechos PCB +8\|La Gaceta 33429]] del 2014-05-17 |
 | Páginas | A. 72 - 80 |
 | Según el sumario de La Gaceta | Decretos Nos.: 312-2013, 314-2013, 361-2013, 413-2013, 383-2013 y 412-2013. |
 

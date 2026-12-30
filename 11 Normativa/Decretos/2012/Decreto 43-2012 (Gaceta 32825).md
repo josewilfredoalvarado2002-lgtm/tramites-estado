@@ -6,7 +6,7 @@ titulo: "DECRETO No. 43-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32825
 gaceta_fecha: "2012-05-21"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32825 (2012-05-21)|La Gaceta 32825]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32825 (2012-05-21) - Modificación de contrato de consultoría|La Gaceta 32825]]"
 paginas: "A. 1 - 9"
 sumario: "Decreto No.: 43-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120521-32825/download"
@@ -21,7 +21,7 @@ huella: "b38e4609a4ddef6a"
 | Tipo de acto | Decreto |
 | Número | 43-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32825 (2012-05-21)\|La Gaceta 32825]] del 2012-05-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32825 (2012-05-21) - Modificación de contrato de consultoría\|La Gaceta 32825]] del 2012-05-21 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Decreto No.: 43-2012. |
 

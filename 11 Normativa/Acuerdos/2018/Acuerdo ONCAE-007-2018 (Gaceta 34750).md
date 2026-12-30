@@ -6,7 +6,7 @@ titulo: "ACUERDO DE DELEGACIÓN ONCAE-007-2018"
 emisor: "OFICINA NORMATIVA DE CONTRATACIÓN Y ADQUISICIONES DEL ESTADOONCAE"
 gaceta_numero: 34750
 gaceta_fecha: "2018-09-21"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34750 (2018-09-21)|La Gaceta 34750]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34750 (2018-09-21) - Convenio Marco de la ONCAE +1|La Gaceta 34750]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo DE DELEGACIÓN ONCAE-007-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180921-34750/download"
@@ -21,7 +21,7 @@ huella: "0594d93dcee749bd"
 | Tipo de acto | Acuerdo |
 | Número | ONCAE-007-2018 |
 | Emisor | OFICINA NORMATIVA DE CONTRATACIÓN Y ADQUISICIONES DEL ESTADOONCAE |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34750 (2018-09-21)\|La Gaceta 34750]] del 2018-09-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34750 (2018-09-21) - Convenio Marco de la ONCAE +1\|La Gaceta 34750]] del 2018-09-21 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo DE DELEGACIÓN ONCAE-007-2018 |
 

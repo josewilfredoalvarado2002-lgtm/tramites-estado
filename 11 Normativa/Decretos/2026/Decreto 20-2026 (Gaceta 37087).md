@@ -6,7 +6,7 @@ titulo: "DECRETO No. 20-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37087
 gaceta_fecha: "2026-03-06"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37087 (2026-03-06)|La Gaceta 37087]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37087 (2026-03-06) - Compra directa del Congreso Nacional +9|La Gaceta 37087]]"
 paginas: "A. 4 - 11"
 sumario: "Decretos Nos. 18-2026, 20-2026, 23-2026, 24-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260306-37087/download"
@@ -21,7 +21,7 @@ huella: "ba51f505484ba322"
 | Tipo de acto | Decreto |
 | Número | 20-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37087 (2026-03-06)\|La Gaceta 37087]] del 2026-03-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37087 (2026-03-06) - Compra directa del Congreso Nacional +9\|La Gaceta 37087]] del 2026-03-06 |
 | Páginas | A. 4 - 11 |
 | Según el sumario de La Gaceta | Decretos Nos. 18-2026, 20-2026, 23-2026, 24-2026 |
 

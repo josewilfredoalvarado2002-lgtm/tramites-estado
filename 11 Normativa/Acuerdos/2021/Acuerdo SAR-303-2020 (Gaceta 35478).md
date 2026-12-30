@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-303-2020"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 35478
 gaceta_fecha: "2021-01-05"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35478 (2021-01-05)|La Gaceta 35478]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35478 (2021-01-05) - Contrato carretera Catacamas-Talgua +2|La Gaceta 35478]]"
 paginas: "A. 25 - 28"
 sumario: "Acuerdo número SAR-303-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210105-35478/download"
@@ -21,7 +21,7 @@ huella: "b1a74b9a20c547f6"
 | Tipo de acto | Acuerdo |
 | Número | SAR-303-2020 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35478 (2021-01-05)\|La Gaceta 35478]] del 2021-01-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35478 (2021-01-05) - Contrato carretera Catacamas-Talgua +2\|La Gaceta 35478]] del 2021-01-05 |
 | Páginas | A. 25 - 28 |
 | Según el sumario de La Gaceta | Acuerdo número SAR-303-2020 |
 

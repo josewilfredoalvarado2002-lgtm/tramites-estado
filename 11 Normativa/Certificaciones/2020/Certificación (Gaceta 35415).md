@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 35415
 gaceta_fecha: "2020-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35415 (2020-10-31)|La Gaceta 35415]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35415 (2020-10-31) - Personalidad agua El Guayacán, El Paraíso|La Gaceta 35415]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201031-35415/download"
@@ -21,7 +21,7 @@ huella: "3f9e8f3887018961"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35415 (2020-10-31)\|La Gaceta 35415]] del 2020-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35415 (2020-10-31) - Personalidad agua El Guayacán, El Paraíso\|La Gaceta 35415]] del 2020-10-31 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

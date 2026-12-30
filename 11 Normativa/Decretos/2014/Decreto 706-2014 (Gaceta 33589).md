@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 706-2014"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33589
 gaceta_fecha: "2014-11-24"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33589 (2014-11-24)|La Gaceta 33589]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33589 (2014-11-24) - Ampliación presupuestaria de Defensa +4|La Gaceta 33589]]"
 paginas: "A. 4 - 8"
 sumario: "Decreto Ejecutivo Número 706-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141124-33589/download"
@@ -21,7 +21,7 @@ huella: "fabf72b4a6fa98e3"
 | Tipo de acto | Decreto |
 | Número | 706-2014 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33589 (2014-11-24)\|La Gaceta 33589]] del 2014-11-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33589 (2014-11-24) - Ampliación presupuestaria de Defensa +4\|La Gaceta 33589]] del 2014-11-24 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 706-2014 |
 

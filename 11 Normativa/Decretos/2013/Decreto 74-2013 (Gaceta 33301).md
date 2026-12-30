@@ -6,7 +6,7 @@ titulo: "DECRETO No. 74-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33301
 gaceta_fecha: "2013-12-11"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33301 (2013-12-11)|La Gaceta 33301]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33301 (2013-12-11) - Ley Orgánica Profesionales Aeronáuticos +12|La Gaceta 33301]]"
 paginas: "A. 11 - 18"
 sumario: "74-2013 Decreta: Reformar los artículos 9, 58, 91, 107, 176, 180, 183, 204, 285, 294, 337, 364, 365 y 366 del Decreto No. 9-99-E, de fecha 19 de diciembre de 1999, que contiene el CÓDIGO PROCESAL PENAL."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131211-33301/download"
@@ -21,7 +21,7 @@ huella: "758908c0f6837589"
 | Tipo de acto | Decreto |
 | Número | 74-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33301 (2013-12-11)\|La Gaceta 33301]] del 2013-12-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33301 (2013-12-11) - Ley Orgánica Profesionales Aeronáuticos +12\|La Gaceta 33301]] del 2013-12-11 |
 | Páginas | A. 11 - 18 |
 | Según el sumario de La Gaceta | 74-2013 Decreta: Reformar los artículos 9, 58, 91, 107, 176, 180, 183, 204, 285, 294, 337, 364, 365 y 366 del Decreto No. 9-99-E, de fecha 19 de diciembre de 1999, que contiene el CÓDIGO PROCESAL PENAL. |
 

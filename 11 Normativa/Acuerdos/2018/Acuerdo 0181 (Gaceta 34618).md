@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0181"
 emisor: "SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 gaceta_numero: 34618
 gaceta_fecha: "2018-04-18"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34618 (2018-04-18)|La Gaceta 34618]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34618 (2018-04-18) - Cierre de bancos, Villa San Antonio-Goascorán|La Gaceta 34618]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo 0181"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180418-34618/download"
@@ -21,7 +21,7 @@ huella: "482a3be85812ff7e"
 | Tipo de acto | Acuerdo |
 | Número | 0181 |
 | Emisor | SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34618 (2018-04-18)\|La Gaceta 34618]] del 2018-04-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34618 (2018-04-18) - Cierre de bancos, Villa San Antonio-Goascorán\|La Gaceta 34618]] del 2018-04-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo 0181 |
 

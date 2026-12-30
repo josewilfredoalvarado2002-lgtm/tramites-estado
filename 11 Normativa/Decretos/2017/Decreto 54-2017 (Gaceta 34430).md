@@ -6,7 +6,7 @@ titulo: "DECRETO No. 54-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34430
 gaceta_fecha: "2017-08-30"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34430 (2017-08-30)|La Gaceta 34430]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34430 (2017-08-30) - Modificación presupuestaria del RNP +1|La Gaceta 34430]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 54-2017; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo No. 085-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170830-34430/download"
@@ -21,7 +21,7 @@ huella: "6ca7303204e0e1e4"
 | Tipo de acto | Decreto |
 | Número | 54-2017 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34430 (2017-08-30)\|La Gaceta 34430]] del 2017-08-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34430 (2017-08-30) - Modificación presupuestaria del RNP +1\|La Gaceta 34430]] del 2017-08-30 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 54-2017; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo No. 085-2017 |
 

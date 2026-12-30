@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 944-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33127
 gaceta_fecha: "2013-05-18"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33127 (2013-05-18)|La Gaceta 33127]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33127 (2013-05-18) - Convenio Zona de Turismo del Caribe +1|La Gaceta 33127]]"
 paginas: "A. 1"
 sumario: "Acuerdo No. 944-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130518-33127/download"
@@ -21,7 +21,7 @@ huella: "579a505fff85df8e"
 | Tipo de acto | Acuerdo |
 | Número | 944-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33127 (2013-05-18)\|La Gaceta 33127]] del 2013-05-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33127 (2013-05-18) - Convenio Zona de Turismo del Caribe +1\|La Gaceta 33127]] del 2013-05-18 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo No. 944-2013. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO DE DELEGACIÓN No. IHTT-00011-2025"
 emisor: "Instituto Hondureño del Transporte Terrestre IHTT"
 gaceta_numero: 36740
 gaceta_fecha: "2025-01-15"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36740 (2025-01-15)|La Gaceta 36740]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36740 (2025-01-15) - Delegaciones (5)|La Gaceta 36740]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdos de Delegación Nos. IHTT-00007-2025, IHTT-00008-2025, IHTT-00009-2025, IHTT-00010-2025, IHTT-00011-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250115-36740/download"
@@ -21,7 +21,7 @@ huella: "d5ddd262a1b4d9fe"
 | Tipo de acto | Acuerdo |
 | Número | IHTT-00011-2025 |
 | Emisor | Instituto Hondureño del Transporte Terrestre IHTT |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36740 (2025-01-15)\|La Gaceta 36740]] del 2025-01-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36740 (2025-01-15) - Delegaciones (5)\|La Gaceta 36740]] del 2025-01-15 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdos de Delegación Nos. IHTT-00007-2025, IHTT-00008-2025, IHTT-00009-2025, IHTT-00010-2025, IHTT-00011-2025 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 164-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35450
 gaceta_fecha: "2020-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35450 (2020-12-05)|La Gaceta 35450]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35450 (2020-12-05) - Aduana Aérea El Golosón +4|La Gaceta 35450]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 164-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201205-35450/download"
@@ -21,7 +21,7 @@ huella: "464f87ec796caabf"
 | Tipo de acto | Decreto |
 | Número | 164-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35450 (2020-12-05)\|La Gaceta 35450]] del 2020-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35450 (2020-12-05) - Aduana Aérea El Golosón +4\|La Gaceta 35450]] del 2020-12-05 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 164-2020 |
 

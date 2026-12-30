@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 020-2012"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32888
 gaceta_fecha: "2012-08-02"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32888 (2012-08-02)|La Gaceta 32888]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32888 (2012-08-02) - Fideicomiso temporal del Fondo de Seguridad +2|La Gaceta 32888]]"
 paginas: "A. 1"
 sumario: "Acuerdo Ejecutivo Número 020-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120802-32888/download"
@@ -21,7 +21,7 @@ huella: "68a80c6852dc7a10"
 | Tipo de acto | Acuerdo |
 | Número | 020-2012 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32888 (2012-08-02)\|La Gaceta 32888]] del 2012-08-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32888 (2012-08-02) - Fideicomiso temporal del Fondo de Seguridad +2\|La Gaceta 32888]] del 2012-08-02 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 020-2012. |
 

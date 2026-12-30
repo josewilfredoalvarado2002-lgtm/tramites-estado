@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 16/2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33009
 gaceta_fecha: "2012-12-26"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33009 (2012-12-26)|La Gaceta 33009]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33009 (2012-12-26) - Revocación de delegación de funciones +2|La Gaceta 33009]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 1275-2012 y 1249-2012.SECRETARÍA DEL INTERIOR Y POBLACIÓN: Acuerdo No. 16/2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121226-33009/download"
@@ -21,7 +21,7 @@ huella: "d4def343021f4506"
 | Tipo de acto | Acuerdo |
 | Número | 16/2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33009 (2012-12-26)\|La Gaceta 33009]] del 2012-12-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33009 (2012-12-26) - Revocación de delegación de funciones +2\|La Gaceta 33009]] del 2012-12-26 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 1275-2012 y 1249-2012.SECRETARÍA DEL INTERIOR Y POBLACIÓN: Acuerdo No. 16/2011. |
 

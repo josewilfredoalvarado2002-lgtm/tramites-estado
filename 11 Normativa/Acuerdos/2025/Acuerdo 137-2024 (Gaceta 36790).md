@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 137-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36790
 gaceta_fecha: "2025-03-14"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36790 (2025-03-14)|La Gaceta 36790]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36790 (2025-03-14) - Addendum 2, Convenio de Granos Básicos|La Gaceta 36790]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo Ejecutivo Número 137-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250314-36790/download"
@@ -21,7 +21,7 @@ huella: "1ba24b1f71ba3d33"
 | Tipo de acto | Acuerdo |
 | Número | 137-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36790 (2025-03-14)\|La Gaceta 36790]] del 2025-03-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36790 (2025-03-14) - Addendum 2, Convenio de Granos Básicos\|La Gaceta 36790]] del 2025-03-14 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 137-2024 |
 

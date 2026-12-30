@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-24-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33749
 gaceta_fecha: "2015-06-06"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33749 (2015-06-06)|La Gaceta 33749]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33749 (2015-06-06) - Estado Mayor Policial|La Gaceta 33749]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número PCM-24-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150606-33749/download"
@@ -21,7 +21,7 @@ huella: "108bed27445df461"
 | Tipo de acto | Decreto |
 | Número | PCM-24-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33749 (2015-06-06)\|La Gaceta 33749]] del 2015-06-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33749 (2015-06-06) - Estado Mayor Policial\|La Gaceta 33749]] del 2015-06-06 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-24-2015. |
 

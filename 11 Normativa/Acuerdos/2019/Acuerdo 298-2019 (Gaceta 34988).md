@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 298-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34988
 gaceta_fecha: "2019-07-05"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34988 (2019-07-05)|La Gaceta 34988]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34988 (2019-07-05) - Financiamiento BID, eliminación de malaria +4|La Gaceta 34988]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo número 298-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190705-34988/download"
@@ -21,7 +21,7 @@ huella: "d7f8f903d5b89186"
 | Tipo de acto | Acuerdo |
 | Número | 298-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34988 (2019-07-05)\|La Gaceta 34988]] del 2019-07-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34988 (2019-07-05) - Financiamiento BID, eliminación de malaria +4\|La Gaceta 34988]] del 2019-07-05 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 298-2019 |
 

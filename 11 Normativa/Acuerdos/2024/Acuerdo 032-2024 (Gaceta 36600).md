@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 032-2024"
 emisor: "No consta en la fuente"
 gaceta_numero: 36600
 gaceta_fecha: "2024-07-31"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36600 (2024-07-31)|La Gaceta 36600]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36600 (2024-07-31) - Reforma Acuerdo 039-2022, Técnico Forestal|La Gaceta 36600]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240731-36600/download"
@@ -21,7 +21,7 @@ huella: "d2d0e37b5fc9497f"
 | Tipo de acto | Acuerdo |
 | Número | 032-2024 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36600 (2024-07-31)\|La Gaceta 36600]] del 2024-07-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36600 (2024-07-31) - Reforma Acuerdo 039-2022, Técnico Forestal\|La Gaceta 36600]] del 2024-07-31 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

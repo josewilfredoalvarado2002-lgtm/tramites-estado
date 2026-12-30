@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Ejecutivo Número 556-2017; Acu
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34476
 gaceta_fecha: "2017-10-27"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34476 (2017-10-27)|La Gaceta 34476]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34476 (2017-10-27) - Transferencia a la Coordinación General|La Gaceta 34476]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo Ejecutivo Número 556-2017; Acuerdos No. 100-2017 y 101-2017.; Decretos Nos. 83-2017 y 90-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171027-34476/download"
@@ -21,7 +21,7 @@ huella: "0c983ed8436ae03c"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34476 (2017-10-27)\|La Gaceta 34476]] del 2017-10-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34476 (2017-10-27) - Transferencia a la Coordinación General\|La Gaceta 34476]] del 2017-10-27 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 556-2017; Acuerdos No. 100-2017 y 101-2017.; Decretos Nos. 83-2017 y 90-2017. |
 

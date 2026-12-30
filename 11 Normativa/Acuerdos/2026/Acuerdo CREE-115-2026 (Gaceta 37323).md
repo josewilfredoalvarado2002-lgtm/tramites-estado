@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-115-2026"
 emisor: "Comisión Reguladora de Energía Eléctrica (CREE)"
 gaceta_numero: 37323
 gaceta_fecha: "2026-12-17"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37323 (2026-12-17)|La Gaceta 37323]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37323 (2026-12-17) - Contratación directa de la CREE +3|La Gaceta 37323]]"
 paginas: "A. 14 - 24"
 sumario: "Acuerdo CREE-115-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261217-37323/download"
@@ -21,7 +21,7 @@ huella: "88d68853dec4865e"
 | Tipo de acto | Acuerdo |
 | Número | CREE-115-2026 |
 | Emisor | Comisión Reguladora de Energía Eléctrica (CREE) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37323 (2026-12-17)\|La Gaceta 37323]] del 2026-12-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37323 (2026-12-17) - Contratación directa de la CREE +3\|La Gaceta 37323]] del 2026-12-17 |
 | Páginas | A. 14 - 24 |
 | Según el sumario de La Gaceta | Acuerdo CREE-115-2026 |
 

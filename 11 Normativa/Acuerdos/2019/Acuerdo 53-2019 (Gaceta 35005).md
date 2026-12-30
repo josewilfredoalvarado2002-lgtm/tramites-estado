@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 53-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35005
 gaceta_fecha: "2019-07-25"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35005 (2019-07-25)|La Gaceta 35005]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35005 (2019-07-25) - Condecoración a la UPNFM +4|La Gaceta 35005]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo No. 53-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190725-35005/download"
@@ -21,7 +21,7 @@ huella: "ddc89971b3f8d28d"
 | Tipo de acto | Acuerdo |
 | Número | 53-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35005 (2019-07-25)\|La Gaceta 35005]] del 2019-07-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35005 (2019-07-25) - Condecoración a la UPNFM +4\|La Gaceta 35005]] del 2019-07-25 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 53-2019 |
 

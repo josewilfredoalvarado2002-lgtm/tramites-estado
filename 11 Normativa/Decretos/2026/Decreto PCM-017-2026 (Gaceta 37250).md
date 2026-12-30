@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-017-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37250
 gaceta_fecha: "2026-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37250 (2026-09-19)|La Gaceta 37250]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37250 (2026-09-19) - Proyecto de Presupuesto General 2027 +6|La Gaceta 37250]]"
 paginas: "A. 48 - 52"
 sumario: "Decretos Ejecutivo Número PCM-017-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260919-37250/download"
@@ -21,7 +21,7 @@ huella: "3e44fd394a6b591a"
 | Tipo de acto | Decreto |
 | Número | PCM-017-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37250 (2026-09-19)\|La Gaceta 37250]] del 2026-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37250 (2026-09-19) - Proyecto de Presupuesto General 2027 +6\|La Gaceta 37250]] del 2026-09-19 |
 | Páginas | A. 48 - 52 |
 | Según el sumario de La Gaceta | Decretos Ejecutivo Número PCM-017-2026 |
 

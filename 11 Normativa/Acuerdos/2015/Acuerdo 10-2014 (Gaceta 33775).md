@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 10-2014"
 emisor: "Poder Judicial CONSEJO DE LA JUDICATURA Y DE LA CARRERA JUDICIAL"
 gaceta_numero: 33775
 gaceta_fecha: "2015-07-07"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33775 (2015-07-07)|La Gaceta 33775]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33775 (2015-07-07) - Reglamento de la Defensa Pública +3|La Gaceta 33775]]"
 paginas: "A. 18 - 24"
 sumario: "Acuerdos Nos.: 07-2014, 08-2014, 09-2014 y 10-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150707-33775/download"
@@ -21,7 +21,7 @@ huella: "94f315d8974c3806"
 | Tipo de acto | Acuerdo |
 | Número | 10-2014 |
 | Emisor | Poder Judicial CONSEJO DE LA JUDICATURA Y DE LA CARRERA JUDICIAL |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33775 (2015-07-07)\|La Gaceta 33775]] del 2015-07-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33775 (2015-07-07) - Reglamento de la Defensa Pública +3\|La Gaceta 33775]] del 2015-07-07 |
 | Páginas | A. 18 - 24 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 07-2014, 08-2014, 09-2014 y 10-2014 |
 

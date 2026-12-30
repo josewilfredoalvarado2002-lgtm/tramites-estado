@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-030-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35222
 gaceta_fecha: "2020-04-09"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35222 (2020-04-09)|La Gaceta 35222]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35222 (2020-04-09) - Prioridad nacional, productores de alimentos +1|La Gaceta 35222]]"
 paginas: "A. 1 - 9"
 sumario: "Decreto Ejecutivo número PCM-030-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200409-35222/download"
@@ -21,7 +21,7 @@ huella: "28e7b532c8399197"
 | Tipo de acto | Decreto |
 | Número | PCM-030-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35222 (2020-04-09)\|La Gaceta 35222]] del 2020-04-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35222 (2020-04-09) - Prioridad nacional, productores de alimentos +1\|La Gaceta 35222]] del 2020-04-09 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-030-2020 |
 

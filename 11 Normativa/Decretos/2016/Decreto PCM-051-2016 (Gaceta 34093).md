@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-051-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34093
 gaceta_fecha: "2016-07-23"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34093 (2016-07-23)|La Gaceta 34093]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34093 (2016-07-23) - Estructura del Instituto Nacional Agrario +1|La Gaceta 34093]]"
 paginas: "A. 1 - 5"
 sumario: "PODER EJECUTIVO DECRETO EJECUTIVO NÚMERO PCM-051-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160723-34093/download"
@@ -21,7 +21,7 @@ huella: "8cfb6cb81fea0c49"
 | Tipo de acto | Decreto |
 | Número | PCM-051-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34093 (2016-07-23)\|La Gaceta 34093]] del 2016-07-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34093 (2016-07-23) - Estructura del Instituto Nacional Agrario +1\|La Gaceta 34093]] del 2016-07-23 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | PODER EJECUTIVO DECRETO EJECUTIVO NÚMERO PCM-051-2016 |
 

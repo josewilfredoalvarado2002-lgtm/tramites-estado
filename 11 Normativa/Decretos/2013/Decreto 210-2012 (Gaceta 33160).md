@@ -6,7 +6,7 @@ titulo: "DECRETO No. 210-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33160
 gaceta_fecha: "2013-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33160 (2013-06-26)|La Gaceta 33160]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33160 (2013-06-26) - Acuerdo de Asociación con la Unión Europea +3|La Gaceta 33160]]"
 paginas: "A. 1 - 3"
 sumario: "PODER LEGISLATIVO210-2012 Decreta: Aprobar en todas y cada una de sus partes el ACUERDO POR EL QUE SE ESTABLECE UNA ASOCIACIÓN ENTRE CENTROAMÉRICA, POR UN LADO Y LA UNIÓN EUROPEA Y SUS ESTADOS MIEMBROS, POR OTRO."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130626-33160/download"
@@ -21,7 +21,7 @@ huella: "3668080a416d2bb6"
 | Tipo de acto | Decreto |
 | Número | 210-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33160 (2013-06-26)\|La Gaceta 33160]] del 2013-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33160 (2013-06-26) - Acuerdo de Asociación con la Unión Europea +3\|La Gaceta 33160]] del 2013-06-26 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO210-2012 Decreta: Aprobar en todas y cada una de sus partes el ACUERDO POR EL QUE SE ESTABLECE UNA ASOCIACIÓN ENTRE CENTROAMÉRICA, POR UN LADO Y LA UNIÓN EUROPEA Y SUS ESTADOS MIEMBROS, POR OTRO. |
 

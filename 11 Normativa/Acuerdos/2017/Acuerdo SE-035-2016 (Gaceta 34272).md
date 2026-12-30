@@ -6,7 +6,7 @@ titulo: "ACUERDO SE-035-2016"
 emisor: "Instituto de Acceso a la Información Pública"
 gaceta_numero: 34272
 gaceta_fecha: "2017-02-22"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34272 (2017-02-22)|La Gaceta 34272]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34272 (2017-02-22) - Reglamento de Antecedentes Policiales +3|La Gaceta 34272]]"
 paginas: "A. 34 - 46"
 sumario: "Acuerdo SE-035-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170222-34272/download"
@@ -21,7 +21,7 @@ huella: "d5b712d98782d2c7"
 | Tipo de acto | Acuerdo |
 | Número | SE-035-2016 |
 | Emisor | Instituto de Acceso a la Información Pública |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34272 (2017-02-22)\|La Gaceta 34272]] del 2017-02-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34272 (2017-02-22) - Reglamento de Antecedentes Policiales +3\|La Gaceta 34272]] del 2017-02-22 |
 | Páginas | A. 34 - 46 |
 | Según el sumario de La Gaceta | Acuerdo SE-035-2016 |
 

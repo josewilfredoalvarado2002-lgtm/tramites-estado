@@ -6,7 +6,7 @@ titulo: "DECRETO No. 126-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35839
 gaceta_fecha: "2022-02-03"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35839 (2022-02-03)|La Gaceta 35839]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35839 (2022-02-03) - Prescripción de obligaciones aduaneras|La Gaceta 35839]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 126-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220203-35839/download"
@@ -21,7 +21,7 @@ huella: "243b9c54c251c1e6"
 | Tipo de acto | Decreto |
 | Número | 126-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35839 (2022-02-03)\|La Gaceta 35839]] del 2022-02-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35839 (2022-02-03) - Prescripción de obligaciones aduaneras\|La Gaceta 35839]] del 2022-02-03 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 126-2021 |
 

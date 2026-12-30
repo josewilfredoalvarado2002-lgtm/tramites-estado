@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 11/2013"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 33264
 gaceta_fecha: "2013-10-29"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33264 (2013-10-29)|La Gaceta 33264]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33264 (2013-10-29) - Reglamento Depositaria de Valores del BCH +2|La Gaceta 33264]]"
 paginas: "A. 20 - 34"
 sumario: "Acuerdos Nos.: 11/2013 y 12/2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131029-33264/download"
@@ -21,7 +21,7 @@ huella: "f3c190781a4a245e"
 | Tipo de acto | Acuerdo |
 | Número | 11/2013 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33264 (2013-10-29)\|La Gaceta 33264]] del 2013-10-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33264 (2013-10-29) - Reglamento Depositaria de Valores del BCH +2\|La Gaceta 33264]] del 2013-10-29 |
 | Páginas | A. 20 - 34 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 11/2013 y 12/2013. |
 

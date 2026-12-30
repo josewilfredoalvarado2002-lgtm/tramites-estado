@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SETRASS-194-2026"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 37123
 gaceta_fecha: "2026-04-22"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37123 (2026-04-22)|La Gaceta 37123]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37123 (2026-04-22) - Partida a Obra Hermanas de Jesús +1|La Gaceta 37123]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdo No. SETRASS-194-2026."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260422-37123/download"
@@ -21,7 +21,7 @@ huella: "d5e03e7f6edeb728"
 | Tipo de acto | Acuerdo |
 | Número | SETRASS-194-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37123 (2026-04-22)\|La Gaceta 37123]] del 2026-04-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37123 (2026-04-22) - Partida a Obra Hermanas de Jesús +1\|La Gaceta 37123]] del 2026-04-22 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. SETRASS-194-2026. |
 

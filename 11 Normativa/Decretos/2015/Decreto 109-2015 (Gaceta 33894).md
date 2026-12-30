@@ -6,7 +6,7 @@ titulo: "DECRETO No. 109-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33894
 gaceta_fecha: "2015-11-27"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33894 (2015-11-27)|La Gaceta 33894]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33894 (2015-11-27) - Reforma Reglamento Mercado de Divisas +2|La Gaceta 33894]]"
 paginas: "A. 1 - 13"
 sumario: "Decreto No. 109-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151127-33894/download"
@@ -21,7 +21,7 @@ huella: "f159b3456c99fde0"
 | Tipo de acto | Decreto |
 | Número | 109-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33894 (2015-11-27)\|La Gaceta 33894]] del 2015-11-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33894 (2015-11-27) - Reforma Reglamento Mercado de Divisas +2\|La Gaceta 33894]] del 2015-11-27 |
 | Páginas | A. 1 - 13 |
 | Según el sumario de La Gaceta | Decreto No. 109-2015 |
 

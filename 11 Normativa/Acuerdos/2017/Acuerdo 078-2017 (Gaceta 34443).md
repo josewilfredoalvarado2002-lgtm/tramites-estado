@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 078-2017"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34443
 gaceta_fecha: "2017-09-14"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34443 (2017-09-14)|La Gaceta 34443]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34443 (2017-09-14) - Crédito de la Municipalidad de Ocotepeque +1|La Gaceta 34443]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. 078-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170914-34443/download"
@@ -21,7 +21,7 @@ huella: "face96eddff46b67"
 | Tipo de acto | Acuerdo |
 | Número | 078-2017 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34443 (2017-09-14)\|La Gaceta 34443]] del 2017-09-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34443 (2017-09-14) - Crédito de la Municipalidad de Ocotepeque +1\|La Gaceta 34443]] del 2017-09-14 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 078-2017 |
 

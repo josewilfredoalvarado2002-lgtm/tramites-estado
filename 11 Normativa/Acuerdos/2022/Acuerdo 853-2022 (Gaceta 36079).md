@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 853-2022"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36079
 gaceta_fecha: "2022-11-17"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36079 (2022-11-17)|La Gaceta 36079]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36079 (2022-11-17) - Contratación directa, Casa Presidencial +1|La Gaceta 36079]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 853-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221117-36079/download"
@@ -21,7 +21,7 @@ huella: "049cf80fde9fc12c"
 | Tipo de acto | Acuerdo |
 | Número | 853-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36079 (2022-11-17)\|La Gaceta 36079]] del 2022-11-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36079 (2022-11-17) - Contratación directa, Casa Presidencial +1\|La Gaceta 36079]] del 2022-11-17 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 853-2022 |
 

@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Ejecutivo No. 0115"
 emisor: "SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 gaceta_numero: 34398
 gaceta_fecha: "2017-07-24"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34398 (2017-07-24)|La Gaceta 34398]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34398 (2017-07-24) - Traspaso con Inmobiliaria Samayra|La Gaceta 34398]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No. 0115"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170724-34398/download"
@@ -21,7 +21,7 @@ huella: "648cacfc5fedb0b5"
 | Tipo de acto | Acuerdo |
 | Número | 0115 |
 | Emisor | SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34398 (2017-07-24)\|La Gaceta 34398]] del 2017-07-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34398 (2017-07-24) - Traspaso con Inmobiliaria Samayra\|La Gaceta 34398]] del 2017-07-24 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 0115 |
 

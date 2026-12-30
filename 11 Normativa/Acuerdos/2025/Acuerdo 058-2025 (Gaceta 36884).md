@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO-058-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 36884
 gaceta_fecha: "2025-07-08"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36884 (2025-07-08)|La Gaceta 36884]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36884 (2025-07-08) - Áreas sujetas a regularización forestal|La Gaceta 36884]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Número-058-2025,DE-DCHA-046-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250708-36884/download"
@@ -21,7 +21,7 @@ huella: "05f6b9366150aebb"
 | Tipo de acto | Acuerdo |
 | Número | 058-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36884 (2025-07-08)\|La Gaceta 36884]] del 2025-07-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36884 (2025-07-08) - Áreas sujetas a regularización forestal\|La Gaceta 36884]] del 2025-07-08 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Número-058-2025,DE-DCHA-046-2025 |
 

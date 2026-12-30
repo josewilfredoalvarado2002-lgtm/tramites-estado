@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 479-2023"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36321
 gaceta_fecha: "2023-08-30"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36321 (2023-08-30)|La Gaceta 36321]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36321 (2023-08-30) - Reglamento Mesa de Presupuesto y Género +3|La Gaceta 36321]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. 479-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230830-36321/download"
@@ -21,7 +21,7 @@ huella: "47c8b80985001933"
 | Tipo de acto | Acuerdo |
 | Número | 479-2023 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36321 (2023-08-30)\|La Gaceta 36321]] del 2023-08-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36321 (2023-08-30) - Reglamento Mesa de Presupuesto y Género +3\|La Gaceta 36321]] del 2023-08-30 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 479-2023 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 175-2016"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34369
 gaceta_fecha: "2017-06-20"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34369 (2017-06-20)|La Gaceta 34369]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34369 (2017-06-20) - Reforma Reglamento de Agencias de Empleo +1|La Gaceta 34369]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 175-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170620-34369/download"
@@ -21,7 +21,7 @@ huella: "34319a20181f855f"
 | Tipo de acto | Decreto |
 | Número | 175-2016 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34369 (2017-06-20)\|La Gaceta 34369]] del 2017-06-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34369 (2017-06-20) - Reforma Reglamento de Agencias de Empleo +1\|La Gaceta 34369]] del 2017-06-20 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 175-2016 |
 

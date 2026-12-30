@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-099-2024"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 36651
 gaceta_fecha: "2024-09-27"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36651 (2024-09-27)|La Gaceta 36651]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36651 (2024-09-27) - Traslado de costos de energía, Chumbagua|La Gaceta 36651]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo CREE-099-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240927-36651/download"
@@ -21,7 +21,7 @@ huella: "aa01486b29858363"
 | Tipo de acto | Acuerdo |
 | Número | CREE-099-2024 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36651 (2024-09-27)\|La Gaceta 36651]] del 2024-09-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36651 (2024-09-27) - Traslado de costos de energía, Chumbagua\|La Gaceta 36651]] del 2024-09-27 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo CREE-099-2024 |
 

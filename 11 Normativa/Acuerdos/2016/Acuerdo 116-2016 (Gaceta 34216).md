@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 116-2016"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34216
 gaceta_fecha: "2016-12-19"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34216 (2016-12-19)|La Gaceta 34216]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34216 (2016-12-19) - Comisión del Censo Agropecuario +2|La Gaceta 34216]]"
 paginas: "A. 6"
 sumario: "Decreto Ejecutivo número PCM-073-2016 SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdos Ministeriales números 116-2016 y 117-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161219-34216/download"
@@ -21,7 +21,7 @@ huella: "9a6039f7298c7599"
 | Tipo de acto | Acuerdo |
 | Número | 116-2016 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34216 (2016-12-19)\|La Gaceta 34216]] del 2016-12-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34216 (2016-12-19) - Comisión del Censo Agropecuario +2\|La Gaceta 34216]] del 2016-12-19 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-073-2016 SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdos Ministeriales números 116-2016 y 117-2016 |
 

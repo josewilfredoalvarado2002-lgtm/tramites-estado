@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-024-2025"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36836
 gaceta_fecha: "2025-05-13"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36836 (2025-05-13)|La Gaceta 36836]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36836 (2025-05-13) - Delegación en Director Ejecutivo, PRONADERS|La Gaceta 36836]]"
 paginas: "A. 1 - 128"
 sumario: "Acuerdo No. SAG-024-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250513-36836/download"
@@ -21,7 +21,7 @@ huella: "8d9bad7b118120fe"
 | Tipo de acto | Acuerdo |
 | Número | SAG-024-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36836 (2025-05-13)\|La Gaceta 36836]] del 2025-05-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36836 (2025-05-13) - Delegación en Director Ejecutivo, PRONADERS\|La Gaceta 36836]] del 2025-05-13 |
 | Páginas | A. 1 - 128 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-024-2025 |
 

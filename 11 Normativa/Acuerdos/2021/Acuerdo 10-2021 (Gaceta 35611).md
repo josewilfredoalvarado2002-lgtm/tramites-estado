@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación 1034-2021, Acuerdo No. 1
 emisor: "CONSEJO NACIONAL ELECTORAL"
 gaceta_numero: 35611
 gaceta_fecha: "2021-05-27"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35611 (2021-05-27)|La Gaceta 35611]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35611 (2021-05-27) - Convocatoria a Elecciones Generales|La Gaceta 35611]]"
 paginas: "A. 1 - 12"
 sumario: "Certificación 1034-2021, Acuerdo No. 10-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210527-35611/download"
@@ -21,7 +21,7 @@ huella: "527797d198f4a0e5"
 | Tipo de acto | Acuerdo |
 | Número | 10-2021 |
 | Emisor | CONSEJO NACIONAL ELECTORAL |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35611 (2021-05-27)\|La Gaceta 35611]] del 2021-05-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35611 (2021-05-27) - Convocatoria a Elecciones Generales\|La Gaceta 35611]] del 2021-05-27 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Certificación 1034-2021, Acuerdo No. 10-2021 |
 

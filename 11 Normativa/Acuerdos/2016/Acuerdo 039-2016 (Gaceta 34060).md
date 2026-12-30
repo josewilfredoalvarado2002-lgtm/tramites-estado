@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 039-2016"
 emisor: "Instituto Hondureño de Turismo"
 gaceta_numero: 34060
 gaceta_fecha: "2016-06-15"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34060 (2016-06-15)|La Gaceta 34060]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34060 (2016-06-15) - Contrato de Concesión de Palmerola +3|La Gaceta 34060]]"
 paginas: "A. 480 - 481"
 sumario: "Acuerdo No. 039-2016 A. 479"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160615-34060/download"
@@ -21,7 +21,7 @@ huella: "4019e487d7dedc2f"
 | Tipo de acto | Acuerdo |
 | Número | 039-2016 |
 | Emisor | Instituto Hondureño de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34060 (2016-06-15)\|La Gaceta 34060]] del 2016-06-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34060 (2016-06-15) - Contrato de Concesión de Palmerola +3\|La Gaceta 34060]] del 2016-06-15 |
 | Páginas | A. 480 - 481 |
 | Según el sumario de La Gaceta | Acuerdo No. 039-2016 A. 479 |
 

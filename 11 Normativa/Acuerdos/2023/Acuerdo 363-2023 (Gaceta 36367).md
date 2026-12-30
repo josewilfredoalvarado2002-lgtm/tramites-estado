@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 363-2023"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 36367
 gaceta_fecha: "2023-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36367 (2023-10-26)|La Gaceta 36367]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36367 (2023-10-26) - Resolución de integración centroamericana +3|La Gaceta 36367]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Número 363-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231026-36367/download"
@@ -21,7 +21,7 @@ huella: "f503688fed5cde02"
 | Tipo de acto | Acuerdo |
 | Número | 363-2023 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36367 (2023-10-26)\|La Gaceta 36367]] del 2023-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36367 (2023-10-26) - Resolución de integración centroamericana +3\|La Gaceta 36367]] del 2023-10-26 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Número 363-2023 |
 

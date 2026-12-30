@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0441-SE-2025"
 emisor: "Secretaría de Estado en el Despacho de Educación"
 gaceta_numero: 36832
 gaceta_fecha: "2025-05-08"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36832 (2025-05-08)|La Gaceta 36832]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36832 (2025-05-08) - Magisterio en Educación Básica Bilingüe +5|La Gaceta 36832]]"
 paginas: "A. 1 - 9"
 sumario: "Acuerdos Nos. 0441-SE-2025,0442-SE-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250508-36832/download"
@@ -21,7 +21,7 @@ huella: "b0b5966893d227ee"
 | Tipo de acto | Acuerdo |
 | Número | 0441-SE-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36832 (2025-05-08)\|La Gaceta 36832]] del 2025-05-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36832 (2025-05-08) - Magisterio en Educación Básica Bilingüe +5\|La Gaceta 36832]] del 2025-05-08 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 0441-SE-2025,0442-SE-2025 |
 

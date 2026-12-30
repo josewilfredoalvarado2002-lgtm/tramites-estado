@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 467-C-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32511
 gaceta_fecha: "2011-05-10"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32511 (2011-05-10)|La Gaceta 32511]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32511 (2011-05-10) - Autorización a jefe de Bomberos +1|La Gaceta 32511]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No.: 467-C-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110510-32511/download"
@@ -21,7 +21,7 @@ huella: "c22a595d3efd11f8"
 | Tipo de acto | Acuerdo |
 | Número | 467-C-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32511 (2011-05-10)\|La Gaceta 32511]] del 2011-05-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32511 (2011-05-10) - Autorización a jefe de Bomberos +1\|La Gaceta 32511]] del 2011-05-10 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No.: 467-C-2011. |
 

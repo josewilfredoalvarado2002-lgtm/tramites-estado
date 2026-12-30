@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 028-2015"
 emisor: "Secretaría de Desarrollo"
 gaceta_numero: 33664
 gaceta_fecha: "2015-02-21"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33664 (2015-02-21)|La Gaceta 33664]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33664 (2015-02-21) - Período de pesca industrial +4|La Gaceta 33664]]"
 paginas: "A. 7 - 10"
 sumario: "Acuerdo No. 028-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150221-33664/download"
@@ -21,7 +21,7 @@ huella: "0458ed3c202c399e"
 | Tipo de acto | Acuerdo |
 | Número | 028-2015 |
 | Emisor | Secretaría de Desarrollo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33664 (2015-02-21)\|La Gaceta 33664]] del 2015-02-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33664 (2015-02-21) - Período de pesca industrial +4\|La Gaceta 33664]] del 2015-02-21 |
 | Páginas | A. 7 - 10 |
 | Según el sumario de La Gaceta | Acuerdo No. 028-2015 |
 

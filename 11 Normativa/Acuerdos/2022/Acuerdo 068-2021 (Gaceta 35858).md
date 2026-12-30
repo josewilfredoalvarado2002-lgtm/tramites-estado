@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 068-2021"
 emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria"
 gaceta_numero: 35858
 gaceta_fecha: "2022-02-25"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35858 (2022-02-25)|La Gaceta 35858]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35858 (2022-02-25) - Delegación de cotejo de documentos|La Gaceta 35858]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdos Nos. 068-2021, C.D. SENASA-005-2021, 007-2021,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220225-35858/download"
@@ -21,7 +21,7 @@ huella: "d4be35d187bdeb71"
 | Tipo de acto | Acuerdo |
 | Número | 068-2021 |
 | Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35858 (2022-02-25)\|La Gaceta 35858]] del 2022-02-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35858 (2022-02-25) - Delegación de cotejo de documentos\|La Gaceta 35858]] del 2022-02-25 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 068-2021, C.D. SENASA-005-2021, 007-2021, |
 

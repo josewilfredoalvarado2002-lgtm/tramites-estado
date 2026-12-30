@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 189-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37136
 gaceta_fecha: "2026-05-08"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37136 (2026-05-08)|La Gaceta 37136]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37136 (2026-05-08) - Nombramientos y cancelaciones (22)|La Gaceta 37136]]"
 paginas: "A. 11"
 sumario: "Acuerdos Ejecutivos Nos. 035-2026, 071-2026, 096-2026, 102-2026, 110-2026, 137-2026, 168-2026, 169-2026, 179-2026, 186-2026, 187-2026, 188-2026, 189-2026, 190-2026, 197-2026, 200-2026, 202-2026, 215-2026, 220-2026, 230-2026, 232-2026, 260-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260508-37136/download"
@@ -21,7 +21,7 @@ huella: "8edf09e353dc4608"
 | Tipo de acto | Acuerdo |
 | Número | 189-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37136 (2026-05-08)\|La Gaceta 37136]] del 2026-05-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37136 (2026-05-08) - Nombramientos y cancelaciones (22)\|La Gaceta 37136]] del 2026-05-08 |
 | Páginas | A. 11 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 035-2026, 071-2026, 096-2026, 102-2026, 110-2026, 137-2026, 168-2026, 169-2026, 179-2026, 186-2026, 187-2026, 188-2026, 189-2026, 190-2026, 197-2026, 200-2026, 202-2026, 215-2026, 220-2026, 230-2026, 232-2026, 260-2026 |
 

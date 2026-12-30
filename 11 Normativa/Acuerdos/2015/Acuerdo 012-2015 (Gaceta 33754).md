@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 012-2015"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 33754
 gaceta_fecha: "2015-06-12"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33754 (2015-06-12)|La Gaceta 33754]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33754 (2015-06-12) - Pago de viáticos y pasajes +7|La Gaceta 33754]]"
 paginas: "A. 7 - 11"
 sumario: "Acuerdo No. 012-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150612-33754/download"
@@ -21,7 +21,7 @@ huella: "a21907ba9de17151"
 | Tipo de acto | Acuerdo |
 | Número | 012-2015 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33754 (2015-06-12)\|La Gaceta 33754]] del 2015-06-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33754 (2015-06-12) - Pago de viáticos y pasajes +7\|La Gaceta 33754]] del 2015-06-12 |
 | Páginas | A. 7 - 11 |
 | Según el sumario de La Gaceta | Acuerdo No. 012-2015. |
 

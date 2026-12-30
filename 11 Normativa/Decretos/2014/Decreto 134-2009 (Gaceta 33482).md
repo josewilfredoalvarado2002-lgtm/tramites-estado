@@ -6,7 +6,7 @@ titulo: "DECRETO No. 134-2009"
 emisor: "Poder Legislativo"
 gaceta_numero: 33482
 gaceta_fecha: "2014-07-18"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33482 (2014-07-18)|La Gaceta 33482]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33482 (2014-07-18) - Contrato de energía Río Frío +1|La Gaceta 33482]]"
 paginas: "A. 8 - 12"
 sumario: "Decretos Nos.: 123-2009 y 134-2009."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140718-33482/download"
@@ -21,7 +21,7 @@ huella: "f4a9f45e8faab76a"
 | Tipo de acto | Decreto |
 | Número | 134-2009 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33482 (2014-07-18)\|La Gaceta 33482]] del 2014-07-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33482 (2014-07-18) - Contrato de energía Río Frío +1\|La Gaceta 33482]] del 2014-07-18 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Decretos Nos.: 123-2009 y 134-2009. |
 

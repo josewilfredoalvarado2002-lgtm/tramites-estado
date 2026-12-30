@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 574-2013"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33283
 gaceta_fecha: "2013-11-20"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33283 (2013-11-20)|La Gaceta 33283]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33283 (2013-11-20) - Ayuda económica por única vez +2|La Gaceta 33283]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo Ejecutivo No.: 605-2013.Acuerdo Número 574-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131120-33283/download"
@@ -21,7 +21,7 @@ huella: "dc0131e2652dd1eb"
 | Tipo de acto | Acuerdo |
 | Número | 574-2013 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33283 (2013-11-20)\|La Gaceta 33283]] del 2013-11-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33283 (2013-11-20) - Ayuda económica por única vez +2\|La Gaceta 33283]] del 2013-11-20 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No.: 605-2013.Acuerdo Número 574-2013. |
 

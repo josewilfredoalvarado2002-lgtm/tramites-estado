@@ -6,7 +6,7 @@ titulo: "DECRETO No. 120-2007"
 emisor: "Poder Legislativo"
 gaceta_numero: 33345
 gaceta_fecha: "2014-02-03"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33345 (2014-02-03)|La Gaceta 33345]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33345 (2014-02-03) - Contrato de Préstamo 001-2013 de la SAG +2|La Gaceta 33345]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140203-33345/download"
@@ -21,7 +21,7 @@ huella: "4ab1024aa809f6ad"
 | Tipo de acto | Decreto |
 | Número | 120-2007 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33345 (2014-02-03)\|La Gaceta 33345]] del 2014-02-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33345 (2014-02-03) - Contrato de Préstamo 001-2013 de la SAG +2\|La Gaceta 33345]] del 2014-02-03 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

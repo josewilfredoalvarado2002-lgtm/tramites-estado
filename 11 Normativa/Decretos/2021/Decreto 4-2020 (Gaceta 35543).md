@@ -6,7 +6,7 @@ titulo: "DECRETO No. 4-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35543
 gaceta_fecha: "2021-03-13"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35543 (2021-03-13)|La Gaceta 35543]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35543 (2021-03-13) - Condecoración Gran Cruz con Placa de Oro|La Gaceta 35543]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 4-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210313-35543/download"
@@ -21,7 +21,7 @@ huella: "70cb7db190a1a0cd"
 | Tipo de acto | Decreto |
 | Número | 4-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35543 (2021-03-13)\|La Gaceta 35543]] del 2021-03-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35543 (2021-03-13) - Condecoración Gran Cruz con Placa de Oro\|La Gaceta 35543]] del 2021-03-13 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 4-2020 |
 

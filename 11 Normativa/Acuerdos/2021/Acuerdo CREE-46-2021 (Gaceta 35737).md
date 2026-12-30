@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-46-2021"
 emisor: "COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA CREE"
 gaceta_numero: 35737
 gaceta_fecha: "2021-10-04"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35737 (2021-10-04)|La Gaceta 35737]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35737 (2021-10-04) - Funcionarios de inspección de la CREE +4|La Gaceta 35737]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo CREE-46-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211004-35737/download"
@@ -21,7 +21,7 @@ huella: "baf098c27ce61e18"
 | Tipo de acto | Acuerdo |
 | Número | CREE-46-2021 |
 | Emisor | COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35737 (2021-10-04)\|La Gaceta 35737]] del 2021-10-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35737 (2021-10-04) - Funcionarios de inspección de la CREE +4\|La Gaceta 35737]] del 2021-10-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo CREE-46-2021 |
 

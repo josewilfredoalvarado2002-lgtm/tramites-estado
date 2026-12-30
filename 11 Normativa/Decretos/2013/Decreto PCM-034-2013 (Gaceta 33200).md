@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-034-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33200
 gaceta_fecha: "2013-08-12"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33200 (2013-08-12)|La Gaceta 33200]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33200 (2013-08-12) - Línea de crédito para la ENEE|La Gaceta 33200]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número PCM-034-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130812-33200/download"
@@ -21,7 +21,7 @@ huella: "d19bb25b3fcc037a"
 | Tipo de acto | Decreto |
 | Número | PCM-034-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33200 (2013-08-12)\|La Gaceta 33200]] del 2013-08-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33200 (2013-08-12) - Línea de crédito para la ENEE\|La Gaceta 33200]] del 2013-08-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-034-2013. |
 

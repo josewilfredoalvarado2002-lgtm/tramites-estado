@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 425-2020"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35337
 gaceta_fecha: "2020-08-08"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35337 (2020-08-08)|La Gaceta 35337]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35337 (2020-08-08) - Reforma Acuerdo 10-2020, Bonos y Letras GDH +2|La Gaceta 35337]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos números 425-2020, 427-2020,610-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200808-35337/download"
@@ -21,7 +21,7 @@ huella: "5053285a83bf478b"
 | Tipo de acto | Acuerdo |
 | Número | 425-2020 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35337 (2020-08-08)\|La Gaceta 35337]] del 2020-08-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35337 (2020-08-08) - Reforma Acuerdo 10-2020, Bonos y Letras GDH +2\|La Gaceta 35337]] del 2020-08-08 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos números 425-2020, 427-2020,610-2019 |
 

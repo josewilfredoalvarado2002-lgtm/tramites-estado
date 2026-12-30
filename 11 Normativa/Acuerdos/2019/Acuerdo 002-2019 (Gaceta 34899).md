@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 002-2019"
 emisor: "Secretaría de Salud"
 gaceta_numero: 34899
 gaceta_fecha: "2019-03-19"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34899 (2019-03-19)|La Gaceta 34899]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34899 (2019-03-19) - Miembros del Consejo Directivo del INFOP +4|La Gaceta 34899]]"
 paginas: "A. 3"
 sumario: "Acuerdo No. 002-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190319-34899/download"
@@ -21,7 +21,7 @@ huella: "7399f16fddbc972a"
 | Tipo de acto | Acuerdo |
 | Número | 002-2019 |
 | Emisor | Secretaría de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34899 (2019-03-19)\|La Gaceta 34899]] del 2019-03-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34899 (2019-03-19) - Miembros del Consejo Directivo del INFOP +4\|La Gaceta 34899]] del 2019-03-19 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 002-2019 |
 

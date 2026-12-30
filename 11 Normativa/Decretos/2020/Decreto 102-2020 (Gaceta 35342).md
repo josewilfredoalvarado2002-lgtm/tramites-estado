@@ -6,7 +6,7 @@ titulo: "DECRETO No. 102-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35342
 gaceta_fecha: "2020-08-13"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35342 (2020-08-13)|La Gaceta 35342]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35342 (2020-08-13) - Restricción de derechos fundamentales +1|La Gaceta 35342]]"
 paginas: "A. 58 - 84"
 sumario: "Decretos Números 98-2020, 102-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200813-35342/download"
@@ -21,7 +21,7 @@ huella: "06762044b0130e51"
 | Tipo de acto | Decreto |
 | Número | 102-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35342 (2020-08-13)\|La Gaceta 35342]] del 2020-08-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35342 (2020-08-13) - Restricción de derechos fundamentales +1\|La Gaceta 35342]] del 2020-08-13 |
 | Páginas | A. 58 - 84 |
 | Según el sumario de La Gaceta | Decretos Números 98-2020, 102-2020 |
 

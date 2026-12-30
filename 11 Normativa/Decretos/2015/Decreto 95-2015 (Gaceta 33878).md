@@ -6,7 +6,7 @@ titulo: "DECRETO No. 95-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33878
 gaceta_fecha: "2015-11-09"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33878 (2015-11-09)|La Gaceta 33878]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33878 (2015-11-09) - Anexo III del Convenio MARPOL +7|La Gaceta 33878]]"
 paginas: "A. 1 - 9"
 sumario: "Decretos Nos.: 95-2015, 98-2015, 99-2015 y 103-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151109-33878/download"
@@ -21,7 +21,7 @@ huella: "cdd034fe85cbbbbb"
 | Tipo de acto | Decreto |
 | Número | 95-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33878 (2015-11-09)\|La Gaceta 33878]] del 2015-11-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33878 (2015-11-09) - Anexo III del Convenio MARPOL +7\|La Gaceta 33878]] del 2015-11-09 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Decretos Nos.: 95-2015, 98-2015, 99-2015 y 103-2015. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 144-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32625
 gaceta_fecha: "2011-09-21"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32625 (2011-09-21)|La Gaceta 32625]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32625 (2011-09-21) - Catastro Nacional Multifinalitario +2|La Gaceta 32625]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 144-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110921-32625/download"
@@ -21,7 +21,7 @@ huella: "b5457c78d4268588"
 | Tipo de acto | Decreto |
 | Número | 144-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32625 (2011-09-21)\|La Gaceta 32625]] del 2011-09-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32625 (2011-09-21) - Catastro Nacional Multifinalitario +2\|La Gaceta 32625]] del 2011-09-21 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 144-2011 |
 

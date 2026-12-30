@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 038-2019"
 emisor: "Presidencia de la República"
 gaceta_numero: 34983
 gaceta_fecha: "2019-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34983 (2019-06-29)|La Gaceta 34983]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34983 (2019-06-29) - Reglamento de la Reserva, Fuerzas Armadas +5|La Gaceta 34983]]"
 paginas: "A. 13 - 18"
 sumario: "Acuerdo No. 038-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190629-34983/download"
@@ -21,7 +21,7 @@ huella: "4fc045fdbb68b36e"
 | Tipo de acto | Acuerdo |
 | Número | 038-2019 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34983 (2019-06-29)\|La Gaceta 34983]] del 2019-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34983 (2019-06-29) - Reglamento de la Reserva, Fuerzas Armadas +5\|La Gaceta 34983]] del 2019-06-29 |
 | Páginas | A. 13 - 18 |
 | Según el sumario de La Gaceta | Acuerdo No. 038-2019 |
 

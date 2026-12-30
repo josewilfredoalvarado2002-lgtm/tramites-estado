@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 07-2023"
 emisor: "No consta en la fuente"
 gaceta_numero: 36151
 gaceta_fecha: "2023-02-09"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36151 (2023-02-09)|La Gaceta 36151]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36151 (2023-02-09) - Liquidación Fideicomiso Beca Internacional +2|La Gaceta 36151]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230209-36151/download"
@@ -21,7 +21,7 @@ huella: "83d99dd343b6d821"
 | Tipo de acto | Decreto |
 | Número | PCM-07-2023 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36151 (2023-02-09)\|La Gaceta 36151]] del 2023-02-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36151 (2023-02-09) - Liquidación Fideicomiso Beca Internacional +2\|La Gaceta 36151]] del 2023-02-09 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

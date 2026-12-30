@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 3-DGAJTC-2024"
 emisor: "Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 36579
 gaceta_fecha: "2024-07-06"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36579 (2024-07-06)|La Gaceta 36579]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36579 (2024-07-06) - Acuerdo Permisos de Conducción con España +1|La Gaceta 36579]]"
 paginas: "A. 6 - 12"
 sumario: "Acuerdo Ejecutivo No. 3-DGAJTC-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240706-36579/download"
@@ -21,7 +21,7 @@ huella: "a4750eeac73f494b"
 | Tipo de acto | Acuerdo |
 | Número | 3-DGAJTC-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36579 (2024-07-06)\|La Gaceta 36579]] del 2024-07-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36579 (2024-07-06) - Acuerdo Permisos de Conducción con España +1\|La Gaceta 36579]] del 2024-07-06 |
 | Páginas | A. 6 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 3-DGAJTC-2024 |
 

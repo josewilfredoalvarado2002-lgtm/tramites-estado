@@ -6,12 +6,12 @@ titulo: "ACUERDO No.11/2020.- Sesión No.3847 del 24 de julio de"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35333
 gaceta_fecha: "2020-08-04"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35333 (2020-08-04)|La Gaceta 35333]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35333 (2020-08-04) - Reforma Reglamento de Garantía, Redescuento|La Gaceta 35333]]"
 paginas: "A. 1 - 24"
 sumario: "Acuerdo No. 11/2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200804-35333/download"
-extraido: "2026-11-14"
-huella: "db8c18decdef6262"
+extraido: "2026-12-28"
+huella: "c6a5e79c877f6f25"
 ---
 <!-- portal:inicio -->
 # ACUERDO No.11/2020.- Sesión No.3847 del 24 de julio de
@@ -21,7 +21,7 @@ huella: "db8c18decdef6262"
 | Tipo de acto | Acuerdo |
 | Número | 11/2020 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35333 (2020-08-04)\|La Gaceta 35333]] del 2020-08-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35333 (2020-08-04) - Reforma Reglamento de Garantía, Redescuento\|La Gaceta 35333]] del 2020-08-04 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Acuerdo No. 11/2020 |
 
@@ -169,7 +169,7 @@ El presente Reglamento entrará en vigencia a partir de su aprobación y será p
 
 ANEXO I FORMATO DEL CERTIFICADO DE GARANTÍA COMPLEMENTARIA
 
-No. _____ por L _____________ El BANCO HONDUREÑO PARA LA PRODUCCIÓN Y LA VIVIENDA (BANHPROVI) No. 6- del 1 de abril de 2005; de acuerdo con lo establecido en el para el Financiamiento de Créditos Redescontados con Recursos del Fideicomiso BCH BANHPROVI, País capital del ____(nombre de la IFI)__________________________ XXXXXXXXXXXXXX (L _____________________) equivalente al ______________________________ (XXXX _(nombre del prestatario)__________________________ bajo las siguientes condiciones:
+No. _____ por L _____________ Brazo Financiero de Honduras Brazo Financiero de Honduras El BANCO HONDUREÑO PARA LA PRODUCCIÓN Y LA VIVIENDA (BANHPROVI) No. 6- del 1 de abril de 2005; de acuerdo con lo establecido en el para el Financiamiento de Créditos Redescontados con Recursos del Fideicomiso BCH BANHPROVI, País capital del ____(nombre de la IFI)__________________________ XXXXXXXXXXXXXX (L _____________________) equivalente al ______________________________ (XXXX _(nombre del prestatario)__________________________ bajo las siguientes condiciones:
 
 1. CONDICIONES DEL PRÉSTAMO
 
@@ -177,7 +177,7 @@ Monto del Préstamo en L____________________Cod del Préstamo (IFI)____________ 
 
 2. INFORMACIÓN DE GARANTÍAS COMPLEMENTARIAS
 
-Estructura de las Provistas (Valor Avalúo) Monto en lempiras % s/Monto Préstamo Fiduciaria L 30% L Mobiliaria L 60% L Hipotecaria L 70% L Líquida L 100% L - L % % L capital de la La vigencia d Redescontados con Recursos del Fideicomiso BCHPrioritarios en Generación de Empleo y/o Divisas para el País.
+Estructura de las Provistas (Valor Avalúo) % Factor cobertura Monto en lempiras % s/Monto Préstamo Fiduciaria L 30% L Mobiliaria L 60% L Hipotecaria L 70% L Líquida L 100% L - L % % L capital de la La vigencia d Redescontados con Recursos del Fideicomiso BCHPrioritarios en Generación de Empleo y/o Divisas para el País.
 
 REPRESENTANTE
 

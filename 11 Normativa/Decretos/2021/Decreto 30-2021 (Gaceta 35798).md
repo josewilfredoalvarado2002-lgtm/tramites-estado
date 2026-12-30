@@ -6,7 +6,7 @@ titulo: "DECRETO No. 30-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35798
 gaceta_fecha: "2021-12-15"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35798 (2021-12-15)|La Gaceta 35798]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35798 (2021-12-15) - Adenda de supervisión, Patuca III|La Gaceta 35798]]"
 paginas: "A. 1 - 44"
 sumario: "Decreto No. 30-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211215-35798/download"
@@ -21,7 +21,7 @@ huella: "d8c185fcdaafb083"
 | Tipo de acto | Decreto |
 | Número | 30-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35798 (2021-12-15)\|La Gaceta 35798]] del 2021-12-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35798 (2021-12-15) - Adenda de supervisión, Patuca III\|La Gaceta 35798]] del 2021-12-15 |
 | Páginas | A. 1 - 44 |
 | Según el sumario de La Gaceta | Decreto No. 30-2021 |
 

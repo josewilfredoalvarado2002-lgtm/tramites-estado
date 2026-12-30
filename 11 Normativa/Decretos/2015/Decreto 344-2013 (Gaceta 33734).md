@@ -6,7 +6,7 @@ titulo: "DECRETO No. 344-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33734
 gaceta_fecha: "2015-05-20"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33734 (2015-05-20)|La Gaceta 33734]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33734 (2015-05-20) - Contrata de aguas Río Santiago +2|La Gaceta 33734]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Nos.: 344-2013 y 380-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150520-33734/download"
@@ -21,7 +21,7 @@ huella: "ec2ff372322ef49f"
 | Tipo de acto | Decreto |
 | Número | 344-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33734 (2015-05-20)\|La Gaceta 33734]] del 2015-05-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33734 (2015-05-20) - Contrata de aguas Río Santiago +2\|La Gaceta 33734]] del 2015-05-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos.: 344-2013 y 380-2013 |
 

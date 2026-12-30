@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 335-2026"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG)"
 gaceta_numero: 37282
 gaceta_fecha: "2026-10-30"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37282 (2026-10-30)|La Gaceta 37282]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37282 (2026-10-30) - Ley contra asociaciones terroristas y maras +3|La Gaceta 37282]]"
 paginas: "A. 27 - 32"
 sumario: "Acuerdo Ejecutivo Número 335-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261030-37282/download"
@@ -21,7 +21,7 @@ huella: "df6276ec55751bcd"
 | Tipo de acto | Acuerdo |
 | Número | 335-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37282 (2026-10-30)\|La Gaceta 37282]] del 2026-10-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37282 (2026-10-30) - Ley contra asociaciones terroristas y maras +3\|La Gaceta 37282]] del 2026-10-30 |
 | Páginas | A. 27 - 32 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 335-2026 |
 

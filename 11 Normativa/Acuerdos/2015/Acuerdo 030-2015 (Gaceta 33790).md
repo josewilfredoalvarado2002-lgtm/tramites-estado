@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 030-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33790
 gaceta_fecha: "2015-07-24"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33790 (2015-07-24)|La Gaceta 33790]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33790 (2015-07-24) - Arancel a la importación de acero|La Gaceta 33790]]"
 paginas: "A. 1"
 sumario: "Acuerdo Número 030-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150724-33790/download"
@@ -21,7 +21,7 @@ huella: "84d938b96a6687fa"
 | Tipo de acto | Acuerdo |
 | Número | 030-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33790 (2015-07-24)\|La Gaceta 33790]] del 2015-07-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33790 (2015-07-24) - Arancel a la importación de acero\|La Gaceta 33790]] del 2015-07-24 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo Número 030-2015. |
 

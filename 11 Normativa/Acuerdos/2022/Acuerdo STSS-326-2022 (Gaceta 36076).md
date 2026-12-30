@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-326-2022"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 36076
 gaceta_fecha: "2022-11-14"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36076 (2022-11-14)|La Gaceta 36076]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36076 (2022-11-14) - Encargado de Unidad de Planificación +12|La Gaceta 36076]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221114-36076/download"
@@ -21,7 +21,7 @@ huella: "9e1e23e706ecb7a3"
 | Tipo de acto | Acuerdo |
 | Número | STSS-326-2022 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36076 (2022-11-14)\|La Gaceta 36076]] del 2022-11-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36076 (2022-11-14) - Encargado de Unidad de Planificación +12\|La Gaceta 36076]] del 2022-11-14 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

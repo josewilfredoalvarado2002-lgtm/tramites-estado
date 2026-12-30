@@ -6,7 +6,7 @@ titulo: "DECRETO No. 32-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 35902
 gaceta_fecha: "2022-04-21"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35902 (2022-04-21)|La Gaceta 35902]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35902 (2022-04-21) - Reforma Presupuesto General 2022 +1|La Gaceta 35902]]"
 paginas: "A. 3 - 8"
 sumario: "Decreto No. 31-2022, 32-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220421-35902/download"
@@ -21,7 +21,7 @@ huella: "ea0b8ef4d5b60dee"
 | Tipo de acto | Decreto |
 | Número | 32-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35902 (2022-04-21)\|La Gaceta 35902]] del 2022-04-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35902 (2022-04-21) - Reforma Presupuesto General 2022 +1\|La Gaceta 35902]] del 2022-04-21 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 31-2022, 32-2022 |
 

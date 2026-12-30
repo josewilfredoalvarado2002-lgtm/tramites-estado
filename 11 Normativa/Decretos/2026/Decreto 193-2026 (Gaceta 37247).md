@@ -6,7 +6,7 @@ titulo: "DECRETO No. 193-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37247
 gaceta_fecha: "2026-09-16"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37247 (2026-09-16)|La Gaceta 37247]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37247 (2026-09-16) - Interpretación Ley Orgánica del TSC +1|La Gaceta 37247]]"
 paginas: "A. 286 - 288"
 sumario: "Decretos Nos. 155-2026, 193-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260916-37247/download"
@@ -21,7 +21,7 @@ huella: "6f1ec8f2adcf1bd3"
 | Tipo de acto | Decreto |
 | Número | 193-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37247 (2026-09-16)\|La Gaceta 37247]] del 2026-09-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37247 (2026-09-16) - Interpretación Ley Orgánica del TSC +1\|La Gaceta 37247]] del 2026-09-16 |
 | Páginas | A. 286 - 288 |
 | Según el sumario de La Gaceta | Decretos Nos. 155-2026, 193-2026 |
 

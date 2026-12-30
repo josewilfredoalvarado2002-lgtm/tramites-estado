@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-145-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35473
 gaceta_fecha: "2020-12-30"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35473 (2020-12-30)|La Gaceta 35473]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35473 (2020-12-30) - Unidad del Centro Cívico Gubernamental +6|La Gaceta 35473]]"
 paginas: "A. 1 - 5"
 sumario: "Decretos Ejecutivos Números PCM-145-2020, 150-2020, 151-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201230-35473/download"
@@ -21,7 +21,7 @@ huella: "90f55adfc6181c13"
 | Tipo de acto | Decreto |
 | Número | PCM-145-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35473 (2020-12-30)\|La Gaceta 35473]] del 2020-12-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35473 (2020-12-30) - Unidad del Centro Cívico Gubernamental +6\|La Gaceta 35473]] del 2020-12-30 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números PCM-145-2020, 150-2020, 151-2020 |
 

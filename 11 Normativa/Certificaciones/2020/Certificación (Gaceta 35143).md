@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Instituto de Acceso a la Información Pública"
 gaceta_numero: 35143
 gaceta_fecha: "2020-01-08"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35143 (2020-01-08)|La Gaceta 35143]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35143 (2020-01-08) - Homenaje a Carlos Humberto Fortín +4|La Gaceta 35143]]"
 paginas: "A. 1"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200108-35143/download"
@@ -21,7 +21,7 @@ huella: "ca571596d9103322"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Instituto de Acceso a la Información Pública |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35143 (2020-01-08)\|La Gaceta 35143]] del 2020-01-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35143 (2020-01-08) - Homenaje a Carlos Humberto Fortín +4\|La Gaceta 35143]] del 2020-01-08 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

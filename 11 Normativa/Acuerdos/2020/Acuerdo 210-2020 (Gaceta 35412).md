@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 210-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35412
 gaceta_fecha: "2020-10-28"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35412 (2020-10-28)|La Gaceta 35412]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35412 (2020-10-28) - Contingentes arancelarios 2021 (5)|La Gaceta 35412]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdos Ministeriales Nos. 206-2020, 207-2020, 208-2020, 209-2020, 210-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201028-35412/download"
@@ -21,7 +21,7 @@ huella: "bf712dabff9f81c3"
 | Tipo de acto | Acuerdo |
 | Número | 210-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35412 (2020-10-28)\|La Gaceta 35412]] del 2020-10-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35412 (2020-10-28) - Contingentes arancelarios 2021 (5)\|La Gaceta 35412]] del 2020-10-28 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 206-2020, 207-2020, 208-2020, 209-2020, 210-2020 |
 

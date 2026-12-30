@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO PCM 25-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36041
 gaceta_fecha: "2022-09-30"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36041 (2022-09-30)|La Gaceta 36041]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36041 (2022-09-30) - Operaciones presupuestarias de Energía|La Gaceta 36041]]"
 paginas: "A. 1 - 12"
 sumario: "PODER EJECUTIVODECRETO EJECUTIVO PCM 25-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220930-36041/download"
@@ -21,7 +21,7 @@ huella: "d6a317d5a1ec41d7"
 | Tipo de acto | Decreto |
 | Número | 25-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36041 (2022-09-30)\|La Gaceta 36041]] del 2022-09-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36041 (2022-09-30) - Operaciones presupuestarias de Energía\|La Gaceta 36041]] del 2022-09-30 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | PODER EJECUTIVODECRETO EJECUTIVO PCM 25-2022 |
 

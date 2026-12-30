@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 0731"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 33810
 gaceta_fecha: "2015-08-17"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33810 (2015-08-17)|La Gaceta 33810]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33810 (2015-08-17) - Reglamento de la Junta de Comandantes +5|La Gaceta 33810]]"
 paginas: "A. 4 - 7"
 sumario: "Acuerdo S.D.N. No. 0731."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150817-33810/download"
@@ -21,7 +21,7 @@ huella: "8805144c92d8be48"
 | Tipo de acto | Acuerdo |
 | Número | 0731 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33810 (2015-08-17)\|La Gaceta 33810]] del 2015-08-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33810 (2015-08-17) - Reglamento de la Junta de Comandantes +5\|La Gaceta 33810]] del 2015-08-17 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 0731. |
 

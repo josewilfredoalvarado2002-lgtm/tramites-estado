@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 008-2020"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 35473
 gaceta_fecha: "2020-12-30"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35473 (2020-12-30)|La Gaceta 35473]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35473 (2020-12-30) - Unidad del Centro Cívico Gubernamental +6|La Gaceta 35473]]"
 paginas: "A. 20 - 26"
 sumario: "Acuerdos Nos. 008-2020, 044-2020, 045-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201230-35473/download"
@@ -21,7 +21,7 @@ huella: "2ac0b6068457c85c"
 | Tipo de acto | Acuerdo |
 | Número | 008-2020 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35473 (2020-12-30)\|La Gaceta 35473]] del 2020-12-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35473 (2020-12-30) - Unidad del Centro Cívico Gubernamental +6\|La Gaceta 35473]] del 2020-12-30 |
 | Páginas | A. 20 - 26 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 008-2020, 044-2020, 045-2020 |
 

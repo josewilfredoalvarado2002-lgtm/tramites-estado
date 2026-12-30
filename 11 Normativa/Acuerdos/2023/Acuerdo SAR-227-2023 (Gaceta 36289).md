@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-227-2023"
 emisor: "SERVICIO DE ADMINISTRACIÓN DE RENTAS (SAR)"
 gaceta_numero: 36289
 gaceta_fecha: "2023-07-24"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36289 (2023-07-24)|La Gaceta 36289]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36289 (2023-07-24) - Reforma Estructura Organizacional del SAR|La Gaceta 36289]]"
 paginas: "A. 1 - 24"
 sumario: "Acuerdo Número SAR-227-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230724-36289/download"
@@ -21,7 +21,7 @@ huella: "532d26b176136d63"
 | Tipo de acto | Acuerdo |
 | Número | SAR-227-2023 |
 | Emisor | SERVICIO DE ADMINISTRACIÓN DE RENTAS (SAR) |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36289 (2023-07-24)\|La Gaceta 36289]] del 2023-07-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36289 (2023-07-24) - Reforma Estructura Organizacional del SAR\|La Gaceta 36289]] del 2023-07-24 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Acuerdo Número SAR-227-2023 |
 

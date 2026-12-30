@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 034-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34042
 gaceta_fecha: "2016-05-25"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34042 (2016-05-25)|La Gaceta 34042]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34042 (2016-05-25) - Fase II del Proyecto Patuca III +1|La Gaceta 34042]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Ejecutivos Números PCM-034-2016, 035-2016. A. 1-7"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160525-34042/download"
@@ -21,7 +21,7 @@ huella: "1386b8c808f48fc1"
 | Tipo de acto | Decreto |
 | Número | PCM-034-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34042 (2016-05-25)\|La Gaceta 34042]] del 2016-05-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34042 (2016-05-25) - Fase II del Proyecto Patuca III +1\|La Gaceta 34042]] del 2016-05-25 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números PCM-034-2016, 035-2016. A. 1-7 |
 

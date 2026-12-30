@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 011-2014"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 33411
 gaceta_fecha: "2014-04-25"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33411 (2014-04-25)|La Gaceta 33411]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33411 (2014-04-25) - Reforma normas de Portabilidad Numérica +1|La Gaceta 33411]]"
 paginas: "A. 4 - 8"
 sumario: "Resolución No. 011-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140425-33411/download"
@@ -21,7 +21,7 @@ huella: "336bae82097d9c0c"
 | Tipo de acto | Resolución |
 | Número | 011-2014 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33411 (2014-04-25)\|La Gaceta 33411]] del 2014-04-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33411 (2014-04-25) - Reforma normas de Portabilidad Numérica +1\|La Gaceta 33411]] del 2014-04-25 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Resolución No. 011-2014. |
 

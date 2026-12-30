@@ -6,7 +6,7 @@ titulo: "DECRETO No. 77-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33618
 gaceta_fecha: "2014-12-29"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33618 (2014-12-29)|La Gaceta 33618]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33618 (2014-12-29) - Competencia Imagen País +8|La Gaceta 33618]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos.:77-2014, 79-2014 y 90-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141229-33618/download"
@@ -21,7 +21,7 @@ huella: "b3144c2f9790e074"
 | Tipo de acto | Decreto |
 | Número | 77-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33618 (2014-12-29)\|La Gaceta 33618]] del 2014-12-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33618 (2014-12-29) - Competencia Imagen País +8\|La Gaceta 33618]] del 2014-12-29 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos.:77-2014, 79-2014 y 90-2014. |
 

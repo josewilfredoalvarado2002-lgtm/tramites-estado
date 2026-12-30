@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 264-2019"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 34867
 gaceta_fecha: "2019-02-09"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34867 (2019-02-09)|La Gaceta 34867]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34867 (2019-02-09) - Reglamentos de la Policía Nacional (5)|La Gaceta 34867]]"
 paginas: "A. 60 - 96"
 sumario: "Acuerdos números 0262-2019, 0263-2019, 264-2019, 0265-2019 y 0266-2019."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190209-34867/download"
@@ -21,7 +21,7 @@ huella: "6bd197348578276a"
 | Tipo de acto | Acuerdo |
 | Número | 264-2019 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34867 (2019-02-09)\|La Gaceta 34867]] del 2019-02-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34867 (2019-02-09) - Reglamentos de la Policía Nacional (5)\|La Gaceta 34867]] del 2019-02-09 |
 | Páginas | A. 60 - 96 |
 | Según el sumario de La Gaceta | Acuerdos números 0262-2019, 0263-2019, 264-2019, 0265-2019 y 0266-2019. |
 

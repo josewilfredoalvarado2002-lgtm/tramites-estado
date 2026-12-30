@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 124-2022"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA"
 gaceta_numero: 35875
 gaceta_fecha: "2022-03-17"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35875 (2022-03-17)|La Gaceta 35875]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35875 (2022-03-17) - Reforma Reglamento Mercado de Divisas +2|La Gaceta 35875]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. 124-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220317-35875/download"
@@ -21,7 +21,7 @@ huella: "644f14017e5d4190"
 | Tipo de acto | Acuerdo |
 | Número | 124-2022 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35875 (2022-03-17)\|La Gaceta 35875]] del 2022-03-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35875 (2022-03-17) - Reforma Reglamento Mercado de Divisas +2\|La Gaceta 35875]] del 2022-03-17 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 124-2022 |
 

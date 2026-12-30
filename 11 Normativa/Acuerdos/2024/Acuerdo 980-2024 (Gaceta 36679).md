@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 980-2024"
 emisor: "Secretaría de Estado en los Despachos de Recursos Naturales y Ambiente (SERNA)"
 gaceta_numero: 36679
 gaceta_fecha: "2024-11-02"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36679 (2024-11-02)|La Gaceta 36679]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36679 (2024-11-02) - Procedimiento de Inscripción, LIBRE +2|La Gaceta 36679]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdo Ministerial No. 980-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241102-36679/download"
@@ -21,7 +21,7 @@ huella: "8f92e809dbaea9a7"
 | Tipo de acto | Acuerdo |
 | Número | 980-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Recursos Naturales y Ambiente (SERNA) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36679 (2024-11-02)\|La Gaceta 36679]] del 2024-11-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36679 (2024-11-02) - Procedimiento de Inscripción, LIBRE +2\|La Gaceta 36679]] del 2024-11-02 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 980-2024 |
 

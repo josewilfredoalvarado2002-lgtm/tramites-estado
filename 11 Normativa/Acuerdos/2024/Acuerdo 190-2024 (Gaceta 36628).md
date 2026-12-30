@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 190-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36628
 gaceta_fecha: "2024-09-02"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36628 (2024-09-02)|La Gaceta 36628]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36628 (2024-09-02) - Nombramientos y cancelaciones (12)|La Gaceta 36628]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdos Ejecutivos Nos. 167-2024, 173-2024, 175-2024 y 190-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240902-36628/download"
@@ -21,7 +21,7 @@ huella: "8957b52fb503877e"
 | Tipo de acto | Acuerdo |
 | Número | 190-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36628 (2024-09-02)\|La Gaceta 36628]] del 2024-09-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36628 (2024-09-02) - Nombramientos y cancelaciones (12)\|La Gaceta 36628]] del 2024-09-02 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 167-2024, 173-2024, 175-2024 y 190-2024 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 01A-ICF-2013"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 33122
 gaceta_fecha: "2013-05-13"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33122 (2013-05-13)|La Gaceta 33122]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33122 (2013-05-13) - Pérdida de mobiliario y archivos del ICF +1|La Gaceta 33122]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Número 01A-ICF-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130513-33122/download"
@@ -21,7 +21,7 @@ huella: "cbf7ceda3b8222aa"
 | Tipo de acto | Acuerdo |
 | Número | 01A-ICF-2013 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33122 (2013-05-13)\|La Gaceta 33122]] del 2013-05-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33122 (2013-05-13) - Pérdida de mobiliario y archivos del ICF +1\|La Gaceta 33122]] del 2013-05-13 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Número 01A-ICF-2013. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 509-2014"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33598
 gaceta_fecha: "2014-12-04"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33598 (2014-12-04)|La Gaceta 33598]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33598 (2014-12-04) - Financiamiento con Eximbank de Taiwán +9|La Gaceta 33598]]"
 paginas: "A. 9 - 10"
 sumario: "Acuerdo Número 508-2014 y 509-2014. Acuerdos Ejecutivos Nos.: 699, 703 y 704. Decreto Ejecutivo 709-2014. Acuerdo Ejecutivo Número 713-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141204-33598/download"
@@ -21,7 +21,7 @@ huella: "7f13f72510212450"
 | Tipo de acto | Acuerdo |
 | Número | 509-2014 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33598 (2014-12-04)\|La Gaceta 33598]] del 2014-12-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33598 (2014-12-04) - Financiamiento con Eximbank de Taiwán +9\|La Gaceta 33598]] del 2014-12-04 |
 | Páginas | A. 9 - 10 |
 | Según el sumario de La Gaceta | Acuerdo Número 508-2014 y 509-2014. Acuerdos Ejecutivos Nos.: 699, 703 y 704. Decreto Ejecutivo 709-2014. Acuerdo Ejecutivo Número 713-2014. |
 

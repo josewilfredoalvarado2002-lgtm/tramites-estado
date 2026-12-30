@@ -6,7 +6,7 @@ titulo: "DECRETO No. 35-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 35908
 gaceta_fecha: "2022-04-27"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35908 (2022-04-27)|La Gaceta 35908]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35908 (2022-04-27) - Sesiones del Congreso Nacional, mayo 2022 +1|La Gaceta 35908]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 35-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220427-35908/download"
@@ -21,7 +21,7 @@ huella: "87b6d49c590c56a8"
 | Tipo de acto | Decreto |
 | Número | 35-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35908 (2022-04-27)\|La Gaceta 35908]] del 2022-04-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35908 (2022-04-27) - Sesiones del Congreso Nacional, mayo 2022 +1\|La Gaceta 35908]] del 2022-04-27 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 35-2022 |
 

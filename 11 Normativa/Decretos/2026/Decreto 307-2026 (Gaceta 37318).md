@@ -6,7 +6,7 @@ titulo: "DECRETO No. 307-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37318
 gaceta_fecha: "2026-12-11"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37318 (2026-12-11)|La Gaceta 37318]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37318 (2026-12-11) - Reforma Reglamento Valores de la ENEE +7|La Gaceta 37318]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Nos. 307-2026, 320-2026 SECRETARÍA DE ESTADO EN EL DESPACHO DE EDUCACIÓN: Acuerdo No. 6881-SE-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261211-37318/download"
@@ -21,7 +21,7 @@ huella: "1664dd4a833b4ebc"
 | Tipo de acto | Decreto |
 | Número | 307-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37318 (2026-12-11)\|La Gaceta 37318]] del 2026-12-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37318 (2026-12-11) - Reforma Reglamento Valores de la ENEE +7\|La Gaceta 37318]] del 2026-12-11 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos. 307-2026, 320-2026 SECRETARÍA DE ESTADO EN EL DESPACHO DE EDUCACIÓN: Acuerdo No. 6881-SE-2026 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-111-2025"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36927
 gaceta_fecha: "2025-08-27"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36927 (2025-08-27)|La Gaceta 36927]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36927 (2025-08-27) - Reforma Acuerdo SEN-001-2020 +1|La Gaceta 36927]]"
 paginas: "A. 8"
 sumario: "Acuerdo No. SAG-111-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250827-36927/download"
@@ -21,7 +21,7 @@ huella: "3c22fc333151f5f0"
 | Tipo de acto | Acuerdo |
 | Número | SAG-111-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36927 (2025-08-27)\|La Gaceta 36927]] del 2025-08-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36927 (2025-08-27) - Reforma Acuerdo SEN-001-2020 +1\|La Gaceta 36927]] del 2025-08-27 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-111-2025 |
 

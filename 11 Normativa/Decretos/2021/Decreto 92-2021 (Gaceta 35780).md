@@ -6,7 +6,7 @@ titulo: "DECRETO No. 92-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35780
 gaceta_fecha: "2021-11-24"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35780 (2021-11-24)|La Gaceta 35780]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35780 (2021-11-24) - Reforma Ley de Camaricultura +1|La Gaceta 35780]]"
 paginas: "A. 7 - 8"
 sumario: "Decretos Nos. 36-2021, 92-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211124-35780/download"
@@ -21,7 +21,7 @@ huella: "f4ae3cabd7fe7f9c"
 | Tipo de acto | Decreto |
 | Número | 92-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35780 (2021-11-24)\|La Gaceta 35780]] del 2021-11-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35780 (2021-11-24) - Reforma Ley de Camaricultura +1\|La Gaceta 35780]] del 2021-11-24 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Decretos Nos. 36-2021, 92-2021 |
 

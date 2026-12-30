@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0004-SE-2019"
 emisor: "Secretaría de Educación"
 gaceta_numero: 34931
 gaceta_fecha: "2019-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34931 (2019-04-29)|La Gaceta 34931]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34931 (2019-04-29) - Reglamento Especial de Minería Artesanal +6|La Gaceta 34931]]"
 paginas: "A. 24"
 sumario: "Acuerdos Nos. 0984-SE-2018, 0987-SE2018, 0004-SE-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190429-34931/download"
@@ -21,7 +21,7 @@ huella: "edc8f71352deee3b"
 | Tipo de acto | Acuerdo |
 | Número | 0004-SE-2019 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34931 (2019-04-29)\|La Gaceta 34931]] del 2019-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34931 (2019-04-29) - Reglamento Especial de Minería Artesanal +6\|La Gaceta 34931]] del 2019-04-29 |
 | Páginas | A. 24 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 0984-SE-2018, 0987-SE2018, 0004-SE-2019 |
 

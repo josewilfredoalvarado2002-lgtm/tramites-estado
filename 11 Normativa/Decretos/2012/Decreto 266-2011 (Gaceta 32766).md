@@ -6,7 +6,7 @@ titulo: "DECRETO No. 266-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32766
 gaceta_fecha: "2012-03-07"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32766 (2012-03-07)|La Gaceta 32766]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32766 (2012-03-07) - Convenio de Crédito con UniCredit Bank +1|La Gaceta 32766]]"
 paginas: "A. 24 - 36"
 sumario: "Decreto No.266-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120307-32766/download"
@@ -21,7 +21,7 @@ huella: "7e506eb65d836be6"
 | Tipo de acto | Decreto |
 | Número | 266-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32766 (2012-03-07)\|La Gaceta 32766]] del 2012-03-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32766 (2012-03-07) - Convenio de Crédito con UniCredit Bank +1\|La Gaceta 32766]] del 2012-03-07 |
 | Páginas | A. 24 - 36 |
 | Según el sumario de La Gaceta | Decreto No.266-2011 |
 

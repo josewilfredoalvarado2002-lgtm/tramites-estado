@@ -6,7 +6,7 @@ titulo: "ACUERDO DGMM No. 03-2018"
 emisor: "DIRECCIÓN GENERAL DE LA MARINA MERCANTE"
 gaceta_numero: 34612
 gaceta_fecha: "2018-04-10"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34612 (2018-04-10)|La Gaceta 34612]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34612 (2018-04-10) - Reglamento Certificados de Embarcaciones +2|La Gaceta 34612]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdos DGMM No. 03-2018, 004/2018; PODER EJECUTIVO: Decreto Ejecutivo número PCM-014-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180410-34612/download"
@@ -21,7 +21,7 @@ huella: "409d8eda5a8ecb52"
 | Tipo de acto | Acuerdo |
 | Número | 03-2018 |
 | Emisor | DIRECCIÓN GENERAL DE LA MARINA MERCANTE |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34612 (2018-04-10)\|La Gaceta 34612]] del 2018-04-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34612 (2018-04-10) - Reglamento Certificados de Embarcaciones +2\|La Gaceta 34612]] del 2018-04-10 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdos DGMM No. 03-2018, 004/2018; PODER EJECUTIVO: Decreto Ejecutivo número PCM-014-2018 |
 

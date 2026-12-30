@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36313
 gaceta_fecha: "2023-08-21"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36313 (2023-08-21)|La Gaceta 36313]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36313 (2023-08-21) - Reglamento Fondo de Garantía Mipyme +2|La Gaceta 36313]]"
 paginas: "A. 3 - 20"
 sumario: "Certificación, Resolución No. 691-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230821-36313/download"
@@ -21,7 +21,7 @@ huella: "b59004bdaad03d44"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36313 (2023-08-21)\|La Gaceta 36313]] del 2023-08-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36313 (2023-08-21) - Reglamento Fondo de Garantía Mipyme +2\|La Gaceta 36313]] del 2023-08-21 |
 | Páginas | A. 3 - 20 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 691-2023 |
 

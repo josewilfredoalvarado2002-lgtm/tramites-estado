@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-101-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35764
 gaceta_fecha: "2021-11-05"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35764 (2021-11-05)|La Gaceta 35764]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35764 (2021-11-05) - Reglamento de Farmacovigilancia +1|La Gaceta 35764]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto Ejecutivo Número PCM-101-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211105-35764/download"
@@ -21,7 +21,7 @@ huella: "0120302bf319a89c"
 | Tipo de acto | Decreto |
 | Número | PCM-101-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35764 (2021-11-05)\|La Gaceta 35764]] del 2021-11-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35764 (2021-11-05) - Reglamento de Farmacovigilancia +1\|La Gaceta 35764]] del 2021-11-05 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-101-2021 |
 

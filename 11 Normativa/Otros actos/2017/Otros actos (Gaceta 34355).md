@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Ejecutivo número IHTT-001-2016
 emisor: "INSTITUTO HONDUREÑO DEL TRANSPORTE TERRESTRE"
 gaceta_numero: 34355
 gaceta_fecha: "2017-06-03"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34355 (2017-06-03)|La Gaceta 34355]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34355 (2017-06-03) - Reglamento Régimen Especial del IHTT|La Gaceta 34355]]"
 paginas: "A. 1 - 48"
 sumario: "Acuerdo Ejecutivo número IHTT-001-2016; ALCALDÍA MUNICIPAL DEL DISTRITO CENTRALCERTIFICACIÓN"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170603-34355/download"
-extraido: "2026-11-15"
-huella: "59267eb5fcbd9eb1"
+extraido: "2026-12-28"
+huella: "89eddead834dfcfd"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo Ejecutivo número IHTT-001-2016; ALCALDÍA MUNICIPAL DEL DISTRITO CENTRALCERTIFICACIÓN
@@ -21,13 +21,13 @@ huella: "59267eb5fcbd9eb1"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | INSTITUTO HONDUREÑO DEL TRANSPORTE TERRESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34355 (2017-06-03)\|La Gaceta 34355]] del 2017-06-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34355 (2017-06-03) - Reglamento Régimen Especial del IHTT\|La Gaceta 34355]] del 2017-06-03 |
 | Páginas | A. 1 - 48 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número IHTT-001-2016; ALCALDÍA MUNICIPAL DEL DISTRITO CENTRALCERTIFICACIÓN |
 
 ## Texto
 
-Transporte Terrestre aCUERDO EJECUTIVO NÚMERO IHTT-001-2016 El Comisionado Presidente del Instituto Hondureño del Transporte Terrestre (IHTT)
+Instituto Hondureño del Transporte Terrestre aCUERDO EJECUTIVO NÚMERO IHTT-001-2016 El Comisionado Presidente del Instituto Hondureño del Transporte Terrestre (IHTT)
 
 CONSIDERANDO: Que mediante el Artículo 4 de la Ley del Transporte Terrestre de Honduras, aprobada mediante Decreto Legislativo No. 155-2015, de fecha 17 de diciembre del 2015 y publicado en el Diario Oficial “La Gaceta” de fecha 30 de marzo del 2016, se crea el Instituto Hondureño del Transporte Terrestre (IHTT), con su propio presupuesto y cuya competencia se extiende a todo el territorio del Estado, así mismo ese Artículo establece clara y expresamente que “…Para el desempeño de sus funciones cuenta con una estructura operativa integrada por delegados regionales, departamentales y locales en su caso; quienes tienen las atribuciones que expresamente le estipule el Reglamento de la ley o del Instituto”.
 

@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 35073
 gaceta_fecha: "2019-10-15"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35073 (2019-10-15)|La Gaceta 35073]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35073 (2019-10-15) - Reforma Reglamento Electoral Estudiantil +1|La Gaceta 35073]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191015-35073/download"
@@ -21,7 +21,7 @@ huella: "f54342aab3a045b6"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35073 (2019-10-15)\|La Gaceta 35073]] del 2019-10-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35073 (2019-10-15) - Reforma Reglamento Electoral Estudiantil +1\|La Gaceta 35073]] del 2019-10-15 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

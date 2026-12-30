@@ -6,12 +6,12 @@ titulo: "DECRETO No. 306-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33375
 gaceta_fecha: "2014-03-10"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33375 (2014-03-10)|La Gaceta 33375]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33375 (2014-03-10) - Contratos de fideicomiso de COALIANZA +11|La Gaceta 33375]]"
 paginas: "A. 1 - 15"
 sumario: "Decretos Nos. 306-2013 y 373-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140310-33375/download"
-extraido: "2026-11-15"
-huella: "2bcf5db3c33c0f62"
+extraido: "2026-12-28"
+huella: "d35615978e56c384"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 306-2013
@@ -21,13 +21,21 @@ huella: "2bcf5db3c33c0f62"
 | Tipo de acto | Decreto |
 | Número | 306-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33375 (2014-03-10)\|La Gaceta 33375]] del 2014-03-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33375 (2014-03-10) - Contratos de fideicomiso de COALIANZA +11\|La Gaceta 33375]] del 2014-03-10 |
 | Páginas | A. 1 - 15 |
 | Según el sumario de La Gaceta | Decretos Nos. 306-2013 y 373-2013. |
 
 ## Texto
 
-en Consejo de Ministros del contenido del Contrato de Fideicomiso para el “Mejoramiento de Infraestructura y Servicios del Departamento de Islas de la Bahía” a suscribirse al amparo de la referida Ley, lo que consta en el Decreto Ejecutivo Número PCM-048-2013, de fecha 08 de Octubre de 2013.
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que de conformidad con lo previsto en el Artículo 13 atribución 1) de la Ley de Promoción de la Alianza Público-Privada le corresponde a la Comisión para la Promoción de la Alianza Público-Privada (COALIANZA) de forma exclusiva la gestión de los procesos de contratación que permitan la participación público-privada en la ejecución, desarrollo y administración de obras y servicios públicos de interés para el Estado.
+
+CONSIDERANDO: Que de conformidad con el
+
+Artículo 49 de la Ley de Promoción y Protección de las Inversiones, la Comisión para la Promoción de la Alianza Público-Privada (COALIANZA) se encuentra autorizada para constituir Fideicomisos con un fiduciario o sindicación de fiduciarios para el estudio, desarrollo, financiamiento y/u operación de Proyectos de Asociación Público-Privada.
+
+CONSIDERANDO: Que de conformidad con lo previsto en el Artículo 11 de la Ley para la Promoción de la Alianza Público-Privada, se obtuvo la aprobación previa del Presidente de la República en Consejo de Ministros del contenido del Contrato de Fideicomiso para el “Mejoramiento de Infraestructura y Servicios del Departamento de Islas de la Bahía” a suscribirse al amparo de la referida Ley, lo que consta en el Decreto Ejecutivo Número PCM-048-2013, de fecha 08 de Octubre de 2013.
 
 CONSIDERANDO: Que es de interés nacional la operación eficiente y competitiva de una carretera principal que sirva como ruta de comunicación en el Departamento de Islas de la Bahía, siendo indispensable su reparación y mantenimiento.
 

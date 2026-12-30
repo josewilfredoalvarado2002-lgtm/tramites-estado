@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 015-B-SP-2015"
 emisor: "Secretaría de Estado de la Presidencia"
 gaceta_numero: 33890
 gaceta_fecha: "2015-11-22"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33890 (2015-11-22)|La Gaceta 33890]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33890 (2015-11-22) - Reglamento Unidad Contingencias Fiscales +12|La Gaceta 33890]]"
 paginas: "A. 9"
 sumario: "Acuerdos Nos.: 001-B-SP-2015, 001-C-SP-2015, 001-D-SP-2015, 001-E-SP-2015, 001-F-SP-2015, 001-G-SP-2015, 001-H-SP-2015, 001-J-SP-2015, 001-K-SP-2015, 001-L-SP-2015. Acuerdo Ejecutivo Número 015-B-SP-2015, Acuerdo No. 028-C-SP-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151122-33890/download"
@@ -21,7 +21,7 @@ huella: "050b8a2a06393d26"
 | Tipo de acto | Acuerdo |
 | Número | 015-B-SP-2015 |
 | Emisor | Secretaría de Estado de la Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33890 (2015-11-22)\|La Gaceta 33890]] del 2015-11-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33890 (2015-11-22) - Reglamento Unidad Contingencias Fiscales +12\|La Gaceta 33890]] del 2015-11-22 |
 | Páginas | A. 9 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 001-B-SP-2015, 001-C-SP-2015, 001-D-SP-2015, 001-E-SP-2015, 001-F-SP-2015, 001-G-SP-2015, 001-H-SP-2015, 001-J-SP-2015, 001-K-SP-2015, 001-L-SP-2015. Acuerdo Ejecutivo Número 015-B-SP-2015, Acuerdo No. 028-C-SP-2015. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 98-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35080
 gaceta_fecha: "2019-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35080 (2019-10-24)|La Gaceta 35080]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35080 (2019-10-24) - Presupuesto de Escuela de Alta Gerencia +5|La Gaceta 35080]]"
 paginas: "A. 2 - 3"
 sumario: "Decretos Nos. 97-2019, 98-2019, 100-2019, 102-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191024-35080/download"
@@ -21,7 +21,7 @@ huella: "7a007aa88ec1444c"
 | Tipo de acto | Decreto |
 | Número | 98-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35080 (2019-10-24)\|La Gaceta 35080]] del 2019-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35080 (2019-10-24) - Presupuesto de Escuela de Alta Gerencia +5\|La Gaceta 35080]] del 2019-10-24 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos. 97-2019, 98-2019, 100-2019, 102-2019 |
 

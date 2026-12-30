@@ -6,7 +6,7 @@ titulo: "DECRETO No. 150-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32659
 gaceta_fecha: "2011-11-03"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32659 (2011-11-03)|La Gaceta 32659]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32659 (2011-11-03) - Contrato supervisión vial Sector 27-02|La Gaceta 32659]]"
 paginas: "A. 1 - 4"
 sumario: "PODER LEGISLATIVO150-2011 Decreta: Aprobar en todas y cada una de sus partes el ACUERDO No. 00000564, orientado a la “MODIFICACIÓN No. 2 AL CONTRATO DE CONSULTORÍA PARA LA SUPERVISIÓN DEL PROYECTO DE MANTENIMIENTO PERIÓDICO Y RUTINARIO DE LA RED VIAL NO PAVIMENTADA DEL SECTOR 27-02, DEL DEPARTAMENTO DE FRANCISCO MORAZÁN”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111103-32659/download"
@@ -21,7 +21,7 @@ huella: "66c828cdbe2f816d"
 | Tipo de acto | Decreto |
 | Número | 150-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32659 (2011-11-03)\|La Gaceta 32659]] del 2011-11-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32659 (2011-11-03) - Contrato supervisión vial Sector 27-02\|La Gaceta 32659]] del 2011-11-03 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO150-2011 Decreta: Aprobar en todas y cada una de sus partes el ACUERDO No. 00000564, orientado a la “MODIFICACIÓN No. 2 AL CONTRATO DE CONSULTORÍA PARA LA SUPERVISIÓN DEL PROYECTO DE MANTENIMIENTO PERIÓDICO Y RUTINARIO DE LA RED VIAL NO PAVIMENTADA DEL SECTOR 27-02, DEL DEPARTAMENTO DE FRANCISCO MORAZÁN”. |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33295
 gaceta_fecha: "2013-12-04"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33295 (2013-12-04)|La Gaceta 33295]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33295 (2013-12-04) - Personalidad jurídica AMDIS|La Gaceta 33295]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131204-33295/download"
@@ -21,7 +21,7 @@ huella: "03789047160c82bd"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33295 (2013-12-04)\|La Gaceta 33295]] del 2013-12-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33295 (2013-12-04) - Personalidad jurídica AMDIS\|La Gaceta 33295]] del 2013-12-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación. |
 

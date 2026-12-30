@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NO. 015-2018"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 34859
 gaceta_fecha: "2019-01-31"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34859 (2019-01-31)|La Gaceta 34859]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34859 (2019-01-31) - Derogación Decreto 221-2009, Escuela Normal +12|La Gaceta 34859]]"
 paginas: "A. 6 - 9"
 sumario: "Acuerdos Ejecutivos Nos. 015-2018, 001-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190131-34859/download"
@@ -21,7 +21,7 @@ huella: "d5bac76e8870fa66"
 | Tipo de acto | Acuerdo |
 | Número | 015-2018 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34859 (2019-01-31)\|La Gaceta 34859]] del 2019-01-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34859 (2019-01-31) - Derogación Decreto 221-2009, Escuela Normal +12\|La Gaceta 34859]] del 2019-01-31 |
 | Páginas | A. 6 - 9 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 015-2018, 001-2019 |
 

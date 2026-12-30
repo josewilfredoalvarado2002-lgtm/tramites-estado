@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 004/2012"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32742
 gaceta_fecha: "2012-02-08"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32742 (2012-02-08)|La Gaceta 32742]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32742 (2012-02-08) - Préstamo temporal con la UAP +3|La Gaceta 32742]]"
 paginas: "A. 1"
 sumario: "Acuerdo Ministerial No. 004/2012. Acuerdo No. 1733, Acuerdos Ejecutivos Nos. 1769 y 1788-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120208-32742/download"
@@ -21,7 +21,7 @@ huella: "fe1f5ba88bbc7a25"
 | Tipo de acto | Acuerdo |
 | Número | 004/2012 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32742 (2012-02-08)\|La Gaceta 32742]] del 2012-02-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32742 (2012-02-08) - Préstamo temporal con la UAP +3\|La Gaceta 32742]] del 2012-02-08 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 004/2012. Acuerdo No. 1733, Acuerdos Ejecutivos Nos. 1769 y 1788-2011. |
 

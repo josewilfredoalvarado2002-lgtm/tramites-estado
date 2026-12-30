@@ -6,7 +6,7 @@ titulo: "ACUERDO 004/2024"
 emisor: "Consejo Central Ejecutivo del Partido Liberal de Honduras"
 gaceta_numero: 36697
 gaceta_fecha: "2024-11-23"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36697 (2024-11-23)|La Gaceta 36697]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36697 (2024-11-23) - Ley de Formación para el Emprendimiento +3|La Gaceta 36697]]"
 paginas: "A. 8 - 32"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241123-36697/download"
@@ -21,7 +21,7 @@ huella: "3b47332281b61c4e"
 | Tipo de acto | Acuerdo |
 | Número | 004/2024 |
 | Emisor | Consejo Central Ejecutivo del Partido Liberal de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36697 (2024-11-23)\|La Gaceta 36697]] del 2024-11-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36697 (2024-11-23) - Ley de Formación para el Emprendimiento +3\|La Gaceta 36697]] del 2024-11-23 |
 | Páginas | A. 8 - 32 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

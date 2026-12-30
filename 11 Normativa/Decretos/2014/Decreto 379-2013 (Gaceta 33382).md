@@ -6,12 +6,12 @@ titulo: "DECRETO No. 379-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33382
 gaceta_fecha: "2014-03-18"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33382 (2014-03-18)|La Gaceta 33382]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33382 (2014-03-18) - Reforma Ley del Ministerio Público +1|La Gaceta 33382]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140318-33382/download"
-extraido: "2026-11-15"
-huella: "19101e5e96d2cebe"
+extraido: "2026-12-28"
+huella: "c64d2598754bf0ea"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 379-2013
@@ -21,13 +21,21 @@ huella: "19101e5e96d2cebe"
 | Tipo de acto | Decreto |
 | Número | 379-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33382 (2014-03-18)\|La Gaceta 33382]] del 2014-03-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33382 (2014-03-18) - Reforma Ley del Ministerio Público +1\|La Gaceta 33382]] del 2014-03-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
 
-comprometiéndose al cumplimiento real de las garantías del debido proceso para todo lo cual resultan indispensables las actuaciones oportunas y efectivas del Ministerio Público.
+CONGRESO NACIONAL,
+
+CONSIDERANDO: Que los Artículos 232 y 233 de la Constitución de la República establecen que el Ministerio Público es el organismo profesional especializado, responsable de la representación, defensa y protección de los intereses generales de la sociedad, le corresponde el ejercicio oficioso de la acción penal pública, asimismo tiene la coordinación, dirección técnica y jurídica de la investigación criminal y forense.
+
+CONSIDERANDO: Que Honduras es un Estado de Derecho, soberano, constituido como República libre, democrática e independiente, para asegurar entre otros derechos, la libertad, la justicia y el bienestar económico y social de todos sus habitantes.
+
+CONSIDERANDO: Que con el objeto de impartir justicia con independencia, imparcialidad y legalidad, de modo práctico y eficaz, es procedente la reforma de la Ley del Ministerio Público, organismo que tiene la obligación ineludible de la investigación de los delitos y el ejercicio de la acción penal pública, la vigilancia en el cumplimiento exacto de las condenas, así como la sujeción estricta del órgano jurisdiccional a la Constitución de la República y las leyes, con la potestad de iniciar los procedimientos para el enjuiciamiento de los infractores del orden jurídico.
+
+CONSIDERANDO: Que la Constitución de la República asegura que nadie puede ser juzgado sino por el Juez o Tribunal competente, con las formalidades, derechos y garantías que la Ley establece; asimismo, el Estado ha suscrito y ratificado instrumentos internacionales comprometiéndose al cumplimiento real de las garantías del debido proceso para todo lo cual resultan indispensables las actuaciones oportunas y efectivas del Ministerio Público.
 
 CONSIDERANDO: Que las normas que actualmente regulan el funcionamiento del Ministerio Público resultan insuficientes e inadecuadas respecto del sistema penal y han perdido actualidad, por lo que se estima necesaria la reforma de la Ley del Ministerio Público, dirigida principalmente a potencializar su estructura, dinamizar su gestión, fortalecer sus capacidades en la investigación y en el ejercicio de la acción penal pública, así como establecer mecanismos para garantizar la evaluación continua en su desempeño.
 

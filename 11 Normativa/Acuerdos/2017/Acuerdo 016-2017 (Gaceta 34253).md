@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 016-2017"
 emisor: "Secretaría de Desarrollo"
 gaceta_numero: 34253
 gaceta_fecha: "2017-01-31"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34253 (2017-01-31)|La Gaceta 34253]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34253 (2017-01-31) - Aumento de capital de COFISA +1|La Gaceta 34253]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo Ejecutivo No. 016-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170131-34253/download"
@@ -21,7 +21,7 @@ huella: "2a4138cec6361f2c"
 | Tipo de acto | Acuerdo |
 | Número | 016-2017 |
 | Emisor | Secretaría de Desarrollo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34253 (2017-01-31)\|La Gaceta 34253]] del 2017-01-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34253 (2017-01-31) - Aumento de capital de COFISA +1\|La Gaceta 34253]] del 2017-01-31 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 016-2017 |
 

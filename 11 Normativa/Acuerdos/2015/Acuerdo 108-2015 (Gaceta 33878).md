@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 108-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33878
 gaceta_fecha: "2015-11-09"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33878 (2015-11-09)|La Gaceta 33878]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33878 (2015-11-09) - Anexo III del Convenio MARPOL +7|La Gaceta 33878]]"
 paginas: "A. 39 - 40"
 sumario: "Acuerdos Ministeriales Nos.: 108-2015 y109-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151109-33878/download"
@@ -21,7 +21,7 @@ huella: "380fc98d34588de8"
 | Tipo de acto | Acuerdo |
 | Número | 108-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33878 (2015-11-09)\|La Gaceta 33878]] del 2015-11-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33878 (2015-11-09) - Anexo III del Convenio MARPOL +7\|La Gaceta 33878]] del 2015-11-09 |
 | Páginas | A. 39 - 40 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos.: 108-2015 y109-2015. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 005-2019"
 emisor: "Presidencia de la República"
 gaceta_numero: 34940
 gaceta_fecha: "2019-05-10"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34940 (2019-05-10)|La Gaceta 34940]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34940 (2019-05-10) - Código Penal +2|La Gaceta 34940]]"
 paginas: "A. 141 - 144"
 sumario: "Decreto Ejecutivo número 005-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190510-34940/download"
@@ -21,7 +21,7 @@ huella: "dd7e5560cc0727b2"
 | Tipo de acto | Decreto |
 | Número | 005-2019 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34940 (2019-05-10)\|La Gaceta 34940]] del 2019-05-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34940 (2019-05-10) - Código Penal +2\|La Gaceta 34940]] del 2019-05-10 |
 | Páginas | A. 141 - 144 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número 005-2019 |
 

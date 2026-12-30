@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DGRP-IP-028-2023"
 emisor: "INSTITUTO DE LA PROPIEDAD"
 gaceta_numero: 36156
 gaceta_fecha: "2023-02-15"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36156 (2023-02-15)|La Gaceta 36156]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36156 (2023-02-15) - Levantamientos Catastrales municipales (2)|La Gaceta 36156]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Nos. DGRP-IP-028-2023,DGRP-IP-029-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230215-36156/download"
@@ -21,7 +21,7 @@ huella: "a41b8cf9f7a418ba"
 | Tipo de acto | Acuerdo |
 | Número | DGRP-IP-028-2023 |
 | Emisor | INSTITUTO DE LA PROPIEDAD |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36156 (2023-02-15)\|La Gaceta 36156]] del 2023-02-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36156 (2023-02-15) - Levantamientos Catastrales municipales (2)\|La Gaceta 36156]] del 2023-02-15 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. DGRP-IP-028-2023,DGRP-IP-029-2023 |
 

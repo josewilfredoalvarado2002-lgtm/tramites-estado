@@ -6,7 +6,7 @@ titulo: "ACUERDO N° STSS-124-2021"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 35585
 gaceta_fecha: "2021-04-28"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35585 (2021-04-28)|La Gaceta 35585]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35585 (2021-04-28) - Nuevos servicios del SENAEH +9|La Gaceta 35585]]"
 paginas: "A. 7 - 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210428-35585/download"
@@ -21,7 +21,7 @@ huella: "1e9f91dfd074f837"
 | Tipo de acto | Acuerdo |
 | Número | STSS-124-2021 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35585 (2021-04-28)\|La Gaceta 35585]] del 2021-04-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35585 (2021-04-28) - Nuevos servicios del SENAEH +9\|La Gaceta 35585]] del 2021-04-28 |
 | Páginas | A. 7 - 9 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

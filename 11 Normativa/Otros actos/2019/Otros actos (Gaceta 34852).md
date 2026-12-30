@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34852
 gaceta_fecha: "2019-01-23"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34852 (2019-01-23)|La Gaceta 34852]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34852 (2019-01-23) - Ajuste salarial de empleados públicos +2|La Gaceta 34852]]"
 paginas: "A. 1 - 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190123-34852/download"
-extraido: "2026-11-15"
-huella: "ff9eff210cdd7a1c"
+extraido: "2026-12-28"
+huella: "f6c399bbef629326"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,13 +21,13 @@ huella: "ff9eff210cdd7a1c"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34852 (2019-01-23)\|La Gaceta 34852]] del 2019-01-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34852 (2019-01-23) - Ajuste salarial de empleados públicos +2\|La Gaceta 34852]] del 2019-01-23 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
 
-Públicos
+Secretaría de Infraestructura y Servicios Públicos
 
 ACUERDO 1241
 

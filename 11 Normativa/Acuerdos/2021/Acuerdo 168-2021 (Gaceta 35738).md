@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 168-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35738
 gaceta_fecha: "2021-10-05"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35738 (2021-10-05)|La Gaceta 35738]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35738 (2021-10-05) - Obligación de información a la SAPP +4|La Gaceta 35738]]"
 paginas: "A. 7 - 9"
 sumario: "Acuerdo Ministerial No. 168-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211005-35738/download"
@@ -21,7 +21,7 @@ huella: "1928a22cf83273a1"
 | Tipo de acto | Acuerdo |
 | Número | 168-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35738 (2021-10-05)\|La Gaceta 35738]] del 2021-10-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35738 (2021-10-05) - Obligación de información a la SAPP +4\|La Gaceta 35738]] del 2021-10-05 |
 | Páginas | A. 7 - 9 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 168-2021 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 500-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36358
 gaceta_fecha: "2023-10-14"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36358 (2023-10-14)|La Gaceta 36358]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36358 (2023-10-14) - Personalidad jurídica agua El Limonar|La Gaceta 36358]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 500-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231014-36358/download"
@@ -21,7 +21,7 @@ huella: "1f9430c430c0dc01"
 | Tipo de acto | Resolución |
 | Número | 500-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36358 (2023-10-14)\|La Gaceta 36358]] del 2023-10-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36358 (2023-10-14) - Personalidad jurídica agua El Limonar\|La Gaceta 36358]] del 2023-10-14 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 500-2023 |
 

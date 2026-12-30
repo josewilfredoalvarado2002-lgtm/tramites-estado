@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 14-2014"
 emisor: "No consta en la fuente"
 gaceta_numero: 33485
 gaceta_fecha: "2014-07-22"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33485 (2014-07-22)|La Gaceta 33485]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33485 (2014-07-22) - Préstamo del BCIE +12|La Gaceta 33485]]"
 paginas: "A. 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140722-33485/download"
@@ -21,7 +21,7 @@ huella: "a8ea68e49ad4c68c"
 | Tipo de acto | Acuerdo |
 | Número | 14-2014 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33485 (2014-07-22)\|La Gaceta 33485]] del 2014-07-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33485 (2014-07-22) - Préstamo del BCIE +12\|La Gaceta 33485]] del 2014-07-22 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

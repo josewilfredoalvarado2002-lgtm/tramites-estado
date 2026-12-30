@@ -6,12 +6,12 @@ titulo: "ACUERDO DE DONACIÓN No. 2260800"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 36504
 gaceta_fecha: "2024-04-09"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36504 (2024-04-09)|La Gaceta 36504]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36504 (2024-04-09) - Proyecto JICA de Residuos Sólidos|La Gaceta 36504]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo de Donación No. 2260800"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240409-36504/download"
-extraido: "2026-11-14"
-huella: "2ea0942e3bc1df65"
+extraido: "2026-12-28"
+huella: "408a3da74cc6d5e2"
 ---
 <!-- portal:inicio -->
 # ACUERDO DE DONACIÓN No. 2260800
@@ -21,7 +21,7 @@ huella: "2ea0942e3bc1df65"
 | Tipo de acto | Acuerdo |
 | Número | 2260800 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36504 (2024-04-09)\|La Gaceta 36504]] del 2024-04-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36504 (2024-04-09) - Proyecto JICA de Residuos Sólidos\|La Gaceta 36504]] del 2024-04-09 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo de Donación No. 2260800 |
 
@@ -29,7 +29,7 @@ huella: "2ea0942e3bc1df65"
 
 Para
 
-EL PROYECTO DE MEJORAMIENTO DE LA GESTIÓN DE RESIDUOS SÓLIDOS INFECCIOSOS Entre LA AGENCIA DE COOPERACIÓN INTERNACIONAL DEL JAPÓN Y EL GOBIERNO DE LA REPÚBLICA DE HONDURAS Fecha:10 de marzo de 2023 De conformidad con el Canje de Notas entre el Gobierno del Japón y el Gobierno de la República de Honduras de fecha 10 de marzo, 2023 referente a la cooperación económica japonesa que debe ser otorgada con miras a promover el AVANCE desarrollo económico y social de la República de Honduras (en adelante denominada “C/N”) y con las leyes, reglamentos y asignaciones presupuestarias de Japón, la Agencia de Cooperación Internacional del Japón (en adelante denominada “JICA”) y el Gobierno de la República de Honduras (en adelante denominado “Receptor”) han acordado celebrar el siguiente Acuerdo de Donación (en adelante denominado “ A/D”).
+EL PROYECTO DE MEJORAMIENTO DE LA GESTIÓN DE RESIDUOS SÓLIDOS INFECCIOSOS Entre LA AGENCIA DE COOPERACIÓN INTERNACIONAL DEL JAPÓN Y EL GOBIERNO DE LA REPÚBLICA DE HONDURAS Fecha:10 de marzo de 2023 De conformidad con el Canje de Notas entre el Gobierno del Japón y el Gobierno de la República de Honduras de fecha 10 de marzo, 2023 referente a la cooperación económica japonesa que debe ser otorgada con miras a promover el desarrollo económico y social de la República de Honduras (en adelante denominada “C/N”) y con las leyes, reglamentos y asignaciones presupuestarias de Japón, la Agencia de Cooperación Internacional del Japón (en adelante denominada “JICA”) y el Gobierno de la República de Honduras (en adelante denominado “Receptor”) han acordado celebrar el siguiente Acuerdo de Donación (en adelante denominado “ A/D”).
 
 #### Artículo 1
 

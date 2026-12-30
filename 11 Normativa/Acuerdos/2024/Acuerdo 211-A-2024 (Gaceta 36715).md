@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 211-A-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36715
 gaceta_fecha: "2024-12-14"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36715 (2024-12-14)|La Gaceta 36715]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36715 (2024-12-14) - Autorización de viaje +7|La Gaceta 36715]]"
 paginas: "A. 1"
 sumario: "Acuerdo Ejecutivo No. 211-A-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241214-36715/download"
@@ -21,7 +21,7 @@ huella: "b3008b2a586e7f51"
 | Tipo de acto | Acuerdo |
 | Número | 211-A-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36715 (2024-12-14)\|La Gaceta 36715]] del 2024-12-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36715 (2024-12-14) - Autorización de viaje +7\|La Gaceta 36715]] del 2024-12-14 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 211-A-2024 |
 

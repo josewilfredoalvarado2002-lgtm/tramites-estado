@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 131-2018."
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 34798
 gaceta_fecha: "2018-11-19"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34798 (2018-11-19)|La Gaceta 34798]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34798 (2018-11-19) - Licencias de importación de cebolla +1|La Gaceta 34798]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo número 131-2018Acuerdo Ministerial No. 132-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181119-34798/download"
@@ -21,7 +21,7 @@ huella: "a074e1ac981f5bd5"
 | Tipo de acto | Acuerdo |
 | Número | 131-2018 |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34798 (2018-11-19)\|La Gaceta 34798]] del 2018-11-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34798 (2018-11-19) - Licencias de importación de cebolla +1\|La Gaceta 34798]] del 2018-11-19 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo número 131-2018Acuerdo Ministerial No. 132-2018 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 022-2023"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF)"
 gaceta_numero: 36398
 gaceta_fecha: "2023-12-01"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36398 (2023-12-01)|La Gaceta 36398]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36398 (2023-12-01) - Delegaciones (3)|La Gaceta 36398]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 022-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231201-36398/download"
@@ -21,7 +21,7 @@ huella: "216f70e4c59d7252"
 | Tipo de acto | Acuerdo |
 | Número | 022-2023 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36398 (2023-12-01)\|La Gaceta 36398]] del 2023-12-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36398 (2023-12-01) - Delegaciones (3)\|La Gaceta 36398]] del 2023-12-01 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 022-2023 |
 

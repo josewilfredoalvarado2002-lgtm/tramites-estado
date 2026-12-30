@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 309-C-2015"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33796
 gaceta_fecha: "2015-07-31"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33796 (2015-07-31)|La Gaceta 33796]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33796 (2015-07-31) - Ascensos en la Policía Nacional +2|La Gaceta 33796]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. 309-C-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150731-33796/download"
@@ -21,7 +21,7 @@ huella: "dc6e581e38a8f21e"
 | Tipo de acto | Acuerdo |
 | Número | 309-C-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33796 (2015-07-31)\|La Gaceta 33796]] del 2015-07-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33796 (2015-07-31) - Ascensos en la Policía Nacional +2\|La Gaceta 33796]] del 2015-07-31 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 309-C-2015. |
 

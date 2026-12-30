@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 003-2019"
 emisor: "Secretaría de Recursos Humanos"
 gaceta_numero: 34888
 gaceta_fecha: "2019-03-06"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34888 (2019-03-06)|La Gaceta 34888]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34888 (2019-03-06) - Reglamento Ley de Maternidad y Paternidad +5|La Gaceta 34888]]"
 paginas: "A. 7"
 sumario: "Acuerdos Nos. 003-2019, 004-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190306-34888/download"
@@ -21,7 +21,7 @@ huella: "329e28d345f2ea42"
 | Tipo de acto | Acuerdo |
 | Número | 003-2019 |
 | Emisor | Secretaría de Recursos Humanos |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34888 (2019-03-06)\|La Gaceta 34888]] del 2019-03-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34888 (2019-03-06) - Reglamento Ley de Maternidad y Paternidad +5\|La Gaceta 34888]] del 2019-03-06 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 003-2019, 004-2019 |
 

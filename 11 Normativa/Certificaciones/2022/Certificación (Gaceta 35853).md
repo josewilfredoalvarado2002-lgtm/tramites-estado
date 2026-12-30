@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35853
 gaceta_fecha: "2022-02-19"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35853 (2022-02-19)|La Gaceta 35853]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35853 (2022-02-19) - Personalidad jurídica agua Lajas|La Gaceta 35853]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220219-35853/download"
@@ -21,7 +21,7 @@ huella: "864fbd8eb0facc38"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35853 (2022-02-19)\|La Gaceta 35853]] del 2022-02-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35853 (2022-02-19) - Personalidad jurídica agua Lajas\|La Gaceta 35853]] del 2022-02-19 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

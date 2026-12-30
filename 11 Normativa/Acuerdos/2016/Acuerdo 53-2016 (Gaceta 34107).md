@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 53-2016"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN YDESCENTRALIZACIÓN"
 gaceta_numero: 34107
 gaceta_fecha: "2016-08-09"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34107 (2016-08-09)|La Gaceta 34107]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34107 (2016-08-09) - Reglamento Ley Carrera Adm. Municipal +1|La Gaceta 34107]]"
 paginas: "A. 1 - 41"
 sumario: "Acuerdo Ejecutivo No. 53-2016; OTROS: Resolución No. 148-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160809-34107/download"
@@ -21,7 +21,7 @@ huella: "22e5eff286cccf01"
 | Tipo de acto | Acuerdo |
 | Número | 53-2016 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN YDESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34107 (2016-08-09)\|La Gaceta 34107]] del 2016-08-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34107 (2016-08-09) - Reglamento Ley Carrera Adm. Municipal +1\|La Gaceta 34107]] del 2016-08-09 |
 | Páginas | A. 1 - 41 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 53-2016; OTROS: Resolución No. 148-2016 |
 

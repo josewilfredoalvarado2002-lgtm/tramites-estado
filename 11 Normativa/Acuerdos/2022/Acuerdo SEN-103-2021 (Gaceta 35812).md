@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-103-2021"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 35812
 gaceta_fecha: "2022-01-03"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35812 (2022-01-03)|La Gaceta 35812]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35812 (2022-01-03) - Derogación de acuerdo de delegación +3|La Gaceta 35812]]"
 paginas: "A. 4 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220103-35812/download"
@@ -21,7 +21,7 @@ huella: "872b41ef9927fdff"
 | Tipo de acto | Acuerdo |
 | Número | SEN-103-2021 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35812 (2022-01-03)\|La Gaceta 35812]] del 2022-01-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35812 (2022-01-03) - Derogación de acuerdo de delegación +3\|La Gaceta 35812]] del 2022-01-03 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

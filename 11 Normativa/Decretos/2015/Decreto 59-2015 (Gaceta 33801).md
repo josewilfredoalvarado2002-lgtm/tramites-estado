@@ -6,7 +6,7 @@ titulo: "DECRETO No. 59-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33801
 gaceta_fecha: "2015-08-06"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33801 (2015-08-06)|La Gaceta 33801]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33801 (2015-08-06) - Reforma Código del Notariado +4|La Gaceta 33801]]"
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150806-33801/download"
@@ -21,7 +21,7 @@ huella: "8da3c1c96e3ed3f9"
 | Tipo de acto | Decreto |
 | Número | 59-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33801 (2015-08-06)\|La Gaceta 33801]] del 2015-08-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33801 (2015-08-06) - Reforma Código del Notariado +4\|La Gaceta 33801]] del 2015-08-06 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

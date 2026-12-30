@@ -6,12 +6,12 @@ titulo: "ACUERDO MINISTERIAL No. 0088-SE-2014"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33348
 gaceta_fecha: "2014-02-06"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33348 (2014-02-06)|La Gaceta 33348]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33348 (2014-02-06) - Adendum No. 3 de Educación +4|La Gaceta 33348]]"
 paginas: "A. 8 - 20"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140206-33348/download"
-extraido: "2026-11-15"
-huella: "9466430c232887b2"
+extraido: "2026-12-28"
+huella: "cb1781aa3cce6815"
 ---
 <!-- portal:inicio -->
 # ACUERDO MINISTERIAL No. 0088-SE-2014
@@ -21,7 +21,7 @@ huella: "9466430c232887b2"
 | Tipo de acto | Acuerdo |
 | Número | 0088-SE-2014 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33348 (2014-02-06)\|La Gaceta 33348]] del 2014-02-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33348 (2014-02-06) - Adendum No. 3 de Educación +4\|La Gaceta 33348]] del 2014-02-06 |
 | Páginas | A. 8 - 20 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
@@ -37,7 +37,7 @@ CONSIDERANDO: Que según Acuerdo Nº 1819- EP-92, de fecha 21 de diciembre de 19
 
 CONSIDERANDO: Que según acuerdo Nº. 1819- EP-92, de fecha 21 de diciembre de 1992, el Sistema de Educación Media a Distancia, se ampliará en forma progresiva a otros Centros Educativos Oficiales y a otras carreras y modalidades educativas que requiera el desarrollo económico y social del país, empleando para su desarrollo una metodología.
 
-CONSIDERANDO: Que según Acuerdo Nº 0020- SE-05, de fecha 10 de enero de 2005, que literalmente dice: Numeral 1: Modificar el numeral cinco (5) del Acuerdo Nº 1819-EP-92, de fecha 21 de diciembre de 1992, el que deberá leerse así: “El Sistema de Educación Media a Distancia, SEMED, se impartirá en los centro educativos Oficiales, Semioficiales y Privados del que emita la Secretaría de Educación posteriormente al presente acuerdo”.
+CONSIDERANDO: Que según Acuerdo Nº 0020- SE-05, de fecha 10 de enero de 2005, que literalmente dice: Numeral 1: Modificar el numeral cinco (5) del Acuerdo Nº 1819-EP-92, de fecha 21 de diciembre de 1992, el que deberá leerse así: “El Sistema de Educación Media a Distancia, SEMED, se impartirá en los centro educativos Oficiales, Semioficiales y Privados del país, que ofrezcan las condiciones pedagógicas exigidas por el Reglamento General de Educación Media, por las disposiciones que emita la Secretaría de Educación posteriormente al presente acuerdo”.
 
 CONSIDERANDO: Que este sistema de estudios, se basa en tres (3) principios fundamentales: Autoformación, Autodesarrollo y Autorrealización del estudiante, y para lograr la eficiencia y eficacia del proceso de enseñanza – aprendizaje, se utiliza una metodología especial y un sistema de evaluación de acuerdo con las características de la modalidad implementada y de la Normativa emitida por la Secretaría de Educación.
 

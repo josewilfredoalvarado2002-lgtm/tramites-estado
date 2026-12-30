@@ -6,12 +6,12 @@ titulo: "ACUERDO CREE-141-2025"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 37032
 gaceta_fecha: "2025-12-31"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37032 (2025-12-31)|La Gaceta 37032]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37032 (2025-12-31) - Reforma Reglamento Servicio Eléctrico +12|La Gaceta 37032]]"
 paginas: "A. 6 - 11"
 sumario: "Acuerdos CREE-124-2025, CREE-141-2025,CREE-165-2025, CREE-171-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251231-37032/download"
-extraido: "2026-11-14"
-huella: "2bd1177e07fb353f"
+extraido: "2026-12-28"
+huella: "dcfc30e5529d6d15"
 ---
 <!-- portal:inicio -->
 # ACUERDO CREE-141-2025
@@ -21,7 +21,7 @@ huella: "2bd1177e07fb353f"
 | Tipo de acto | Acuerdo |
 | Número | CREE-141-2025 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37032 (2025-12-31)\|La Gaceta 37032]] del 2025-12-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37032 (2025-12-31) - Reforma Reglamento Servicio Eléctrico +12\|La Gaceta 37032]] del 2025-12-31 |
 | Páginas | A. 6 - 11 |
 | Según el sumario de La Gaceta | Acuerdos CREE-124-2025, CREE-141-2025,CREE-165-2025, CREE-171-2025 |
 
@@ -85,9 +85,7 @@ Si el valor resultante de x fuese mayor que cero, el valor de la energía consum
 
 II. Cuando no existe medidor o esté dañado, incluyendo los casos de pérdida del Equipo de Medición al momento de realizar la lectura real posterior al período irregular en las situaciones descritas en el numeral anterior, la Empresa Distribuidora deberá utilizar la diferencia de lecturas, por un periodo de fiscalización de al menos quince (15) días corridos, posterior a la normalización del servicio, para calcular el valor de la energía consumida y no pagada.
 
-La Empresa Distribuidora calculará un patrón de consumo diario por medio de la expresión siguiente:
-
-𝛥𝛥𝛥𝛥𝛥𝛥𝛥𝛥 xd Patrón de consumo diario en kWh, Lf Lectura final del período de fiscalización en kWh, L0 Lectura inicial del período de fiscalización en kWh, ΔD Diferencia en días de la fecha de lectura final y la fecha de lectura inicial del periodo de fiscalización.
+La Empresa Distribuidora calculará un patrón de consumo diario por medio de la expresión siguiente: 𝑥𝑥𝑥𝑥𝑑𝑑𝑑𝑑= 𝐿𝐿𝐿𝐿𝑓𝑓𝑓𝑓−𝐿𝐿𝐿𝐿0 𝛥𝛥𝛥𝛥𝛥𝛥𝛥𝛥 xd Patrón de consumo diario en kWh, Lf Lectura final del período de fiscalización en kWh, L0 Lectura inicial del período de fiscalización en kWh, ΔD Diferencia en días de la fecha de lectura final y la fecha de lectura inicial del periodo de fiscalización.
 
 Luego, la Empresa Distribuidora calculará el patrón de consumo real para cada mes del período irregular por medio de la expresión siguiente: 𝑥𝑥𝑥𝑥𝑚𝑚𝑚𝑚= 𝑥𝑥𝑥𝑥𝑑𝑑𝑑𝑑× 𝑃𝑃𝑃𝑃𝐿𝐿𝐿𝐿𝑚𝑚𝑚𝑚 xm Patrón de consumo real correspondiente al mes m en kWh, PLm Período de lectura correspondiente al mes m en días.
 
@@ -107,7 +105,7 @@ Para efectos del cálculo de la energía consumida y no pagada, la Empresa Distr
 
 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼= 𝑖𝑖𝑖𝑖 𝑓𝑓𝑓𝑓𝑓 Id Corriente diaria en la conexión irregular en amperios (A), i Corriente instantánea medida en la conexión irregular en amperios (A), fh Factor horario de demanda correspondiente a la hora de la medición, el cual deberá ser tomado del Anexo del presente reglamento.
 
-Luego, la Empresa Distribuidora calculará el valor de la energía consumida y no pagada por medio de la expresión siguiente: 𝑥𝑥𝑥𝑥= 𝑛𝑛𝑛𝑛× 0.9 x Energía consumida y no pagada en kWh, Vj Voltaje encontrado de línea a neutro en la conexión irregular j en voltios (V), Idj Corriente diaria en la conexión irregular j en amperios (A), m Cantidad de conexiones irregulares encontradas, n Período de la situación irregular en días.
+Luego, la Empresa Distribuidora calculará el valor de la energía consumida y no pagada por medio de la expresión siguiente: 𝑥𝑥𝑥𝑥= 𝑛𝑛𝑛𝑛× 0.9 𝑥𝑥𝑥𝑥 = 𝑛𝑛𝑛𝑛× ෍𝐸𝐸𝐸𝐸𝑖𝑖𝑖𝑖 𝑖𝑖𝑖𝑖𝑖𝑖 1,000 × ෍ ൫𝑉𝑉𝑉𝑉𝑗𝑗𝑗𝑗× 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝑗𝑗𝑗𝑗൯ 𝑚𝑚𝑚𝑚 𝑗𝑗𝑗𝑗𝑗𝑗 x Energía consumida y no pagada en kWh, Vj Voltaje encontrado de línea a neutro en la conexión irregular j en voltios (V), Idj Corriente diaria en la conexión irregular j en amperios (A), m Cantidad de conexiones irregulares encontradas, n Período de la situación irregular en días.
 
 VI. Si se identifica una conexión irregular o una manipulación de los Equipos de Medición, en sus accesorios o acometida, no pudiendo aplicar los métodos anteriores, se utilizará la potencia instalada del banco de transformación correspondiente a la conexión y el cuadro vigente de Factores de Utilización del transformador, aprobado por la CREE, para obtener el valor de la energía consumida y no pagada utilizando la expresión siguiente: 𝑥𝑥𝑥𝑥 = 𝑛𝑛𝑛𝑛× 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶× 24 × 0.9 × 𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑓 x Patrón de consumo real en kWh, CT Capacidad nominal del transformador o banco de transformadores en kVA, fu Factor de Utilización, n Período de la situación irregular en días.
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 38-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32829
 gaceta_fecha: "2012-05-25"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32829 (2012-05-25)|La Gaceta 32829]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32829 (2012-05-25) - Ley Especial para la Depuración Policial +6|La Gaceta 32829]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos.: 38-2012, 39-2012,44-2012 , 45-2012 y 89-12 (LeyEspecial para la Depuración Policial)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120525-32829/download"
@@ -21,7 +21,7 @@ huella: "365a93c616a57b6e"
 | Tipo de acto | Decreto |
 | Número | 38-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32829 (2012-05-25)\|La Gaceta 32829]] del 2012-05-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32829 (2012-05-25) - Ley Especial para la Depuración Policial +6\|La Gaceta 32829]] del 2012-05-25 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos.: 38-2012, 39-2012,44-2012 , 45-2012 y 89-12 (LeyEspecial para la Depuración Policial) |
 

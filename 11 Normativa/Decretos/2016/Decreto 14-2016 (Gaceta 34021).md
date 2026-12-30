@@ -6,7 +6,7 @@ titulo: "DECRETO No. 14-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34021
 gaceta_fecha: "2016-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34021 (2016-04-30)|La Gaceta 34021]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34021 (2016-04-30) - Reforma Presupuesto General 2016 +1|La Gaceta 34021]]"
 paginas: "A. 14 - 16"
 sumario: "Decreto No. 14.-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160430-34021/download"
@@ -21,7 +21,7 @@ huella: "ac0eb93c6386eda5"
 | Tipo de acto | Decreto |
 | Número | 14-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34021 (2016-04-30)\|La Gaceta 34021]] del 2016-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34021 (2016-04-30) - Reforma Presupuesto General 2016 +1\|La Gaceta 34021]] del 2016-04-30 |
 | Páginas | A. 14 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 14.-2016 |
 

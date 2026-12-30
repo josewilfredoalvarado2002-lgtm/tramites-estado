@@ -6,7 +6,7 @@ titulo: "ACUERDO No.SCGG-00037-A-2019"
 emisor: "Secretaría de Coordinación General de Gobierno"
 gaceta_numero: 34886
 gaceta_fecha: "2019-03-04"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34886 (2019-03-04)|La Gaceta 34886]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34886 (2019-03-04) - Reglamento de Tasas por Servicios +2|La Gaceta 34886]]"
 paginas: "A. 53 - 64"
 sumario: "Acuerdo No. SCGG-00037-A-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190304-34886/download"
@@ -21,7 +21,7 @@ huella: "b8d7e0d96561e985"
 | Tipo de acto | Acuerdo |
 | Número | SCGG-00037-A-2019 |
 | Emisor | Secretaría de Coordinación General de Gobierno |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34886 (2019-03-04)\|La Gaceta 34886]] del 2019-03-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34886 (2019-03-04) - Reglamento de Tasas por Servicios +2\|La Gaceta 34886]] del 2019-03-04 |
 | Páginas | A. 53 - 64 |
 | Según el sumario de La Gaceta | Acuerdo No. SCGG-00037-A-2019 |
 

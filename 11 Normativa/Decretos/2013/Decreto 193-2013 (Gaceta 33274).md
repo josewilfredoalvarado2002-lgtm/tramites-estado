@@ -6,7 +6,7 @@ titulo: "DECRETO No. 193-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33274
 gaceta_fecha: "2013-11-09"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33274 (2013-11-09)|La Gaceta 33274]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33274 (2013-11-09) - ESNACIFOR convertida en Universidad|La Gaceta 33274]]"
 paginas: "A. 1 - 4"
 sumario: "193-2013 Decreta: Convertir la ESCUELA NACIONAL DE CIENCIAS FORESTALES(ESNACIFOR), de la ciudad de Siguatepeque, departamento de Comayagua, en UNIVERSIDAD DE CIENCIAS FORESTALES “UESNACIFOR”, como una Institución deEducación Superior del Estado, para el servicio público, sin fines de lucro, dedicada a laformación de profesionales de las Ciencias Forestales y afines."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131109-33274/download"
@@ -21,7 +21,7 @@ huella: "dcb868fa5633f610"
 | Tipo de acto | Decreto |
 | Número | 193-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33274 (2013-11-09)\|La Gaceta 33274]] del 2013-11-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33274 (2013-11-09) - ESNACIFOR convertida en Universidad\|La Gaceta 33274]] del 2013-11-09 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | 193-2013 Decreta: Convertir la ESCUELA NACIONAL DE CIENCIAS FORESTALES(ESNACIFOR), de la ciudad de Siguatepeque, departamento de Comayagua, en UNIVERSIDAD DE CIENCIAS FORESTALES “UESNACIFOR”, como una Institución deEducación Superior del Estado, para el servicio público, sin fines de lucro, dedicada a laformación de profesionales de las Ciencias Forestales y afines. |
 

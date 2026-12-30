@@ -6,7 +6,7 @@ titulo: "DECRETO No. 80-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34059
 gaceta_fecha: "2016-06-14"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34059 (2016-06-14)|La Gaceta 34059]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34059 (2016-06-14) - Ampliación presupuestaria del MP +2|La Gaceta 34059]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 80-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160614-34059/download"
@@ -21,7 +21,7 @@ huella: "37a78b5c2fd7247a"
 | Tipo de acto | Decreto |
 | Número | 80-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34059 (2016-06-14)\|La Gaceta 34059]] del 2016-06-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34059 (2016-06-14) - Ampliación presupuestaria del MP +2\|La Gaceta 34059]] del 2016-06-14 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 80-2016 |
 

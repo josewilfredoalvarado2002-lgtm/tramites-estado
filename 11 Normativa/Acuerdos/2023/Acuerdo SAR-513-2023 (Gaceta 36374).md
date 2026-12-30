@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-513-2023"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 36374
 gaceta_fecha: "2023-11-03"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36374 (2023-11-03)|La Gaceta 36374]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36374 (2023-11-03) - Reforma Estructura Organizacional del SAR +4|La Gaceta 36374]]"
 paginas: "A. 5 - 12"
 sumario: "Acuerdo Número SAR-513-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231103-36374/download"
@@ -21,7 +21,7 @@ huella: "a44e516d6168645b"
 | Tipo de acto | Acuerdo |
 | Número | SAR-513-2023 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36374 (2023-11-03)\|La Gaceta 36374]] del 2023-11-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36374 (2023-11-03) - Reforma Estructura Organizacional del SAR +4\|La Gaceta 36374]] del 2023-11-03 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Número SAR-513-2023 |
 

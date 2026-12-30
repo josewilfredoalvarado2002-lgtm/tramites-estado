@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 011A-2013"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 33240
 gaceta_fecha: "2013-09-27"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33240 (2013-09-27)|La Gaceta 33240]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33240 (2013-09-27) - Medalla de Oro por labor filantrópica +2|La Gaceta 33240]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdo No. 011A-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130927-33240/download"
@@ -21,7 +21,7 @@ huella: "85c3a3c4bb108223"
 | Tipo de acto | Acuerdo |
 | Número | 011A-2013 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33240 (2013-09-27)\|La Gaceta 33240]] del 2013-09-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33240 (2013-09-27) - Medalla de Oro por labor filantrópica +2\|La Gaceta 33240]] del 2013-09-27 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 011A-2013. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 008-2018"
 emisor: "Presidencia de la República"
 gaceta_numero: 34555
 gaceta_fecha: "2018-01-30"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34555 (2018-01-30)|La Gaceta 34555]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34555 (2018-01-30) - Reglamento Prestadores Serv. Ambientales +3|La Gaceta 34555]]"
 paginas: "A. 19"
 sumario: "Acuerdos Ejecutivos números 008-2018, 009-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180130-34555/download"
@@ -21,7 +21,7 @@ huella: "c909ff461640ac8d"
 | Tipo de acto | Acuerdo |
 | Número | 008-2018 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34555 (2018-01-30)\|La Gaceta 34555]] del 2018-01-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34555 (2018-01-30) - Reglamento Prestadores Serv. Ambientales +3\|La Gaceta 34555]] del 2018-01-30 |
 | Páginas | A. 19 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 008-2018, 009-2018 |
 

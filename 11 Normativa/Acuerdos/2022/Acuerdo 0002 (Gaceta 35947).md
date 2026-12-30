@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0002"
 emisor: "Secretaría de Infraestructura y Transporte"
 gaceta_numero: 35947
 gaceta_fecha: "2022-06-11"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35947 (2022-06-11)|La Gaceta 35947]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35947 (2022-06-11) - Delegación, Fundación Vivienda Social +1|La Gaceta 35947]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo 0002"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220611-35947/download"
@@ -21,7 +21,7 @@ huella: "29f0c7e684766eaf"
 | Tipo de acto | Acuerdo |
 | Número | 0002 |
 | Emisor | Secretaría de Infraestructura y Transporte |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35947 (2022-06-11)\|La Gaceta 35947]] del 2022-06-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35947 (2022-06-11) - Delegación, Fundación Vivienda Social +1\|La Gaceta 35947]] del 2022-06-11 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo 0002 |
 

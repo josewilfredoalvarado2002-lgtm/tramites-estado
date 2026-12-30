@@ -6,7 +6,7 @@ titulo: "ACUERDO No. FGAR-015-DSB-2019"
 emisor: "Ministerio Público"
 gaceta_numero: 35083
 gaceta_fecha: "2019-10-28"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35083 (2019-10-28)|La Gaceta 35083]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35083 (2019-10-28) - Financiamiento Banco Mundial 6401-HN +3|La Gaceta 35083]]"
 paginas: "A. 4 - 6"
 sumario: "Acuerdo No. FGAR-015-DSB-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191028-35083/download"
@@ -21,7 +21,7 @@ huella: "e72e9c595d839df2"
 | Tipo de acto | Acuerdo |
 | Número | FGAR-015-DSB-2019 |
 | Emisor | Ministerio Público |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35083 (2019-10-28)\|La Gaceta 35083]] del 2019-10-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35083 (2019-10-28) - Financiamiento Banco Mundial 6401-HN +3\|La Gaceta 35083]] del 2019-10-28 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Acuerdo No. FGAR-015-DSB-2019 |
 

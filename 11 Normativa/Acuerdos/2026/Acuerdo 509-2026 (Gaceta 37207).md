@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 509-2026"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 37207
 gaceta_fecha: "2026-07-30"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37207 (2026-07-30)|La Gaceta 37207]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37207 (2026-07-30) - Estructura Dirección General Presupuesto +1|La Gaceta 37207]]"
 paginas: "A. 1 - 13"
 sumario: "Acuerdo Número 509-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260730-37207/download"
@@ -21,7 +21,7 @@ huella: "3f324e50a6e106c5"
 | Tipo de acto | Acuerdo |
 | Número | 509-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37207 (2026-07-30)\|La Gaceta 37207]] del 2026-07-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37207 (2026-07-30) - Estructura Dirección General Presupuesto +1\|La Gaceta 37207]] del 2026-07-30 |
 | Páginas | A. 1 - 13 |
 | Según el sumario de La Gaceta | Acuerdo Número 509-2026 |
 

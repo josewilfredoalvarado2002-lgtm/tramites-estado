@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 019-2015"
 emisor: "No consta en la fuente"
 gaceta_numero: 33906
 gaceta_fecha: "2015-12-11"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33906 (2015-12-11)|La Gaceta 33906]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33906 (2015-12-11) - Política de Compras Públicas Sostenibles +1|La Gaceta 33906]]"
 paginas: "A. 7 - 20"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151211-33906/download"
@@ -21,7 +21,7 @@ huella: "829b2778afadf875"
 | Tipo de acto | Acuerdo |
 | Número | 019-2015 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33906 (2015-12-11)\|La Gaceta 33906]] del 2015-12-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33906 (2015-12-11) - Política de Compras Públicas Sostenibles +1\|La Gaceta 33906]] del 2015-12-11 |
 | Páginas | A. 7 - 20 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

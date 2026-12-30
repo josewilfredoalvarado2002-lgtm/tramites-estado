@@ -6,7 +6,7 @@ titulo: "DECRETO No. 260-2009"
 emisor: "Poder Legislativo"
 gaceta_numero: 32479
 gaceta_fecha: "2011-03-29"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32479 (2011-03-29)|La Gaceta 32479]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32479 (2011-03-29) - Reforma Disposiciones del Presupuesto +5|La Gaceta 32479]]"
 paginas: "A. 1 - 8"
 sumario: "Decretos Nos.: 260-2009, 7-2011 y 16-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110329-32479/download"
@@ -21,7 +21,7 @@ huella: "dd8ce64f7f57afbc"
 | Tipo de acto | Decreto |
 | Número | 260-2009 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32479 (2011-03-29)\|La Gaceta 32479]] del 2011-03-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32479 (2011-03-29) - Reforma Disposiciones del Presupuesto +5\|La Gaceta 32479]] del 2011-03-29 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decretos Nos.: 260-2009, 7-2011 y 16-2011. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 352-A-2015"
 emisor: "No consta en la fuente"
 gaceta_numero: 33971
 gaceta_fecha: "2016-02-27"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33971 (2016-02-27)|La Gaceta 33971]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33971 (2016-02-27) - Reintegros y licencias de personal +11|La Gaceta 33971]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdos Nos. 309-F-2015, 352-A-2015, 352-E-2015 484-2015, 492-C-2015, 505-2015, 515-2015, 516-A-2015, 525-2015, 526-2015, 11-C-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160227-33971/download"
@@ -21,7 +21,7 @@ huella: "dbaa54c823b66ef2"
 | Tipo de acto | Acuerdo |
 | Número | 352-A-2015 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33971 (2016-02-27)\|La Gaceta 33971]] del 2016-02-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33971 (2016-02-27) - Reintegros y licencias de personal +11\|La Gaceta 33971]] del 2016-02-27 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 309-F-2015, 352-A-2015, 352-E-2015 484-2015, 492-C-2015, 505-2015, 515-2015, 516-A-2015, 525-2015, 526-2015, 11-C-2016 |
 

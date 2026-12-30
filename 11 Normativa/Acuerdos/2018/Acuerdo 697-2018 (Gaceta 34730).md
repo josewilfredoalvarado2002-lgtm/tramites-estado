@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 697-2018"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34730
 gaceta_fecha: "2018-08-28"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34730 (2018-08-28)|La Gaceta 34730]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34730 (2018-08-28) - Lineamientos de Política Presupuestaria 2019|La Gaceta 34730]]"
 paginas: "A. 1 - 36"
 sumario: "Acuerdo Ejecutivo No. 697-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180828-34730/download"
@@ -21,7 +21,7 @@ huella: "a726cb0661f3986b"
 | Tipo de acto | Acuerdo |
 | Número | 697-2018 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34730 (2018-08-28)\|La Gaceta 34730]] del 2018-08-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34730 (2018-08-28) - Lineamientos de Política Presupuestaria 2019\|La Gaceta 34730]] del 2018-08-28 |
 | Páginas | A. 1 - 36 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 697-2018 |
 

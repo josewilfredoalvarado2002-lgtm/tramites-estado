@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-012-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33417
 gaceta_fecha: "2014-05-03"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33417 (2014-05-03)|La Gaceta 33417]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33417 (2014-05-03) - Reglamento de la Ley del Voluntariado +3|La Gaceta 33417]]"
 paginas: "A. 13 - 14"
 sumario: "PCM-012-2014 Decreta: Prorrogar el Decreto Ejecutivo No. PCM-011-2014, publicado en La Gaceta, Diario Oficial de la República, el 17 de enero de 2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140503-33417/download"
@@ -21,7 +21,7 @@ huella: "212a9af7d398f07d"
 | Tipo de acto | Decreto |
 | Número | PCM-012-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33417 (2014-05-03)\|La Gaceta 33417]] del 2014-05-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33417 (2014-05-03) - Reglamento de la Ley del Voluntariado +3\|La Gaceta 33417]] del 2014-05-03 |
 | Páginas | A. 13 - 14 |
 | Según el sumario de La Gaceta | PCM-012-2014 Decreta: Prorrogar el Decreto Ejecutivo No. PCM-011-2014, publicado en La Gaceta, Diario Oficial de la República, el 17 de enero de 2014. |
 

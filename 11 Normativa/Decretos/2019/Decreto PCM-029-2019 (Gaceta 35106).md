@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-029-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35106
 gaceta_fecha: "2019-11-23"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35106 (2019-11-23)|La Gaceta 35106]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35106 (2019-11-23) - Dirección General de Fideicomisos +1|La Gaceta 35106]]"
 paginas: "A. 4 - 8"
 sumario: "Decreto Ejecutivo número PCM-029-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191123-35106/download"
@@ -21,7 +21,7 @@ huella: "98ae1e9b4043cc75"
 | Tipo de acto | Decreto |
 | Número | PCM-029-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35106 (2019-11-23)\|La Gaceta 35106]] del 2019-11-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35106 (2019-11-23) - Dirección General de Fideicomisos +1\|La Gaceta 35106]] del 2019-11-23 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-029-2019 |
 

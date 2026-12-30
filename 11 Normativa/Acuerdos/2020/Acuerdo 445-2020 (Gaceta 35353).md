@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 445-2020"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35353
 gaceta_fecha: "2020-08-25"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35353 (2020-08-25)|La Gaceta 35353]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35353 (2020-08-25) - Reforma Ley del BANHPROVI +6|La Gaceta 35353]]"
 paginas: "A. 17 - 18"
 sumario: "Acuerdos Números 444-2020, 445-2020, 446-2020, 447-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200825-35353/download"
@@ -21,7 +21,7 @@ huella: "7ec883a1a1560bec"
 | Tipo de acto | Acuerdo |
 | Número | 445-2020 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35353 (2020-08-25)\|La Gaceta 35353]] del 2020-08-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35353 (2020-08-25) - Reforma Ley del BANHPROVI +6\|La Gaceta 35353]] del 2020-08-25 |
 | Páginas | A. 17 - 18 |
 | Según el sumario de La Gaceta | Acuerdos Números 444-2020, 445-2020, 446-2020, 447-2020 |
 

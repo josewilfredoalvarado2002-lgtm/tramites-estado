@@ -6,7 +6,7 @@ titulo: "DECRETO No.16-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36510
 gaceta_fecha: "2024-04-16"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36510 (2024-04-16)|La Gaceta 36510]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36510 (2024-04-16) - Ley Congreso Nacional Infantil|La Gaceta 36510]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 16-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240416-36510/download"
@@ -21,7 +21,7 @@ huella: "ba1ebe56b10cebaf"
 | Tipo de acto | Decreto |
 | Número | 16-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36510 (2024-04-16)\|La Gaceta 36510]] del 2024-04-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36510 (2024-04-16) - Ley Congreso Nacional Infantil\|La Gaceta 36510]] del 2024-04-16 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 16-2024 |
 

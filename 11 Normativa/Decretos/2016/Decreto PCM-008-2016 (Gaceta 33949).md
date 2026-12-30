@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NUMERO PCM-008-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33949
 gaceta_fecha: "2016-02-02"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33949 (2016-02-02)|La Gaceta 33949]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33949 (2016-02-02) - Emergencia sanitaria por el Zika +20|La Gaceta 33949]]"
 paginas: "A. 11 - 16"
 sumario: "Decreto Ejecutivo Número PCM-008-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160202-33949/download"
@@ -21,7 +21,7 @@ huella: "9e843b30184e7509"
 | Tipo de acto | Decreto |
 | Número | PCM-008-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33949 (2016-02-02)\|La Gaceta 33949]] del 2016-02-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33949 (2016-02-02) - Emergencia sanitaria por el Zika +20\|La Gaceta 33949]] del 2016-02-02 |
 | Páginas | A. 11 - 16 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-008-2016. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 12-2012"
 emisor: "Secretaría de Industria"
 gaceta_numero: 32777
 gaceta_fecha: "2012-03-20"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32777 (2012-03-20)|La Gaceta 32777]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32777 (2012-03-20) - Cambio de horario del INA +4|La Gaceta 32777]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdos Nos.: 04-2012, 09-2012, 12-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120320-32777/download"
@@ -21,7 +21,7 @@ huella: "13445b76daa20dea"
 | Tipo de acto | Acuerdo |
 | Número | 12-2012 |
 | Emisor | Secretaría de Industria |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32777 (2012-03-20)\|La Gaceta 32777]] del 2012-03-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32777 (2012-03-20) - Cambio de horario del INA +4\|La Gaceta 32777]] del 2012-03-20 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 04-2012, 09-2012, 12-2012. |
 

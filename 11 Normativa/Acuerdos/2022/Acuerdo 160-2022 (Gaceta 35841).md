@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 160-2022"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35841
 gaceta_fecha: "2022-02-05"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35841 (2022-02-05)|La Gaceta 35841]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35841 (2022-02-05) - Amnistía Vehicular +4|La Gaceta 35841]]"
 paginas: "A. 5"
 sumario: "Acuerdos números 160-2022, 161-2022, 162-2022, 163-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220205-35841/download"
@@ -21,7 +21,7 @@ huella: "0700ddd489dddd03"
 | Tipo de acto | Acuerdo |
 | Número | 160-2022 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35841 (2022-02-05)\|La Gaceta 35841]] del 2022-02-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35841 (2022-02-05) - Amnistía Vehicular +4\|La Gaceta 35841]] del 2022-02-05 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos números 160-2022, 161-2022, 162-2022, 163-2022 |
 

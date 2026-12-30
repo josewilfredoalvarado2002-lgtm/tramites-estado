@@ -6,7 +6,7 @@ titulo: "DECRETO No. 178-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35467
 gaceta_fecha: "2020-12-22"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35467 (2020-12-22)|La Gaceta 35467]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35467 (2020-12-22) - Reforma Decreto 148-2020, Reglas Fiscales +4|La Gaceta 35467]]"
 paginas: "A. 14 - 17"
 sumario: "Decretos Nos. 176-2020, 177-2020, 178-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201222-35467/download"
@@ -21,7 +21,7 @@ huella: "d894540439c483f3"
 | Tipo de acto | Decreto |
 | Número | 178-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35467 (2020-12-22)\|La Gaceta 35467]] del 2020-12-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35467 (2020-12-22) - Reforma Decreto 148-2020, Reglas Fiscales +4\|La Gaceta 35467]] del 2020-12-22 |
 | Páginas | A. 14 - 17 |
 | Según el sumario de La Gaceta | Decretos Nos. 176-2020, 177-2020, 178-2020 |
 

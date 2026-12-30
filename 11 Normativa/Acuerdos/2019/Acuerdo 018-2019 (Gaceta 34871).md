@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 018-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34871
 gaceta_fecha: "2019-02-14"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34871 (2019-02-14)|La Gaceta 34871]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34871 (2019-02-14) - Resolución COMIECO 405-2018 +1|La Gaceta 34871]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdo Ministerial No. 018-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190214-34871/download"
@@ -21,7 +21,7 @@ huella: "61fc2cf14f3600ba"
 | Tipo de acto | Acuerdo |
 | Número | 018-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34871 (2019-02-14)\|La Gaceta 34871]] del 2019-02-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34871 (2019-02-14) - Resolución COMIECO 405-2018 +1\|La Gaceta 34871]] del 2019-02-14 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 018-2019 |
 

@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "080-2014"
 titulo: "ACUERDO NUMERO 080-2014"
-emisor: "SECRETARÍA DE DESARROLLO E INCLUSIÓN SOCIAL"
+emisor: "Secretaría de Desarrollo e Inclusión Social"
 gaceta_numero: 33610
 gaceta_fecha: "2014-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33610 (2014-12-18)|La Gaceta 33610]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33610 (2014-12-18) - Presupuesto General 2015 +3|La Gaceta 33610]]"
 paginas: "A. 62 - 64"
 sumario: "Acuerdos Nos.: 025-2014 y 080-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141218-33610/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "1bd349ff8ebf58be"
 ---
 <!-- portal:inicio -->
@@ -20,8 +20,8 @@ huella: "1bd349ff8ebf58be"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 080-2014 |
-| Emisor | SECRETARÍA DE DESARROLLO E INCLUSIÓN SOCIAL |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33610 (2014-12-18)\|La Gaceta 33610]] del 2014-12-18 |
+| Emisor | Secretaría de Desarrollo e Inclusión Social |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33610 (2014-12-18) - Presupuesto General 2015 +3\|La Gaceta 33610]] del 2014-12-18 |
 | Páginas | A. 62 - 64 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 025-2014 y 080-2014. |
 

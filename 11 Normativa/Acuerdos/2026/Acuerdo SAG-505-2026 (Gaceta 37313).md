@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-505-2026"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG)"
 gaceta_numero: 37313
 gaceta_fecha: "2026-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37313 (2026-12-05)|La Gaceta 37313]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37313 (2026-12-05) - Reforma Contrato Tarjetas de Identidad +4|La Gaceta 37313]]"
 paginas: "A. 8 - 10"
 sumario: "Acuerdos Nos. SAG-490-2026, SAG-505-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261205-37313/download"
@@ -21,7 +21,7 @@ huella: "386304716737f716"
 | Tipo de acto | Acuerdo |
 | Número | SAG-505-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37313 (2026-12-05)\|La Gaceta 37313]] del 2026-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37313 (2026-12-05) - Reforma Contrato Tarjetas de Identidad +4\|La Gaceta 37313]] del 2026-12-05 |
 | Páginas | A. 8 - 10 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SAG-490-2026, SAG-505-2026 |
 

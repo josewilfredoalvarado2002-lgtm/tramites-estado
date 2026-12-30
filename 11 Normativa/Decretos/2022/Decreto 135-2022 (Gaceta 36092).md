@@ -6,7 +6,7 @@ titulo: "DECRETO No. 135-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36092
 gaceta_fecha: "2022-12-02"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36092 (2022-12-02)|La Gaceta 36092]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36092 (2022-12-02) - Préstamos BID y BCIE (2)|La Gaceta 36092]]"
 paginas: "A. 69 - 144"
 sumario: "Decretos Números 133-2022, 135-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221202-36092/download"
@@ -21,7 +21,7 @@ huella: "8a4391a5373d2efa"
 | Tipo de acto | Decreto |
 | Número | 135-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36092 (2022-12-02)\|La Gaceta 36092]] del 2022-12-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36092 (2022-12-02) - Préstamos BID y BCIE (2)\|La Gaceta 36092]] del 2022-12-02 |
 | Páginas | A. 69 - 144 |
 | Según el sumario de La Gaceta | Decretos Números 133-2022, 135-2022 |
 

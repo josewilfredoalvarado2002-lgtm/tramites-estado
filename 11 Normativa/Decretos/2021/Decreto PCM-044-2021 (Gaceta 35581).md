@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-044-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35581
 gaceta_fecha: "2021-04-24"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35581 (2021-04-24)|La Gaceta 35581]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35581 (2021-04-24) - Intervención del INPREMA +1|La Gaceta 35581]]"
 paginas: "A. 6 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210424-35581/download"
@@ -21,7 +21,7 @@ huella: "3b02f65ba52734e0"
 | Tipo de acto | Decreto |
 | Número | PCM-044-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35581 (2021-04-24)\|La Gaceta 35581]] del 2021-04-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35581 (2021-04-24) - Intervención del INPREMA +1\|La Gaceta 35581]] del 2021-04-24 |
 | Páginas | A. 6 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

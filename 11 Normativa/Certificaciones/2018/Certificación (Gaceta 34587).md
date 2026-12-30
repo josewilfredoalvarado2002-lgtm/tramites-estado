@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34587
 gaceta_fecha: "2018-03-08"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34587 (2018-03-08)|La Gaceta 34587]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34587 (2018-03-08) - Delegación de firmas +1|La Gaceta 34587]]"
 paginas: "A. 2 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180308-34587/download"
@@ -21,7 +21,7 @@ huella: "695ab32a33f96cdd"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34587 (2018-03-08)\|La Gaceta 34587]] del 2018-03-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34587 (2018-03-08) - Delegación de firmas +1\|La Gaceta 34587]] del 2018-03-08 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

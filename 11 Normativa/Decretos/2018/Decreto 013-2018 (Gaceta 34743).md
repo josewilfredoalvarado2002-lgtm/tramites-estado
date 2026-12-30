@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 013-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34743
 gaceta_fecha: "2018-09-12"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34743 (2018-09-12)|La Gaceta 34743]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34743 (2018-09-12) - Reforma Decreto 36-2018, sesiones +7|La Gaceta 34743]]"
 paginas: "A. 13 - 15"
 sumario: "Decretos Ejecutivos números 013-2018, PCM- 040-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180912-34743/download"
@@ -21,7 +21,7 @@ huella: "683478786e0960e6"
 | Tipo de acto | Decreto |
 | Número | 013-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34743 (2018-09-12)\|La Gaceta 34743]] del 2018-09-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34743 (2018-09-12) - Reforma Decreto 36-2018, sesiones +7\|La Gaceta 34743]] del 2018-09-12 |
 | Páginas | A. 13 - 15 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números 013-2018, PCM- 040-2018. |
 

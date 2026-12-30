@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO IHTT-001-2020"
 emisor: "Instituto Hondureño del Transporte Terrestre"
 gaceta_numero: 35482
 gaceta_fecha: "2021-01-09"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35482 (2021-01-09)|La Gaceta 35482]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35482 (2021-01-09) - Reforma Decreto PCM-111-2020, Transparencia +3|La Gaceta 35482]]"
 paginas: "A. 19 - 20"
 sumario: "Acuerdo Ejecutivo número IHTT-001-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210109-35482/download"
@@ -21,7 +21,7 @@ huella: "82aeae7af9345f81"
 | Tipo de acto | Acuerdo |
 | Número | IHTT-001-2020 |
 | Emisor | Instituto Hondureño del Transporte Terrestre |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35482 (2021-01-09)\|La Gaceta 35482]] del 2021-01-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35482 (2021-01-09) - Reforma Decreto PCM-111-2020, Transparencia +3\|La Gaceta 35482]] del 2021-01-09 |
 | Páginas | A. 19 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número IHTT-001-2020 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33542
 gaceta_fecha: "2014-09-27"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33542 (2014-09-27)|La Gaceta 33542]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33542 (2014-09-27) - Personalidad jurídica agua Alto de Guaruma|La Gaceta 33542]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140927-33542/download"
@@ -21,7 +21,7 @@ huella: "eea8d3e88e855dd4"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33542 (2014-09-27)\|La Gaceta 33542]] del 2014-09-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33542 (2014-09-27) - Personalidad jurídica agua Alto de Guaruma\|La Gaceta 33542]] del 2014-09-27 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

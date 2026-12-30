@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 002-2021"
 emisor: "Presidencia de la República"
 gaceta_numero: 35502
 gaceta_fecha: "2021-01-30"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35502 (2021-01-30)|La Gaceta 35502]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35502 (2021-01-30) - Reforma Reglamento Carrera Penitenciaria +2|La Gaceta 35502]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo número 002-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210130-35502/download"
@@ -21,7 +21,7 @@ huella: "08ff2ebc63036a74"
 | Tipo de acto | Acuerdo |
 | Número | 002-2021 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35502 (2021-01-30)\|La Gaceta 35502]] del 2021-01-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35502 (2021-01-30) - Reforma Reglamento Carrera Penitenciaria +2\|La Gaceta 35502]] del 2021-01-30 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 002-2021 |
 

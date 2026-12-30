@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO OO2-2017"
 emisor: "COMISIÓN DE TRANSICIÓN DEL SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA (SENASA)"
 gaceta_numero: 34271
 gaceta_fecha: "2017-02-20"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34271 (2017-02-20)|La Gaceta 34271]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34271 (2017-02-20) - Reglamento Consejo Directivo del SENASA|La Gaceta 34271]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Número OO2-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170220-34271/download"
@@ -21,7 +21,7 @@ huella: "83d540e1a7fdae20"
 | Tipo de acto | Acuerdo |
 | Número | OO2-2017 |
 | Emisor | COMISIÓN DE TRANSICIÓN DEL SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA (SENASA) |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34271 (2017-02-20)\|La Gaceta 34271]] del 2017-02-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34271 (2017-02-20) - Reglamento Consejo Directivo del SENASA\|La Gaceta 34271]] del 2017-02-20 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Número OO2-2017 |
 

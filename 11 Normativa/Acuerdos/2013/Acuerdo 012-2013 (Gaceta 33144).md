@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 012-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33144
 gaceta_fecha: "2013-06-07"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33144 (2013-06-07)|La Gaceta 33144]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33144 (2013-06-07) - Ley Servicio Diplomático y Consular +4|La Gaceta 33144]]"
 paginas: "A. 26 - 28"
 sumario: "80-2013 Decreta: LEY DE SERVICIO DIPLOMÁTICO Y CONSULAR DE HONDURAS. PODER EJECUTIVO: Decreto Ejecutivo Número: 011-2013 yAcuerdo Ejecutivo No. 012-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130607-33144/download"
@@ -21,7 +21,7 @@ huella: "87ed69d4c7a91051"
 | Tipo de acto | Acuerdo |
 | Número | 012-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33144 (2013-06-07)\|La Gaceta 33144]] del 2013-06-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33144 (2013-06-07) - Ley Servicio Diplomático y Consular +4\|La Gaceta 33144]] del 2013-06-07 |
 | Páginas | A. 26 - 28 |
 | Según el sumario de La Gaceta | 80-2013 Decreta: LEY DE SERVICIO DIPLOMÁTICO Y CONSULAR DE HONDURAS. PODER EJECUTIVO: Decreto Ejecutivo Número: 011-2013 yAcuerdo Ejecutivo No. 012-2013 |
 

@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 35573
 gaceta_fecha: "2021-04-16"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35573 (2021-04-16)|La Gaceta 35573]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35573 (2021-04-16) - Norma Técnica de Fideicomisos Públicos +2|La Gaceta 35573]]"
 paginas: "A. 1 - 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210416-35573/download"
-extraido: "2026-11-14"
-huella: "a4c02273a3bd470f"
+extraido: "2026-12-28"
+huella: "a7602d611be7519e"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,7 +21,7 @@ huella: "a4c02273a3bd470f"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35573 (2021-04-16)\|La Gaceta 35573]] del 2021-04-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35573 (2021-04-16) - Norma Técnica de Fideicomisos Públicos +2\|La Gaceta 35573]] del 2021-04-16 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
@@ -187,7 +187,7 @@ Artículo 15: Funciones del Comité Técnico. Las funciones del comité técnico
 
 Artículo 16: Registro de la información de ejecución registrar en el Sistema de Administración Financiera Integrada (SIAFI) las operaciones derivadas de los contratos de Fideicomiso suscritos, de conformidad con los procedimientos que al efecto defina la Secretaría de Estado en el Despacho de Finanzas y lo que dispongan las Normas de Ejecución Presupuestaria. El registro de la ejecución presupuestaria debe diferenciar entre los fideicomisos que estén ejecutando actividades con recursos recibidos en periodos anteriores y los que ejecuten actividades financiadas con recursos recibidos en el periodo presupuestario en ejecución.
 
-Todas las instituciones del Sector Público que hayan constituido Fideicomisos en Ejercicios Fiscales anteriores deberán realizar la correspondiente liquidación de los República. Los fiduciarios y los fideicomisarios estarán obligados a proporcionar la información debidamente organizada según las clasificaciones que se requieran a los efectos del debido registro presupuestario, incluyendo lo relativo a la clasificación económica La oportuna generación y registro presupuestario de las actividades de los fideicomisos públicos será responsabilidad de los fideicomisarios, fiduciarios y fideicomitentes según los procedimientos que al efecto defina la Secretaría de Estado en el Despacho de Finanzas,
+Todas las instituciones del Sector Público que hayan constituido Fideicomisos en Ejercicios Fiscales anteriores deberán realizar la correspondiente liquidación de los fondos fideicometidos, a la Contaduría General de la República. Los fiduciarios y los fideicomisarios estarán obligados a proporcionar la información debidamente organizada según las clasificaciones que se requieran a los efectos del debido registro presupuestario, incluyendo lo relativo a la clasificación económica La oportuna generación y registro presupuestario de las actividades de los fideicomisos públicos será responsabilidad de los fideicomisarios, fiduciarios y fideicomitentes según los procedimientos que al efecto defina la Secretaría de Estado en el Despacho de Finanzas,
 
 #### Artículo 17
 
@@ -201,7 +201,7 @@ Los procesos de adquisiciones y contratación de bienes, suministros, obras y se
 
 #### Artículo 19
 
-Artículo 19: Prohibiciones. Además de las prohibiciones generales establecidas en el Código de Comercio y las normas de la Comisión Nacional de Bancos y Seguros, Comité Técnico establecer todo tipo de relaciones con oferentes o proveedores, que mantengan algún grado de vinculación por consanguinidad o afinidad hasta el tercer grado, inclusive de parentesco con directores de la Junta Directiva, miembros de los comités, personal gerencial y administrativo del Banco Fiduciario, así como de las demás empresas que conformen su conglomerado financiero.
+Artículo 19: Prohibiciones. Además de las prohibiciones generales establecidas en el Código de Comercio y las normas de la Comisión Nacional de Bancos y Seguros, se prohíbe al fiduciario y a todos los miembros del Comité Técnico establecer todo tipo de relaciones con oferentes o proveedores, que mantengan algún grado de vinculación por consanguinidad o afinidad hasta el tercer grado, inclusive de parentesco con directores de la Junta Directiva, miembros de los comités, personal gerencial y administrativo del Banco Fiduciario, así como de las demás empresas que conformen su conglomerado financiero.
 
 #### Artículo 20
 
@@ -259,7 +259,11 @@ Además de las establecidas en el artículo 1061 del Código de Comercio y en la
 
 \2) Por haberse cumplido o resultar inalcanzable el objetivo del mismo.
 
-\3) Por la necesidad del fideicomitente de redirigir los recursos programados inicialmente para el fideicomiso en atención a situaciones de emergencia concrete la liquidación de un fideicomiso, el fiduciario, deberá preparar un informe final que resuma los resultados alcanzados con la operación del fideicomiso y un reporte de las cuentas que estuvieren pendientes de liquidación, si las hubiere, el cual deberá ser aprobado por la autoridad superior de la institución pública fideicomitente y presentado a la Dirección General de Fideicomisos. En el caso de fideicomisos de inversión, se deberá completar en el Sistema Nacional de Inversión Pública la información relativa al cierre de proyectos.
+\3) Por la necesidad del fideicomitente de redirigir los recursos programados inicialmente para el fideicomiso en atención a situaciones de emergencia
+
+#### Artículo 26
+
+Artículo 26: Informe final del fideicomiso. Cuando se concrete la liquidación de un fideicomiso, el fiduciario, deberá preparar un informe final que resuma los resultados alcanzados con la operación del fideicomiso y un reporte de las cuentas que estuvieren pendientes de liquidación, si las hubiere, el cual deberá ser aprobado por la autoridad superior de la institución pública fideicomitente y presentado a la Dirección General de Fideicomisos. En el caso de fideicomisos de inversión, se deberá completar en el Sistema Nacional de Inversión Pública la información relativa al cierre de proyectos.
 
 CAPÍTULO VI DISPOSICIONES FINALES
 

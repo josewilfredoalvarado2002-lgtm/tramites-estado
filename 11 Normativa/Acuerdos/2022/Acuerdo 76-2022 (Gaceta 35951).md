@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 76-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35951
 gaceta_fecha: "2022-06-16"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35951 (2022-06-16)|La Gaceta 35951]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35951 (2022-06-16) - Reforma Ley de Protección Movimiento Scout +4|La Gaceta 35951]]"
 paginas: "A. 7"
 sumario: "Acuerdos Ejecutivos Nos. 76-2022, 269-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220616-35951/download"
@@ -21,7 +21,7 @@ huella: "feb1c5061fe65fea"
 | Tipo de acto | Acuerdo |
 | Número | 76-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35951 (2022-06-16)\|La Gaceta 35951]] del 2022-06-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35951 (2022-06-16) - Reforma Ley de Protección Movimiento Scout +4\|La Gaceta 35951]] del 2022-06-16 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 76-2022, 269-2022 |
 

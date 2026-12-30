@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 052-2017"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 34301
 gaceta_fecha: "2017-03-28"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34301 (2017-03-28)|La Gaceta 34301]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34301 (2017-03-28) - Contratos de consultoría en emergencia (7)|La Gaceta 34301]]"
 paginas: "A. 9 - 11"
 sumario: "Acuerdos números 049-2017, 050-2017, 051-2017, 052-2017, 053-2017, 054-2017, 055-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170328-34301/download"
@@ -21,7 +21,7 @@ huella: "8a9f2ad4afdea6ce"
 | Tipo de acto | Acuerdo |
 | Número | 052-2017 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34301 (2017-03-28)\|La Gaceta 34301]] del 2017-03-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34301 (2017-03-28) - Contratos de consultoría en emergencia (7)\|La Gaceta 34301]] del 2017-03-28 |
 | Páginas | A. 9 - 11 |
 | Según el sumario de La Gaceta | Acuerdos números 049-2017, 050-2017, 051-2017, 052-2017, 053-2017, 054-2017, 055-2017 |
 

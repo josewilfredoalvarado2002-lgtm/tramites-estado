@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DGRP-DG-IP-034-2021"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 35744
 gaceta_fecha: "2021-10-11"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35744 (2021-10-11)|La Gaceta 35744]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35744 (2021-10-11) - Ampliación de funciones delegadas +1|La Gaceta 35744]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo No. DGRP-DG-IP-034-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211011-35744/download"
@@ -21,7 +21,7 @@ huella: "ee78b22765c2c092"
 | Tipo de acto | Acuerdo |
 | Número | DGRP-DG-IP-034-2021 |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35744 (2021-10-11)\|La Gaceta 35744]] del 2021-10-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35744 (2021-10-11) - Ampliación de funciones delegadas +1\|La Gaceta 35744]] del 2021-10-11 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. DGRP-DG-IP-034-2021 |
 

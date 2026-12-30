@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 005-2017"
 emisor: "Instituto Nacional del Diabético"
 gaceta_numero: 35801
 gaceta_fecha: "2021-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35801 (2021-12-18)|La Gaceta 35801]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35801 (2021-12-18) - Reglamento Ley del Instituto del Diabético +5|La Gaceta 35801]]"
 paginas: "A. 1 - 14"
 sumario: "Acuerdo Ejecutivo No. 005-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211218-35801/download"
@@ -21,7 +21,7 @@ huella: "43667fd99ef2f2ff"
 | Tipo de acto | Acuerdo |
 | Número | 005-2017 |
 | Emisor | Instituto Nacional del Diabético |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35801 (2021-12-18)\|La Gaceta 35801]] del 2021-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35801 (2021-12-18) - Reglamento Ley del Instituto del Diabético +5\|La Gaceta 35801]] del 2021-12-18 |
 | Páginas | A. 1 - 14 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 005-2017 |
 

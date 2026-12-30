@@ -6,7 +6,7 @@ titulo: "DECRETO No. 120-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34895
 gaceta_fecha: "2019-03-14"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34895 (2019-03-14)|La Gaceta 34895]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34895 (2019-03-14) - Reglamento del Comité de Control Interno, SAG +3|La Gaceta 34895]]"
 paginas: "A. 9 - 10"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190314-34895/download"
@@ -21,7 +21,7 @@ huella: "5dcb4b766b5ec4f5"
 | Tipo de acto | Decreto |
 | Número | 120-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34895 (2019-03-14)\|La Gaceta 34895]] del 2019-03-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34895 (2019-03-14) - Reglamento del Comité de Control Interno, SAG +3\|La Gaceta 34895]] del 2019-03-14 |
 | Páginas | A. 9 - 10 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

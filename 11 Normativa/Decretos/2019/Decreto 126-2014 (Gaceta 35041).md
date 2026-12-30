@@ -6,7 +6,7 @@ titulo: "DECRETO No. 126-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 35041
 gaceta_fecha: "2019-09-05"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35041 (2019-09-05)|La Gaceta 35041]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35041 (2019-09-05) - Contrato 055-2010, eólico Chinchayote|La Gaceta 35041]]"
 paginas: "A. 1 - 52"
 sumario: "Decreto No. 126-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190905-35041/download"
@@ -21,7 +21,7 @@ huella: "2e0c559a8195eb17"
 | Tipo de acto | Decreto |
 | Número | 126-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35041 (2019-09-05)\|La Gaceta 35041]] del 2019-09-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35041 (2019-09-05) - Contrato 055-2010, eólico Chinchayote\|La Gaceta 35041]] del 2019-09-05 |
 | Páginas | A. 1 - 52 |
 | Según el sumario de La Gaceta | Decreto No. 126-2014 |
 

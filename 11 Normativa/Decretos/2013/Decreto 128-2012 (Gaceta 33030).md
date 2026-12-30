@@ -6,7 +6,7 @@ titulo: "DECRETO No. 128-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33030
 gaceta_fecha: "2013-01-21"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33030 (2013-01-21)|La Gaceta 33030]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33030 (2013-01-21) - Contrata de aguas Río Cuaca|La Gaceta 33030]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130121-33030/download"
@@ -21,7 +21,7 @@ huella: "c81074ade611aa9e"
 | Tipo de acto | Decreto |
 | Número | 128-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33030 (2013-01-21)\|La Gaceta 33030]] del 2013-01-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33030 (2013-01-21) - Contrata de aguas Río Cuaca\|La Gaceta 33030]] del 2013-01-21 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

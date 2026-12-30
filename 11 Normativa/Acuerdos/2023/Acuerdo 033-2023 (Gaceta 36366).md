@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 033-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE"
 gaceta_numero: 36366
 gaceta_fecha: "2023-10-25"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36366 (2023-10-25)|La Gaceta 36366]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36366 (2023-10-25) - Banco de Préstamo, Las Lomas-El Jicarito|La Gaceta 36366]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial No. 033-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231025-36366/download"
@@ -21,7 +21,7 @@ huella: "5365526be30fafa3"
 | Tipo de acto | Acuerdo |
 | Número | 033-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36366 (2023-10-25)\|La Gaceta 36366]] del 2023-10-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36366 (2023-10-25) - Banco de Préstamo, Las Lomas-El Jicarito\|La Gaceta 36366]] del 2023-10-25 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 033-2023 |
 

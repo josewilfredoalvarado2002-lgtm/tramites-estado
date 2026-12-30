@@ -6,7 +6,7 @@ titulo: "DECRETO No. 95-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35231
 gaceta_fecha: "2020-04-21"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35231 (2020-04-21)|La Gaceta 35231]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35231 (2020-04-21) - Crédito al Gobierno con fondos Stand-By +6|La Gaceta 35231]]"
 paginas: "A. 30 - 32"
 sumario: "Decreto No. 95-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200421-35231/download"
@@ -21,7 +21,7 @@ huella: "69e9ec665e96e1c4"
 | Tipo de acto | Decreto |
 | Número | 95-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35231 (2020-04-21)\|La Gaceta 35231]] del 2020-04-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35231 (2020-04-21) - Crédito al Gobierno con fondos Stand-By +6\|La Gaceta 35231]] del 2020-04-21 |
 | Páginas | A. 30 - 32 |
 | Según el sumario de La Gaceta | Decreto No. 95-2019 |
 

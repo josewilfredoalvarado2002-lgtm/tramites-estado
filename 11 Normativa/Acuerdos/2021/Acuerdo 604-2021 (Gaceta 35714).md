@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 604-2021"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 35714
 gaceta_fecha: "2021-09-10"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35714 (2021-09-10)|La Gaceta 35714]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35714 (2021-09-10) - Interpretación Decreto 8-2020 +5|La Gaceta 35714]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdos Nos. 601-2021, 603-2021, 604-2021, 607-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210910-35714/download"
@@ -21,7 +21,7 @@ huella: "e432c91a7711b838"
 | Tipo de acto | Acuerdo |
 | Número | 604-2021 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35714 (2021-09-10)\|La Gaceta 35714]] del 2021-09-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35714 (2021-09-10) - Interpretación Decreto 8-2020 +5\|La Gaceta 35714]] del 2021-09-10 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 601-2021, 603-2021, 604-2021, 607-2021 |
 

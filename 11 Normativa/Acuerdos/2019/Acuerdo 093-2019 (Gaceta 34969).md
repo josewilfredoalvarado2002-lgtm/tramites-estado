@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 093-2019"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 34969
 gaceta_fecha: "2019-06-13"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34969 (2019-06-13)|La Gaceta 34969]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34969 (2019-06-13) - Sesión del Congreso en sede temporal +2|La Gaceta 34969]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ejecutivo No. 093-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190613-34969/download"
@@ -21,7 +21,7 @@ huella: "e1e17ce5b60c93f9"
 | Tipo de acto | Acuerdo |
 | Número | 093-2019 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34969 (2019-06-13)\|La Gaceta 34969]] del 2019-06-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34969 (2019-06-13) - Sesión del Congreso en sede temporal +2\|La Gaceta 34969]] del 2019-06-13 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 093-2019 |
 

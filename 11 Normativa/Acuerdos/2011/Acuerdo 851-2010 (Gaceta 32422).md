@@ -6,7 +6,7 @@ titulo: "ACUERDO Nº. 851-2010"
 emisor: "Secretaría de Recursos Naturales y Ambiente"
 gaceta_numero: 32422
 gaceta_fecha: "2011-01-21"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32422 (2011-01-21)|La Gaceta 32422]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32422 (2011-01-21) - Reglamento Ley Alianza Público-Privada +9|La Gaceta 32422]]"
 paginas: "A. 25"
 sumario: "Acuerdos Nos.: 851-2010, 889-2010 y 1715-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110121-32422/download"
@@ -21,7 +21,7 @@ huella: "4567d8798ec5aa25"
 | Tipo de acto | Acuerdo |
 | Número | 851-2010 |
 | Emisor | Secretaría de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32422 (2011-01-21)\|La Gaceta 32422]] del 2011-01-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32422 (2011-01-21) - Reglamento Ley Alianza Público-Privada +9\|La Gaceta 32422]] del 2011-01-21 |
 | Páginas | A. 25 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 851-2010, 889-2010 y 1715-2010. |
 

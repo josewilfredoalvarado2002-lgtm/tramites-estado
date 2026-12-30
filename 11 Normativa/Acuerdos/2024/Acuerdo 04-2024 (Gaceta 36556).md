@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 04-2024"
 emisor: "Consejo Nacional Electoral CNE"
 gaceta_numero: 36556
 gaceta_fecha: "2024-06-10"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36556 (2024-06-10)|La Gaceta 36556]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36556 (2024-06-10) - Licitación Privada, soporte ORACLE del CNE +3|La Gaceta 36556]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdos Nos. 01-2024, 02-2024,03-2024, 04-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240610-36556/download"
@@ -21,7 +21,7 @@ huella: "65bd26bd369c9b0d"
 | Tipo de acto | Acuerdo |
 | Número | 04-2024 |
 | Emisor | Consejo Nacional Electoral CNE |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36556 (2024-06-10)\|La Gaceta 36556]] del 2024-06-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36556 (2024-06-10) - Licitación Privada, soporte ORACLE del CNE +3\|La Gaceta 36556]] del 2024-06-10 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 01-2024, 02-2024,03-2024, 04-2024 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34591
 gaceta_fecha: "2018-03-13"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34591 (2018-03-13)|La Gaceta 34591]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34591 (2018-03-13) - Delegación en Oficial Jurídico +2|La Gaceta 34591]]"
 paginas: "A. 3 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180313-34591/download"
@@ -21,7 +21,7 @@ huella: "c2817cacd0c0f1a5"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34591 (2018-03-13)\|La Gaceta 34591]] del 2018-03-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34591 (2018-03-13) - Delegación en Oficial Jurídico +2\|La Gaceta 34591]] del 2018-03-13 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

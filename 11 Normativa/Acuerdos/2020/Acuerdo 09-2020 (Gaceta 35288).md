@@ -6,7 +6,7 @@ titulo: "ACUERDO No.09/2020.- Sesión No.3842 del 18 de junio de 2020.-"
 emisor: "BANCO CENTRAL DE HONDURAS"
 gaceta_numero: 35288
 gaceta_fecha: "2020-06-19"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35288 (2020-06-19)|La Gaceta 35288]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35288 (2020-06-19) - Reforma Reglamento Valores Gubernamentales|La Gaceta 35288]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo No. 09/2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200619-35288/download"
@@ -21,7 +21,7 @@ huella: "bc1b57f5316a8c15"
 | Tipo de acto | Acuerdo |
 | Número | 09/2020 |
 | Emisor | BANCO CENTRAL DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35288 (2020-06-19)\|La Gaceta 35288]] del 2020-06-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35288 (2020-06-19) - Reforma Reglamento Valores Gubernamentales\|La Gaceta 35288]] del 2020-06-19 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 09/2020 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35155
 gaceta_fecha: "2020-01-22"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35155 (2020-01-22)|La Gaceta 35155]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35155 (2020-01-22) - Delegación en Subcomisionado de COPECO +1|La Gaceta 35155]]"
 paginas: "A. 2 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200122-35155/download"
@@ -21,7 +21,7 @@ huella: "bb89f30071709406"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35155 (2020-01-22)\|La Gaceta 35155]] del 2020-01-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35155 (2020-01-22) - Delegación en Subcomisionado de COPECO +1\|La Gaceta 35155]] del 2020-01-22 |
 | Páginas | A. 2 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

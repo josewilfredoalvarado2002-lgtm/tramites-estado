@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 80-2021"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35639
 gaceta_fecha: "2021-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35639 (2021-06-26)|La Gaceta 35639]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35639 (2021-06-26) - Nombramientos y cancelaciones (6)|La Gaceta 35639]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdos Nos. 69-2021, 71-2021, 73-2021, 74-2021, 78-2021, 80-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210626-35639/download"
@@ -21,7 +21,7 @@ huella: "7895c865a71bafb8"
 | Tipo de acto | Acuerdo |
 | Número | 80-2021 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35639 (2021-06-26)\|La Gaceta 35639]] del 2021-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35639 (2021-06-26) - Nombramientos y cancelaciones (6)\|La Gaceta 35639]] del 2021-06-26 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 69-2021, 71-2021, 73-2021, 74-2021, 78-2021, 80-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 54-2021"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35649
 gaceta_fecha: "2021-07-07"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35649 (2021-07-07)|La Gaceta 35649]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35649 (2021-07-07) - Comité Técnico Legal de Aduanas +4|La Gaceta 35649]]"
 paginas: "A. 10"
 sumario: "Acuerdos Nos. 54-2021, 56-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210707-35649/download"
@@ -21,7 +21,7 @@ huella: "0c5ec4e99bd06024"
 | Tipo de acto | Acuerdo |
 | Número | 54-2021 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35649 (2021-07-07)\|La Gaceta 35649]] del 2021-07-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35649 (2021-07-07) - Comité Técnico Legal de Aduanas +4\|La Gaceta 35649]] del 2021-07-07 |
 | Páginas | A. 10 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 54-2021, 56-2021 |
 

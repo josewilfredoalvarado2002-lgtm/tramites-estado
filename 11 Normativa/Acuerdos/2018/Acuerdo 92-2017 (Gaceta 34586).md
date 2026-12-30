@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 92-2017"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34586
 gaceta_fecha: "2018-03-07"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34586 (2018-03-07)|La Gaceta 34586]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34586 (2018-03-07) - Delegación de firmas +5|La Gaceta 34586]]"
 paginas: "A. 5"
 sumario: "Acuerdo No. 92-2017, 93-2017Resolución No. 1883-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180307-34586/download"
@@ -21,7 +21,7 @@ huella: "a7ba834ac7740d5f"
 | Tipo de acto | Acuerdo |
 | Número | 92-2017 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34586 (2018-03-07)\|La Gaceta 34586]] del 2018-03-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34586 (2018-03-07) - Delegación de firmas +5\|La Gaceta 34586]] del 2018-03-07 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 92-2017, 93-2017Resolución No. 1883-2017 |
 

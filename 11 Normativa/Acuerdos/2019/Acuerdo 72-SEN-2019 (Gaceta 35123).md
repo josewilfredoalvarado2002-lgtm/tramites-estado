@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 72-SEN-2019"
 emisor: "Secretaría de Coordinación General de Gobierno"
 gaceta_numero: 35123
 gaceta_fecha: "2019-12-13"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35123 (2019-12-13)|La Gaceta 35123]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35123 (2019-12-13) - Reglamento de Valores Gubernamentales +5|La Gaceta 35123]]"
 paginas: "A. 26 - 30"
 sumario: "Acuerdo Ejecutivo No. 72-SEN-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191213-35123/download"
@@ -21,7 +21,7 @@ huella: "1ddde8e151637a34"
 | Tipo de acto | Acuerdo |
 | Número | 72-SEN-2019 |
 | Emisor | Secretaría de Coordinación General de Gobierno |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35123 (2019-12-13)\|La Gaceta 35123]] del 2019-12-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35123 (2019-12-13) - Reglamento de Valores Gubernamentales +5\|La Gaceta 35123]] del 2019-12-13 |
 | Páginas | A. 26 - 30 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 72-SEN-2019 |
 

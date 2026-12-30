@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 004"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32911
 gaceta_fecha: "2012-08-29"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32911 (2012-08-29)|La Gaceta 32911]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32911 (2012-08-29) - Pagos a la Comisión de Reforma a la Seguridad +3|La Gaceta 32911]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: 004, GDFM 18-2012,GDFM 19-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120829-32911/download"
@@ -21,7 +21,7 @@ huella: "571a8b577315f37d"
 | Tipo de acto | Acuerdo |
 | Número | 004 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32911 (2012-08-29)\|La Gaceta 32911]] del 2012-08-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32911 (2012-08-29) - Pagos a la Comisión de Reforma a la Seguridad +3\|La Gaceta 32911]] del 2012-08-29 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 004, GDFM 18-2012,GDFM 19-2012. |
 

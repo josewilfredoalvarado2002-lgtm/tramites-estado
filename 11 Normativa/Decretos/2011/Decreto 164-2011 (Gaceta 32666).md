@@ -6,7 +6,7 @@ titulo: "DECRETO No. 164-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32666
 gaceta_fecha: "2011-11-11"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32666 (2011-11-11)|La Gaceta 32666]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32666 (2011-11-11) - Reforma Ley Fortalecimiento Ingresos +6|La Gaceta 32666]]"
 paginas: "A. 1 - 11"
 sumario: "Decretos Nos.: 164-2011, 167-2011, 1752011, 178-2011, 180-2011, 188-2011 y 198-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111111-32666/download"
@@ -21,7 +21,7 @@ huella: "e731656cbc8f0f89"
 | Tipo de acto | Decreto |
 | Número | 164-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32666 (2011-11-11)\|La Gaceta 32666]] del 2011-11-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32666 (2011-11-11) - Reforma Ley Fortalecimiento Ingresos +6\|La Gaceta 32666]] del 2011-11-11 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | Decretos Nos.: 164-2011, 167-2011, 1752011, 178-2011, 180-2011, 188-2011 y 198-2011. |
 

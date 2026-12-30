@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 232-2020"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35231
 gaceta_fecha: "2020-04-21"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35231 (2020-04-21)|La Gaceta 35231]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35231 (2020-04-21) - Crédito al Gobierno con fondos Stand-By +6|La Gaceta 35231]]"
 paginas: "A. 16 - 30"
 sumario: "Acuerdo No. 232-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200421-35231/download"
@@ -21,7 +21,7 @@ huella: "604acb2fb9a49d83"
 | Tipo de acto | Acuerdo |
 | Número | 232-2020 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35231 (2020-04-21)\|La Gaceta 35231]] del 2020-04-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35231 (2020-04-21) - Crédito al Gobierno con fondos Stand-By +6\|La Gaceta 35231]] del 2020-04-21 |
 | Páginas | A. 16 - 30 |
 | Según el sumario de La Gaceta | Acuerdo No. 232-2020 |
 

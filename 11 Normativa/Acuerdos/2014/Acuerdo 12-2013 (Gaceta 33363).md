@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerda: Aprobar la reforma de los art�
 emisor: "BANCO CENTRAL DE HONDURAS"
 gaceta_numero: 33363
 gaceta_fecha: "2014-02-23"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33363 (2014-02-23)|La Gaceta 33363]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33363 (2014-02-23) - Reforma Reglamento Valores Gubernamentales|La Gaceta 33363]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerda: Aprobar la reforma de los artículos 24 y 38 del Reglamento de Negociación de Valores Gubernamentales, contenido en el Acuerdo No.12/2013 emitido por este Directorio el 17 de octubre de 2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140223-33363/download"
@@ -21,7 +21,7 @@ huella: "76de8474735e7488"
 | Tipo de acto | Acuerdo |
 | Número | 12/2013 |
 | Emisor | BANCO CENTRAL DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33363 (2014-02-23)\|La Gaceta 33363]] del 2014-02-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33363 (2014-02-23) - Reforma Reglamento Valores Gubernamentales\|La Gaceta 33363]] del 2014-02-23 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerda: Aprobar la reforma de los artículos 24 y 38 del Reglamento de Negociación de Valores Gubernamentales, contenido en el Acuerdo No.12/2013 emitido por este Directorio el 17 de octubre de 2013. |
 

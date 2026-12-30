@@ -6,7 +6,7 @@ titulo: "DECRETO No. 105-2016"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34592
 gaceta_fecha: "2018-03-14"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34592 (2018-03-14)|La Gaceta 34592]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34592 (2018-03-14) - Supervisión libramiento Zamorano-Güinope +1|La Gaceta 34592]]"
 paginas: "A. 1 - 10"
 sumario: "Decreto No. 105-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180314-34592/download"
@@ -21,7 +21,7 @@ huella: "da8c6de7e2f310a9"
 | Tipo de acto | Decreto |
 | Número | 105-2016 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34592 (2018-03-14)\|La Gaceta 34592]] del 2018-03-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34592 (2018-03-14) - Supervisión libramiento Zamorano-Güinope +1\|La Gaceta 34592]] del 2018-03-14 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Decreto No. 105-2016 |
 

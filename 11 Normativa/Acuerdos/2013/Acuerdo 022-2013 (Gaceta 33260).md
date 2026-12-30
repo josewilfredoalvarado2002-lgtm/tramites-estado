@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 022-2013"
 emisor: "Secretaría de Estado en el Despacho de Seguridad"
 gaceta_numero: 33260
 gaceta_fecha: "2013-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33260 (2013-10-24)|La Gaceta 33260]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33260 (2013-10-24) - Reglamento de Bonos del Fideicomiso ENEE +3|La Gaceta 33260]]"
 paginas: "A. 4 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131024-33260/download"
@@ -21,7 +21,7 @@ huella: "8c267d5e09e1a861"
 | Tipo de acto | Acuerdo |
 | Número | 022-2013 |
 | Emisor | Secretaría de Estado en el Despacho de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33260 (2013-10-24)\|La Gaceta 33260]] del 2013-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33260 (2013-10-24) - Reglamento de Bonos del Fideicomiso ENEE +3\|La Gaceta 33260]] del 2013-10-24 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

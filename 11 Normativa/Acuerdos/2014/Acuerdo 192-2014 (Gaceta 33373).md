@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO. 192-2014"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33373
 gaceta_fecha: "2014-03-07"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33373 (2014-03-07)|La Gaceta 33373]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33373 (2014-03-07) - Ley Clasificación de Documentos Públicos +4|La Gaceta 33373]]"
 paginas: "A. 14 - 16"
 sumario: "Decreta: LEY PARA LA CLASIFICACIÓN DE DOCUMENTOS PÚBLICOS RELACIONADOS CON LA SEGURIDAD Y DEFENSA NACIONAL. SECRETARÍA DE FINANZAS Acuerdo Número 192-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140307-33373/download"
@@ -21,7 +21,7 @@ huella: "7f746da225a05b2d"
 | Tipo de acto | Acuerdo |
 | Número | 192-2014 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33373 (2014-03-07)\|La Gaceta 33373]] del 2014-03-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33373 (2014-03-07) - Ley Clasificación de Documentos Públicos +4\|La Gaceta 33373]] del 2014-03-07 |
 | Páginas | A. 14 - 16 |
 | Según el sumario de La Gaceta | Decreta: LEY PARA LA CLASIFICACIÓN DE DOCUMENTOS PÚBLICOS RELACIONADOS CON LA SEGURIDAD Y DEFENSA NACIONAL. SECRETARÍA DE FINANZAS Acuerdo Número 192-2014. |
 

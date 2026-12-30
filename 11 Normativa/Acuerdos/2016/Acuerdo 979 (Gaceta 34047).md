@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 979"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 34047
 gaceta_fecha: "2016-05-31"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34047 (2016-05-31)|La Gaceta 34047]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34047 (2016-05-31) - Modificación presupuestaria de Salud +3|La Gaceta 34047]]"
 paginas: "A. 18"
 sumario: "Acuerdos Nos. 979, 1179."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160531-34047/download"
@@ -21,7 +21,7 @@ huella: "4f3e63a7d6b8024e"
 | Tipo de acto | Acuerdo |
 | Número | 979 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34047 (2016-05-31)\|La Gaceta 34047]] del 2016-05-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34047 (2016-05-31) - Modificación presupuestaria de Salud +3\|La Gaceta 34047]] del 2016-05-31 |
 | Páginas | A. 18 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 979, 1179. |
 

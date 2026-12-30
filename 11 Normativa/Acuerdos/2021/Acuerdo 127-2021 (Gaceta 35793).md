@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 127-2021"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35793
 gaceta_fecha: "2021-12-09"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35793 (2021-12-09)|La Gaceta 35793]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35793 (2021-12-09) - Expropiación Forzosa de Asentamientos +1|La Gaceta 35793]]"
 paginas: "A. 8 - 12"
 sumario: "Acuerdo Ejecutivo No. 127-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211209-35793/download"
@@ -21,7 +21,7 @@ huella: "5b54edbc652e9fa2"
 | Tipo de acto | Acuerdo |
 | Número | 127-2021 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35793 (2021-12-09)\|La Gaceta 35793]] del 2021-12-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35793 (2021-12-09) - Expropiación Forzosa de Asentamientos +1\|La Gaceta 35793]] del 2021-12-09 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 127-2021 |
 

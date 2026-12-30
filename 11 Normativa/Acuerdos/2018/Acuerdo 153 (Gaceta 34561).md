@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 153"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34561
 gaceta_fecha: "2018-02-06"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34561 (2018-02-06)|La Gaceta 34561]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34561 (2018-02-06) - Condecoración del Congreso Nacional +1|La Gaceta 34561]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ejecutivo número 153"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180206-34561/download"
@@ -21,7 +21,7 @@ huella: "6ed8a4c7c869f672"
 | Tipo de acto | Acuerdo |
 | Número | 153 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34561 (2018-02-06)\|La Gaceta 34561]] del 2018-02-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34561 (2018-02-06) - Condecoración del Congreso Nacional +1\|La Gaceta 34561]] del 2018-02-06 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 153 |
 

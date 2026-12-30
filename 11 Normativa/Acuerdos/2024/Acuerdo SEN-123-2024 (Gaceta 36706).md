@@ -6,7 +6,7 @@ titulo: "ACUERDO SEN-123-2024"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 36706
 gaceta_fecha: "2024-12-04"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36706 (2024-12-04)|La Gaceta 36706]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36706 (2024-12-04) - Reforma Decreto PCM-085-2016, gasolina +1|La Gaceta 36706]]"
 paginas: "A. 19 - 24"
 sumario: "Acuerdo SEN-123-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241204-36706/download"
@@ -21,7 +21,7 @@ huella: "8ff3d12f0897a7ff"
 | Tipo de acto | Acuerdo |
 | Número | SEN-123-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36706 (2024-12-04)\|La Gaceta 36706]] del 2024-12-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36706 (2024-12-04) - Reforma Decreto PCM-085-2016, gasolina +1\|La Gaceta 36706]] del 2024-12-04 |
 | Páginas | A. 19 - 24 |
 | Según el sumario de La Gaceta | Acuerdo SEN-123-2024 |
 

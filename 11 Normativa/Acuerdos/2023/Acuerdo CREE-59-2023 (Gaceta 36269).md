@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "CREE-59-2023"
 titulo: "ACUERDO CREE-59-2023"
-emisor: "COMISIÓN REGULADORA DE ENERGÍA ELECTRICA CREE"
+emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 36269
 gaceta_fecha: "2023-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36269 (2023-06-30)|La Gaceta 36269]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36269 (2023-06-30) - Ajuste tarifario de la ENEE|La Gaceta 36269]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo CREE-59-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230630-36269/download"
-extraido: "2026-11-14"
-huella: "40f2342efe59c5e8"
+extraido: "2026-12-28"
+huella: "7454314e548d399a"
 ---
 <!-- portal:inicio -->
 # ACUERDO CREE-59-2023
@@ -20,8 +20,8 @@ huella: "40f2342efe59c5e8"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | CREE-59-2023 |
-| Emisor | COMISIÓN REGULADORA DE ENERGÍA ELECTRICA CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36269 (2023-06-30)\|La Gaceta 36269]] del 2023-06-30 |
+| Emisor | Comisión Reguladora de Energía Eléctrica CREE |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36269 (2023-06-30) - Ajuste tarifario de la ENEE\|La Gaceta 36269]] del 2023-06-30 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo CREE-59-2023 |
 
@@ -101,7 +101,11 @@ PRIMERO: Aprobar como consecuencia de los cálculos descritos en el presente act
 
 SEGUNDO: Aprobar un ajuste a la estructura tarifaria para la facturación que debe practicar la ENEE a partir del mes de julio de 2023, de conformidad con la tabla siguiente:
 
-Cargo Fijo Precio de la Potencia HNL/abonado-m HNL/kW-mes HNL/kWh Servicio Residencial Consumo de 0 a 50 kWh/mes 56.91 4.4784 Consumo mayor de 50 kWh/mes 56.91 Primeros 50 kWh/mes 4.4784 Siguientes kWh/mes 5.8275 Servicio General en Baja Tensión 56.91 5.8326 Servicio en Media Tensión 2,471.89 311.3029 3.8497 Servicio en Alta Tensión 6,179.73 268.7424 3.6345 SERVICIO Cargo Fijo Precio de la Energía HNL/lámpara-m HNL/kWh Alumbrado Público 63.62 4.5909
+Cargo Fijo Precio de la Potencia
+
+SERVICIO
+
+Precio de la Energía HNL/abonado-m HNL/kW-mes HNL/kWh Servicio Residencial Consumo de 0 a 50 kWh/mes 56.91 4.4784 Consumo mayor de 50 kWh/mes 56.91 Primeros 50 kWh/mes 4.4784 Siguientes kWh/mes 5.8275 Servicio General en Baja Tensión 56.91 5.8326 Servicio en Media Tensión 2,471.89 311.3029 3.8497 Servicio en Alta Tensión 6,179.73 268.7424 3.6345 SERVICIO Cargo Fijo Precio de la Energía HNL/lámpara-m HNL/kWh Alumbrado Público 63.62 4.5909
 
 TERCERO: Instruir a la Secretaría General para que de conformidad con el artículo 3 literal D romano XII de la Ley General de la Industria Eléctrica (LGIE), proceda a publicar en la página web de la Comisión el presente acto administrativo.
 

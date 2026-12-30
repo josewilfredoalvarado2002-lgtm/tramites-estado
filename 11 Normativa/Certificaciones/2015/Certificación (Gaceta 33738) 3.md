@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33738
 gaceta_fecha: "2015-05-25"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33738 (2015-05-25)|La Gaceta 33738]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33738 (2015-05-25) - Contrata de aguas a vapor, Choloma +5|La Gaceta 33738]]"
 paginas: "A. 23 - 24"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150525-33738/download"
@@ -21,7 +21,7 @@ huella: "f05aa763f7d10a6d"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33738 (2015-05-25)\|La Gaceta 33738]] del 2015-05-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33738 (2015-05-25) - Contrata de aguas a vapor, Choloma +5\|La Gaceta 33738]] del 2015-05-25 |
 | Páginas | A. 23 - 24 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

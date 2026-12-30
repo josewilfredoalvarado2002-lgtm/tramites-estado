@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN 2391-2021"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36172
 gaceta_fecha: "2023-03-06"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36172 (2023-03-06)|La Gaceta 36172]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36172 (2023-03-06) - Personalidad jurídica agua Cerro Azul|La Gaceta 36172]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución 2391-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230306-36172/download"
@@ -21,7 +21,7 @@ huella: "17110ef40c863a6b"
 | Tipo de acto | Resolución |
 | Número | 2391-2021 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36172 (2023-03-06)\|La Gaceta 36172]] del 2023-03-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36172 (2023-03-06) - Personalidad jurídica agua Cerro Azul\|La Gaceta 36172]] del 2023-03-06 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución 2391-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-107-2026"
 emisor: "Comisión Reguladora de Energía Eléctrica (CREE)"
 gaceta_numero: 37300
 gaceta_fecha: "2026-11-20"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37300 (2026-11-20)|La Gaceta 37300]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37300 (2026-11-20) - Reglamento Ley del Retorno de Migrantes +7|La Gaceta 37300]]"
 paginas: "A. 1 - 10"
 sumario: "Acuerdo CREE-107-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261120-37300/download"
@@ -21,7 +21,7 @@ huella: "17e7e8d0abbff8c1"
 | Tipo de acto | Acuerdo |
 | Número | CREE-107-2026 |
 | Emisor | Comisión Reguladora de Energía Eléctrica (CREE) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37300 (2026-11-20)\|La Gaceta 37300]] del 2026-11-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37300 (2026-11-20) - Reglamento Ley del Retorno de Migrantes +7\|La Gaceta 37300]] del 2026-11-20 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Acuerdo CREE-107-2026 |
 

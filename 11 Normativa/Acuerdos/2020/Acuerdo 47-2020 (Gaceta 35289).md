@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 47-2020"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35289
 gaceta_fecha: "2020-06-20"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35289 (2020-06-20)|La Gaceta 35289]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35289 (2020-06-20) - Comisionada Presidente del IHTT +3|La Gaceta 35289]]"
 paginas: "A. 4"
 sumario: "Acuerdos Nos. 30- A-2020, 40-2020, 46-2020,47-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200620-35289/download"
@@ -21,7 +21,7 @@ huella: "15ebc8a86e2527b1"
 | Tipo de acto | Acuerdo |
 | Número | 47-2020 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35289 (2020-06-20)\|La Gaceta 35289]] del 2020-06-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35289 (2020-06-20) - Comisionada Presidente del IHTT +3\|La Gaceta 35289]] del 2020-06-20 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 30- A-2020, 40-2020, 46-2020,47-2020 |
 

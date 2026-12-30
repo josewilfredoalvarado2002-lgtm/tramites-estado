@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. 038-2026"
 emisor: "Alcaldía Municipal del Distrito Central"
 gaceta_numero: 37172
 gaceta_fecha: "2026-06-19"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37172 (2026-06-19)|La Gaceta 37172]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37172 (2026-06-19) - Reforma Reglamento de la UMAPS +3|La Gaceta 37172]]"
 paginas: "A. 1 - 4"
 sumario: "Certificaciones Nos. 038-2026, 039-2026, 049-2026, 053-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260619-37172/download"
@@ -21,7 +21,7 @@ huella: "924b0804d2fe3b59"
 | Tipo de acto | Acuerdo |
 | Número | 038-2026 |
 | Emisor | Alcaldía Municipal del Distrito Central |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37172 (2026-06-19)\|La Gaceta 37172]] del 2026-06-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37172 (2026-06-19) - Reforma Reglamento de la UMAPS +3\|La Gaceta 37172]] del 2026-06-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificaciones Nos. 038-2026, 039-2026, 049-2026, 053-2026 |
 

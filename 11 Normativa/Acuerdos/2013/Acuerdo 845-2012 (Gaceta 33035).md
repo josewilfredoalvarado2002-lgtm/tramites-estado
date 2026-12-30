@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 845-2012"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33035
 gaceta_fecha: "2013-01-26"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33035 (2013-01-26)|La Gaceta 33035]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33035 (2013-01-26) - Acuerdos de Apoyo a proyectos de energía +4|La Gaceta 33035]]"
 paginas: "A. 104 - 105"
 sumario: "Acuerdo Ejecutivo No.: 845-2012.Acuerdo No. 0866-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130126-33035/download"
@@ -21,7 +21,7 @@ huella: "b3837c1bb6080aab"
 | Tipo de acto | Acuerdo |
 | Número | 845-2012 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33035 (2013-01-26)\|La Gaceta 33035]] del 2013-01-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33035 (2013-01-26) - Acuerdos de Apoyo a proyectos de energía +4\|La Gaceta 33035]] del 2013-01-26 |
 | Páginas | A. 104 - 105 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No.: 845-2012.Acuerdo No. 0866-2012. |
 

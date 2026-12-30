@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 095-2019"
 emisor: "Secretaría de Derechos Humanos"
 gaceta_numero: 35071
 gaceta_fecha: "2019-10-11"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35071 (2019-10-11)|La Gaceta 35071]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35071 (2019-10-11) - Reforma Ley de Transporte Terrestre +6|La Gaceta 35071]]"
 paginas: "A. 16 - 17"
 sumario: "Acuerdos Nos. 095-2019, 096-SEDH-2019,097-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191011-35071/download"
@@ -21,7 +21,7 @@ huella: "e8dc0f8028086ed0"
 | Tipo de acto | Acuerdo |
 | Número | 095-2019 |
 | Emisor | Secretaría de Derechos Humanos |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35071 (2019-10-11)\|La Gaceta 35071]] del 2019-10-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35071 (2019-10-11) - Reforma Ley de Transporte Terrestre +6\|La Gaceta 35071]] del 2019-10-11 |
 | Páginas | A. 16 - 17 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 095-2019, 096-SEDH-2019,097-2019 |
 

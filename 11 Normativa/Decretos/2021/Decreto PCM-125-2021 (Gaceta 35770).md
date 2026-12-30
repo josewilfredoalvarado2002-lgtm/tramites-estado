@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-125-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35770
 gaceta_fecha: "2021-11-12"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35770 (2021-11-12)|La Gaceta 35770]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35770 (2021-11-12) - Reforma Decreto PCM-118-2021, Vida Mejor +2|La Gaceta 35770]]"
 paginas: "A. 1 - 7"
 sumario: "Decreto Ejecutivo Número PCM-125-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211112-35770/download"
@@ -21,7 +21,7 @@ huella: "063f76f7fb66590d"
 | Tipo de acto | Decreto |
 | Número | PCM-125-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35770 (2021-11-12)\|La Gaceta 35770]] del 2021-11-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35770 (2021-11-12) - Reforma Decreto PCM-118-2021, Vida Mejor +2\|La Gaceta 35770]] del 2021-11-12 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-125-2021 |
 

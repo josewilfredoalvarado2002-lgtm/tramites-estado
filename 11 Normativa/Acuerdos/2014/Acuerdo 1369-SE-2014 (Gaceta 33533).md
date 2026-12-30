@@ -6,12 +6,12 @@ titulo: "ACUERDO EJECUTIVO No. 1369-SE-2014"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33533
 gaceta_fecha: "2014-09-17"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33533 (2014-09-17)|La Gaceta 33533]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33533 (2014-09-17) - Reglamentos de la Ley Fundamental Educación +22|La Gaceta 33533]]"
 paginas: "A. 113 - 119"
 sumario: "Acuerdo Ejecutivo No. 1358-SE-2014.Acuerdo Ejecutivo No. 1359-SE-2014.Acuerdo Ejecutivo No. 1360-SE-2014.Acuerdo Ejecutivo No. 1362-SE-2014.Acuerdo Ejecutivo No. 1363-SE-2014.Acuerdo Ejecutivo No. 1364-SE-2014.Acuerdo Ejecutivo No. 1365-SE-2014.Acuerdo Ejecutivo No. 1366-SE-2014.Acuerdo Ejecutivo No. 1367-SE-2014.Acuerdo Ejecutivo No. 1368-SE-2014.Acuerdo Ejecutivo No. 1369-SE-2014.Acuerdo Ejecutivo No. 1370-SE-2014.Acuerdo Ejecutivo No. 1371-SE-2014.Acuerdo Ejecutivo No. 1372-SE-2014.Acuerdo Ejecutivo No. 1373-SE-2014.Acuerdo Ejecutivo No. 1374-SE-2014.Acuerdo Ejecutivo No. 1376-SE-2014.Acuerdo Ejecutivo No. 1377-SE-2014.Acuerdo Ejecutivo No. 1378-SE-2014.Acuerdo Ejecutivo No. 1379-SE-2014.Acuerdo Ejecutivo No. 1361-SE-2014.CONSEJO DE LA JUDICATURA Y DE LA CARRERA JUDICIAL: Acuerdo No. 05-2014.SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdo No. 593-14."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140917-33533/download"
-extraido: "2026-11-15"
-huella: "32b6b7d7d0d406f2"
+extraido: "2026-12-28"
+huella: "e415e5022898a878"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO No. 1369-SE-2014
@@ -21,7 +21,7 @@ huella: "32b6b7d7d0d406f2"
 | Tipo de acto | Acuerdo |
 | Número | 1369-SE-2014 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33533 (2014-09-17)\|La Gaceta 33533]] del 2014-09-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33533 (2014-09-17) - Reglamentos de la Ley Fundamental Educación +22\|La Gaceta 33533]] del 2014-09-17 |
 | Páginas | A. 113 - 119 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 1358-SE-2014.Acuerdo Ejecutivo No. 1359-SE-2014.Acuerdo Ejecutivo No. 1360-SE-2014.Acuerdo Ejecutivo No. 1362-SE-2014.Acuerdo Ejecutivo No. 1363-SE-2014.Acuerdo Ejecutivo No. 1364-SE-2014.Acuerdo Ejecutivo No. 1365-SE-2014.Acuerdo Ejecutivo No. 1366-SE-2014.Acuerdo Ejecutivo No. 1367-SE-2014.Acuerdo Ejecutivo No. 1368-SE-2014.Acuerdo Ejecutivo No. 1369-SE-2014.Acuerdo Ejecutivo No. 1370-SE-2014.Acuerdo Ejecutivo No. 1371-SE-2014.Acuerdo Ejecutivo No. 1372-SE-2014.Acuerdo Ejecutivo No. 1373-SE-2014.Acuerdo Ejecutivo No. 1374-SE-2014.Acuerdo Ejecutivo No. 1376-SE-2014.Acuerdo Ejecutivo No. 1377-SE-2014.Acuerdo Ejecutivo No. 1378-SE-2014.Acuerdo Ejecutivo No. 1379-SE-2014.Acuerdo Ejecutivo No. 1361-SE-2014.CONSEJO DE LA JUDICATURA Y DE LA CARRERA JUDICIAL: Acuerdo No. 05-2014.SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdo No. 593-14. |
 
@@ -55,7 +55,7 @@ CAPÍTULO I DE LA NATURALEZA
 
 #### Artículo 1
 
-Artículo 1. El presente reglamento dicta las normas y procedimientos que regularán la administración del financiamiento
+Artículo 1. El presente reglamento dicta las normas y procedimientos que regularán la administración del financiamiento de la educación pública en base al Capítulo IV, artículos 52 al 56 de la Ley Fundamental de Educación, Decreto Legislativo No. 262-2012 de fecha 19 de enero de 2012.
 
 #### Artículo 2
 

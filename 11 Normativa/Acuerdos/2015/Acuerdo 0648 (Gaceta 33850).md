@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0648"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 33850
 gaceta_fecha: "2015-10-05"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33850 (2015-10-05)|La Gaceta 33850]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33850 (2015-10-05) - Bancos de materiales, ADASA|La Gaceta 33850]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 0648."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151005-33850/download"
@@ -21,7 +21,7 @@ huella: "52485666bcf75787"
 | Tipo de acto | Acuerdo |
 | Número | 0648 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33850 (2015-10-05)\|La Gaceta 33850]] del 2015-10-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33850 (2015-10-05) - Bancos de materiales, ADASA\|La Gaceta 33850]] del 2015-10-05 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 0648. |
 

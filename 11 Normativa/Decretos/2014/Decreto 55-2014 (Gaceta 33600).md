@@ -6,7 +6,7 @@ titulo: "DECRETO No. 55-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33600
 gaceta_fecha: "2014-12-06"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33600 (2014-12-06)|La Gaceta 33600]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33600 (2014-12-06) - Vigencia de Tarjetas de Identidad vencidas +3|La Gaceta 33600]]"
 paginas: "A. 4 - 7"
 sumario: "Decreto No. 55-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141206-33600/download"
@@ -21,7 +21,7 @@ huella: "13f7d11c9c8ca6b4"
 | Tipo de acto | Decreto |
 | Número | 55-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33600 (2014-12-06)\|La Gaceta 33600]] del 2014-12-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33600 (2014-12-06) - Vigencia de Tarjetas de Identidad vencidas +3\|La Gaceta 33600]] del 2014-12-06 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | Decreto No. 55-2014 |
 

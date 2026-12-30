@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 752-2011"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32704
 gaceta_fecha: "2011-12-26"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32704 (2011-12-26)|La Gaceta 32704]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32704 (2011-12-26) - Contingentes arancelarios RD-CAFTA 2012 +1|La Gaceta 32704]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ministerial No. 752-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111226-32704/download"
@@ -21,7 +21,7 @@ huella: "4dd2d8bcdd08b89d"
 | Tipo de acto | Acuerdo |
 | Número | 752-2011 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32704 (2011-12-26)\|La Gaceta 32704]] del 2011-12-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32704 (2011-12-26) - Contingentes arancelarios RD-CAFTA 2012 +1\|La Gaceta 32704]] del 2011-12-26 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 752-2011. |
 

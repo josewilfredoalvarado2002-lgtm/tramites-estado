@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Acuerdos Nos.: G.D.F.M. -27-2010,G.D.F.
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓNY JUSTICIA"
 gaceta_numero: 32539
 gaceta_fecha: "2011-06-11"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32539 (2011-06-11)|La Gaceta 32539]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32539 (2011-06-11) - Dispensas de edictos matrimoniales|La Gaceta 32539]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Nos.: G.D.F.M. -27-2010,G.D.F.M. -28-2010, G.D.F.M. -29-2010,G.D.F.M. -30-2010 y G.D.F.M. -31-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110611-32539/download"
-extraido: "2026-11-15"
-huella: "8de912633f6e139f"
+extraido: "2026-12-28"
+huella: "2be3f4a23d5f2b46"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdos Nos.: G.D.F.M. -27-2010,G.D.F.M. -28-2010, G.D.F.M. -29-2010,G.D.F.M. -30-2010 y G.D.F.M. -31-2010.
@@ -21,7 +21,7 @@ huella: "8de912633f6e139f"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓNY JUSTICIA |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32539 (2011-06-11)\|La Gaceta 32539]] del 2011-06-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32539 (2011-06-11) - Dispensas de edictos matrimoniales\|La Gaceta 32539]] del 2011-06-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: G.D.F.M. -27-2010,G.D.F.M. -28-2010, G.D.F.M. -29-2010,G.D.F.M. -30-2010 y G.D.F.M. -31-2010. |
 
@@ -93,7 +93,7 @@ PUBLÍQUESE.
 
 RIGOBERTO HERRERA GOBERNADOR DEPARTAMENTAL, F.M.
 
-Secretaría de Estado en ACUERDO No. G.D.F.M. -30-2010 Tegucigalpa, M.D.C., 18 de noviembre de 2010 EL GOBERNADOR DEPARTAMENTAL DE FRANCISCO MORAZÁN
+Secretaría de Estado en los Despachos de Gobernación y Justicia ACUERDO No. G.D.F.M. -30-2010 Tegucigalpa, M.D.C., 18 de noviembre de 2010 EL GOBERNADOR DEPARTAMENTAL DE FRANCISCO MORAZÁN
 
 CONSIDERANDO: Que en uso de las facultades de que está investido y en aplicación a los Artículos 245 atribución 11 de la Constitución de la República; 119 de la Ley General de la Administración Pública, 44 numeral 5 del Reglamento de Organización, Funcionamiento y Competencia del Poder Ejecutivo.
 
@@ -115,7 +115,7 @@ PUBLÍQUESE.
 
 RIGOBERTO HERRERA GOBERNADOR DEPARTAMENTAL, F.M.
 
-ACUERDO No. G.D.F.M. -31-2010 Tegucigalpa, M.D.C., 22 de noviembre del 2010 EL GOBERNADOR DEPARTAMENTAL DE FRANCISCO MORAZÁN
+Secretaría de Estado en los Despachos de Gobernación y Justicia ACUERDO No. G.D.F.M. -31-2010 Tegucigalpa, M.D.C., 22 de noviembre del 2010 EL GOBERNADOR DEPARTAMENTAL DE FRANCISCO MORAZÁN
 
 CONSIDERANDO: Que en uso de las facultades de que está investido y en aplicación a los Artículos 245 atribución 11 de la Constitución de la República; 119 de la Ley General de la Administración Pública, 44 numeral 5 del Reglamento de Organización, Funcionamiento y Competencia del Poder Ejecutivo.
 

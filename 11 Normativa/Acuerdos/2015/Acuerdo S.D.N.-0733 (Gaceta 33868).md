@@ -6,7 +6,7 @@ titulo: "ACUERDO No. S.D.N. 0733"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 33868
 gaceta_fecha: "2015-10-28"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33868 (2015-10-28)|La Gaceta 33868]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33868 (2015-10-28) - Reglamento Tribunal de Honor Militar +3|La Gaceta 33868]]"
 paginas: "A. 9 - 15"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151028-33868/download"
@@ -21,7 +21,7 @@ huella: "45bbea72acf443f3"
 | Tipo de acto | Acuerdo |
 | Número | S.D.N.-0733 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33868 (2015-10-28)\|La Gaceta 33868]] del 2015-10-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33868 (2015-10-28) - Reglamento Tribunal de Honor Militar +3\|La Gaceta 33868]] del 2015-10-28 |
 | Páginas | A. 9 - 15 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

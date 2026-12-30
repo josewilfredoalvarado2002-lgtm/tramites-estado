@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 002-SEDIS-2020"
 emisor: "Secretaría de Desarrollo e Inclusión Social"
 gaceta_numero: 35160
 gaceta_fecha: "2020-01-28"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35160 (2020-01-28)|La Gaceta 35160]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35160 (2020-01-28) - Interpretación Ley de Responsabilidad Fiscal +3|La Gaceta 35160]]"
 paginas: "A. 1 - 32"
 sumario: "Acuerdo Ministerial No. 002-SEDIS-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200128-35160/download"
@@ -21,7 +21,7 @@ huella: "93ebc819b2eaa9fe"
 | Tipo de acto | Acuerdo |
 | Número | 002-SEDIS-2020 |
 | Emisor | Secretaría de Desarrollo e Inclusión Social |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35160 (2020-01-28)\|La Gaceta 35160]] del 2020-01-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35160 (2020-01-28) - Interpretación Ley de Responsabilidad Fiscal +3\|La Gaceta 35160]] del 2020-01-28 |
 | Páginas | A. 1 - 32 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 002-SEDIS-2020 |
 

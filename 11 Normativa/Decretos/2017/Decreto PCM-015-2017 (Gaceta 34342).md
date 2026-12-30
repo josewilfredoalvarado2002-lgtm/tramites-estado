@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-015-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34342
 gaceta_fecha: "2017-05-19"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34342 (2017-05-19)|La Gaceta 34342]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34342 (2017-05-19) - Reforma Decreto PCM-050-2014 +4|La Gaceta 34342]]"
 paginas: "A. 29 - 32"
 sumario: "Decretos Ejecutivos números PCM-015-2017, 025-2017, 032-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170519-34342/download"
@@ -21,7 +21,7 @@ huella: "7cc174f67cbf2ff2"
 | Tipo de acto | Decreto |
 | Número | PCM-015-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34342 (2017-05-19)\|La Gaceta 34342]] del 2017-05-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34342 (2017-05-19) - Reforma Decreto PCM-050-2014 +4\|La Gaceta 34342]] del 2017-05-19 |
 | Páginas | A. 29 - 32 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-015-2017, 025-2017, 032-2017 |
 

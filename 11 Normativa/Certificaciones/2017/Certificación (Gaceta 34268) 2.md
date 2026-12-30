@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34268
 gaceta_fecha: "2017-02-17"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34268 (2017-02-17)|La Gaceta 34268]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34268 (2017-02-17) - Bancos de materiales, Corredor Agrícola +3|La Gaceta 34268]]"
 paginas: "A. 9 - 11"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170217-34268/download"
@@ -21,7 +21,7 @@ huella: "cf57b9008e80d135"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34268 (2017-02-17)\|La Gaceta 34268]] del 2017-02-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34268 (2017-02-17) - Bancos de materiales, Corredor Agrícola +3\|La Gaceta 34268]] del 2017-02-17 |
 | Páginas | A. 9 - 11 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

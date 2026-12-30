@@ -6,7 +6,7 @@ titulo: "DECRETO No. 248-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33339
 gaceta_fecha: "2014-01-27"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33339 (2014-01-27)|La Gaceta 33339]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33339 (2014-01-27) - Préstamo BCIE 1849-C|La Gaceta 33339]]"
 paginas: "A. 1 - 32"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140127-33339/download"
@@ -21,7 +21,7 @@ huella: "237363520497c2ce"
 | Tipo de acto | Decreto |
 | Número | 248-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33339 (2014-01-27)\|La Gaceta 33339]] del 2014-01-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33339 (2014-01-27) - Préstamo BCIE 1849-C\|La Gaceta 33339]] del 2014-01-27 |
 | Páginas | A. 1 - 32 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

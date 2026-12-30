@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-165-2025"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 37032
 gaceta_fecha: "2025-12-31"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37032 (2025-12-31)|La Gaceta 37032]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37032 (2025-12-31) - Reforma Reglamento Servicio Eléctrico +12|La Gaceta 37032]]"
 paginas: "A. 12 - 13"
 sumario: "Acuerdos CREE-124-2025, CREE-141-2025,CREE-165-2025, CREE-171-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251231-37032/download"
@@ -21,7 +21,7 @@ huella: "bce064b865fb59ba"
 | Tipo de acto | Acuerdo |
 | Número | CREE-165-2025 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37032 (2025-12-31)\|La Gaceta 37032]] del 2025-12-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37032 (2025-12-31) - Reforma Reglamento Servicio Eléctrico +12\|La Gaceta 37032]] del 2025-12-31 |
 | Páginas | A. 12 - 13 |
 | Según el sumario de La Gaceta | Acuerdos CREE-124-2025, CREE-141-2025,CREE-165-2025, CREE-171-2025 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 32-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33626
 gaceta_fecha: "2015-01-08"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33626 (2015-01-08)|La Gaceta 33626]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33626 (2015-01-08) - Límites del Refugio Colibrí Esmeralda|La Gaceta 33626]]"
 paginas: "A. 1 - 20"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150108-33626/download"
@@ -21,7 +21,7 @@ huella: "ebdc4f2e61310d8a"
 | Tipo de acto | Decreto |
 | Número | 32-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33626 (2015-01-08)\|La Gaceta 33626]] del 2015-01-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33626 (2015-01-08) - Límites del Refugio Colibrí Esmeralda\|La Gaceta 33626]] del 2015-01-08 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

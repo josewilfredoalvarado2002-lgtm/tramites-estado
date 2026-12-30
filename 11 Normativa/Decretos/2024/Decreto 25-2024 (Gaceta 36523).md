@@ -6,7 +6,7 @@ titulo: "DECRETO No. 25-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36523
 gaceta_fecha: "2024-05-02"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36523 (2024-05-02)|La Gaceta 36523]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36523 (2024-05-02) - Convenio de Crédito BCH-Finanzas|La Gaceta 36523]]"
 paginas: "A. 1 - 16"
 sumario: "Decreto No. 25-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240502-36523/download"
@@ -21,7 +21,7 @@ huella: "8d4bd95874b87466"
 | Tipo de acto | Decreto |
 | Número | 25-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36523 (2024-05-02)\|La Gaceta 36523]] del 2024-05-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36523 (2024-05-02) - Convenio de Crédito BCH-Finanzas\|La Gaceta 36523]] del 2024-05-02 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 25-2024 |
 

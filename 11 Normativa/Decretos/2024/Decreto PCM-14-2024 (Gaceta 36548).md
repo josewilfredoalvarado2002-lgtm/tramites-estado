@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 14-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36548
 gaceta_fecha: "2024-05-31"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36548 (2024-05-31)|La Gaceta 36548]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36548 (2024-05-31) - Gasolina Superior de 97 RON +4|La Gaceta 36548]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240531-36548/download"
@@ -21,7 +21,7 @@ huella: "a9e3807d79afab2b"
 | Tipo de acto | Decreto |
 | Número | PCM-14-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36548 (2024-05-31)\|La Gaceta 36548]] del 2024-05-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36548 (2024-05-31) - Gasolina Superior de 97 RON +4\|La Gaceta 36548]] del 2024-05-31 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

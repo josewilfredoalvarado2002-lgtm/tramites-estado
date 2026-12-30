@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 181-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34726
 gaceta_fecha: "2018-08-23"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34726 (2018-08-23)|La Gaceta 34726]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34726 (2018-08-23) - Elección de Fiscal General +7|La Gaceta 34726]]"
 paginas: "A. 18 - 20"
 sumario: "Decretos Nos. 69-2018 y 71-2018; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo Número 023-I-2018; SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo No. 034-SP-2018; SECRETARÍA DE EDUCACIÓN: Acuerdo No. 0516-SE-2018; SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdos Nos. 181-2018, 182-2018 y 183-2018.DIRECCIÓN GENERAL DE LA MARINA MERCANTE: Certificado de Navegabilidad Provisional"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180823-34726/download"
@@ -21,7 +21,7 @@ huella: "957c76dcf0ac6492"
 | Tipo de acto | Acuerdo |
 | Número | 181-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34726 (2018-08-23)\|La Gaceta 34726]] del 2018-08-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34726 (2018-08-23) - Elección de Fiscal General +7\|La Gaceta 34726]] del 2018-08-23 |
 | Páginas | A. 18 - 20 |
 | Según el sumario de La Gaceta | Decretos Nos. 69-2018 y 71-2018; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo Número 023-I-2018; SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo No. 034-SP-2018; SECRETARÍA DE EDUCACIÓN: Acuerdo No. 0516-SE-2018; SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdos Nos. 181-2018, 182-2018 y 183-2018.DIRECCIÓN GENERAL DE LA MARINA MERCANTE: Certificado de Navegabilidad Provisional |
 

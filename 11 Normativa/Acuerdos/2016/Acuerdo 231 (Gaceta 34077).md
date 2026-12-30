@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 231"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34077
 gaceta_fecha: "2016-07-05"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34077 (2016-07-05)|La Gaceta 34077]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34077 (2016-07-05) - Delegación en Subsecretaria de Crédito|La Gaceta 34077]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Número: 231"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160705-34077/download"
@@ -21,7 +21,7 @@ huella: "be0404313a19ecdb"
 | Tipo de acto | Acuerdo |
 | Número | 231 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34077 (2016-07-05)\|La Gaceta 34077]] del 2016-07-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34077 (2016-07-05) - Delegación en Subsecretaria de Crédito\|La Gaceta 34077]] del 2016-07-05 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número: 231 |
 

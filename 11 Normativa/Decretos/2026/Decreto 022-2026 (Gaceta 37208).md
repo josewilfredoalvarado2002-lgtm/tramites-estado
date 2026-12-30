@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 022-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37208
 gaceta_fecha: "2026-07-31"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37208 (2026-07-31)|La Gaceta 37208]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37208 (2026-07-31) - Subsidio a gasolina y diésel|La Gaceta 37208]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número 022-2026; AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260731-37208/download"
@@ -21,7 +21,7 @@ huella: "610879ed6d56faad"
 | Tipo de acto | Decreto |
 | Número | 022-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37208 (2026-07-31)\|La Gaceta 37208]] del 2026-07-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37208 (2026-07-31) - Subsidio a gasolina y diésel\|La Gaceta 37208]] del 2026-07-31 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 022-2026; AVANCE |
 

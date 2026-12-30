@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 043-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35939
 gaceta_fecha: "2022-06-02"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35939 (2022-06-02)|La Gaceta 35939]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35939 (2022-06-02) - Acuerdo de la Unión Aduanera 02-2022 +2|La Gaceta 35939]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo número 041-2022, Acuerdo Ministerial No. 043-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220602-35939/download"
@@ -21,7 +21,7 @@ huella: "e241bc99e18dc20b"
 | Tipo de acto | Acuerdo |
 | Número | 043-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35939 (2022-06-02)\|La Gaceta 35939]] del 2022-06-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35939 (2022-06-02) - Acuerdo de la Unión Aduanera 02-2022 +2\|La Gaceta 35939]] del 2022-06-02 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo número 041-2022, Acuerdo Ministerial No. 043-2022 |
 

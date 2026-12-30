@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 030-2015"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 33929
 gaceta_fecha: "2016-01-09"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33929 (2016-01-09)|La Gaceta 33929]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33929 (2016-01-09) - Comisión de Salario Mínimo y convenio +4|La Gaceta 33929]]"
 paginas: "A. 14 - 15"
 sumario: "Acuerdo Número 030-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160109-33929/download"
@@ -21,7 +21,7 @@ huella: "08e702095ebd24ca"
 | Tipo de acto | Acuerdo |
 | Número | 030-2015 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33929 (2016-01-09)\|La Gaceta 33929]] del 2016-01-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33929 (2016-01-09) - Comisión de Salario Mínimo y convenio +4\|La Gaceta 33929]] del 2016-01-09 |
 | Páginas | A. 14 - 15 |
 | Según el sumario de La Gaceta | Acuerdo Número 030-2015. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 045-2026"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 37174
 gaceta_fecha: "2026-06-22"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37174 (2026-06-22)|La Gaceta 37174]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37174 (2026-06-22) - Delegaciones (3)|La Gaceta 37174]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ministerial No. 045-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260622-37174/download"
@@ -21,7 +21,7 @@ huella: "a8716ee0adce8c51"
 | Tipo de acto | Acuerdo |
 | Número | 045-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37174 (2026-06-22)\|La Gaceta 37174]] del 2026-06-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37174 (2026-06-22) - Delegaciones (3)\|La Gaceta 37174]] del 2026-06-22 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 045-2026 |
 

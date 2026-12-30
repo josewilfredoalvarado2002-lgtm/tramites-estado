@@ -6,7 +6,7 @@ titulo: "CERTIFICACION"
 emisor: "No consta en la fuente"
 gaceta_numero: 33250
 gaceta_fecha: "2013-10-10"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33250 (2013-10-10)|La Gaceta 33250]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33250 (2013-10-10) - Ingreso del buque colombiano ARC Caldas +3|La Gaceta 33250]]"
 paginas: "A. 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131010-33250/download"
@@ -21,7 +21,7 @@ huella: "3525aab421463747"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33250 (2013-10-10)\|La Gaceta 33250]] del 2013-10-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33250 (2013-10-10) - Ingreso del buque colombiano ARC Caldas +3\|La Gaceta 33250]] del 2013-10-10 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 94-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32893
 gaceta_fecha: "2012-08-08"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32893 (2012-08-08)|La Gaceta 32893]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32893 (2012-08-08) - Convención sobre el Estatuto de los Apátridas|La Gaceta 32893]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 94-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120808-32893/download"
@@ -21,7 +21,7 @@ huella: "3658239ee3f5997d"
 | Tipo de acto | Decreto |
 | Número | 94-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32893 (2012-08-08)\|La Gaceta 32893]] del 2012-08-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32893 (2012-08-08) - Convención sobre el Estatuto de los Apátridas\|La Gaceta 32893]] del 2012-08-08 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 94-2012. |
 

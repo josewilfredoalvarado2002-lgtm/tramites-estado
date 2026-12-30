@@ -6,7 +6,7 @@ titulo: "DECRETO No. 152-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32942
 gaceta_fecha: "2012-10-06"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32942 (2012-10-06)|La Gaceta 32942]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32942 (2012-10-06) - Ampliación de plazo de obras de 2011 +4|La Gaceta 32942]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 152-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121006-32942/download"
@@ -21,7 +21,7 @@ huella: "0370b796597326dd"
 | Tipo de acto | Decreto |
 | Número | 152-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32942 (2012-10-06)\|La Gaceta 32942]] del 2012-10-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32942 (2012-10-06) - Ampliación de plazo de obras de 2011 +4\|La Gaceta 32942]] del 2012-10-06 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 152-2012. |
 

@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 36144
 gaceta_fecha: "2023-02-01"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36144 (2023-02-01)|La Gaceta 36144]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36144 (2023-02-01) - Normas de servicios de Cooperativas +2|La Gaceta 36144]]"
 paginas: "A. 1 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230201-36144/download"
-extraido: "2026-11-14"
-huella: "ad757cffa542d679"
+extraido: "2026-12-28"
+huella: "898ddf601350c310"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,13 +21,13 @@ huella: "ad757cffa542d679"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36144 (2023-02-01)\|La Gaceta 36144]] del 2023-02-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36144 (2023-02-01) - Normas de servicios de Cooperativas +2\|La Gaceta 36144]] del 2023-02-01 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
 
-por Resultados ACUERDO No. 002-DM-2023 (DIGER) EL MINISTRO EN GESTION POR RESULTADOS ACTUANDO EN EL USO DE SUS FACULTADES Y COMPETENCIAS
+Dirección de Gestión por Resultados ACUERDO No. 002-DM-2023 (DIGER) EL MINISTRO EN GESTION POR RESULTADOS ACTUANDO EN EL USO DE SUS FACULTADES Y COMPETENCIAS
 
 CONSIDERANDO: Que la Ley General de la Administración Pública en su artículo 5. estipula lo siguiente: “La Administración Pública tiene por objeto fortalecer el Estado de Derecho para asegurar una sociedad política, económica y socialmente justa; que afirme la nacionalidad y propicie las condiciones para la plena realización del hombre como persona humana dentro de la justicia, la libertad, la seguridad, la estabilidad, el pluralismo, la paz, la democracia representativa, participativa y el bien común; con arreglo a los principios de descentralización, eficacia, eficiencia, probidad, solidaridad, subsidiariedad, transparencia y participación ciudadana”.
 
@@ -65,7 +65,7 @@ Licitación Pública L.1,000,000.01 a L.3,000,000.00 Licitación Privada Contrat
 
 L. 1,000,000.01 en adelante.
 
-Concurso Público 2 L.300,000.01 a L.1,000,000.00 Concurso Privado Contratos de Consultoría Compra menor; mínimo de tres (3) L.0.01 a L.300,000.00 válidas
+Concurso Público 2 L.300,000.01 a L.1,000,000.00 Concurso Privado Contratos de Consultoría Compra menor; mínimo de tres (3) L.0.01 a L.300,000.00 Propuestas técnicas y económicas válidas
 
 L. 1,000,000.01 en adelante.
 

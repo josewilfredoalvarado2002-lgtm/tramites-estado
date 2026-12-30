@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 037-2019"
 emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria SENASA"
 gaceta_numero: 35024
 gaceta_fecha: "2019-08-16"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35024 (2019-08-16)|La Gaceta 35024]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35024 (2019-08-16) - Reglamento de Desfiles Patrios +10|La Gaceta 35024]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdos Nos. 037-2019 y 038-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190816-35024/download"
@@ -21,7 +21,7 @@ huella: "ef021ac09616e456"
 | Tipo de acto | Acuerdo |
 | Número | 037-2019 |
 | Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria SENASA |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35024 (2019-08-16)\|La Gaceta 35024]] del 2019-08-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35024 (2019-08-16) - Reglamento de Desfiles Patrios +10\|La Gaceta 35024]] del 2019-08-16 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 037-2019 y 038-2019 |
 

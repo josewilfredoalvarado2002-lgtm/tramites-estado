@@ -6,7 +6,7 @@ titulo: "ACUERDO SAG-69-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 36214
 gaceta_fecha: "2023-04-27"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36214 (2023-04-27)|La Gaceta 36214]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36214 (2023-04-27) - Renovación de licencias de pesca|La Gaceta 36214]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo SAG-69-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230427-36214/download"
@@ -21,7 +21,7 @@ huella: "876725d8f5d7beba"
 | Tipo de acto | Acuerdo |
 | Número | SAG-69-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36214 (2023-04-27)\|La Gaceta 36214]] del 2023-04-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36214 (2023-04-27) - Renovación de licencias de pesca\|La Gaceta 36214]] del 2023-04-27 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo SAG-69-2023 |
 

@@ -6,12 +6,12 @@ titulo: "DECRETO No. 150-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33227
 gaceta_fecha: "2013-09-12"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33227 (2013-09-12)|La Gaceta 33227]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33227 (2013-09-12) - Canje de Notas con la UNOPS +4|La Gaceta 33227]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Nos.: 150-2013, 154-2013, 155- 2013, 156-2013 y 183-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130912-33227/download"
-extraido: "2026-11-15"
-huella: "1c727b484f59735d"
+extraido: "2026-12-28"
+huella: "1b4f3668c194968b"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 150-2013
@@ -21,13 +21,19 @@ huella: "1c727b484f59735d"
 | Tipo de acto | Decreto |
 | Número | 150-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33227 (2013-09-12)\|La Gaceta 33227]] del 2013-09-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33227 (2013-09-12) - Canje de Notas con la UNOPS +4\|La Gaceta 33227]] del 2013-09-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos.: 150-2013, 154-2013, 155- 2013, 156-2013 y 183-2013. |
 
 ## Texto
 
-aspecto competitivo del sector privado con los objetivos humanitarios de las Naciones Unidas.
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que Honduras hace suyos los principios y prácticas del derecho internacional que propenden a la solidaridad humana, al respeto de la autodeterminación de los pueblos, a la no intervención y al afianzamiento de la paz y la democracia universal, proclamando como ineludible la validez y obligatoria ejecución de las sentencias arbitrales y judiciales de carácter internacional.
+
+CONSIDERANDO: Que La UNOPS es una entidad de las Naciones Unidas que provee servicios de administración de proyectos, en cada área en la que la ONU tiene un mandato que cumplir desde la prevención y toma de conciencia sobre el uso de minas explosivas hasta la reforma del sector público; desde soluciones informáticas hasta la erradicación de la pobreza.
+
+CONSIDERANDO: Que la UNOPS es la única entidad absolutamente autofinanciada del sistema de las Naciones Unidas: sus ingresos derivan de las tarifas cobradas por los servicios prestados. Dado que opera como una empresa, combina el aspecto competitivo del sector privado con los objetivos humanitarios de las Naciones Unidas.
 
 CONSIDERANDO: Que todos los tratados internacionales celebrados por Honduras con otros Estados u Organismos Internacionales deben ser aprobados por el Congreso Nacional antes de su ratificación por el Poder Ejecutivo, por lo que una vez que entran en vigor, forman parte del derecho interno.
 

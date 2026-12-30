@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 072-SEDIS-2015"
 emisor: "No consta en la fuente"
 gaceta_numero: 34037
 gaceta_fecha: "2016-05-19"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34037 (2016-05-19)|La Gaceta 34037]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34037 (2016-05-19) - Manual Operativo del Bono Vida Mejor +5|La Gaceta 34037]]"
 paginas: "A. 5 - 28"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160519-34037/download"
@@ -21,7 +21,7 @@ huella: "560005cbc20c0d96"
 | Tipo de acto | Acuerdo |
 | Número | 072-SEDIS-2015 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34037 (2016-05-19)\|La Gaceta 34037]] del 2016-05-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34037 (2016-05-19) - Manual Operativo del Bono Vida Mejor +5\|La Gaceta 34037]] del 2016-05-19 |
 | Páginas | A. 5 - 28 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

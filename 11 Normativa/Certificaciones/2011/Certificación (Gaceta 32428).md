@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 32428
 gaceta_fecha: "2011-01-28"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32428 (2011-01-28)|La Gaceta 32428]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32428 (2011-01-28) - Reforma Ley del Servicio Exterior +3|La Gaceta 32428]]"
 paginas: "A. 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110128-32428/download"
@@ -21,7 +21,7 @@ huella: "5e07a1f4c5a46f52"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32428 (2011-01-28)\|La Gaceta 32428]] del 2011-01-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32428 (2011-01-28) - Reforma Ley del Servicio Exterior +3\|La Gaceta 32428]] del 2011-01-28 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

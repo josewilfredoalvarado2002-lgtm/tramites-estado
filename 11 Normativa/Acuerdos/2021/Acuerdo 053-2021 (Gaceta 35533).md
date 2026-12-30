@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 053-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35533
 gaceta_fecha: "2021-03-03"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35533 (2021-03-03)|La Gaceta 35533]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35533 (2021-03-03) - Construcción de viviendas sociales +1|La Gaceta 35533]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ministerial No. 053-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210303-35533/download"
@@ -21,7 +21,7 @@ huella: "1e23a21459a4785a"
 | Tipo de acto | Acuerdo |
 | Número | 053-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35533 (2021-03-03)\|La Gaceta 35533]] del 2021-03-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35533 (2021-03-03) - Construcción de viviendas sociales +1\|La Gaceta 35533]] del 2021-03-03 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 053-2021 |
 

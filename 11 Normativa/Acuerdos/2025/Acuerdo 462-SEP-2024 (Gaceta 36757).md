@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 462-SEP-2024"
 emisor: "Presidencia"
 gaceta_numero: 36757
 gaceta_fecha: "2025-02-04"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36757 (2025-02-04)|La Gaceta 36757]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36757 (2025-02-04) - Nombramientos y cancelaciones (5)|La Gaceta 36757]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo Número 462-SEP-2024,Fe de Erratas"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250204-36757/download"
@@ -21,7 +21,7 @@ huella: "fd7ff73b09d26696"
 | Tipo de acto | Acuerdo |
 | Número | 462-SEP-2024 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36757 (2025-02-04)\|La Gaceta 36757]] del 2025-02-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36757 (2025-02-04) - Nombramientos y cancelaciones (5)\|La Gaceta 36757]] del 2025-02-04 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Número 462-SEP-2024,Fe de Erratas |
 

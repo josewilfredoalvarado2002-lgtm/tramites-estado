@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 433-2014"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓNY DESCENTRALIZACIÓN"
 gaceta_numero: 33591
 gaceta_fecha: "2014-11-26"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33591 (2014-11-26)|La Gaceta 33591]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33591 (2014-11-26) - Nombramientos y cancelaciones (13)|La Gaceta 33591]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdos Nos.: 427-2014, 428-2014,429-2014, 430-2014, 431-2014,432-2014, 433-2014, 434-2014,435-2014, 666-2014, 850-2014,851-2014 y 852-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141126-33591/download"
@@ -21,7 +21,7 @@ huella: "8c752d3d7270c646"
 | Tipo de acto | Acuerdo |
 | Número | 433-2014 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓNY DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33591 (2014-11-26)\|La Gaceta 33591]] del 2014-11-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33591 (2014-11-26) - Nombramientos y cancelaciones (13)\|La Gaceta 33591]] del 2014-11-26 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 427-2014, 428-2014,429-2014, 430-2014, 431-2014,432-2014, 433-2014, 434-2014,435-2014, 666-2014, 850-2014,851-2014 y 852-2014. |
 

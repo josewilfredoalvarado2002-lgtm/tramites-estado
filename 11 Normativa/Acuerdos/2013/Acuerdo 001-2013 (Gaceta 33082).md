@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 001-2013"
 emisor: "Presidencia de la República"
 gaceta_numero: 33082
 gaceta_fecha: "2013-03-22"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33082 (2013-03-22)|La Gaceta 33082]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33082 (2013-03-22) - Contratación directa, Televisión Nacional|La Gaceta 33082]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130322-33082/download"
@@ -21,7 +21,7 @@ huella: "81877afdbad1a817"
 | Tipo de acto | Acuerdo |
 | Número | 001-2013 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33082 (2013-03-22)\|La Gaceta 33082]] del 2013-03-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33082 (2013-03-22) - Contratación directa, Televisión Nacional\|La Gaceta 33082]] del 2013-03-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

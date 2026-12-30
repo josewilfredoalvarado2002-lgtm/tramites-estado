@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 005-2019"
 emisor: "SECRETARÍA DE DEFENSA NACIONAL"
 gaceta_numero: 34898
 gaceta_fecha: "2019-03-18"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34898 (2019-03-18)|La Gaceta 34898]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34898 (2019-03-18) - Aumento salarial, control de tránsito aéreo|La Gaceta 34898]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo S.D.N. No. 005-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190318-34898/download"
@@ -21,7 +21,7 @@ huella: "468a220b35bc1aeb"
 | Tipo de acto | Acuerdo |
 | Número | 005-2019 |
 | Emisor | SECRETARÍA DE DEFENSA NACIONAL |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34898 (2019-03-18)\|La Gaceta 34898]] del 2019-03-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34898 (2019-03-18) - Aumento salarial, control de tránsito aéreo\|La Gaceta 34898]] del 2019-03-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 005-2019 |
 

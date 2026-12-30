@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL SEN-018-2021"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 35673
 gaceta_fecha: "2021-07-31"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35673 (2021-07-31)|La Gaceta 35673]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35673 (2021-07-31) - Escritura de traspaso del Estado +3|La Gaceta 35673]]"
 paginas: "A. 7 - 9"
 sumario: "Acuerdos Ministeriales SEN-015-2021, SEN-018-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210731-35673/download"
@@ -21,7 +21,7 @@ huella: "850a8fb12043acb7"
 | Tipo de acto | Acuerdo |
 | Número | SEN-018-2021 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35673 (2021-07-31)\|La Gaceta 35673]] del 2021-07-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35673 (2021-07-31) - Escritura de traspaso del Estado +3\|La Gaceta 35673]] del 2021-07-31 |
 | Páginas | A. 7 - 9 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales SEN-015-2021, SEN-018-2021 |
 

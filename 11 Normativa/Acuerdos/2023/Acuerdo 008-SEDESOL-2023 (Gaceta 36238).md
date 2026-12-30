@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 008-SEDESOL-2023"
 emisor: "Secretaría de Estado en los Despachos de Desarrollo Social"
 gaceta_numero: 36238
 gaceta_fecha: "2023-05-26"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36238 (2023-05-26)|La Gaceta 36238]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36238 (2023-05-26) - Beca Educativa Vicky Hernández +1|La Gaceta 36238]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdos Ministeriales No. 007-SEDESOL-2023, 008-SEDESOL-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230526-36238/download"
@@ -21,7 +21,7 @@ huella: "eb3d7d3cd1c9fa7a"
 | Tipo de acto | Acuerdo |
 | Número | 008-SEDESOL-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Desarrollo Social |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36238 (2023-05-26)\|La Gaceta 36238]] del 2023-05-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36238 (2023-05-26) - Beca Educativa Vicky Hernández +1\|La Gaceta 36238]] del 2023-05-26 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales No. 007-SEDESOL-2023, 008-SEDESOL-2023 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SETRASS-160-2024"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 36539
 gaceta_fecha: "2024-05-21"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36539 (2024-05-21)|La Gaceta 36539]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36539 (2024-05-21) - Protocolo de Discriminación de Género +1|La Gaceta 36539]]"
 paginas: "A. 1 - 46"
 sumario: "Acuerdo No. SETRASS-160-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240521-36539/download"
@@ -21,7 +21,7 @@ huella: "51a9a5283a1a52da"
 | Tipo de acto | Acuerdo |
 | Número | SETRASS-160-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36539 (2024-05-21)\|La Gaceta 36539]] del 2024-05-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36539 (2024-05-21) - Protocolo de Discriminación de Género +1\|La Gaceta 36539]] del 2024-05-21 |
 | Páginas | A. 1 - 46 |
 | Según el sumario de La Gaceta | Acuerdo No. SETRASS-160-2024 |
 

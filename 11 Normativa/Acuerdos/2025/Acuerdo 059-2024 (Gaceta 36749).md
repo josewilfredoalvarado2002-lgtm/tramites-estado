@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 059-2024"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF"
 gaceta_numero: 36749
 gaceta_fecha: "2025-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36749 (2025-01-25)|La Gaceta 36749]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36749 (2025-01-25) - Zona de Protección, Región de Occidente +8|La Gaceta 36749]]"
 paginas: "A. 17 - 24"
 sumario: "Acuerdos Nos. 056-2024, 057-2024, 058-2024, 059-2024, 060-2024, 062-2024, 063-2024, 064-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250125-36749/download"
@@ -21,7 +21,7 @@ huella: "4aef82332702a323"
 | Tipo de acto | Acuerdo |
 | Número | 059-2024 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36749 (2025-01-25)\|La Gaceta 36749]] del 2025-01-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36749 (2025-01-25) - Zona de Protección, Región de Occidente +8\|La Gaceta 36749]] del 2025-01-25 |
 | Páginas | A. 17 - 24 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 056-2024, 057-2024, 058-2024, 059-2024, 060-2024, 062-2024, 063-2024, 064-2024 |
 

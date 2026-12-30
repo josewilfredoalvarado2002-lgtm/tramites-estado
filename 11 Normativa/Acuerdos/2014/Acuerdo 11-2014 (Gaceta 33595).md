@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 11-2014"
 emisor: "Presidencia de la República"
 gaceta_numero: 33595
 gaceta_fecha: "2014-12-01"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33595 (2014-12-01)|La Gaceta 33595]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33595 (2014-12-01) - Reglamento Cobro por Supervisión, ERSAPS|La Gaceta 33595]]"
 paginas: "A. 1 - 28"
 sumario: "Acuerdo Ejecutivo Número 11-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141201-33595/download"
@@ -21,7 +21,7 @@ huella: "2669f9935e333ca7"
 | Tipo de acto | Acuerdo |
 | Número | 11-2014 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33595 (2014-12-01)\|La Gaceta 33595]] del 2014-12-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33595 (2014-12-01) - Reglamento Cobro por Supervisión, ERSAPS\|La Gaceta 33595]] del 2014-12-01 |
 | Páginas | A. 1 - 28 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 11-2014. |
 

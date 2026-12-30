@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 106-2025"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36778
 gaceta_fecha: "2025-02-28"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36778 (2025-02-28)|La Gaceta 36778]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36778 (2025-02-28) - Prórroga Comisión Interventora del 911 +6|La Gaceta 36778]]"
 paginas: "A. 7 - 32"
 sumario: "Acuerdo Ejecutivo No. 106-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250228-36778/download"
@@ -21,7 +21,7 @@ huella: "6caac664c24aedbc"
 | Tipo de acto | Acuerdo |
 | Número | 106-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36778 (2025-02-28)\|La Gaceta 36778]] del 2025-02-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36778 (2025-02-28) - Prórroga Comisión Interventora del 911 +6\|La Gaceta 36778]] del 2025-02-28 |
 | Páginas | A. 7 - 32 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 106-2025 |
 

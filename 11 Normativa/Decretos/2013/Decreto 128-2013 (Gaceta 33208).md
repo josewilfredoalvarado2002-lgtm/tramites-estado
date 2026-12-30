@@ -6,7 +6,7 @@ titulo: "DECRETO No. 128-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33208
 gaceta_fecha: "2013-08-21"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33208 (2013-08-21)|La Gaceta 33208]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33208 (2013-08-21) - Reforma Reglamento Mercado de Divisas +2|La Gaceta 33208]]"
 paginas: "A. 1 - 28"
 sumario: "128-2013 Decreta: Aprobar en todas y cada una de suspartes “EL CONVENIO DE DISEÑO Y CONSTRUCCIÓN (LLAVE EN MANO) PROYECTO: CONSTRUCCIÓN DELCORREDOR LOGÍSTICO CARRETERA VILLA DE SAN ANTONIO GOASCORÁN, SECCIÓN II EL QUEBRACHAL – PUENTE SAN JUAN II Y SECCIÓN III PUENTE SAN JUANII – GOASCORÁN”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130821-33208/download"
@@ -21,7 +21,7 @@ huella: "85264b831828040a"
 | Tipo de acto | Decreto |
 | Número | 128-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33208 (2013-08-21)\|La Gaceta 33208]] del 2013-08-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33208 (2013-08-21) - Reforma Reglamento Mercado de Divisas +2\|La Gaceta 33208]] del 2013-08-21 |
 | Páginas | A. 1 - 28 |
 | Según el sumario de La Gaceta | 128-2013 Decreta: Aprobar en todas y cada una de suspartes “EL CONVENIO DE DISEÑO Y CONSTRUCCIÓN (LLAVE EN MANO) PROYECTO: CONSTRUCCIÓN DELCORREDOR LOGÍSTICO CARRETERA VILLA DE SAN ANTONIO GOASCORÁN, SECCIÓN II EL QUEBRACHAL – PUENTE SAN JUAN II Y SECCIÓN III PUENTE SAN JUANII – GOASCORÁN”. |
 

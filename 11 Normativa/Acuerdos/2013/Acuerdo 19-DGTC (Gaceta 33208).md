@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 19-DGTC"
 emisor: "Secretaría de Relaciones Exteriores"
 gaceta_numero: 33208
 gaceta_fecha: "2013-08-21"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33208 (2013-08-21)|La Gaceta 33208]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33208 (2013-08-21) - Reforma Reglamento Mercado de Divisas +2|La Gaceta 33208]]"
 paginas: "A. 29 - 32"
 sumario: "SECRETARÍA DE RELACIONES EXTERIORES19-DGTC Acuerda: Aprobar en todo y cada una de suspartes el “PROTOCOLO AL CONVENIO PARA EL ESTABLECIMIENTO DE LA ZONA DE TURISMO SUSTENTABLE DEL CARIBE (ZTSC)”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130821-33208/download"
@@ -21,7 +21,7 @@ huella: "a5a4f7737bd65c57"
 | Tipo de acto | Acuerdo |
 | Número | 19-DGTC |
 | Emisor | Secretaría de Relaciones Exteriores |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33208 (2013-08-21)\|La Gaceta 33208]] del 2013-08-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33208 (2013-08-21) - Reforma Reglamento Mercado de Divisas +2\|La Gaceta 33208]] del 2013-08-21 |
 | Páginas | A. 29 - 32 |
 | Según el sumario de La Gaceta | SECRETARÍA DE RELACIONES EXTERIORES19-DGTC Acuerda: Aprobar en todo y cada una de suspartes el “PROTOCOLO AL CONVENIO PARA EL ESTABLECIMIENTO DE LA ZONA DE TURISMO SUSTENTABLE DEL CARIBE (ZTSC)”. |
 

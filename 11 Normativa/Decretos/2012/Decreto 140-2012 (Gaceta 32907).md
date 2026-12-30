@@ -6,7 +6,7 @@ titulo: "DECRETO No. 140-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32907
 gaceta_fecha: "2012-08-24"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32907 (2012-08-24)|La Gaceta 32907]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32907 (2012-08-24) - Ampliación de plazo electoral 2012 +3|La Gaceta 32907]]"
 paginas: "A. 1 - 2"
 sumario: "PODER LEGISLATIVO140-2012Decreta: Autorizar al Tribunal Supremo Electoral para que dentro de sus atribuciones constitucionales, amplíe hasta el 3 de septiembre del 2012, el plazo para que pueda resolver todos los asuntos que entorpecen el buen desarrollo democrático de las elecciones internas y primarias de lospartidos políticos del actual proceso electoral 2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120824-32907/download"
@@ -21,7 +21,7 @@ huella: "85726235b5ffc3e1"
 | Tipo de acto | Decreto |
 | Número | 140-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32907 (2012-08-24)\|La Gaceta 32907]] del 2012-08-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32907 (2012-08-24) - Ampliación de plazo electoral 2012 +3\|La Gaceta 32907]] del 2012-08-24 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO140-2012Decreta: Autorizar al Tribunal Supremo Electoral para que dentro de sus atribuciones constitucionales, amplíe hasta el 3 de septiembre del 2012, el plazo para que pueda resolver todos los asuntos que entorpecen el buen desarrollo democrático de las elecciones internas y primarias de lospartidos políticos del actual proceso electoral 2012. |
 

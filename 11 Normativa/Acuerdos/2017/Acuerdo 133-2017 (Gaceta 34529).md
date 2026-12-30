@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 133-2017"
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 34529
 gaceta_fecha: "2017-12-29"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34529 (2017-12-29)|La Gaceta 34529]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34529 (2017-12-29) - Fin de estabilización de combustibles +1|La Gaceta 34529]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 133-2017; DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF: Acuerdo Ejecutivo No. 88-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171229-34529/download"
@@ -21,7 +21,7 @@ huella: "d187f6e408f5e86c"
 | Tipo de acto | Acuerdo |
 | Número | 133-2017 |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34529 (2017-12-29)\|La Gaceta 34529]] del 2017-12-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34529 (2017-12-29) - Fin de estabilización de combustibles +1\|La Gaceta 34529]] del 2017-12-29 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 133-2017; DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF: Acuerdo Ejecutivo No. 88-2017 |
 

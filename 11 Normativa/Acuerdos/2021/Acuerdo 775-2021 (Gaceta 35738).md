@@ -6,7 +6,7 @@ titulo: "ACUERDO N° 775-2021"
 emisor: "Secretaría de Recursos Naturales y Ambiente"
 gaceta_numero: 35738
 gaceta_fecha: "2021-10-05"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35738 (2021-10-05)|La Gaceta 35738]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35738 (2021-10-05) - Obligación de información a la SAPP +4|La Gaceta 35738]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo N° 775-2021, Acuerdo Ejecutivo No. 001-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211005-35738/download"
@@ -21,7 +21,7 @@ huella: "04cfdfe5d365213d"
 | Tipo de acto | Acuerdo |
 | Número | 775-2021 |
 | Emisor | Secretaría de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35738 (2021-10-05)\|La Gaceta 35738]] del 2021-10-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35738 (2021-10-05) - Obligación de información a la SAPP +4\|La Gaceta 35738]] del 2021-10-05 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo N° 775-2021, Acuerdo Ejecutivo No. 001-2021 |
 

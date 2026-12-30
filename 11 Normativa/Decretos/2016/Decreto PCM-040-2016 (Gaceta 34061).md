@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-040-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34061
 gaceta_fecha: "2016-06-16"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34061 (2016-06-16)|La Gaceta 34061]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34061 (2016-06-16) - Emergencia en zona minera Cuculmeca +1|La Gaceta 34061]]"
 paginas: "A. 6 - 8"
 sumario: "Decretos Ejecutivos Números PCM-039-2016PCM-040-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160616-34061/download"
@@ -21,7 +21,7 @@ huella: "934046356e085af9"
 | Tipo de acto | Decreto |
 | Número | PCM-040-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34061 (2016-06-16)\|La Gaceta 34061]] del 2016-06-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34061 (2016-06-16) - Emergencia en zona minera Cuculmeca +1\|La Gaceta 34061]] del 2016-06-16 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números PCM-039-2016PCM-040-2016 |
 

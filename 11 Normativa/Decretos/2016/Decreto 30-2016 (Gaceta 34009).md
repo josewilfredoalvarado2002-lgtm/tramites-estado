@@ -6,7 +6,7 @@ titulo: "DECRETO NÚMERO 30-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34009
 gaceta_fecha: "2016-04-16"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34009 (2016-04-16)|La Gaceta 34009]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34009 (2016-04-16) - Emergencia en Aduana de Puerto Cortés +2|La Gaceta 34009]]"
 paginas: "A. 23 - 28"
 sumario: "Decreto Legislativo No. 30-2016Exoneración de Impuestos y Derechosa los Proyectos del “CENTRO CÍVICO GUBERNAMENTAL” Y “AEROPUERTO INTERNACIONALPALMEROLA”"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160416-34009-2/download"
@@ -21,7 +21,7 @@ huella: "e6d146b19ae4e3e6"
 | Tipo de acto | Decreto |
 | Número | 30-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34009 (2016-04-16)\|La Gaceta 34009]] del 2016-04-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34009 (2016-04-16) - Emergencia en Aduana de Puerto Cortés +2\|La Gaceta 34009]] del 2016-04-16 |
 | Páginas | A. 23 - 28 |
 | Según el sumario de La Gaceta | Decreto Legislativo No. 30-2016Exoneración de Impuestos y Derechosa los Proyectos del “CENTRO CÍVICO GUBERNAMENTAL” Y “AEROPUERTO INTERNACIONALPALMEROLA” |
 

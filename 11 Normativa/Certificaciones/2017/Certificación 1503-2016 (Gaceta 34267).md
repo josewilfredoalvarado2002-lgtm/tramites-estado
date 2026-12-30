@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación No. 1503-2016"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34267
 gaceta_fecha: "2017-02-16"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34267 (2017-02-16)|La Gaceta 34267]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34267 (2017-02-16) - Personalidad agua José Antonio Urrutia|La Gaceta 34267]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación No. 1503-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170216-34267/download"
@@ -21,7 +21,7 @@ huella: "b910fe5d97957c4b"
 | Tipo de acto | Certificación |
 | Número | 1503-2016 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34267 (2017-02-16)\|La Gaceta 34267]] del 2017-02-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34267 (2017-02-16) - Personalidad agua José Antonio Urrutia\|La Gaceta 34267]] del 2017-02-16 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación No. 1503-2016 |
 

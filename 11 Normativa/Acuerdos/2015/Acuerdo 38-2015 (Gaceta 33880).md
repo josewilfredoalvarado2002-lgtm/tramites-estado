@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 38-2015"
 emisor: "EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33880
 gaceta_fecha: "2015-11-11"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33880 (2015-11-11)|La Gaceta 33880]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33880 (2015-11-11) - Ampliación banco de material Río Goascorán +1|La Gaceta 33880]]"
 paginas: "A. 1"
 sumario: "Acuerdo No. 38-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151111-33880-2/download"
@@ -21,7 +21,7 @@ huella: "c6c56f2e202f2931"
 | Tipo de acto | Acuerdo |
 | Número | 38-2015 |
 | Emisor | EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33880 (2015-11-11)\|La Gaceta 33880]] del 2015-11-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33880 (2015-11-11) - Ampliación banco de material Río Goascorán +1\|La Gaceta 33880]] del 2015-11-11 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo No. 38-2015 |
 

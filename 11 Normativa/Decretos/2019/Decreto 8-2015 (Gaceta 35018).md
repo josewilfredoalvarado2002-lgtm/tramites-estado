@@ -6,7 +6,7 @@ titulo: "DECRETO No. 8-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 35018
 gaceta_fecha: "2019-08-09"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35018 (2019-08-09)|La Gaceta 35018]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35018 (2019-08-09) - Ley de Reducción de Derechos de Emisión +2|La Gaceta 35018]]"
 paginas: "A. 1 - 63"
 sumario: "Decretos Nos. 8-2015 y 60-2019; PODER EJECUTIVO: Decreto Ejecutivo Número PCM-047-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190809-35018/download"
@@ -21,7 +21,7 @@ huella: "7b16d315e556cea2"
 | Tipo de acto | Decreto |
 | Número | 8-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35018 (2019-08-09)\|La Gaceta 35018]] del 2019-08-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35018 (2019-08-09) - Ley de Reducción de Derechos de Emisión +2\|La Gaceta 35018]] del 2019-08-09 |
 | Páginas | A. 1 - 63 |
 | Según el sumario de La Gaceta | Decretos Nos. 8-2015 y 60-2019; PODER EJECUTIVO: Decreto Ejecutivo Número PCM-047-2019 |
 

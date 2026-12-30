@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 011-2018"
 emisor: "PRESIDENCIA DE LA REPÚBLICA"
 gaceta_numero: 34624
 gaceta_fecha: "2018-04-25"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34624 (2018-04-25)|La Gaceta 34624]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34624 (2018-04-25) - Gastos de representación 2018 +2|La Gaceta 34624]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos números 011-2018, 012-2018; SECRETARÍA DE LA COMISIÓN NACIONAL DE VIVIENDA Y ASENTAMIENTOS HUMANOS (CONVIVIENDA)CertificaciónesSECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Resolución No. 2307-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180425-34624/download"
@@ -21,7 +21,7 @@ huella: "6087d6c3fb1959df"
 | Tipo de acto | Acuerdo |
 | Número | 011-2018 |
 | Emisor | PRESIDENCIA DE LA REPÚBLICA |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34624 (2018-04-25)\|La Gaceta 34624]] del 2018-04-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34624 (2018-04-25) - Gastos de representación 2018 +2\|La Gaceta 34624]] del 2018-04-25 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 011-2018, 012-2018; SECRETARÍA DE LA COMISIÓN NACIONAL DE VIVIENDA Y ASENTAMIENTOS HUMANOS (CONVIVIENDA)CertificaciónesSECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Resolución No. 2307-2017 |
 

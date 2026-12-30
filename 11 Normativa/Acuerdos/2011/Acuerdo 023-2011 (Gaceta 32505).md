@@ -6,12 +6,12 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 023-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32505
 gaceta_fecha: "2011-05-03"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32505 (2011-05-03)|La Gaceta 32505]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32505 (2011-05-03) - Transacción con la sociedad Astaldi|La Gaceta 32505]]"
 paginas: "A. 1 - 4"
 sumario: "PODER EJECUTIVO023-2011 Acuerda: Autorizar a la Abogada EthelSuyapa Deras Enamorado, en su condición de Procuradora General de la República, para que en nombre del Estado de Honduras llegue a un avenimiento o transacción con la sociedad Mercantil ASTALDI, Sp.A.,del domicilio de Roma, República de Italia, respecto a la Diferencia, a fin de poner término definitivo al procedimiento relacionado en detalle en los considerandos del presente Acuerdo Ejecutivo, quedando a su vez autorizada para comparecer oportunamente y de conformidad con la Legislación aplicable, ante Órgano Competente para esos efectos, en su caso."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110503-32505/download"
-extraido: "2026-11-15"
-huella: "24f531524ecd6d00"
+extraido: "2026-12-28"
+huella: "25d10527b2d34f93"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO NÚMERO 023-2011
@@ -21,13 +21,23 @@ huella: "24f531524ecd6d00"
 | Tipo de acto | Acuerdo |
 | Número | 023-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32505 (2011-05-03)\|La Gaceta 32505]] del 2011-05-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32505 (2011-05-03) - Transacción con la sociedad Astaldi\|La Gaceta 32505]] del 2011-05-03 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER EJECUTIVO023-2011 Acuerda: Autorizar a la Abogada EthelSuyapa Deras Enamorado, en su condición de Procuradora General de la República, para que en nombre del Estado de Honduras llegue a un avenimiento o transacción con la sociedad Mercantil ASTALDI, Sp.A.,del domicilio de Roma, República de Italia, respecto a la Diferencia, a fin de poner término definitivo al procedimiento relacionado en detalle en los considerandos del presente Acuerdo Ejecutivo, quedando a su vez autorizada para comparecer oportunamente y de conformidad con la Legislación aplicable, ante Órgano Competente para esos efectos, en su caso. |
 
 ## Texto
 
-Washington, D.C., Estados Unidos de América, recibió de la empresa ASTALDI, S.p.A., del domicilio de Roma, República de Italia, una solicitud de arbitraje en contra de la República de Honduras, referente a una controversia surgida por el tratamiento que las autoridades hondureñas dieron a un reclamo por variaciones en el objeto del contrato o por surgir eventos imprevistos, suscitados en la fase de ejecución contractual de la obra pública denominada “Contrato de Mejoramiento de la Carretera CA-5-Norte, Tramo Taulabé-La Barca”, suscrito por ASTALDI, S.p.A; y el Estado de Honduras, por medio de la Secretaría de Estado en los Despachos de Obras Públicas, Transporte y Vivienda (SOPTRAVI).- La referida solicitud de arbitraje, se instó con fundamento en la cláusula compromisoria convenida y que consta en el Contrato suscrito por las partes el día cinco (5) de enero del año dos mil cinco (2005), cuyo fundamento jurídico aparece en el Anexo III “Condiciones del Contrato”, letra “A” Disposiciones Generales, Cláusulas 25, 25.2 y 25.3, así como en el Anexo IV “Datos del Contrato”.
+EL PRESIDENTE DE LA REPÚBLICA,
+
+CONSIDERANDO: Que la Constitución de la República en su Artículo 245, Numeral 11, establece que al Presidente de la República le corresponde la Administración General del Estado y, entre sus atribuciones, está la de emitir acuerdos, decretos, expedir reglamentos y resoluciones conforme a la Ley.
+
+CONSIDERANDO: Que la Constitución de la República en su Artículo 228, establece que la Procuraduría General de la República tiene la Representación Legal del Estado, su organización y funcionamiento serán determinados por la Ley.
+
+CONSIDERANDO: Que la Ley Orgánica de la Procuraduría General de la República, en su Artículo 19, señala que la Sección de Procuraduría tendrá a su cargo la Personería del Estado y será ejercida por el Procurador General, en el cumplimiento de las siguientes atribuciones: 1. Promover, representar y sostener los derechos del Estado en todos los juicios en que fuere parte. En estos casos tendrá las facultades de un Apoderado General, pero requerirán autorización expresa del Poder Ejecutivo, extendido mediante Acuerdo, en cada caso, para ejercer las facultades de desistir en primera instancia de la acción deducida, absolver posiciones, renunciar los recursos o los términos legales, conciliar, transigir, aprobar convenios, percibir, sustituir y delegar, designadas en el Numeral 2 del Artículo 82 del Código Procesal Civil. 2. ... 3.
+
+Comparecer en Representación del Estado conforme a las instrucciones del Poder Ejecutivo y, al otorgamiento de los actos o contratos en que estuviere interesada la Nación.
+
+CONSIDERANDO: Que en fecha treinta (30) de octubre del año dos mil siete (2007), el Centro Internacional de Diferencias Relativas a Inversiones (CIADI) con sede en Washington, D.C., Estados Unidos de América, recibió de la empresa ASTALDI, S.p.A., del domicilio de Roma, República de Italia, una solicitud de arbitraje en contra de la República de Honduras, referente a una controversia surgida por el tratamiento que las autoridades hondureñas dieron a un reclamo por variaciones en el objeto del contrato o por surgir eventos imprevistos, suscitados en la fase de ejecución contractual de la obra pública denominada “Contrato de Mejoramiento de la Carretera CA-5-Norte, Tramo Taulabé-La Barca”, suscrito por ASTALDI, S.p.A; y el Estado de Honduras, por medio de la Secretaría de Estado en los Despachos de Obras Públicas, Transporte y Vivienda (SOPTRAVI).- La referida solicitud de arbitraje, se instó con fundamento en la cláusula compromisoria convenida y que consta en el Contrato suscrito por las partes el día cinco (5) de enero del año dos mil cinco (2005), cuyo fundamento jurídico aparece en el Anexo III “Condiciones del Contrato”, letra “A” Disposiciones Generales, Cláusulas 25, 25.2 y 25.3, así como en el Anexo IV “Datos del Contrato”.
 
 CONSIDERANDO: Que en fecha diecinueve (19) de diciembre del dos mil siete (2007), el Centro Internacional de Arreglo de Diferencias Relativas a Inversiones (CIADI), a través de su Secretario General Interino, procedió al Registro de la Solicitud de Arbitraje, asignando al caso el número de Expediente CIADI ARB/07/32 e invitó a las partes a constituir un Tribunal de Arbitraje, por lo que en fecha once (11) de abril del año dos mil ocho (2008) y por acuerdo de las partes, se constituyó el Tribunal de Arbitraje Unipersonal, designando como Árbitro único al señor Eduardo Sancho González, abogado, nacional de la República de Costa Rica; procediéndose a la celebración de la primera sesión del Tribunal, en fecha nueve (9) de junio del año dos mil ocho (2008) en la ciudad de Tegucigalpa, Municipio del Distrito Central, República de Honduras y, registrándose en el acta respectiva, todas las normas de procedimiento acordadas, sobre todo en lo que respecta a la decisión de las partes de litigar, únicamente, por escrito y reducir al mínimo, las sesiones del Tribunal.
 

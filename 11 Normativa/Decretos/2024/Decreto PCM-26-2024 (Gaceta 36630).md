@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 26-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36630
 gaceta_fecha: "2024-09-04"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36630 (2024-09-04)|La Gaceta 36630]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36630 (2024-09-04) - Derecho Arancelario del arroz granza +1|La Gaceta 36630]]"
 paginas: "A. 5 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240904-36630/download"
@@ -21,7 +21,7 @@ huella: "933cb2705d7350bf"
 | Tipo de acto | Decreto |
 | Número | PCM-26-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36630 (2024-09-04)\|La Gaceta 36630]] del 2024-09-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36630 (2024-09-04) - Derecho Arancelario del arroz granza +1\|La Gaceta 36630]] del 2024-09-04 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

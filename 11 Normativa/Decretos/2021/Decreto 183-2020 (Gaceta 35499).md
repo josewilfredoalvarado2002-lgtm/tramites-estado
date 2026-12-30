@@ -6,7 +6,7 @@ titulo: "DECRETO No. 183-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35499
 gaceta_fecha: "2021-01-27"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35499 (2021-01-27)|La Gaceta 35499]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35499 (2021-01-27) - Reforma Ley de Financiamiento de Partidos +5|La Gaceta 35499]]"
 paginas: "A. 4 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210127-35499/download"
@@ -21,7 +21,7 @@ huella: "7e15ba67217c6cbc"
 | Tipo de acto | Decreto |
 | Número | 183-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35499 (2021-01-27)\|La Gaceta 35499]] del 2021-01-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35499 (2021-01-27) - Reforma Ley de Financiamiento de Partidos +5\|La Gaceta 35499]] del 2021-01-27 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

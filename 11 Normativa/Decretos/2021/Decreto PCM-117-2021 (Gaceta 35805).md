@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-117-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35805
 gaceta_fecha: "2021-12-23"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35805 (2021-12-23)|La Gaceta 35805]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35805 (2021-12-23) - Reglamento Movimientos Internos PRICPHMA +1|La Gaceta 35805]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-117-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211223-35805/download"
@@ -21,7 +21,7 @@ huella: "e415cf549746baee"
 | Tipo de acto | Decreto |
 | Número | PCM-117-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35805 (2021-12-23)\|La Gaceta 35805]] del 2021-12-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35805 (2021-12-23) - Reglamento Movimientos Internos PRICPHMA +1\|La Gaceta 35805]] del 2021-12-23 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-117-2021 |
 

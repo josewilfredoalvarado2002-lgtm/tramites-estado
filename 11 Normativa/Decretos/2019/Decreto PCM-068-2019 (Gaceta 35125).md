@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-068-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35125
 gaceta_fecha: "2019-12-16"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35125 (2019-12-16)|La Gaceta 35125]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35125 (2019-12-16) - Emergencia Sistema Penitenciario +3|La Gaceta 35125]]"
 paginas: "A. 5 - 8"
 sumario: "Decreto Ejecutivo número PCM-068-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191216-35125/download"
@@ -21,7 +21,7 @@ huella: "ee4350859fe79be7"
 | Tipo de acto | Decreto |
 | Número | PCM-068-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35125 (2019-12-16)\|La Gaceta 35125]] del 2019-12-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35125 (2019-12-16) - Emergencia Sistema Penitenciario +3\|La Gaceta 35125]] del 2019-12-16 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-068-2019 |
 

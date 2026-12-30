@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. 46-2025"
 emisor: "Consejo Nacional Eléctoral CNE"
 gaceta_numero: 36946
 gaceta_fecha: "2025-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36946 (2025-09-19)|La Gaceta 36946]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36946 (2025-09-19) - Reforma Acuerdo FGR-007-2018, reserva +3|La Gaceta 36946]]"
 paginas: "A. 12 - 20"
 sumario: "Certificación, Acuerdo No. 46-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250919-36946/download"
@@ -21,7 +21,7 @@ huella: "5ce4f65435432d6d"
 | Tipo de acto | Acuerdo |
 | Número | 46-2025 |
 | Emisor | Consejo Nacional Eléctoral CNE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36946 (2025-09-19)\|La Gaceta 36946]] del 2025-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36946 (2025-09-19) - Reforma Acuerdo FGR-007-2018, reserva +3\|La Gaceta 36946]] del 2025-09-19 |
 | Páginas | A. 12 - 20 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo No. 46-2025 |
 

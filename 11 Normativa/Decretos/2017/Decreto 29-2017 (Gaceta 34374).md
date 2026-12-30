@@ -6,7 +6,7 @@ titulo: "DECRETO No. 29-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34374
 gaceta_fecha: "2017-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34374 (2017-06-26)|La Gaceta 34374]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34374 (2017-06-26) - Crédito 234.664 con UniCredit Bank +1|La Gaceta 34374]]"
 paginas: "A. 1 - 29"
 sumario: "Decreto No. 29-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170626-34374/download"
@@ -21,7 +21,7 @@ huella: "f324a5d993452cdc"
 | Tipo de acto | Decreto |
 | Número | 29-2017 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34374 (2017-06-26)\|La Gaceta 34374]] del 2017-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34374 (2017-06-26) - Crédito 234.664 con UniCredit Bank +1\|La Gaceta 34374]] del 2017-06-26 |
 | Páginas | A. 1 - 29 |
 | Según el sumario de La Gaceta | Decreto No. 29-2017 |
 

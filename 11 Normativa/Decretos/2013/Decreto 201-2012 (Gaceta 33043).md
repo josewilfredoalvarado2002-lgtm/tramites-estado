@@ -6,7 +6,7 @@ titulo: "DECRETO No. 201-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33043
 gaceta_fecha: "2013-02-05"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33043 (2013-02-05)|La Gaceta 33043]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33043 (2013-02-05) - Reforma Reglamento Capa de Ozono +1|La Gaceta 33043]]"
 paginas: "A. 24 - 44"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130205-33043/download"
@@ -21,7 +21,7 @@ huella: "0825e178bfbfddd1"
 | Tipo de acto | Decreto |
 | Número | 201-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33043 (2013-02-05)\|La Gaceta 33043]] del 2013-02-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33043 (2013-02-05) - Reforma Reglamento Capa de Ozono +1\|La Gaceta 33043]] del 2013-02-05 |
 | Páginas | A. 24 - 44 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

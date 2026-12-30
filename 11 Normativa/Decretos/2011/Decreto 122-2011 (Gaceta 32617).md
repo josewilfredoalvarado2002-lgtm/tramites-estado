@@ -6,7 +6,7 @@ titulo: "DECRETO No. 122-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32617
 gaceta_fecha: "2011-09-10"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32617 (2011-09-10)|La Gaceta 32617]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32617 (2011-09-10) - Suspensión Ley Carrera Adm. Municipal +7|La Gaceta 32617]]"
 paginas: "A. 5 - 7"
 sumario: "Decretos Nos.: 120-2011, 122-2011, 124-2011, 127-2011 y 128-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110910-32617/download"
@@ -21,7 +21,7 @@ huella: "ba88e551ca20f013"
 | Tipo de acto | Decreto |
 | Número | 122-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32617 (2011-09-10)\|La Gaceta 32617]] del 2011-09-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32617 (2011-09-10) - Suspensión Ley Carrera Adm. Municipal +7\|La Gaceta 32617]] del 2011-09-10 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | Decretos Nos.: 120-2011, 122-2011, 124-2011, 127-2011 y 128-2011. |
 

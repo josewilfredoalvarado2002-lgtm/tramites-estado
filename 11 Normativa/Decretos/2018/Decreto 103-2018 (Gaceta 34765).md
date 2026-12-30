@@ -6,7 +6,7 @@ titulo: "DECRETO No. 103-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34765
 gaceta_fecha: "2018-10-10"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34765 (2018-10-10)|La Gaceta 34765]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34765 (2018-10-10) - Comisión de Tarifas del Transporte +1|La Gaceta 34765]]"
 paginas: "A. 8 - 32"
 sumario: "Decreto Ejecutivo número PCM-065-2018; PODER LEGISLATIVO: Decreto No. 103-2018.CONSEJO NACIONAL SUPERVISOR DE COOPERATIVAS (CONSUCOOP)Acuerdo No, JD 01-09-13-2018 y JD 02 09-13-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181010-34765/download"
@@ -21,7 +21,7 @@ huella: "310e51fc17baa313"
 | Tipo de acto | Decreto |
 | Número | 103-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34765 (2018-10-10)\|La Gaceta 34765]] del 2018-10-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34765 (2018-10-10) - Comisión de Tarifas del Transporte +1\|La Gaceta 34765]] del 2018-10-10 |
 | Páginas | A. 8 - 32 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-065-2018; PODER LEGISLATIVO: Decreto No. 103-2018.CONSEJO NACIONAL SUPERVISOR DE COOPERATIVAS (CONSUCOOP)Acuerdo No, JD 01-09-13-2018 y JD 02 09-13-2018. |
 

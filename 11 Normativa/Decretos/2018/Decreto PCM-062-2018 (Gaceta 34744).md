@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-062-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34744
 gaceta_fecha: "2018-09-13"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34744 (2018-09-13)|La Gaceta 34744]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34744 (2018-09-13) - Presupuesto General 2019 +3|La Gaceta 34744]]"
 paginas: "A. 10 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180913-34744/download"
@@ -21,7 +21,7 @@ huella: "31cf166ae2edef37"
 | Tipo de acto | Decreto |
 | Número | PCM-062-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34744 (2018-09-13)\|La Gaceta 34744]] del 2018-09-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34744 (2018-09-13) - Presupuesto General 2019 +3\|La Gaceta 34744]] del 2018-09-13 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

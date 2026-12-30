@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 023-2022"
 emisor: "Instituto Nacional de Conservación Forestal ICF"
 gaceta_numero: 36014
 gaceta_fecha: "2022-08-29"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36014 (2022-08-29)|La Gaceta 36014]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36014 (2022-08-29) - Prórroga Comisión Interventora INPREMA +1|La Gaceta 36014]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdo 023-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220829-36014/download"
@@ -21,7 +21,7 @@ huella: "d9b523c61453cbeb"
 | Tipo de acto | Acuerdo |
 | Número | 023-2022 |
 | Emisor | Instituto Nacional de Conservación Forestal ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36014 (2022-08-29)\|La Gaceta 36014]] del 2022-08-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36014 (2022-08-29) - Prórroga Comisión Interventora INPREMA +1\|La Gaceta 36014]] del 2022-08-29 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdo 023-2022 |
 

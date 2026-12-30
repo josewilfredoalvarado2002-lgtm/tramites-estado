@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 401-13"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33242
 gaceta_fecha: "2013-09-30"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33242 (2013-09-30)|La Gaceta 33242]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33242 (2013-09-30) - Reglamento de Encefalopatía Bovina +3|La Gaceta 33242]]"
 paginas: "A. 18 - 28"
 sumario: "Acuerdo No. 401-13."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130930-33242/download"
@@ -21,7 +21,7 @@ huella: "38d2bd265d140eb3"
 | Tipo de acto | Acuerdo |
 | Número | 401-13 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33242 (2013-09-30)\|La Gaceta 33242]] del 2013-09-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33242 (2013-09-30) - Reglamento de Encefalopatía Bovina +3\|La Gaceta 33242]] del 2013-09-30 |
 | Páginas | A. 18 - 28 |
 | Según el sumario de La Gaceta | Acuerdo No. 401-13. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO DGMM No. 002-2018"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 34584
 gaceta_fecha: "2018-03-05"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34584 (2018-03-05)|La Gaceta 34584]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34584 (2018-03-05) - Gastos de representación 2018 +1|La Gaceta 34584]]"
 paginas: "A. 3 - 4"
 sumario: "No. 002-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180305-34584/download"
@@ -21,7 +21,7 @@ huella: "c305dd23cfeb1c81"
 | Tipo de acto | Acuerdo |
 | Número | 002-2018 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34584 (2018-03-05)\|La Gaceta 34584]] del 2018-03-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34584 (2018-03-05) - Gastos de representación 2018 +1\|La Gaceta 34584]] del 2018-03-05 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No. 002-2018 |
 

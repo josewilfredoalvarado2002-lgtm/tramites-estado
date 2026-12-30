@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO C.G. No. 001-2019"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 34894
 gaceta_fecha: "2019-03-13"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34894 (2019-03-13)|La Gaceta 34894]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34894 (2019-03-13) - Delegaciones (2)|La Gaceta 34894]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ejecutivo C.G. No. 001-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190313-34894/download"
@@ -21,7 +21,7 @@ huella: "2b7e51f5133c93b0"
 | Tipo de acto | Acuerdo |
 | Número | 001-2019 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34894 (2019-03-13)\|La Gaceta 34894]] del 2019-03-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34894 (2019-03-13) - Delegaciones (2)\|La Gaceta 34894]] del 2019-03-13 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo C.G. No. 001-2019 |
 

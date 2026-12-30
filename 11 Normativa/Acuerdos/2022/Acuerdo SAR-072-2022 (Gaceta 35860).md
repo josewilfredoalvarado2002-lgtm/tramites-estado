@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAR-072-2022"
 emisor: "Administración de Rentas"
 gaceta_numero: 35860
 gaceta_fecha: "2022-02-28"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35860 (2022-02-28)|La Gaceta 35860]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35860 (2022-02-28) - Reforma Reglamento de Tasas del SENASA +3|La Gaceta 35860]]"
 paginas: "A. 27 - 28"
 sumario: "Acuerdo No. SAR-072-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220228-35860/download"
@@ -21,7 +21,7 @@ huella: "b95e2f942b39df9a"
 | Tipo de acto | Acuerdo |
 | Número | SAR-072-2022 |
 | Emisor | Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35860 (2022-02-28)\|La Gaceta 35860]] del 2022-02-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35860 (2022-02-28) - Reforma Reglamento de Tasas del SENASA +3\|La Gaceta 35860]] del 2022-02-28 |
 | Páginas | A. 27 - 28 |
 | Según el sumario de La Gaceta | Acuerdo No. SAR-072-2022 |
 

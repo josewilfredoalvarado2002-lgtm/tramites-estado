@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 458-2016"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34283
 gaceta_fecha: "2017-03-07"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34283 (2017-03-07)|La Gaceta 34283]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34283 (2017-03-07) - Contrato 004-2013 de Agricultura +10|La Gaceta 34283]]"
 paginas: "A. 23"
 sumario: "Acuerdos Nos. 458-2016, 460-A-2016, 468-2016, 469-2016, 470-2016, 472-2016, 474-2016, 476-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170307-34283/download"
@@ -21,7 +21,7 @@ huella: "c6d341afa3cef1ab"
 | Tipo de acto | Acuerdo |
 | Número | 458-2016 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34283 (2017-03-07)\|La Gaceta 34283]] del 2017-03-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34283 (2017-03-07) - Contrato 004-2013 de Agricultura +10\|La Gaceta 34283]] del 2017-03-07 |
 | Páginas | A. 23 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 458-2016, 460-A-2016, 468-2016, 469-2016, 470-2016, 472-2016, 474-2016, 476-2016 |
 

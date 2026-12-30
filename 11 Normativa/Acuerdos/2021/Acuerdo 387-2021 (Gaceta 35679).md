@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 387-2021"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35679
 gaceta_fecha: "2021-08-06"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35679 (2021-08-06)|La Gaceta 35679]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35679 (2021-08-06) - Financiamiento del Banco Mundial +6|La Gaceta 35679]]"
 paginas: "A. 7"
 sumario: "Acuerdos Ejecutivos números 342-2021, 381-2021, 386-2021, 387-2021, 551-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210806-35679/download"
@@ -21,7 +21,7 @@ huella: "9ac3a1f859ecbbb8"
 | Tipo de acto | Acuerdo |
 | Número | 387-2021 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35679 (2021-08-06)\|La Gaceta 35679]] del 2021-08-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35679 (2021-08-06) - Financiamiento del Banco Mundial +6\|La Gaceta 35679]] del 2021-08-06 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 342-2021, 381-2021, 386-2021, 387-2021, 551-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 251-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33038
 gaceta_fecha: "2013-01-30"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33038 (2013-01-30)|La Gaceta 33038]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33038 (2013-01-30) - Asueto para empleados públicos +3|La Gaceta 33038]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: 49-2012, 50-2012 y 251-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130130-33038/download"
@@ -21,7 +21,7 @@ huella: "626e5f3d4cf245db"
 | Tipo de acto | Acuerdo |
 | Número | 251-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33038 (2013-01-30)\|La Gaceta 33038]] del 2013-01-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33038 (2013-01-30) - Asueto para empleados públicos +3\|La Gaceta 33038]] del 2013-01-30 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 49-2012, 50-2012 y 251-2012. |
 

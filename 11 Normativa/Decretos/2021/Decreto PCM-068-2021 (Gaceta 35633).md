@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-068-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35633
 gaceta_fecha: "2021-06-20"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35633 (2021-06-20)|La Gaceta 35633]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35633 (2021-06-20) - Prórroga de restricción de derechos|La Gaceta 35633]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-068-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210620-35633/download"
@@ -21,7 +21,7 @@ huella: "3060da088e56db16"
 | Tipo de acto | Decreto |
 | Número | PCM-068-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35633 (2021-06-20)\|La Gaceta 35633]] del 2021-06-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35633 (2021-06-20) - Prórroga de restricción de derechos\|La Gaceta 35633]] del 2021-06-20 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-068-2021 |
 

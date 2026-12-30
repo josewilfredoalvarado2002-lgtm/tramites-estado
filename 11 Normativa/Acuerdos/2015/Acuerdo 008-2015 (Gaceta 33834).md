@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 008-2015"
 emisor: "SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS"
 gaceta_numero: 33834
 gaceta_fecha: "2015-09-14"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33834 (2015-09-14)|La Gaceta 33834]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33834 (2015-09-14) - Ley de Sistemas de Pago y Liquidación +8|La Gaceta 33834]]"
 paginas: "A. 33 - 52"
 sumario: "Acuerdo Ejecutivo No. 008-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150914-33834/download"
@@ -21,7 +21,7 @@ huella: "a40a6f6d38484a66"
 | Tipo de acto | Acuerdo |
 | Número | 008-2015 |
 | Emisor | SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33834 (2015-09-14)\|La Gaceta 33834]] del 2015-09-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33834 (2015-09-14) - Ley de Sistemas de Pago y Liquidación +8\|La Gaceta 33834]] del 2015-09-14 |
 | Páginas | A. 33 - 52 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 008-2015. |
 

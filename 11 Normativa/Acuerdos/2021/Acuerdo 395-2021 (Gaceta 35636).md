@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 395-2021"
 emisor: "DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 35636
 gaceta_fecha: "2021-06-23"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35636 (2021-06-23)|La Gaceta 35636]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35636 (2021-06-23) - Ajuste al Salario Mínimo 2021 +2|La Gaceta 35636]]"
 paginas: "A. 8"
 sumario: "Acuerdo No. 395-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210623-35636/download"
@@ -21,7 +21,7 @@ huella: "7dfa6116eee33cb6"
 | Tipo de acto | Acuerdo |
 | Número | 395-2021 |
 | Emisor | DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35636 (2021-06-23)\|La Gaceta 35636]] del 2021-06-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35636 (2021-06-23) - Ajuste al Salario Mínimo 2021 +2\|La Gaceta 35636]] del 2021-06-23 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 395-2021 |
 

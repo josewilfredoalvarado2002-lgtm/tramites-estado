@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1020-SE-2023"
 emisor: "Secretaría de Estado en el Despacho de Educación"
 gaceta_numero: 36474
 gaceta_fecha: "2024-03-01"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36474 (2024-03-01)|La Gaceta 36474]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36474 (2024-03-01) - Reglamento Red Nacional Escuelas Agrícolas|La Gaceta 36474]]"
 paginas: "A. 1 - 7"
 sumario: "Acuerdo No. 1020-SE-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240301-36474/download"
@@ -21,7 +21,7 @@ huella: "097b23a1b4161692"
 | Tipo de acto | Acuerdo |
 | Número | 1020-SE-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36474 (2024-03-01)\|La Gaceta 36474]] del 2024-03-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36474 (2024-03-01) - Reglamento Red Nacional Escuelas Agrícolas\|La Gaceta 36474]] del 2024-03-01 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Acuerdo No. 1020-SE-2023 |
 

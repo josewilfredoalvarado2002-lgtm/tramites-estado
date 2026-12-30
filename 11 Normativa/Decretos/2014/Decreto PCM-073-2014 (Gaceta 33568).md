@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-073-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33568
 gaceta_fecha: "2014-10-30"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33568 (2014-10-30)|La Gaceta 33568]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33568 (2014-10-30) - Reforma Decreto PCM-017-2014 +2|La Gaceta 33568]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto Ejecutivo Número PCM-073-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141030-33568/download"
@@ -21,7 +21,7 @@ huella: "0fd7f301c0b3fb8f"
 | Tipo de acto | Decreto |
 | Número | PCM-073-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33568 (2014-10-30)\|La Gaceta 33568]] del 2014-10-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33568 (2014-10-30) - Reforma Decreto PCM-017-2014 +2\|La Gaceta 33568]] del 2014-10-30 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-073-2014. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 6-2017"
 emisor: "Poder Legislativo"
 gaceta_numero: 34276
 gaceta_fecha: "2017-02-26"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34276 (2017-02-26)|La Gaceta 34276]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34276 (2017-02-26) - Reforma Código Penal, artículos 222 y 335 +1|La Gaceta 34276]]"
 paginas: "A. 1 - 18"
 sumario: "Decretos Nos. 6-2017 (Reformar y AdicionarArtículos al Código Penal). 148-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170226-34276/download"
@@ -21,7 +21,7 @@ huella: "0aa60c805b5366ff"
 | Tipo de acto | Decreto |
 | Número | 6-2017 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34276 (2017-02-26)\|La Gaceta 34276]] del 2017-02-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34276 (2017-02-26) - Reforma Código Penal, artículos 222 y 335 +1\|La Gaceta 34276]] del 2017-02-26 |
 | Páginas | A. 1 - 18 |
 | Según el sumario de La Gaceta | Decretos Nos. 6-2017 (Reformar y AdicionarArtículos al Código Penal). 148-2016. |
 

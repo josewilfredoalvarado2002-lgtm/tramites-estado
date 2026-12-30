@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAR-051-2023"
 emisor: "SERVICIO DE ADMINISTRACIÓN DE RENTAS"
 gaceta_numero: 36206
 gaceta_fecha: "2023-04-18"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36206 (2023-04-18)|La Gaceta 36206]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36206 (2023-04-18) - Descargo de créditos tributarios|La Gaceta 36206]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. SAR-051-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230418-36206/download"
@@ -21,7 +21,7 @@ huella: "0616bcfa680ec7fa"
 | Tipo de acto | Acuerdo |
 | Número | SAR-051-2023 |
 | Emisor | SERVICIO DE ADMINISTRACIÓN DE RENTAS |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36206 (2023-04-18)\|La Gaceta 36206]] del 2023-04-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36206 (2023-04-18) - Descargo de créditos tributarios\|La Gaceta 36206]] del 2023-04-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. SAR-051-2023 |
 

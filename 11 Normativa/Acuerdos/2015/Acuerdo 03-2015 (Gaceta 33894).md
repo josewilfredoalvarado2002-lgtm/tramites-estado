@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 03/2015"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 33894
 gaceta_fecha: "2015-11-27"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33894 (2015-11-27)|La Gaceta 33894]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33894 (2015-11-27) - Reforma Reglamento Mercado de Divisas +2|La Gaceta 33894]]"
 paginas: "A. 15 - 20"
 sumario: "Acuerdo No. 03/2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151127-33894/download"
@@ -21,7 +21,7 @@ huella: "11d862633e246b5e"
 | Tipo de acto | Acuerdo |
 | Número | 03/2015 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33894 (2015-11-27)\|La Gaceta 33894]] del 2015-11-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33894 (2015-11-27) - Reforma Reglamento Mercado de Divisas +2\|La Gaceta 33894]] del 2015-11-27 |
 | Páginas | A. 15 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 03/2015. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 106-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33356
 gaceta_fecha: "2014-02-15"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33356 (2014-02-15)|La Gaceta 33356]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33356 (2014-02-15) - Ley de Desarrollo Científico +1|La Gaceta 33356]]"
 paginas: "A. 13 - 24"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140215-33356/download"
@@ -21,7 +21,7 @@ huella: "7f578d0ddbf7fc8e"
 | Tipo de acto | Decreto |
 | Número | 106-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33356 (2014-02-15)\|La Gaceta 33356]] del 2014-02-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33356 (2014-02-15) - Ley de Desarrollo Científico +1\|La Gaceta 33356]] del 2014-02-15 |
 | Páginas | A. 13 - 24 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-283-2024"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 36580
 gaceta_fecha: "2024-07-08"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36580 (2024-07-08)|La Gaceta 36580]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36580 (2024-07-08) - Modificación de Acuerdos del SAR +1|La Gaceta 36580]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdos Números SAR-256-2024, SAR-283-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240708-36580/download"
@@ -21,7 +21,7 @@ huella: "57861301fdb3545d"
 | Tipo de acto | Acuerdo |
 | Número | SAR-283-2024 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36580 (2024-07-08)\|La Gaceta 36580]] del 2024-07-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36580 (2024-07-08) - Modificación de Acuerdos del SAR +1\|La Gaceta 36580]] del 2024-07-08 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Números SAR-256-2024, SAR-283-2024 |
 

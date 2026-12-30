@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 005-2017"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34282
 gaceta_fecha: "2017-03-06"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34282 (2017-03-06)|La Gaceta 34282]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34282 (2017-03-06) - Reglamento Impuesto Producción y Consumo|La Gaceta 34282]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo No. 005-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170306-34282/download"
@@ -21,7 +21,7 @@ huella: "87bfdea943a63cd4"
 | Tipo de acto | Acuerdo |
 | Número | 005-2017 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34282 (2017-03-06)\|La Gaceta 34282]] del 2017-03-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34282 (2017-03-06) - Reglamento Impuesto Producción y Consumo\|La Gaceta 34282]] del 2017-03-06 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 005-2017 |
 

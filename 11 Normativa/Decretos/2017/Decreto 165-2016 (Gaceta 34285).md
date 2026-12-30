@@ -6,7 +6,7 @@ titulo: "DECRETO No. 165-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34285
 gaceta_fecha: "2017-03-09"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34285 (2017-03-09)|La Gaceta 34285]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34285 (2017-03-09) - Contrato 261-2014 de energía|La Gaceta 34285]]"
 paginas: "A. 1 - 56"
 sumario: "Decreto No. 165-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170309-34285/download"
@@ -21,7 +21,7 @@ huella: "e979098f28038dc0"
 | Tipo de acto | Decreto |
 | Número | 165-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34285 (2017-03-09)\|La Gaceta 34285]] del 2017-03-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34285 (2017-03-09) - Contrato 261-2014 de energía\|La Gaceta 34285]] del 2017-03-09 |
 | Páginas | A. 1 - 56 |
 | Según el sumario de La Gaceta | Decreto No. 165-2016 |
 

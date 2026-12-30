@@ -6,12 +6,12 @@ titulo: "ACUERDO INSTITUCIONAL No. ICF-120-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 37037
 gaceta_fecha: "2026-01-07"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37037 (2026-01-07)|La Gaceta 37037]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37037 (2026-01-07) - Zonas de Protección, Microcuenca Martínez (5)|La Gaceta 37037]]"
 paginas: "A. 17 - 20"
 sumario: "Acuerdos Institucionales Nos. ICF-113-2025, ICF-116-2025, ICF-117-2025, ICF-119-2025, ICF-120-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260107-37037/download"
-extraido: "2026-11-09"
-huella: "e86d6d501bb7a4d8"
+extraido: "2026-12-28"
+huella: "dbd108e0f287fde6"
 ---
 <!-- portal:inicio -->
 # ACUERDO INSTITUCIONAL No. ICF-120-2025
@@ -21,7 +21,7 @@ huella: "e86d6d501bb7a4d8"
 | Tipo de acto | Acuerdo |
 | Número | ICF-120-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37037 (2026-01-07)\|La Gaceta 37037]] del 2026-01-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37037 (2026-01-07) - Zonas de Protección, Microcuenca Martínez (5)\|La Gaceta 37037]] del 2026-01-07 |
 | Páginas | A. 17 - 20 |
 | Según el sumario de La Gaceta | Acuerdos Institucionales Nos. ICF-113-2025, ICF-116-2025, ICF-117-2025, ICF-119-2025, ICF-120-2025 |
 
@@ -75,7 +75,9 @@ WGS-84
 
 Municipio Depto.
 
-X Y 304687 1648500 Dolores y Veracruz Copan 1568 35.414429
+No.
+
+Nombre X Y Área (ha) Beneficiarias 304687 1648500 Dolores y Veracruz Copan 1568 35.414429 1 Don Quitin
 
 SEGUNDO: El beneficio a las comunidades y a la población en general es un objetivo de la Ley Forestal, Áreas Protegidas y Vida Silvestre, a través de la declaratoria de microcuencas como zonas de protección forestal, ya que al protegerlas se les garantiza la captación, filtración y almacenamiento de agua, con un flujo constante y la calidad del recurso, mejorando la salud y las condiciones de vida de estás.
 
@@ -92,6 +94,12 @@ SÉPTIMO: El presente Acuerdo Institucional es de ejecución inmediata y deberá
 Dado en Comayagüela, municipio del Distrito Central, a los trece (13) días del mes de noviembre del año dos mil veinticinco.
 
 LUIS EDGARDO SOLÍS LOBO DIRECTOR EJECUTIVO ICF RODOLFO ANTONIO ZAMORA GALEAS SECRETARIO GENERAL ICF
+
+ACUERDO INSTITUCIONAL No. ICF-120-2025
+
+DE FECHA TRECE DE NOVIEMBRE DEL 2025
+
+(Última Línea)
 
 ## Fuente
 

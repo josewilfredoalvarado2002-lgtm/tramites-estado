@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 036-2022"
 emisor: "Secretaría de Estado en los Despachos de Desarrollo Económico"
 gaceta_numero: 35921
 gaceta_fecha: "2022-05-12"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35921 (2022-05-12)|La Gaceta 35921]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35921 (2022-05-12) - Estrategia Financiera Riesgo de Desastres +6|La Gaceta 35921]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdos Ministeriales Nos. 031-2022, 032-2022, 036-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220512-35921/download"
@@ -21,7 +21,7 @@ huella: "828d4fbecdfe3a51"
 | Tipo de acto | Acuerdo |
 | Número | 036-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35921 (2022-05-12)\|La Gaceta 35921]] del 2022-05-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35921 (2022-05-12) - Estrategia Financiera Riesgo de Desastres +6\|La Gaceta 35921]] del 2022-05-12 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 031-2022, 032-2022, 036-2022 |
 

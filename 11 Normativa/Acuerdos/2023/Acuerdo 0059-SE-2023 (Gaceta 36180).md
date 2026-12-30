@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 0059-SE-2023"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE EDUCACIÓN"
 gaceta_numero: 36180
 gaceta_fecha: "2023-03-15"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36180 (2023-03-15)|La Gaceta 36180]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36180 (2023-03-15) - Dirección de Historia y Patrimonio|La Gaceta 36180]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ministerial No. 0059-SE-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230315-36180/download"
@@ -21,7 +21,7 @@ huella: "ba69588e266c4ffb"
 | Tipo de acto | Acuerdo |
 | Número | 0059-SE-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE EDUCACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36180 (2023-03-15)\|La Gaceta 36180]] del 2023-03-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36180 (2023-03-15) - Dirección de Historia y Patrimonio\|La Gaceta 36180]] del 2023-03-15 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 0059-SE-2023 |
 

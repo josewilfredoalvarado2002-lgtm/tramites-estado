@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 004-2019"
 emisor: "Presidencia de la República"
 gaceta_numero: 34881
 gaceta_fecha: "2019-02-26"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34881 (2019-02-26)|La Gaceta 34881]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34881 (2019-02-26) - Ley de Contribución del Sector Social +2|La Gaceta 34881]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo Ejecutivo número 004-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190226-34881/download"
@@ -21,7 +21,7 @@ huella: "e5db5ce493656c79"
 | Tipo de acto | Acuerdo |
 | Número | 004-2019 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34881 (2019-02-26)\|La Gaceta 34881]] del 2019-02-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34881 (2019-02-26) - Ley de Contribución del Sector Social +2\|La Gaceta 34881]] del 2019-02-26 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 004-2019 |
 

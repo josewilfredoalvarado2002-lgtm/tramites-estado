@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-115-2022"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 36016
 gaceta_fecha: "2022-08-31"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36016 (2022-08-31)|La Gaceta 36016]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36016 (2022-08-31) - Derogación Decreto 73-2014, sesión congreso +3|La Gaceta 36016]]"
 paginas: "A. 1"
 sumario: "Acuerdo No. SEN-115-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220831-36016/download"
@@ -21,7 +21,7 @@ huella: "a83780ec5a18f754"
 | Tipo de acto | Acuerdo |
 | Número | SEN-115-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36016 (2022-08-31)\|La Gaceta 36016]] del 2022-08-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36016 (2022-08-31) - Derogación Decreto 73-2014, sesión congreso +3\|La Gaceta 36016]] del 2022-08-31 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo No. SEN-115-2022 |
 

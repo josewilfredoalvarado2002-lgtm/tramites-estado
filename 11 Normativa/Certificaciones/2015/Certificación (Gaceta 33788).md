@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33788
 gaceta_fecha: "2015-07-22"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33788 (2015-07-22)|La Gaceta 33788]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33788 (2015-07-22) - Ampliación de la Presidencia y el TSE +1|La Gaceta 33788]]"
 paginas: "A. 12 - 20"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150722-33788/download"
@@ -21,7 +21,7 @@ huella: "7891aecaea9dada5"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33788 (2015-07-22)\|La Gaceta 33788]] del 2015-07-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33788 (2015-07-22) - Ampliación de la Presidencia y el TSE +1\|La Gaceta 33788]] del 2015-07-22 |
 | Páginas | A. 12 - 20 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

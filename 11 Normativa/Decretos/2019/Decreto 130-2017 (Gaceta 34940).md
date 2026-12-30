@@ -6,7 +6,7 @@ titulo: "DECRETO No. 130-2017"
 emisor: "Poder Legislativo"
 gaceta_numero: 34940
 gaceta_fecha: "2019-05-10"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34940 (2019-05-10)|La Gaceta 34940]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34940 (2019-05-10) - Código Penal +2|La Gaceta 34940]]"
 paginas: "A. 1 - 140"
 sumario: "Decreto No. 130-2017 CÓDIGO PENAL"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190510-34940/download"
@@ -21,7 +21,7 @@ huella: "992c74a49b213cfa"
 | Tipo de acto | Decreto |
 | Número | 130-2017 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34940 (2019-05-10)\|La Gaceta 34940]] del 2019-05-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34940 (2019-05-10) - Código Penal +2\|La Gaceta 34940]] del 2019-05-10 |
 | Páginas | A. 1 - 140 |
 | Según el sumario de La Gaceta | Decreto No. 130-2017 CÓDIGO PENAL |
 

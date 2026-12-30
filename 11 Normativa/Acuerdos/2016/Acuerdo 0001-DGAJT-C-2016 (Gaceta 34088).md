@@ -6,7 +6,7 @@ titulo: "ACUERDO NO. 0001-DGAJT-C-2016"
 emisor: "Secretaría de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 34088
 gaceta_fecha: "2016-07-18"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34088 (2016-07-18)|La Gaceta 34088]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34088 (2016-07-18) - Prórroga de intervención del SANAA +1|La Gaceta 34088]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdo No. 0001-DGAJT-C-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160718-34088/download"
@@ -21,7 +21,7 @@ huella: "9310b95293db73f9"
 | Tipo de acto | Acuerdo |
 | Número | 0001-DGAJT-C-2016 |
 | Emisor | Secretaría de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34088 (2016-07-18)\|La Gaceta 34088]] del 2016-07-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34088 (2016-07-18) - Prórroga de intervención del SANAA +1\|La Gaceta 34088]] del 2016-07-18 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 0001-DGAJT-C-2016 |
 

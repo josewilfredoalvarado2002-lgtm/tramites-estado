@@ -6,7 +6,7 @@ titulo: "ACUERDO SETUR No. 003-2019"
 emisor: "Secretaría de Turismo"
 gaceta_numero: 34902
 gaceta_fecha: "2019-03-22"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34902 (2019-03-22)|La Gaceta 34902]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34902 (2019-03-22) - Plan de Manejo Blanca Jeannette Kawas +1|La Gaceta 34902]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo SETUR No. 003-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190322-34902/download"
@@ -21,7 +21,7 @@ huella: "570b1169c474d188"
 | Tipo de acto | Acuerdo |
 | Número | 003-2019 |
 | Emisor | Secretaría de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34902 (2019-03-22)\|La Gaceta 34902]] del 2019-03-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34902 (2019-03-22) - Plan de Manejo Blanca Jeannette Kawas +1\|La Gaceta 34902]] del 2019-03-22 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo SETUR No. 003-2019 |
 

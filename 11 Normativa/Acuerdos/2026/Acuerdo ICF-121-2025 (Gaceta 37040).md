@@ -6,7 +6,7 @@ titulo: "ACUERDO INSTITUCIONAL No. ICF-121-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 37040
 gaceta_fecha: "2026-01-10"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37040 (2026-01-10)|La Gaceta 37040]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37040 (2026-01-10) - Zonas de Protección, Microcuenca Colopeca (3)|La Gaceta 37040]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdos Institucionales Nos. ICF-121-2025, ICF-122-2025, ICF-126-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260110-37040/download"
@@ -21,7 +21,7 @@ huella: "607d2e13649e415f"
 | Tipo de acto | Acuerdo |
 | Número | ICF-121-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37040 (2026-01-10)\|La Gaceta 37040]] del 2026-01-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37040 (2026-01-10) - Zonas de Protección, Microcuenca Colopeca (3)\|La Gaceta 37040]] del 2026-01-10 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Institucionales Nos. ICF-121-2025, ICF-122-2025, ICF-126-2025 |
 

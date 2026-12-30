@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-117-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35431
 gaceta_fecha: "2020-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35431 (2020-11-16)|La Gaceta 35431]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35431 (2020-11-16) - Reforma Decreto PCM-061-2020 +7|La Gaceta 35431]]"
 paginas: "A. 1 - 7"
 sumario: "Decreto Ejecutivo número PCM-117-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201116-35431/download"
@@ -21,7 +21,7 @@ huella: "f2fef9c574101f65"
 | Tipo de acto | Decreto |
 | Número | PCM-117-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35431 (2020-11-16)\|La Gaceta 35431]] del 2020-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35431 (2020-11-16) - Reforma Decreto PCM-061-2020 +7\|La Gaceta 35431]] del 2020-11-16 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-117-2020 |
 

@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "CREE-140-2023"
 titulo: "ACUERDO CREE-140-2023"
-emisor: "COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA CREE"
+emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 36428
 gaceta_fecha: "2024-01-08"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36428 (2024-01-08)|La Gaceta 36428]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36428 (2024-01-08) - Tasa para transmisión y distribución, CREE|La Gaceta 36428]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo CREE-140-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240108-36428/download"
-extraido: "2026-11-14"
-huella: "f6f6c2dec27ba6b0"
+extraido: "2026-12-28"
+huella: "c3da5095d8ef5f1a"
 ---
 <!-- portal:inicio -->
 # ACUERDO CREE-140-2023
@@ -20,8 +20,8 @@ huella: "f6f6c2dec27ba6b0"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | CREE-140-2023 |
-| Emisor | COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36428 (2024-01-08)\|La Gaceta 36428]] del 2024-01-08 |
+| Emisor | Comisión Reguladora de Energía Eléctrica CREE |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36428 (2024-01-08) - Tasa para transmisión y distribución, CREE\|La Gaceta 36428]] del 2024-01-08 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo CREE-140-2023 |
 
@@ -145,7 +145,7 @@ b) Coeficiente beta apalancado El coeficiente beta que corresponde utilizar en e
 
 Partiendo de los coeficientes betas del activo para distribución y transmisión de energía eléctrica ajustados por la diferencia en el esquema regulatorio y aplicando la ecuación de Hamada se obtienen los siguientes valores de coeficientes del Equity.
 
-Beta Distribución: 1.04 Beta Transmisión: 0.79 La ecuación de Hamada, mencionada anteriormente, se basa en Modigliani y Miller y, asumiendo que el coeficiente beta de 𝛽𝛽𝛽𝛽𝐷𝐷𝐷𝐷= 0, la deuda es nulo, permite obtener el beta apalancado de la siguiente manera: 𝛽𝛽𝛽𝛽𝐿𝐿𝐿𝐿= 𝛽𝛽𝛽𝛽̂𝑈𝑈𝑈𝑈 . ൫1 + ൫(1 −𝑡𝑡𝑡𝑡)൯𝜙𝜙𝜙𝜙൯ [ 3] Donde: 𝛽𝛽𝛽𝛽̂𝐿𝐿𝐿𝐿= 𝛽𝛽𝛽𝑈𝑈𝑈𝜙𝜙𝜙𝐷𝐷𝐷 coeficiente beta estimado apalancado 𝛽𝛽𝛽𝛽̂𝑈𝑈𝑈𝑈 = 𝜙𝜙𝜙 𝐷𝐷𝐷𝐷𝐸𝐸𝐸𝑡𝑡𝑡𝛽𝛽𝛽𝐿𝐿𝐿𝛽𝛽𝛽𝑈𝑈𝑈 𝜙𝜙𝜙𝜙= coeficiente beta estimado desapalancado 𝐸𝐸𝐸𝐸= 𝑡𝑡𝑡 𝐷𝐷𝐷𝐷 apalancamiento real de la empresa considerada Tasa impositiva𝛽𝛽𝛽𝜙𝜙𝜙𝐷𝐷𝐷𝐸𝐸𝐸 𝑡𝑡𝑡𝑡= 𝛽𝛽𝛽𝐿𝐿𝐿 2.2.4 Premio por Riesgo Regulatorio Este riesgo identificado a partir del estudio de (Alexander et al., 1996a) cobra relevancia para los países emergentes, dado que el riesgo sistémico se estima o bien se importa a partir de estudios con base en empresas de los EE.UU regulado bajo cost plus, en tanto que los países destino generalmente aplican algunas variantes de la regulación británica de alto incentivo.
+Beta Distribución: 1.04 Beta Transmisión: 0.79 La ecuación de Hamada, mencionada anteriormente, se basa en Modigliani y Miller y, asumiendo que el coeficiente beta de 𝛽𝛽𝛽𝛽𝐷𝐷𝐷𝐷= 0, la deuda es nulo, permite obtener el beta apalancado de la siguiente manera: 𝛽𝛽𝛽𝛽𝐿𝐿𝐿𝐿= 𝛽𝛽𝛽𝛽̂𝑈𝑈𝑈𝑈 . ൫1 + ൫(1 −𝑡𝑡𝑡𝑡)൯𝜙𝜙𝜙𝜙൯ [ 3] Donde: 𝛽𝛽𝛽𝛽̂𝐿𝐿𝐿𝐿= 𝛽𝛽𝛽𝑈𝑈𝑈𝜙𝜙𝜙𝐷𝐷𝐷 coeficiente beta estimado apalancado 𝛽𝛽𝛽𝛽̂𝑈𝑈𝑈𝑈 = 𝜙𝜙𝜙 𝐷𝐷𝐷𝐷𝐸𝐸𝐸𝑡𝑡𝑡𝛽𝛽𝛽𝐿𝐿𝐿𝛽𝛽𝛽𝑈𝑈𝑈 coeficiente beta estimado desapalancado 𝜙𝜙𝜙𝜙= 𝐸𝐸𝐸𝐸= 𝑡𝑡𝑡 𝐷𝐷𝐷𝐷 apalancamiento real de la empresa considerada Tasa impositiva𝛽𝛽𝛽𝜙𝜙𝜙𝐷𝐷𝐷𝐸𝐸𝐸 𝑡𝑡𝑡𝑡= 𝛽𝛽𝛽𝐿𝐿𝐿 2.2.4 Premio por Riesgo Regulatorio Este riesgo identificado a partir del estudio de (Alexander et al., 1996a) cobra relevancia para los países emergentes, dado que el riesgo sistémico se estima o bien se importa a partir de estudios con base en empresas de los EE.UU regulado bajo cost plus, en tanto que los países destino generalmente aplican algunas variantes de la regulación británica de alto incentivo.
 
 La metodología para calcular dicho coeficiente de ajuste es mediante la comparación de betas de empresas de las mismas industrias que operan bajo regímenes regulatorios diferentes.
 
@@ -209,7 +209,9 @@ Atendiendo a esta observación y aplicando la misma metodología utilizada en el
 
 2.3.3 Costo del capital de terceros total La tabla siguiente presenta el valor del costo del capital de terceros nominal antes de impuestos, el cual es idéntico para ambos sectores, distribución y transmisión respectivamente:
 
-Tabla 5 – Costo de capital de terceros Costo de Capital de Terceros Sigla Distribución Transmisión Prima Riesgo Corporativo CorpR 0,66% 0,66% TLR -Tbond Inf Index Rfr 2,31% 2,31% Premio Riesgo País CRP 4,05% 4,05% Costo de Estructuración CED 0,67% 0,67% Costo Deuda Nominal USD (antes Imp) Los valores consignados en la tabla anterior corresponden a valores redondeados a dos dígitos.
+Tabla 5 – Costo de capital de terceros Costo de Capital de Terceros Sigla Distribución Transmisión Prima Riesgo Corporativo CorpR 0,66% 0,66% TLR -Tbond Inf Index Rfr 2,31% 2,31% Premio Riesgo País CRP 4,05% 4,05% Costo de Estructuración CED 0,67% 0,67% Costo Deuda Nominal USD (antes Imp) KdUSDa.i.
+
+7,67% 7,67% Los valores consignados en la tabla anterior corresponden a valores redondeados a dos dígitos.
 
 Considerando cuatro dígitos se tienen los siguientes valores: prima de riesgo corporativo 0,655%; tasa libre de riesgo 2,306%; riesgo país 4,045% y costo de estructuración 0,666%.
 
@@ -227,19 +229,23 @@ La metodología propuesta para el cálculo de la estructura de capital consiste 
 
 Las tablas siguientes presentan la estructura de capital definidas por los reguladores de la región para aplicar en las tasas de actualización de las actividades de distribución y transmisión de energía respectivamente.
 
-Tabla 6 – Estructura de Capital Distribución País Brasil Colombia Panamá Guatemal Documento/A ño NT 189/2017 Res.
+Tabla 6 – Estructura de Capital Distribución País Brasil Colombia Panamá Guatemal Documento/A ño Promedio a NT 189/2017 Res.
 
 004/2021
 
 IMP
 
-2017-2021 Capital Propio 43,82% 58,20% 42,50% 42,00% 46,63% Capital Terceros 56,18% 41,80% 57,50% 58,00% 53,37% Fuente: Elaboración propia con base en Autoridades regulatorias de cada país Tabla 7 – Estructura de Capital Transmisión País Brasil Colombia Panamá Guatemal Documento/A ño AP 09/2019 Res.
+2017-2021 Res.
+
+263/2012 Capital Propio 43,82% 58,20% 42,50% 42,00% 46,63% Capital Terceros 56,18% 41,80% 57,50% 58,00% 53,37% Fuente: Elaboración propia con base en Autoridades regulatorias de cada país Tabla 7 – Estructura de Capital Transmisión País Brasil Colombia Panamá Guatemal Documento/A ño Promedio a AP 09/2019 Res.
 
 004/2021
 
 IMP
 
-2017-2021 Capital Propio 60,20% 58,20% 50,00% 42,00% 52,60% Capital Terceros 39,80% 41,80% 50,00% 58,00% 47,40% Con base en las tablas anteriores la estructura de capital a considerar es D/A 53.37% para la Distribución y D/A 47.40% para la transmisión de energía eléctrica.
+2017-2021 Res.
+
+263/2012 Capital Propio 60,20% 58,20% 50,00% 42,00% 52,60% Capital Terceros 39,80% 41,80% 50,00% 58,00% 47,40% Con base en las tablas anteriores la estructura de capital a considerar es D/A 53.37% para la Distribución y D/A 47.40% para la transmisión de energía eléctrica.
 
 2.5. Ajuste por expectativa de devaluación (teoría de arbitraje) Los cálculos desarrollados permiten determinar la tasa de actualización real en dólares ya que los principales parámetros fueron obtenidos a partir del mercado internacional, sin embargo, bajo el supuesto de paridad cambiaria (Purchasing Power Parity de ahora en adelante ppp), e integración perfecta de Honduras al mercado internacional, la tasa de actualización en moneda doméstica debe ser igual a la tasa de actualización en dólares. Si la expectativa es que en el período tarifario el supuesto de ppp se sostenga, entonces las tasas reales arbitran; si, por el contrario, la expectativa es que el país pase por un proceso de depreciación (apreciación) de su moneda, entonces el retorno real en Lempiras debe ser superior (menor) al retorno real en dólares.
 
@@ -253,9 +259,13 @@ EE.UU para el período considerado es 1.96%.𝜋𝜋𝜋𝐻𝐻𝐻𝐻𝐻𝐻
 
 2.6. Costo promedio ponderado del capital 2.6.1 Escenario Base El costo promedio ponderado del capital o WACC surge de la combinación de los tres elementos antes descriptos, es decir la tasa de actualización surge de “ponderar” el costo del capital propio y el costo de la deuda por la estructura de capital.
 
-Tabla 8 – Costo promedio ponderado del capital – Escenario Base Componentes Sigla Distribución Transmisión Estructura de Capital Capital Propio (P/V) 46,63% 52,60% Capital de Terceros (D/V) 53,37% 47,40% Costo Capital Propio KeUSD 13,26% 11,60% Costo Deuda Nominal KdUSDa.i.
+Tabla 8 – Costo promedio ponderado del capital – Escenario Base Componentes Sigla Distribución Transmisión Estructura de Capital Capital Propio (P/V) 46,63% 52,60% Capital de Terceros (D/V) 53,37% 47,40% Costo Capital Propio KeUSD 13,26% 11,60% Nominal USD Costo Deuda Nominal KdUSDa.i.
 
-7,67% 7,67% Impuesto a la Renta T 0,30 0,30 WACC Nominal Después Imp (USD) WACC Nom Expectativa Inflación InfUSA-Exp 1,96% 1,96% WACC Real Como se puede ver en la tabla anterior, la tasa de actualización real después de impuestos, para las actividades de Distribución y Transmisión de energía eléctrica, se determinaron en 6.95% y 6.55% respectivamente. Ambos valores se encuentran por debajo del límite inferior consignado en el Artículo 19 de la Ley General de la Industria Eléctrica (LGIE), por lo tanto, la tasa que corresponde aplicar es dicho límite inferior (7%).
+7,67% 7,67% USD (antes Imp) Impuesto a la Renta T 0,30 0,30 WACC Nominal Después Imp (USD) WACC Nom d.i.
+
+Expectativa Inflación 9,05% 8,64% InfUSA-Exp 1,96% 1,96% USA WACC Real WACC Real Después Imp (USD) d.i.
+
+6,95% 6,55% Como se puede ver en la tabla anterior, la tasa de actualización real después de impuestos, para las actividades de Distribución y Transmisión de energía eléctrica, se determinaron en 6.95% y 6.55% respectivamente. Ambos valores se encuentran por debajo del límite inferior consignado en el Artículo 19 de la Ley General de la Industria Eléctrica (LGIE), por lo tanto, la tasa que corresponde aplicar es dicho límite inferior (7%).
 
 2.7 Metodología Integrada Fuentes y Resultados Las tablas siguientes compilan los criterios metodológicos aplicados a cada variable y los resultados obtenidos:
 
@@ -273,7 +283,7 @@ Media Aritmética Beta sin apalancamiento 0.34 0.34 Fuente:
 
 Damodaran - Beta (Value Line) Metodología:
 
-Media aritmética Beta empresas de Utility de USA Período: 10 años (2013 – 2022 – serie anual) Ajuste Esquema Regulatorio 0.23 0.14 Fuente:
+Media aritmética Beta empresas de Utility de USA Período: 10 años (2013 – 2022 – serie anual) Ajuste Esquema Regulatorio βUSA unl 0.23 0.14 Fuente:
 
 Damodaran - Beta (Value Line) Metodología:
 
@@ -285,7 +295,7 @@ B(EE.UU) - B
 
 Transmisión ajuste por ciclo tarifario 60% (3/5) respecto Distribución.
 
-Período: 10 años (2013 – 2022 – serie anual - MEDIANA) Beta ajustado y apalancamiento Capital Propio Sigla Fórmula Distribución Transmisión Fuente y Criterio Premio por riesgo de Mercado pm rm-rf 6.64% 6.64% Metodología:
+Período: 10 años (2013 – 2022 – serie anual - MEDIANA) Beta ajustado y apalancamiento βUSA Reg unl βHN βUSA Reg lev unl*[1+(1- t)*D/E] 1.04 0.79 Criterio: Ecuación de Hamada Capital Propio Sigla Fórmula Distribución Transmisión Fuente y Criterio Premio por riesgo de Mercado pm rm-rf 6.64% 6.64% Metodología:
 
 Promedio (SP500 -
 
@@ -293,15 +303,15 @@ UST-10).
 
 Período: 1928-2022 Fuente:
 
-Damodaran Costo Nominal del Capital Propio después de impuestos, en USD re rf+rc+β*pm 13.26% 11.60% Aplicación CAPM [%] Tabla 10 - Metodología Cálculo Costo de Capital de Terceros (Deuda) Sigla Fórmula Distribución Transmisión Fuente y Criterio (Deuda) rf 2.31% 2.31% Fuente: Rendimiento del UST10 (FED) Período: 10 años (nov 2013- nov 2023) Metodología: Media Aritmética Prima por Riesgo País 4.05% 4.05% Fuente: EMBI+ Honduras.
+Damodaran Costo Nominal del Capital Propio después de impuestos, en USD re rf+rc+β*pm 13.26% 11.60% Aplicación CAPM [%] Tabla 10 - Metodología Cálculo Costo de Capital de Terceros (Deuda) Sigla Fórmula Distribución Transmisión Fuente y Criterio Capital de Terceros (Deuda) rf 2.31% 2.31% Fuente: Rendimiento del UST10 (FED) Período: 10 años (nov 2013- nov 2023) Metodología: Media Aritmética Prima por Riesgo País Tasa Libre de Riesgo en USD 4.05% 4.05% Fuente: EMBI+ Honduras.
 
-JP Morgan Período: 10 años (nov 2013 – nov 2023) Metodología: Media Aritmética Adicional por riesgo crediticio 0.66% 0.66% Criterio: Spread Calificación Crediticia EE.UU Fuente: Damodaran Metodología: Media Aritmética (2015-2023) Estructuración de Deuda EdD 0.67% 0.67% Metodología: Cómputo del costo de constitución de deuda para un T-bond 10 years.
+JP Morgan Período: 10 años (nov 2013 – nov 2023) Metodología: Media Aritmética Adicional por riesgo crediticio rc 0.66% 0.66% Criterio: Spread Calificación Crediticia EE.UU Fuente: Damodaran Metodología: Media Aritmética (2015-2023) Estructuración de Deuda rS EdD 0.67% 0.67% Metodología: Cómputo del costo de constitución de deuda para un T-bond 10 years.
 
-Costo Nominal de la Deuda antes de impuestos, en USD 7.67% 7.67% Aplicación CAPM Deuda [%] Sigla Fórmula Distribución Transmisión Fuente y Criterio (Deuda) t 0.3 0.3 Alícuota Impuesto a las Ganancias Costo Nominal de la Deuda después de impuestos, en USD r'd rd*(1-t) 5.37% 5.37% Aplicación CAPM Deuda [%] Tabla 11 - Metodología Cálculo Costo Promedio Ponderado de Capital (WACC) WACC Sigl Formula Distribuc ´ a ión Transmi Características sión 13.26% 11.60% Aplicación CAPM [%] r'd rd*(1-t) 5.37% 5.37% Resultado [%] 53,37% 47,40% Benchmarking Financiero E) 9,05% 8,64% Aplicación WACC [%] WD 1.96% 1.96% Criterio: Spread Bonos (UST y TIPS) a 10Y Período: nov 2013 – nov 2023 Metodología: Promedio Costo Real del Capital después de impuestos, en USD y HNL 6,95% 6,55% Aplicación WACC [%] SA)]-1
+Costo Nominal de la Deuda antes de impuestos, en USD 7.67% 7.67% Aplicación CAPM Deuda [%] rd Rd = rF + rC + + rS + EdD Sigla Fórmula Distribución Transmisión Fuente y Criterio Capital de Terceros (Deuda) t 0.3 0.3 Alícuota Impuesto a las Ganancias Costo Nominal de la Deuda después de impuestos, en USD Tasa impositiva r'd rd*(1-t) 5.37% 5.37% Aplicación CAPM Deuda [%] Tabla 11 - Metodología Cálculo Costo Promedio Ponderado de Capital (WACC) WACC Sigl Formula Distribuc ´ a ión Transmi Características sión 13.26% 11.60% Aplicación CAPM [%] Costo Nominal del Capital Propio después de impuestos, en USD re rF+rL+βL* rM r'd rd*(1-t) 5.37% 5.37% Resultado [%] Costo Nominal de la Deuda después de impuestos, en USD 53,37% 47,40% Benchmarking Financiero Estructura de capital D/( D+ E) 9,05% 8,64% Aplicación WACC [%] Costo Nominal del Capital después de impuestos, en USD rE*(1- WD)+rD'* WAC C WD 1.96% 1.96% Criterio: Spread Bonos (UST y TIPS) a 10Y Período: nov 2013 – nov 2023 Metodología: Promedio Costo Real del Capital después de impuestos, en USD y HNL Inflación en USD πUS A 6,95% 6,55% Aplicación WACC [%] [(1+WAC WAC CR C)/(1+πU SA)]-1
 
 2.8 Comparación Resultados Obtenidos 2.8.1 Respecto Valores Vigentes en Honduras La tabla siguiente presenta la comparación de los valores de tasa de actualización obtenidos mediante la metodología antes descripta y los valores consignados en el Acuerdo CREE N°. 42/2021.
 
-Tabla 12 – Comparación Resultados Obtenidos Acuerdo 42/2021 Cálculo GME 2023 Concepto/Segmento Distribució n Tasa libre 2,12% 2,12% 2,31% 2,31% Beta Act USA 0,24 0,24 0,34 0,34 Riesgo Regulatorio 0,23 0,14 0,23 0,14 Beta Ajustado 0,47 0,38 0,58 0,48 Beta del Equity 0,85 0,69 1,04 0,79 Prima de Riesgo de Mercado 6,43% 6,43% 6,64% 6,64% Prima de riesgo país 3,52% 3,52% 4,05% 4,05% Costo Equity Nominal 11,11% 10,08% 13,26% 11,60% Costo Deuda Nominal 7,27% 7,27% 7,67% 7,67% Impuesto a las rentas 0,30 0,30 0,30 0,30 D/A 54,00% 54,00% 53,37% 47,40% D/E 1,17 1,17 1,14 0,90 Costo de deuda después de impuestos 5,09% 5,09% 5,37% 5,37% 7,86% 7,38% 9,05% 8,64% Inflación USA 2,35% 2,35% 1,96% 1,96% WACC Real 5,38% 4,92% 6,95% 6,55% Fuente: Elaboración Propia Como se puede apreciar, los resultados obtenidos presentan una tasa de actualización significativamente superior para ambos segmentos (Distribución y Transmisión), sin embargo, estos valores resultan menores al límite inferior establecido por el
+Tabla 12 – Comparación Resultados Obtenidos Acuerdo 42/2021 Cálculo GME 2023 Concepto/Segmento Distribució Transmisión Distribuc Transmisió n Tasa libre 2,12% 2,12% 2,31% 2,31% Beta Act USA 0,24 0,24 0,34 0,34 Riesgo Regulatorio 0,23 0,14 0,23 0,14 Beta Ajustado 0,47 0,38 0,58 0,48 Beta del Equity 0,85 0,69 1,04 0,79 Prima de Riesgo de Mercado 6,43% 6,43% 6,64% 6,64% Prima de riesgo país 3,52% 3,52% 4,05% 4,05% Costo Equity Nominal 11,11% 10,08% 13,26% 11,60% Costo Deuda Nominal 7,27% 7,27% 7,67% 7,67% Impuesto a las rentas 0,30 0,30 0,30 0,30 D/A 54,00% 54,00% 53,37% 47,40% D/E 1,17 1,17 1,14 0,90 Costo de deuda después de impuestos n ión 5,09% 5,09% 5,37% 5,37% 7,86% 7,38% 9,05% 8,64% WACC Nominal - Después impuestos Inflación USA 2,35% 2,35% 1,96% 1,96% WACC Real 5,38% 4,92% 6,95% 6,55% Fuente: Elaboración Propia Como se puede apreciar, los resultados obtenidos presentan una tasa de actualización significativamente superior para ambos segmentos (Distribución y Transmisión), sin embargo, estos valores resultan menores al límite inferior establecido por el
 
 Artículo 19 de la LGIE, en consecuencia, dicho límite continúa vigente.
 
@@ -309,9 +319,15 @@ Un aspecto importante a destacar es que, con la presente metodología para deter
 
 2.8.2 Referenciamiento Regional En las tablas siguiente se presentan un resumen del enfoque metodológico de los países analizados y los resultados obtenidos:
 
-Tabla 13 – Resumen comparativo metodologías Concepto Brasil Colombia Guatemala Panamá Metodología General CAPM/WACC-Híbrido CAPM/WACC-Híbrido CAPM/WACCCountry Spread Model Período de Análisis Largo Plazo Spot Largo Plazo Spot Mercado de Referencia &lt; 2021 = EE.UU > 2021 = híbrido (EE.UU, Colombia) Costo Capital Propio CAPM CAPM CAPM CAPM Tasa Libre de Riesgo &lt; 2019 = UST-10Y (promedio 30 años) &lt; 2021 = UST-10Y (promedio 12 meses) > 2021 = Cero Cupón Col.- (media ponderada 60 &lt; 2021 = diferencia Credit Default Swaps (promedio diario 1 año) > 2021 = implícito en deuda local
+Tabla 13 – Resumen comparativo metodologías Concepto Brasil Colombia Guatemala Panamá Metodología General CAPM/WACC-Híbrido CAPM/WACC-Híbrido CAPM/WACCCountry Spread CAPM/WACCCountry Spread Model Período de Análisis Largo Plazo Spot Largo Plazo Spot Mercado de Referencia Model &lt; 2021 = EE.UU > 2021 = híbrido (EE.UU, Colombia) &lt; 2019 = EE.UU > 2019 = híbrido (EE.UU, Brasil) Estados Unidos Estados Unidos Costo Capital Propio CAPM CAPM CAPM CAPM Tasa Libre de Riesgo &lt; 2019 = UST-10Y (promedio 30 años) &lt; 2021 = UST-10Y UST-20Y (promedio 8 años) UST-30Y (promedio (promedio 12 12 meses) meses) > 2021 = Cero Cupón Col.- (media > 2019 = NTN- (media móvil 10 años) ponderada 60 meses) &lt; 2021 = diferencia Credit Default Swaps Premio Riesgo País &lt; 2019 = Embi+ (mediana 15 años) diferencia títulos domésticos y títulos Embi+ (promedio 12 meses) (promedio diario 1 > 2019 = implícito de USA (en USD) (promedio 8 años) año) > 2021 = implícito en deuda local en deuda local
+
+- MCO empresas de Riesgo Sistémico
 
 - MCO empresas de
+
+- Base empresas de
+
+- Beta calculado por
 
 USA
 
@@ -319,11 +335,39 @@ USA
 
 - Apalancamiento:
 
-Hamada Riesgo Regulatorio No considera No considera Diferencia B (UK) - B (USA) Diferencia B (UK) - B (USA) Premio Riesgo de Mercado
+USA (EEI)
+
+- Promedio 5 años
+
+- Apalancamiento:
+
+Hamada Hamada
+
+USA
+
+- Fuente: Value Line - Damodaran
+
+- Apalancamiento:
+
+Ibbotson, etc.
+
+- Apalancamiento:
+
+Hamada Hamada Riesgo Regulatorio No considera No considera Diferencia B (UK) - B (USA) Diferencia B (UK) - B (USA) Premio Riesgo de Mercado
 
 - Índice: S&P 500
 
 - Fuente: JP-Morgan -
+
+- Índice: S&P 500
+
+- Fuente: JP-Morgan -
+
+- Índice: S&P 500
+
+- Fuente: JP-Morgan -
+
+- Índice: S&P 500
 
 - Fuente:
 
@@ -331,13 +375,23 @@ Damodaran
 
 - Período: 1928- 2017 y 1977-2017 Costo Deuda CAPM deuda / Costo D&P
 
-- Período: 1928- Costo Medio Endeudamiento
+- Período: 1928- D&P
+
+- Período: 30 años / 1928-actualidad actualidad D&P
+
+- Período: 1926- actualidad Costo Medio Endeudamiento Medio Endeudamiento
 
 (CME) Local
 
-- Tasa Créditos Comerciales
+(CME) Local CAPM deuda CAPM deuda
 
-- Promedio 12 Riesgo de Crédito
+- Tasa Créditos CME Local
+
+- Debentures empresas Brasil
+
+- Promedio 10 años. no aplica no aplica Comerciales
+
+- Promedio 12 meses Riesgo de Crédito
 
 - spread empresas de Brasil de la industria
 
@@ -353,7 +407,7 @@ Damodaran
 
 - Benchmarking empresas del sector
 
-- Objetivo: covenant (3 años)
+- Objetivo: covenant D/A =0.4 (3 años)
 
 - Objetivo: covenant
 
@@ -361,7 +415,11 @@ Damodaran
 
 D/EBITDA = 3
 
-=0.65 Offgem Tabla 14 – Comparación valores obtenidos Caso Fecha Costo Equity n.d.i.
+- Benchmarking
+
+- Escenario D/A =0.5 internacional Benchmarking
+
+- Escenario D/A =0.65 Offgem Tabla 14 – Comparación valores obtenidos Caso Fecha Costo Equity n.d.i.
 
 Costo Deuda Estructura de WACC r.d.i. d.i Capital (D/A) Brasil Dist 2017 12.22% 7.84% 56.18% 7,71% Brasil Dist* 2019 9.23% 4.69% 42.18% 7,32% Brasil Trans* 2020 8.57% 4.34% 38.03% 6,96% Colombia Dist 2018 8.58% 6.45% 40.00% 7,91% Colombia Trans 2008 12.22% 5.58% 40.00% 7,70% Guatemala D + T 2012 12.24% 7.38% 58.00% 6,88% Panamá Dist 2018 9.89% 4.28% 50.00% 5,36% Panamá Transmisión 2017 7.55% 3.51% 50.00% 3,76% CREE Acuerdo 42/21 D 2021 11.11% 5.09% 54.00% 5,38% CREE Acuerdo 42/21 T 2021 10.08% 5.09% 54.00% 4,92% CREE- GME Dist 2023 13.26% 5.37% 53.37% 6,95% CREE- GME Trans 2023 11.60% 5.37% 47.40% 6,55% Nota: * valores reales Aún cuando se puede ver que los valores de tasa wacc real después de impuestos, están en el rango medio de los valores regionales (la media regional es 6.35%), cabe destacar que no es correcto realizar una comparación directa de los valores obtenidos. Esta imposibilidad se fundamenta en motivos metodológicos y en consideraciones temporales.
 

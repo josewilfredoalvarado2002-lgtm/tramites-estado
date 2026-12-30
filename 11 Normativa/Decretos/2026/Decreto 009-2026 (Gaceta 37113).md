@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 009-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37113
 gaceta_fecha: "2026-04-09"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37113 (2026-04-09)|La Gaceta 37113]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37113 (2026-04-09) - Tarifas por Servicios Aeroportuarios 2026 +1|La Gaceta 37113]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número 009-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260409-37113/download"
@@ -21,7 +21,7 @@ huella: "ae3a57dc06d677dd"
 | Tipo de acto | Decreto |
 | Número | 009-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37113 (2026-04-09)\|La Gaceta 37113]] del 2026-04-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37113 (2026-04-09) - Tarifas por Servicios Aeroportuarios 2026 +1\|La Gaceta 37113]] del 2026-04-09 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 009-2026 |
 

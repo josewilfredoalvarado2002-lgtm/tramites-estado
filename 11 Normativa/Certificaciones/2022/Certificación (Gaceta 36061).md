@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 36061
 gaceta_fecha: "2022-10-27"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36061 (2022-10-27)|La Gaceta 36061]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36061 (2022-10-27) - Préstamo BCIE +3|La Gaceta 36061]]"
 paginas: "A. 8"
 sumario: "Certificación Fe de Errata"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221027-36061/download"
@@ -21,7 +21,7 @@ huella: "4d7da16d836aae9c"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36061 (2022-10-27)\|La Gaceta 36061]] del 2022-10-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36061 (2022-10-27) - Préstamo BCIE +3\|La Gaceta 36061]] del 2022-10-27 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Certificación Fe de Errata |
 

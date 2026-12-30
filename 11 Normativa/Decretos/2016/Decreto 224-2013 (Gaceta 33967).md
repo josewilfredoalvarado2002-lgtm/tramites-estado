@@ -6,7 +6,7 @@ titulo: "DECRETO No. 224-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33967
 gaceta_fecha: "2016-02-23"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33967 (2016-02-23)|La Gaceta 33967]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33967 (2016-02-23) - Supervisión carretera Tegucigalpa-Catacamas|La Gaceta 33967]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 224-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160223-33967/download"
@@ -21,7 +21,7 @@ huella: "abd039ea00dd01cd"
 | Tipo de acto | Decreto |
 | Número | 224-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33967 (2016-02-23)\|La Gaceta 33967]] del 2016-02-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33967 (2016-02-23) - Supervisión carretera Tegucigalpa-Catacamas\|La Gaceta 33967]] del 2016-02-23 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 224-2013 |
 

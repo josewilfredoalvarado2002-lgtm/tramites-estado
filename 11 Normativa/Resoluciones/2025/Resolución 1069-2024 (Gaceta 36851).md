@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1069-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36851
 gaceta_fecha: "2025-05-30"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36851 (2025-05-30)|La Gaceta 36851]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36851 (2025-05-30) - Quinientos años de Trujillo +1|La Gaceta 36851]]"
 paginas: "A. 3 - 8"
 sumario: "Certificación, Resolución No. 1069-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250530-36851/download"
@@ -21,7 +21,7 @@ huella: "7b7f931b46ee4465"
 | Tipo de acto | Resolución |
 | Número | 1069-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36851 (2025-05-30)\|La Gaceta 36851]] del 2025-05-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36851 (2025-05-30) - Quinientos años de Trujillo +1\|La Gaceta 36851]] del 2025-05-30 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1069-2024 |
 

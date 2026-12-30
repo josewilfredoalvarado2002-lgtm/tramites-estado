@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 213-2010"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 32424
 gaceta_fecha: "2011-01-24"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32424 (2011-01-24)|La Gaceta 32424]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32424 (2011-01-24) - Gastos de matrícula (3)|La Gaceta 32424]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 213-2010, 214-2010 y 215-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110124-32424/download"
@@ -21,7 +21,7 @@ huella: "f992b0646cce2c7a"
 | Tipo de acto | Acuerdo |
 | Número | 213-2010 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32424 (2011-01-24)\|La Gaceta 32424]] del 2011-01-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32424 (2011-01-24) - Gastos de matrícula (3)\|La Gaceta 32424]] del 2011-01-24 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 213-2010, 214-2010 y 215-2010. |
 

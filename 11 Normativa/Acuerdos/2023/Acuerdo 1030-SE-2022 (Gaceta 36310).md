@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1030-SE-2022"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE EDUCACIÓN"
 gaceta_numero: 36310
 gaceta_fecha: "2023-08-17"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36310 (2023-08-17)|La Gaceta 36310]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36310 (2023-08-17) - Bachillerato Técnico en Informática|La Gaceta 36310]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 1030-SE-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230817-36310/download"
@@ -21,7 +21,7 @@ huella: "35f3ee47e9ec6234"
 | Tipo de acto | Acuerdo |
 | Número | 1030-SE-2022 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE EDUCACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36310 (2023-08-17)\|La Gaceta 36310]] del 2023-08-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36310 (2023-08-17) - Bachillerato Técnico en Informática\|La Gaceta 36310]] del 2023-08-17 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 1030-SE-2022 |
 

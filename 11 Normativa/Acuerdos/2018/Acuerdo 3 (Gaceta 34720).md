@@ -6,7 +6,7 @@ titulo: "ACUERDO No.3"
 emisor: "Consejo Central Ejecutivo del Partido Liberal de Honduras"
 gaceta_numero: 34720
 gaceta_fecha: "2018-08-16"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34720 (2018-08-16)|La Gaceta 34720]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34720 (2018-08-16) - Ampliación presupuestaria de la Presidencia +6|La Gaceta 34720]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdos Nos. 1, 2, 3 y 4.PODER LEGISLATIVO: Decreto No. 131-2017.SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo Número 032-SP-2018; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo No. 050-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180816-34720/download"
@@ -21,7 +21,7 @@ huella: "3e4a3940807aa897"
 | Tipo de acto | Acuerdo |
 | Número | 3 |
 | Emisor | Consejo Central Ejecutivo del Partido Liberal de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34720 (2018-08-16)\|La Gaceta 34720]] del 2018-08-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34720 (2018-08-16) - Ampliación presupuestaria de la Presidencia +6\|La Gaceta 34720]] del 2018-08-16 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 1, 2, 3 y 4.PODER LEGISLATIVO: Decreto No. 131-2017.SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo Número 032-SP-2018; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo No. 050-2018 |
 

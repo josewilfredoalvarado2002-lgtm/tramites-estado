@@ -6,7 +6,7 @@ titulo: "DECRETO No. 171-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35137
 gaceta_fecha: "2019-12-31"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35137 (2019-12-31)|La Gaceta 35137]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35137 (2019-12-31) - Presupuesto General 2020|La Gaceta 35137]]"
 paginas: "A. 1 - 100"
 sumario: "Decreto número 171-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191231-35137/download"
@@ -21,7 +21,7 @@ huella: "192f63300c90d906"
 | Tipo de acto | Decreto |
 | Número | 171-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35137 (2019-12-31)\|La Gaceta 35137]] del 2019-12-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35137 (2019-12-31) - Presupuesto General 2020\|La Gaceta 35137]] del 2019-12-31 |
 | Páginas | A. 1 - 100 |
 | Según el sumario de La Gaceta | Decreto número 171-2019 |
 

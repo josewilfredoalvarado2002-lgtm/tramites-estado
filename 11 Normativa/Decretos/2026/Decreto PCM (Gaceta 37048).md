@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 002-2026"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 37048
 gaceta_fecha: "2026-01-20"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37048 (2026-01-20)|La Gaceta 37048]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37048 (2026-01-20) - Comodato de maquinaria a Mancomunidades|La Gaceta 37048]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número PCM 002-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260120-37048/download"
@@ -21,7 +21,7 @@ huella: "9d24af93fcf436dd"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37048 (2026-01-20)\|La Gaceta 37048]] del 2026-01-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37048 (2026-01-20) - Comodato de maquinaria a Mancomunidades\|La Gaceta 37048]] del 2026-01-20 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 002-2026 |
 

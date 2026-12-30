@@ -6,7 +6,7 @@ titulo: "DECRETO No. 132-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37192
 gaceta_fecha: "2026-07-13"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37192 (2026-07-13)|La Gaceta 37192]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37192 (2026-07-13) - Contratos de Obras Viales de la AMDC|La Gaceta 37192]]"
 paginas: "A. 1 - 248"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260713-37192-2/download"
@@ -21,7 +21,7 @@ huella: "f8acb72117b8cec6"
 | Tipo de acto | Decreto |
 | Número | 132-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37192 (2026-07-13)\|La Gaceta 37192]] del 2026-07-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37192 (2026-07-13) - Contratos de Obras Viales de la AMDC\|La Gaceta 37192]] del 2026-07-13 |
 | Páginas | A. 1 - 248 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 001-2018"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 34573
 gaceta_fecha: "2018-02-20"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34573 (2018-02-20)|La Gaceta 34573]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34573 (2018-02-20) - Reglamento de servicios del Hospital Militar +1|La Gaceta 34573]]"
 paginas: "A. 2 - 28"
 sumario: "Acuerdo S.D.N No. 001-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180220-34573/download"
@@ -21,7 +21,7 @@ huella: "3bcd5ea04b0c10b0"
 | Tipo de acto | Acuerdo |
 | Número | 001-2018 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34573 (2018-02-20)\|La Gaceta 34573]] del 2018-02-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34573 (2018-02-20) - Reglamento de servicios del Hospital Militar +1\|La Gaceta 34573]] del 2018-02-20 |
 | Páginas | A. 2 - 28 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N No. 001-2018 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 010-IHT-2022"
 emisor: "Instituto Hondureño de Turismo"
 gaceta_numero: 35896
 gaceta_fecha: "2022-04-11"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35896 (2022-04-11)|La Gaceta 35896]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35896 (2022-04-11) - Nombramientos y cancelaciones (4)|La Gaceta 35896]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. 010-IHT-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220411-35896/download"
@@ -21,7 +21,7 @@ huella: "d98ee4a62b3be5c9"
 | Tipo de acto | Acuerdo |
 | Número | 010-IHT-2022 |
 | Emisor | Instituto Hondureño de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35896 (2022-04-11)\|La Gaceta 35896]] del 2022-04-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35896 (2022-04-11) - Nombramientos y cancelaciones (4)\|La Gaceta 35896]] del 2022-04-11 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 010-IHT-2022 |
 

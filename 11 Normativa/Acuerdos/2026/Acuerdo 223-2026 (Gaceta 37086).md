@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 223-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37086
 gaceta_fecha: "2026-03-05"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37086 (2026-03-05)|La Gaceta 37086]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37086 (2026-03-05) - Reforma Ley Electoral +4|La Gaceta 37086]]"
 paginas: "A. 9 - 10"
 sumario: "Acuerdos Ejecutivos Números.022-DP-2026, 023-DP-2026, 024-DP-2026, 223-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260305-37086/download"
@@ -21,7 +21,7 @@ huella: "616576e1dc41b9da"
 | Tipo de acto | Acuerdo |
 | Número | 223-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37086 (2026-03-05)\|La Gaceta 37086]] del 2026-03-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37086 (2026-03-05) - Reforma Ley Electoral +4\|La Gaceta 37086]] del 2026-03-05 |
 | Páginas | A. 9 - 10 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números.022-DP-2026, 023-DP-2026, 024-DP-2026, 223-2026 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 73-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34860
 gaceta_fecha: "2019-02-01"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34860 (2019-02-01)|La Gaceta 34860]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34860 (2019-02-01) - Contrato de ampliación para Tercer Ciclo +1|La Gaceta 34860]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 73-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190201-34860/download"
@@ -21,7 +21,7 @@ huella: "100e4da6d71dbd26"
 | Tipo de acto | Decreto |
 | Número | 73-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34860 (2019-02-01)\|La Gaceta 34860]] del 2019-02-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34860 (2019-02-01) - Contrato de ampliación para Tercer Ciclo +1\|La Gaceta 34860]] del 2019-02-01 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 73-2018 |
 

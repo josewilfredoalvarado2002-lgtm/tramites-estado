@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO 021-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34787
 gaceta_fecha: "2018-11-06"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34787 (2018-11-06)|La Gaceta 34787]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34787 (2018-11-06) - Fondos del Programa Bono Vida Mejor +5|La Gaceta 34787]]"
 paginas: "A. 4"
 sumario: "Decreto Ejecutivo 021-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181106-34787/download"
@@ -21,7 +21,7 @@ huella: "4c0f359bc7495d8f"
 | Tipo de acto | Decreto |
 | Número | 021-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34787 (2018-11-06)\|La Gaceta 34787]] del 2018-11-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34787 (2018-11-06) - Fondos del Programa Bono Vida Mejor +5\|La Gaceta 34787]] del 2018-11-06 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo 021-2018 |
 

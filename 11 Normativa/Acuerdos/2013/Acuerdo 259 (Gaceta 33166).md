@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 259"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33166
 gaceta_fecha: "2013-07-03"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33166 (2013-07-03)|La Gaceta 33166]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33166 (2013-07-03) - Préstamo del BCIE +1|La Gaceta 33166]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos Números: 259 y 267."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130703-33166/download"
@@ -21,7 +21,7 @@ huella: "1036d57b959bb66e"
 | Tipo de acto | Acuerdo |
 | Número | 259 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33166 (2013-07-03)\|La Gaceta 33166]] del 2013-07-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33166 (2013-07-03) - Préstamo del BCIE +1\|La Gaceta 33166]] del 2013-07-03 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números: 259 y 267. |
 

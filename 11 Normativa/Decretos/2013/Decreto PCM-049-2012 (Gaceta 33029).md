@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-049-2012"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33029
 gaceta_fecha: "2013-01-19"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33029 (2013-01-19)|La Gaceta 33029]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33029 (2013-01-19) - Emergencia en Universidad de Agricultura|La Gaceta 33029]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130119-33029/download"
@@ -21,7 +21,7 @@ huella: "d6db22c2dba65bfa"
 | Tipo de acto | Decreto |
 | Número | PCM-049-2012 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33029 (2013-01-19)\|La Gaceta 33029]] del 2013-01-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33029 (2013-01-19) - Emergencia en Universidad de Agricultura\|La Gaceta 33029]] del 2013-01-19 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

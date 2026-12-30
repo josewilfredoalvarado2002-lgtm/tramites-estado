@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-123-2024"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 36727
 gaceta_fecha: "2024-12-30"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36727 (2024-12-30)|La Gaceta 36727]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36727 (2024-12-30) - Reforma Reglamento Tarifas Provisionales +3|La Gaceta 36727]]"
 paginas: "A. 13 - 15"
 sumario: "Acuerdos CREE-123-2024, CREE-140-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241230-36727/download"
@@ -21,7 +21,7 @@ huella: "e34a1efd560ad3d5"
 | Tipo de acto | Acuerdo |
 | Número | CREE-123-2024 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36727 (2024-12-30)\|La Gaceta 36727]] del 2024-12-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36727 (2024-12-30) - Reforma Reglamento Tarifas Provisionales +3\|La Gaceta 36727]] del 2024-12-30 |
 | Páginas | A. 13 - 15 |
 | Según el sumario de La Gaceta | Acuerdos CREE-123-2024, CREE-140-2024 |
 

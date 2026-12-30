@@ -6,7 +6,7 @@ titulo: "DECRETO No. 24-2018"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34617
 gaceta_fecha: "2018-04-17"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34617 (2018-04-17)|La Gaceta 34617]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34617 (2018-04-17) - Reforma Presupuesto 2018, artículo 112 +1|La Gaceta 34617]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 24-2018; SERVICIO DE ADMINISTRACIÓN DE RENTAS: Acuerdo Número SAR-125-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180417-34617/download"
@@ -21,7 +21,7 @@ huella: "38a262c5ff6bfde9"
 | Tipo de acto | Decreto |
 | Número | 24-2018 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34617 (2018-04-17)\|La Gaceta 34617]] del 2018-04-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34617 (2018-04-17) - Reforma Presupuesto 2018, artículo 112 +1\|La Gaceta 34617]] del 2018-04-17 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 24-2018; SERVICIO DE ADMINISTRACIÓN DE RENTAS: Acuerdo Número SAR-125-2018 |
 

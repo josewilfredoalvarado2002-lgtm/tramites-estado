@@ -6,7 +6,7 @@ titulo: "DECRETO No. 34-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35658
 gaceta_fecha: "2021-07-16"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35658 (2021-07-16)|La Gaceta 35658]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35658 (2021-07-16) - Derogación Ley del IHNFA +2|La Gaceta 35658]]"
 paginas: "A. 1 - 25"
 sumario: "Decreto No. 34-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210716-35658/download"
@@ -21,7 +21,7 @@ huella: "9c137c34ebdd5e17"
 | Tipo de acto | Decreto |
 | Número | 34-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35658 (2021-07-16)\|La Gaceta 35658]] del 2021-07-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35658 (2021-07-16) - Derogación Ley del IHNFA +2\|La Gaceta 35658]] del 2021-07-16 |
 | Páginas | A. 1 - 25 |
 | Según el sumario de La Gaceta | Decreto No. 34-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0606"
 emisor: "No consta en la fuente"
 gaceta_numero: 33335
 gaceta_fecha: "2014-01-22"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33335 (2014-01-22)|La Gaceta 33335]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33335 (2014-01-22) - Ley Orgánica del Poder Legislativo +2|La Gaceta 33335]]"
 paginas: "A. 13 - 16"
 sumario: "LEGISLATIVO. SECRETARÍA DE ESTADO EN EL DESPACHO DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA “SOPTRAVI”.Acuerdo No. 0606."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140122-33335/download"
@@ -21,7 +21,7 @@ huella: "bb990f212862eb47"
 | Tipo de acto | Acuerdo |
 | Número | 0606 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33335 (2014-01-22)\|La Gaceta 33335]] del 2014-01-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33335 (2014-01-22) - Ley Orgánica del Poder Legislativo +2\|La Gaceta 33335]] del 2014-01-22 |
 | Páginas | A. 13 - 16 |
 | Según el sumario de La Gaceta | LEGISLATIVO. SECRETARÍA DE ESTADO EN EL DESPACHO DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA “SOPTRAVI”.Acuerdo No. 0606. |
 

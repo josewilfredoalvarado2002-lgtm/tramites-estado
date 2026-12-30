@@ -6,7 +6,7 @@ titulo: "ACUERDO No. CSJ-01-2026"
 emisor: "Poder Judicial"
 gaceta_numero: 37089
 gaceta_fecha: "2026-03-09"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37089 (2026-03-09)|La Gaceta 37089]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37089 (2026-03-09) - Reglamento de la Escuela Judicial|La Gaceta 37089]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo No. CSJ-01-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260309-37089/download"
@@ -21,7 +21,7 @@ huella: "828a6baf17e6b942"
 | Tipo de acto | Acuerdo |
 | Número | CSJ-01-2026 |
 | Emisor | Poder Judicial |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37089 (2026-03-09)\|La Gaceta 37089]] del 2026-03-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37089 (2026-03-09) - Reglamento de la Escuela Judicial\|La Gaceta 37089]] del 2026-03-09 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. CSJ-01-2026 |
 

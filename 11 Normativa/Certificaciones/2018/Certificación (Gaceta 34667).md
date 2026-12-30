@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34667
 gaceta_fecha: "2018-06-15"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34667 (2018-06-15)|La Gaceta 34667]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34667 (2018-06-15) - Delegación en Subsecretaria de Finanzas +1|La Gaceta 34667]]"
 paginas: "A. 2 - 8"
 sumario: "Certificación No. 1454-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180615-34667/download"
@@ -21,7 +21,7 @@ huella: "a63afe5e0c8c00c7"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34667 (2018-06-15)\|La Gaceta 34667]] del 2018-06-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34667 (2018-06-15) - Delegación en Subsecretaria de Finanzas +1\|La Gaceta 34667]] del 2018-06-15 |
 | Páginas | A. 2 - 8 |
 | Según el sumario de La Gaceta | Certificación No. 1454-2016 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. 10-2024"
 emisor: "Consejo Nacional Electoral CNE"
 gaceta_numero: 36637
 gaceta_fecha: "2024-09-11"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36637 (2024-09-11)|La Gaceta 36637]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36637 (2024-09-11) - Licitación Privada, mobiliario del CNE|La Gaceta 36637]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 10-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240911-36637/download"
@@ -21,7 +21,7 @@ huella: "2914c70e2b3211c1"
 | Tipo de acto | Acuerdo |
 | Número | 10-2024 |
 | Emisor | Consejo Nacional Electoral CNE |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36637 (2024-09-11)\|La Gaceta 36637]] del 2024-09-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36637 (2024-09-11) - Licitación Privada, mobiliario del CNE\|La Gaceta 36637]] del 2024-09-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 10-2024 |
 

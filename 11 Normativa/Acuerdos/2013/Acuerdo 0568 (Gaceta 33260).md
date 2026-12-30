@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0568"
 emisor: "No consta en la fuente"
 gaceta_numero: 33260
 gaceta_fecha: "2013-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33260 (2013-10-24)|La Gaceta 33260]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33260 (2013-10-24) - Reglamento de Bonos del Fideicomiso ENEE +3|La Gaceta 33260]]"
 paginas: "A. 5 - 8"
 sumario: "SECRETARÍA DE ESTADO EN EL DESPACHO DE SEGURIDADSECRETARÍA DE ESTADO EN EL DESPACHO DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA “SOPTRAVI”Acuerdo No. 0568."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131024-33260/download"
@@ -21,7 +21,7 @@ huella: "a131af491b1a389c"
 | Tipo de acto | Acuerdo |
 | Número | 0568 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33260 (2013-10-24)\|La Gaceta 33260]] del 2013-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33260 (2013-10-24) - Reglamento de Bonos del Fideicomiso ENEE +3\|La Gaceta 33260]] del 2013-10-24 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | SECRETARÍA DE ESTADO EN EL DESPACHO DE SEGURIDADSECRETARÍA DE ESTADO EN EL DESPACHO DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA “SOPTRAVI”Acuerdo No. 0568. |
 

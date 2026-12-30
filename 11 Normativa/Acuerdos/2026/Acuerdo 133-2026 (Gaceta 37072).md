@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 133-2026"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 37072
 gaceta_fecha: "2026-02-17"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37072 (2026-02-17)|La Gaceta 37072]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37072 (2026-02-17) - Préstamo BID, Escuela Rural|La Gaceta 37072]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo Número 133-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260217-37072/download"
@@ -21,7 +21,7 @@ huella: "e72ad9295b218254"
 | Tipo de acto | Acuerdo |
 | Número | 133-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37072 (2026-02-17)\|La Gaceta 37072]] del 2026-02-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37072 (2026-02-17) - Préstamo BID, Escuela Rural\|La Gaceta 37072]] del 2026-02-17 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 133-2026 |
 

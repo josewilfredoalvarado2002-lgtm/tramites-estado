@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 08-2012"
 emisor: "SECRETARÍA DEL INTERIOR Y POBLACIÓN"
 gaceta_numero: 32981
 gaceta_fecha: "2012-11-22"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32981 (2012-11-22)|La Gaceta 32981]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32981 (2012-11-22) - Contrato supervisión San Francisco-Gualaco +4|La Gaceta 32981]]"
 paginas: "A. 10"
 sumario: "Acuerdo No. 07-2012, 08-2012, 09-2012 y 10-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121122-32981/download"
@@ -21,7 +21,7 @@ huella: "5c7793d73f5c650e"
 | Tipo de acto | Acuerdo |
 | Número | 08-2012 |
 | Emisor | SECRETARÍA DEL INTERIOR Y POBLACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32981 (2012-11-22)\|La Gaceta 32981]] del 2012-11-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32981 (2012-11-22) - Contrato supervisión San Francisco-Gualaco +4\|La Gaceta 32981]] del 2012-11-22 |
 | Páginas | A. 10 |
 | Según el sumario de La Gaceta | Acuerdo No. 07-2012, 08-2012, 09-2012 y 10-2012. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 337-2021"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35827
 gaceta_fecha: "2022-01-20"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35827 (2022-01-20)|La Gaceta 35827]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35827 (2022-01-20) - Reforma Ley Orgánica del Poder Legislativo +6|La Gaceta 35827]]"
 paginas: "A. 3"
 sumario: "Acuerdo No. 337-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220120-35827/download"
@@ -21,7 +21,7 @@ huella: "7e2c9399a1376b93"
 | Tipo de acto | Acuerdo |
 | Número | 337-2021 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35827 (2022-01-20)\|La Gaceta 35827]] del 2022-01-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35827 (2022-01-20) - Reforma Ley Orgánica del Poder Legislativo +6\|La Gaceta 35827]] del 2022-01-20 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 337-2021 |
 

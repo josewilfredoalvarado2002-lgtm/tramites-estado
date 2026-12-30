@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 34196
 gaceta_fecha: "2016-11-25"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34196 (2016-11-25)|La Gaceta 34196]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34196 (2016-11-25) - Guía sobre Acoso y Agresión Sexual +3|La Gaceta 34196]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161125-34196/download"
@@ -21,7 +21,7 @@ huella: "b9b50c79555b5d20"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34196 (2016-11-25)\|La Gaceta 34196]] del 2016-11-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34196 (2016-11-25) - Guía sobre Acoso y Agresión Sexual +3\|La Gaceta 34196]] del 2016-11-25 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

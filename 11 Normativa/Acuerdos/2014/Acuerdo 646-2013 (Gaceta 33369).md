@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 646-2013"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33369
 gaceta_fecha: "2014-03-03"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33369 (2014-03-03)|La Gaceta 33369]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33369 (2014-03-03) - Ley Soberanía del Espacio Aéreo +5|La Gaceta 33369]]"
 paginas: "A. 14 - 16"
 sumario: "Acuerdo No. 101-2014.Acuerdo Ejecutivo No. 646-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140303-33369/download"
@@ -21,7 +21,7 @@ huella: "7b3c5312b1020255"
 | Tipo de acto | Acuerdo |
 | Número | 646-2013 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33369 (2014-03-03)\|La Gaceta 33369]] del 2014-03-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33369 (2014-03-03) - Ley Soberanía del Espacio Aéreo +5\|La Gaceta 33369]] del 2014-03-03 |
 | Páginas | A. 14 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 101-2014.Acuerdo Ejecutivo No. 646-2013. |
 

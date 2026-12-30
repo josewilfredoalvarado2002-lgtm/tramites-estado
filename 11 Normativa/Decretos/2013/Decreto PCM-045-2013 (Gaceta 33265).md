@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-045-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33265
 gaceta_fecha: "2013-10-30"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33265 (2013-10-30)|La Gaceta 33265]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33265 (2013-10-30) - Ley Especial de Cremación +5|La Gaceta 33265]]"
 paginas: "A. 8 - 9"
 sumario: "Decretos Ejecutivos Nos.: PCM-045-2013 yPCM-046-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131030-33265/download"
@@ -21,7 +21,7 @@ huella: "ef99b40506f6c805"
 | Tipo de acto | Decreto |
 | Número | PCM-045-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33265 (2013-10-30)\|La Gaceta 33265]] del 2013-10-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33265 (2013-10-30) - Ley Especial de Cremación +5\|La Gaceta 33265]] del 2013-10-30 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.: PCM-045-2013 yPCM-046-2013. |
 

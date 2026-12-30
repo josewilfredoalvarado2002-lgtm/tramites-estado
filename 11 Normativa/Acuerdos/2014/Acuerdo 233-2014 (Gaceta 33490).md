@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 233-2014"
 emisor: "No consta en la fuente"
 gaceta_numero: 33490
 gaceta_fecha: "2014-07-28"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33490 (2014-07-28)|La Gaceta 33490]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33490 (2014-07-28) - Emergencia en el Corredor Seco +11|La Gaceta 33490]]"
 paginas: "A. 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140728-33490/download"
@@ -21,7 +21,7 @@ huella: "1cb60e5cfb994b79"
 | Tipo de acto | Acuerdo |
 | Número | 233-2014 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33490 (2014-07-28)\|La Gaceta 33490]] del 2014-07-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33490 (2014-07-28) - Emergencia en el Corredor Seco +11\|La Gaceta 33490]] del 2014-07-28 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

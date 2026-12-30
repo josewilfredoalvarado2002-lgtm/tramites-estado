@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 105-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34994
 gaceta_fecha: "2019-07-12"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34994 (2019-07-12)|La Gaceta 34994]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34994 (2019-07-12) - Renuncias de funcionarios +5|La Gaceta 34994]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos. 105-2018, 114-2018, 21-2018, 23-2018, 25-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190712-34994/download"
@@ -21,7 +21,7 @@ huella: "ce1d4cb1b07d135f"
 | Tipo de acto | Acuerdo |
 | Número | 105-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34994 (2019-07-12)\|La Gaceta 34994]] del 2019-07-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34994 (2019-07-12) - Renuncias de funcionarios +5\|La Gaceta 34994]] del 2019-07-12 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 105-2018, 114-2018, 21-2018, 23-2018, 25-2018 |
 

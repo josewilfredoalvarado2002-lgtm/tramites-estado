@@ -6,7 +6,7 @@ titulo: "DECRETO No. 74-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35300
 gaceta_fecha: "2020-07-01"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35300 (2020-07-01)|La Gaceta 35300]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35300 (2020-07-01) - Reforma Ley del RNP +3|La Gaceta 35300]]"
 paginas: "A. 5 - 7"
 sumario: "Decretos Nos. 16-2020, 70-2020, 74-2020, 76-2020."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200701-35300/download"
@@ -21,7 +21,7 @@ huella: "888ca9ea43adc669"
 | Tipo de acto | Decreto |
 | Número | 74-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35300 (2020-07-01)\|La Gaceta 35300]] del 2020-07-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35300 (2020-07-01) - Reforma Ley del RNP +3\|La Gaceta 35300]] del 2020-07-01 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | Decretos Nos. 16-2020, 70-2020, 74-2020, 76-2020. |
 

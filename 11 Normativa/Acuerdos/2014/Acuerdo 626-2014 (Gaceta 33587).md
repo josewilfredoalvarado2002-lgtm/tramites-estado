@@ -6,12 +6,12 @@ titulo: "ACUERDO EJECUTIVO 626-2014"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33587
 gaceta_fecha: "2014-11-21"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33587 (2014-11-21)|La Gaceta 33587]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33587 (2014-11-21) - Reforma Ley del Ministerio Público +4|La Gaceta 33587]]"
 paginas: "A. 13"
 sumario: "Acuerdos Ejecutivos: 611-2014, 626-2014,435-2014 y Decreto Ejecutivo No. 615-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141121-33587/download"
-extraido: "2026-11-15"
-huella: "a0ee1027ccb77639"
+extraido: "2026-12-28"
+huella: "94c0ce953284da65"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO 626-2014
@@ -21,7 +21,7 @@ huella: "a0ee1027ccb77639"
 | Tipo de acto | Acuerdo |
 | Número | 626-2014 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33587 (2014-11-21)\|La Gaceta 33587]] del 2014-11-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33587 (2014-11-21) - Reforma Ley del Ministerio Público +4\|La Gaceta 33587]] del 2014-11-21 |
 | Páginas | A. 13 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos: 611-2014, 626-2014,435-2014 y Decreto Ejecutivo No. 615-2014. |
 
@@ -42,6 +42,10 @@ ACUERDA:
 #### Artículo 1
 
 ARTÍCULO 1. Autorizar a la Secretaría de Estado en el Despacho de Finanzas, para que en nombre y en representación del Gobierno de la República de Honduras, suscriba un Contrato de Préstamo Temporal con la Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG) por el monto de CINCUENTA MILLONES DE LEMPIRAS EXACTOS (L.50,000,000.00); dichos fondos se utilizarán específicamente para el proceso de compra de los PAQUETES TECNOLÓGICOS de Insumos Agrícolas para los cultivos de Maíz, Frijol, Arroz, Sorgo y Ajonjolí.
+
+#### Artículo 2
+
+ARTÍCULO 2. Las Condiciones financieras del Préstamo Temporal, quedarán establecidas en el Contrato que suscriban la Secretaría de Estado en el Despacho de Finanzas y la Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG).
 
 #### Artículo 3
 

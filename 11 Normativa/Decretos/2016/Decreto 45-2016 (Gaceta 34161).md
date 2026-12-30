@@ -6,7 +6,7 @@ titulo: "DECRETO No. 45-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34161
 gaceta_fecha: "2016-10-14"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34161 (2016-10-14)|La Gaceta 34161]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34161 (2016-10-14) - Contrato 083-2014 de energía +1|La Gaceta 34161]]"
 paginas: "A. 3 - 48"
 sumario: "Decreto No. 45-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161014-34161/download"
@@ -21,7 +21,7 @@ huella: "5391a18eb8cc7f21"
 | Tipo de acto | Decreto |
 | Número | 45-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34161 (2016-10-14)\|La Gaceta 34161]] del 2016-10-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34161 (2016-10-14) - Contrato 083-2014 de energía +1\|La Gaceta 34161]] del 2016-10-14 |
 | Páginas | A. 3 - 48 |
 | Según el sumario de La Gaceta | Decreto No. 45-2016. |
 

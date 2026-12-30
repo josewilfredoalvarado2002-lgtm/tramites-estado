@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 864-14"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33663
 gaceta_fecha: "2015-02-20"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33663 (2015-02-20)|La Gaceta 33663]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33663 (2015-02-20) - Reglamento de viveros de cítricos +2|La Gaceta 33663]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdos Nos.: 357-14, 749-14 y 864-14."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150220-33663/download"
@@ -21,7 +21,7 @@ huella: "e5bcacda837840a9"
 | Tipo de acto | Acuerdo |
 | Número | 864-14 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33663 (2015-02-20)\|La Gaceta 33663]] del 2015-02-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33663 (2015-02-20) - Reglamento de viveros de cítricos +2\|La Gaceta 33663]] del 2015-02-20 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 357-14, 749-14 y 864-14. |
 

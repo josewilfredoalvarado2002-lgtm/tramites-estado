@@ -6,7 +6,7 @@ titulo: "ACUERDO INSTITUCIONAL No. ICF-106-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 37021
 gaceta_fecha: "2025-12-17"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37021 (2025-12-17)|La Gaceta 37021]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37021 (2025-12-17) - Derogación Acuerdo 029-2022 +3|La Gaceta 37021]]"
 paginas: "A. 29 - 36"
 sumario: "Acuerdo DE-090-2025,Acuerdos Institucionales No. ICF-104-2025, ICF-105-2025, ICF-106-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251217-37021/download"
@@ -21,7 +21,7 @@ huella: "c44bfca5513f302a"
 | Tipo de acto | Acuerdo |
 | Número | ICF-106-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37021 (2025-12-17)\|La Gaceta 37021]] del 2025-12-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37021 (2025-12-17) - Derogación Acuerdo 029-2022 +3\|La Gaceta 37021]] del 2025-12-17 |
 | Páginas | A. 29 - 36 |
 | Según el sumario de La Gaceta | Acuerdo DE-090-2025,Acuerdos Institucionales No. ICF-104-2025, ICF-105-2025, ICF-106-2025 |
 

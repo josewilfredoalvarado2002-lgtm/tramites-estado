@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0122"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34342
 gaceta_fecha: "2017-05-19"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34342 (2017-05-19)|La Gaceta 34342]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34342 (2017-05-19) - Reforma Decreto PCM-050-2014 +4|La Gaceta 34342]]"
 paginas: "A. 4 - 29"
 sumario: "Acuerdo Ejecutivo No. 0122"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170519-34342/download"
@@ -21,7 +21,7 @@ huella: "fbe1eaef0aff5266"
 | Tipo de acto | Acuerdo |
 | Número | 0122 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34342 (2017-05-19)\|La Gaceta 34342]] del 2017-05-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34342 (2017-05-19) - Reforma Decreto PCM-050-2014 +4\|La Gaceta 34342]] del 2017-05-19 |
 | Páginas | A. 4 - 29 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 0122 |
 

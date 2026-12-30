@@ -6,7 +6,7 @@ titulo: "DECRETO 47-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35270
 gaceta_fecha: "2020-06-01"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35270 (2020-06-01)|La Gaceta 35270]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35270 (2020-06-01) - Reforma Decreto 128-2019, Bonos Soberanos +2|La Gaceta 35270]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos No. 47-2020, 63-2020, 66-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200601-35270/download"
@@ -21,7 +21,7 @@ huella: "ee6dbd4c126d765d"
 | Tipo de acto | Decreto |
 | Número | 47-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35270 (2020-06-01)\|La Gaceta 35270]] del 2020-06-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35270 (2020-06-01) - Reforma Decreto 128-2019, Bonos Soberanos +2\|La Gaceta 35270]] del 2020-06-01 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos No. 47-2020, 63-2020, 66-2020 |
 

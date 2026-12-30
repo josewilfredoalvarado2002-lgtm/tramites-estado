@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 006-2017"
 emisor: "SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS"
 gaceta_numero: 34416
 gaceta_fecha: "2017-08-14"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34416 (2017-08-14)|La Gaceta 34416]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34416 (2017-08-14) - Traspaso de inmueble a Bomberos +3|La Gaceta 34416]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo número 006-2017, Acuerdos Nos. 0359-2017, 0415-2017; SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 44-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170814-34416/download"
@@ -21,7 +21,7 @@ huella: "10c0290568ff5195"
 | Tipo de acto | Acuerdo |
 | Número | 006-2017 |
 | Emisor | SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34416 (2017-08-14)\|La Gaceta 34416]] del 2017-08-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34416 (2017-08-14) - Traspaso de inmueble a Bomberos +3\|La Gaceta 34416]] del 2017-08-14 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 006-2017, Acuerdos Nos. 0359-2017, 0415-2017; SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 44-2016 |
 

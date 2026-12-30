@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 065-SEDIS-2019"
 emisor: "Secretaría de Desarrollo e Inclusión Social"
 gaceta_numero: 35148
 gaceta_fecha: "2020-01-14"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35148 (2020-01-14)|La Gaceta 35148]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35148 (2020-01-14) - Normativa Bono Vida Mejor, dominio urbano +1|La Gaceta 35148]]"
 paginas: "A. 1 - 24"
 sumario: "Acuerdo Ministerial número 065-SEDIS-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200114-35148/download"
@@ -21,7 +21,7 @@ huella: "e4b281659226668d"
 | Tipo de acto | Acuerdo |
 | Número | 065-SEDIS-2019 |
 | Emisor | Secretaría de Desarrollo e Inclusión Social |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35148 (2020-01-14)\|La Gaceta 35148]] del 2020-01-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35148 (2020-01-14) - Normativa Bono Vida Mejor, dominio urbano +1\|La Gaceta 35148]] del 2020-01-14 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número 065-SEDIS-2019 |
 

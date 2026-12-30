@@ -6,7 +6,7 @@ titulo: "DECRETO No. 63-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33785
 gaceta_fecha: "2015-07-18"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33785 (2015-07-18)|La Gaceta 33785]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33785 (2015-07-18) - Reserva presupuestaria de 90 millones +1|La Gaceta 33785]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150718-33785/download"
@@ -21,7 +21,7 @@ huella: "1b1284426bc0c0b5"
 | Tipo de acto | Decreto |
 | Número | 63-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33785 (2015-07-18)\|La Gaceta 33785]] del 2015-07-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33785 (2015-07-18) - Reserva presupuestaria de 90 millones +1\|La Gaceta 33785]] del 2015-07-18 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

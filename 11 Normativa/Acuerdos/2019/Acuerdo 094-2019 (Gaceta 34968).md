@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 094-2019"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 34968
 gaceta_fecha: "2019-06-12"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34968 (2019-06-12)|La Gaceta 34968]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34968 (2019-06-12) - Delegaciones (3)|La Gaceta 34968]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos Nos. 094-2019, 95-2019, 96-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190612-34968/download"
@@ -21,7 +21,7 @@ huella: "3706185fb283a275"
 | Tipo de acto | Acuerdo |
 | Número | 094-2019 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34968 (2019-06-12)\|La Gaceta 34968]] del 2019-06-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34968 (2019-06-12) - Delegaciones (3)\|La Gaceta 34968]] del 2019-06-12 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 094-2019, 95-2019, 96-2019 |
 

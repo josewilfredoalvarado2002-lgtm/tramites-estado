@@ -6,7 +6,7 @@ titulo: "DECRETO No. 16-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36099
 gaceta_fecha: "2022-12-10"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36099 (2022-12-10)|La Gaceta 36099]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36099 (2022-12-10) - Contrato Control de Deslizamiento, AMDC|La Gaceta 36099]]"
 paginas: "A. 1 - 100"
 sumario: "Decreto No. 16-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221210-36099/download"
@@ -21,7 +21,7 @@ huella: "03bc9c616a83b64b"
 | Tipo de acto | Decreto |
 | Número | 16-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36099 (2022-12-10)\|La Gaceta 36099]] del 2022-12-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36099 (2022-12-10) - Contrato Control de Deslizamiento, AMDC\|La Gaceta 36099]] del 2022-12-10 |
 | Páginas | A. 1 - 100 |
 | Según el sumario de La Gaceta | Decreto No. 16-2022 |
 

@@ -6,12 +6,12 @@ titulo: "DECRETO No. 58-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33507
 gaceta_fecha: "2014-08-16"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33507 (2014-08-16)|La Gaceta 33507]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33507 (2014-08-16) - Reforma Presupuesto General 2014 +4|La Gaceta 33507]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Nos.: 58-2014 y 59-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140816-33507/download"
-extraido: "2026-11-15"
-huella: "922010c687e63a20"
+extraido: "2026-12-28"
+huella: "34159545fe92417c"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 58-2014
@@ -21,11 +21,19 @@ huella: "922010c687e63a20"
 | Tipo de acto | Decreto |
 | Número | 58-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33507 (2014-08-16)\|La Gaceta 33507]] del 2014-08-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33507 (2014-08-16) - Reforma Presupuesto General 2014 +4\|La Gaceta 33507]] del 2014-08-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos.: 58-2014 y 59-2014. |
 
 ## Texto
+
+El Congreso Nacional,
+
+CONSIDERANDO: Que el Congreso Nacional de la República, mediante Decreto No. 83-2004 de fecha 14 de julio de 2004 contentivo de la Ley Orgánica del Presupuesto, en su Artículo 73, autoriza a la Secretaría de Estado en el Despacho de Finanzas, a través de la Dirección General de Crédito Público, la negociación de los empréstitos del sector público, en la cual se definirán las condiciones contractuales como ser destino del financiamiento, plazos de amortización, periodo de gracia, tasas máximas de interés y moneda para el pago, sin perjuicio de las demás condiciones que son propias de cada negociación.
+
+CONSIDERANDO: Que el Decreto No. 360-2013 del 20 de Enero de 2014, contentivo del Presupuesto General de Ingresos y Egresos de la República del año 2014 en su
+
+Artículo 1 autoriza la colocación de Títulos Valores por un monto de L.20,227,500,000.00 y en su Artículo 49 establece que el endeudamiento público autorizado mediante emisión de bonos obtención de préstamos es de carácter fungible y por lo tanto podrá redistribuirse cuando existan condiciones financieras y de mercado más favorable en una fuentes que en otra, en lo que respecta al mercado interno o externo, tipo de moneda, plazos y demás términos que impacten el financiamiento, siempre y cuando no exceda el monto autorizado en el Artículo 1 de dicha Ley.
 
 CONSIDERANDO: Que la Secretaría de Estado en el Despacho de Finanzas, en aras de hacer frente al financiamiento del Presupuesto General de Ingresos y Egresos de la República para el ejercicio fiscal 2014 y conforme a los montos de endeudamiento ya autorizados en el mismo, buscará los términos y condiciones financieras favorables para formalizar en su condición de Prestatario un financiamiento hasta por un monto de Cien Millones Dólares de los Estados Unidos de América (USD100,000,000.00) con una reconocida entidad del sistema financiero internacional.
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 171-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35466
 gaceta_fecha: "2020-12-21"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35466 (2020-12-21)|La Gaceta 35466]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35466 (2020-12-21) - Reforma Ley Micro y Pequeña Empresa +4|La Gaceta 35466]]"
 paginas: "A. 7 - 8"
 sumario: "Decretos Legislativos Nos. 163-2020, 171-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201221-35466/download"
@@ -21,7 +21,7 @@ huella: "273f3d30cbd16e80"
 | Tipo de acto | Decreto |
 | Número | 171-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35466 (2020-12-21)\|La Gaceta 35466]] del 2020-12-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35466 (2020-12-21) - Reforma Ley Micro y Pequeña Empresa +4\|La Gaceta 35466]] del 2020-12-21 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Decretos Legislativos Nos. 163-2020, 171-2020 |
 

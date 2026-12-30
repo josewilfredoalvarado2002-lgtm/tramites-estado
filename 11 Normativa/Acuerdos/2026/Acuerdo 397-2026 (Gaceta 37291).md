@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 397-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37291
 gaceta_fecha: "2026-11-10"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37291 (2026-11-10)|La Gaceta 37291]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37291 (2026-11-10) - Delegación de firma de Pasaportes +5|La Gaceta 37291]]"
 paginas: "A. 3"
 sumario: "Acuerdos Ejecutivos Nos. 396-2026, 397-2026, 399-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261110-37291/download"
@@ -21,7 +21,7 @@ huella: "68caf2c9f364b7cd"
 | Tipo de acto | Acuerdo |
 | Número | 397-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37291 (2026-11-10)\|La Gaceta 37291]] del 2026-11-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37291 (2026-11-10) - Delegación de firma de Pasaportes +5\|La Gaceta 37291]] del 2026-11-10 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 396-2026, 397-2026, 399-2026 |
 

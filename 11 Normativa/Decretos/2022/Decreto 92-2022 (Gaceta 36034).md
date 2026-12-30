@@ -6,7 +6,7 @@ titulo: "DECRETO No. 92-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36034
 gaceta_fecha: "2022-09-22"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36034 (2022-09-22)|La Gaceta 36034]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36034 (2022-09-22) - Reconocimientos especiales +2|La Gaceta 36034]]"
 paginas: "A. 2 - 3"
 sumario: "Decretos Nos. 92-2022, 93-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220922-36034/download"
@@ -21,7 +21,7 @@ huella: "b98188186cc31341"
 | Tipo de acto | Decreto |
 | Número | 92-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36034 (2022-09-22)\|La Gaceta 36034]] del 2022-09-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36034 (2022-09-22) - Reconocimientos especiales +2\|La Gaceta 36034]] del 2022-09-22 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos. 92-2022, 93-2022 |
 

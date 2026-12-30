@@ -6,7 +6,7 @@ titulo: "ACUERDO No. FGR-007-2019"
 emisor: "Ministerio Público Fiscalía General de la República"
 gaceta_numero: 34906
 gaceta_fecha: "2019-03-27"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34906 (2019-03-27)|La Gaceta 34906]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34906 (2019-03-27) - Reglamento de Protección de Funcionarios +4|La Gaceta 34906]]"
 paginas: "A. 5 - 32"
 sumario: "Acuerdo No. FGR-007-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190327-34906/download"
@@ -21,7 +21,7 @@ huella: "a41d4827a3bb10d1"
 | Tipo de acto | Acuerdo |
 | Número | FGR-007-2019 |
 | Emisor | Ministerio Público Fiscalía General de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34906 (2019-03-27)\|La Gaceta 34906]] del 2019-03-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34906 (2019-03-27) - Reglamento de Protección de Funcionarios +4\|La Gaceta 34906]] del 2019-03-27 |
 | Páginas | A. 5 - 32 |
 | Según el sumario de La Gaceta | Acuerdo No. FGR-007-2019 |
 

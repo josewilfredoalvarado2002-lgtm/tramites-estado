@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 31-2015"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33810
 gaceta_fecha: "2015-08-17"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33810 (2015-08-17)|La Gaceta 33810]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33810 (2015-08-17) - Reglamento de la Junta de Comandantes +5|La Gaceta 33810]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos. 026-2015, 31-2015, 32-2015 y 34-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150817-33810/download"
@@ -21,7 +21,7 @@ huella: "c830f87098b5381c"
 | Tipo de acto | Acuerdo |
 | Número | 31-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33810 (2015-08-17)\|La Gaceta 33810]] del 2015-08-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33810 (2015-08-17) - Reglamento de la Junta de Comandantes +5\|La Gaceta 33810]] del 2015-08-17 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 026-2015, 31-2015, 32-2015 y 34-2015. |
 

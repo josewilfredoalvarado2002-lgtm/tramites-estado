@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-011-2022"
 emisor: "Secretaría de Energía"
 gaceta_numero: 35852
 gaceta_fecha: "2022-02-18"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35852 (2022-02-18)|La Gaceta 35852]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35852 (2022-02-18) - Nombramiento de Secretaria de Finanzas +2|La Gaceta 35852]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. SEN-011-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220218-35852/download"
@@ -21,7 +21,7 @@ huella: "5e5b8cdfa749670b"
 | Tipo de acto | Acuerdo |
 | Número | SEN-011-2022 |
 | Emisor | Secretaría de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35852 (2022-02-18)\|La Gaceta 35852]] del 2022-02-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35852 (2022-02-18) - Nombramiento de Secretaria de Finanzas +2\|La Gaceta 35852]] del 2022-02-18 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. SEN-011-2022 |
 

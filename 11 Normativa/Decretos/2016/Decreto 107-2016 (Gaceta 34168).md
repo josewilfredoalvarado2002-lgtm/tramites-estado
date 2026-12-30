@@ -6,7 +6,7 @@ titulo: "DECRETO No. 107-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34168
 gaceta_fecha: "2016-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34168 (2016-10-24)|La Gaceta 34168]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34168 (2016-10-24) - Amnistía Tributaria Municipal +5|La Gaceta 34168]]"
 paginas: "A. 6 - 7"
 sumario: "Decretos Nos 107-2016 y 130-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161024-34168/download"
@@ -21,7 +21,7 @@ huella: "33d6024bec19d981"
 | Tipo de acto | Decreto |
 | Número | 107-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34168 (2016-10-24)\|La Gaceta 34168]] del 2016-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34168 (2016-10-24) - Amnistía Tributaria Municipal +5\|La Gaceta 34168]] del 2016-10-24 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Decretos Nos 107-2016 y 130-2016. |
 

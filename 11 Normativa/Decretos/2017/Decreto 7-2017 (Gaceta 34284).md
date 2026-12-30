@@ -6,12 +6,12 @@ titulo: "DECRETO No. 7-2017"
 emisor: "Poder Legislativo"
 gaceta_numero: 34284
 gaceta_fecha: "2017-03-08"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34284 (2017-03-08)|La Gaceta 34284]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34284 (2017-03-08) - Reforma Ley del Impuesto sobre Ventas +18|La Gaceta 34284]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 7-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170308-34284/download"
-extraido: "2026-11-15"
-huella: "f46ebe2e8083cb81"
+extraido: "2026-12-28"
+huella: "0a61bfa73930c8dd"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 7-2017
@@ -21,11 +21,17 @@ huella: "f46ebe2e8083cb81"
 | Tipo de acto | Decreto |
 | Número | 7-2017 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34284 (2017-03-08)\|La Gaceta 34284]] del 2017-03-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34284 (2017-03-08) - Reforma Ley del Impuesto sobre Ventas +18\|La Gaceta 34284]] del 2017-03-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 7-2017 |
 
 ## Texto
+
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que el Sistema Tributario, conforme al Artículo 351 de la Constitución de la República se rige por los principios de legalidad, proporcionalidad, generalidad y equidad, de acuerdo con la capacidad económica del contribuyente.
+
+CONSIDERANDO: Que el Artículo 18 del Decreto No. 51-2003 de fecha 3 de Abril del 2003 publicado en el Diario Oficial “La Gaceta” el 10 de Abril del 2003, que contiene la Ley de Equidad Tributaria, agregó al Artículo 8 de la Ley de Impuesto Sobre Ventas los párrafos quinto y sexto, en los cuales se designa a los contribuyentes, emisores u operadores y concesionarios de servicios de tarjeta de crédito o débito como agentes de retención de Impuesto Sobre Venta causados por las transacciones de bienes o prestación de servicios gravados y realizados por los negocios afiliados cuando reciban el pago con el uso de tarjetas de crédito de sus clientes y establece el procedimiento para la retención y entero del impuesto causado.
 
 CONSIDERANDO: Que el Artículo 4 del Decreto No. 113-2011 de fecha 24 de Junio de 2011, publicado en el Diario Oficial “La Gaceta” el 8 de Julio del 2011, que contiene la Ley de Eficiencia en los Ingresos y el Gasto Público, a su vez reformado mediante el Decreto No. 278-2013 de fecha 21 de Diciembre de 2013 en su Artículo 21, contentivo de la Ley de Ordenamiento de las Finanzas Públicas, Control de las Exoneraciones y Medidas, Antievasión y sus reformas, publicado el 30 de Diciembre de 2013, complementó el Artículo 8 de la Ley de Impuesto Sobre Ventas en el sentido que los Emisores u Operadores y Concesionarios de Servicios de Tarjetas de Crédito y Débito (OTCD) deben reembolsar a los negocios afiliados únicamente el valor neto de la transacción, debiendo aplicar una retención del cincuenta por ciento (50%) de manera automática sobre, el monto total del Impuesto Sobre Ventas causado en las transacciones de bienes y servicios gravados, registrados por sus afiliados.
 

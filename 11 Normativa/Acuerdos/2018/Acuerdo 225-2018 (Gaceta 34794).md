@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 225-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34794
 gaceta_fecha: "2018-11-14"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34794 (2018-11-14)|La Gaceta 34794]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34794 (2018-11-14) - Convenio de Subvención materno infantil +1|La Gaceta 34794]]"
 paginas: "A. 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181114-34794/download"
@@ -21,7 +21,7 @@ huella: "a7ae9c182fd76d52"
 | Tipo de acto | Acuerdo |
 | Número | 225-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34794 (2018-11-14)\|La Gaceta 34794]] del 2018-11-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34794 (2018-11-14) - Convenio de Subvención materno infantil +1\|La Gaceta 34794]] del 2018-11-14 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 061-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35545
 gaceta_fecha: "2021-03-16"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35545 (2021-03-16)|La Gaceta 35545]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35545 (2021-03-16) - Dirección Regional Nor-Occidental +1|La Gaceta 35545]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdos ministeriales Nos. 060-2021, 061-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210316-35545/download"
@@ -21,7 +21,7 @@ huella: "ed4eb6b141fd2c62"
 | Tipo de acto | Acuerdo |
 | Número | 061-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35545 (2021-03-16)\|La Gaceta 35545]] del 2021-03-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35545 (2021-03-16) - Dirección Regional Nor-Occidental +1\|La Gaceta 35545]] del 2021-03-16 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdos ministeriales Nos. 060-2021, 061-2021 |
 

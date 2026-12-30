@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33777
 gaceta_fecha: "2015-07-09"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33777 (2015-07-09)|La Gaceta 33777]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33777 (2015-07-09) - Modificación Acuerdo 902-2015 +1|La Gaceta 33777]]"
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150709-33777/download"
@@ -21,7 +21,7 @@ huella: "3d6eeb9e10eb2814"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33777 (2015-07-09)\|La Gaceta 33777]] del 2015-07-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33777 (2015-07-09) - Modificación Acuerdo 902-2015 +1\|La Gaceta 33777]] del 2015-07-09 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

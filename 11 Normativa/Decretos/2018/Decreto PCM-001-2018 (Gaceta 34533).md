@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-001-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34533
 gaceta_fecha: "2018-01-04"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34533 (2018-01-04)|La Gaceta 34533]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34533 (2018-01-04) - Reforma Decreto PCM-071-2017, Palmerola +3|La Gaceta 34533]]"
 paginas: "A. 7 - 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180104-34533/download"
@@ -21,7 +21,7 @@ huella: "e1483c0a6c28ce5e"
 | Tipo de acto | Decreto |
 | Número | PCM-001-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34533 (2018-01-04)\|La Gaceta 34533]] del 2018-01-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34533 (2018-01-04) - Reforma Decreto PCM-071-2017, Palmerola +3\|La Gaceta 34533]] del 2018-01-04 |
 | Páginas | A. 7 - 9 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

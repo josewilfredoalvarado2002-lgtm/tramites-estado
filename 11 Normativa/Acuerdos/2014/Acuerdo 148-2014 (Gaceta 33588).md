@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 148-2014"
 emisor: "Secretaría de Desarrollo e Inclusión Social"
 gaceta_numero: 33588
 gaceta_fecha: "2014-11-22"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33588 (2014-11-22)|La Gaceta 33588]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33588 (2014-11-22) - Ampliación Servicios Financieros 2014 +45|La Gaceta 33588]]"
 paginas: "A. 40"
 sumario: "Acuerdo Ejecutivo No. 148-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141122-33588/download"
@@ -21,7 +21,7 @@ huella: "b1d9ea9c58c3f574"
 | Tipo de acto | Acuerdo |
 | Número | 148-2014 |
 | Emisor | Secretaría de Desarrollo e Inclusión Social |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33588 (2014-11-22)\|La Gaceta 33588]] del 2014-11-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33588 (2014-11-22) - Ampliación Servicios Financieros 2014 +45\|La Gaceta 33588]] del 2014-11-22 |
 | Páginas | A. 40 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 148-2014. |
 

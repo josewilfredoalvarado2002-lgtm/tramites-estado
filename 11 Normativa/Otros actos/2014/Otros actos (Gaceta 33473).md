@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Avisos de plaguicidas"
 emisor: "SECRETARÍA DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 33473
 gaceta_fecha: "2014-07-08"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33473 (2014-07-08)|La Gaceta 33473]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33473 (2014-07-08) - Registro de plaguicida|La Gaceta 33473]]"
 paginas: "A. 1 - 4"
 sumario: "Avisos de plaguicidas"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140708-33473/download"
-extraido: "2026-11-15"
-huella: "731dd4ded6694dfd"
+extraido: "2026-12-28"
+huella: "620f943698589a16"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Avisos de plaguicidas
@@ -21,13 +21,29 @@ huella: "731dd4ded6694dfd"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33473 (2014-07-08)\|La Gaceta 33473]] del 2014-07-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33473 (2014-07-08) - Registro de plaguicida\|La Gaceta 33473]] del 2014-07-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Avisos de plaguicidas |
 
 ## Texto
 
-AVISO DE RENOVACIÓN DE REGISTRO DE PLAGUICIDAS Y SUSTANCIAS AFINES Al comercio, agroindustria y público en general, y para efectos de Ley correspondiente, se HACE SABER: que en esta Secretaría de Estado se ha presentado solicitud de registro de Plaguicidas o Sustancias Afin.
+Secretaría de Agricultura y Ganadería
+
+REPÚBLICA DE HONDURAS SECRETARÍA DE AGRICULTURA Y GANADERÍA SERVICIO NACIONAL DE SANIDAD AGROPECUARIA SUBDIRECCIÓN TÉCNICA DE SANIDAD VEGETAL AVISO DE RENOVACIÓN DE REGISTRO DE PLAGUICIDAS Y SUSTANCIAS AFINES Al comercio, agroindustria y público en general, y para efectos de Ley correspondiente, se HACE SABER: que en esta Secretaría de Estado se ha presentado solicitud de registro de Plaguicidas o Sustancias Afin.
+
+El Abog. JOSÉ EDUARDO CHAVEZ MENDOZA, actuando en representación de la empresa INDUSTRIAS QUÍMICAS, S.A. (INQUISA), tendiente a que autorice el Registro del producto de nombre comercial: AGROMART DIAZINON 10 GR, compuesto por los elementos: 10% DIAZINON.
+
+En forma de: GRANULADO.
+
+Formulador y país de origen: INDUSTRIAS QUÍMICAS, S.A. (INQUISA) / COSTA RICA.
+
+Tipo de uso: INSECTICIDA AGRICOLA.
+
+Cualquier interesado puede oponerse cuando existan causales técnicas y/o científicas que demuestre la existencia de riesgos inaceptables para la salud y el ambiente, contando para ello con un plazo de diez (10) días hábiles después de la publicación de este AVISO, para ejercer la acción antes mencionada.
+
+Fundamento Legal: Ley Fitozoosanitaria, Decreto No. 157-94, Reglamento sobre el Registro, Uso y Control de Plaguicidas y Sustancias Afines, Acuerdo No. 642-98 y la Ley de Procedimientos Administrativos.
+
+Tegucigalpa, M.D.C., VEINTITRÉS (23) DE JUNIO DE 2014 “ESTE AVISO TIENE VALIDEZ DE TRES MESES A PARTIR DE LA FECHA” DR. JOSÉ LIZARDO REYES PUERTO DIRECTOR GENERAL DE SENASA 8 J. 2014 _______ Secretaría de Agricultura y Ganadería REPÚBLICA DE HONDURAS SECRETARÍA DE AGRICULTURA Y GANADERÍA SERVICIO NACIONAL DE SANIDAD AGROPECUARIA SUBDIRECCIÓN TÉCNICA DE SANIDAD VEGETAL AVISO DE RENOVACIÓN DE REGISTRO DE PLAGUICIDAS Y SUSTANCIAS AFINES Al comercio, agroindustria y público en general, y para efectos de Ley correspondiente, se HACE SABER: que en esta Secretaría de Estado se ha presentado solicitud de registro de Plaguicidas o Sustancias Afin.
 
 El Abog. JOSÉ EDUARDO CHAVEZ MENDOZA, actuando en representación de la empresa INDUSTRIAS QUÍMICAS, S.A. (INQUISA), tendiente a que autorice el Registro del producto de nombre comercial: AMINAMART 40 SL, compuesto por los elementos: 40% 2,4-D.
 

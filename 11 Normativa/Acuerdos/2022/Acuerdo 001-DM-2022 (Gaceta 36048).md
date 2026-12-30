@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-DM-2022"
 emisor: "Dirección de Gestión por Resultados (DIGER)"
 gaceta_numero: 36048
 gaceta_fecha: "2022-10-10"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36048 (2022-10-10)|La Gaceta 36048]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36048 (2022-10-10) - Delegación de contratos de Obras|La Gaceta 36048]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 001-DM-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221010-36048/download"
@@ -21,7 +21,7 @@ huella: "023275351564f785"
 | Tipo de acto | Acuerdo |
 | Número | 001-DM-2022 |
 | Emisor | Dirección de Gestión por Resultados (DIGER) |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36048 (2022-10-10)\|La Gaceta 36048]] del 2022-10-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36048 (2022-10-10) - Delegación de contratos de Obras\|La Gaceta 36048]] del 2022-10-10 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 001-DM-2022 |
 

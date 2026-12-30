@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-042-2012"
 emisor: "Presidencia de la República"
 gaceta_numero: 32979
 gaceta_fecha: "2012-11-20"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32979 (2012-11-20)|La Gaceta 32979]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32979 (2012-11-20) - Proyecto de infraestructura, Ley Especial +1|La Gaceta 32979]]"
 paginas: "A. 1 - 6"
 sumario: "Decreto Ejecutivo Número PCM-042-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121120-32979/download"
@@ -21,7 +21,7 @@ huella: "d57c78c347d2d196"
 | Tipo de acto | Decreto |
 | Número | PCM-042-2012 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32979 (2012-11-20)\|La Gaceta 32979]] del 2012-11-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32979 (2012-11-20) - Proyecto de infraestructura, Ley Especial +1\|La Gaceta 32979]] del 2012-11-20 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-042-2012. |
 

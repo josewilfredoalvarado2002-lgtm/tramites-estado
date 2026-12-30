@@ -5,12 +5,12 @@ numero: "013-2016"
 titulo: "ACUERDO EJECUTIVO NÚMERO No. 013-2016"
 emisor: "SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS"
 gaceta_numero: 34258
-gaceta_fecha: "2017-02-05"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34258 (2017-02-05)|La Gaceta 34258]]"
+gaceta_fecha: "2017-02-06"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34258 (2017-02-06) - Reglamento Comité Corredores Biológicos +3|La Gaceta 34258]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo Ejecutivo número No. 013-2016Acuerdos Nos. 0695-2016, 0696-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170205-34258/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "81c9525250ac5028"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "81c9525250ac5028"
 | Tipo de acto | Acuerdo |
 | Número | 013-2016 |
 | Emisor | SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34258 (2017-02-05)\|La Gaceta 34258]] del 2017-02-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34258 (2017-02-06) - Reglamento Comité Corredores Biológicos +3\|La Gaceta 34258]] del 2017-02-06 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número No. 013-2016Acuerdos Nos. 0695-2016, 0696-2016 |
 
@@ -91,7 +91,7 @@ JORGE RAMÓN HERNÁNDEZ ALCERRO SECRETARIO DE ESTADO COORDINADOR GENERAL DE GOBI
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34258 del 2017-02-05, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20170205-34258/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34258 del 2017-02-06, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20170205-34258/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

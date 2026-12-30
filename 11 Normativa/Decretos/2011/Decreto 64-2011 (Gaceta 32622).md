@@ -6,7 +6,7 @@ titulo: "DECRETO No. 64-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32622
 gaceta_fecha: "2011-09-17"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32622 (2011-09-17)|La Gaceta 32622]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32622 (2011-09-17) - Ley de Plan de Ciudad La Ceiba 2010-2038|La Gaceta 32622]]"
 paginas: "A. 1 - 100"
 sumario: "PODER LEGISLATIVO64-2011 Decreta: LEY DE VISIÓN DE MUNICIPIO Y PLAN DE CIUDAD “LA CEIBA 2010-2038."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110917-32622/download"
@@ -21,7 +21,7 @@ huella: "75b17d925b00b0fb"
 | Tipo de acto | Decreto |
 | Número | 64-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32622 (2011-09-17)\|La Gaceta 32622]] del 2011-09-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32622 (2011-09-17) - Ley de Plan de Ciudad La Ceiba 2010-2038\|La Gaceta 32622]] del 2011-09-17 |
 | Páginas | A. 1 - 100 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO64-2011 Decreta: LEY DE VISIÓN DE MUNICIPIO Y PLAN DE CIUDAD “LA CEIBA 2010-2038. |
 

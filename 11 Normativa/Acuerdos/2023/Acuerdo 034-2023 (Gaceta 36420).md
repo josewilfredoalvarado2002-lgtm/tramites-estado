@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 034-2023"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36420
 gaceta_fecha: "2023-12-28"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36420 (2023-12-28)|La Gaceta 36420]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36420 (2023-12-28) - Autorización a la PGR, escritura pública +1|La Gaceta 36420]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdos Ejecutivos Números 030-2023, 034-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231228-36420/download"
@@ -21,7 +21,7 @@ huella: "61a337756d70e9df"
 | Tipo de acto | Acuerdo |
 | Número | 034-2023 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36420 (2023-12-28)\|La Gaceta 36420]] del 2023-12-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36420 (2023-12-28) - Autorización a la PGR, escritura pública +1\|La Gaceta 36420]] del 2023-12-28 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números 030-2023, 034-2023 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 487-2013"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33247
 gaceta_fecha: "2013-10-07"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33247 (2013-10-07)|La Gaceta 33247]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33247 (2013-10-07) - Reglamento de Bonos del Fideicomiso ENEE +6|La Gaceta 33247]]"
 paginas: "A. 19 - 23"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131007-33247/download"
@@ -21,7 +21,7 @@ huella: "478c695ca0da9b72"
 | Tipo de acto | Acuerdo |
 | Número | 487-2013 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33247 (2013-10-07)\|La Gaceta 33247]] del 2013-10-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33247 (2013-10-07) - Reglamento de Bonos del Fideicomiso ENEE +6\|La Gaceta 33247]] del 2013-10-07 |
 | Páginas | A. 19 - 23 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

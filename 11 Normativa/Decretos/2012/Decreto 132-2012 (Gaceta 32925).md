@@ -6,7 +6,7 @@ titulo: "DECRETO No. 132-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32925
 gaceta_fecha: "2012-09-14"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32925 (2012-09-14)|La Gaceta 32925]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32925 (2012-09-14) - Indulto +3|La Gaceta 32925]]"
 paginas: "A. 3"
 sumario: "Decretos Nos.: 106-2012, 121-2012 y 132- 2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120914-32925/download"
@@ -21,7 +21,7 @@ huella: "4fcdf19bc4a1e6e3"
 | Tipo de acto | Decreto |
 | Número | 132-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32925 (2012-09-14)\|La Gaceta 32925]] del 2012-09-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32925 (2012-09-14) - Indulto +3\|La Gaceta 32925]] del 2012-09-14 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Decretos Nos.: 106-2012, 121-2012 y 132- 2012 |
 

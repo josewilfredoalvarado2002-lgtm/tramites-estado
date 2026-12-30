@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0719"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32563
 gaceta_fecha: "2011-07-09"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32563 (2011-07-09)|La Gaceta 32563]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32563 (2011-07-09) - Reglamento Ley de Estímulo a la Producción +2|La Gaceta 32563]]"
 paginas: "A. 2 - 6"
 sumario: "Acuerdo No. 0719 y 0811."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110709-32563/download"
@@ -21,7 +21,7 @@ huella: "e0446c58888a437e"
 | Tipo de acto | Acuerdo |
 | Número | 0719 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32563 (2011-07-09)\|La Gaceta 32563]] del 2011-07-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32563 (2011-07-09) - Reglamento Ley de Estímulo a la Producción +2\|La Gaceta 32563]] del 2011-07-09 |
 | Páginas | A. 2 - 6 |
 | Según el sumario de La Gaceta | Acuerdo No. 0719 y 0811. |
 

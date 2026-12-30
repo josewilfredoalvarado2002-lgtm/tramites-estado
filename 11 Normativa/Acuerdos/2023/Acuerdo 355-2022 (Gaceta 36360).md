@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 355-2022"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36360
 gaceta_fecha: "2023-10-17"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36360 (2023-10-17)|La Gaceta 36360]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36360 (2023-10-17) - Derogación de acuerdo de delegación +3|La Gaceta 36360]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos. 355-2022, 633-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231017-36360/download"
@@ -21,7 +21,7 @@ huella: "92bb951a04dbad2a"
 | Tipo de acto | Acuerdo |
 | Número | 355-2022 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36360 (2023-10-17)\|La Gaceta 36360]] del 2023-10-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36360 (2023-10-17) - Derogación de acuerdo de delegación +3\|La Gaceta 36360]] del 2023-10-17 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 355-2022, 633-2023 |
 

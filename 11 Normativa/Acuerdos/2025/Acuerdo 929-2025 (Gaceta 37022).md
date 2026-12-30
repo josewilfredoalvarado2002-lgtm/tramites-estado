@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 929-2025"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 37022
 gaceta_fecha: "2025-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37022 (2025-12-18)|La Gaceta 37022]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37022 (2025-12-18) - Reforma Acuerdo 149-2025, financiamiento|La Gaceta 37022]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación, Acuerdo Número 929-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251218-37022/download"
@@ -21,7 +21,7 @@ huella: "bb12db533c59a645"
 | Tipo de acto | Acuerdo |
 | Número | 929-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37022 (2025-12-18)\|La Gaceta 37022]] del 2025-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37022 (2025-12-18) - Reforma Acuerdo 149-2025, financiamiento\|La Gaceta 37022]] del 2025-12-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo Número 929-2025 |
 

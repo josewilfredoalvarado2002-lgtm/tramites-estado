@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-170-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 36356
 gaceta_fecha: "2023-10-11"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36356 (2023-10-11)|La Gaceta 36356]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36356 (2023-10-11) - Techo de importación de cebolla|La Gaceta 36356]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. SAG-170-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231011-36356/download"
@@ -21,7 +21,7 @@ huella: "030bf8a295a62c58"
 | Tipo de acto | Acuerdo |
 | Número | SAG-170-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36356 (2023-10-11)\|La Gaceta 36356]] del 2023-10-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36356 (2023-10-11) - Techo de importación de cebolla\|La Gaceta 36356]] del 2023-10-11 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-170-2023 |
 

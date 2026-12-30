@@ -6,7 +6,7 @@ titulo: "DECRETO No. 88-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35732
 gaceta_fecha: "2021-09-29"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35732 (2021-09-29)|La Gaceta 35732]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35732 (2021-09-29) - Emergencia económica y energética +2|La Gaceta 35732]]"
 paginas: "A. 9 - 12"
 sumario: "Decretos Nos. 85-2021, 88-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210929-35732/download"
@@ -21,7 +21,7 @@ huella: "f709aa592c7f0880"
 | Tipo de acto | Decreto |
 | Número | 88-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35732 (2021-09-29)\|La Gaceta 35732]] del 2021-09-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35732 (2021-09-29) - Emergencia económica y energética +2\|La Gaceta 35732]] del 2021-09-29 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Decretos Nos. 85-2021, 88-2021 |
 

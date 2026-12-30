@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Instituto Nacional de Migración INM"
 gaceta_numero: 37261
 gaceta_fecha: "2026-10-02"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37261 (2026-10-02)|La Gaceta 37261]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37261 (2026-10-02) - Reforma exención de placas vehiculares +3|La Gaceta 37261]]"
 paginas: "A. 35 - 48"
 sumario: "Certificación, Convenio de Facilitación Migratoria, Cooperación Institucional y Asistencia Técnica entre La Escuela Agrícola Panamerícana Inc. y el Instituto Nacional de Migración (INM), Memorándum de Cooperación entre la Agencia de Cooperación Internacional del [Japón (JICA) en Honduras y el Instituto Nacional de Migración (INM) para la Facilitación de Trámites Migratorios]."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261002-37261/download"
@@ -21,7 +21,7 @@ huella: "db5da3ccb26e5913"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Instituto Nacional de Migración INM |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37261 (2026-10-02)\|La Gaceta 37261]] del 2026-10-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37261 (2026-10-02) - Reforma exención de placas vehiculares +3\|La Gaceta 37261]] del 2026-10-02 |
 | Páginas | A. 35 - 48 |
 | Según el sumario de La Gaceta | Certificación, Convenio de Facilitación Migratoria, Cooperación Institucional y Asistencia Técnica entre La Escuela Agrícola Panamerícana Inc. y el Instituto Nacional de Migración (INM), Memorándum de Cooperación entre la Agencia de Cooperación Internacional del [Japón (JICA) en Honduras y el Instituto Nacional de Migración (INM) para la Facilitación de Trámites Migratorios]. |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Superintendencia de Alianza Público Privada"
 gaceta_numero: 35738
 gaceta_fecha: "2021-10-05"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35738 (2021-10-05)|La Gaceta 35738]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35738 (2021-10-05) - Obligación de información a la SAPP +4|La Gaceta 35738]]"
 paginas: "A. 10 - 11"
 sumario: "Certificación, Acuerdo Número 03-RCAPP-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211005-35738/download"
@@ -21,7 +21,7 @@ huella: "8908327733beec0c"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Superintendencia de Alianza Público Privada |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35738 (2021-10-05)\|La Gaceta 35738]] del 2021-10-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35738 (2021-10-05) - Obligación de información a la SAPP +4\|La Gaceta 35738]] del 2021-10-05 |
 | Páginas | A. 10 - 11 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo Número 03-RCAPP-2021 |
 

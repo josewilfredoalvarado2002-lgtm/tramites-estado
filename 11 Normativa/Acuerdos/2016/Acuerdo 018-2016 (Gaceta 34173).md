@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 018-2016"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34173
 gaceta_fecha: "2016-10-29"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34173 (2016-10-29)|La Gaceta 34173]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34173 (2016-10-29) - Enmienda Préstamo FIDA I-899-HN +3|La Gaceta 34173]]"
 paginas: "A. 5 - 11"
 sumario: "Acuerdo Número 018-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161029-34173/download"
@@ -21,7 +21,7 @@ huella: "c1a640786f12cf79"
 | Tipo de acto | Acuerdo |
 | Número | 018-2016 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34173 (2016-10-29)\|La Gaceta 34173]] del 2016-10-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34173 (2016-10-29) - Enmienda Préstamo FIDA I-899-HN +3\|La Gaceta 34173]] del 2016-10-29 |
 | Páginas | A. 5 - 11 |
 | Según el sumario de La Gaceta | Acuerdo Número 018-2016 |
 

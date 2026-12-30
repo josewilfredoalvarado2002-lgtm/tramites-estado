@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 011-2025"
 emisor: "Instituto Nacional de Conservación Forestal"
 gaceta_numero: 36778
 gaceta_fecha: "2025-02-28"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36778 (2025-02-28)|La Gaceta 36778]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36778 (2025-02-28) - Prórroga Comisión Interventora del 911 +6|La Gaceta 36778]]"
 paginas: "A. 66 - 68"
 sumario: "Acuerdo Ministerial No. 0011-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250228-36778/download"
@@ -21,7 +21,7 @@ huella: "09acff35cc63b16e"
 | Tipo de acto | Acuerdo |
 | Número | 011-2025 |
 | Emisor | Instituto Nacional de Conservación Forestal |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36778 (2025-02-28)\|La Gaceta 36778]] del 2025-02-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36778 (2025-02-28) - Prórroga Comisión Interventora del 911 +6\|La Gaceta 36778]] del 2025-02-28 |
 | Páginas | A. 66 - 68 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 0011-2025 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 003-2021"
 emisor: "Presidencia de la República"
 gaceta_numero: 35850
 gaceta_fecha: "2022-02-16"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35850 (2022-02-16)|La Gaceta 35850]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35850 (2022-02-16) - Inscripción de inmuebles en el SIAFI|La Gaceta 35850]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ejecutivo número 003-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220216-35850/download"
@@ -21,7 +21,7 @@ huella: "07869809d7e0a11f"
 | Tipo de acto | Acuerdo |
 | Número | 003-2021 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35850 (2022-02-16)\|La Gaceta 35850]] del 2022-02-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35850 (2022-02-16) - Inscripción de inmuebles en el SIAFI\|La Gaceta 35850]] del 2022-02-16 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 003-2021 |
 

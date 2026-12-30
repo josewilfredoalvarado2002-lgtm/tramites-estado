@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 029-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37260
 gaceta_fecha: "2026-10-01"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37260 (2026-10-01)|La Gaceta 37260]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37260 (2026-10-01) - Subsidio a gasolina y diésel +4|La Gaceta 37260]]"
 paginas: "A. 5 - 8"
 sumario: "Decretos Ejecutivos Números 028-2026, 029-2026, 030-2026 OFICINA PRESIDENCIAL DE COMERCIO EXTERIOR (OPCE)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261001-37260/download"
@@ -21,7 +21,7 @@ huella: "5ac28145978a170e"
 | Tipo de acto | Decreto |
 | Número | 029-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37260 (2026-10-01)\|La Gaceta 37260]] del 2026-10-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37260 (2026-10-01) - Subsidio a gasolina y diésel +4\|La Gaceta 37260]] del 2026-10-01 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números 028-2026, 029-2026, 030-2026 OFICINA PRESIDENCIAL DE COMERCIO EXTERIOR (OPCE) |
 

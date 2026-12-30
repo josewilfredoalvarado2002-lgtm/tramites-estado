@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 411-2025"
 emisor: "Municipalidad de Danlí"
 gaceta_numero: 37027
 gaceta_fecha: "2025-12-24"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37027 (2025-12-24)|La Gaceta 37027]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37027 (2025-12-24) - Reforma Reglamento Ley de la Policía Militar +4|La Gaceta 37027]]"
 paginas: "A. 21 - 24"
 sumario: "Acuerdos Nos. 019-2024, 411-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251224-37027/download"
@@ -21,7 +21,7 @@ huella: "06ea1f61a5976d67"
 | Tipo de acto | Acuerdo |
 | Número | 411-2025 |
 | Emisor | Municipalidad de Danlí |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37027 (2025-12-24)\|La Gaceta 37027]] del 2025-12-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37027 (2025-12-24) - Reforma Reglamento Ley de la Policía Militar +4\|La Gaceta 37027]] del 2025-12-24 |
 | Páginas | A. 21 - 24 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 019-2024, 411-2025 |
 

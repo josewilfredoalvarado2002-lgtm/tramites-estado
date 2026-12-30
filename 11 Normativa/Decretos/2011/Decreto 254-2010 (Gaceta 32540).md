@@ -6,7 +6,7 @@ titulo: "DECRETO No. 254-2010"
 emisor: "Poder Legislativo"
 gaceta_numero: 32540
 gaceta_fecha: "2011-06-13"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32540 (2011-06-13)|La Gaceta 32540]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32540 (2011-06-13) - Contrato supervisión señalización CA-1|La Gaceta 32540]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No.: 254-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110613-32540/download"
@@ -21,7 +21,7 @@ huella: "314817070017976c"
 | Tipo de acto | Decreto |
 | Número | 254-2010 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32540 (2011-06-13)\|La Gaceta 32540]] del 2011-06-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32540 (2011-06-13) - Contrato supervisión señalización CA-1\|La Gaceta 32540]] del 2011-06-13 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No.: 254-2010. |
 

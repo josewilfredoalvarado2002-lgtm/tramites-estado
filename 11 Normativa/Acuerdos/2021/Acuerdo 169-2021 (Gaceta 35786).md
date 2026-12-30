@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 169-2021"
 emisor: "SECRETARÍA DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 35786
 gaceta_fecha: "2021-12-01"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35786 (2021-12-01)|La Gaceta 35786]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35786 (2021-12-01) - Reglamento de Reclamos Electorales +1|La Gaceta 35786]]"
 paginas: "A. 1 - 11"
 sumario: "Acuerdo No. 169-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211201-35786/download"
@@ -21,7 +21,7 @@ huella: "78e093b9ab800c19"
 | Tipo de acto | Acuerdo |
 | Número | 169-2021 |
 | Emisor | SECRETARÍA DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35786 (2021-12-01)\|La Gaceta 35786]] del 2021-12-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35786 (2021-12-01) - Reglamento de Reclamos Electorales +1\|La Gaceta 35786]] del 2021-12-01 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | Acuerdo No. 169-2021 |
 

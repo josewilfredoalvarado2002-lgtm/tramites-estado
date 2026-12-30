@@ -6,7 +6,7 @@ titulo: "DECRETO No. 118-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35093
 gaceta_fecha: "2019-11-08"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35093 (2019-11-08)|La Gaceta 35093]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35093 (2019-11-08) - Ley de Alivio de Deuda para Trabajadores +2|La Gaceta 35093]]"
 paginas: "A. 1 - 6"
 sumario: "Decretos Nos. 118-2019, 120-2019, 121- 2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191108-35093/download"
@@ -21,7 +21,7 @@ huella: "bbf779fe9e277a7f"
 | Tipo de acto | Decreto |
 | Número | 118-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35093 (2019-11-08)\|La Gaceta 35093]] del 2019-11-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35093 (2019-11-08) - Ley de Alivio de Deuda para Trabajadores +2\|La Gaceta 35093]] del 2019-11-08 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decretos Nos. 118-2019, 120-2019, 121- 2019 |
 

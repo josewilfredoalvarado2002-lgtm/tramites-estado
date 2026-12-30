@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 094-2026"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería SAG"
 gaceta_numero: 37134
 gaceta_fecha: "2026-05-06"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37134 (2026-05-06)|La Gaceta 37134]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37134 (2026-05-06) - Reglamento Técnico de Cemento Hidráulico +7|La Gaceta 37134]]"
 paginas: "A. 32 - 36"
 sumario: "Acuerdos Nos. SAG-053-2026, SAG-095-2026, 094-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260506-37134/download"
@@ -21,7 +21,7 @@ huella: "52fb79f004716ed4"
 | Tipo de acto | Acuerdo |
 | Número | 094-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería SAG |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37134 (2026-05-06)\|La Gaceta 37134]] del 2026-05-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37134 (2026-05-06) - Reglamento Técnico de Cemento Hidráulico +7\|La Gaceta 37134]] del 2026-05-06 |
 | Páginas | A. 32 - 36 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SAG-053-2026, SAG-095-2026, 094-2026 |
 

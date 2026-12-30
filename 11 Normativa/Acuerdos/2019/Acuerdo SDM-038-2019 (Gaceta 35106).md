@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SDM-038-2019"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 35106
 gaceta_fecha: "2019-11-23"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35106 (2019-11-23)|La Gaceta 35106]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35106 (2019-11-23) - Dirección General de Fideicomisos +1|La Gaceta 35106]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. SDM-038-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191123-35106/download"
@@ -21,7 +21,7 @@ huella: "eedf70c0e8969aa6"
 | Tipo de acto | Acuerdo |
 | Número | SDM-038-2019 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35106 (2019-11-23)\|La Gaceta 35106]] del 2019-11-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35106 (2019-11-23) - Dirección General de Fideicomisos +1\|La Gaceta 35106]] del 2019-11-23 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. SDM-038-2019 |
 

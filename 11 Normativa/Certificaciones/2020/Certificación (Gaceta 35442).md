@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "INSTITUTO DE LA PROPIEDAD"
 gaceta_numero: 35442
 gaceta_fecha: "2020-11-27"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35442 (2020-11-27)|La Gaceta 35442]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35442 (2020-11-27) - Requisitos del Registro Vehicular|La Gaceta 35442]]"
 paginas: "A. 1 - 20"
 sumario: "Certificación, Acuerdo No. CD-IP-010-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201127-35442/download"
@@ -21,7 +21,7 @@ huella: "831e7111a5c54103"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | INSTITUTO DE LA PROPIEDAD |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35442 (2020-11-27)\|La Gaceta 35442]] del 2020-11-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35442 (2020-11-27) - Requisitos del Registro Vehicular\|La Gaceta 35442]] del 2020-11-27 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo No. CD-IP-010-2020 |
 

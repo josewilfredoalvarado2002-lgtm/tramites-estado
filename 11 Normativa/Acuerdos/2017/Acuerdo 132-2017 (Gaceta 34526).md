@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 132-2017"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34526
 gaceta_fecha: "2017-12-26"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34526 (2017-12-26)|La Gaceta 34526]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34526 (2017-12-26) - Reforma Ley de Camaricultura +1|La Gaceta 34526]]"
 paginas: "A. 3 - 4"
 sumario: "Decreto No. 105-2017; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo No. 132-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171226-34526/download"
@@ -21,7 +21,7 @@ huella: "10ca49ddf245e9f0"
 | Tipo de acto | Acuerdo |
 | Número | 132-2017 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34526 (2017-12-26)\|La Gaceta 34526]] del 2017-12-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34526 (2017-12-26) - Reforma Ley de Camaricultura +1\|La Gaceta 34526]] del 2017-12-26 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 105-2017; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo No. 132-2017 |
 

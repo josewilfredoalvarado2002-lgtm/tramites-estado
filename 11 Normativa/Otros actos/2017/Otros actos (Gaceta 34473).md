@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: PODER LEGISLATIVO; Decretos 97-2017 y 9
 emisor: "No consta en la fuente"
 gaceta_numero: 34473
 gaceta_fecha: "2017-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34473 (2017-10-24)|La Gaceta 34473]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34473 (2017-10-24) - Reforma Código Procesal Penal|La Gaceta 34473]]"
 paginas: "A. 1 - 8"
 sumario: "PODER LEGISLATIVO; Decretos 97-2017 y 98-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171024-34473/download"
@@ -21,7 +21,7 @@ huella: "309dff87e0d987c6"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34473 (2017-10-24)\|La Gaceta 34473]] del 2017-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34473 (2017-10-24) - Reforma Código Procesal Penal\|La Gaceta 34473]] del 2017-10-24 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO; Decretos 97-2017 y 98-2017. |
 

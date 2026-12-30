@@ -6,12 +6,12 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-018-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32490
 gaceta_fecha: "2011-04-11"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32490 (2011-04-11)|La Gaceta 32490]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32490 (2011-04-11) - Expropiación colonia Brisas del Rosario 2 +2|La Gaceta 32490]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Ejecutivos Números: PCM-018-2011 y PCM-019-2011.SECRETARÍA DE ESTADO EN LOS DESPACHOS DE TRABAJO YSEGURIDAD SOCIAL: Acuerdo No. STSS-223-2011.SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN Y JUSTICIA: Acuerdo No. 243-2011 (B-15 y 16)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110411-32490/download"
-extraido: "2026-11-15"
-huella: "341528592a03b2e1"
+extraido: "2026-12-28"
+huella: "744ef1625ba6c1b5"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO NÚMERO PCM-018-2011
@@ -21,11 +21,25 @@ huella: "341528592a03b2e1"
 | Tipo de acto | Decreto |
 | Número | PCM-018-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32490 (2011-04-11)\|La Gaceta 32490]] del 2011-04-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32490 (2011-04-11) - Expropiación colonia Brisas del Rosario 2 +2\|La Gaceta 32490]] del 2011-04-11 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números: PCM-018-2011 y PCM-019-2011.SECRETARÍA DE ESTADO EN LOS DESPACHOS DE TRABAJO YSEGURIDAD SOCIAL: Acuerdo No. STSS-223-2011.SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN Y JUSTICIA: Acuerdo No. 243-2011 (B-15 y 16). |
 
 ## Texto
+
+EL PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA EN CONSEJO DE MINISTROS,
+
+CONSIDERANDO: Que conforme a lo dispuesto en el
+
+Artículo 106 de la Constitución de la República, es procedente la expropiación de bienes inmuebles por motivo de necesidad pública calificada por la ley.
+
+CONSIDERANDO: Que la Ley de Propiedad, en su
+
+Artículo 77 establece que es de necesidad pública la regularización de la propiedad inmueble en la que se encuentren asentamientos humanos establecidos hasta el año 2006, y en los que no pueda establecerse claramente la titularidad de los mismos o existan disputas con terceros no poseedores respecto a su dominio.
+
+CONSIDERANDO: Que el inmueble donde se encuentra ubicado el asentamiento humano denominado “COLONIA BRISAS DEL ROSARIO No. 2” del sector de Búfalo en el municipio de Villanueva, departamento de Cortés, reúne los requisitos para ser beneficiario del proceso de regularización por causa de necesidad pública.
+
+CONSIDERANDO: Que el inmueble donde se encuentra ubicada el asentamiento humano denominado “COLONIA BRISAS DEL ROSARIO No. 2” del sector de Búfalo en el municipio de Villanueva, departamento de Cortés, fue sometido por el Instituto de la Propiedad, a través del ente encargado, al Proceso de Regularización de Inmuebles por Causa de Necesidad Pública, en virtud de la solicitud de regularización por causa de necesidad pública presentada ante el Centro Regional para la Regularización Predial Zona Nor- Occidental, en fecha 18 de mayo del año 2010.
 
 CONSIDERANDO: Que en cumplimiento del procedimiento establecido en la Ley de Propiedad, en el Centro Regional para la Regularización Predial Zona Nor-Occidental se realizó el 03 de octubre de 2010 una audiencia de conciliación, que se declaró fracasada, entre los presuntos propietarios y los representantes del asentamiento humano denominado “COLONIA BRISAS DEL ROSARIO No. 2” del sector de Búfalo en el municipio de Villanueva, departamento de Cortés.
 

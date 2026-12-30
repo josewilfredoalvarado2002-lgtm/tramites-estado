@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 001-CICESCT-2019"
 emisor: "COMISIÓN INTERISTITUCIONAL CONTRA LA EXPLOTACIÓN SEXUAL, COMERCIAL Y TRATA DE PERSONAS DE HONDURAS"
 gaceta_numero: 34922
 gaceta_fecha: "2019-04-15"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34922 (2019-04-15)|La Gaceta 34922]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34922 (2019-04-15) - Resolución de la Unión Aduanera 54-2019 +1|La Gaceta 34922]]"
 paginas: "A. 8"
 sumario: "Acuerdo Número 001-CICESCT-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190415-34922/download"
@@ -21,7 +21,7 @@ huella: "3f22dd2f7ee10cce"
 | Tipo de acto | Acuerdo |
 | Número | 001-CICESCT-2019 |
 | Emisor | COMISIÓN INTERISTITUCIONAL CONTRA LA EXPLOTACIÓN SEXUAL, COMERCIAL Y TRATA DE PERSONAS DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34922 (2019-04-15)\|La Gaceta 34922]] del 2019-04-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34922 (2019-04-15) - Resolución de la Unión Aduanera 54-2019 +1\|La Gaceta 34922]] del 2019-04-15 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdo Número 001-CICESCT-2019 |
 

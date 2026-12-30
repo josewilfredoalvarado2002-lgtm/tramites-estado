@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35940
 gaceta_fecha: "2022-06-03"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35940 (2022-06-03)|La Gaceta 35940]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35940 (2022-06-03) - Personalidad jurídica agua Nuevo Progreso|La Gaceta 35940]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220603-35940/download"
@@ -21,7 +21,7 @@ huella: "011d5d9f3702aa92"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35940 (2022-06-03)\|La Gaceta 35940]] del 2022-06-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35940 (2022-06-03) - Personalidad jurídica agua Nuevo Progreso\|La Gaceta 35940]] del 2022-06-03 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

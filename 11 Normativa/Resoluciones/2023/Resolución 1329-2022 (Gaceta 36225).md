@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1329-2022"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36225
 gaceta_fecha: "2023-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36225 (2023-05-11)|La Gaceta 36225]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36225 (2023-05-11) - Personalidad jurídica agua La Libertad|La Gaceta 36225]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 1329-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230511-36225/download"
@@ -21,7 +21,7 @@ huella: "9d712e0539489d19"
 | Tipo de acto | Resolución |
 | Número | 1329-2022 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36225 (2023-05-11)\|La Gaceta 36225]] del 2023-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36225 (2023-05-11) - Personalidad jurídica agua La Libertad\|La Gaceta 36225]] del 2023-05-11 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1329-2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 337-2013"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33128
 gaceta_fecha: "2013-05-20"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33128 (2013-05-20)|La Gaceta 33128]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33128 (2013-05-20) - Amnistía de recargos municipales +9|La Gaceta 33128]]"
 paginas: "A. 8 - 9"
 sumario: "Acuerdo No. 337-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130520-33128/download"
@@ -21,7 +21,7 @@ huella: "339cc7277bd97fc4"
 | Tipo de acto | Acuerdo |
 | Número | 337-2013 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33128 (2013-05-20)\|La Gaceta 33128]] del 2013-05-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33128 (2013-05-20) - Amnistía de recargos municipales +9\|La Gaceta 33128]] del 2013-05-20 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Acuerdo No. 337-2013. |
 

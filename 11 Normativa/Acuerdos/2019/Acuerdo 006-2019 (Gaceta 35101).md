@@ -6,7 +6,7 @@ titulo: "ACUERDO DGMM No. 006/2019"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 35101
 gaceta_fecha: "2019-11-18"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35101 (2019-11-18)|La Gaceta 35101]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35101 (2019-11-18) - Reparaciones menores de embarcaciones +1|La Gaceta 35101]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo DGMM número 006/2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191118-35101/download"
@@ -21,7 +21,7 @@ huella: "49fc7dd09e3fec54"
 | Tipo de acto | Acuerdo |
 | Número | 006/2019 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35101 (2019-11-18)\|La Gaceta 35101]] del 2019-11-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35101 (2019-11-18) - Reparaciones menores de embarcaciones +1\|La Gaceta 35101]] del 2019-11-18 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo DGMM número 006/2019 |
 

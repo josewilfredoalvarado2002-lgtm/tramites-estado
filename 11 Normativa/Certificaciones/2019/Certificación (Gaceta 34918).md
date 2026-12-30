@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34918
 gaceta_fecha: "2019-04-10"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34918 (2019-04-10)|La Gaceta 34918]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34918 (2019-04-10) - Aporte para inspecciones de campo, Energía +2|La Gaceta 34918]]"
 paginas: "A. 5 - 10"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190410-34918/download"
@@ -21,7 +21,7 @@ huella: "08dab331d76dc76e"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34918 (2019-04-10)\|La Gaceta 34918]] del 2019-04-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34918 (2019-04-10) - Aporte para inspecciones de campo, Energía +2\|La Gaceta 34918]] del 2019-04-10 |
 | Páginas | A. 5 - 10 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

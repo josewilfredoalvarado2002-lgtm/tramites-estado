@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Acuerdos CREE - 079, CREE-080, CREE-081
 emisor: "COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA CREE"
 gaceta_numero: 35319
 gaceta_fecha: "2020-07-20"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35319 (2020-07-20)|La Gaceta 35319]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35319 (2020-07-20) - Enmienda Acuerdos CREE-073, 074 y 075|La Gaceta 35319]]"
 paginas: "A. 1 - 52"
 sumario: "Acuerdos CREE - 079, CREE-080, CREE-081; AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200720-35319/download"
-extraido: "2026-11-14"
-huella: "c9073c19c0f9483f"
+extraido: "2026-12-28"
+huella: "8e5f0d48d64ff2c4"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdos CREE - 079, CREE-080, CREE-081; AVANCE
@@ -21,15 +21,13 @@ huella: "c9073c19c0f9483f"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35319 (2020-07-20)\|La Gaceta 35319]] del 2020-07-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35319 (2020-07-20) - Enmienda Acuerdos CREE-073, 074 y 075\|La Gaceta 35319]] del 2020-07-20 |
 | Páginas | A. 1 - 52 |
 | Según el sumario de La Gaceta | Acuerdos CREE - 079, CREE-080, CREE-081; AVANCE |
 
 ## Texto
 
-de Energía Eléctrica
-
-CREE
+Comisión Reguladora de Energía Eléctrica CREE
 
 ACUERDO CREE-079 COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA. TEGUCIGALPA, MUNICIPIO DE DISTRITO CENTRAL, A LOS CATORCE DÍAS DE JULIO DE DOS MIL VEINTE.
 
@@ -38,6 +36,8 @@ RESULTANDO:
 Que en fecha 30 de junio de 2020, el Directorio de Comisionados de la Comisión Reguladora de Energía Eléctrica realizó la Reunión Extraordinaria CREE-Ex.-077-2020 en la cual acordó emitir, entre otros, los acuerdos CREE-073, CREE-074 y CREE-075, con los que aprobó elementos regulatorios y normativos necesarios para el funcionamiento del Mercado Eléctrico Nacional.
 
 Que la Comisión Reguladora de Energía Eléctrica publicó en el Diario Oficial “La Gaceta” el Acuerdo CREE-073 en fecha 02 de julio de 2020, No. 35,301 y en fecha 03 de julio No. 35,302 los acuerdos CREE-074 y 075, en los cuales, por un error material, se consignó el “30 de mayo de 2020” como fecha de realización de la reunión extraordinaria CREE-Ex.-077.
+
+SUMARIO
 
 Sección A Decretos y Acuerdos
 

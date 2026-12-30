@@ -6,12 +6,12 @@ titulo: "DECRETO No. 35-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32826
 gaceta_fecha: "2012-05-22"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32826 (2012-05-22)|La Gaceta 32826]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32826 (2012-05-22) - Reforma Ley de Municipalidades +3|La Gaceta 32826]]"
 paginas: "A. 9 - 16"
 sumario: "Decretos Nos.: 17-2012, 20-2012,35-2012 y 55-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120522-32826/download"
-extraido: "2026-11-15"
-huella: "7501a7aabdc0b398"
+extraido: "2026-12-28"
+huella: "57798203335cc1ad"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 35-2012
@@ -21,7 +21,7 @@ huella: "7501a7aabdc0b398"
 | Tipo de acto | Decreto |
 | Número | 35-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32826 (2012-05-22)\|La Gaceta 32826]] del 2012-05-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32826 (2012-05-22) - Reforma Ley de Municipalidades +3\|La Gaceta 32826]] del 2012-05-22 |
 | Páginas | A. 9 - 16 |
 | Según el sumario de La Gaceta | Decretos Nos.: 17-2012, 20-2012,35-2012 y 55-2012. |
 
@@ -41,7 +41,17 @@ ARTÍCULO 1.- Aprobar en todas y cada una de sus partes el Acuerdo No. 18-DGTC, 
 
 “SECRETARÍA DE ESTADO EN EL DESPACHO DE RELACIONES EXTERIORES DE LA REPÚBLICA DE HONDURAS. ACUERDO No. 18-DGTC Tegucigalpa, M.D.C.
 
-20 de JULIO de 2011. EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA ACUERDA I. Aprobar en toda y cada una de sus partes el “CONVENIO INTERNACIONAL SOBRE BÚSQUEDA Y SALVAMENTO MARÍTIMOS, 1979”, y que literalmente dice: “CONVENIO INTERNACIONAL SOBRE BÚSQUEDA Y SALVAMENTO MARÍTIMOS, 1979” LAS PARTES EN EL CONVENIO, CONSIDERANDO, que varios Convenios Internacionales conceden gran importancia a la prestación de auxilio a personas que se hallen en peligro en el mar y al establecimiento por parte de todo Estado ribereño de las medidas que exijan la vigilancia de costas y los servicios de búsqueda y salvamento, CONSIDERANDO, la Recomendación 40 aprobada por la Conferencia internacional sobre seguridad de la vida humana en el mar, 1960, que reconoce la conveniencia de coordinar las actividades relativas a la seguridad en el mar entre varias organizaciones intergubernamentales, CONSIDERANDO, que es deseable desarrollar y fomentar estas actividades mediante el establecimiento de un plan internacional de búsqueda y salvamento marítimos que responda a las necesidades del tráfico a las Partes a fines de aceptación. Si no obstante, dentro del plazo fijado de un año, más de un tercio de las Partes notifica al Secretario General que rechaza la enmienda, se considerará que ésta no ha sido aceptada; g) Toda enmienda a un Artículo o a los párrafos 2.1.4, 2.1.5, 2.1.7, 2.1.10, 3.1.2 y 3.1.3 del Anexo entrará en vigor: i) Con respecto a las Partes que la hayan aceptado, seis meses después de la fecha en que se considere que fue aceptada; ii) Con respecto a las Partes que la aceptan una vez se haya cumplido la condición estipulada en el apartado
+20 de JULIO de 2011. EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA ACUERDA I. Aprobar en toda y cada una de sus partes el “CONVENIO INTERNACIONAL SOBRE BÚSQUEDA Y SALVAMENTO MARÍTIMOS, 1979”, y que literalmente dice: “CONVENIO INTERNACIONAL SOBRE BÚSQUEDA Y SALVAMENTO MARÍTIMOS, 1979” LAS PARTES EN EL CONVENIO, CONSIDERANDO, que varios Convenios Internacionales conceden gran importancia a la prestación de auxilio a personas que se hallen en peligro en el mar y al establecimiento por parte de todo Estado ribereño de las medidas que exijan la vigilancia de costas y los servicios de búsqueda y salvamento, CONSIDERANDO, la Recomendación 40 aprobada por la Conferencia internacional sobre seguridad de la vida humana en el mar, 1960, que reconoce la conveniencia de coordinar las actividades relativas a la seguridad en el mar entre varias organizaciones intergubernamentales, CONSIDERANDO, que es deseable desarrollar y fomentar estas actividades mediante el establecimiento de un plan internacional de búsqueda y salvamento marítimos que responda a las necesidades del tráfico marítimo, para el salvamento de personas que se hallen en peligro en el mar, CONSIDERANDO, que conviene fomentar la cooperación entre las organizaciones de búsqueda y salvamento de todo el mundo y entre los que participen en operaciones de búsqueda y salvamento en el mar, CONVIENEN: Artículo I.
+
+Obligaciones generales contraídas en virtud del Convenio.
+
+Las Partes se obligan a tomar todas las medidas legislativas u otras medidas apropiadas que se precisen para dar plena efectividad al Convenio y a su Anexo, el cual será parte integrante de aquél. Salvo disposición expresa en otro sentido, toda referencia al Convenio supondrá también una referencia a su Anexo. Artículo II. Otros tratados e interpretación. 1) Nada de lo dispuesto en el presente Convenio prejuzgará la codificación y el desarrollo del Derecho del Mar por parte de la Conferencia de las Naciones Unidas sobre el Derecho del Mar convocada en virtud de la Resolución 2750 (XXV) de la Asamblea General de las Naciones Unidas ni las reivindicaciones y tesis jurídicas presentes y futuras de cualquier Estado respecto del Derecho del Mar y de la naturaleza y el alcance de la jurisdicción de los Estados ribereños y de los Estados de pabellón. 2) Ninguna disposición del Convenio será interpretada en el sentido de que va en perjuicio de obligaciones o derechos que, respecto de los buques, se estipulen en otros instrumentos internacionales. Artículo III.
+
+Enmiendas. 1) El Convenio podrá ser enmendado por uno de los dos procedimientos expuestos en los párrafos 2) y 3) siguientes.
+
+\2) Enmienda previo examen en el seno de la Organización Consultiva Marítima Intergubernamental (en adelante llamada la “Organización”): a)Toda enmienda propuesta por una Parte y transmitida al Secretario General de la Organización (en adelante llamado “el Secretario General”), o cualquier enmienda que el Secretario General estime necesaria como resultado de una enmienda a la disposición correspondiente del Anexo 12 del Convenio sobre aviación civil internacional, será distribuida entre todos los Miembros de la Organización y todas las Partes, por lo menos seis meses antes de que proceda que el Comité de Seguridad Marítima de la Organización la examine; b) Las Partes, sean o no Miembros de la Organización, tendrán derecho a participar en las deliberaciones del Comité de Seguridad Marítima para el examen y la aprobación de las enmiendas; c) Para la aprobación de las enmiendas se necesitará una mayoría de dos tercios de las Partes presentes y votantes en el Comité de Seguridad Marítima, a condición de que un tercio cuando menos de las Partes esté presente en el momento de la aprobación de la enmienda de que se trate; d) Las enmiendas aprobadas de conformidad con lo dispuesto en el apartado c) serán enviadas por el Secretario General a todas las Partes a fines de aceptación;
+
+e) Toda enmienda a un Artículo o a los párrafos 2.1.4, 2.1.5, 2.1.7, 2.1.10, 3.1.2 y 3.1.3 del anexo, se considerará aceptada a partir de la fecha en que el Secretario General haya recibido el correspondiente instrumento de aceptación de dos tercios de las Partes; f) Toda enmienda al Anexo, excluidas las enmiendas a los párrafos 2.1.4, 2.1.5, 2.1.7, 2.1.10, 3.1.2 y 3.1.3, se considerará aceptada al término del año siguiente a la fecha en que fue enviada a las Partes a fines de aceptación. Si no obstante, dentro del plazo fijado de un año, más de un tercio de las Partes notifica al Secretario General que rechaza la enmienda, se considerará que ésta no ha sido aceptada; g) Toda enmienda a un Artículo o a los párrafos 2.1.4, 2.1.5, 2.1.7, 2.1.10, 3.1.2 y 3.1.3 del Anexo entrará en vigor: i) Con respecto a las Partes que la hayan aceptado, seis meses después de la fecha en que se considere que fue aceptada; ii) Con respecto a las Partes que la aceptan una vez se haya cumplido la condición estipulada en el apartado
 
 e) y antes de que la enmienda entre en vigor, en la fecha de entrada en vigor de la enmienda; iii) Con respecto a las Partes que la acepten después de la fecha en que la enmienda entre en vigor, 30 días después del depósito que se haya efectuado de un instrumento de aceptación. h) Toda enmienda al Anexo, excluidas las enmiendas a los párrafos 2.1.4, 2.1.5, 2.1.7, 2.1.10, 3.1.2 y 3.1.3 entrará en vigor, con respecto a todas las Partes, exceptuadas las que la hayan rechazado en virtud de lo previsto en el apartado
 

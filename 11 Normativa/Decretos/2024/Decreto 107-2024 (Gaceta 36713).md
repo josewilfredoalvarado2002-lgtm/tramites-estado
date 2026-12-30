@@ -6,7 +6,7 @@ titulo: "DECRETO No. 107-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36713
 gaceta_fecha: "2024-12-12"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36713 (2024-12-12)|La Gaceta 36713]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36713 (2024-12-12) - Comité Técnico del Reglamento EUDR +1|La Gaceta 36713]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 107-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241212-36713/download"
@@ -21,7 +21,7 @@ huella: "a3f2330bc20537b3"
 | Tipo de acto | Decreto |
 | Número | 107-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36713 (2024-12-12)\|La Gaceta 36713]] del 2024-12-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36713 (2024-12-12) - Comité Técnico del Reglamento EUDR +1\|La Gaceta 36713]] del 2024-12-12 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 107-2024 |
 

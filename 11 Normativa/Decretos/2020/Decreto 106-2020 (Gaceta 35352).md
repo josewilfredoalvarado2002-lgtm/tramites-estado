@@ -6,7 +6,7 @@ titulo: "DECRETO No. 106-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35352
 gaceta_fecha: "2020-08-24"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35352 (2020-08-24)|La Gaceta 35352]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35352 (2020-08-24) - Compra y exoneración para la AMDC +1|La Gaceta 35352]]"
 paginas: "A. 3 - 4"
 sumario: "Decretos números 109-2018, 106-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200824-35352/download"
@@ -21,7 +21,7 @@ huella: "887a43aa23955da4"
 | Tipo de acto | Decreto |
 | Número | 106-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35352 (2020-08-24)\|La Gaceta 35352]] del 2020-08-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35352 (2020-08-24) - Compra y exoneración para la AMDC +1\|La Gaceta 35352]] del 2020-08-24 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decretos números 109-2018, 106-2020 |
 

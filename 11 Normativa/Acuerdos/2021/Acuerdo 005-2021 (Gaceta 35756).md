@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 005-2021"
 emisor: "Instituto Nacional Penitenciario"
 gaceta_numero: 35756
 gaceta_fecha: "2021-10-27"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35756 (2021-10-27)|La Gaceta 35756]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35756 (2021-10-27) - Reforma Decreto 198-2018 +1|La Gaceta 35756]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdo número 005-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211027-35756/download"
@@ -21,7 +21,7 @@ huella: "e2129fa51cc722bf"
 | Tipo de acto | Acuerdo |
 | Número | 005-2021 |
 | Emisor | Instituto Nacional Penitenciario |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35756 (2021-10-27)\|La Gaceta 35756]] del 2021-10-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35756 (2021-10-27) - Reforma Decreto 198-2018 +1\|La Gaceta 35756]] del 2021-10-27 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdo número 005-2021 |
 

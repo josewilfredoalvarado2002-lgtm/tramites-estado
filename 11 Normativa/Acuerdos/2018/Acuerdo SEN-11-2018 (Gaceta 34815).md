@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-11-2018"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 34815
 gaceta_fecha: "2018-12-08"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34815 (2018-12-08)|La Gaceta 34815]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34815 (2018-12-08) - Reglamento de Trazabilidad Agropecuaria +2|La Gaceta 34815]]"
 paginas: "A. 25 - 28"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181208-34815/download"
@@ -21,7 +21,7 @@ huella: "0fab69c3509c0fa6"
 | Tipo de acto | Acuerdo |
 | Número | SEN-11-2018 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34815 (2018-12-08)\|La Gaceta 34815]] del 2018-12-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34815 (2018-12-08) - Reglamento de Trazabilidad Agropecuaria +2\|La Gaceta 34815]] del 2018-12-08 |
 | Páginas | A. 25 - 28 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

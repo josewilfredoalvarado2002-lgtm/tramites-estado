@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-304-2022"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 36076
 gaceta_fecha: "2022-11-14"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36076 (2022-11-14)|La Gaceta 36076]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36076 (2022-11-14) - Encargado de Unidad de Planificación +12|La Gaceta 36076]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos. STSS-304-2022, 326-2022, Acuerdos Nos. SETRASS, 378-2022, 379-2022, 380-2022, 402-2022, 466-2022, Acuerdos Nos. STSS-586-2022, 587-2022, 595-2022, Acuerdos Nos. SETRASS, 615-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221114-36076/download"
@@ -21,7 +21,7 @@ huella: "4c373e9dc5976556"
 | Tipo de acto | Acuerdo |
 | Número | STSS-304-2022 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36076 (2022-11-14)\|La Gaceta 36076]] del 2022-11-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36076 (2022-11-14) - Encargado de Unidad de Planificación +12\|La Gaceta 36076]] del 2022-11-14 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. STSS-304-2022, 326-2022, Acuerdos Nos. SETRASS, 378-2022, 379-2022, 380-2022, 402-2022, 466-2022, Acuerdos Nos. STSS-586-2022, 587-2022, 595-2022, Acuerdos Nos. SETRASS, 615-2022 |
 

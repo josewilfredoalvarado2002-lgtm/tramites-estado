@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 034-SP-2021"
 emisor: "Presidencia"
 gaceta_numero: 35703
 gaceta_fecha: "2021-08-30"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35703 (2021-08-30)|La Gaceta 35703]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35703 (2021-08-30) - Levantamientos Catastrales municipales +2|La Gaceta 35703]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ejecutivos números 026-SP-2021, 034-SP-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210830-35703/download"
@@ -21,7 +21,7 @@ huella: "1475a89168cd8518"
 | Tipo de acto | Acuerdo |
 | Número | 034-SP-2021 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35703 (2021-08-30)\|La Gaceta 35703]] del 2021-08-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35703 (2021-08-30) - Levantamientos Catastrales municipales +2\|La Gaceta 35703]] del 2021-08-30 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 026-SP-2021, 034-SP-2021 |
 

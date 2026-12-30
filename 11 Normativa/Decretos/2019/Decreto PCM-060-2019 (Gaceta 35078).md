@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-060-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35078
 gaceta_fecha: "2019-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35078 (2019-10-22)|La Gaceta 35078]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35078 (2019-10-22) - Reglamento de Especies Monetarias +4|La Gaceta 35078]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-060-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191022-35078/download"
@@ -21,7 +21,7 @@ huella: "32a097a7857d5b4f"
 | Tipo de acto | Decreto |
 | Número | PCM-060-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35078 (2019-10-22)\|La Gaceta 35078]] del 2019-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35078 (2019-10-22) - Reglamento de Especies Monetarias +4\|La Gaceta 35078]] del 2019-10-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-060-2019 |
 

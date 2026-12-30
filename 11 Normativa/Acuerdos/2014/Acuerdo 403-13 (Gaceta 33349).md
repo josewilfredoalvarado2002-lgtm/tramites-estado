@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 403-13"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33349
 gaceta_fecha: "2014-02-07"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33349 (2014-02-07)|La Gaceta 33349]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33349 (2014-02-07) - Reglamento de Salmonelosis Aviar +1|La Gaceta 33349]]"
 paginas: "A. 10 - 28"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140207-33349/download"
@@ -21,7 +21,7 @@ huella: "6d33f1a9585cef12"
 | Tipo de acto | Acuerdo |
 | Número | 403-13 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33349 (2014-02-07)\|La Gaceta 33349]] del 2014-02-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33349 (2014-02-07) - Reglamento de Salmonelosis Aviar +1\|La Gaceta 33349]] del 2014-02-07 |
 | Páginas | A. 10 - 28 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

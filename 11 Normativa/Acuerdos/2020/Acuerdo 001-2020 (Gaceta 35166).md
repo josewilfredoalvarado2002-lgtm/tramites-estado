@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-2020"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35166
 gaceta_fecha: "2020-02-04"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35166 (2020-02-04)|La Gaceta 35166]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35166 (2020-02-04) - Reforma Reglamento Garantías Mobiliarias +2|La Gaceta 35166]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdos Nos. 001-2020, 190-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200204-35166/download"
@@ -21,7 +21,7 @@ huella: "12e1bd2397a99278"
 | Tipo de acto | Acuerdo |
 | Número | 001-2020 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35166 (2020-02-04)\|La Gaceta 35166]] del 2020-02-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35166 (2020-02-04) - Reforma Reglamento Garantías Mobiliarias +2\|La Gaceta 35166]] del 2020-02-04 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 001-2020, 190-2020 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NO. 005-2016"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 34143
 gaceta_fecha: "2016-09-21"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34143 (2016-09-21)|La Gaceta 34143]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34143 (2016-09-21) - Reglamento de la Flota Vehicular del Estado +1|La Gaceta 34143]]"
 paginas: "A. 5 - 8"
 sumario: "Decreto No. 121-2016.TRIBUNAL SUPREMO ELECTORAL: Acuerdo No. 005-2016CertificaciónALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160921-34143/download"
@@ -21,7 +21,7 @@ huella: "e634b11a04546f62"
 | Tipo de acto | Acuerdo |
 | Número | 005-2016 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34143 (2016-09-21)\|La Gaceta 34143]] del 2016-09-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34143 (2016-09-21) - Reglamento de la Flota Vehicular del Estado +1\|La Gaceta 34143]] del 2016-09-21 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 121-2016.TRIBUNAL SUPREMO ELECTORAL: Acuerdo No. 005-2016CertificaciónALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL |
 

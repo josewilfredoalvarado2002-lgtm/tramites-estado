@@ -6,7 +6,7 @@ titulo: "ACUERDO COPRISAO No. 26-2018"
 emisor: "COPRISAO"
 gaceta_numero: 34796
 gaceta_fecha: "2018-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34796 (2018-11-16)|La Gaceta 34796]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34796 (2018-11-16) - Delegaciones (2)|La Gaceta 34796]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Coprisao No. 26-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181116-34796/download"
@@ -21,7 +21,7 @@ huella: "a4ad670c591a8a4c"
 | Tipo de acto | Acuerdo |
 | Número | 26-2018 |
 | Emisor | COPRISAO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34796 (2018-11-16)\|La Gaceta 34796]] del 2018-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34796 (2018-11-16) - Delegaciones (2)\|La Gaceta 34796]] del 2018-11-16 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Coprisao No. 26-2018 |
 

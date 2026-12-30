@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Regulación de Aeronáutica Civil RAC 1
 emisor: "AGENCIA HONDUREÑA DE AERONÁUTICA CIVIL"
 gaceta_numero: 34139
 gaceta_fecha: "2016-09-16"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34139 (2016-09-16)|La Gaceta 34139]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34139 (2016-09-16) - Regulación Aeronáutica RAC 14|La Gaceta 34139]]"
 paginas: "A. 1 - 352"
 sumario: "Regulación de Aeronáutica Civil RAC 14,Edición 02RAC-139"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160916-34139/download"
@@ -21,7 +21,7 @@ huella: "1e9f75175d3e471b"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | AGENCIA HONDUREÑA DE AERONÁUTICA CIVIL |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34139 (2016-09-16)\|La Gaceta 34139]] del 2016-09-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34139 (2016-09-16) - Regulación Aeronáutica RAC 14\|La Gaceta 34139]] del 2016-09-16 |
 | Páginas | A. 1 - 352 |
 | Según el sumario de La Gaceta | Regulación de Aeronáutica Civil RAC 14,Edición 02RAC-139 |
 

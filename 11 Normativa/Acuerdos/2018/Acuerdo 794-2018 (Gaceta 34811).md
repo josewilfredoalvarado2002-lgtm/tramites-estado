@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 794-2018"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34811
 gaceta_fecha: "2018-12-04"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34811 (2018-12-04)|La Gaceta 34811]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34811 (2018-12-04) - Reglamento de Atención Cultural a la Niñez +3|La Gaceta 34811]]"
 paginas: "A. 19 - 20"
 sumario: "Acuerdos Nos. 700, 817-2018, 820-2018Acuerdo Ejecutivo número 794-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181204-34811/download"
@@ -21,7 +21,7 @@ huella: "74c0addfdcbcba92"
 | Tipo de acto | Acuerdo |
 | Número | 794-2018 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34811 (2018-12-04)\|La Gaceta 34811]] del 2018-12-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34811 (2018-12-04) - Reglamento de Atención Cultural a la Niñez +3\|La Gaceta 34811]] del 2018-12-04 |
 | Páginas | A. 19 - 20 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 700, 817-2018, 820-2018Acuerdo Ejecutivo número 794-2018 |
 

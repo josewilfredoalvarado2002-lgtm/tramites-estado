@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 007-CICESCT-2018"
 emisor: "COMISIÓN INTERINSTITUCIONAL CONTRA LA EXPLOTACIÓN SEXUAL COMERCIAL Y TRATA DE PERSONAS DE HONDURAS"
 gaceta_numero: 34924
 gaceta_fecha: "2019-04-17"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34924 (2019-04-17)|La Gaceta 34924]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34924 (2019-04-17) - Traslados de personal en Gobernación +3|La Gaceta 34924]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Nos. 005-CICESCT-2018, 006-CICESCT-2018, 007-CICESCT-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190417-34924/download"
@@ -21,7 +21,7 @@ huella: "f38fff40630bf756"
 | Tipo de acto | Acuerdo |
 | Número | 007-CICESCT-2018 |
 | Emisor | COMISIÓN INTERINSTITUCIONAL CONTRA LA EXPLOTACIÓN SEXUAL COMERCIAL Y TRATA DE PERSONAS DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34924 (2019-04-17)\|La Gaceta 34924]] del 2019-04-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34924 (2019-04-17) - Traslados de personal en Gobernación +3\|La Gaceta 34924]] del 2019-04-17 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 005-CICESCT-2018, 006-CICESCT-2018, 007-CICESCT-2018 |
 

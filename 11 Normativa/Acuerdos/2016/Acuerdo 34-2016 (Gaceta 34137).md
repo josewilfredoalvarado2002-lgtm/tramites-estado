@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 34-2016"
 emisor: "DIRECCIÓN DE NIÑEZ ADOLESCENCIAY FAMILIA, DINAF"
 gaceta_numero: 34137
 gaceta_fecha: "2016-09-13"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34137 (2016-09-13)|La Gaceta 34137]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34137 (2016-09-13) - Delegaciones (5)|La Gaceta 34137]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdos Nos. 27-2016, 28-2016, 33-2016,34-2016, 35-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160913-34137/download"
@@ -21,7 +21,7 @@ huella: "d35533d84e51f466"
 | Tipo de acto | Acuerdo |
 | Número | 34-2016 |
 | Emisor | DIRECCIÓN DE NIÑEZ ADOLESCENCIAY FAMILIA, DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34137 (2016-09-13)\|La Gaceta 34137]] del 2016-09-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34137 (2016-09-13) - Delegaciones (5)\|La Gaceta 34137]] del 2016-09-13 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 27-2016, 28-2016, 33-2016,34-2016, 35-2016 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 255-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33343
 gaceta_fecha: "2014-01-31"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33343 (2014-01-31)|La Gaceta 33343]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33343 (2014-01-31) - Ley Limitación de Telefonía +10|La Gaceta 33343]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140131-33343/download"
@@ -21,7 +21,7 @@ huella: "eaf74c9c86e25c2d"
 | Tipo de acto | Decreto |
 | Número | 255-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33343 (2014-01-31)\|La Gaceta 33343]] del 2014-01-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33343 (2014-01-31) - Ley Limitación de Telefonía +10\|La Gaceta 33343]] del 2014-01-31 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

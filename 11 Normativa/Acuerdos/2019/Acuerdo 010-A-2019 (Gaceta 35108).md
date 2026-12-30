@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 010-A-2019"
 emisor: "Presidencia de la República"
 gaceta_numero: 35108
 gaceta_fecha: "2019-11-26"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35108 (2019-11-26)|La Gaceta 35108]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35108 (2019-11-26) - Derogación Acuerdo CID-IP-009-2019 +5|La Gaceta 35108]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo número 010-A-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191126-35108/download"
@@ -21,7 +21,7 @@ huella: "2dddaf2cc4f54761"
 | Tipo de acto | Acuerdo |
 | Número | 010-A-2019 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35108 (2019-11-26)\|La Gaceta 35108]] del 2019-11-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35108 (2019-11-26) - Derogación Acuerdo CID-IP-009-2019 +5\|La Gaceta 35108]] del 2019-11-26 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 010-A-2019 |
 

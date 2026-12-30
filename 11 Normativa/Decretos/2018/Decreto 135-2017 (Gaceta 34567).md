@@ -6,7 +6,7 @@ titulo: "DECRETO No. 135-2017"
 emisor: "Poder Legislativo"
 gaceta_numero: 34567
 gaceta_fecha: "2018-02-13"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34567 (2018-02-13)|La Gaceta 34567]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34567 (2018-02-13) - Ascensos en la Policía Nacional +5|La Gaceta 34567]]"
 paginas: "A. 15"
 sumario: "Decretos Nos. 177-2016, 185-2016, 135-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180213-34567/download"
@@ -21,7 +21,7 @@ huella: "6ba67f523ad74575"
 | Tipo de acto | Decreto |
 | Número | 135-2017 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34567 (2018-02-13)\|La Gaceta 34567]] del 2018-02-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34567 (2018-02-13) - Ascensos en la Policía Nacional +5\|La Gaceta 34567]] del 2018-02-13 |
 | Páginas | A. 15 |
 | Según el sumario de La Gaceta | Decretos Nos. 177-2016, 185-2016, 135-2017. |
 

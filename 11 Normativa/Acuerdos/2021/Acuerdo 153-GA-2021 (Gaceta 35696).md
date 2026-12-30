@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 153-GA-2021"
 emisor: "Secretaría de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 35696
 gaceta_fecha: "2021-08-23"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35696 (2021-08-23)|La Gaceta 35696]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35696 (2021-08-23) - Reforma Presupuesto General 2021 +4|La Gaceta 35696]]"
 paginas: "A. 17 - 36"
 sumario: "Acuerdo No. 153-GA-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210823-35696/download"
@@ -21,7 +21,7 @@ huella: "a2ad8dcf170839b6"
 | Tipo de acto | Acuerdo |
 | Número | 153-GA-2021 |
 | Emisor | Secretaría de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35696 (2021-08-23)\|La Gaceta 35696]] del 2021-08-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35696 (2021-08-23) - Reforma Presupuesto General 2021 +4\|La Gaceta 35696]] del 2021-08-23 |
 | Páginas | A. 17 - 36 |
 | Según el sumario de La Gaceta | Acuerdo No. 153-GA-2021 |
 

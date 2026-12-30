@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 658-2015"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 33939
 gaceta_fecha: "2016-01-21"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33939 (2016-01-21)|La Gaceta 33939]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33939 (2016-01-21) - Reglamento Emisión de Refinanciamiento +4|La Gaceta 33939]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos.: 654-2015, 657-2015 y 658-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160121-33939/download"
@@ -21,7 +21,7 @@ huella: "72d22a3a11a7eebb"
 | Tipo de acto | Acuerdo |
 | Número | 658-2015 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33939 (2016-01-21)\|La Gaceta 33939]] del 2016-01-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33939 (2016-01-21) - Reglamento Emisión de Refinanciamiento +4\|La Gaceta 33939]] del 2016-01-21 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 654-2015, 657-2015 y 658-2015. |
 

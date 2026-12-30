@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01348"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 33635
 gaceta_fecha: "2015-01-19"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33635 (2015-01-19)|La Gaceta 33635]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33635 (2015-01-19) - Traspaso de inmueble al Estado|La Gaceta 33635]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 01348"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150119-33635/download"
@@ -21,7 +21,7 @@ huella: "14b3e6a6a80eae15"
 | Tipo de acto | Acuerdo |
 | Número | 01348 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33635 (2015-01-19)\|La Gaceta 33635]] del 2015-01-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33635 (2015-01-19) - Traspaso de inmueble al Estado\|La Gaceta 33635]] del 2015-01-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 01348 |
 

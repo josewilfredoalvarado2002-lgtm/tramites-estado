@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 245-2023"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36357
 gaceta_fecha: "2023-10-13"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36357 (2023-10-13)|La Gaceta 36357]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36357 (2023-10-13) - Secretaría de Niñez, Adolescencia y Familia +1|La Gaceta 36357]]"
 paginas: "A. 10 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231013-36357/download"
@@ -21,7 +21,7 @@ huella: "0fd500be0709e7b3"
 | Tipo de acto | Acuerdo |
 | Número | 245-2023 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36357 (2023-10-13)\|La Gaceta 36357]] del 2023-10-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36357 (2023-10-13) - Secretaría de Niñez, Adolescencia y Familia +1\|La Gaceta 36357]] del 2023-10-13 |
 | Páginas | A. 10 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

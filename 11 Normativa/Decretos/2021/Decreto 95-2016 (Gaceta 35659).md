@@ -6,7 +6,7 @@ titulo: "DECRETO No. 95-2016"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35659
 gaceta_fecha: "2021-07-17"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35659 (2021-07-17)|La Gaceta 35659]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35659 (2021-07-17) - Aduana Terrestre Pichigual +3|La Gaceta 35659]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 95-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210717-35659/download"
@@ -21,7 +21,7 @@ huella: "97a5a197e7642976"
 | Tipo de acto | Decreto |
 | Número | 95-2016 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35659 (2021-07-17)\|La Gaceta 35659]] del 2021-07-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35659 (2021-07-17) - Aduana Terrestre Pichigual +3\|La Gaceta 35659]] del 2021-07-17 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 95-2016 |
 

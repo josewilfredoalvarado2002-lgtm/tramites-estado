@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 06-2019"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 34936
 gaceta_fecha: "2019-05-06"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34936 (2019-05-06)|La Gaceta 34936]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34936 (2019-05-06) - Reglamento del Subsidio de Energía Eléctrica|La Gaceta 34936]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No. 06-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190506-34936/download"
@@ -21,7 +21,7 @@ huella: "2dc32b096b2139d7"
 | Tipo de acto | Acuerdo |
 | Número | 06-2019 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34936 (2019-05-06)\|La Gaceta 34936]] del 2019-05-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34936 (2019-05-06) - Reglamento del Subsidio de Energía Eléctrica\|La Gaceta 34936]] del 2019-05-06 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 06-2019 |
 

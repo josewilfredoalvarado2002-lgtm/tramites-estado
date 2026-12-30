@@ -6,7 +6,7 @@ titulo: "DECRETO No. 119-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32616
 gaceta_fecha: "2011-09-09"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32616 (2011-09-09)|La Gaceta 32616]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32616 (2011-09-09) - Contrato mantenimiento vial Sector 10|La Gaceta 32616]]"
 paginas: "A. 1 - 4"
 sumario: "No. 119-2011Decreta: Aprobar en todas y cada una de sus partes de Acuerdo No.00000563, que contiene la MODIFICACIÓN No. 2 AL CONTRATO DE CONSTRUCCIÓN DE OBRAS PARA EL MANTENIMIENTO PERIÓDICO Y RUTINARIO DE LOS TRAMOS DE LA RED VIAL NO PAVIMENTADA DEL SECTOR 10, DEPARTAMENTO DE COPÁN."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110909-32616/download"
@@ -21,7 +21,7 @@ huella: "0e12efd7f4dda0b2"
 | Tipo de acto | Decreto |
 | Número | 119-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32616 (2011-09-09)\|La Gaceta 32616]] del 2011-09-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32616 (2011-09-09) - Contrato mantenimiento vial Sector 10\|La Gaceta 32616]] del 2011-09-09 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No. 119-2011Decreta: Aprobar en todas y cada una de sus partes de Acuerdo No.00000563, que contiene la MODIFICACIÓN No. 2 AL CONTRATO DE CONSTRUCCIÓN DE OBRAS PARA EL MANTENIMIENTO PERIÓDICO Y RUTINARIO DE LOS TRAMOS DE LA RED VIAL NO PAVIMENTADA DEL SECTOR 10, DEPARTAMENTO DE COPÁN. |
 

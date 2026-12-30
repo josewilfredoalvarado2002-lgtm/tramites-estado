@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Resolución No. 1002-2014"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33780
 gaceta_fecha: "2015-07-12"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33780 (2015-07-12)|La Gaceta 33780]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33780 (2015-07-12) - Personalidad agua El Porvenir, Copán|La Gaceta 33780]]"
 paginas: "A. 1 - 4"
 sumario: "Resolución No. 1002-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150712-33780/download"
@@ -21,7 +21,7 @@ huella: "cf9013064bfc3097"
 | Tipo de acto | Resolución |
 | Número | 1002-2014 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33780 (2015-07-12)\|La Gaceta 33780]] del 2015-07-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33780 (2015-07-12) - Personalidad agua El Porvenir, Copán\|La Gaceta 33780]] del 2015-07-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Resolución No. 1002-2014 |
 

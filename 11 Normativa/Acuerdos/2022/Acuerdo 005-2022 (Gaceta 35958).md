@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 005-2022"
 emisor: "Instituto Nacional de Conservación Forestal ICF"
 gaceta_numero: 35958
 gaceta_fecha: "2022-06-24"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35958 (2022-06-24)|La Gaceta 35958]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35958 (2022-06-24) - Alianza de compra de granos básicos +3|La Gaceta 35958]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 005-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220624-35958/download"
@@ -21,7 +21,7 @@ huella: "c6a36965a1d6a774"
 | Tipo de acto | Acuerdo |
 | Número | 005-2022 |
 | Emisor | Instituto Nacional de Conservación Forestal ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35958 (2022-06-24)\|La Gaceta 35958]] del 2022-06-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35958 (2022-06-24) - Alianza de compra de granos básicos +3\|La Gaceta 35958]] del 2022-06-24 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 005-2022 |
 

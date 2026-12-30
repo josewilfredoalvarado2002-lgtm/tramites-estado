@@ -6,7 +6,7 @@ titulo: "DECRETO No. 2-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33347
 gaceta_fecha: "2014-02-05"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33347 (2014-02-05)|La Gaceta 33347]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33347 (2014-02-05) - Reforma Ley Ordenamiento Finanzas Públicas +3|La Gaceta 33347]]"
 paginas: "A. 3"
 sumario: "Decretos Nos.: 293-2013, 409-2013 y 2-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140205-33347/download"
@@ -21,7 +21,7 @@ huella: "19588ea8de907aea"
 | Tipo de acto | Decreto |
 | Número | 2-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33347 (2014-02-05)\|La Gaceta 33347]] del 2014-02-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33347 (2014-02-05) - Reforma Ley Ordenamiento Finanzas Públicas +3\|La Gaceta 33347]] del 2014-02-05 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Decretos Nos.: 293-2013, 409-2013 y 2-2014. |
 

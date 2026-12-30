@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Tribunal Superior de Cuentas"
 gaceta_numero: 32420
 gaceta_fecha: "2011-01-19"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32420 (2011-01-19)|La Gaceta 32420]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32420 (2011-01-19) - Reforma Ley de la CNBS +4|La Gaceta 32420]]"
 paginas: "A. 4 - 8"
 sumario: "Certificaciones"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110119-32420/download"
@@ -21,7 +21,7 @@ huella: "dcd6530bc37bbb9a"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Tribunal Superior de Cuentas |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32420 (2011-01-19)\|La Gaceta 32420]] del 2011-01-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32420 (2011-01-19) - Reforma Ley de la CNBS +4\|La Gaceta 32420]] del 2011-01-19 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Certificaciones |
 

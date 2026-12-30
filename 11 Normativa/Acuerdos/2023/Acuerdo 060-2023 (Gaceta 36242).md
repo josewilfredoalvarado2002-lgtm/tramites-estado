@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 060-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36242
 gaceta_fecha: "2023-05-31"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36242 (2023-05-31)|La Gaceta 36242]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36242 (2023-05-31) - Convenio de Cuarentena Agropecuaria|La Gaceta 36242]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ejecutivo Número 060-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230531-36242/download"
@@ -21,7 +21,7 @@ huella: "4a61f3827cd5e22c"
 | Tipo de acto | Acuerdo |
 | Número | 060-2023 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36242 (2023-05-31)\|La Gaceta 36242]] del 2023-05-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36242 (2023-05-31) - Convenio de Cuarentena Agropecuaria\|La Gaceta 36242]] del 2023-05-31 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 060-2023 |
 

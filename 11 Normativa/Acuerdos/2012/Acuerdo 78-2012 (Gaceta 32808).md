@@ -6,12 +6,12 @@ titulo: "ACUERDO EJECUTIVO 78-2012"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32808
 gaceta_fecha: "2012-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32808 (2012-04-30)|La Gaceta 32808]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32808 (2012-04-30) - Indultos +4|La Gaceta 32808]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdos Ejecutivos Nos.: 78-2012 y 092."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120430-32808/download"
-extraido: "2026-11-15"
-huella: "70c9dedc67a0fc65"
+extraido: "2026-12-28"
+huella: "6096199d0b6ae315"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO 78-2012
@@ -21,7 +21,7 @@ huella: "70c9dedc67a0fc65"
 | Tipo de acto | Acuerdo |
 | Número | 78-2012 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32808 (2012-04-30)\|La Gaceta 32808]] del 2012-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32808 (2012-04-30) - Indultos +4\|La Gaceta 32808]] del 2012-04-30 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 78-2012 y 092. |
 
@@ -35,7 +35,7 @@ CONSIDERANDO: Que el Artículo 10 Ley Especial para la Simplificación de los Pr
 
 CONSIDERANDO: Que el referido Artículo 10 de la Ley Especial para la Simplificación de los Procedimientos de Inversión en Infraestructura Pública, igualmente establece que la Secretaría de Estado en el Despacho de Finanzas (SEFIN) identificará y asignará los recursos necesarios para crear y poner en operación la UAF-PIP. Esta unidad, dentro de la estructura de personal técnico, no excederá de más de seis (6) personas, profesionales especializados en la materia, debiendo aplicar los mecanismos de agilidad que han funcionado para la Unidad de Agente Fiscal (UAF-MCA Honduras) del Programa de la Cuenta del Desafío del Milenio-Honduras.
 
-CONSIDERANDO: Que los Artículos 36, numerales 1, 6, 8 y 19, de la Ley General de la Administración Pública, establecen que corresponde a los Secretarios de Estado orientar, dirigir, coordinar, supervisar y controlar las actividades de sus respectivos despachos, sin perjuicio de las atribuciones que la Constitución y las leyes confieran
+CONSIDERANDO: Que los Artículos 36, numerales 1, 6, 8 y 19, de la Ley General de la Administración Pública, establecen que corresponde a los Secretarios de Estado orientar, dirigir, coordinar, supervisar y controlar las actividades de sus respectivos despachos, sin perjuicio de las atribuciones que la Constitución y las leyes confieran a otros órganos; emitir los reglamentos de organización interna de sus respectivos despachos; emitir los acuerdos y resoluciones en los asuntos de su competencia, y cuidar de su ejecución; delegar atribuciones en los Subsecretarios, Secretario General o Directores Generales.
 
 CONSIDERANDO: Que el Comité de Vigilancia establecido mediante el Artículo 31 de la Ley Especial para la Simplificación de los Procedimientos de Inversión en Infraestructura Pública, ha sido informado y en atención a el Artículo 24 del Reglamento de la Ley Especial para la Simplificación de los Procedimientos de Inversión en Infraestructura Pública, se ha pronunciado de conformidad con el Proyecto que del presente Acuerdo se le presentará,
 

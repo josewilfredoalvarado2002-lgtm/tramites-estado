@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 074-2019"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34958
 gaceta_fecha: "2019-05-31"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34958 (2019-05-31)|La Gaceta 34958]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34958 (2019-05-31) - Reforma Reglamento del Poder Ejecutivo +2|La Gaceta 34958]]"
 paginas: "A. 2 - 12"
 sumario: "Acuerdo No. 074-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190531-34958/download"
@@ -21,7 +21,7 @@ huella: "41d22c7a066415ff"
 | Tipo de acto | Acuerdo |
 | Número | 074-2019 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34958 (2019-05-31)\|La Gaceta 34958]] del 2019-05-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34958 (2019-05-31) - Reforma Reglamento del Poder Ejecutivo +2\|La Gaceta 34958]] del 2019-05-31 |
 | Páginas | A. 2 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 074-2019 |
 

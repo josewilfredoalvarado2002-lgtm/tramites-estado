@@ -6,7 +6,7 @@ titulo: "ACUERDO INHGEOMIN No. SG-48-2025"
 emisor: "Instituto Hondureño de Geología y Minas INHGEOMIN"
 gaceta_numero: 36878
 gaceta_fecha: "2025-07-01"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36878 (2025-07-01)|La Gaceta 36878]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36878 (2025-07-01) - Donación JICA 2360740, puente +3|La Gaceta 36878]]"
 paginas: "A. 20 - 24"
 sumario: "INSTITUTO HONDUREÑO DE GEOLOGÍA Y MINAS “INHGEOMIN”Acuerdo INHGEOMIN No. SG-48-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250701-36878/download"
@@ -21,7 +21,7 @@ huella: "935e60e95b507c9e"
 | Tipo de acto | Acuerdo |
 | Número | SG-48-2025 |
 | Emisor | Instituto Hondureño de Geología y Minas INHGEOMIN |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36878 (2025-07-01)\|La Gaceta 36878]] del 2025-07-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36878 (2025-07-01) - Donación JICA 2360740, puente +3\|La Gaceta 36878]] del 2025-07-01 |
 | Páginas | A. 20 - 24 |
 | Según el sumario de La Gaceta | INSTITUTO HONDUREÑO DE GEOLOGÍA Y MINAS “INHGEOMIN”Acuerdo INHGEOMIN No. SG-48-2025 |
 

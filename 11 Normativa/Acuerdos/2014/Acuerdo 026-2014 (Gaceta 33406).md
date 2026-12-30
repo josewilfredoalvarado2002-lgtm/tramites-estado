@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 026-2014"
 emisor: "Secretaría de Estado de Desarrollo Económico"
 gaceta_numero: 33406
 gaceta_fecha: "2014-04-16"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33406 (2014-04-16)|La Gaceta 33406]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33406 (2014-04-16) - Precios de combustibles, vigencia semanal +2|La Gaceta 33406]]"
 paginas: "A. 3"
 sumario: "Acuerdo No. 026-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140416-33406/download"
@@ -21,7 +21,7 @@ huella: "a25a40c28710064f"
 | Tipo de acto | Acuerdo |
 | Número | 026-2014 |
 | Emisor | Secretaría de Estado de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33406 (2014-04-16)\|La Gaceta 33406]] del 2014-04-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33406 (2014-04-16) - Precios de combustibles, vigencia semanal +2\|La Gaceta 33406]] del 2014-04-16 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 026-2014. |
 

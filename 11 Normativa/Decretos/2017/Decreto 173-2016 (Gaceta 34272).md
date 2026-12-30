@@ -6,7 +6,7 @@ titulo: "DECRETO No. 173-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34272
 gaceta_fecha: "2017-02-22"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34272 (2017-02-22)|La Gaceta 34272]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34272 (2017-02-22) - Reglamento de Antecedentes Policiales +3|La Gaceta 34272]]"
 paginas: "A. 1 - 31"
 sumario: "Decreto No. 173-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170222-34272/download"
@@ -21,7 +21,7 @@ huella: "fcf613eac7a47e55"
 | Tipo de acto | Decreto |
 | Número | 173-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34272 (2017-02-22)\|La Gaceta 34272]] del 2017-02-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34272 (2017-02-22) - Reglamento de Antecedentes Policiales +3\|La Gaceta 34272]] del 2017-02-22 |
 | Páginas | A. 1 - 31 |
 | Según el sumario de La Gaceta | Decreto No. 173-2016 |
 

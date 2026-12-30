@@ -6,7 +6,7 @@ titulo: "ACUERDO No. PRS-DE-02-A-2025"
 emisor: "PROGRAMA DE LA RED SOLIDARIA"
 gaceta_numero: 36854
 gaceta_fecha: "2025-06-03"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36854 (2025-06-03)|La Gaceta 36854]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36854 (2025-06-03) - Reglamento del Bono a Migrantes Retornados +1|La Gaceta 36854]]"
 paginas: "A. 1 - 10"
 sumario: "Acuerdo No. PRS-DE-02-A-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250603-36854/download"
@@ -21,7 +21,7 @@ huella: "e4c85f3600e9c4e1"
 | Tipo de acto | Acuerdo |
 | Número | PRS-DE-02-A-2025 |
 | Emisor | PROGRAMA DE LA RED SOLIDARIA |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36854 (2025-06-03)\|La Gaceta 36854]] del 2025-06-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36854 (2025-06-03) - Reglamento del Bono a Migrantes Retornados +1\|La Gaceta 36854]] del 2025-06-03 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Acuerdo No. PRS-DE-02-A-2025 |
 

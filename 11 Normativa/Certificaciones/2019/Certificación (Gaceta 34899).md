@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34899
 gaceta_fecha: "2019-03-19"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34899 (2019-03-19)|La Gaceta 34899]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34899 (2019-03-19) - Miembros del Consejo Directivo del INFOP +4|La Gaceta 34899]]"
 paginas: "A. 4 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190319-34899/download"
@@ -21,7 +21,7 @@ huella: "7fa56a6de1578fe0"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34899 (2019-03-19)\|La Gaceta 34899]] del 2019-03-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34899 (2019-03-19) - Miembros del Consejo Directivo del INFOP +4\|La Gaceta 34899]] del 2019-03-19 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

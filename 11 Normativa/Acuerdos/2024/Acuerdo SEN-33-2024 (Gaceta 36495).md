@@ -6,7 +6,7 @@ titulo: "ACUERDO SEN-33-2024"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 36495
 gaceta_fecha: "2024-03-26"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36495 (2024-03-26)|La Gaceta 36495]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36495 (2024-03-26) - Comisión de Sentencias Internacionales +1|La Gaceta 36495]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdo SEN-33-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240326-36495/download"
@@ -21,7 +21,7 @@ huella: "2f1fc202c2d26ff5"
 | Tipo de acto | Acuerdo |
 | Número | SEN-33-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36495 (2024-03-26)\|La Gaceta 36495]] del 2024-03-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36495 (2024-03-26) - Comisión de Sentencias Internacionales +1\|La Gaceta 36495]] del 2024-03-26 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdo SEN-33-2024 |
 

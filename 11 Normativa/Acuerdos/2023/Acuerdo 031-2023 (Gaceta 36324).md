@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 031-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE (SIT)"
 gaceta_numero: 36324
 gaceta_fecha: "2023-09-02"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36324 (2023-09-02)|La Gaceta 36324]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36324 (2023-09-02) - Obra vial Agua Salada-San Sebastián +1|La Gaceta 36324]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo Ministerial No. 031-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230902-36324/download"
@@ -21,7 +21,7 @@ huella: "0b3921b56725358c"
 | Tipo de acto | Acuerdo |
 | Número | 031-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE (SIT) |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36324 (2023-09-02)\|La Gaceta 36324]] del 2023-09-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36324 (2023-09-02) - Obra vial Agua Salada-San Sebastián +1\|La Gaceta 36324]] del 2023-09-02 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 031-2023 |
 

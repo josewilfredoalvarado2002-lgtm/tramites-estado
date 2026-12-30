@@ -6,7 +6,7 @@ titulo: "DECRETO No. 14-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33427
 gaceta_fecha: "2014-05-15"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33427 (2014-05-15)|La Gaceta 33427]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33427 (2014-05-15) - Línea de Crédito Exim Bank de India|La Gaceta 33427]]"
 paginas: "A. 1 - 24"
 sumario: "PODER LEGISLATIVO14-2014 Decreta: Aprobar en todas y cada una de las partes el Acuerdo de Línea de Crédito, suscrito el 15 de enero de 2014, entre el EXPORT-IMPORT BANK OF INDIA en su condición de Prestamista y el Gobierno de la República de Honduras en su condición de Prestatario del financiamiento hasta por un monto de Veintiséis Millones Quinientos Mil Dólares de los Estados Unidos de América (US$. 26,500,000.00), fondos destinados a financiar la ejecución del “Proyecto de Desarrollo Agrícola Bajo Riego del Valle de Jamastrán Fase I”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140515-33427/download"
@@ -21,7 +21,7 @@ huella: "f00d6891393285cc"
 | Tipo de acto | Decreto |
 | Número | 14-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33427 (2014-05-15)\|La Gaceta 33427]] del 2014-05-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33427 (2014-05-15) - Línea de Crédito Exim Bank de India\|La Gaceta 33427]] del 2014-05-15 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO14-2014 Decreta: Aprobar en todas y cada una de las partes el Acuerdo de Línea de Crédito, suscrito el 15 de enero de 2014, entre el EXPORT-IMPORT BANK OF INDIA en su condición de Prestamista y el Gobierno de la República de Honduras en su condición de Prestatario del financiamiento hasta por un monto de Veintiséis Millones Quinientos Mil Dólares de los Estados Unidos de América (US$. 26,500,000.00), fondos destinados a financiar la ejecución del “Proyecto de Desarrollo Agrícola Bajo Riego del Valle de Jamastrán Fase I”. |
 

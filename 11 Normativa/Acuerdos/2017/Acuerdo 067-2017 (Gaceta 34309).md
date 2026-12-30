@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 067-2017"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 34309
 gaceta_fecha: "2017-04-06"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34309 (2017-04-06)|La Gaceta 34309]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34309 (2017-04-06) - Contrato de consultoría 015 en emergencia|La Gaceta 34309]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 067-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170406-34309/download"
@@ -21,7 +21,7 @@ huella: "d67be608fe00a360"
 | Tipo de acto | Acuerdo |
 | Número | 067-2017 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34309 (2017-04-06)\|La Gaceta 34309]] del 2017-04-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34309 (2017-04-06) - Contrato de consultoría 015 en emergencia\|La Gaceta 34309]] del 2017-04-06 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 067-2017 |
 

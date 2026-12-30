@@ -6,7 +6,7 @@ titulo: "DECRETO No. 126-2017"
 emisor: "Poder Legislativo"
 gaceta_numero: 34638
 gaceta_fecha: "2018-05-12"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34638 (2018-05-12)|La Gaceta 34638]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34638 (2018-05-12) - Préstamo de la Alcaldía de Comayagua +2|La Gaceta 34638]]"
 paginas: "A. 5"
 sumario: "Decretos Nos. 126-2017, 2-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180512-34638/download"
@@ -21,7 +21,7 @@ huella: "433ff5b1829f91d0"
 | Tipo de acto | Decreto |
 | Número | 126-2017 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34638 (2018-05-12)\|La Gaceta 34638]] del 2018-05-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34638 (2018-05-12) - Préstamo de la Alcaldía de Comayagua +2\|La Gaceta 34638]] del 2018-05-12 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Decretos Nos. 126-2017, 2-2018 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO DE CANCELACIÓN No. SEDECOAS-047-2024"
 emisor: "Fondo Hondureño de Inversión Social"
 gaceta_numero: 36941
 gaceta_fecha: "2025-09-12"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36941 (2025-09-12)|La Gaceta 36941]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36941 (2025-09-12) - Cancelación por renuncia, SEDECOAS +17|La Gaceta 36941]]"
 paginas: "A. 34 - 39"
 sumario: "Acuerdos Nos. SEDECOAS-37-2024,SEDECOAS-038-2024, SEDECOAS-039-2024, SEDECOAS-040-2024,SEDECOAS-052-2024, SEDECOAS-053-2024, SEDECOAS-056-2024,Acuerdos de Delegación Nos. SEDECOAS-035-2024, SEDECOAS-036-2024,SEDECOAS-041-2024, SEDECOAS-042-2024, SEDECOAS-044-2024,SEDECOAS-045-2024, SEDECOAS-050-2024, Acuerdos de Cancelación Nos.043-2024, SEDECOAS-047-2024,SEDECOAS-048-2024, SEDECOAS-054-2024, SEDECOAS-055-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250912-36941/download"
@@ -21,7 +21,7 @@ huella: "e51e39f9465ccd70"
 | Tipo de acto | Acuerdo |
 | Número | SEDECOAS-047-2024 |
 | Emisor | Fondo Hondureño de Inversión Social |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36941 (2025-09-12)\|La Gaceta 36941]] del 2025-09-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36941 (2025-09-12) - Cancelación por renuncia, SEDECOAS +17\|La Gaceta 36941]] del 2025-09-12 |
 | Páginas | A. 34 - 39 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SEDECOAS-37-2024,SEDECOAS-038-2024, SEDECOAS-039-2024, SEDECOAS-040-2024,SEDECOAS-052-2024, SEDECOAS-053-2024, SEDECOAS-056-2024,Acuerdos de Delegación Nos. SEDECOAS-035-2024, SEDECOAS-036-2024,SEDECOAS-041-2024, SEDECOAS-042-2024, SEDECOAS-044-2024,SEDECOAS-045-2024, SEDECOAS-050-2024, Acuerdos de Cancelación Nos.043-2024, SEDECOAS-047-2024,SEDECOAS-048-2024, SEDECOAS-054-2024, SEDECOAS-055-2024 |
 

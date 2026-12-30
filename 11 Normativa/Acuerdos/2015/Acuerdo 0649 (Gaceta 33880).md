@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0649"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 33880
 gaceta_fecha: "2015-11-11"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33880 (2015-11-11)|La Gaceta 33880]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33880 (2015-11-11) - Ampliación banco de material Río Goascorán +1|La Gaceta 33880]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo No. 0649"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151111-33880-2/download"
@@ -21,7 +21,7 @@ huella: "9aba44044705aafd"
 | Tipo de acto | Acuerdo |
 | Número | 0649 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33880 (2015-11-11)\|La Gaceta 33880]] del 2015-11-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33880 (2015-11-11) - Ampliación banco de material Río Goascorán +1\|La Gaceta 33880]] del 2015-11-11 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 0649 |
 

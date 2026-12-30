@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 309-2021"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA"
 gaceta_numero: 35569
 gaceta_fecha: "2021-04-12"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35569 (2021-04-12)|La Gaceta 35569]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35569 (2021-04-12) - Reglamento Ley Especial de Adopciones|La Gaceta 35569]]"
 paginas: "A. 1 - 32"
 sumario: "Acuerdo No. 309-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210412-35569/download"
@@ -21,7 +21,7 @@ huella: "d77ed7153c4d64cd"
 | Tipo de acto | Acuerdo |
 | Número | 309-2021 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35569 (2021-04-12)\|La Gaceta 35569]] del 2021-04-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35569 (2021-04-12) - Reglamento Ley Especial de Adopciones\|La Gaceta 35569]] del 2021-04-12 |
 | Páginas | A. 1 - 32 |
 | Según el sumario de La Gaceta | Acuerdo No. 309-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-001-2021"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 35488
 gaceta_fecha: "2021-01-15"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35488 (2021-01-15)|La Gaceta 35488]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35488 (2021-01-15) - Apertura de dependencias y servicios +2|La Gaceta 35488]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. STSS-001-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210115-35488/download"
@@ -21,7 +21,7 @@ huella: "e84b4316b5f4dc34"
 | Tipo de acto | Acuerdo |
 | Número | STSS-001-2021 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35488 (2021-01-15)\|La Gaceta 35488]] del 2021-01-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35488 (2021-01-15) - Apertura de dependencias y servicios +2\|La Gaceta 35488]] del 2021-01-15 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. STSS-001-2021 |
 

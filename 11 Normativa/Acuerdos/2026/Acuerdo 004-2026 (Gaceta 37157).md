@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 004-2026"
 emisor: "Instituto Nacional Penitenciario"
 gaceta_numero: 37157
 gaceta_fecha: "2026-06-02"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37157 (2026-06-02)|La Gaceta 37157]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37157 (2026-06-02) - Información reservada por 10 años +5|La Gaceta 37157]]"
 paginas: "A. 11 - 18"
 sumario: "Acuerdo No.004-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260602-37157/download"
@@ -21,7 +21,7 @@ huella: "172f7f502a59b888"
 | Tipo de acto | Acuerdo |
 | Número | 004-2026 |
 | Emisor | Instituto Nacional Penitenciario |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37157 (2026-06-02)\|La Gaceta 37157]] del 2026-06-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37157 (2026-06-02) - Información reservada por 10 años +5\|La Gaceta 37157]] del 2026-06-02 |
 | Páginas | A. 11 - 18 |
 | Según el sumario de La Gaceta | Acuerdo No.004-2026 |
 

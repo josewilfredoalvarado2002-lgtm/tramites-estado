@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: COMISIÓN NACIONAL DE BANCOS Y SEGUROS 
 emisor: "No consta en la fuente"
 gaceta_numero: 33321
 gaceta_fecha: "2014-01-06"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33321 (2014-01-06)|La Gaceta 33321]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33321 (2014-01-06) - Reforma normas de cartera crediticia|La Gaceta 33321]]"
 paginas: "A. 1 - 32"
 sumario: "COMISIÓN NACIONAL DE BANCOS Y SEGUROS “RESOLUCIÓN SB No. 2559/27-12- 2013.; Otros.; AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140106-33321/download"
@@ -21,7 +21,7 @@ huella: "d6d6967c7216f5e4"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33321 (2014-01-06)\|La Gaceta 33321]] del 2014-01-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33321 (2014-01-06) - Reforma normas de cartera crediticia\|La Gaceta 33321]] del 2014-01-06 |
 | Páginas | A. 1 - 32 |
 | Según el sumario de La Gaceta | COMISIÓN NACIONAL DE BANCOS Y SEGUROS “RESOLUCIÓN SB No. 2559/27-12- 2013.; Otros.; AVANCE |
 

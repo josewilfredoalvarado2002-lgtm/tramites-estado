@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 294-2023"
 emisor: "Secretaría en el Despacho de Finanzas"
 gaceta_numero: 36305
 gaceta_fecha: "2023-08-11"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36305 (2023-08-11)|La Gaceta 36305]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36305 (2023-08-11) - Obra de rehabilitación de carretera +1|La Gaceta 36305]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo NÚMERO 294-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230811-36305/download"
@@ -21,7 +21,7 @@ huella: "35a7df602f2b8d7d"
 | Tipo de acto | Acuerdo |
 | Número | 294-2023 |
 | Emisor | Secretaría en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36305 (2023-08-11)\|La Gaceta 36305]] del 2023-08-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36305 (2023-08-11) - Obra de rehabilitación de carretera +1\|La Gaceta 36305]] del 2023-08-11 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo NÚMERO 294-2023 |
 

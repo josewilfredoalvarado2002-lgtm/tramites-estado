@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33709
 gaceta_fecha: "2015-04-20"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33709 (2015-04-20)|La Gaceta 33709]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33709 (2015-04-20) - Reforma Ley de Mercado de Valores +5|La Gaceta 33709]]"
 paginas: "A. 18 - 23"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150420-33709/download"
@@ -21,7 +21,7 @@ huella: "5aaad2edd71dda4e"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33709 (2015-04-20)\|La Gaceta 33709]] del 2015-04-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33709 (2015-04-20) - Reforma Ley de Mercado de Valores +5\|La Gaceta 33709]] del 2015-04-20 |
 | Páginas | A. 18 - 23 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

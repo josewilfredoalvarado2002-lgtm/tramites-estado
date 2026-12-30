@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 375-A-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 36011
 gaceta_fecha: "2022-08-25"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36011 (2022-08-25)|La Gaceta 36011]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36011 (2022-08-25) - Nombramientos y cancelaciones (3)|La Gaceta 36011]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos Nos. 375-A-2022, 376-2022, 377-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220825-36011/download"
@@ -21,7 +21,7 @@ huella: "c7e82cdc63ac0036"
 | Tipo de acto | Acuerdo |
 | Número | 375-A-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36011 (2022-08-25)\|La Gaceta 36011]] del 2022-08-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36011 (2022-08-25) - Nombramientos y cancelaciones (3)\|La Gaceta 36011]] del 2022-08-25 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 375-A-2022, 376-2022, 377-2022 |
 

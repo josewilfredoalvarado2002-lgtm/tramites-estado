@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 124-2023"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36187
 gaceta_fecha: "2023-03-23"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36187 (2023-03-23)|La Gaceta 36187]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36187 (2023-03-23) - Reglamento Disposiciones del Presupuesto +4|La Gaceta 36187]]"
 paginas: "A. 43 - 44"
 sumario: "Acuerdos Ejecutivos Nos. 074-2023, 75-2023, 76-2023, Acuerdo No. 0092023,Acuerdo Número 124-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230323-36187/download"
@@ -21,7 +21,7 @@ huella: "a07497c4c764e123"
 | Tipo de acto | Acuerdo |
 | Número | 124-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36187 (2023-03-23)\|La Gaceta 36187]] del 2023-03-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36187 (2023-03-23) - Reglamento Disposiciones del Presupuesto +4\|La Gaceta 36187]] del 2023-03-23 |
 | Páginas | A. 43 - 44 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 074-2023, 75-2023, 76-2023, Acuerdo No. 0092023,Acuerdo Número 124-2023 |
 

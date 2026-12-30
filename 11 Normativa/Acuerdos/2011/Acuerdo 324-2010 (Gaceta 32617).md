@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 324-2010"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32617
 gaceta_fecha: "2011-09-10"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32617 (2011-09-10)|La Gaceta 32617]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32617 (2011-09-10) - Suspensión Ley Carrera Adm. Municipal +7|La Gaceta 32617]]"
 paginas: "A. 10"
 sumario: "Acuerdos Nos.: 324-2010, 01-2011 y 02-2011. (03-2010, 03-2011,04-2011, 05-2011 y 06-2011 B-38, 39 y 40)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110910-32617/download"
@@ -21,7 +21,7 @@ huella: "b031abc23a5cbc5a"
 | Tipo de acto | Acuerdo |
 | Número | 324-2010 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32617 (2011-09-10)\|La Gaceta 32617]] del 2011-09-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32617 (2011-09-10) - Suspensión Ley Carrera Adm. Municipal +7\|La Gaceta 32617]] del 2011-09-10 |
 | Páginas | A. 10 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 324-2010, 01-2011 y 02-2011. (03-2010, 03-2011,04-2011, 05-2011 y 06-2011 B-38, 39 y 40). |
 

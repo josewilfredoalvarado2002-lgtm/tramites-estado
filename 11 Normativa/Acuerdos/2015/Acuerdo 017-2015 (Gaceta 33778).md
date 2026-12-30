@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 017-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33778
 gaceta_fecha: "2015-07-10"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33778 (2015-07-10)|La Gaceta 33778]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33778 (2015-07-10) - Autorización a la Procuraduría|La Gaceta 33778]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No.: 017-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150710-33778/download"
@@ -21,7 +21,7 @@ huella: "7c214ae22fb0204b"
 | Tipo de acto | Acuerdo |
 | Número | 017-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33778 (2015-07-10)\|La Gaceta 33778]] del 2015-07-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33778 (2015-07-10) - Autorización a la Procuraduría\|La Gaceta 33778]] del 2015-07-10 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No.: 017-2015. |
 

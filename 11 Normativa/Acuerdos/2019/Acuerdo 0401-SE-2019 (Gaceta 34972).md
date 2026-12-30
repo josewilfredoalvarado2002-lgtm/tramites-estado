@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0401-SE-2019"
 emisor: "Secretaría de Educación"
 gaceta_numero: 34972
 gaceta_fecha: "2019-06-17"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34972 (2019-06-17)|La Gaceta 34972]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34972 (2019-06-17) - Interpretación Ley Fortalecimiento Ingresos +2|La Gaceta 34972]]"
 paginas: "A. 1 - 14"
 sumario: "Acuerdo No. 0401-SE-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190617-34972/download"
@@ -21,7 +21,7 @@ huella: "5e9e2f4668cbbc0d"
 | Tipo de acto | Acuerdo |
 | Número | 0401-SE-2019 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34972 (2019-06-17)\|La Gaceta 34972]] del 2019-06-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34972 (2019-06-17) - Interpretación Ley Fortalecimiento Ingresos +2\|La Gaceta 34972]] del 2019-06-17 |
 | Páginas | A. 1 - 14 |
 | Según el sumario de La Gaceta | Acuerdo No. 0401-SE-2019 |
 

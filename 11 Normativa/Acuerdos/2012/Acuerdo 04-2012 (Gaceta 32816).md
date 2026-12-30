@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 04/2012"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 32816
 gaceta_fecha: "2012-05-10"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32816 (2012-05-10)|La Gaceta 32816]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32816 (2012-05-10) - Reglamento Subastas de Inmuebles del Banco +1|La Gaceta 32816]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo No. 04/2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120510-32816/download"
@@ -21,7 +21,7 @@ huella: "abab2e64a72f57de"
 | Tipo de acto | Acuerdo |
 | Número | 04/2012 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32816 (2012-05-10)\|La Gaceta 32816]] del 2012-05-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32816 (2012-05-10) - Reglamento Subastas de Inmuebles del Banco +1\|La Gaceta 32816]] del 2012-05-10 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 04/2012. |
 

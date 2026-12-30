@@ -6,12 +6,12 @@ titulo: "ACUERDO N°. 62-2025"
 emisor: "No consta en la fuente"
 gaceta_numero: 36929
 gaceta_fecha: "2025-08-29"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36929 (2025-08-29)|La Gaceta 36929]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36929 (2025-08-29) - Zonas de Protección Forestal, Auastingni (4)|La Gaceta 36929]]"
 paginas: "A. 25 - 36"
 sumario: "Acuerdos Nos. DE-DCHA-047-2025, 059-2025, 60-2025,62-2025."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250829-36929/download"
-extraido: "2026-11-14"
-huella: "3f635706edf4be3c"
+extraido: "2026-12-28"
+huella: "549e000a44d61dbf"
 ---
 <!-- portal:inicio -->
 # ACUERDO N°. 62-2025
@@ -21,7 +21,7 @@ huella: "3f635706edf4be3c"
 | Tipo de acto | Acuerdo |
 | Número | 62-2025 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36929 (2025-08-29)\|La Gaceta 36929]] del 2025-08-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36929 (2025-08-29) - Zonas de Protección Forestal, Auastingni (4)\|La Gaceta 36929]] del 2025-08-29 |
 | Páginas | A. 25 - 36 |
 | Según el sumario de La Gaceta | Acuerdos Nos. DE-DCHA-047-2025, 059-2025, 60-2025,62-2025. |
 
@@ -87,7 +87,7 @@ PRIMERO: Declarar como Zona de Protección Forestal las Microcuencas Cerro El Co
 
 No. Nombre Coordenadas WGS-84 Municipio Depto.
 
-Familias Área (ha) Subcuenca Cuenca X Y 1 Cerro El Conejo 368979 1582292 La Esperanza, Yamaranguila Intibucá 139 110.948330 Negro_Chincacla Lempa 1584812 1584882 1584913 1585085 1585194 1585133 1585421 1585453 1585654 1585815 1585862 1585815 1586079 1586082 1586180 Yamaranguila Intibucá 1097 570.560662 Negro_Chincacla Lempa
+Familias Área (ha) Subcuenca Cuenca X Y 1 Cerro El Conejo 368979 1582292 La Esperanza, Yamaranguila Intibucá 139 110.948330 Negro_Chincacla Lempa 1584812 1584882 1584913 1585085 1585194 1585133 1585421 1585453 1585654 1585815 1585862 1585815 1586079 1586082 1586180 Yamaranguila Intibucá 1097 570.560662 Negro_Chincacla Lempa 368488 367504 367536 367521 367657 367064 367715 367611 366778 367382 367258 367282 366775 368313 368342 2 El Cedral
 
 SEGUNDO: Tener por declarada las siguientes microcuencas:
 

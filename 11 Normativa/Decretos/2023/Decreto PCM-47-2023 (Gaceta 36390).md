@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 47-2023"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36390
 gaceta_fecha: "2023-11-22"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36390 (2023-11-22)|La Gaceta 36390]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36390 (2023-11-22) - Ratificación Resolución 312-8-2023 del BCH +7|La Gaceta 36390]]"
 paginas: "A. 1 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231122-36390/download"
@@ -21,7 +21,7 @@ huella: "a6847a5a3be6e5e8"
 | Tipo de acto | Decreto |
 | Número | PCM-47-2023 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36390 (2023-11-22)\|La Gaceta 36390]] del 2023-11-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36390 (2023-11-22) - Ratificación Resolución 312-8-2023 del BCH +7\|La Gaceta 36390]] del 2023-11-22 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 145-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35192
 gaceta_fecha: "2020-03-05"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35192 (2020-03-05)|La Gaceta 35192]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35192 (2020-03-05) - Reforma Ley Orgánica del TSC +3|La Gaceta 35192]]"
 paginas: "A. 7 - 17"
 sumario: "Decreto Ejecutivo número PCM-009-2020; PODER LEGISLATIVO: Decretos Nos. 133-2019, 145-2019, 169-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200305-35192/download"
@@ -21,7 +21,7 @@ huella: "33905368777c0b6f"
 | Tipo de acto | Decreto |
 | Número | 145-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35192 (2020-03-05)\|La Gaceta 35192]] del 2020-03-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35192 (2020-03-05) - Reforma Ley Orgánica del TSC +3\|La Gaceta 35192]] del 2020-03-05 |
 | Páginas | A. 7 - 17 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-009-2020; PODER LEGISLATIVO: Decretos Nos. 133-2019, 145-2019, 169-2019 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 135-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36970
 gaceta_fecha: "2025-10-17"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36970 (2025-10-17)|La Gaceta 36970]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36970 (2025-10-17) - Personalidad jurídica agua El Carpintero|La Gaceta 36970]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 135-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251017-36970/download"
@@ -21,7 +21,7 @@ huella: "77ab6c7f862ba4c0"
 | Tipo de acto | Resolución |
 | Número | 135-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36970 (2025-10-17)\|La Gaceta 36970]] del 2025-10-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36970 (2025-10-17) - Personalidad jurídica agua El Carpintero\|La Gaceta 36970]] del 2025-10-17 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 135-2025 |
 

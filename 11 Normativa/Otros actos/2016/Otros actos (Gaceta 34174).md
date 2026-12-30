@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Acuerdos Números: 398-2016, 437, 446; 
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34174
 gaceta_fecha: "2016-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34174 (2016-10-31)|La Gaceta 34174]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34174 (2016-10-31) - Ascenso a puesto excluido|La Gaceta 34174]]"
 paginas: "A. 1 - 713"
 sumario: "Acuerdos Números: 398-2016, 437, 446; AGENCIA HONDUREÑA DE AERONAÚTICA CIVIL RAC ATS SERVICIO DE TRÁNSITO AÉREORAC 02, RAC-03, RAC-04, RAC-05, RAC-10RAC-12, RAC-18"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161031-34174/download"
-extraido: "2026-11-15"
-huella: "0041780e5713df46"
+extraido: "2026-12-28"
+huella: "1c238229801a766d"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdos Números: 398-2016, 437, 446; AGENCIA HONDUREÑA DE AERONAÚTICA CIVIL RAC ATS SERVICIO DE TRÁNSITO AÉREORAC 02, RAC-03, RAC-04, RAC-05, RAC-10RAC-12, RAC-18
@@ -21,7 +21,7 @@ huella: "0041780e5713df46"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34174 (2016-10-31)\|La Gaceta 34174]] del 2016-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34174 (2016-10-31) - Ascenso a puesto excluido\|La Gaceta 34174]] del 2016-10-31 |
 | Páginas | A. 1 - 713 |
 | Según el sumario de La Gaceta | Acuerdos Números: 398-2016, 437, 446; AGENCIA HONDUREÑA DE AERONAÚTICA CIVIL RAC ATS SERVICIO DE TRÁNSITO AÉREORAC 02, RAC-03, RAC-04, RAC-05, RAC-10RAC-12, RAC-18 |
 
@@ -343,7 +343,7 @@ Comunicaciones impresas. Comunicaciones que facilitan automáticamente en cada u
 
 Comunicaciones por enlace de datos. Forma de comunicación destinada al intercambio de mensajes mediante enlace de datos.
 
-Comunicaciones por enlace de datos controlador- piloto (CPDLC). Comunicación entre el controlador y el piloto mediante enlace de datos para las comunicaciones ATC.
+Comunicaciones por enlace de datos controlador-piloto (CPDLC). Comunicación entre el controlador y el piloto mediante enlace de datos para las comunicaciones ATC.
 
 Condiciones meteorológicas de vuelo por instrumentos (IMC). Condiciones meteorológicas expresadas en términos de visibilidad, distancia desde las nubes y techo de nubes, inferiores a los mínimos especificados para las condiciones meteorológicas de vuelo visual.
 
@@ -8617,7 +8617,37 @@ Una línea doble indica que el texto que sigue debe colocarse en la mea subsigui
 
 4. Cuando no se incluyan elementos en la Sección l.
 
-Tabla AS-4. Intervalos de valores y resoluciones para los elementos numéricos incluidos en los TAF 96 97 Ejemplo AS-3. Pronóstico de área GAMET 10/12 16 MPS 06/08 3000 M BR N DE N51 11112 ISOL TS 06/09 OVC 800/1100 FT AGL N DE N51 10/12 ISOL TCU 1200/8000 FT AGL MOD FL050/080 MOD ABV FL090 3, 5 06 L 1004 HPA N5130 EOIOOO MOV NE 25 KT WKN 2000 FT 270118 MPS PS03 5000 FT 250/20 MPS MS02 10000 FT 240/22 MPS MS11 BKN SC 2500/8000 FT AGL 3000 FT AGL 1004 HPA Tl5 HGT 5M NIL Pronóstico de área para vuelos a poca altura (GAMET) expedido respecto de la subzona dos de la región de información de vuelo Amswell* (identificada por el centro de control de área YUCC Amswell), para alturas inferiores al nivel de vuelo 120, de la oficina meteorológica de aeródromo Donlon/Intemacional* (YUDO); el Mensaje es válido desde las 0600 UTC a las 1200 UTC del día 22 del mes.
+Tabla AS-4. Intervalos de valores y resoluciones para los elementos numéricos incluidos en los TAF 96 97 Ejemplo AS-3. Pronóstico de área GAMET YUCC GAMET VALlDO 220600/221200 YUDOYUCC AMSWELL FIR/2 BLW FL 120 SECNI SFCWSPD:
+
+SFCVIS:
+
+SIGWX:
+
+SIGCLD:
+
+ICE:
+
+TURB:
+
+SIGMETS APLICABLES:
+
+SECN II PSYS:
+
+WIND/T:
+
+10/12 16 MPS 06/08 3000 M BR N DE N51 11112 ISOL TS 06/09 OVC 800/1100 FT AGL N DE N51 10/12 ISOL TCU 1200/8000 FT AGL MOD FL050/080 MOD ABV FL090 3, 5 06 L 1004 HPA N5130 EOIOOO MOV NE 25 KT WKN 2000 FT 270118 MPS PS03 5000 FT 250/20 MPS MS02 10000 FT 240/22 MPS MS11 BKN SC 2500/8000 FT AGL 3000 FT AGL 1004 HPA Tl5 HGT 5M NIL Pronóstico de área para vuelos a poca altura (GAMET) expedido respecto de la subzona dos de la región de información de vuelo Amswell* (identificada por el centro de control de área YUCC Amswell), para alturas inferiores al nivel de vuelo CLD:
+
+FZLVL:
+
+MNMQNH:
+
+SEA:
+
+VA:
+
+Significado:
+
+120, de la oficina meteorológica de aeródromo Donlon/Intemacional* (YUDO); el Mensaje es válido desde las 0600 UTC a las 1200 UTC del día 22 del mes.
 
 Entre las 1000 UTC y las 1200 UTC, 16 metros por segundo;
 
@@ -8627,7 +8657,23 @@ Entre las 1100 UTC y las 1200 UTC tormentas aisladas sin granizo; entre las 0600
 
 Moderado entre el nivel de vuelo 050 y el 080; moderada por encima del nivel de vuelo 090 (hasta por lo menos el nivel de vuelo 120);
 
-3 y 5 son aplicables durante el período de validez y para la subzona que cubren. presión baja de 1 004 hectopascales a las 0600 UTC a 51,5 grados norte, 10,0 grados este, desplazamiento previsto hacia el noreste a 25 nudos y debilitamiento; dirección del viento 270 grados a 2 000 pies sobre el nivel del terreno; velocidad del viento 18 metros por segundo, temperatura más 3 grados Celsius; dirección del viento 250 grados a 5 000 pies sobre el nivel del terreno; velocidad del viento 20 metros por segundo, temperatura menos 2 grados Celsius; dirección del viento 240 grados a 1O 000 pies sobre el nivel del terreno; velocidad del viento 22 metros por segundo, temperatura menos 11 grados Celsius;
+3 y 5 son aplicables durante el período de validez y para la subzona que cubren.
+
+Sección I:
+
+Velocidad de los vientos en la superficie:
+
+Visibilidad de superficie:
+
+Fenómenos del tiempo significativo:
+
+Nubes significativas:
+
+Engelamiento:
+
+Turbulencia:
+
+Mensajes SIGMET: presión baja de 1 004 hectopascales a las 0600 UTC a 51,5 grados norte, 10,0 grados este, desplazamiento previsto hacia el noreste a 25 nudos y debilitamiento; dirección del viento 270 grados a 2 000 pies sobre el nivel del terreno; velocidad del viento 18 metros por segundo, temperatura más 3 grados Celsius; dirección del viento 250 grados a 5 000 pies sobre el nivel del terreno; velocidad del viento 20 metros por segundo, temperatura menos 2 grados Celsius; dirección del viento 240 grados a 1O 000 pies sobre el nivel del terreno; velocidad del viento 22 metros por segundo, temperatura menos 11 grados Celsius;
 
 Estratocúmulos fragmentados; base 2 500 píes, cima 8 000 pies sobre el nivel del terreno;
 
@@ -8638,6 +8684,22 @@ Estratocúmulos fragmentados; base 2 500 píes, cima 8 000 pies sobre el nivel d
 Temperatura de la superficie 15 grados Celsius; y estado del mar 5 metros;
 
 Ninguna.
+
+Sección II:
+
+Sistemas de presión:
+
+Vientos y temperatura:
+
+Nubes:
+
+Nivel de congelación:
+
+QNH mínimo:
+
+Mar:
+
+Cenizas volcánicas:
 
 * Lugar ficticio.
 
@@ -16243,7 +16305,7 @@ CONSIDERANDO (6): Que el Departamento de Asesoría Legal en esta fecha emitió D
 
 DEROGAR la RAC 12 BÚSQUEDA Y SALVAMENTO SAR, aprobada por la entonces Dirección General de Aeronáutica Civil, mediante Resolución de fecha tres (03) de septiembre de dos mil ocho (2008). TERCERO: La RAC 12 BÚSQUEDA Y SALVAMENTO SAR, entrará en vigencia una vez haya sido publicada la presente Resolución en “LA GACETA” Diario Oficial de la República de Honduras,y consecuentemente haya sido Informado a los operadores a través del Servido de Navegación Aeronáutica AIS dependiente del Departamento de Navegación Aérea y publicado su contenido en la página oficial de la Agencia Hondureña de Aeronáutica Civil www.ahac.gob.hn. PUBLÍQUESE Y COMUNÍQUESE.
 
-LIC. WILFREDO LOBO REYES DIRECTOR GENERAL ABOG. EMILIO HERNÁNDEZ HÉRCULES SECRETARIO ADMINISTRATIVO 62 62 62 62 62 La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 31 DE OCTUBRE DEL 2016 No. 34,174 REGULACION DE AERONAUTICA CIVIL RAC - 12 UNIDADES DE MEDIDA QUE SE EMPLEARAN EN BUSQUEDA Y SALVAMENTO SAR 31 Agosto 2016 Junio de 2016 62 62 62 62 62 La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 31 DE OCTUBRE DEL 2016 No. 34,174 Control de Firmas 62 62 62 62 62 La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 31 DE OCTUBRE DEL 2016 No. 34,174 Preámbulo El RAC 12 “Búsqueda y Salvamento”, Edición inicial, fue emitido febrero 2008 conteniendo regulaciones de conformidad con las normas y métodos recomendados internacionales consignados en el Anexo 12 al Convenio sobre Aviación Civil Internacional, en mayo 1950.
+LIC. WILFREDO LOBO REYES DIRECTOR GENERAL ABOG. EMILIO HERNÁNDEZ HÉRCULES SECRETARIO ADMINISTRATIVO 62 62 62 62 62 La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 31 DE OCTUBRE DEL 2016 No. 34,174 REGULACION DE AERONAUTICA CIVIL RAC - 12 UNIDADES DE MEDIDA QUE SE EMPLEARAN EN BUSQUEDA Y SALVAMENTO LAS OPERACIONES AEREAS Y TERRESTRES SAR 31 Agosto 2016 Junio de 2016 62 62 62 62 62 La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 31 DE OCTUBRE DEL 2016 No. 34,174 Control de Firmas 62 62 62 62 62 La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 31 DE OCTUBRE DEL 2016 No. 34,174 Preámbulo El RAC 12 “Búsqueda y Salvamento”, Edición inicial, fue emitido febrero 2008 conteniendo regulaciones de conformidad con las normas y métodos recomendados internacionales consignados en el Anexo 12 al Convenio sobre Aviación Civil Internacional, en mayo 1950.
 
 En fiel cumplimiento con los compromisos adquiridos por Honduras como Estado contratante del Convenio Internacional de Aviación Civil conocido como Convenio de Chicago, aprobado por Honduras mediante el Decreto Legislativo No. 89 del 18 de febrero de 1953 se emite el presente RAC 12 “Búsqueda y Salvamento” cumpliendo así con las normas y métodos recomendados relativos a la elaboración de las cartas aeronáuticas.
 

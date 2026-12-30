@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1807-2015"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 37016
 gaceta_fecha: "2025-12-11"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37016 (2025-12-11)|La Gaceta 37016]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37016 (2025-12-11) - Personalidad jurídica agua Piedra Parada|La Gaceta 37016]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 1807-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251211-37016/download"
@@ -21,7 +21,7 @@ huella: "ba75b05b45b6e850"
 | Tipo de acto | Resolución |
 | Número | 1807-2015 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37016 (2025-12-11)\|La Gaceta 37016]] del 2025-12-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37016 (2025-12-11) - Personalidad jurídica agua Piedra Parada\|La Gaceta 37016]] del 2025-12-11 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1807-2015 |
 

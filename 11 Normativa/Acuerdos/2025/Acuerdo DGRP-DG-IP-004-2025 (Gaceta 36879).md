@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DGRP-DG-IP-004-2025"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 36879
 gaceta_fecha: "2025-07-02"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36879 (2025-07-02)|La Gaceta 36879]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36879 (2025-07-02) - Educación Virtual en Nivel Medio +3|La Gaceta 36879]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo No. DGRP-DG-IP-004-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250702-36879/download"
@@ -21,7 +21,7 @@ huella: "7992d7eef2ee7a77"
 | Tipo de acto | Acuerdo |
 | Número | DGRP-DG-IP-004-2025 |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36879 (2025-07-02)\|La Gaceta 36879]] del 2025-07-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36879 (2025-07-02) - Educación Virtual en Nivel Medio +3\|La Gaceta 36879]] del 2025-07-02 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. DGRP-DG-IP-004-2025 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 455-2016"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34197
 gaceta_fecha: "2016-11-26"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34197 (2016-11-26)|La Gaceta 34197]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34197 (2016-11-26) - Reglamento de Amnistía del IHSS +7|La Gaceta 34197]]"
 paginas: "A. 8 - 9"
 sumario: "Decreto No. 143-2016; PODER EJECUTIVO: Decreto Ejecutivo Número 011-2016, 085-2016; SECRETARÍA DE FINANZAS: Acuerdos Nos. 455-2016, 468, 487; INSTITUTO HONDUREÑO DE SEGURIDAD SOCIAL: CertificaciónECONÓMICO SECRETARÍA DE DESARROLLO: Acuerdo No. 121-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161126-34197/download"
@@ -21,7 +21,7 @@ huella: "f552985881523103"
 | Tipo de acto | Acuerdo |
 | Número | 455-2016 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34197 (2016-11-26)\|La Gaceta 34197]] del 2016-11-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34197 (2016-11-26) - Reglamento de Amnistía del IHSS +7\|La Gaceta 34197]] del 2016-11-26 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Decreto No. 143-2016; PODER EJECUTIVO: Decreto Ejecutivo Número 011-2016, 085-2016; SECRETARÍA DE FINANZAS: Acuerdos Nos. 455-2016, 468, 487; INSTITUTO HONDUREÑO DE SEGURIDAD SOCIAL: CertificaciónECONÓMICO SECRETARÍA DE DESARROLLO: Acuerdo No. 121-2016 |
 

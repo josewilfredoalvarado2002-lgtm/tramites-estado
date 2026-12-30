@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 011-2016"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 34272
 gaceta_fecha: "2017-02-22"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34272 (2017-02-22)|La Gaceta 34272]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34272 (2017-02-22) - Reglamento de Antecedentes Policiales +3|La Gaceta 34272]]"
 paginas: "A. 47 - 51"
 sumario: "Acuerdo Ejecutivo 011-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170222-34272/download"
@@ -21,7 +21,7 @@ huella: "471d52d0bd9807f9"
 | Tipo de acto | Acuerdo |
 | Número | 011-2016 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34272 (2017-02-22)\|La Gaceta 34272]] del 2017-02-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34272 (2017-02-22) - Reglamento de Antecedentes Policiales +3\|La Gaceta 34272]] del 2017-02-22 |
 | Páginas | A. 47 - 51 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 011-2016 |
 

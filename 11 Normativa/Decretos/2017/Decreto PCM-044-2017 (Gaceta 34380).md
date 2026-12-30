@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-044-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34380
 gaceta_fecha: "2017-07-03"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34380 (2017-07-03)|La Gaceta 34380]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34380 (2017-07-03) - Ley de Alimentación Escolar +5|La Gaceta 34380]]"
 paginas: "A. 18 - 23"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170703-34380/download"
@@ -21,7 +21,7 @@ huella: "580e837ede08ca8f"
 | Tipo de acto | Decreto |
 | Número | PCM-044-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34380 (2017-07-03)\|La Gaceta 34380]] del 2017-07-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34380 (2017-07-03) - Ley de Alimentación Escolar +5\|La Gaceta 34380]] del 2017-07-03 |
 | Páginas | A. 18 - 23 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 40-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36330
 gaceta_fecha: "2023-09-09"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36330 (2023-09-09)|La Gaceta 36330]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36330 (2023-09-09) - Emergencia Sanitaria 2023|La Gaceta 36330]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número PCM 40-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230909-36330/download"
@@ -21,7 +21,7 @@ huella: "e96a00eb38c767d8"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36330 (2023-09-09)\|La Gaceta 36330]] del 2023-09-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36330 (2023-09-09) - Emergencia Sanitaria 2023\|La Gaceta 36330]] del 2023-09-09 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 40-2023 |
 

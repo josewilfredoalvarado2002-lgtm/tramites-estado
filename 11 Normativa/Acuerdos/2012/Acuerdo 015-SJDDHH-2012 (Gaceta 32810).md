@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 015-SJDDHH-2012"
 emisor: "Secretaría de Estado en los Despachos de Justicia y Derechos Humanos"
 gaceta_numero: 32810
 gaceta_fecha: "2012-05-03"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32810 (2012-05-03)|La Gaceta 32810]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32810 (2012-05-03) - Indultos +5|La Gaceta 32810]]"
 paginas: "A. 4"
 sumario: "Acuerdos Ejecutivos Números 012-SJDDHH-2012, 013-SJDDHH-2012, 014-SJDDHH-2011, 015-SJDDHH-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120503-32810/download"
@@ -21,7 +21,7 @@ huella: "43fef396b82e5981"
 | Tipo de acto | Acuerdo |
 | Número | 015-SJDDHH-2012 |
 | Emisor | Secretaría de Estado en los Despachos de Justicia y Derechos Humanos |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32810 (2012-05-03)\|La Gaceta 32810]] del 2012-05-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32810 (2012-05-03) - Indultos +5\|La Gaceta 32810]] del 2012-05-03 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números 012-SJDDHH-2012, 013-SJDDHH-2012, 014-SJDDHH-2011, 015-SJDDHH-2012. |
 

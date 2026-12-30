@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-60-2021"
 emisor: "COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA-CREE"
 gaceta_numero: 35775
 gaceta_fecha: "2021-11-18"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35775 (2021-11-18)|La Gaceta 35775]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35775 (2021-11-18) - Norma Técnica de Potencia Firme +1|La Gaceta 35775]]"
 paginas: "A. 1 - 18"
 sumario: "Acuerdo CREE-60-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211118-35775/download"
@@ -21,7 +21,7 @@ huella: "90e6acca990d7fc9"
 | Tipo de acto | Acuerdo |
 | Número | CREE-60-2021 |
 | Emisor | COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA-CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35775 (2021-11-18)\|La Gaceta 35775]] del 2021-11-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35775 (2021-11-18) - Norma Técnica de Potencia Firme +1\|La Gaceta 35775]] del 2021-11-18 |
 | Páginas | A. 1 - 18 |
 | Según el sumario de La Gaceta | Acuerdo CREE-60-2021 |
 

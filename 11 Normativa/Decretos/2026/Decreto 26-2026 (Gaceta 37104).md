@@ -6,7 +6,7 @@ titulo: "DECRETO No. 26-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37104
 gaceta_fecha: "2026-03-26"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37104 (2026-03-26)|La Gaceta 37104]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37104 (2026-03-26) - Condecoración Gran Cruz con Placa de Oro +2|La Gaceta 37104]]"
 paginas: "A. 3 - 5"
 sumario: "Decretos Nos. 25-2026, 26-2026, 27-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260326-37104/download"
@@ -21,7 +21,7 @@ huella: "34deb8b8e90c9d2a"
 | Tipo de acto | Decreto |
 | Número | 26-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37104 (2026-03-26)\|La Gaceta 37104]] del 2026-03-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37104 (2026-03-26) - Condecoración Gran Cruz con Placa de Oro +2\|La Gaceta 37104]] del 2026-03-26 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | Decretos Nos. 25-2026, 26-2026, 27-2026 |
 

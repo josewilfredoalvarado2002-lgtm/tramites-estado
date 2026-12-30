@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 002-2018"
 emisor: "Secretaría de Recursos Naturales, Ambiente y Minas"
 gaceta_numero: 34650
 gaceta_fecha: "2018-05-26"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34650 (2018-05-26)|La Gaceta 34650]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34650 (2018-05-26) - Gastos de representación 2018 +1|La Gaceta 34650]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ejecutivo No. 002-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180526-34650/download"
@@ -21,7 +21,7 @@ huella: "7ea590dafbc5b9dc"
 | Tipo de acto | Acuerdo |
 | Número | 002-2018 |
 | Emisor | Secretaría de Recursos Naturales, Ambiente y Minas |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34650 (2018-05-26)\|La Gaceta 34650]] del 2018-05-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34650 (2018-05-26) - Gastos de representación 2018 +1\|La Gaceta 34650]] del 2018-05-26 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 002-2018 |
 

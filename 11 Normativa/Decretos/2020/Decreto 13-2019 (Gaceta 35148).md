@@ -6,7 +6,7 @@ titulo: "DECRETO No. 13-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35148
 gaceta_fecha: "2020-01-14"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35148 (2020-01-14)|La Gaceta 35148]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35148 (2020-01-14) - Normativa Bono Vida Mejor, dominio urbano +1|La Gaceta 35148]]"
 paginas: "A. 25 - 28"
 sumario: "Decreto No. 13-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200114-35148/download"
@@ -21,7 +21,7 @@ huella: "020c063e8da6fbb0"
 | Tipo de acto | Decreto |
 | Número | 13-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35148 (2020-01-14)\|La Gaceta 35148]] del 2020-01-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35148 (2020-01-14) - Normativa Bono Vida Mejor, dominio urbano +1\|La Gaceta 35148]] del 2020-01-14 |
 | Páginas | A. 25 - 28 |
 | Según el sumario de La Gaceta | Decreto No. 13-2019 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 32-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33088
 gaceta_fecha: "2013-04-02"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33088 (2013-04-02)|La Gaceta 33088]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33088 (2013-04-02) - Ley General de Minería +1|La Gaceta 33088]]"
 paginas: "A. 24"
 sumario: "Decreta: LEY GENERAL DE MINERÍA.Decreto No. 32-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130402-33088/download"
@@ -21,7 +21,7 @@ huella: "2b95d12b289e5727"
 | Tipo de acto | Decreto |
 | Número | 32-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33088 (2013-04-02)\|La Gaceta 33088]] del 2013-04-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33088 (2013-04-02) - Ley General de Minería +1\|La Gaceta 33088]] del 2013-04-02 |
 | Páginas | A. 24 |
 | Según el sumario de La Gaceta | Decreta: LEY GENERAL DE MINERÍA.Decreto No. 32-2013. |
 

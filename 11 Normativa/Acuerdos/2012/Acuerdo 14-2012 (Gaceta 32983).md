@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 14-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32983
 gaceta_fecha: "2012-11-24"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32983 (2012-11-24)|La Gaceta 32983]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32983 (2012-11-24) - Certificación de áreas forestales privadas +2|La Gaceta 32983]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos.: 14-2012 y 17-2012.Sección “B” Pág. 67 y 68. 065-2012, 066-2012, 067-2012 y 068-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121124-32983/download"
@@ -21,7 +21,7 @@ huella: "05c40762f83f42e0"
 | Tipo de acto | Acuerdo |
 | Número | 14-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32983 (2012-11-24)\|La Gaceta 32983]] del 2012-11-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32983 (2012-11-24) - Certificación de áreas forestales privadas +2\|La Gaceta 32983]] del 2012-11-24 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 14-2012 y 17-2012.Sección “B” Pág. 67 y 68. 065-2012, 066-2012, 067-2012 y 068-2012. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-031-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32602
 gaceta_fecha: "2011-08-24"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32602 (2011-08-24)|La Gaceta 32602]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32602 (2011-08-24) - Expropiaciones de asentamientos humanos (4)|La Gaceta 32602]]"
 paginas: "A. 3 - 5"
 sumario: "Decretos Nos.: PCM-030-2011, PCM-031-2011, PCM-032-2011 yPCM-033-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110824-32602/download"
@@ -21,7 +21,7 @@ huella: "58ba741cafa892ca"
 | Tipo de acto | Decreto |
 | Número | PCM-031-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32602 (2011-08-24)\|La Gaceta 32602]] del 2011-08-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32602 (2011-08-24) - Expropiaciones de asentamientos humanos (4)\|La Gaceta 32602]] del 2011-08-24 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | Decretos Nos.: PCM-030-2011, PCM-031-2011, PCM-032-2011 yPCM-033-2011. |
 

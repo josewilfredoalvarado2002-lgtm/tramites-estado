@@ -6,7 +6,7 @@ titulo: "ACUERDO-ONCAE-003-2019"
 emisor: "OFICINA NORMATIVA DE CONTRATACIÓN Y ADQUISICIONES DEL ESTADO"
 gaceta_numero: 34957
 gaceta_fecha: "2019-05-30"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34957 (2019-05-30)|La Gaceta 34957]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34957 (2019-05-30) - Delegación de funciones en la ONCAE +3|La Gaceta 34957]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo-ONCAE-003-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190530-34957/download"
@@ -21,7 +21,7 @@ huella: "f9cc034eb6adbe09"
 | Tipo de acto | Acuerdo |
 | Número | ONCAE-003-2019 |
 | Emisor | OFICINA NORMATIVA DE CONTRATACIÓN Y ADQUISICIONES DEL ESTADO |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34957 (2019-05-30)\|La Gaceta 34957]] del 2019-05-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34957 (2019-05-30) - Delegación de funciones en la ONCAE +3\|La Gaceta 34957]] del 2019-05-30 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo-ONCAE-003-2019 |
 

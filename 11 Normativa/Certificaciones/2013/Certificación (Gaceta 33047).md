@@ -6,7 +6,7 @@ titulo: "CERTIFICACION"
 emisor: "No consta en la fuente"
 gaceta_numero: 33047
 gaceta_fecha: "2013-02-09"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33047 (2013-02-09)|La Gaceta 33047]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33047 (2013-02-09) - Acuerdo de Cooperación en Turismo con Belice +1|La Gaceta 33047]]"
 paginas: "A. 2 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130209-33047/download"
@@ -21,7 +21,7 @@ huella: "47bd1e9b501aedc7"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33047 (2013-02-09)\|La Gaceta 33047]] del 2013-02-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33047 (2013-02-09) - Acuerdo de Cooperación en Turismo con Belice +1\|La Gaceta 33047]] del 2013-02-09 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

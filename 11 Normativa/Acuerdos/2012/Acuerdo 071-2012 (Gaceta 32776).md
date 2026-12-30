@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 071-2012"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32776
 gaceta_fecha: "2012-03-19"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32776 (2012-03-19)|La Gaceta 32776]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32776 (2012-03-19) - Préstamo con Corea y su Eximbank +8|La Gaceta 32776]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 071-2012. 202.Acuerdos Ejecutivos Nos.: 086, 087, 088,091, 1723."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120319-32776/download"
@@ -21,7 +21,7 @@ huella: "43b64c6f93cfbb32"
 | Tipo de acto | Acuerdo |
 | Número | 071-2012 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32776 (2012-03-19)\|La Gaceta 32776]] del 2012-03-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32776 (2012-03-19) - Préstamo con Corea y su Eximbank +8\|La Gaceta 32776]] del 2012-03-19 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 071-2012. 202.Acuerdos Ejecutivos Nos.: 086, 087, 088,091, 1723. |
 

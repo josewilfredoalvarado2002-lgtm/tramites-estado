@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-039-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35561
 gaceta_fecha: "2021-04-04"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35561 (2021-04-04)|La Gaceta 35561]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35561 (2021-04-04) - Prórroga de restricción de derechos|La Gaceta 35561]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-039-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210404-35561/download"
@@ -21,7 +21,7 @@ huella: "58327c2383688ad6"
 | Tipo de acto | Decreto |
 | Número | PCM-039-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35561 (2021-04-04)\|La Gaceta 35561]] del 2021-04-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35561 (2021-04-04) - Prórroga de restricción de derechos\|La Gaceta 35561]] del 2021-04-04 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-039-2021 |
 

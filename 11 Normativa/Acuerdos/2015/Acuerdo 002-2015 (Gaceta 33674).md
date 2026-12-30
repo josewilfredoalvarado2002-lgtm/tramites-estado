@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 002-2015"
 emisor: "SECRETARÍA DE ESTADO EN LOSDESPACHOS DEDERECHOS HUMANOS, JUSTICIA, GOBERNACIÓNY DESCENTRALIZACIÓN"
 gaceta_numero: 33674
 gaceta_fecha: "2015-03-05"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33674 (2015-03-05)|La Gaceta 33674]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33674 (2015-03-05) - Nombramiento de Asesor Presidencial +1|La Gaceta 33674]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdos Nos. 85-A-2014,002-2015Acuerda: Delegar al Comandante General del Cuerpo de Bomberos la facultad de realizar la Licitación Privada Nacional No. HBCBH 001/2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150305-33674/download"
@@ -21,7 +21,7 @@ huella: "f4e61b918a1e2236"
 | Tipo de acto | Acuerdo |
 | Número | 002-2015 |
 | Emisor | SECRETARÍA DE ESTADO EN LOSDESPACHOS DEDERECHOS HUMANOS, JUSTICIA, GOBERNACIÓNY DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33674 (2015-03-05)\|La Gaceta 33674]] del 2015-03-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33674 (2015-03-05) - Nombramiento de Asesor Presidencial +1\|La Gaceta 33674]] del 2015-03-05 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 85-A-2014,002-2015Acuerda: Delegar al Comandante General del Cuerpo de Bomberos la facultad de realizar la Licitación Privada Nacional No. HBCBH 001/2015. |
 

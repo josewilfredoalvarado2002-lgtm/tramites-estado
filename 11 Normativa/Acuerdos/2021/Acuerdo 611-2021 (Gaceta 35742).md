@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 611-2021"
 emisor: "SECRETARIA DE FINANZAS"
 gaceta_numero: 35742
 gaceta_fecha: "2021-10-09"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35742 (2021-10-09)|La Gaceta 35742]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35742 (2021-10-09) - Traslado de plazas a INSEP +1|La Gaceta 35742]]"
 paginas: "A. 1 - 14"
 sumario: "Acuerdo No. 611-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211009-35742/download"
@@ -21,7 +21,7 @@ huella: "3eb069564fb9586d"
 | Tipo de acto | Acuerdo |
 | Número | 611-2021 |
 | Emisor | SECRETARIA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35742 (2021-10-09)\|La Gaceta 35742]] del 2021-10-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35742 (2021-10-09) - Traslado de plazas a INSEP +1\|La Gaceta 35742]] del 2021-10-09 |
 | Páginas | A. 1 - 14 |
 | Según el sumario de La Gaceta | Acuerdo No. 611-2021 |
 

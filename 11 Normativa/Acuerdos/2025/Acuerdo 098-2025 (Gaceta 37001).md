@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 098-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 37001
 gaceta_fecha: "2025-11-24"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37001 (2025-11-24)|La Gaceta 37001]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37001 (2025-11-24) - Zonas de Protección Forestal, El Junco (3)|La Gaceta 37001]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo No. 098-2025, AcuerdoInstitucional No. ICF-103-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251124-37001/download"
@@ -21,7 +21,7 @@ huella: "8008ea0be4f88c46"
 | Tipo de acto | Acuerdo |
 | Número | 098-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37001 (2025-11-24)\|La Gaceta 37001]] del 2025-11-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37001 (2025-11-24) - Zonas de Protección Forestal, El Junco (3)\|La Gaceta 37001]] del 2025-11-24 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 098-2025, AcuerdoInstitucional No. ICF-103-2025 |
 

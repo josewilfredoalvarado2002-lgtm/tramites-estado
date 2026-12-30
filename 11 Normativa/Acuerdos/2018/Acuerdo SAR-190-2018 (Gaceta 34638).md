@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAR-190-2018"
 emisor: "SERVICIO DE ADMINISTRACIÓN DE RENTAS"
 gaceta_numero: 34638
 gaceta_fecha: "2018-05-12"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34638 (2018-05-12)|La Gaceta 34638]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34638 (2018-05-12) - Préstamo de la Alcaldía de Comayagua +2|La Gaceta 34638]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo No. SAR-190-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180512-34638/download"
@@ -21,7 +21,7 @@ huella: "81fcafc46ded4b0f"
 | Tipo de acto | Acuerdo |
 | Número | SAR-190-2018 |
 | Emisor | SERVICIO DE ADMINISTRACIÓN DE RENTAS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34638 (2018-05-12)\|La Gaceta 34638]] del 2018-05-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34638 (2018-05-12) - Préstamo de la Alcaldía de Comayagua +2\|La Gaceta 34638]] del 2018-05-12 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. SAR-190-2018 |
 

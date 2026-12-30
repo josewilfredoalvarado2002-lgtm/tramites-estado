@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 034-A-2010"
 emisor: "No consta en la fuente"
 gaceta_numero: 32657
 gaceta_fecha: "2011-11-01"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32657 (2011-11-01)|La Gaceta 32657]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32657 (2011-11-01) - Compra de equipo médico para Defensa +3|La Gaceta 32657]]"
 paginas: "A. 1"
 sumario: "Acuerdo Ejecutivo No. 034-A-2010.SECRETARÍA DE ESTADO EN ELDESPACHO DEL INTERIOR Y POBLACIÓN: Acuerdos Nos.: 025-2011, 026-2011,015-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111101-32657/download"
@@ -21,7 +21,7 @@ huella: "49e23ef37737ffaa"
 | Tipo de acto | Acuerdo |
 | Número | 034-A-2010 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32657 (2011-11-01)\|La Gaceta 32657]] del 2011-11-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32657 (2011-11-01) - Compra de equipo médico para Defensa +3\|La Gaceta 32657]] del 2011-11-01 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 034-A-2010.SECRETARÍA DE ESTADO EN ELDESPACHO DEL INTERIOR Y POBLACIÓN: Acuerdos Nos.: 025-2011, 026-2011,015-2011. |
 

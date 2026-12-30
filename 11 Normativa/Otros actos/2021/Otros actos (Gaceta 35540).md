@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 35540
 gaceta_fecha: "2021-03-10"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35540 (2021-03-10)|La Gaceta 35540]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35540 (2021-03-10) - Reforma Decreto PCM-136-2020, bono +1|La Gaceta 35540]]"
 paginas: "A. 1 - 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210310-35540/download"
@@ -21,7 +21,7 @@ huella: "7973b0347a3d20d8"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35540 (2021-03-10)\|La Gaceta 35540]] del 2021-03-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35540 (2021-03-10) - Reforma Decreto PCM-136-2020, bono +1\|La Gaceta 35540]] del 2021-03-10 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Superintendencia de Alianza Público Privada"
 gaceta_numero: 35627
 gaceta_fecha: "2021-06-14"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35627 (2021-06-14)|La Gaceta 35627]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35627 (2021-06-14) - Recurso de Empresa Energía Honduras +1|La Gaceta 35627]]"
 paginas: "A. 1 - 3"
 sumario: "Certificación del Acuerdo número 02-RCAPP-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210614-35627/download"
@@ -21,7 +21,7 @@ huella: "7b9d6a13d295238f"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Superintendencia de Alianza Público Privada |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35627 (2021-06-14)\|La Gaceta 35627]] del 2021-06-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35627 (2021-06-14) - Recurso de Empresa Energía Honduras +1\|La Gaceta 35627]] del 2021-06-14 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Certificación del Acuerdo número 02-RCAPP-2021 |
 

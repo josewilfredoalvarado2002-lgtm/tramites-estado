@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Acuerdo número: 486; INSTITUTO HONDURE
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34395
 gaceta_fecha: "2017-07-20"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34395 (2017-07-20)|La Gaceta 34395]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34395 (2017-07-20) - Delegación en Control de Franquicias|La Gaceta 34395]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo número: 486; INSTITUTO HONDUREÑO DE TURISMO: Acuerdo No. 45-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170720-34395/download"
-extraido: "2026-11-15"
-huella: "6c3aa8d5f903c001"
+extraido: "2026-12-28"
+huella: "035e66db60253d44"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo número: 486; INSTITUTO HONDUREÑO DE TURISMO: Acuerdo No. 45-2017
@@ -21,13 +21,13 @@ huella: "6c3aa8d5f903c001"
 | Tipo de acto | Acuerdo |
 | Número | 45-2017 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34395 (2017-07-20)\|La Gaceta 34395]] del 2017-07-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34395 (2017-07-20) - Delegación en Control de Franquicias\|La Gaceta 34395]] del 2017-07-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo número: 486; INSTITUTO HONDUREÑO DE TURISMO: Acuerdo No. 45-2017 |
 
 ## Texto
 
-Acuerdo número: 486 Tegucigalpa, M.D.C., 07 de julio de 2017 EL SECRETARIO DE ESTADO EN EL DESPACHO DE FINANZAS
+Secretaría de Finanzas Acuerdo número: 486 Tegucigalpa, M.D.C., 07 de julio de 2017 EL SECRETARIO DE ESTADO EN EL DESPACHO DE FINANZAS
 
 CONSIDERANDO: Que los Secretarios de Estado son colaboradores del Presidente de la República en la orientación, coordinación, dirección y supervisión de los órganos y entidades de la administración pública nacional, en el área de su competencia.
 
@@ -89,11 +89,19 @@ COMUNÍQUESE Y PUBLÍQUESE ERNIE EMILIO SILVESTRI THOMPSON DIRECTOR DEL INSTITUT
 
 CENTROS DE DISTRIBUCIÓN:
 
-SAN PEDRO SULA
+SAN PEDRO SULA LA CEIBA CHOLUTECA
 
 Salida a Puerto Cortés, Centro Comercial, “Los Castaños”. Teléfono: 25519910.
 
-La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus clientes el servicio en versión digital a nivel nacional e internacional en su página web www.lagaceta.hn Para mayor información llamar al Tel.: 2230-1339 o al correo: gacetadigitalhn@gmail.com Contamos con:
+La Ceiba, Atlántida, barrio Solares Nuevos, Ave.
+
+Colón, edificio Pina, 2a. planta, Aptos. A-8 y A-9, Tel.: 443-4484 Choluteca, Choluteca, barrio La Esperanza, calle, barrio La Esperanza, calle, principal, costado Oeste, del Campo AGACH, Tel.: 782-0881 La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus clientes el servicio en versión digital a nivel nacional e internacional en su página web www.lagaceta.hn Para mayor información llamar al Tel.: 2230-1339 o al correo: gacetadigitalhn@gmail.com Contamos con:
+
+1. Suscripción por seis meses Lps. 1,000.00
+
+2. Suscripción por 1 año Lps. 2,000.00
+
+3. Servicio de consulta en línea.
 
 ## Fuente
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 227-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37283
 gaceta_fecha: "2026-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37283 (2026-10-31)|La Gaceta 37283]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37283 (2026-10-31) - Reforma Ley de Privación de Dominio +2|La Gaceta 37283]]"
 paginas: "A. 1 - 5"
 sumario: "Decretos Nos. 227-2026, 263-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261031-37283/download"
@@ -21,7 +21,7 @@ huella: "8bf71ab1ddcbb472"
 | Tipo de acto | Decreto |
 | Número | 227-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37283 (2026-10-31)\|La Gaceta 37283]] del 2026-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37283 (2026-10-31) - Reforma Ley de Privación de Dominio +2\|La Gaceta 37283]] del 2026-10-31 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decretos Nos. 227-2026, 263-2026 |
 

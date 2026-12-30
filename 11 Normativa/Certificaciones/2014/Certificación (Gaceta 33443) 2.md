@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33443
 gaceta_fecha: "2014-06-03"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33443 (2014-06-03)|La Gaceta 33443]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33443 (2014-06-03) - Supervisión Boulevard Fuerzas Armadas +2|La Gaceta 33443]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140603-33443/download"
@@ -21,7 +21,7 @@ huella: "e3614f5aab19c302"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33443 (2014-06-03)\|La Gaceta 33443]] del 2014-06-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33443 (2014-06-03) - Supervisión Boulevard Fuerzas Armadas +2\|La Gaceta 33443]] del 2014-06-03 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

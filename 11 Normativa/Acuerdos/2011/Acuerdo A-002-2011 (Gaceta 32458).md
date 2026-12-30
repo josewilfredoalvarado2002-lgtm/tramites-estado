@@ -6,7 +6,7 @@ titulo: "ACUERDO No. A-002-2011"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 32458
 gaceta_fecha: "2011-03-04"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32458 (2011-03-04)|La Gaceta 32458]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32458 (2011-03-04) - Contrato de energía proyecto Morja +1|La Gaceta 32458]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo No. A-002-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110304-32458-2/download"
@@ -21,7 +21,7 @@ huella: "4bb68357b1313426"
 | Tipo de acto | Acuerdo |
 | Número | A-002-2011 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32458 (2011-03-04)\|La Gaceta 32458]] del 2011-03-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32458 (2011-03-04) - Contrato de energía proyecto Morja +1\|La Gaceta 32458]] del 2011-03-04 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. A-002-2011. |
 

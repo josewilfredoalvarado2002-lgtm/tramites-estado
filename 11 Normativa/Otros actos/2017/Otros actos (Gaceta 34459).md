@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. 182-2017.; Resolución No. 
 emisor: "SECRETARÍA DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34459
 gaceta_fecha: "2017-10-05"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34459 (2017-10-05)|La Gaceta 34459]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34459 (2017-10-05) - Delegación en Secretaría General|La Gaceta 34459]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 182-2017.; Resolución No. 1425-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171005-34459/download"
-extraido: "2026-11-15"
-huella: "9e35a55c780964c2"
+extraido: "2026-12-28"
+huella: "aadf8b1f4f53a7de"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo No. 182-2017.; Resolución No. 1425-2015.
@@ -21,13 +21,13 @@ huella: "9e35a55c780964c2"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34459 (2017-10-05)\|La Gaceta 34459]] del 2017-10-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34459 (2017-10-05) - Delegación en Secretaría General\|La Gaceta 34459]] del 2017-10-05 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 182-2017.; Resolución No. 1425-2015. |
 
 ## Texto
 
-y Ganadería acuerdo No. 182-2017 Tegucigalpa, M.D.C., 28 de septiembre del año 2017 SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA SENASA
+Secretaría de Agricultura y Ganadería acuerdo No. 182-2017 Tegucigalpa, M.D.C., 28 de septiembre del año 2017 SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA SENASA
 
 CONSIDERANDO: Que mediante la Ley General de la Administración Pública el Artículo 3 enuncia: “La creación modificación o suspensión de los órganos de la administración Pública incluyendo las desconcentradas y las instituciones descentralizadas, solamente se pueden hacer previa definición del fin público a satisfacer cuando se acredite su factibilidad económica-administrativa, considerando el costo de su funcionamiento, el rendimiento especializado o el ahorro previsto”.
 

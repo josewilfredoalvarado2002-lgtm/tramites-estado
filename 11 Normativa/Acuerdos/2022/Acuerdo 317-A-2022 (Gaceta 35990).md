@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 317-A-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35990
 gaceta_fecha: "2022-08-01"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35990 (2022-08-01)|La Gaceta 35990]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35990 (2022-08-01) - Nombramiento de Secretaria de Estado +6|La Gaceta 35990]]"
 paginas: "A. 1"
 sumario: "Acuerdos Ejecutivos Nos. 317-A-2022, 21-2022, 68-2022, 71-2022, 72-2022, 75-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220801-35990/download"
@@ -21,7 +21,7 @@ huella: "fb97fbe93b3faefe"
 | Tipo de acto | Acuerdo |
 | Número | 317-A-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35990 (2022-08-01)\|La Gaceta 35990]] del 2022-08-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35990 (2022-08-01) - Nombramiento de Secretaria de Estado +6\|La Gaceta 35990]] del 2022-08-01 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 317-A-2022, 21-2022, 68-2022, 71-2022, 72-2022, 75-2022 |
 

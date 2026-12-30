@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Universidad Pedagógica Nacional Francisco Morazán"
 gaceta_numero: 35013
 gaceta_fecha: "2019-08-03"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35013 (2019-08-03)|La Gaceta 35013]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35013 (2019-08-03) - Reglamento de Renta de Locales de la UPNFM +1|La Gaceta 35013]]"
 paginas: "A. 1 - 6"
 sumario: "Certificación del Acuerdo CSU 023-2018 del Acta CSU 008-2018 y certificación del Acuerdo CSU 025-2018 del Acta CSU 009-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190803-35013/download"
@@ -21,7 +21,7 @@ huella: "c72d4ee9ed435a40"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Universidad Pedagógica Nacional Francisco Morazán |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35013 (2019-08-03)\|La Gaceta 35013]] del 2019-08-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35013 (2019-08-03) - Reglamento de Renta de Locales de la UPNFM +1\|La Gaceta 35013]] del 2019-08-03 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Certificación del Acuerdo CSU 023-2018 del Acta CSU 008-2018 y certificación del Acuerdo CSU 025-2018 del Acta CSU 009-2018 |
 

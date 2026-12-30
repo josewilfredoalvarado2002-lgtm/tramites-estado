@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 168-2016"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34014
 gaceta_fecha: "2016-04-22"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34014 (2016-04-22)|La Gaceta 34014]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34014 (2016-04-22) - Contratación de Fitch Ratings|La Gaceta 34014]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial Número 168-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160422-34014/download"
@@ -21,7 +21,7 @@ huella: "508361440434e037"
 | Tipo de acto | Acuerdo |
 | Número | 168-2016 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34014 (2016-04-22)\|La Gaceta 34014]] del 2016-04-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34014 (2016-04-22) - Contratación de Fitch Ratings\|La Gaceta 34014]] del 2016-04-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial Número 168-2016. |
 

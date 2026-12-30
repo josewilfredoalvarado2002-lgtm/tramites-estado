@@ -6,7 +6,7 @@ titulo: "ACUERDO No. CNDS-002/2023"
 emisor: "Consejo Nacional de Defensa y Seguridad"
 gaceta_numero: 36253
 gaceta_fecha: "2023-06-13"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36253 (2023-06-13)|La Gaceta 36253]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36253 (2023-06-13) - Clasificación de información reservada +1|La Gaceta 36253]]"
 paginas: "A. 5 - 12"
 sumario: "Acuerdo No. CNDS-002/2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230613-36253/download"
@@ -21,7 +21,7 @@ huella: "fdcc45832250fc65"
 | Tipo de acto | Acuerdo |
 | Número | CNDS-002/2023 |
 | Emisor | Consejo Nacional de Defensa y Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36253 (2023-06-13)\|La Gaceta 36253]] del 2023-06-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36253 (2023-06-13) - Clasificación de información reservada +1\|La Gaceta 36253]] del 2023-06-13 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. CNDS-002/2023 |
 

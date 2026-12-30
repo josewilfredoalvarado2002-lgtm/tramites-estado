@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 073-2021."
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 35574
 gaceta_fecha: "2021-04-17"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35574 (2021-04-17)|La Gaceta 35574]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35574 (2021-04-17) - Clasificación de información reservada +2|La Gaceta 35574]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial número 073-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210417-35574/download"
@@ -21,7 +21,7 @@ huella: "c3d43b0c5399b618"
 | Tipo de acto | Acuerdo |
 | Número | 073-2021 |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35574 (2021-04-17)\|La Gaceta 35574]] del 2021-04-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35574 (2021-04-17) - Clasificación de información reservada +2\|La Gaceta 35574]] del 2021-04-17 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número 073-2021 |
 

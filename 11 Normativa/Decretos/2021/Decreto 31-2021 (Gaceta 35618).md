@@ -6,7 +6,7 @@ titulo: "DECRETO No. 31-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35618
 gaceta_fecha: "2021-06-04"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35618 (2021-06-04)|La Gaceta 35618]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35618 (2021-06-04) - Préstamo BCIE 2271 +2|La Gaceta 35618]]"
 paginas: "A. 1 - 49"
 sumario: "Decreto No. 31-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210604-35618/download"
@@ -21,7 +21,7 @@ huella: "787451f5c64dbfb9"
 | Tipo de acto | Decreto |
 | Número | 31-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35618 (2021-06-04)\|La Gaceta 35618]] del 2021-06-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35618 (2021-06-04) - Préstamo BCIE 2271 +2\|La Gaceta 35618]] del 2021-06-04 |
 | Páginas | A. 1 - 49 |
 | Según el sumario de La Gaceta | Decreto No. 31-2021 |
 

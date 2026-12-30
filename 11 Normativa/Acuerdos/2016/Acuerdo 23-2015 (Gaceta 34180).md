@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 23-2015"
 emisor: "No consta en la fuente"
 gaceta_numero: 34180
 gaceta_fecha: "2016-11-07"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34180 (2016-11-07)|La Gaceta 34180]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34180 (2016-11-07) - Ascensos en Cuerpo de Bomberos +6|La Gaceta 34180]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161107-34180/download"
@@ -21,7 +21,7 @@ huella: "0d55a50a264e0ea1"
 | Tipo de acto | Acuerdo |
 | Número | 23-2015 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34180 (2016-11-07)\|La Gaceta 34180]] del 2016-11-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34180 (2016-11-07) - Ascensos en Cuerpo de Bomberos +6\|La Gaceta 34180]] del 2016-11-07 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

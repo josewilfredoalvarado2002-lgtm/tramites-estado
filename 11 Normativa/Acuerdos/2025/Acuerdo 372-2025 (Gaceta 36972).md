@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 372-2025"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36972
 gaceta_fecha: "2025-10-20"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36972 (2025-10-20)|La Gaceta 36972]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36972 (2025-10-20) - Cortes de cerdo, listado de excepciones +2|La Gaceta 36972]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo Ejecutivo No. SEP-234-2025, Acuerdo Ejecutivo Número 245-2025; SECRETARÍA DE ESTADO EN EL DESPACHO DE FINANZAS: Acuerdo Número 372-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251020-36972/download"
@@ -21,7 +21,7 @@ huella: "8c995411a94c1b3f"
 | Tipo de acto | Acuerdo |
 | Número | 372-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36972 (2025-10-20)\|La Gaceta 36972]] del 2025-10-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36972 (2025-10-20) - Cortes de cerdo, listado de excepciones +2\|La Gaceta 36972]] del 2025-10-20 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. SEP-234-2025, Acuerdo Ejecutivo Número 245-2025; SECRETARÍA DE ESTADO EN EL DESPACHO DE FINANZAS: Acuerdo Número 372-2025 |
 

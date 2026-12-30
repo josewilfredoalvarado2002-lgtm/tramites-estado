@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. 61-2016"
 emisor: "INSTITUTO NACIONAL PENITENCIARIO"
 gaceta_numero: 34144
 gaceta_fecha: "2016-09-22"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34144 (2016-09-22)|La Gaceta 34144]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34144 (2016-09-22) - Autorización al Procurador General|La Gaceta 34144]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 61-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160922-34144/download"
@@ -21,7 +21,7 @@ huella: "226fc08504ee45c2"
 | Tipo de acto | Acuerdo |
 | Número | 61-2016 |
 | Emisor | INSTITUTO NACIONAL PENITENCIARIO |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34144 (2016-09-22)\|La Gaceta 34144]] del 2016-09-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34144 (2016-09-22) - Autorización al Procurador General\|La Gaceta 34144]] del 2016-09-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 61-2016 |
 

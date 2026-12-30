@@ -6,7 +6,7 @@ titulo: "CERTIFICACION"
 emisor: "No consta en la fuente"
 gaceta_numero: 33618
 gaceta_fecha: "2014-12-29"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33618 (2014-12-29)|La Gaceta 33618]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33618 (2014-12-29) - Competencia Imagen País +8|La Gaceta 33618]]"
 paginas: "A. 22 - 24"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141229-33618/download"
@@ -21,7 +21,7 @@ huella: "8d75596cfa562319"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33618 (2014-12-29)\|La Gaceta 33618]] del 2014-12-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33618 (2014-12-29) - Competencia Imagen País +8\|La Gaceta 33618]] del 2014-12-29 |
 | Páginas | A. 22 - 24 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

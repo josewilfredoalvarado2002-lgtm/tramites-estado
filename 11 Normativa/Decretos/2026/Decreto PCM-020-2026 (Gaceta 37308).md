@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 020-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37308
 gaceta_fecha: "2026-11-30"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37308 (2026-11-30)|La Gaceta 37308]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37308 (2026-11-30) - Consejo de Seguridad Alimentaria, CONASAN +1|La Gaceta 37308]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261130-37308/download"
@@ -21,7 +21,7 @@ huella: "862b05e8251fab59"
 | Tipo de acto | Decreto |
 | Número | PCM-020-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37308 (2026-11-30)\|La Gaceta 37308]] del 2026-11-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37308 (2026-11-30) - Consejo de Seguridad Alimentaria, CONASAN +1\|La Gaceta 37308]] del 2026-11-30 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

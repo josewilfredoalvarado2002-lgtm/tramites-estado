@@ -6,12 +6,12 @@ titulo: "DECRETO No. 214-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33050
 gaceta_fecha: "2013-02-13"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33050 (2013-02-13)|La Gaceta 33050]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33050 (2013-02-13) - Ley Especial de Apoyo a la MIPYME +3|La Gaceta 33050]]"
 paginas: "A. 9 - 59"
 sumario: "Decreta: LEY ESPECIAL DE REACTIVACIÓN ECONÓMICA MEDIANTE EL APOYO A LA MICRO, PEQUEÑA Y MEDIANA EMPRESA INCLUYENDO EL SECTOR AGROPECUARIO.Decretos Nos.: 214-2012 y 206-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130213-33050/download"
-extraido: "2026-11-15"
-huella: "c480d5ac5c53cfdf"
+extraido: "2026-12-28"
+huella: "1fdf4cbe167a4248"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 214-2012
@@ -21,7 +21,7 @@ huella: "c480d5ac5c53cfdf"
 | Tipo de acto | Decreto |
 | Número | 214-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33050 (2013-02-13)\|La Gaceta 33050]] del 2013-02-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33050 (2013-02-13) - Ley Especial de Apoyo a la MIPYME +3\|La Gaceta 33050]] del 2013-02-13 |
 | Páginas | A. 9 - 59 |
 | Según el sumario de La Gaceta | Decreta: LEY ESPECIAL DE REACTIVACIÓN ECONÓMICA MEDIANTE EL APOYO A LA MICRO, PEQUEÑA Y MEDIANA EMPRESA INCLUYENDO EL SECTOR AGROPECUARIO.Decretos Nos.: 214-2012 y 206-2012. |
 
@@ -37,7 +37,7 @@ CONSIDERANDO: Que el Estado de Honduras através de la Secretaría de Estado en 
 
 CONSIDERANDO: Que la Empresa Nacional de Energía Eléctrica (ENEE) es la empresa que tiene la función de administrar el suministro de energía eléctrica en el país a través del Sistema Interconectado Nacional (SIN) que está constituido por las líneas de transmisión, centrales hidroeléctricas, líneas de distribución y subestaciones donde se transforma y transporta la energía eléctrica hacia los usuarios. Asimismo, que la Empresa Nacional de Energía Eléctrica (ENEE), actuará como unidad ejecutora para la gerencia y supervisión de los proyectos de electrificación social y rural en Honduras.
 
-CONSIDERANDO: Que como resultado de la Licitación Pública Internacional No. 100-1256/2009 “Construcción de Líneas y Sistemas de Subtransmision y Distribución en 34.5 KV. y 13.8 KV,en Zonas UrbanoMarginales y Comunidades Rurales de Honduras”, misma que fue adjudicada a la Empresa ABB OY FINLANDIA / NEW MARK REPRESENTACIONES, S.de R.L.
+CONSIDERANDO: Que como resultado de la Licitación Pública Internacional No. 100-1256/2009 “Construcción de Líneas y Sistemas de Subtransmision y Distribución en 34.5 KV. y 13.8 KV,en Zonas UrbanoMarginales y Comunidades Rurales de Honduras”, misma que fue adjudicada a la Empresa ABB OY FINLANDIA / NEW MARK REPRESENTACIONES, S.de R.L. de C.V. por un monto de TREINTA CUATRO MILLONES TREINTA SIETE MIL DOS DÓLARES DE LOS ESTADOS UNIDOS DE AMÉRICA CON VENTIOCHO CENTAVOS DE DÓLAR (US$ 34,037,002.28), para la electrificación de 744 comunidades, 45,377 viviendas, para beneficiar aproximadamente a 226,885 hondureños; mediante Resolución No. 02-JD-1081-2010 emitida en el punto 04, inciso b), numeral 2, del Acta JD-1081-2012 de la Sesión Ordinaria celebrada por la Junta Directiva de la ENEE en fecha 7 de Julio del 2010, en fecha 23 de Septiembre del 2010, la Empresa Nacional de Energía Eléctrica (ENEE) y la Empresa NEW MARK REPRESENTACIONES, S. de R.L /ABB OY Finlandia, suscribieron el Contrato No. 099/ 2010 para el Suministro y Construcción de Líneas de Subtransmisión y Sistemas de Distribución en 13.8 Kv en Zonas Urbano–Marginales y en Comunidades Rurales de Honduras del Programa Nacional de Electrificación Social, Etapa ESSE-FN-2008.
 
 CONSIDERANDO: Que en el apego a las Disposiciones de la Ley de Contratación del Estado y su Reglamento, en el
 

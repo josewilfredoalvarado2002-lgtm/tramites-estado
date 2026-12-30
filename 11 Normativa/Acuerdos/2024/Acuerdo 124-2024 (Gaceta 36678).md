@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 124-2024"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36678
 gaceta_fecha: "2024-11-01"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36678 (2024-11-01)|La Gaceta 36678]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36678 (2024-11-01) - Reforma Reglamento de Caminos Productivos +1|La Gaceta 36678]]"
 paginas: "A. 1 - 9"
 sumario: "Acuerdo Ministerial No. 124-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241101-36678/download"
@@ -21,7 +21,7 @@ huella: "a75e8b2f4891398b"
 | Tipo de acto | Acuerdo |
 | Número | 124-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36678 (2024-11-01)\|La Gaceta 36678]] del 2024-11-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36678 (2024-11-01) - Reforma Reglamento de Caminos Productivos +1\|La Gaceta 36678]] del 2024-11-01 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 124-2024 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 108-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33732
 gaceta_fecha: "2015-05-18"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33732 (2015-05-18)|La Gaceta 33732]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33732 (2015-05-18) - Reforma Decreto PCM-001-2014, gabinetes +4|La Gaceta 33732]]"
 paginas: "A. 1 - 52"
 sumario: "Decreto No. 108-2014 A.1-52"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150518-33732/download"
@@ -21,7 +21,7 @@ huella: "87caa44b6ffa57dd"
 | Tipo de acto | Decreto |
 | Número | 108-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33732 (2015-05-18)\|La Gaceta 33732]] del 2015-05-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33732 (2015-05-18) - Reforma Decreto PCM-001-2014, gabinetes +4\|La Gaceta 33732]] del 2015-05-18 |
 | Páginas | A. 1 - 52 |
 | Según el sumario de La Gaceta | Decreto No. 108-2014 A.1-52 |
 

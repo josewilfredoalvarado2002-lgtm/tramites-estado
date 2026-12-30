@@ -6,7 +6,7 @@ titulo: "ACUERDO No.05/2016.- Sesión No.3655 del 28 de diciembre"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 34231
 gaceta_fecha: "2017-01-05"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34231 (2017-01-05)|La Gaceta 34231]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34231 (2017-01-05) - Reglamento Mercado Organizado de Divisas +1|La Gaceta 34231]]"
 paginas: "A. 5 - 13"
 sumario: "Acuerdo No. 05/2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170105-34231/download"
@@ -21,7 +21,7 @@ huella: "95d5482e9d625e4d"
 | Tipo de acto | Acuerdo |
 | Número | 05/2016 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34231 (2017-01-05)\|La Gaceta 34231]] del 2017-01-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34231 (2017-01-05) - Reglamento Mercado Organizado de Divisas +1\|La Gaceta 34231]] del 2017-01-05 |
 | Páginas | A. 5 - 13 |
 | Según el sumario de La Gaceta | Acuerdo No. 05/2016 |
 

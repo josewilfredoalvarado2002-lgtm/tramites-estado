@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-057-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33823
 gaceta_fecha: "2015-09-01"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33823 (2015-09-01)|La Gaceta 33823]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33823 (2015-09-01) - Dirección Nacional de Parques +2|La Gaceta 33823]]"
 paginas: "A. 5 - 11"
 sumario: "Decreto Ejecutivo Número PCM-055-2015. Decreto Ejecutivo Número PCM-057-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150901-33823/download"
@@ -21,7 +21,7 @@ huella: "28b029ff309ca94a"
 | Tipo de acto | Decreto |
 | Número | PCM-057-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33823 (2015-09-01)\|La Gaceta 33823]] del 2015-09-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33823 (2015-09-01) - Dirección Nacional de Parques +2\|La Gaceta 33823]] del 2015-09-01 |
 | Páginas | A. 5 - 11 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-055-2015. Decreto Ejecutivo Número PCM-057-2015. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 332"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32830
 gaceta_fecha: "2012-05-26"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32830 (2012-05-26)|La Gaceta 32830]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32830 (2012-05-26) - Dispensas de edictos matrimoniales (6)|La Gaceta 32830]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 327, 328, 329, 330, 331 y 332."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120526-32830/download"
@@ -21,7 +21,7 @@ huella: "b2cacab82f1dfb68"
 | Tipo de acto | Acuerdo |
 | Número | 332 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32830 (2012-05-26)\|La Gaceta 32830]] del 2012-05-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32830 (2012-05-26) - Dispensas de edictos matrimoniales (6)\|La Gaceta 32830]] del 2012-05-26 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 327, 328, 329, 330, 331 y 332. |
 

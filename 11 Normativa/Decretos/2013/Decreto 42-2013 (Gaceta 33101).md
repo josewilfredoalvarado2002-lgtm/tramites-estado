@@ -6,7 +6,7 @@ titulo: "DECRETO No. 42-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33101
 gaceta_fecha: "2013-04-17"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33101 (2013-04-17)|La Gaceta 33101]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33101 (2013-04-17) - Ley Intervención del Ministerio Público +3|La Gaceta 33101]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 42-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130417-33101/download"
@@ -21,7 +21,7 @@ huella: "6380e45b3fbaf591"
 | Tipo de acto | Decreto |
 | Número | 42-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33101 (2013-04-17)\|La Gaceta 33101]] del 2013-04-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33101 (2013-04-17) - Ley Intervención del Ministerio Público +3\|La Gaceta 33101]] del 2013-04-17 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 42-2013 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 414-2015"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33852
 gaceta_fecha: "2015-10-07"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33852 (2015-10-07)|La Gaceta 33852]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33852 (2015-10-07) - Reconocimiento a José de la Paz Herrera +7|La Gaceta 33852]]"
 paginas: "A. 7 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151007-33852/download"
@@ -21,7 +21,7 @@ huella: "57285613f7531163"
 | Tipo de acto | Acuerdo |
 | Número | 414-2015 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33852 (2015-10-07)\|La Gaceta 33852]] del 2015-10-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33852 (2015-10-07) - Reconocimiento a José de la Paz Herrera +7\|La Gaceta 33852]] del 2015-10-07 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

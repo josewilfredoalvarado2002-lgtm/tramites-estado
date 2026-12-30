@@ -6,7 +6,7 @@ titulo: "DECRETO No. 95-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33580
 gaceta_fecha: "2014-11-13"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33580 (2014-11-13)|La Gaceta 33580]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33580 (2014-11-13) - Reforma Ley de Apoyo Financiero +1|La Gaceta 33580]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 95-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141113-33580/download"
@@ -21,7 +21,7 @@ huella: "1b2cccddbe7d3d2d"
 | Tipo de acto | Decreto |
 | Número | 95-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33580 (2014-11-13)\|La Gaceta 33580]] del 2014-11-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33580 (2014-11-13) - Reforma Ley de Apoyo Financiero +1\|La Gaceta 33580]] del 2014-11-13 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 95-2014. |
 

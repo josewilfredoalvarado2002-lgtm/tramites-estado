@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 138-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34859
 gaceta_fecha: "2019-01-31"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34859 (2019-01-31)|La Gaceta 34859]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34859 (2019-01-31) - Derogación Decreto 221-2009, Escuela Normal +12|La Gaceta 34859]]"
 paginas: "A. 26"
 sumario: "Acuerdo No. 846-2018,Acuerdos Ejecutivos números 137-2019, 138-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190131-34859/download"
@@ -21,7 +21,7 @@ huella: "a43b1353ebbdb536"
 | Tipo de acto | Acuerdo |
 | Número | 138-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34859 (2019-01-31)\|La Gaceta 34859]] del 2019-01-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34859 (2019-01-31) - Derogación Decreto 221-2009, Escuela Normal +12\|La Gaceta 34859]] del 2019-01-31 |
 | Páginas | A. 26 |
 | Según el sumario de La Gaceta | Acuerdo No. 846-2018,Acuerdos Ejecutivos números 137-2019, 138-2019 |
 

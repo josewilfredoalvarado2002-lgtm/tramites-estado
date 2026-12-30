@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 667-2023"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36374
 gaceta_fecha: "2023-11-03"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36374 (2023-11-03)|La Gaceta 36374]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36374 (2023-11-03) - Reforma Estructura Organizacional del SAR +4|La Gaceta 36374]]"
 paginas: "A. 4"
 sumario: "Acuerdos Nos. 540-A-2023, 667-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231103-36374/download"
@@ -21,7 +21,7 @@ huella: "e243810e7c36871c"
 | Tipo de acto | Acuerdo |
 | Número | 667-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36374 (2023-11-03)\|La Gaceta 36374]] del 2023-11-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36374 (2023-11-03) - Reforma Estructura Organizacional del SAR +4\|La Gaceta 36374]] del 2023-11-03 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 540-A-2023, 667-2023 |
 

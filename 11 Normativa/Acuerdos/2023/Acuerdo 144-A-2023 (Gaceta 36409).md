@@ -6,7 +6,7 @@ titulo: "ACUERDO SDN No. 144-A-2023"
 emisor: "FUERZAS ARMADAS DE HONDURAS COLEGIO DE DEFENSA NACIONAL"
 gaceta_numero: 36409
 gaceta_fecha: "2023-12-15"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36409 (2023-12-15)|La Gaceta 36409]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36409 (2023-12-15) - Reglamento del Colegio de Defensa Nacional|La Gaceta 36409]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo SDN No. 144-A-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231215-36409-2/download"
@@ -21,7 +21,7 @@ huella: "7872ab0d7f5543f6"
 | Tipo de acto | Acuerdo |
 | Número | 144-A-2023 |
 | Emisor | FUERZAS ARMADAS DE HONDURAS COLEGIO DE DEFENSA NACIONAL |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36409 (2023-12-15)\|La Gaceta 36409]] del 2023-12-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36409 (2023-12-15) - Reglamento del Colegio de Defensa Nacional\|La Gaceta 36409]] del 2023-12-15 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo SDN No. 144-A-2023 |
 

@@ -6,12 +6,12 @@ titulo: "ACUERDO No. 1357-R-2014"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33846
 gaceta_fecha: "2015-09-29"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33846 (2015-09-29)|La Gaceta 33846]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33846 (2015-09-29) - Reglamento de Tarifas de Agua Potable +54|La Gaceta 33846]]"
 paginas: "A. 23"
 sumario: "Acuerdos Nos.: 1357-2014, 1357-A-2014, 1357-B-2014, 1357-C-2014,1357-D-2014, 1357-E-2014, 1357-F-2014, 1357-G-2014,1357-H-2014, 1357-I-2014, 1357-J-2014, 1357-K-2014, 1357-L-2014, 1357-A-2014, 1357-M-2014, 1357-N-2014, 1357-Ñ-2014, 1357-O-2014, 1357-P-2014, 1357-Q-2014, 1357-R-2014, 1357-S-2014, 1357-T-2014,1357-U-2014, 1357-V-2014, 1357-W-2014, 1357-X-2014, 1357-Y-2014, 1358-F-2014, 1358-G-2014, 1358-H-2014, 1358-I-2014, 1358-J-2014, 1358-K-2014, 1358-L-2014, 1358-M-2014, 1358-N-2014, 1358-Ñ-2014, 1358-O-2014, 1358-P-2014, 1358-Q-2014, 1358-R-2014, 1358-S-2014, 1358-T-2014, 1358-U-2014, 1358-V-2014, 1358-W-2014,1358-X-2014, 1356-2014, 1356-P-2014, 1356-Q-2014, 1356-R-2014, 1356-S-2014, (Sección B) 1356-O-2014 y 1791-F-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150929-33846/download"
-extraido: "2026-11-15"
-huella: "eeff5d4435c5ef64"
+extraido: "2026-12-28"
+huella: "cad21bc3e8be8062"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 1357-R-2014
@@ -21,7 +21,7 @@ huella: "eeff5d4435c5ef64"
 | Tipo de acto | Acuerdo |
 | Número | 1357-R-2014 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33846 (2015-09-29)\|La Gaceta 33846]] del 2015-09-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33846 (2015-09-29) - Reglamento de Tarifas de Agua Potable +54\|La Gaceta 33846]] del 2015-09-29 |
 | Páginas | A. 23 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 1357-2014, 1357-A-2014, 1357-B-2014, 1357-C-2014,1357-D-2014, 1357-E-2014, 1357-F-2014, 1357-G-2014,1357-H-2014, 1357-I-2014, 1357-J-2014, 1357-K-2014, 1357-L-2014, 1357-A-2014, 1357-M-2014, 1357-N-2014, 1357-Ñ-2014, 1357-O-2014, 1357-P-2014, 1357-Q-2014, 1357-R-2014, 1357-S-2014, 1357-T-2014,1357-U-2014, 1357-V-2014, 1357-W-2014, 1357-X-2014, 1357-Y-2014, 1358-F-2014, 1358-G-2014, 1358-H-2014, 1358-I-2014, 1358-J-2014, 1358-K-2014, 1358-L-2014, 1358-M-2014, 1358-N-2014, 1358-Ñ-2014, 1358-O-2014, 1358-P-2014, 1358-Q-2014, 1358-R-2014, 1358-S-2014, 1358-T-2014, 1358-U-2014, 1358-V-2014, 1358-W-2014,1358-X-2014, 1356-2014, 1356-P-2014, 1356-Q-2014, 1356-R-2014, 1356-S-2014, (Sección B) 1356-O-2014 y 1791-F-2014. |
 
@@ -33,7 +33,7 @@ EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNAC
 
 ACUERDA:
 
-PRIMERO: Trasladar a la ciudadana ESTELA JHAKELIN ESPINO SALGADO, de: Institución 0260 Secretaría de Justicia y Derechos Humanos, puesto SECRETARIA BILINGÜE I, Programa 011, Actividad 002, Unidad Ejecutora 009 Dirección General Cumplimiento
+PRIMERO: Trasladar a la ciudadana ESTELA JHAKELIN ESPINO SALGADO, de: Institución 0260 Secretaría de Justicia y Derechos Humanos, puesto SECRETARIA BILINGÜE I, Programa 011, Actividad 002, Unidad Ejecutora 009 Dirección General Cumplimiento de Tratados y Seguimiento Casos Internacionales, No. de puesto 0000910, Grupo-Nivel 02-005, a: Institución 40 Secretaría de Derechos Humanos, Justicia, Gobernación y Descentralización, puesto: SECRETARIA BILINGÜE I, Programa 012 Justicia y Derechos Humanos, Actividad 007 Dirección General de Investigación para el Cumplimiento de Compromisos Nacionales, Internacionales en Derechos Humanos y Justicia, Unidad Ejecutora 030 Derechos Humanos y Justicia, No. de puesto 005950, Grupo-Nivel 02-005.
 
 SEGUNDO: El presente Acuerdo es efectivo a partir del 01 de mayo del 2014 y deberá publicarse en el Diario Oficial “LA GACETA”.
 

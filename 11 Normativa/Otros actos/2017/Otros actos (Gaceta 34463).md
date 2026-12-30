@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Acuerdos Ministeriales 0434-2017 y 0467
 emisor: "SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS"
 gaceta_numero: 34463
 gaceta_fecha: "2017-10-10"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34463 (2017-10-10)|La Gaceta 34463]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34463 (2017-10-10) - Operador del Sistema Eléctrico Nacional|La Gaceta 34463]]"
 paginas: "A. 1 - 104"
 sumario: "Acuerdos Ministeriales 0434-2017 y 0467-2017.; Decretos Nos. 18-2017 y 69-2017; Acuerdo Número-027-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171010-34463/download"
-extraido: "2026-11-15"
-huella: "514007234557376b"
+extraido: "2026-12-28"
+huella: "a143e0bee83f44aa"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdos Ministeriales 0434-2017 y 0467-2017.; Decretos Nos. 18-2017 y 69-2017; Acuerdo Número-027-2017
@@ -21,13 +21,13 @@ huella: "514007234557376b"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34463 (2017-10-10)\|La Gaceta 34463]] del 2017-10-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34463 (2017-10-10) - Operador del Sistema Eléctrico Nacional\|La Gaceta 34463]] del 2017-10-10 |
 | Páginas | A. 1 - 104 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales 0434-2017 y 0467-2017.; Decretos Nos. 18-2017 y 69-2017; Acuerdo Número-027-2017 |
 
 ## Texto
 
-Recursos Naturales, Ambiente y Minas acuerdo MINISTERIAL No. 0434-2017 SECRETARÍA DE ESTADO EN LOS DESPACHOS DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS (MIAMBIENTE)
+Secretaría de Energía, Recursos Naturales, Ambiente y Minas acuerdo MINISTERIAL No. 0434-2017 SECRETARÍA DE ESTADO EN LOS DESPACHOS DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS (MIAMBIENTE)
 
 CONSIDERANDO: Que es atribución de los Secretarios de Estado emitir los Acuerdos y Resoluciones en los asuntos de su competencia y aquellos que le delegue el Presidente de la República.
 

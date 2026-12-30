@@ -6,7 +6,7 @@ titulo: "DECRETO No. 110-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33328
 gaceta_fecha: "2014-01-14"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33328 (2014-01-14)|La Gaceta 33328]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33328 (2014-01-14) - Préstamo BCIE 2069|La Gaceta 33328]]"
 paginas: "A. 1 - 28"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140114-33328/download"
@@ -21,7 +21,7 @@ huella: "62fd0b94cdeb9306"
 | Tipo de acto | Decreto |
 | Número | 110-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33328 (2014-01-14)\|La Gaceta 33328]] del 2014-01-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33328 (2014-01-14) - Préstamo BCIE 2069\|La Gaceta 33328]] del 2014-01-14 |
 | Páginas | A. 1 - 28 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 07-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33101
 gaceta_fecha: "2013-04-17"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33101 (2013-04-17)|La Gaceta 33101]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33101 (2013-04-17) - Ley Intervención del Ministerio Público +3|La Gaceta 33101]]"
 paginas: "A. 4 - 5"
 sumario: "Decreto Ejecutivo Número 07-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130417-33101/download"
@@ -21,7 +21,7 @@ huella: "41f620b309e35e2d"
 | Tipo de acto | Decreto |
 | Número | 07-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33101 (2013-04-17)\|La Gaceta 33101]] del 2013-04-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33101 (2013-04-17) - Ley Intervención del Ministerio Público +3\|La Gaceta 33101]] del 2013-04-17 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 07-2013. |
 

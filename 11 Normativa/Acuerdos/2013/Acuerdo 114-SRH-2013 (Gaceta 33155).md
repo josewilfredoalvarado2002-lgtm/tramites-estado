@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 114-SRH-2013"
 emisor: "Secretaría de Relaciones Exteriores"
 gaceta_numero: 33155
 gaceta_fecha: "2013-06-20"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33155 (2013-06-20)|La Gaceta 33155]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33155 (2013-06-20) - Estudio Económico 2013 +1|La Gaceta 33155]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Nos.: 114-SRH-2013 y 115-SRH-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130620-33155/download"
@@ -21,7 +21,7 @@ huella: "7aa5e4089782b2f1"
 | Tipo de acto | Acuerdo |
 | Número | 114-SRH-2013 |
 | Emisor | Secretaría de Relaciones Exteriores |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33155 (2013-06-20)\|La Gaceta 33155]] del 2013-06-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33155 (2013-06-20) - Estudio Económico 2013 +1\|La Gaceta 33155]] del 2013-06-20 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 114-SRH-2013 y 115-SRH-2013. |
 

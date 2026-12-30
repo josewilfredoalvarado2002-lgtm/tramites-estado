@@ -6,7 +6,7 @@ titulo: "DECRETO No. 37-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33792
 gaceta_fecha: "2015-07-27"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33792 (2015-07-27)|La Gaceta 33792]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33792 (2015-07-27) - Interpretación Reglamento de la Judicatura +2|La Gaceta 33792]]"
 paginas: "A. 1 - 15"
 sumario: "Decreto No. 37-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150727-33792/download"
@@ -21,7 +21,7 @@ huella: "df592eabcc4aef58"
 | Tipo de acto | Decreto |
 | Número | 37-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33792 (2015-07-27)\|La Gaceta 33792]] del 2015-07-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33792 (2015-07-27) - Interpretación Reglamento de la Judicatura +2\|La Gaceta 33792]] del 2015-07-27 |
 | Páginas | A. 1 - 15 |
 | Según el sumario de La Gaceta | Decreto No. 37-2015. |
 

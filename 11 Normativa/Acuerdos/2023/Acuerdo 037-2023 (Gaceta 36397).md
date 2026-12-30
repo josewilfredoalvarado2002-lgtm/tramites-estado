@@ -6,7 +6,7 @@ titulo: "ACUERDO C.G. No. 037-2023"
 emisor: "Secretaría de Estado en el Despacho de Defensa Nacional"
 gaceta_numero: 36397
 gaceta_fecha: "2023-11-30"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36397 (2023-11-30)|La Gaceta 36397]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36397 (2023-11-30) - Ascenso a Alférez de Fragata +6|La Gaceta 36397]]"
 paginas: "A. 18 - 19"
 sumario: "Acuerdos Ejecutivos C.G. Nos. 034-2023, 035-2023, Acuerdos C.G. No. 036-2023, 037-2023, 038-2023, 039-2023, 040-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231130-36397/download"
@@ -21,7 +21,7 @@ huella: "2d2fb09fb7572a0a"
 | Tipo de acto | Acuerdo |
 | Número | 037-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36397 (2023-11-30)\|La Gaceta 36397]] del 2023-11-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36397 (2023-11-30) - Ascenso a Alférez de Fragata +6\|La Gaceta 36397]] del 2023-11-30 |
 | Páginas | A. 18 - 19 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos C.G. Nos. 034-2023, 035-2023, Acuerdos C.G. No. 036-2023, 037-2023, 038-2023, 039-2023, 040-2023 |
 

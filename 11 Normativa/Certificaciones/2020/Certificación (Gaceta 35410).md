@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Tribunal Superior de Cuentas"
 gaceta_numero: 35410
 gaceta_fecha: "2020-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35410 (2020-10-26)|La Gaceta 35410]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35410 (2020-10-26) - Reforma Reglamento Ley Orgánica del TSC +4|La Gaceta 35410]]"
 paginas: "A. 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201026-35410/download"
@@ -21,7 +21,7 @@ huella: "d3e360ff967fc8d2"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Tribunal Superior de Cuentas |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35410 (2020-10-26)\|La Gaceta 35410]] del 2020-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35410 (2020-10-26) - Reforma Reglamento Ley Orgánica del TSC +4\|La Gaceta 35410]] del 2020-10-26 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

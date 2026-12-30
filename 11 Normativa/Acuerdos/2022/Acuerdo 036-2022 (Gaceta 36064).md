@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 036-2022"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Social"
 gaceta_numero: 36064
 gaceta_fecha: "2022-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36064 (2022-10-31)|La Gaceta 36064]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36064 (2022-10-31) - Reforma Ley del FHIS +5|La Gaceta 36064]]"
 paginas: "A. 9 - 56"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221031-36064/download"
@@ -21,7 +21,7 @@ huella: "b86c86651f7cfe60"
 | Tipo de acto | Acuerdo |
 | Número | 036-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Social |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36064 (2022-10-31)\|La Gaceta 36064]] del 2022-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36064 (2022-10-31) - Reforma Ley del FHIS +5\|La Gaceta 36064]] del 2022-10-31 |
 | Páginas | A. 9 - 56 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

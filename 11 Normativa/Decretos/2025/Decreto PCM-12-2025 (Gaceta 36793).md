@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 12-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36793
 gaceta_fecha: "2025-03-18"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36793 (2025-03-18)|La Gaceta 36793]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36793 (2025-03-18) - Reforma Decreto PCM 40-2024 +2|La Gaceta 36793]]"
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250318-36793/download"
@@ -21,7 +21,7 @@ huella: "59d7a4bfd353c51f"
 | Tipo de acto | Decreto |
 | Número | PCM-12-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36793 (2025-03-18)\|La Gaceta 36793]] del 2025-03-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36793 (2025-03-18) - Reforma Decreto PCM 40-2024 +2\|La Gaceta 36793]] del 2025-03-18 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

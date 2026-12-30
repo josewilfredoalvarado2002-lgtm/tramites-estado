@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1962"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 33607
 gaceta_fecha: "2014-12-15"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33607 (2014-12-15)|La Gaceta 33607]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33607 (2014-12-15) - Convenio de Salud con Misiones Evangelísticas|La Gaceta 33607]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141215-33607/download"
@@ -21,7 +21,7 @@ huella: "e24a8969d1fb22cb"
 | Tipo de acto | Acuerdo |
 | Número | 1962 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33607 (2014-12-15)\|La Gaceta 33607]] del 2014-12-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33607 (2014-12-15) - Convenio de Salud con Misiones Evangelísticas\|La Gaceta 33607]] del 2014-12-15 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO IHTT-003-2019"
 emisor: "Instituto Hondureño del Transporte Terrestre"
 gaceta_numero: 34988
 gaceta_fecha: "2019-07-05"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34988 (2019-07-05)|La Gaceta 34988]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34988 (2019-07-05) - Financiamiento BID, eliminación de malaria +4|La Gaceta 34988]]"
 paginas: "A. 2 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190705-34988/download"
@@ -21,7 +21,7 @@ huella: "fd04bdbe3923b39d"
 | Tipo de acto | Acuerdo |
 | Número | IHTT-003-2019 |
 | Emisor | Instituto Hondureño del Transporte Terrestre |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34988 (2019-07-05)\|La Gaceta 34988]] del 2019-07-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34988 (2019-07-05) - Financiamiento BID, eliminación de malaria +4\|La Gaceta 34988]] del 2019-07-05 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

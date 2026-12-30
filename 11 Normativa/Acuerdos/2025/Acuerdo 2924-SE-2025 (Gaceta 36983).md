@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 2924-SE-2025"
 emisor: "Secretaría de Estado en el Despacho de Educación"
 gaceta_numero: 36983
 gaceta_fecha: "2025-11-03"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36983 (2025-11-03)|La Gaceta 36983]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36983 (2025-11-03) - Reglamento Entornos Alimentarios, REASCE +1|La Gaceta 36983]]"
 paginas: "A. 18 - 28"
 sumario: "Acuerdos Nos. 2923-SE-2025, 2924-SE-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251103-36983/download"
@@ -21,7 +21,7 @@ huella: "7a4201b53689f3b0"
 | Tipo de acto | Acuerdo |
 | Número | 2924-SE-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36983 (2025-11-03)\|La Gaceta 36983]] del 2025-11-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36983 (2025-11-03) - Reglamento Entornos Alimentarios, REASCE +1\|La Gaceta 36983]] del 2025-11-03 |
 | Páginas | A. 18 - 28 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 2923-SE-2025, 2924-SE-2025 |
 

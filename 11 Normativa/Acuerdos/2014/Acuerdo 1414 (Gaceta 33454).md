@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1414"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA,GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33454
 gaceta_fecha: "2014-06-16"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33454 (2014-06-16)|La Gaceta 33454]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33454 (2014-06-16) - Reglamento de la Ley de Cooperativas +3|La Gaceta 33454]]"
 paginas: "A. 13 - 14"
 sumario: "Acuerdo No. 1414"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140616-33454/download"
@@ -21,7 +21,7 @@ huella: "e389cead5b3ce593"
 | Tipo de acto | Acuerdo |
 | Número | 1414 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA,GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33454 (2014-06-16)\|La Gaceta 33454]] del 2014-06-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33454 (2014-06-16) - Reglamento de la Ley de Cooperativas +3\|La Gaceta 33454]] del 2014-06-16 |
 | Páginas | A. 13 - 14 |
 | Según el sumario de La Gaceta | Acuerdo No. 1414 |
 

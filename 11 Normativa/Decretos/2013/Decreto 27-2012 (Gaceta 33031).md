@@ -5,12 +5,12 @@ numero: "27-2012"
 titulo: "DECRETO No. 27-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33031
-gaceta_fecha: "2013-02-22"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33031 (2013-02-22)|La Gaceta 33031]]"
+gaceta_fecha: "2013-01-22"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33031 (2013-01-22) - Suspensión de exoneraciones aduaneras +4|La Gaceta 33031]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130222-33031/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "a61caf94e7b06eca"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "a61caf94e7b06eca"
 | Tipo de acto | Decreto |
 | Número | 27-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33031 (2013-02-22)\|La Gaceta 33031]] del 2013-02-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33031 (2013-01-22) - Suspensión de exoneraciones aduaneras +4\|La Gaceta 33031]] del 2013-01-22 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
@@ -251,7 +251,7 @@ RIGOBERTO CUÉLLAR CRUZ
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 33031 del 2013-02-22, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20130222-33031/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 33031 del 2013-01-22, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20130222-33031/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

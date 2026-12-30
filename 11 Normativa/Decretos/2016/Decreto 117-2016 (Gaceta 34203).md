@@ -6,7 +6,7 @@ titulo: "DECRETO No. 117-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34203
 gaceta_fecha: "2016-12-03"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34203 (2016-12-03)|La Gaceta 34203]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34203 (2016-12-03) - Bonos Soberanos 850 millones de dólares +1|La Gaceta 34203]]"
 paginas: "A. 1 - 16"
 sumario: "Decreto No. 117-2016, 164-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161203-34203/download"
@@ -21,7 +21,7 @@ huella: "cfa5045ec8ab8332"
 | Tipo de acto | Decreto |
 | Número | 117-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34203 (2016-12-03)\|La Gaceta 34203]] del 2016-12-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34203 (2016-12-03) - Bonos Soberanos 850 millones de dólares +1\|La Gaceta 34203]] del 2016-12-03 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 117-2016, 164-2016 |
 

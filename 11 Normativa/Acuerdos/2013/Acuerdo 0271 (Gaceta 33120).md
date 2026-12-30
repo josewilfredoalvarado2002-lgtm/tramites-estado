@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0271"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE OBRAS PÚBLICAS,TRANSPORTE Y VIVIENDA"
 gaceta_numero: 33120
 gaceta_fecha: "2013-05-10"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33120 (2013-05-10)|La Gaceta 33120]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33120 (2013-05-10) - Reglamento de Inscripción de Candidatos +3|La Gaceta 33120]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 0271."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130510-33120/download"
@@ -21,7 +21,7 @@ huella: "b9d6ccb545547c57"
 | Tipo de acto | Acuerdo |
 | Número | 0271 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE OBRAS PÚBLICAS,TRANSPORTE Y VIVIENDA |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33120 (2013-05-10)\|La Gaceta 33120]] del 2013-05-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33120 (2013-05-10) - Reglamento de Inscripción de Candidatos +3\|La Gaceta 33120]] del 2013-05-10 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 0271. |
 

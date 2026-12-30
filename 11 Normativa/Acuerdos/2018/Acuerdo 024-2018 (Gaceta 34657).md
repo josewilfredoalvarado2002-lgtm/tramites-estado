@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 024-2018"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34657
 gaceta_fecha: "2018-06-04"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34657 (2018-06-04)|La Gaceta 34657]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34657 (2018-06-04) - Reforma Ley de Tarjetas de Crédito +3|La Gaceta 34657]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdo No. 022-2018, 024-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180604-34657/download"
@@ -21,7 +21,7 @@ huella: "3abf9141aeaff91b"
 | Tipo de acto | Acuerdo |
 | Número | 024-2018 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34657 (2018-06-04)\|La Gaceta 34657]] del 2018-06-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34657 (2018-06-04) - Reforma Ley de Tarjetas de Crédito +3\|La Gaceta 34657]] del 2018-06-04 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdo No. 022-2018, 024-2018 |
 

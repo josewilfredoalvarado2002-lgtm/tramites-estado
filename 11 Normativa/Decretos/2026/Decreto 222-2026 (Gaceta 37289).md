@@ -6,7 +6,7 @@ titulo: "DECRETO No. 222-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37289
 gaceta_fecha: "2026-11-07"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37289 (2026-11-07)|La Gaceta 37289]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37289 (2026-11-07) - Reforma Decreto 134-2026, Choluteca +8|La Gaceta 37289]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Nos. 222-2026, 223-2026, 2282026, 229-2026, 231-2026, 232-2026, 2332026, 256-2026, 269-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261107-37289/download"
@@ -21,7 +21,7 @@ huella: "a2c8e9b5daff3058"
 | Tipo de acto | Decreto |
 | Número | 222-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37289 (2026-11-07)\|La Gaceta 37289]] del 2026-11-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37289 (2026-11-07) - Reforma Decreto 134-2026, Choluteca +8\|La Gaceta 37289]] del 2026-11-07 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos. 222-2026, 223-2026, 2282026, 229-2026, 231-2026, 232-2026, 2332026, 256-2026, 269-2026 |
 

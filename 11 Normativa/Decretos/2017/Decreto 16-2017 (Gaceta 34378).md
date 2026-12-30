@@ -6,7 +6,7 @@ titulo: "DECRETO No. 16-2017"
 emisor: "Poder Legislativo"
 gaceta_numero: 34378
 gaceta_fecha: "2017-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30)|La Gaceta 34378]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30) - Ley Cuenta del Desafío del Milenio +11|La Gaceta 34378]]"
 paginas: "A. 20 - 23"
 sumario: "Decretos Nos. 152-2016, 169-2016, 16-2017, 22-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170630-34378/download"
@@ -21,7 +21,7 @@ huella: "2c13a544ef6203f8"
 | Tipo de acto | Decreto |
 | Número | 16-2017 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30)\|La Gaceta 34378]] del 2017-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30) - Ley Cuenta del Desafío del Milenio +11\|La Gaceta 34378]] del 2017-06-30 |
 | Páginas | A. 20 - 23 |
 | Según el sumario de La Gaceta | Decretos Nos. 152-2016, 169-2016, 16-2017, 22-2017 |
 

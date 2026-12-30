@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTICO NÚMERO PCM- 075-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35336
 gaceta_fecha: "2020-08-07"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35336 (2020-08-07)|La Gaceta 35336]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35336 (2020-08-07) - Subsistemas de Educación +3|La Gaceta 35336]]"
 paginas: "A. 9 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200807-35336/download"
@@ -21,7 +21,7 @@ huella: "d68d015d2659a42b"
 | Tipo de acto | Decreto |
 | Número | PCM-075-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35336 (2020-08-07)\|La Gaceta 35336]] del 2020-08-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35336 (2020-08-07) - Subsistemas de Educación +3\|La Gaceta 35336]] del 2020-08-07 |
 | Páginas | A. 9 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

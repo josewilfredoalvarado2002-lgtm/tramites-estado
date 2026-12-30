@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 24-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35010
 gaceta_fecha: "2019-07-31"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35010 (2019-07-31)|La Gaceta 35010]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35010 (2019-07-31) - Nombramiento de Comisionado de la CREE +1|La Gaceta 35010]]"
 paginas: "A. 1"
 sumario: "Acuerdo No. 24-2019Resolución No. 614-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190731-35010/download"
@@ -21,7 +21,7 @@ huella: "8fe9b6432ecc782e"
 | Tipo de acto | Acuerdo |
 | Número | 24-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35010 (2019-07-31)\|La Gaceta 35010]] del 2019-07-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35010 (2019-07-31) - Nombramiento de Comisionado de la CREE +1\|La Gaceta 35010]] del 2019-07-31 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo No. 24-2019Resolución No. 614-2019 |
 

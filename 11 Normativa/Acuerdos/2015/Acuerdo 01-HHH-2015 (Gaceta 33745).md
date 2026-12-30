@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01-HHH-2015"
 emisor: "No consta en la fuente"
 gaceta_numero: 33745
 gaceta_fecha: "2015-06-02"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33745 (2015-06-02)|La Gaceta 33745]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33745 (2015-06-02) - Nombramientos y delegación +3|La Gaceta 33745]]"
 paginas: "A. 2"
 sumario: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN01-JJJ-2015, 01-HHH-2015 y 309-B-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150602-33745-2/download"
@@ -21,7 +21,7 @@ huella: "aaae879cf8223288"
 | Tipo de acto | Acuerdo |
 | Número | 01-HHH-2015 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33745 (2015-06-02)\|La Gaceta 33745]] del 2015-06-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33745 (2015-06-02) - Nombramientos y delegación +3\|La Gaceta 33745]] del 2015-06-02 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN01-JJJ-2015, 01-HHH-2015 y 309-B-2015. |
 

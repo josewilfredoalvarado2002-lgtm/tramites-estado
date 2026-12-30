@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO PCM-005-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34857
 gaceta_fecha: "2019-01-29"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34857 (2019-01-29)|La Gaceta 34857]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34857 (2019-01-29) - Reforma Reglamento de Medicina Forense +7|La Gaceta 34857]]"
 paginas: "A. 12 - 14"
 sumario: "Decreto Ejecutivo número 003-2019 Decreto Ejecutivo PCM-005-2019, 006-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190129-34857/download"
@@ -21,7 +21,7 @@ huella: "f2b6aa9340de37ea"
 | Tipo de acto | Decreto |
 | Número | PCM-005-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34857 (2019-01-29)\|La Gaceta 34857]] del 2019-01-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34857 (2019-01-29) - Reforma Reglamento de Medicina Forense +7\|La Gaceta 34857]] del 2019-01-29 |
 | Páginas | A. 12 - 14 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número 003-2019 Decreto Ejecutivo PCM-005-2019, 006-2019 |
 

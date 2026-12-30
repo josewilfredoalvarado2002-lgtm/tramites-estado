@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Aduanas-DE-021-2021"
 emisor: "ADMINISTRACIÓN ADUANERA DE HONDURAS"
 gaceta_numero: 35712
 gaceta_fecha: "2021-09-08"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35712 (2021-09-08)|La Gaceta 35712]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35712 (2021-09-08) - Código de Conducta y Ética de Aduanas|La Gaceta 35712]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Aduanas-DE-021-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210908-35712/download"
-extraido: "2026-11-14"
-huella: "1422daeb7d23ba09"
+extraido: "2026-12-28"
+huella: "47742ac8a78c0f18"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo Aduanas-DE-021-2021
@@ -21,7 +21,7 @@ huella: "1422daeb7d23ba09"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | ADMINISTRACIÓN ADUANERA DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35712 (2021-09-08)\|La Gaceta 35712]] del 2021-09-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35712 (2021-09-08) - Código de Conducta y Ética de Aduanas\|La Gaceta 35712]] del 2021-09-08 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Aduanas-DE-021-2021 |
 
@@ -31,7 +31,7 @@ Administración Aduanera de Honduras
 
 ACUERDO ADUANAS-DE-021-2021
 
-CONSIDERANDO: Que el Código Tributario aprobado 195 creó la Administración Aduanera como entidad desconcentrada de la Presidencia de la República, con autonomía funcional, técnica, administrativa y de seguridad nacional, con personalidad jurídica propia, responsable del control, verificación, fiscalización y recaudación de los tributos aduaneros, con autoridad y competencia a nivel nacional y con domicilio en la capital de la República.
+CONSIDERANDO: Que el Código Tributario aprobado mediante Decreto Legislativo No. 170-2016, en su Artículo 195 creó la Administración Aduanera como entidad desconcentrada de la Presidencia de la República, con autonomía funcional, técnica, administrativa y de seguridad nacional, con personalidad jurídica propia, responsable del control, verificación, fiscalización y recaudación de los tributos aduaneros, con autoridad y competencia a nivel nacional y con domicilio en la capital de la República.
 
 CONSIDERANDO: Que el Decreto Ejecutivo PCM-059-2019 de fecha treinta (30) de septiembre del año dos mil diecinueve (2019), en su Artículo 2 señala que a partir del uno
 

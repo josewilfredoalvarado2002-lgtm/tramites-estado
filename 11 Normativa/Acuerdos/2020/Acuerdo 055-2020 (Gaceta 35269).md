@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 055-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35269
 gaceta_fecha: "2020-05-31"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35269 (2020-05-31)|La Gaceta 35269]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35269 (2020-05-31) - Prórroga de restricción de garantías +2|La Gaceta 35269]]"
 paginas: "A. 9 - 12"
 sumario: "Decreto Ejecutivo número PCM-048-2020; SECRETARÍA DE DESARROLLO ECONÓMICO Acuerdos Nos. 053-2020, 055-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200531-35269-2/download"
@@ -21,7 +21,7 @@ huella: "836127884644036d"
 | Tipo de acto | Acuerdo |
 | Número | 055-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35269 (2020-05-31)\|La Gaceta 35269]] del 2020-05-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35269 (2020-05-31) - Prórroga de restricción de garantías +2\|La Gaceta 35269]] del 2020-05-31 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-048-2020; SECRETARÍA DE DESARROLLO ECONÓMICO Acuerdos Nos. 053-2020, 055-2020 |
 

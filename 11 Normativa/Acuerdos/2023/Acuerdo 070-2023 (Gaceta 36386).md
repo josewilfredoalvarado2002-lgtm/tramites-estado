@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 070-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE LAS CULTURAS, LAS ARTES Y LOS PATRIMONIOS DE LOS PUEBLOS DE HONDURAS"
 gaceta_numero: 36386
 gaceta_fecha: "2023-11-17"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36386 (2023-11-17)|La Gaceta 36386]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36386 (2023-11-17) - Prórroga de restricción de derechos|La Gaceta 36386]]"
 paginas: "A. 1 - 52"
 sumario: "Acuerdo Ministerial No. 070-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231117-36386/download"
@@ -21,7 +21,7 @@ huella: "aa6b3e7099eedcdd"
 | Tipo de acto | Acuerdo |
 | Número | 070-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE LAS CULTURAS, LAS ARTES Y LOS PATRIMONIOS DE LOS PUEBLOS DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36386 (2023-11-17)\|La Gaceta 36386]] del 2023-11-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36386 (2023-11-17) - Prórroga de restricción de derechos\|La Gaceta 36386]] del 2023-11-17 |
 | Páginas | A. 1 - 52 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 070-2023 |
 

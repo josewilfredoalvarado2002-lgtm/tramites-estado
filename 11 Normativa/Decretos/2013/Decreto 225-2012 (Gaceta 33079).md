@@ -6,7 +6,7 @@ titulo: "DECRETO No. 225-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33079
 gaceta_fecha: "2013-03-19"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33079 (2013-03-19)|La Gaceta 33079]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33079 (2013-03-19) - Reforma Ley de Propiedad Industrial +1|La Gaceta 33079]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130319-33079/download"
@@ -21,7 +21,7 @@ huella: "020fe4a436180d46"
 | Tipo de acto | Decreto |
 | Número | 225-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33079 (2013-03-19)\|La Gaceta 33079]] del 2013-03-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33079 (2013-03-19) - Reforma Ley de Propiedad Industrial +1\|La Gaceta 33079]] del 2013-03-19 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

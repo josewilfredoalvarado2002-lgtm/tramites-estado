@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 256-2014"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33529
 gaceta_fecha: "2014-09-11"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33529 (2014-09-11)|La Gaceta 33529]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33529 (2014-09-11) - Reglamento Certificación Sanitaria de Frutas +6|La Gaceta 33529]]"
 paginas: "A. 13 - 44"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140911-33529/download"
@@ -21,7 +21,7 @@ huella: "e0fbc2816b9a14b0"
 | Tipo de acto | Acuerdo |
 | Número | 256-2014 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33529 (2014-09-11)\|La Gaceta 33529]] del 2014-09-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33529 (2014-09-11) - Reglamento Certificación Sanitaria de Frutas +6\|La Gaceta 33529]] del 2014-09-11 |
 | Páginas | A. 13 - 44 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

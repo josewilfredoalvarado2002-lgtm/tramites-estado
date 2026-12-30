@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 37326
 gaceta_fecha: "2026-12-21"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37326 (2026-12-21)|La Gaceta 37326]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37326 (2026-12-21) - Reforma Reglamento de Tarifas, CREE +4|La Gaceta 37326]]"
 paginas: "A. 1 - 24"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261221-37326/download"
@@ -21,7 +21,7 @@ huella: "de960b20d4ff0d6f"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37326 (2026-12-21)\|La Gaceta 37326]] del 2026-12-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37326 (2026-12-21) - Reforma Reglamento de Tarifas, CREE +4\|La Gaceta 37326]] del 2026-12-21 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 207-2019"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA"
 gaceta_numero: 35081
 gaceta_fecha: "2019-10-25"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35081 (2019-10-25)|La Gaceta 35081]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35081 (2019-10-25) - Reforma Reglamento de Gestores +4|La Gaceta 35081]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdos Ejecutivos Nos. 207-2019, 208-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191025-35081/download"
@@ -21,7 +21,7 @@ huella: "988c20a2a6fd32cd"
 | Tipo de acto | Acuerdo |
 | Número | 207-2019 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35081 (2019-10-25)\|La Gaceta 35081]] del 2019-10-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35081 (2019-10-25) - Reforma Reglamento de Gestores +4\|La Gaceta 35081]] del 2019-10-25 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 207-2019, 208-2019 |
 

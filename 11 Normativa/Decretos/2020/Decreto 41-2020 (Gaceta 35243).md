@@ -6,7 +6,7 @@ titulo: "DECRETO No. 41-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35243
 gaceta_fecha: "2020-05-05"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35243 (2020-05-05)|La Gaceta 35243]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35243 (2020-05-05) - Reforma Decreto PCM-030-2020 +2|La Gaceta 35243]]"
 paginas: "A. 31 - 36"
 sumario: "Decreto Ejecutivo número PCM-037-2020; PODER LEGISLATIVO: Decretos Nos. 38-2020, 41-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200505-35243-2/download"
@@ -21,7 +21,7 @@ huella: "ec3337d72acecfc1"
 | Tipo de acto | Decreto |
 | Número | 41-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35243 (2020-05-05)\|La Gaceta 35243]] del 2020-05-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35243 (2020-05-05) - Reforma Decreto PCM-030-2020 +2\|La Gaceta 35243]] del 2020-05-05 |
 | Páginas | A. 31 - 36 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-037-2020; PODER LEGISLATIVO: Decretos Nos. 38-2020, 41-2020 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-006-2018"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34580
 gaceta_fecha: "2018-02-28"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34580 (2018-02-28)|La Gaceta 34580]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34580 (2018-02-28) - Emergencia en el Sistema Educativo +2|La Gaceta 34580]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Ejecutivos números PCM-006-2018, 011-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180228-34580/download"
@@ -21,7 +21,7 @@ huella: "c0e23b854db4c593"
 | Tipo de acto | Decreto |
 | Número | PCM-006-2018 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34580 (2018-02-28)\|La Gaceta 34580]] del 2018-02-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34580 (2018-02-28) - Emergencia en el Sistema Educativo +2\|La Gaceta 34580]] del 2018-02-28 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-006-2018, 011-2018 |
 

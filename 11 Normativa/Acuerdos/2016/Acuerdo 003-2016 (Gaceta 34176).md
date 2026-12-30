@@ -6,7 +6,7 @@ titulo: "ACUERDO CG/HBCBH/CR No. 003-2016"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA, DINAF"
 gaceta_numero: 34176
 gaceta_fecha: "2016-11-02"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34176 (2016-11-02)|La Gaceta 34176]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34176 (2016-11-02) - Traslado de fondos del IDECOAS al FHIS +7|La Gaceta 34176]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdo No. 46-2016; CUERPO DE BOMBEROS: Acuerdos Nos. CG/HBCBH/CR No. 001-2016CG/HBCBH/CR No. 002-2016, CG/HBCBH/CR No. 003-2016, CG/HBCBH/CR No.004-2016; PODER LEGISLATIVO: Decreto No. 60-2016; SECRETARÍA DE FINANZAS: Acuerdo No. 469-A-2016; INSTITUTO DE DESARROLLO COMUNITARIO, AGUA Y SANEAMIENTO: Acuerdo Ejecutivo No. 066-SEDIS-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161102-34176/download"
@@ -21,7 +21,7 @@ huella: "432230ca27e7b0e3"
 | Tipo de acto | Acuerdo |
 | Número | 003-2016 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA, DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34176 (2016-11-02)\|La Gaceta 34176]] del 2016-11-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34176 (2016-11-02) - Traslado de fondos del IDECOAS al FHIS +7\|La Gaceta 34176]] del 2016-11-02 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdo No. 46-2016; CUERPO DE BOMBEROS: Acuerdos Nos. CG/HBCBH/CR No. 001-2016CG/HBCBH/CR No. 002-2016, CG/HBCBH/CR No. 003-2016, CG/HBCBH/CR No.004-2016; PODER LEGISLATIVO: Decreto No. 60-2016; SECRETARÍA DE FINANZAS: Acuerdo No. 469-A-2016; INSTITUTO DE DESARROLLO COMUNITARIO, AGUA Y SANEAMIENTO: Acuerdo Ejecutivo No. 066-SEDIS-2016 |
 

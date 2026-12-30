@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 062-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35007
 gaceta_fecha: "2019-07-27"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35007 (2019-07-27)|La Gaceta 35007]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35007 (2019-07-27) - Contingentes arancelarios de importación|La Gaceta 35007]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial número 062-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190727-35007/download"
@@ -21,7 +21,7 @@ huella: "22dbe53efc21de9e"
 | Tipo de acto | Acuerdo |
 | Número | 062-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35007 (2019-07-27)\|La Gaceta 35007]] del 2019-07-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35007 (2019-07-27) - Contingentes arancelarios de importación\|La Gaceta 35007]] del 2019-07-27 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número 062-2019 |
 

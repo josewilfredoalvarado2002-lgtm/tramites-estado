@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 028-SP-2014"
 emisor: "Presidencia"
 gaceta_numero: 34434
 gaceta_fecha: "2017-09-04"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34434 (2017-09-04)|La Gaceta 34434]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34434 (2017-09-04) - Presupuesto 2017, Semillero del Futuro +2|La Gaceta 34434]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdos Ejecutivos números 015-A-SP2015 y 028-SP-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170904-34434/download"
@@ -21,7 +21,7 @@ huella: "3ce46434621e604e"
 | Tipo de acto | Acuerdo |
 | Número | 028-SP-2014 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34434 (2017-09-04)\|La Gaceta 34434]] del 2017-09-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34434 (2017-09-04) - Presupuesto 2017, Semillero del Futuro +2\|La Gaceta 34434]] del 2017-09-04 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 015-A-SP2015 y 028-SP-2014 |
 

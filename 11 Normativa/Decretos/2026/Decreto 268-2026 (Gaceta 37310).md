@@ -6,7 +6,7 @@ titulo: "DECRETO No. 268-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37310
 gaceta_fecha: "2026-12-02"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37310 (2026-12-02)|La Gaceta 37310]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37310 (2026-12-02) - Reforma Ley Industria Eléctrica +1|La Gaceta 37310]]"
 paginas: "A. 21 - 24"
 sumario: "Decreto No. 268-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261202-37310/download"
@@ -21,7 +21,7 @@ huella: "fa59761b7af3750d"
 | Tipo de acto | Decreto |
 | Número | 268-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37310 (2026-12-02)\|La Gaceta 37310]] del 2026-12-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37310 (2026-12-02) - Reforma Ley Industria Eléctrica +1\|La Gaceta 37310]] del 2026-12-02 |
 | Páginas | A. 21 - 24 |
 | Según el sumario de La Gaceta | Decreto No. 268-2026 |
 

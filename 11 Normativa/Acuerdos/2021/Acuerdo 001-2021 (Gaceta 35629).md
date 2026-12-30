@@ -6,12 +6,12 @@ titulo: "ACUERDO C.D. SENASA 001-2021"
 emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria"
 gaceta_numero: 35629
 gaceta_fecha: "2021-06-16"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35629 (2021-06-16)|La Gaceta 35629]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35629 (2021-06-16) - Reglamentos de semillas (2)|La Gaceta 35629]]"
 paginas: "A. 1 - 25"
 sumario: "Acuerdos C.D. SENASA 001-2021, 002-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210616-35629/download"
-extraido: "2026-11-14"
-huella: "c9487c2d95885707"
+extraido: "2026-12-28"
+huella: "d3da1f4d340a6dbc"
 ---
 <!-- portal:inicio -->
 # ACUERDO C.D. SENASA 001-2021
@@ -21,7 +21,7 @@ huella: "c9487c2d95885707"
 | Tipo de acto | Acuerdo |
 | Número | 001-2021 |
 | Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35629 (2021-06-16)\|La Gaceta 35629]] del 2021-06-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35629 (2021-06-16) - Reglamentos de semillas (2)\|La Gaceta 35629]] del 2021-06-16 |
 | Páginas | A. 1 - 25 |
 | Según el sumario de La Gaceta | Acuerdos C.D. SENASA 001-2021, 002-2021 |
 
@@ -1327,7 +1327,7 @@ SEGUNDO: Este Reglamento entrará en vigencia a partir de la fecha de su publica
 
 TERCERO: Hacer las transcripciones de Ley.
 
-Dado en la ciudad de Tegucigalpa, M.D.C, a los cuatro días del mes de marzo del año 2021 X M A U R IC IO GUEVARA Pre sid e n te del Con se jo D ire ctivo d e l SE N A SA X X DORIS MADRID Subdirectora Ejcutiva de ADUANDAS ADUANAS Ejecutiva X X X DAVID ANTONIO ALVARADO Directivo Suplente SDE IR IS LO R E N A G ALE AN O BAR R ALAG A D ire ctiva Su p le n te C o m isio nada AR SA JU AN JO SE C R U Z D ire ctivo Su p le n te C O H E P X X H E C T O R F E R R E IR A SABILLO N D ire ctivo Su p le n te F E N AG H X H AN S R U D O LF C R AM E R KR E TSC H M E R D ire ctivo Su p le n te F PX X JUAN RAMON VELASQUEZ PAGOAGA Secretario Ejecutivo del Consejo Directivo SAG-SENASA
+Dado en la ciudad de Tegucigalpa, M.D.C, a los cuatro días del mes de marzo del año 2021 X M A U R IC IO GUEVARA Pre sid e n te del Con se jo D ire ctivo d e l SE N A SA X X DORIS MADRID Subdirectora Ejcutiva de ADUANDAS ADUANAS Ejecutiva X X X DAVID ANTONIO ALVARADO Directivo Suplente SDE IR IS LO R E N A G ALE AN O BAR R ALAG A D ire ctiva Su p le n te C o m isio nada AR SA JU AN JO SE CRUZ VICTO R SAMUEL W ILSO N CANESSA D ire ctivo Su p le n te COHEP Directivo Titular CO HEP X X H E C T O R F E R R E IR A SABILLO N ANABEL GALLARDO PONCE D ire ctivo Su p le n te F E N AG H Directiva Titular FENAGH X H AN S R U D O LF C R AM E R KR E TSC H M E R D ire ctivo Su p le n te F PX X JUAN RAMON VELASQUEZ PAGOAGA Secretario Ejecutivo del Consejo Directivo SAG-SENASA
 
 ## Fuente
 

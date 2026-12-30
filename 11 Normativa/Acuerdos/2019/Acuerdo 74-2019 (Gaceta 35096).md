@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 74-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35096
 gaceta_fecha: "2019-11-12"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35096 (2019-11-12)|La Gaceta 35096]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35096 (2019-11-12) - Política Pública de Educación Inclusiva +4|La Gaceta 35096]]"
 paginas: "A. 8 - 9"
 sumario: "Acuerdo No. 74-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191112-35096/download"
@@ -21,7 +21,7 @@ huella: "eceeda56f8adab2a"
 | Tipo de acto | Acuerdo |
 | Número | 74-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35096 (2019-11-12)\|La Gaceta 35096]] del 2019-11-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35096 (2019-11-12) - Política Pública de Educación Inclusiva +4\|La Gaceta 35096]] del 2019-11-12 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Acuerdo No. 74-2019 |
 

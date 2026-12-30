@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 107-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35069
 gaceta_fecha: "2019-10-09"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35069 (2019-10-09)|La Gaceta 35069]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35069 (2019-10-09) - Normas para el Cierre Contable 2019 +1|La Gaceta 35069]]"
 paginas: "A. 15 - 16"
 sumario: "Acuerdo No. 107-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191009-35069/download"
@@ -21,7 +21,7 @@ huella: "eaa3b6e2c361864e"
 | Tipo de acto | Acuerdo |
 | Número | 107-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35069 (2019-10-09)\|La Gaceta 35069]] del 2019-10-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35069 (2019-10-09) - Normas para el Cierre Contable 2019 +1\|La Gaceta 35069]] del 2019-10-09 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 107-2019 |
 

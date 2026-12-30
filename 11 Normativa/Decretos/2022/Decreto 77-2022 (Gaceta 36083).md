@@ -6,7 +6,7 @@ titulo: "DECRETO No. 77-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36083
 gaceta_fecha: "2022-11-22"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36083 (2022-11-22)|La Gaceta 36083]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36083 (2022-11-22) - Ley de la Ruta Maya +2|La Gaceta 36083]]"
 paginas: "A. 15 - 16"
 sumario: "Decreto No. 77-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221122-36083/download"
@@ -21,7 +21,7 @@ huella: "a98f1a5058f23d50"
 | Tipo de acto | Decreto |
 | Número | 77-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36083 (2022-11-22)\|La Gaceta 36083]] del 2022-11-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36083 (2022-11-22) - Ley de la Ruta Maya +2\|La Gaceta 36083]] del 2022-11-22 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 77-2022 |
 

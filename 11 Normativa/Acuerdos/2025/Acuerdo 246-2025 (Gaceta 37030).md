@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 246-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37030
 gaceta_fecha: "2025-12-29"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37030 (2025-12-29)|La Gaceta 37030]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37030 (2025-12-29) - Recursos presupuestarios a Finanzas|La Gaceta 37030]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo Número 246-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251229-37030/download"
@@ -21,7 +21,7 @@ huella: "17e1ac5a6892a949"
 | Tipo de acto | Acuerdo |
 | Número | 246-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37030 (2025-12-29)\|La Gaceta 37030]] del 2025-12-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37030 (2025-12-29) - Recursos presupuestarios a Finanzas\|La Gaceta 37030]] del 2025-12-29 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 246-2025 |
 

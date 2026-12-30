@@ -6,7 +6,7 @@ titulo: "DECRETO No. 129-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32917
 gaceta_fecha: "2012-09-05"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32917 (2012-09-05)|La Gaceta 32917]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32917 (2012-09-05) - Expropiación aduana El Amatillo +2|La Gaceta 32917]]"
 paginas: "A. 4"
 sumario: "Decretos Nos.: 116-2012, 129-2012 y 123-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120905-32917/download"
@@ -21,7 +21,7 @@ huella: "c2678243ac3e015d"
 | Tipo de acto | Decreto |
 | Número | 129-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32917 (2012-09-05)\|La Gaceta 32917]] del 2012-09-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32917 (2012-09-05) - Expropiación aduana El Amatillo +2\|La Gaceta 32917]] del 2012-09-05 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Decretos Nos.: 116-2012, 129-2012 y 123-2012. |
 

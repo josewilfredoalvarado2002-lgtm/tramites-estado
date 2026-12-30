@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 032-2019"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 35118
 gaceta_fecha: "2019-12-07"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35118 (2019-12-07)|La Gaceta 35118]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35118 (2019-12-07) - Funciones de la Secretaría de Turismo +5|La Gaceta 35118]]"
 paginas: "A. 7"
 sumario: "Acuerdo número 032-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191207-35118/download"
@@ -21,7 +21,7 @@ huella: "54b96557b9ca3c7c"
 | Tipo de acto | Acuerdo |
 | Número | 032-2019 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35118 (2019-12-07)\|La Gaceta 35118]] del 2019-12-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35118 (2019-12-07) - Funciones de la Secretaría de Turismo +5\|La Gaceta 35118]] del 2019-12-07 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdo número 032-2019 |
 

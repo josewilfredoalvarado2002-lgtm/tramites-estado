@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0459"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 33803
 gaceta_fecha: "2015-08-08"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33803 (2015-08-08)|La Gaceta 33803]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33803 (2015-08-08) - Bancos de materiales, San Francisco-Gualaco|La Gaceta 33803]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 0459"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150808-33803/download"
@@ -21,7 +21,7 @@ huella: "69c39525c0951c3c"
 | Tipo de acto | Acuerdo |
 | Número | 0459 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33803 (2015-08-08)\|La Gaceta 33803]] del 2015-08-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33803 (2015-08-08) - Bancos de materiales, San Francisco-Gualaco\|La Gaceta 33803]] del 2015-08-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 0459 |
 

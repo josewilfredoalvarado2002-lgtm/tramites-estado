@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 37-2025"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36991
 gaceta_fecha: "2025-11-12"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36991 (2025-11-12)|La Gaceta 36991]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36991 (2025-11-12) - Prórroga de restricción de derechos|La Gaceta 36991]]"
 paginas: "A. 1 - 16"
 sumario: "Decreto Ejecutivo Número PCM 37-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251112-36991/download"
@@ -21,7 +21,7 @@ huella: "3788b730c429e4f5"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36991 (2025-11-12)\|La Gaceta 36991]] del 2025-11-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36991 (2025-11-12) - Prórroga de restricción de derechos\|La Gaceta 36991]] del 2025-11-12 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 37-2025 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 9-2023"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36217
 gaceta_fecha: "2023-05-02"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36217 (2023-05-02)|La Gaceta 36217]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36217 (2023-05-02) - Ley de Mujeres en Crisis Humanitarias|La Gaceta 36217]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 9-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230502-36217/download"
@@ -21,7 +21,7 @@ huella: "09f404e9ea015e7b"
 | Tipo de acto | Decreto |
 | Número | 9-2023 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36217 (2023-05-02)\|La Gaceta 36217]] del 2023-05-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36217 (2023-05-02) - Ley de Mujeres en Crisis Humanitarias\|La Gaceta 36217]] del 2023-05-02 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 9-2023 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 009-2016"
 emisor: "Instituto Hondureño de Turismo"
 gaceta_numero: 33956
 gaceta_fecha: "2016-02-10"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33956 (2016-02-10)|La Gaceta 33956]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33956 (2016-02-10) - Supresión de la DEI +3|La Gaceta 33956]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo No. 009-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160210-33956/download"
@@ -21,7 +21,7 @@ huella: "8d936e1681ad3f91"
 | Tipo de acto | Acuerdo |
 | Número | 009-2016 |
 | Emisor | Instituto Hondureño de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33956 (2016-02-10)\|La Gaceta 33956]] del 2016-02-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33956 (2016-02-10) - Supresión de la DEI +3\|La Gaceta 33956]] del 2016-02-10 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 009-2016 |
 

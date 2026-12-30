@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO. 031-2015"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 33973
 gaceta_fecha: "2016-03-01"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33973 (2016-03-01)|La Gaceta 33973]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33973 (2016-03-01) - Cancelaciones en Cuerpo de Bomberos +32|La Gaceta 33973]]"
 paginas: "A. 17 - 18"
 sumario: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE.Acuerdo No. 031-2015, 002-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160301-33973-2/download"
@@ -21,7 +21,7 @@ huella: "0a4339d0d8ee3a2b"
 | Tipo de acto | Acuerdo |
 | Número | 031-2015 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33973 (2016-03-01)\|La Gaceta 33973]] del 2016-03-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33973 (2016-03-01) - Cancelaciones en Cuerpo de Bomberos +32\|La Gaceta 33973]] del 2016-03-01 |
 | Páginas | A. 17 - 18 |
 | Según el sumario de La Gaceta | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE.Acuerdo No. 031-2015, 002-2016 |
 

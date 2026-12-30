@@ -6,7 +6,7 @@ titulo: "DECRETO No. 396-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33425
 gaceta_fecha: "2014-05-13"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33425 (2014-05-13)|La Gaceta 33425]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33425 (2014-05-13) - Reforma Ley de Fondos de Garantía Recíproca +2|La Gaceta 33425]]"
 paginas: "A. 3 - 4"
 sumario: "396-2013 Decreta: Reformar los Artículos 7, 9, 12 y 22 de la Ley del Sistema de Fondos de Garantía Recíproca para la Promoción de las MIPYMES, Vivienda Social y Educación Técnica Profesional, creada mediante Decreto No. 205-2011, de fecha 15 de noviembre de 2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140513-33425/download"
@@ -21,7 +21,7 @@ huella: "a41c32df9e32ef23"
 | Tipo de acto | Decreto |
 | Número | 396-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33425 (2014-05-13)\|La Gaceta 33425]] del 2014-05-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33425 (2014-05-13) - Reforma Ley de Fondos de Garantía Recíproca +2\|La Gaceta 33425]] del 2014-05-13 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | 396-2013 Decreta: Reformar los Artículos 7, 9, 12 y 22 de la Ley del Sistema de Fondos de Garantía Recíproca para la Promoción de las MIPYMES, Vivienda Social y Educación Técnica Profesional, creada mediante Decreto No. 205-2011, de fecha 15 de noviembre de 2011. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 485-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32548
 gaceta_fecha: "2011-06-22"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32548 (2011-06-22)|La Gaceta 32548]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32548 (2011-06-22) - Prórroga temporal a regidor municipal +9|La Gaceta 32548]]"
 paginas: "A. 2 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110622-32548/download"
@@ -21,7 +21,7 @@ huella: "9837696f8014a973"
 | Tipo de acto | Acuerdo |
 | Número | 485-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32548 (2011-06-22)\|La Gaceta 32548]] del 2011-06-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32548 (2011-06-22) - Prórroga temporal a regidor municipal +9\|La Gaceta 32548]] del 2011-06-22 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

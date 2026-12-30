@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 033-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37331
 gaceta_fecha: "2026-12-28"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37331 (2026-12-28)|La Gaceta 37331]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37331 (2026-12-28) - Subsidio a gasolina y diésel +18|La Gaceta 37331]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Ejecutivos Números 033-2026, 034-2026Acuerdo Ejecutivo Número 067-DP-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261228-37331/download"
@@ -21,7 +21,7 @@ huella: "e15cdaf8d8a1812b"
 | Tipo de acto | Decreto |
 | Número | 033-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37331 (2026-12-28)\|La Gaceta 37331]] del 2026-12-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37331 (2026-12-28) - Subsidio a gasolina y diésel +18\|La Gaceta 37331]] del 2026-12-28 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números 033-2026, 034-2026Acuerdo Ejecutivo Número 067-DP-2026 |
 

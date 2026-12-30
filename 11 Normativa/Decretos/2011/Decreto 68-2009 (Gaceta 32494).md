@@ -6,7 +6,7 @@ titulo: "DECRETO No. 68-2009"
 emisor: "Poder Legislativo"
 gaceta_numero: 32494
 gaceta_fecha: "2011-04-16"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32494 (2011-04-16)|La Gaceta 32494]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32494 (2011-04-16) - Adhesión a convenio internacional|La Gaceta 32494]]"
 paginas: "A. 1 - 16"
 sumario: "68-2009 Decreta: Aprobar en todas y cada una de sus partes el ACUERDO No.38-DT de fecha 22 de septiembre de 2008, enviada por el Poder Ejecutivo a través de la Secretaría de Estado en el Despacho de Relaciones Exteriores."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110416-32494/download"
@@ -21,7 +21,7 @@ huella: "de7f1d1e2e4e9793"
 | Tipo de acto | Decreto |
 | Número | 68-2009 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32494 (2011-04-16)\|La Gaceta 32494]] del 2011-04-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32494 (2011-04-16) - Adhesión a convenio internacional\|La Gaceta 32494]] del 2011-04-16 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | 68-2009 Decreta: Aprobar en todas y cada una de sus partes el ACUERDO No.38-DT de fecha 22 de septiembre de 2008, enviada por el Poder Ejecutivo a través de la Secretaría de Estado en el Despacho de Relaciones Exteriores. |
 

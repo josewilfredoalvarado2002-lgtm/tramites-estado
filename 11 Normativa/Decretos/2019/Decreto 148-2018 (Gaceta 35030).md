@@ -6,7 +6,7 @@ titulo: "DECRETO No. 148-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 35030
 gaceta_fecha: "2019-08-23"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35030 (2019-08-23)|La Gaceta 35030]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35030 (2019-08-23) - Convenio Carretera de Occidente, Lote 1|La Gaceta 35030]]"
 paginas: "A. 1 - 108"
 sumario: "Decreto No. 148-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190823-35030/download"
@@ -21,7 +21,7 @@ huella: "e088cc5a4e54ba87"
 | Tipo de acto | Decreto |
 | Número | 148-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35030 (2019-08-23)\|La Gaceta 35030]] del 2019-08-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35030 (2019-08-23) - Convenio Carretera de Occidente, Lote 1\|La Gaceta 35030]] del 2019-08-23 |
 | Páginas | A. 1 - 108 |
 | Según el sumario de La Gaceta | Decreto No. 148-2018 |
 

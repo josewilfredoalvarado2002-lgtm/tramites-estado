@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "GDO-037-2012"
 titulo: "ACUERDO No. GDO-037-2012"
-emisor: "Secretaría de Estado Interior y Población"
+emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32867
 gaceta_fecha: "2012-07-09"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32867 (2012-07-09)|La Gaceta 32867]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32867 (2012-07-09) - Contrato vial CA11-San Antonio, Copán +3|La Gaceta 32867]]"
 paginas: "A. 7"
 sumario: "Acuerdos Nos.: GDO-037-2012, GDO-038-2012 yGDO-040-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120709-32867/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "3c533326e4b2a286"
 ---
 <!-- portal:inicio -->
@@ -20,8 +20,8 @@ huella: "3c533326e4b2a286"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | GDO-037-2012 |
-| Emisor | Secretaría de Estado Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32867 (2012-07-09)\|La Gaceta 32867]] del 2012-07-09 |
+| Emisor | Secretaría de Estado en los Despachos del Interior y Población |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32867 (2012-07-09) - Contrato vial CA11-San Antonio, Copán +3\|La Gaceta 32867]] del 2012-07-09 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-037-2012, GDO-038-2012 yGDO-040-2012. |
 

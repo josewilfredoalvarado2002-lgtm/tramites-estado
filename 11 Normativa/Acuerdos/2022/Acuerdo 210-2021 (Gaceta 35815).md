@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 210-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35815
 gaceta_fecha: "2022-01-06"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35815 (2022-01-06)|La Gaceta 35815]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35815 (2022-01-06) - Reforma Ley del INJUPEMP +5|La Gaceta 35815]]"
 paginas: "A. 57 - 60"
 sumario: "Acuerdos Ministeriales números 209-2021 210-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220106-35815/download"
@@ -21,7 +21,7 @@ huella: "ebd78a7257ad2ea3"
 | Tipo de acto | Acuerdo |
 | Número | 210-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35815 (2022-01-06)\|La Gaceta 35815]] del 2022-01-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35815 (2022-01-06) - Reforma Ley del INJUPEMP +5\|La Gaceta 35815]] del 2022-01-06 |
 | Páginas | A. 57 - 60 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales números 209-2021 210-2021 |
 

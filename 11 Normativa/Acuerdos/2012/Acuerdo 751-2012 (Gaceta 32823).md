@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 751-2012"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 32823
 gaceta_fecha: "2012-05-18"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32823 (2012-05-18)|La Gaceta 32823]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32823 (2012-05-18) - Programa de Apoyo a la Agricultura Familiar +16|La Gaceta 32823]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. 751-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120518-32823/download"
@@ -21,7 +21,7 @@ huella: "33fbc87b5c94f539"
 | Tipo de acto | Acuerdo |
 | Número | 751-2012 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32823 (2012-05-18)\|La Gaceta 32823]] del 2012-05-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32823 (2012-05-18) - Programa de Apoyo a la Agricultura Familiar +16\|La Gaceta 32823]] del 2012-05-18 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 751-2012. |
 

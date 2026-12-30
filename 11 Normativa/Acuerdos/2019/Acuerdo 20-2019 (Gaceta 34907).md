@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 20-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34907
 gaceta_fecha: "2019-03-28"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34907 (2019-03-28)|La Gaceta 34907]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34907 (2019-03-28) - Prórroga Reglamento Transitorio de ARSA +5|La Gaceta 34907]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos. 09-2019, 17-2019, 20-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190328-34907/download"
@@ -21,7 +21,7 @@ huella: "a54cf5188cc0cd5a"
 | Tipo de acto | Acuerdo |
 | Número | 20-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34907 (2019-03-28)\|La Gaceta 34907]] del 2019-03-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34907 (2019-03-28) - Prórroga Reglamento Transitorio de ARSA +5\|La Gaceta 34907]] del 2019-03-28 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 09-2019, 17-2019, 20-2019 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-121-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35761
 gaceta_fecha: "2021-11-02"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35761 (2021-11-02)|La Gaceta 35761]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35761 (2021-11-02) - Reglamento Apelación en Materia Electoral|La Gaceta 35761]]"
 paginas: "A. 1 - 20"
 sumario: "Decreto Ejecutivo Número PCM-121-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211102-35761/download"
@@ -21,7 +21,7 @@ huella: "6e4b3ea5283c56b8"
 | Tipo de acto | Decreto |
 | Número | PCM-121-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35761 (2021-11-02)\|La Gaceta 35761]] del 2021-11-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35761 (2021-11-02) - Reglamento Apelación en Materia Electoral\|La Gaceta 35761]] del 2021-11-02 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-121-2021 |
 

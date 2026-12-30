@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33513
 gaceta_fecha: "2014-08-23"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33513 (2014-08-23)|La Gaceta 33513]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33513 (2014-08-23) - Personalidad agua El Barbasco|La Gaceta 33513]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140823-33513/download"
@@ -21,7 +21,7 @@ huella: "64496d5a21045bb1"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33513 (2014-08-23)\|La Gaceta 33513]] del 2014-08-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33513 (2014-08-23) - Personalidad agua El Barbasco\|La Gaceta 33513]] del 2014-08-23 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

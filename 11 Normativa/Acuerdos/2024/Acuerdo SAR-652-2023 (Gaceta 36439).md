@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-652-2023"
 emisor: "SERVICIO DE ADMINISTRACIÓN DE RENTAS"
 gaceta_numero: 36439
 gaceta_fecha: "2024-01-20"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36439 (2024-01-20)|La Gaceta 36439]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36439 (2024-01-20) - Prórroga de Pagos a Cuenta 2023|La Gaceta 36439]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Número SAR-652-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240120-36439/download"
@@ -21,7 +21,7 @@ huella: "4b6d5c47c052aabb"
 | Tipo de acto | Acuerdo |
 | Número | SAR-652-2023 |
 | Emisor | SERVICIO DE ADMINISTRACIÓN DE RENTAS |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36439 (2024-01-20)\|La Gaceta 36439]] del 2024-01-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36439 (2024-01-20) - Prórroga de Pagos a Cuenta 2023\|La Gaceta 36439]] del 2024-01-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número SAR-652-2023 |
 

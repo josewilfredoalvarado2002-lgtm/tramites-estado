@@ -6,7 +6,7 @@ titulo: "DECRETO No. 323-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37309
 gaceta_fecha: "2026-12-01"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37309 (2026-12-01)|La Gaceta 37309]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37309 (2026-12-01) - Reforma Reglamento de Tarifas, CREE +2|La Gaceta 37309]]"
 paginas: "A. 12 - 52"
 sumario: "Decreto No. 323-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261201-37309/download"
@@ -21,7 +21,7 @@ huella: "538501f94789ace3"
 | Tipo de acto | Decreto |
 | Número | 323-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37309 (2026-12-01)\|La Gaceta 37309]] del 2026-12-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37309 (2026-12-01) - Reforma Reglamento de Tarifas, CREE +2\|La Gaceta 37309]] del 2026-12-01 |
 | Páginas | A. 12 - 52 |
 | Según el sumario de La Gaceta | Decreto No. 323-2026 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No.03/2021.- Sesión No.3884 del 18 de"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35527
 gaceta_fecha: "2021-02-25"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35527 (2021-02-25)|La Gaceta 35527]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35527 (2021-02-25) - Reforma normativa del Mercado de Divisas|La Gaceta 35527]]"
 paginas: "A. 1 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210225-35527-2/download"
@@ -21,7 +21,7 @@ huella: "281d48d2b1270529"
 | Tipo de acto | Acuerdo |
 | Número | 03/2021 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35527 (2021-02-25)\|La Gaceta 35527]] del 2021-02-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35527 (2021-02-25) - Reforma normativa del Mercado de Divisas\|La Gaceta 35527]] del 2021-02-25 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

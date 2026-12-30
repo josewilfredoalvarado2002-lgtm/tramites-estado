@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 01-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34228
 gaceta_fecha: "2017-01-02"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34228 (2017-01-02)|La Gaceta 34228]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34228 (2017-01-02) - Reforma Constitución, artículos 52 a 54 +3|La Gaceta 34228]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo número 01-2017 A. 1-2"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170102-34228/download"
@@ -21,7 +21,7 @@ huella: "5a6739203d723128"
 | Tipo de acto | Acuerdo |
 | Número | 01-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34228 (2017-01-02)\|La Gaceta 34228]] del 2017-01-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34228 (2017-01-02) - Reforma Constitución, artículos 52 a 54 +3\|La Gaceta 34228]] del 2017-01-02 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 01-2017 A. 1-2 |
 

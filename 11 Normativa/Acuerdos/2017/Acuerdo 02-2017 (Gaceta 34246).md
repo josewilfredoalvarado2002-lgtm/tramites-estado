@@ -6,12 +6,12 @@ titulo: "ACUERDO DGMM No. 02-2017"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 34246
 gaceta_fecha: "2017-01-23"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34246 (2017-01-23)|La Gaceta 34246]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34246 (2017-01-23) - Departamento de Control Marítimo|La Gaceta 34246]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo DGMM No. 02-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170123-34246/download"
-extraido: "2026-11-15"
-huella: "5ae79d25d5292251"
+extraido: "2026-12-28"
+huella: "575c875330a9f92a"
 ---
 <!-- portal:inicio -->
 # ACUERDO DGMM No. 02-2017
@@ -21,13 +21,19 @@ huella: "5ae79d25d5292251"
 | Tipo de acto | Acuerdo |
 | Número | 02-2017 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34246 (2017-01-23)\|La Gaceta 34246]] del 2017-01-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34246 (2017-01-23) - Departamento de Control Marítimo\|La Gaceta 34246]] del 2017-01-23 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo DGMM No. 02-2017 |
 
 ## Texto
 
-secciones de la Dirección General de la Marina Mercante; la Administración no contaba dentro de su estructura organizativa una unidad que dé cumplimiento a los Convenciones Marítimas ratificadas por Honduras en materia de Seguridad Nacional.
+Tegucigalpa, M.D.C., 12 de enero de 2017 La Dirección General de la Marina Mercante:
+
+CONSIDERANDO: Que el segundo objetivo nacional del Plan de Visión de País, establece “QUE EXISTA UNA HONDURAS QUE SE DESARROLLA EN DEMOCRACIA CON SEGURIDAD Y SIN VIOLENCIA”; según el Decreto número 286-2009, publicado en el Diario Oficial La Gaceta publicado en el número 32,129 el martes 02 de febrero del 2010.
+
+CONSIDERANDO: Que para el logro y cumplimiento del objetivo precedente se hace necesario la creación de un departamento que contribuya con proveer al Estado la Seguridad, apoyados de sistemas de inteligencia e integridad, con instituciones sólidas y coordinadas, siendo la Dirección General de la Marina Mercante el ente encargado de velar por la Seguridad Marítima, protección del medio ambiente marítimo.
+
+CONSIDERANDO: Que mediante Decreto No. 010/02 de fecha 14 de junio de 2002, publicado en Diario Oficial La Gaceta en fecha 10 de agosto del 2002, se estableció asignar las funciones y atribuciones de los órganos, departamentos y secciones de la Dirección General de la Marina Mercante; la Administración no contaba dentro de su estructura organizativa una unidad que dé cumplimiento a los Convenciones Marítimas ratificadas por Honduras en materia de Seguridad Nacional.
 
 CONSIDERANDO: La Convención sobre el Derecho del Mar (CONVEMAR), en su artículo 108 literalmente dice lo siguiente:
 
@@ -119,9 +125,9 @@ Abogado Franklin Omar López Santos Registrador(a) de la Propiedad Industrial 22
 
 La EMPRESA NACIONAL DE ARTES GRÁFICAS le ofrece los siguientes servicios:
 
-24 17
+13 24 17
 
-TARJETAS DE PRESENTACIÓN FOLLETOS TRIFOLIOS FORMAS CONTINUAS AFICHES FACTURAS CARÁTULAS DE ESCRITURAS CALENDARIOS EMPASTES DE LIBROS REVISTAS.
+TARJETAS DE PRESENTACIÓN LIBROS FOLLETOS TRIFOLIOS FORMAS CONTINUAS AFICHES FACTURAS CARÁTULAS DE ESCRITURAS CALENDARIOS EMPASTES DE LIBROS REVISTAS.
 
 ## Fuente
 

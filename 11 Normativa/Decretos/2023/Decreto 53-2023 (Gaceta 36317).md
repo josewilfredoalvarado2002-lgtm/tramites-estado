@@ -6,7 +6,7 @@ titulo: "DECRETO No. 53-2023"
 emisor: "Poder Legislativo"
 gaceta_numero: 36317
 gaceta_fecha: "2023-08-25"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36317 (2023-08-25)|La Gaceta 36317]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36317 (2023-08-25) - Reforma Ley Cultura Física y Deporte +3|La Gaceta 36317]]"
 paginas: "A. 6 - 15"
 sumario: "Decreto No. 16-2023, 51-2023, 53-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230825-36317/download"
@@ -21,7 +21,7 @@ huella: "336e1e43c8e71b24"
 | Tipo de acto | Decreto |
 | Número | 53-2023 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36317 (2023-08-25)\|La Gaceta 36317]] del 2023-08-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36317 (2023-08-25) - Reforma Ley Cultura Física y Deporte +3\|La Gaceta 36317]] del 2023-08-25 |
 | Páginas | A. 6 - 15 |
 | Según el sumario de La Gaceta | Decreto No. 16-2023, 51-2023, 53-2023 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 74-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32552
 gaceta_fecha: "2011-06-27"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32552 (2011-06-27)|La Gaceta 32552]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32552 (2011-06-27) - Ley de Fomento para las ONGD +6|La Gaceta 32552]]"
 paginas: "A. 12"
 sumario: "Decretos Nos.: 39-2011, 41-2011,59-2011, 74-2011 y 87-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110627-32552/download"
@@ -21,7 +21,7 @@ huella: "6d1f2f0c0d8bac33"
 | Tipo de acto | Decreto |
 | Número | 74-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32552 (2011-06-27)\|La Gaceta 32552]] del 2011-06-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32552 (2011-06-27) - Ley de Fomento para las ONGD +6\|La Gaceta 32552]] del 2011-06-27 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | Decretos Nos.: 39-2011, 41-2011,59-2011, 74-2011 y 87-2011. |
 

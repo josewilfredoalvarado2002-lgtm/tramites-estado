@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 001-2023"
 emisor: "Secretaría de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 36155
 gaceta_fecha: "2023-02-14"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36155 (2023-02-14)|La Gaceta 36155]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36155 (2023-02-14) - Funciones supervisadas por el Secretario|La Gaceta 36155]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No. 001-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230214-36155/download"
@@ -21,7 +21,7 @@ huella: "62a08d3e67ab9f63"
 | Tipo de acto | Acuerdo |
 | Número | 001-2023 |
 | Emisor | Secretaría de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36155 (2023-02-14)\|La Gaceta 36155]] del 2023-02-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36155 (2023-02-14) - Funciones supervisadas por el Secretario\|La Gaceta 36155]] del 2023-02-14 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 001-2023 |
 

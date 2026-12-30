@@ -6,7 +6,7 @@ titulo: "ACUERDO COPRISAO No. 13-2017"
 emisor: "SECRETARÍA DE DEFENSA NACIONAL"
 gaceta_numero: 34437
 gaceta_fecha: "2017-09-07"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34437 (2017-09-07)|La Gaceta 34437]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34437 (2017-09-07) - Administración de aeródromos por la AHAC +4|La Gaceta 34437]]"
 paginas: "A. 8"
 sumario: "Acuerdo S.D.N. No. 013-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170907-34437/download"
@@ -21,7 +21,7 @@ huella: "5e21cc7ee35b64bf"
 | Tipo de acto | Acuerdo |
 | Número | 13-2017 |
 | Emisor | SECRETARÍA DE DEFENSA NACIONAL |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34437 (2017-09-07)\|La Gaceta 34437]] del 2017-09-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34437 (2017-09-07) - Administración de aeródromos por la AHAC +4\|La Gaceta 34437]] del 2017-09-07 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 013-2017 |
 

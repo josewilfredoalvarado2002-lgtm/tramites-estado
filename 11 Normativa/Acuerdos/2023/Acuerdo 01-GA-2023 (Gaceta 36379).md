@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01-GA-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL"
 gaceta_numero: 36379
 gaceta_fecha: "2023-11-09"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36379 (2023-11-09)|La Gaceta 36379]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36379 (2023-11-09) - Reforma Acuerdo 153-GA-2021, Misión en China|La Gaceta 36379]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 01-GA-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231109-36379/download"
@@ -21,7 +21,7 @@ huella: "8246cf4d8c522740"
 | Tipo de acto | Acuerdo |
 | Número | 01-GA-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36379 (2023-11-09)\|La Gaceta 36379]] del 2023-11-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36379 (2023-11-09) - Reforma Acuerdo 153-GA-2021, Misión en China\|La Gaceta 36379]] del 2023-11-09 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 01-GA-2023 |
 

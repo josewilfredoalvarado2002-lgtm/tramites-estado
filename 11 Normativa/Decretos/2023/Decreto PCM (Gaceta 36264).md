@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 30-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36264
 gaceta_fecha: "2023-06-25"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36264 (2023-06-25)|La Gaceta 36264]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36264 (2023-06-25) - Suspensión de libre circulación|La Gaceta 36264]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número PCM 30-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230625-36264/download"
@@ -21,7 +21,7 @@ huella: "00ea3c9b6c65b27a"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36264 (2023-06-25)\|La Gaceta 36264]] del 2023-06-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36264 (2023-06-25) - Suspensión de libre circulación\|La Gaceta 36264]] del 2023-06-25 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 30-2023 |
 

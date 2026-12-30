@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 018-2016"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34017
 gaceta_fecha: "2016-04-26"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34017 (2016-04-26)|La Gaceta 34017]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34017 (2016-04-26) - Resoluciones del COMIECO +2|La Gaceta 34017]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ministerial No. 018-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160426-34017/download"
@@ -21,7 +21,7 @@ huella: "9edae41cc78f07b1"
 | Tipo de acto | Acuerdo |
 | Número | 018-2016 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34017 (2016-04-26)\|La Gaceta 34017]] del 2016-04-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34017 (2016-04-26) - Resoluciones del COMIECO +2\|La Gaceta 34017]] del 2016-04-26 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 018-2016 |
 

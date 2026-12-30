@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "383-2017"
 titulo: "ACUERDO No. 383-2017"
-emisor: "SECRETARIA DE AGRICULTURA Y GANADERÍA"
+emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34504
-gaceta_fecha: "2017-10-29"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34504 (2017-10-29)|La Gaceta 34504]]"
+gaceta_fecha: "2017-11-29"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34504 (2017-11-29) - Contratos de riego en embalses (3)|La Gaceta 34504]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdos Nos. 383-2017, 384-2017, 385-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171029-34504/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "76732a74426b9bb4"
 ---
 <!-- portal:inicio -->
@@ -20,8 +20,8 @@ huella: "76732a74426b9bb4"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 383-2017 |
-| Emisor | SECRETARIA DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34504 (2017-10-29)\|La Gaceta 34504]] del 2017-10-29 |
+| Emisor | Secretaría de Agricultura y Ganadería |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34504 (2017-11-29) - Contratos de riego en embalses (3)\|La Gaceta 34504]] del 2017-11-29 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 383-2017, 384-2017, 385-2017 |
 
@@ -97,7 +97,7 @@ Secretario de Estado Coordinador General de Gobierno Por Delegación del Preside
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34504 del 2017-10-29, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171029-34504/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34504 del 2017-11-29, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171029-34504/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

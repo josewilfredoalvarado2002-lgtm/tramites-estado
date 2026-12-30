@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-036-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34993
 gaceta_fecha: "2019-07-11"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34993 (2019-07-11)|La Gaceta 34993]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34993 (2019-07-11) - Reducción del gasto público +1|La Gaceta 34993]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto Ejecutivo número PCM-036-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190711-34993/download"
@@ -21,7 +21,7 @@ huella: "79e0a2eb1185fbf1"
 | Tipo de acto | Decreto |
 | Número | PCM-036-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34993 (2019-07-11)\|La Gaceta 34993]] del 2019-07-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34993 (2019-07-11) - Reducción del gasto público +1\|La Gaceta 34993]] del 2019-07-11 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-036-2019 |
 

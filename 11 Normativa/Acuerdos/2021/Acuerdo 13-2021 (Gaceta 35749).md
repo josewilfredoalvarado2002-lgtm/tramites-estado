@@ -6,7 +6,7 @@ titulo: "ACUERDO No.13/2021.- Sesión No.3930 del 27 de septiembre"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35749
 gaceta_fecha: "2021-10-18"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35749 (2021-10-18)|La Gaceta 35749]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35749 (2021-10-18) - Truncamiento de cheques, segunda etapa +3|La Gaceta 35749]]"
 paginas: "A. 5 - 7"
 sumario: "Acuerdo No. 13/2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211018-35749/download"
@@ -21,7 +21,7 @@ huella: "664b26c075c9aea0"
 | Tipo de acto | Acuerdo |
 | Número | 13/2021 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35749 (2021-10-18)\|La Gaceta 35749]] del 2021-10-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35749 (2021-10-18) - Truncamiento de cheques, segunda etapa +3\|La Gaceta 35749]] del 2021-10-18 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | Acuerdo No. 13/2021 |
 

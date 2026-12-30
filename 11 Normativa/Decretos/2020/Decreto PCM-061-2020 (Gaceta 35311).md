@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM- 061-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35311
 gaceta_fecha: "2020-07-12"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35311 (2020-07-12)|La Gaceta 35311]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35311 (2020-07-12) - Operación Fuerza Honduras +2|La Gaceta 35311]]"
 paginas: "A. 1 - 5"
 sumario: "Decretos Ejecutivos números PCM-061-2020, 062-2020, 063-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200712-35311/download"
@@ -21,7 +21,7 @@ huella: "1e713d828f2bdd76"
 | Tipo de acto | Decreto |
 | Número | PCM-061-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35311 (2020-07-12)\|La Gaceta 35311]] del 2020-07-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35311 (2020-07-12) - Operación Fuerza Honduras +2\|La Gaceta 35311]] del 2020-07-12 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-061-2020, 062-2020, 063-2020 |
 

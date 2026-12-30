@@ -6,7 +6,7 @@ titulo: "DECRETO No. 132-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34183
 gaceta_fecha: "2016-11-10"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34183 (2016-11-10)|La Gaceta 34183]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34183 (2016-11-10) - Protocolo de Cooperación con Canadá|La Gaceta 34183]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 132-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161110-34183/download"
@@ -21,7 +21,7 @@ huella: "10e5f239b0157405"
 | Tipo de acto | Decreto |
 | Número | 132-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34183 (2016-11-10)\|La Gaceta 34183]] del 2016-11-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34183 (2016-11-10) - Protocolo de Cooperación con Canadá\|La Gaceta 34183]] del 2016-11-10 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 132-2016 |
 

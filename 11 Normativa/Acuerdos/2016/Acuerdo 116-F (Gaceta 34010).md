@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 116-F"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34010
 gaceta_fecha: "2016-04-18"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34010 (2016-04-18)|La Gaceta 34010]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34010 (2016-04-18) - Sustitución de Fiduciaria por BANADESA +3|La Gaceta 34010]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos. 116-D, 116-E, 116-F"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160418-34010-2/download"
@@ -21,7 +21,7 @@ huella: "e5f43adfcf330ce6"
 | Tipo de acto | Acuerdo |
 | Número | 116-F |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34010 (2016-04-18)\|La Gaceta 34010]] del 2016-04-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34010 (2016-04-18) - Sustitución de Fiduciaria por BANADESA +3\|La Gaceta 34010]] del 2016-04-18 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 116-D, 116-E, 116-F |
 

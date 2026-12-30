@@ -6,12 +6,12 @@ titulo: "DECRETO No. 14-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33091
 gaceta_fecha: "2013-04-05"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33091 (2013-04-05)|La Gaceta 33091]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33091 (2013-04-05) - Ley Consolidación de Deudas del Trabajador +2|La Gaceta 33091]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130405-33091/download"
-extraido: "2026-11-15"
-huella: "1c38d277e6d60182"
+extraido: "2026-12-28"
+huella: "bd80526d3dbeae2e"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 14-2013
@@ -21,11 +21,17 @@ huella: "1c38d277e6d60182"
 | Tipo de acto | Decreto |
 | Número | 14-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33091 (2013-04-05)\|La Gaceta 33091]] del 2013-04-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33091 (2013-04-05) - Ley Consolidación de Deudas del Trabajador +2\|La Gaceta 33091]] del 2013-04-05 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
+
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que el Congreso Nacional de la República, mediante Decreto No. 17-2010, de fecha 21 de Abril de 2010, en su Artículo 70, autoriza al Poder Ejecutivo para que suscriba los convenios sobre los empréstitos que considere necesarios en virtud del Estado de Emergencia actual de las Finanzas Públicas, y que deban ser financiados con capital externo; aprobándose para tal efecto los proyectos de convenio correspondientes, sin perjuicio de su posterior ratificación por parte del Congreso Nacional una vez firmados los mismos por el Poder Ejecutivo y el Organismo de Crédito Externo de que se trate.
+
+CONSIDERANDO: Que el Contrato de Préstamo, suscrito el 19 de Diciembre de 2012 entre el BANCO DE CRÉDITO PARA LA RECONSTRUCCIÓN KFW¸ en su Condición de Prestamista y el GOBIERNO DE LA REPÚBLICA DE HONDURAS, en su condición de Prestatario del Financiamiento, de hasta un monto de Cinco Millones de Euros (EUR.5,000,000.00), fondos destinados a financiar la ejecución del “Programa de Mejora de la Infraestructura Escolar (PROMINE Fase II)”, se ampara en el Artículo 70 del Decreto 17-2010.
 
 CONSIDERANDO: Que el objetivo del Programa es financiar: a) La construcción, ampliación y/o reparación de infraestructura educativa básica y la dotación de equipamiento escolar en departamentos con altos niveles de pobreza. b) Medidas tendientes al fortalecimiento institucional del Fondo Hondureño de Inversión Social (FHIS), de la Secretaría de Educación, de las Municipalidades y de los comités de usuarios.
 

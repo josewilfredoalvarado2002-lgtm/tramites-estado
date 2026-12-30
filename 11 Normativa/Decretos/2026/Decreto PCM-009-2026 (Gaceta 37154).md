@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 009-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37154
 gaceta_fecha: "2026-05-29"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37154 (2026-05-29)|La Gaceta 37154]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37154 (2026-05-29) - Marco Macro Fiscal 2027-2030 +10|La Gaceta 37154]]"
 paginas: "A. 1 - 125"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260529-37154/download"
@@ -21,7 +21,7 @@ huella: "482743a4d8dc1543"
 | Tipo de acto | Decreto |
 | Número | PCM-009-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37154 (2026-05-29)\|La Gaceta 37154]] del 2026-05-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37154 (2026-05-29) - Marco Macro Fiscal 2027-2030 +10\|La Gaceta 37154]] del 2026-05-29 |
 | Páginas | A. 1 - 125 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

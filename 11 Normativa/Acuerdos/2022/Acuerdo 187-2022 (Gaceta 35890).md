@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 187-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35890
 gaceta_fecha: "2022-04-04"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35890 (2022-04-04)|La Gaceta 35890]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35890 (2022-04-04) - Reforma Amnistía Vehicular +4|La Gaceta 35890]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Ejecutivos Nos. 10-2022, 187-2022, 204-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220404-35890/download"
@@ -21,7 +21,7 @@ huella: "44956d38c6b33078"
 | Tipo de acto | Acuerdo |
 | Número | 187-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35890 (2022-04-04)\|La Gaceta 35890]] del 2022-04-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35890 (2022-04-04) - Reforma Amnistía Vehicular +4\|La Gaceta 35890]] del 2022-04-04 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 10-2022, 187-2022, 204-2022 |
 

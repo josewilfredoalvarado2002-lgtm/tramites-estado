@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 036-2022"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 36111
 gaceta_fecha: "2022-12-24"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36111 (2022-12-24)|La Gaceta 36111]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36111 (2022-12-24) - Ocupación de vías públicas, AMDC +1|La Gaceta 36111]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo No. 036-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221224-36111/download"
@@ -21,7 +21,7 @@ huella: "66668d2fae6367de"
 | Tipo de acto | Acuerdo |
 | Número | 036-2022 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36111 (2022-12-24)\|La Gaceta 36111]] del 2022-12-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36111 (2022-12-24) - Ocupación de vías públicas, AMDC +1\|La Gaceta 36111]] del 2022-12-24 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 036-2022 |
 

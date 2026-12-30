@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-421-2019"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 35114
 gaceta_fecha: "2019-12-03"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35114 (2019-12-03)|La Gaceta 35114]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35114 (2019-12-03) - Exención de impuesto a energía eléctrica +3|La Gaceta 35114]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo No. STSS-421-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191203-35114/download"
@@ -21,7 +21,7 @@ huella: "694c20b0473fff8e"
 | Tipo de acto | Acuerdo |
 | Número | STSS-421-2019 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35114 (2019-12-03)\|La Gaceta 35114]] del 2019-12-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35114 (2019-12-03) - Exención de impuesto a energía eléctrica +3\|La Gaceta 35114]] del 2019-12-03 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. STSS-421-2019 |
 

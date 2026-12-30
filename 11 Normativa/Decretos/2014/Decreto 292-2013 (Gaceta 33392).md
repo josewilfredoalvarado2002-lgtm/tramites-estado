@@ -6,12 +6,12 @@ titulo: "DECRETO No. 292-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33392
 gaceta_fecha: "2014-03-29"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33392 (2014-03-29)|La Gaceta 33392]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33392 (2014-03-29) - Ley del Consejo Económico y Social|La Gaceta 33392]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140329-33392/download"
-extraido: "2026-11-15"
-huella: "82c3b743f2c915d1"
+extraido: "2026-12-28"
+huella: "d9d618046d6606a3"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 292-2013
@@ -21,13 +21,19 @@ huella: "82c3b743f2c915d1"
 | Tipo de acto | Decreto |
 | Número | 292-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33392 (2014-03-29)\|La Gaceta 33392]] del 2014-03-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33392 (2014-03-29) - Ley del Consejo Económico y Social\|La Gaceta 33392]] del 2014-03-29 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
 
-la Secretaría de Estado en los Despachos de Trabajo y Seguridad Social.
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que el Estado de Honduras reconoce la estructura tripartita para asegurar la gobernabilidad democrática y la consecución de políticas públicas permanentes por medio del diálogo social, siendo vital el fortalecimiento y modernización de las instancias creadas con este fin.
+
+CONSIDERANDO: Que el Congreso Nacional mediante Decreto No. 122-2011 del 29 de julio de 2011 aprobó el Convenio 144 de la Organización Internacional del Trabajo (OIT), instrumento que también se conoce como el Convenio sobre la Consulta Tripartita (Normas Internacionales de Trabajo) 1976; donde el Estado se compromete a poner en práctica el diálogo social con procedimientos que aseguren consultas efectivas, entre los representantes del gobierno, de los empleadores y de los trabajadores, sobre los asuntos relacionados con las actividades de la Organización Internacional del Trabajo (OIT).
+
+CONSIDERANDO: Que el Poder Ejecutivo mediante Decreto Ejecutivo Número PCM-016-2001 del 31 de octubre de 2001, creó y puso en funcionamiento el Consejo Económico Social (CES) como una instancia de diálogo social donde se cuenta con un mecanismo en el cual las discusiones tienen lugar con el mayor nivel de respeto y cuyos actores son representantes legítimos y formales de los distintos sectores productivos, aspirando a que en su integración se tenga presente la pluralidad de la composición social de nuestro país, el cual está adscrito a la Secretaría de Estado en los Despachos de Trabajo y Seguridad Social.
 
 CONSIDERANDO: Que durante más de una década el Consejo Económico Social (CES) integrado por trabajadores, empleadores y gobierno ha contribuido a la Paz Social, reconociendo que el diálogo social es el mecanismo adecuado para asegurar la institucionalidad, mantener la armonía entre los sectores productivos y lograr el desarrollo que beneficie a la sociedad en general y, para asegurar su sostenimiento y fortalecimiento se requiere que sea institucionalizado mediante el presente Decreto Legislativo.
 

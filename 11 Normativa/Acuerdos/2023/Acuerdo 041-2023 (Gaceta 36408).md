@@ -6,7 +6,7 @@ titulo: "ACUERDO C.G. No. 041-2023"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE DEFENSA NACIONAL"
 gaceta_numero: 36408
 gaceta_fecha: "2023-12-13"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36408 (2023-12-13)|La Gaceta 36408]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36408 (2023-12-13) - Condecoraciones por Servicios Distinguidos +8|La Gaceta 36408]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos C.G. Nos. 041-2023, 042-2023, 043-2023, 044-2023, 045-2023, 046-2023, 047-2023, 048-2023, 049-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231213-36408/download"
@@ -21,7 +21,7 @@ huella: "2ca540ed776cf910"
 | Tipo de acto | Acuerdo |
 | Número | 041-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE DEFENSA NACIONAL |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36408 (2023-12-13)\|La Gaceta 36408]] del 2023-12-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36408 (2023-12-13) - Condecoraciones por Servicios Distinguidos +8\|La Gaceta 36408]] del 2023-12-13 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos C.G. Nos. 041-2023, 042-2023, 043-2023, 044-2023, 045-2023, 046-2023, 047-2023, 048-2023, 049-2023 |
 

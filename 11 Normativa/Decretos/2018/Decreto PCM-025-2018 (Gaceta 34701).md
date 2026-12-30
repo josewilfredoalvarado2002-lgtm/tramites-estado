@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-025-2018"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34701
 gaceta_fecha: "2018-07-25"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34701 (2018-07-25)|La Gaceta 34701]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34701 (2018-07-25) - Reforma Decreto PCM-009-2018 +2|La Gaceta 34701]]"
 paginas: "A. 1 - 9"
 sumario: "Decretos Ejecutivos números PCM-025-2018 y PCM-049-2018; DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF: Acuerdo Ejecutivo No. 254-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180725-34701/download"
@@ -21,7 +21,7 @@ huella: "6beee4237e9da353"
 | Tipo de acto | Decreto |
 | Número | PCM-025-2018 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34701 (2018-07-25)\|La Gaceta 34701]] del 2018-07-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34701 (2018-07-25) - Reforma Decreto PCM-009-2018 +2\|La Gaceta 34701]] del 2018-07-25 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-025-2018 y PCM-049-2018; DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF: Acuerdo Ejecutivo No. 254-2018 |
 

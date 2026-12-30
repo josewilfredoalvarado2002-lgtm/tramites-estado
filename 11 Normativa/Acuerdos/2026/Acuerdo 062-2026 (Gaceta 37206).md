@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 062-2026"
 emisor: "Secretaría de Estado en el Despacho de Defensa Nacional"
 gaceta_numero: 37206
 gaceta_fecha: "2026-07-29"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37206 (2026-07-29)|La Gaceta 37206]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37206 (2026-07-29) - Reglamento de Flota Vehicular del IHSS +1|La Gaceta 37206]]"
 paginas: "A. 1 - 7"
 sumario: "Acuerdo S.D.N. No. 062-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260729-37206/download"
@@ -21,7 +21,7 @@ huella: "3225ea8e788c237f"
 | Tipo de acto | Acuerdo |
 | Número | 062-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37206 (2026-07-29)\|La Gaceta 37206]] del 2026-07-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37206 (2026-07-29) - Reglamento de Flota Vehicular del IHSS +1\|La Gaceta 37206]] del 2026-07-29 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 062-2026 |
 

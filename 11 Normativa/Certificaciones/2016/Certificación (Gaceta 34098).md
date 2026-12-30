@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34098
 gaceta_fecha: "2016-07-29"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34098 (2016-07-29)|La Gaceta 34098]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34098 (2016-07-29) - Contrato de energía 097-2015 +1|La Gaceta 34098]]"
 paginas: "A. 50 - 52"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160729-34098/download"
@@ -21,7 +21,7 @@ huella: "af9f8496895a9f8b"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34098 (2016-07-29)\|La Gaceta 34098]] del 2016-07-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34098 (2016-07-29) - Contrato de energía 097-2015 +1\|La Gaceta 34098]] del 2016-07-29 |
 | Páginas | A. 50 - 52 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

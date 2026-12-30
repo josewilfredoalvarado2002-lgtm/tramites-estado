@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-004-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34280
 gaceta_fecha: "2017-03-03"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34280 (2017-03-03)|La Gaceta 34280]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34280 (2017-03-03) - Reforma Decreto PCM-067-2014, vivienda +4|La Gaceta 34280]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Ejecutivos números PCM-004-2017, 006-2017, 009-2017 y 011-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170303-34280/download"
@@ -21,7 +21,7 @@ huella: "76e5c0ecbebc4481"
 | Tipo de acto | Decreto |
 | Número | PCM-004-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34280 (2017-03-03)\|La Gaceta 34280]] del 2017-03-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34280 (2017-03-03) - Reforma Decreto PCM-067-2014, vivienda +4\|La Gaceta 34280]] del 2017-03-03 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-004-2017, 006-2017, 009-2017 y 011-2017. |
 

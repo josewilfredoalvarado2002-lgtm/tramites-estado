@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1029-2022"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36191
 gaceta_fecha: "2023-03-28"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36191 (2023-03-28)|La Gaceta 36191]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36191 (2023-03-28) - Personalidad jurídica agua Los Profesores|La Gaceta 36191]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 1029-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230328-36191/download"
@@ -21,7 +21,7 @@ huella: "6f3488786af9bb55"
 | Tipo de acto | Resolución |
 | Número | 1029-2022 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36191 (2023-03-28)\|La Gaceta 36191]] del 2023-03-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36191 (2023-03-28) - Personalidad jurídica agua Los Profesores\|La Gaceta 36191]] del 2023-03-28 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1029-2022 |
 

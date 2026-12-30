@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 6-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35868
 gaceta_fecha: "2022-03-09"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35868 (2022-03-09)|La Gaceta 35868]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35868 (2022-03-09) - Nombramientos y cancelaciones (3)|La Gaceta 35868]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ejecutivos Nos. 4-2022, 5-2022, 6-2022,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220309-35868/download"
@@ -21,7 +21,7 @@ huella: "780699ec5f32d476"
 | Tipo de acto | Acuerdo |
 | Número | 6-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35868 (2022-03-09)\|La Gaceta 35868]] del 2022-03-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35868 (2022-03-09) - Nombramientos y cancelaciones (3)\|La Gaceta 35868]] del 2022-03-09 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 4-2022, 5-2022, 6-2022, |
 

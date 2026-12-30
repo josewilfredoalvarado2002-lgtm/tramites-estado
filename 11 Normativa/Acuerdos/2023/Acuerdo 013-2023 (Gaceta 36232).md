@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 013-2023"
 emisor: "DIRECCIÓN EJECUTIVA DE LA DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 36232
 gaceta_fecha: "2023-05-19"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36232 (2023-05-19)|La Gaceta 36232]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36232 (2023-05-19) - Derogación de acuerdo de delegación +3|La Gaceta 36232]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Ejecutivos Nos. 013-2023, 1712023, Acuerdos Nos. 125-2023, 0169-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230519-36232/download"
@@ -21,7 +21,7 @@ huella: "a78e6dd85f253665"
 | Tipo de acto | Acuerdo |
 | Número | 013-2023 |
 | Emisor | DIRECCIÓN EJECUTIVA DE LA DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36232 (2023-05-19)\|La Gaceta 36232]] del 2023-05-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36232 (2023-05-19) - Derogación de acuerdo de delegación +3\|La Gaceta 36232]] del 2023-05-19 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 013-2023, 1712023, Acuerdos Nos. 125-2023, 0169-2023 |
 

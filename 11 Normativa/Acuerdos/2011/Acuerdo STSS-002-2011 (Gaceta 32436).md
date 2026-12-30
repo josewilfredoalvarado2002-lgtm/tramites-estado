@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-002-2011"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 32436
 gaceta_fecha: "2011-02-07"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32436 (2011-02-07)|La Gaceta 32436]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32436 (2011-02-07) - Reglamento Programa Empleo por Horas +1|La Gaceta 32436]]"
 paginas: "A. 9 - 16"
 sumario: "Acuerdo No. STSS-002-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110207-32436/download"
@@ -21,7 +21,7 @@ huella: "5a074a5b1d9d9a4d"
 | Tipo de acto | Acuerdo |
 | Número | STSS-002-2011 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32436 (2011-02-07)\|La Gaceta 32436]] del 2011-02-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32436 (2011-02-07) - Reglamento Programa Empleo por Horas +1\|La Gaceta 32436]] del 2011-02-07 |
 | Páginas | A. 9 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. STSS-002-2011 |
 

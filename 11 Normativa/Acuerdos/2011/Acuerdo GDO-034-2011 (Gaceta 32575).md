@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-034-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32575
 gaceta_fecha: "2011-07-23"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32575 (2011-07-23)|La Gaceta 32575]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32575 (2011-07-23) - Lempira, cuna de la identidad nacional +1|La Gaceta 32575]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos: No. GDO-034-2011, GDO035-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110723-32575/download"
@@ -21,7 +21,7 @@ huella: "d0ab3a9103848cd2"
 | Tipo de acto | Acuerdo |
 | Número | GDO-034-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32575 (2011-07-23)\|La Gaceta 32575]] del 2011-07-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32575 (2011-07-23) - Lempira, cuna de la identidad nacional +1\|La Gaceta 32575]] del 2011-07-23 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos: No. GDO-034-2011, GDO035-2011 |
 

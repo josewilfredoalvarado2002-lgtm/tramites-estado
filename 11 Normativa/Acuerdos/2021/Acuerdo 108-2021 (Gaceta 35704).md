@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 108-2021"
 emisor: "Secretaría de Estado en el Despacho de Derechos Humanos"
 gaceta_numero: 35704
 gaceta_fecha: "2021-08-31"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35704 (2021-08-31)|La Gaceta 35704]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35704 (2021-08-31) - Reglamento Ley Rutas Aéreas de Bajo Costo +2|La Gaceta 35704]]"
 paginas: "A. 8"
 sumario: "Acuerdo No. 108-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210831-35704/download"
@@ -21,7 +21,7 @@ huella: "9a766f2c8f02bd96"
 | Tipo de acto | Acuerdo |
 | Número | 108-2021 |
 | Emisor | Secretaría de Estado en el Despacho de Derechos Humanos |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35704 (2021-08-31)\|La Gaceta 35704]] del 2021-08-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35704 (2021-08-31) - Reglamento Ley Rutas Aéreas de Bajo Costo +2\|La Gaceta 35704]] del 2021-08-31 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 108-2021 |
 

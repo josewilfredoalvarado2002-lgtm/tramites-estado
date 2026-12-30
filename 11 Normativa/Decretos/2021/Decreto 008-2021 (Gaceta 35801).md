@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO No. 008-2021"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 35801
 gaceta_fecha: "2021-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35801 (2021-12-18)|La Gaceta 35801]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35801 (2021-12-18) - Reglamento Ley del Instituto del Diabético +5|La Gaceta 35801]]"
 paginas: "A. 15 - 16"
 sumario: "Decreto Ejecutivo No. 008-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211218-35801/download"
@@ -21,7 +21,7 @@ huella: "0059240aee805385"
 | Tipo de acto | Decreto |
 | Número | 008-2021 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35801 (2021-12-18)\|La Gaceta 35801]] del 2021-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35801 (2021-12-18) - Reglamento Ley del Instituto del Diabético +5\|La Gaceta 35801]] del 2021-12-18 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo No. 008-2021 |
 

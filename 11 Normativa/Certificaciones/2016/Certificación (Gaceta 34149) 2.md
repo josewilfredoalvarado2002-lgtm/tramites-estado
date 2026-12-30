@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34149
 gaceta_fecha: "2016-09-28"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34149 (2016-09-28)|La Gaceta 34149]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34149 (2016-09-28) - Fondos por Emergencia Nacional Forestal +3|La Gaceta 34149]]"
 paginas: "A. 15 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160928-34149-2/download"
@@ -21,7 +21,7 @@ huella: "9c0e194631d52b87"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34149 (2016-09-28)\|La Gaceta 34149]] del 2016-09-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34149 (2016-09-28) - Fondos por Emergencia Nacional Forestal +3\|La Gaceta 34149]] del 2016-09-28 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

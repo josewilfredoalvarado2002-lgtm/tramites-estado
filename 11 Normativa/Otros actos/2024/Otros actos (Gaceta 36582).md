@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 36582
 gaceta_fecha: "2024-07-10"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36582 (2024-07-10)|La Gaceta 36582]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36582 (2024-07-10) - Fe de erratas de la UNACIFOR +1|La Gaceta 36582]]"
 paginas: "A. 1"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240710-36582/download"
@@ -21,7 +21,7 @@ huella: "2681795a2f175aae"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36582 (2024-07-10)\|La Gaceta 36582]] del 2024-07-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36582 (2024-07-10) - Fe de erratas de la UNACIFOR +1\|La Gaceta 36582]] del 2024-07-10 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

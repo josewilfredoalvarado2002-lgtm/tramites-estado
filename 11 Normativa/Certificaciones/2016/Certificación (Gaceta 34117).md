@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34117
 gaceta_fecha: "2016-08-20"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34117 (2016-08-20)|La Gaceta 34117]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34117 (2016-08-20) - Reglamento Ley Protección de Defensores +3|La Gaceta 34117]]"
 paginas: "A. 33 - 36"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160820-34117/download"
@@ -21,7 +21,7 @@ huella: "07ac96cc1cf12c04"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34117 (2016-08-20)\|La Gaceta 34117]] del 2016-08-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34117 (2016-08-20) - Reglamento Ley Protección de Defensores +3\|La Gaceta 34117]] del 2016-08-20 |
 | Páginas | A. 33 - 36 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

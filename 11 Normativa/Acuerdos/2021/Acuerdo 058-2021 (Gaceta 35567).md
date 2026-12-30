@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 058-2021"
 emisor: "Secretaría de Derechos Humanos"
 gaceta_numero: 35567
 gaceta_fecha: "2021-04-10"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35567 (2021-04-10)|La Gaceta 35567]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35567 (2021-04-10) - Autorización a la PGR, resolución SAG +6|La Gaceta 35567]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 058-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210410-35567/download"
@@ -21,7 +21,7 @@ huella: "005d770bb00257ce"
 | Tipo de acto | Acuerdo |
 | Número | 058-2021 |
 | Emisor | Secretaría de Derechos Humanos |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35567 (2021-04-10)\|La Gaceta 35567]] del 2021-04-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35567 (2021-04-10) - Autorización a la PGR, resolución SAG +6\|La Gaceta 35567]] del 2021-04-10 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 058-2021 |
 

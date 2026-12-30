@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34634
 gaceta_fecha: "2018-05-08"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34634 (2018-05-08)|La Gaceta 34634]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34634 (2018-05-08) - Zona de regularización, Sierra de Agalta +1|La Gaceta 34634]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180508-34634/download"
@@ -21,7 +21,7 @@ huella: "ba24ffb7cc224d3a"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34634 (2018-05-08)\|La Gaceta 34634]] del 2018-05-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34634 (2018-05-08) - Zona de regularización, Sierra de Agalta +1\|La Gaceta 34634]] del 2018-05-08 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

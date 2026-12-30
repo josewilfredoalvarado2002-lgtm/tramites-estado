@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0592"
 emisor: "No consta en la fuente"
 gaceta_numero: 33272
 gaceta_fecha: "2013-11-07"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33272 (2013-11-07)|La Gaceta 33272]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33272 (2013-11-07) - Unidad de Riesgo y Cambio Climático +1|La Gaceta 33272]]"
 paginas: "A. 5 - 8"
 sumario: "0592 Acuerda: Crear la UNIDAD PARA LA PREVENCIÓN DEL LAVADO DE ACTIVOS Y FINANCIAMIENTODEL TERRORISMO (UPLAFT)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131107-33272/download"
@@ -21,7 +21,7 @@ huella: "ab7704972a745015"
 | Tipo de acto | Acuerdo |
 | Número | 0592 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33272 (2013-11-07)\|La Gaceta 33272]] del 2013-11-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33272 (2013-11-07) - Unidad de Riesgo y Cambio Climático +1\|La Gaceta 33272]] del 2013-11-07 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | 0592 Acuerda: Crear la UNIDAD PARA LA PREVENCIÓN DEL LAVADO DE ACTIVOS Y FINANCIAMIENTODEL TERRORISMO (UPLAFT). |
 

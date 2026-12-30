@@ -6,7 +6,7 @@ titulo: "DECRETO No. 180-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35471
 gaceta_fecha: "2020-12-28"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35471 (2020-12-28)|La Gaceta 35471]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35471 (2020-12-28) - Reforma Código Tributario +5|La Gaceta 35471]]"
 paginas: "A. 24 - 28"
 sumario: "Decreto No. 180-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201228-35471/download"
@@ -21,7 +21,7 @@ huella: "b549c6470e98075d"
 | Tipo de acto | Decreto |
 | Número | 180-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35471 (2020-12-28)\|La Gaceta 35471]] del 2020-12-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35471 (2020-12-28) - Reforma Código Tributario +5\|La Gaceta 35471]] del 2020-12-28 |
 | Páginas | A. 24 - 28 |
 | Según el sumario de La Gaceta | Decreto No. 180-2020 |
 

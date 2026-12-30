@@ -6,7 +6,7 @@ titulo: "DECRETO No. 116-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34847
 gaceta_fecha: "2019-01-17"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34847 (2019-01-17)|La Gaceta 34847]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34847 (2019-01-17) - Reforma Decreto PCM-071-2018 +5|La Gaceta 34847]]"
 paginas: "A. 5"
 sumario: "Decreto No. 116-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190117-34847/download"
@@ -21,7 +21,7 @@ huella: "bd1cf6c20c21277b"
 | Tipo de acto | Decreto |
 | Número | 116-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34847 (2019-01-17)\|La Gaceta 34847]] del 2019-01-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34847 (2019-01-17) - Reforma Decreto PCM-071-2018 +5\|La Gaceta 34847]] del 2019-01-17 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Decreto No. 116-2018 |
 

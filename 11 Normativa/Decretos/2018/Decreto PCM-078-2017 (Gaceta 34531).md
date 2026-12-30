@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM-078-2017"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34531
 gaceta_fecha: "2018-01-02"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34531 (2018-01-02)|La Gaceta 34531]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34531 (2018-01-02) - Contrato APP Corredor de Occidente|La Gaceta 34531]]"
 paginas: "A. 1 - 300"
 sumario: "Decreto Ejecutivo Número PCM-078-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180102-34531/download"
@@ -21,7 +21,7 @@ huella: "6c1c1f32f610fb72"
 | Tipo de acto | Decreto |
 | Número | PCM-078-2017 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34531 (2018-01-02)\|La Gaceta 34531]] del 2018-01-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34531 (2018-01-02) - Contrato APP Corredor de Occidente\|La Gaceta 34531]] del 2018-01-02 |
 | Páginas | A. 1 - 300 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-078-2017 |
 

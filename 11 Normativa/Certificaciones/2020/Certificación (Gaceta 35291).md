@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 35291
 gaceta_fecha: "2020-06-22"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35291 (2020-06-22)|La Gaceta 35291]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35291 (2020-06-22) - Personalidad agua Las Tablas, Maraita|La Gaceta 35291]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación No. 2357-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200622-35291/download"
@@ -21,7 +21,7 @@ huella: "7f38a1c40af3a428"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35291 (2020-06-22)\|La Gaceta 35291]] del 2020-06-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35291 (2020-06-22) - Personalidad agua Las Tablas, Maraita\|La Gaceta 35291]] del 2020-06-22 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación No. 2357-2019 |
 

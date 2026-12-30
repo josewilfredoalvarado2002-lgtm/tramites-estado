@@ -6,7 +6,7 @@ titulo: "DECRETO No. 16-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 36858
 gaceta_fecha: "2025-06-07"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36858 (2025-06-07)|La Gaceta 36858]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36858 (2025-06-07) - Reglamento para Sobrevuelos y Aterrizajes +3|La Gaceta 36858]]"
 paginas: "A. 1 - 46"
 sumario: "Decretos Nos. 16-2025, 17-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250607-36858/download"
@@ -21,7 +21,7 @@ huella: "2cb9fd4cd092a824"
 | Tipo de acto | Decreto |
 | Número | 16-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36858 (2025-06-07)\|La Gaceta 36858]] del 2025-06-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36858 (2025-06-07) - Reglamento para Sobrevuelos y Aterrizajes +3\|La Gaceta 36858]] del 2025-06-07 |
 | Páginas | A. 1 - 46 |
 | Según el sumario de La Gaceta | Decretos Nos. 16-2025, 17-2025 |
 

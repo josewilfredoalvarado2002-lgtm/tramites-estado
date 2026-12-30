@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-096-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35713
 gaceta_fecha: "2021-09-09"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35713 (2021-09-09)|La Gaceta 35713]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35713 (2021-09-09) - Proyecto de Presupuesto General 2022|La Gaceta 35713]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-096-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210909-35713/download"
@@ -21,7 +21,7 @@ huella: "2df99cf204c3a3e3"
 | Tipo de acto | Decreto |
 | Número | PCM-096-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35713 (2021-09-09)\|La Gaceta 35713]] del 2021-09-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35713 (2021-09-09) - Proyecto de Presupuesto General 2022\|La Gaceta 35713]] del 2021-09-09 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-096-2021 |
 

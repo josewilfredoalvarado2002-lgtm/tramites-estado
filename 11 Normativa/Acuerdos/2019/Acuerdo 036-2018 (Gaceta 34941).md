@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 036-2018"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34941
 gaceta_fecha: "2019-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34941 (2019-05-11)|La Gaceta 34941]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34941 (2019-05-11) - Reglamento de Viviendas Fiscales +4|La Gaceta 34941]]"
 paginas: "A. 30 - 31"
 sumario: "Acuerdo No. 036-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190511-34941/download"
@@ -21,7 +21,7 @@ huella: "73da0b9a597a9c5a"
 | Tipo de acto | Acuerdo |
 | Número | 036-2018 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34941 (2019-05-11)\|La Gaceta 34941]] del 2019-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34941 (2019-05-11) - Reglamento de Viviendas Fiscales +4\|La Gaceta 34941]] del 2019-05-11 |
 | Páginas | A. 30 - 31 |
 | Según el sumario de La Gaceta | Acuerdo No. 036-2018 |
 

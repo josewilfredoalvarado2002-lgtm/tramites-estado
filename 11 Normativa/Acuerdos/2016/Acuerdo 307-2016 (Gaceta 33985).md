@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 307-2016"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33985
 gaceta_fecha: "2016-03-15"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33985 (2016-03-15)|La Gaceta 33985]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33985 (2016-03-15) - Reglamento Certificación Productos Cárnicos +1|La Gaceta 33985]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo No. 307-2016. A.1-15"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160315-33985/download"
@@ -21,7 +21,7 @@ huella: "b4c8300e4d364508"
 | Tipo de acto | Acuerdo |
 | Número | 307-2016 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33985 (2016-03-15)\|La Gaceta 33985]] del 2016-03-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33985 (2016-03-15) - Reglamento Certificación Productos Cárnicos +1\|La Gaceta 33985]] del 2016-03-15 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 307-2016. A.1-15 |
 

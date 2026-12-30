@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 10/2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32643
 gaceta_fecha: "2011-10-14"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32643 (2011-10-14)|La Gaceta 32643]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32643 (2011-10-14) - Contrato supervisión vial Sector 19 +4|La Gaceta 32643]]"
 paginas: "A. 6"
 sumario: "Acuerdos Nos. 10/2011, 11/2011, 206 y 38."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111014-32643/download"
@@ -21,7 +21,7 @@ huella: "56065a032aa4d4bc"
 | Tipo de acto | Acuerdo |
 | Número | 10/2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32643 (2011-10-14)\|La Gaceta 32643]] del 2011-10-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32643 (2011-10-14) - Contrato supervisión vial Sector 19 +4\|La Gaceta 32643]] del 2011-10-14 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 10/2011, 11/2011, 206 y 38. |
 

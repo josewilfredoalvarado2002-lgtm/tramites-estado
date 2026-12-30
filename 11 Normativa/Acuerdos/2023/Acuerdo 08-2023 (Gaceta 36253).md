@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 08/2023"
 emisor: "BANCO CENTRAL DE HONDURAS"
 gaceta_numero: 36253
 gaceta_fecha: "2023-06-13"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36253 (2023-06-13)|La Gaceta 36253]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36253 (2023-06-13) - Clasificación de información reservada +1|La Gaceta 36253]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 08/2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230613-36253/download"
@@ -21,7 +21,7 @@ huella: "8f5be9f41ef4e23c"
 | Tipo de acto | Acuerdo |
 | Número | 08/2023 |
 | Emisor | BANCO CENTRAL DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36253 (2023-06-13)\|La Gaceta 36253]] del 2023-06-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36253 (2023-06-13) - Clasificación de información reservada +1\|La Gaceta 36253]] del 2023-06-13 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 08/2023 |
 

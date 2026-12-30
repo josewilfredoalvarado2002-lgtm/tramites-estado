@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 037-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35235
 gaceta_fecha: "2020-04-25"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35235 (2020-04-25)|La Gaceta 35235]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35235 (2020-04-25) - Marco Macro Fiscal 2021-2024 +8|La Gaceta 35235]]"
 paginas: "A. 38"
 sumario: "Acuerdos Ministeriales Nos. 033-2020,037-2020 038-2020, 039-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200425-35235/download"
@@ -21,7 +21,7 @@ huella: "43c8d80e49910fe5"
 | Tipo de acto | Acuerdo |
 | Número | 037-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35235 (2020-04-25)\|La Gaceta 35235]] del 2020-04-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35235 (2020-04-25) - Marco Macro Fiscal 2021-2024 +8\|La Gaceta 35235]] del 2020-04-25 |
 | Páginas | A. 38 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 033-2020,037-2020 038-2020, 039-2020 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 031-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34037
 gaceta_fecha: "2016-05-19"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34037 (2016-05-19)|La Gaceta 34037]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34037 (2016-05-19) - Manual Operativo del Bono Vida Mejor +5|La Gaceta 34037]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 031-2016 A. 1- 2"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160519-34037/download"
@@ -21,7 +21,7 @@ huella: "9a06c5ab96e83403"
 | Tipo de acto | Acuerdo |
 | Número | 031-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34037 (2016-05-19)\|La Gaceta 34037]] del 2016-05-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34037 (2016-05-19) - Manual Operativo del Bono Vida Mejor +5\|La Gaceta 34037]] del 2016-05-19 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 031-2016 A. 1- 2 |
 

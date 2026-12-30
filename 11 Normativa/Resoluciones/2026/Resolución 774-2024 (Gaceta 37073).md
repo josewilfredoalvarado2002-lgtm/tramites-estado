@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 774-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 37073
 gaceta_fecha: "2026-02-18"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37073 (2026-02-18)|La Gaceta 37073]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37073 (2026-02-18) - Personalidad jurídica agua San Carlos|La Gaceta 37073]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 774-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260218-37073/download"
@@ -21,7 +21,7 @@ huella: "efc8a3892b205430"
 | Tipo de acto | Resolución |
 | Número | 774-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37073 (2026-02-18)\|La Gaceta 37073]] del 2026-02-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37073 (2026-02-18) - Personalidad jurídica agua San Carlos\|La Gaceta 37073]] del 2026-02-18 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 774-2024 |
 

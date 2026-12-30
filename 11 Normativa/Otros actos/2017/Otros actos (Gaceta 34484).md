@@ -5,13 +5,13 @@ numero: "No consta en la fuente"
 titulo: "Según el sumario de La Gaceta: Acuerdos números: 564, 583-A, 610, 613"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34484
-gaceta_fecha: "2017-10-06"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34484 (2017-10-06)|La Gaceta 34484]]"
+gaceta_fecha: "2017-11-06"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34484 (2017-11-06) - Delegación en Control de Franquicias|La Gaceta 34484]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos números: 564, 583-A, 610, 613"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171006-34484/download"
-extraido: "2026-11-15"
-huella: "6a24e99a61c86f2f"
+extraido: "2026-12-28"
+huella: "dd6aca4728117b5e"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdos números: 564, 583-A, 610, 613
@@ -21,11 +21,15 @@ huella: "6a24e99a61c86f2f"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34484 (2017-10-06)\|La Gaceta 34484]] del 2017-10-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34484 (2017-11-06) - Delegación en Control de Franquicias\|La Gaceta 34484]] del 2017-11-06 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos números: 564, 583-A, 610, 613 |
 
 ## Texto
+
+Secretaría de Finanzas
+
+ACUERDO NÚMERO: 564
 
 Tegucigalpa, M.D.C., 14 de septiembre de 2017 EL SECRETARIO DE ESTADO EN EL DESPACHO DE FINANZAS
 
@@ -167,7 +171,7 @@ WILFREDO RAFAEL CERRATO RODRÍGUEZ SECRETARIO DE ESTADO CÉSAR VIRGILIO ALCERRO 
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34484 del 2017-10-06, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171006-34484/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34484 del 2017-11-06, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171006-34484/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

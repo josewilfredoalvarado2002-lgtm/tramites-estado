@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO PCM NO. 061-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34138
 gaceta_fecha: "2016-09-14"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34138 (2016-09-14)|La Gaceta 34138]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34138 (2016-09-14) - Reforma Decreto PCM-019-2016 +1|La Gaceta 34138]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto Ejecutivo No. 061-2016Acuerdo Ejecutivo No. 037-2016; INSTITUTO NACIONAL DECONSERVACIÓN Y DESARROLLOFORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Comunicado"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160914-34138/download"
@@ -21,7 +21,7 @@ huella: "6860cf74fb7aee5d"
 | Tipo de acto | Decreto |
 | Número | 061-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34138 (2016-09-14)\|La Gaceta 34138]] del 2016-09-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34138 (2016-09-14) - Reforma Decreto PCM-019-2016 +1\|La Gaceta 34138]] del 2016-09-14 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo No. 061-2016Acuerdo Ejecutivo No. 037-2016; INSTITUTO NACIONAL DECONSERVACIÓN Y DESARROLLOFORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Comunicado |
 

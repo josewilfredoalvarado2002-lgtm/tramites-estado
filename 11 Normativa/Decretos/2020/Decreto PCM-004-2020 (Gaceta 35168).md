@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-004-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35168
 gaceta_fecha: "2020-02-06"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35168 (2020-02-06)|La Gaceta 35168]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35168 (2020-02-06) - Agencia Estratégica de Proyectos, AEPAS-H +2|La Gaceta 35168]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-004-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200206-35168/download"
@@ -21,7 +21,7 @@ huella: "0163be15f051f4fe"
 | Tipo de acto | Decreto |
 | Número | PCM-004-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35168 (2020-02-06)\|La Gaceta 35168]] del 2020-02-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35168 (2020-02-06) - Agencia Estratégica de Proyectos, AEPAS-H +2\|La Gaceta 35168]] del 2020-02-06 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-004-2020 |
 

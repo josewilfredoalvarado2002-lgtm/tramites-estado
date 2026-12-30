@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01423"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 33650
 gaceta_fecha: "2015-02-05"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33650 (2015-02-05)|La Gaceta 33650]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33650 (2015-02-05) - Banco de materiales, Maraita +1|La Gaceta 33650]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ministerial No. 01423."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150205-33650/download"
@@ -21,7 +21,7 @@ huella: "20e6d9698ad2565a"
 | Tipo de acto | Acuerdo |
 | Número | 01423 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33650 (2015-02-05)\|La Gaceta 33650]] del 2015-02-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33650 (2015-02-05) - Banco de materiales, Maraita +1\|La Gaceta 33650]] del 2015-02-05 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 01423. |
 

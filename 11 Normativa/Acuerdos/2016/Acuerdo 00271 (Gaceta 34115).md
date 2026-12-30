@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 00271"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34115
 gaceta_fecha: "2016-08-18"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34115 (2016-08-18)|La Gaceta 34115]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34115 (2016-08-18) - Bancos de materiales, ADASA-PRODECON +2|La Gaceta 34115]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo No. 00271 SECRETARÍA DE FINANZAS: Acuerdos Nos. 286-2016, 287-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160818-34115/download"
@@ -21,7 +21,7 @@ huella: "f07b67b4bbe4d0e6"
 | Tipo de acto | Acuerdo |
 | Número | 00271 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34115 (2016-08-18)\|La Gaceta 34115]] del 2016-08-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34115 (2016-08-18) - Bancos de materiales, ADASA-PRODECON +2\|La Gaceta 34115]] del 2016-08-18 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 00271 SECRETARÍA DE FINANZAS: Acuerdos Nos. 286-2016, 287-2016 |
 

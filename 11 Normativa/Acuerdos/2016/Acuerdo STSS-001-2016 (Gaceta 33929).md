@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. -STSS-001-2016"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 33929
 gaceta_fecha: "2016-01-09"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33929 (2016-01-09)|La Gaceta 33929]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33929 (2016-01-09) - Comisión de Salario Mínimo y convenio +4|La Gaceta 33929]]"
 paginas: "A. 16 - 17"
 sumario: "Acuerdo Ejecutivo No. -STSS-001-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160109-33929/download"
@@ -21,7 +21,7 @@ huella: "6d997b7906612dc9"
 | Tipo de acto | Acuerdo |
 | Número | STSS-001-2016 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33929 (2016-01-09)\|La Gaceta 33929]] del 2016-01-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33929 (2016-01-09) - Comisión de Salario Mínimo y convenio +4\|La Gaceta 33929]] del 2016-01-09 |
 | Páginas | A. 16 - 17 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. -STSS-001-2016. |
 

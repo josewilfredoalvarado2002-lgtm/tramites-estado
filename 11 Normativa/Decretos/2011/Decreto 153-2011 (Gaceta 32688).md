@@ -6,7 +6,7 @@ titulo: "DECRETO No. 153-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32688
 gaceta_fecha: "2011-12-07"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32688 (2011-12-07)|La Gaceta 32688]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32688 (2011-12-07) - Contrato mantenimiento vial Sector 50, Valle|La Gaceta 32688]]"
 paginas: "A. 1 - 4"
 sumario: "PODER LEGISLATIVO153-2011 Decreta: Aprobar en todas y cada una de las partes el Acuerdo No.00000557, enviado por el Poder Ejecutivo a través de la Secretaría de Estado en los Despachos de Obras Públicas, Transporte y Vivienda (SOPTRAVI), misma que contiene la MODIFICACIÓN No.2 ALCONTRATO DE CONSTRUCCIÓN DE OBRAS PARA EL MANTENIMIENTO PERIÓDICO Y RUTINARIO DE LOS TRAMOS DE LA RED VIAL NO PAVIMENTADA DEL SECTOR 50, DEL DEPARTAMENTO DE VALLE, suscrito en la ciudad de Tegucigalpa, municipio."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111207-32688/download"
@@ -21,7 +21,7 @@ huella: "36730cf773446f87"
 | Tipo de acto | Decreto |
 | Número | 153-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32688 (2011-12-07)\|La Gaceta 32688]] del 2011-12-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32688 (2011-12-07) - Contrato mantenimiento vial Sector 50, Valle\|La Gaceta 32688]] del 2011-12-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO153-2011 Decreta: Aprobar en todas y cada una de las partes el Acuerdo No.00000557, enviado por el Poder Ejecutivo a través de la Secretaría de Estado en los Despachos de Obras Públicas, Transporte y Vivienda (SOPTRAVI), misma que contiene la MODIFICACIÓN No.2 ALCONTRATO DE CONSTRUCCIÓN DE OBRAS PARA EL MANTENIMIENTO PERIÓDICO Y RUTINARIO DE LOS TRAMOS DE LA RED VIAL NO PAVIMENTADA DEL SECTOR 50, DEL DEPARTAMENTO DE VALLE, suscrito en la ciudad de Tegucigalpa, municipio. |
 

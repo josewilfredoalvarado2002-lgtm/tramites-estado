@@ -6,7 +6,7 @@ titulo: "DECRETO No. 209-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33346
 gaceta_fecha: "2014-02-04"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33346 (2014-02-04)|La Gaceta 33346]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33346 (2014-02-04) - Reforma artículo 274 de la Constitución +2|La Gaceta 33346]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140204-33346/download"
@@ -21,7 +21,7 @@ huella: "2997648ba9a5b203"
 | Tipo de acto | Decreto |
 | Número | 209-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33346 (2014-02-04)\|La Gaceta 33346]] del 2014-02-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33346 (2014-02-04) - Reforma artículo 274 de la Constitución +2\|La Gaceta 33346]] del 2014-02-04 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

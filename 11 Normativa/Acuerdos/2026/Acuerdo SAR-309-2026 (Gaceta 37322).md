@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-309-2026"
 emisor: "Administración de Rentas (SAR)"
 gaceta_numero: 37322
 gaceta_fecha: "2026-12-16"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37322 (2026-12-16)|La Gaceta 37322]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37322 (2026-12-16) - Reglamento Comprador Público Certificado +3|La Gaceta 37322]]"
 paginas: "A. 17 - 22"
 sumario: "Acuerdo Número SAR-309-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261216-37322/download"
@@ -21,7 +21,7 @@ huella: "ca89dd64965926af"
 | Tipo de acto | Acuerdo |
 | Número | SAR-309-2026 |
 | Emisor | Administración de Rentas (SAR) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37322 (2026-12-16)\|La Gaceta 37322]] del 2026-12-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37322 (2026-12-16) - Reglamento Comprador Público Certificado +3\|La Gaceta 37322]] del 2026-12-16 |
 | Páginas | A. 17 - 22 |
 | Según el sumario de La Gaceta | Acuerdo Número SAR-309-2026 |
 

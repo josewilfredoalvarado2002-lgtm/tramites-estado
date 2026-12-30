@@ -6,7 +6,7 @@ titulo: "ACUERDO No. TSE 002-2014"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 33329
 gaceta_fecha: "2014-01-15"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33329 (2014-01-15)|La Gaceta 33329]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33329 (2014-01-15) - Exoneración de deuda con el SANAA +3|La Gaceta 33329]]"
 paginas: "A. 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140115-33329/download"
@@ -21,7 +21,7 @@ huella: "19cf46e984d3cbf7"
 | Tipo de acto | Acuerdo |
 | Número | TSE-002-2014 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33329 (2014-01-15)\|La Gaceta 33329]] del 2014-01-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33329 (2014-01-15) - Exoneración de deuda con el SANAA +3\|La Gaceta 33329]] del 2014-01-15 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

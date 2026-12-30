@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 575-2014"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33584
 gaceta_fecha: "2014-11-18"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33584 (2014-11-18)|La Gaceta 33584]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33584 (2014-11-18) - Ampliación presupuestaria del FHIS|La Gaceta 33584]]"
 paginas: "A. 1 - 58"
 sumario: "Decreto Ejecutivo Número 575-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141118-33584/download"
@@ -21,7 +21,7 @@ huella: "2108d273662434ff"
 | Tipo de acto | Decreto |
 | Número | 575-2014 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33584 (2014-11-18)\|La Gaceta 33584]] del 2014-11-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33584 (2014-11-18) - Ampliación presupuestaria del FHIS\|La Gaceta 33584]] del 2014-11-18 |
 | Páginas | A. 1 - 58 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 575-2014. |
 

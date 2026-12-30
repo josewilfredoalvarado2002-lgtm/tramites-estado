@@ -6,7 +6,7 @@ titulo: "ACUERDO No. FGR-010-2017"
 emisor: "Ministerio Público"
 gaceta_numero: 34403
 gaceta_fecha: "2017-07-29"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34403 (2017-07-29)|La Gaceta 34403]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34403 (2017-07-29) - Reglamento Dirección contra el Narcotráfico +4|La Gaceta 34403]]"
 paginas: "A. 31 - 32"
 sumario: "Acuerdos Nos. 1802-2017, 1805-2017; MINISTERIO PÚBLICO: Acuerdos Nos. FGR-009-2017, FGR-010-2017, FGR-011-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170729-34403/download"
@@ -21,7 +21,7 @@ huella: "93c34da3e5b7da12"
 | Tipo de acto | Acuerdo |
 | Número | FGR-010-2017 |
 | Emisor | Ministerio Público |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34403 (2017-07-29)\|La Gaceta 34403]] del 2017-07-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34403 (2017-07-29) - Reglamento Dirección contra el Narcotráfico +4\|La Gaceta 34403]] del 2017-07-29 |
 | Páginas | A. 31 - 32 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 1802-2017, 1805-2017; MINISTERIO PÚBLICO: Acuerdos Nos. FGR-009-2017, FGR-010-2017, FGR-011-2017 |
 

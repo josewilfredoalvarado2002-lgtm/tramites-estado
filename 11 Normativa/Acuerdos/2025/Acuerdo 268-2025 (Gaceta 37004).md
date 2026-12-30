@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 268-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37004
 gaceta_fecha: "2025-11-27"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37004 (2025-11-27)|La Gaceta 37004]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37004 (2025-11-27) - Reforma Reglamento Responsabilidad Fiscal +1|La Gaceta 37004]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo Número 268-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251127-37004/download"
@@ -21,7 +21,7 @@ huella: "c5fb8fa233694a17"
 | Tipo de acto | Acuerdo |
 | Número | 268-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37004 (2025-11-27)\|La Gaceta 37004]] del 2025-11-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37004 (2025-11-27) - Reforma Reglamento Responsabilidad Fiscal +1\|La Gaceta 37004]] del 2025-11-27 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 268-2025 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO No. 003-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33713
 gaceta_fecha: "2015-04-24"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33713 (2015-04-24)|La Gaceta 33713]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33713 (2015-04-24) - Reforma Reglamento Ley de Migración +2|La Gaceta 33713]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto Ejecutivo No. 003-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150424-33713/download"
@@ -21,7 +21,7 @@ huella: "24eb977cb57d7b8c"
 | Tipo de acto | Decreto |
 | Número | 003-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33713 (2015-04-24)\|La Gaceta 33713]] del 2015-04-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33713 (2015-04-24) - Reforma Reglamento Ley de Migración +2\|La Gaceta 33713]] del 2015-04-24 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo No. 003-2015. |
 

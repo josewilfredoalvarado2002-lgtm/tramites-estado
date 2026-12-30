@@ -6,7 +6,7 @@ titulo: "ACUERDO CONAPROFOR 001-2020"
 emisor: "COMITE NACIONAL DE PROTECCIÓN FORESTAL DE ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 35265
 gaceta_fecha: "2020-05-27"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35265 (2020-05-27)|La Gaceta 35265]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35265 (2020-05-27) - Zonas de riesgo por plaga forestal|La Gaceta 35265]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo CONAPROFOR 001-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200527-35265-2/download"
@@ -21,7 +21,7 @@ huella: "fa8688da5d594216"
 | Tipo de acto | Acuerdo |
 | Número | 001-2020 |
 | Emisor | COMITE NACIONAL DE PROTECCIÓN FORESTAL DE ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35265 (2020-05-27)\|La Gaceta 35265]] del 2020-05-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35265 (2020-05-27) - Zonas de riesgo por plaga forestal\|La Gaceta 35265]] del 2020-05-27 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo CONAPROFOR 001-2020 |
 

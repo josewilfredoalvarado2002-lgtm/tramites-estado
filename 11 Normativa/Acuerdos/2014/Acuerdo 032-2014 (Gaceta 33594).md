@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 032-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33594
 gaceta_fecha: "2014-11-29"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33594 (2014-11-29)|La Gaceta 33594]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33594 (2014-11-29) - Reglamento de la Contraloría del Notariado +2|La Gaceta 33594]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo Número 032-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141129-33594/download"
@@ -21,7 +21,7 @@ huella: "1efe836a961dd840"
 | Tipo de acto | Acuerdo |
 | Número | 032-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33594 (2014-11-29)\|La Gaceta 33594]] del 2014-11-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33594 (2014-11-29) - Reglamento de la Contraloría del Notariado +2\|La Gaceta 33594]] del 2014-11-29 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 032-2014. |
 

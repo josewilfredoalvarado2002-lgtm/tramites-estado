@@ -6,7 +6,7 @@ titulo: "DECRETO No. 87-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33848
 gaceta_fecha: "2015-10-01"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33848 (2015-10-01)|La Gaceta 33848]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33848 (2015-10-01) - Préstamo BID 3371-BL-HO +3|La Gaceta 33848]]"
 paginas: "A. 1 - 24"
 sumario: "Decretos Nos.: 87-2015 y 88-2015.EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdos Nos.: 1790-D-2014 y 1790-C-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151001-33848/download"
@@ -21,7 +21,7 @@ huella: "e0901cbf102d35fc"
 | Tipo de acto | Decreto |
 | Número | 87-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33848 (2015-10-01)\|La Gaceta 33848]] del 2015-10-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33848 (2015-10-01) - Préstamo BID 3371-BL-HO +3\|La Gaceta 33848]] del 2015-10-01 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Decretos Nos.: 87-2015 y 88-2015.EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdos Nos.: 1790-D-2014 y 1790-C-2014. |
 

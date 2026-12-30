@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-003-2011"
 emisor: "Presidencia de la República"
 gaceta_numero: 32441
 gaceta_fecha: "2011-02-12"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32441 (2011-02-12)|La Gaceta 32441]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32441 (2011-02-12) - Año de los Afrodescendientes 2011|La Gaceta 32441]]"
 paginas: "A. 1 - 4"
 sumario: "PRESIDENCIA DE LA REPÚBLICAPCM-003-2011Decreta: Declarar en Honduras el Año 2011, como el “Año Internacional de los Afrodescendientes”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110212-32441/download"
@@ -21,7 +21,7 @@ huella: "2ccb7625af14fa71"
 | Tipo de acto | Decreto |
 | Número | PCM-003-2011 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32441 (2011-02-12)\|La Gaceta 32441]] del 2011-02-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32441 (2011-02-12) - Año de los Afrodescendientes 2011\|La Gaceta 32441]] del 2011-02-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PRESIDENCIA DE LA REPÚBLICAPCM-003-2011Decreta: Declarar en Honduras el Año 2011, como el “Año Internacional de los Afrodescendientes”. |
 

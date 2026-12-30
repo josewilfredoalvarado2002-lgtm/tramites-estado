@@ -6,7 +6,7 @@ titulo: "DECRETO No. 138-2013"
 emisor: "No consta en la fuente"
 gaceta_numero: 33191
 gaceta_fecha: "2013-08-01"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33191 (2013-08-01)|La Gaceta 33191]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33191 (2013-08-01) - Interpretación Ley de Previsión Militar +3|La Gaceta 33191]]"
 paginas: "A. 2 - 13"
 sumario: "PODER LEGISLATIVO130-2013 Decreta: Interpretar el Artículo 23 del Decreto No.167-2006, de fecha 27 de noviembre de 2006, reformado por el Decreto No.160 2009 de fecha 3 de agosto de 2009, contentivo de la LEY DE PREVISIÓN MILITAR.Decretos Nos.: 138-2013 y 139-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130801-33191/download"
@@ -21,7 +21,7 @@ huella: "0b7182f574eef25d"
 | Tipo de acto | Decreto |
 | Número | 138-2013 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33191 (2013-08-01)\|La Gaceta 33191]] del 2013-08-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33191 (2013-08-01) - Interpretación Ley de Previsión Militar +3\|La Gaceta 33191]] del 2013-08-01 |
 | Páginas | A. 2 - 13 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO130-2013 Decreta: Interpretar el Artículo 23 del Decreto No.167-2006, de fecha 27 de noviembre de 2006, reformado por el Decreto No.160 2009 de fecha 3 de agosto de 2009, contentivo de la LEY DE PREVISIÓN MILITAR.Decretos Nos.: 138-2013 y 139-2013. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No.0172"
 emisor: "SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 gaceta_numero: 34417
 gaceta_fecha: "2017-08-15"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34417 (2017-08-15)|La Gaceta 34417]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34417 (2017-08-15) - Bancos de materiales, SERMACO|La Gaceta 34417]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 0172"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170815-34417/download"
@@ -21,7 +21,7 @@ huella: "00ebf343cb38b2a0"
 | Tipo de acto | Acuerdo |
 | Número | 0172 |
 | Emisor | SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34417 (2017-08-15)\|La Gaceta 34417]] del 2017-08-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34417 (2017-08-15) - Bancos de materiales, SERMACO\|La Gaceta 34417]] del 2017-08-15 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 0172 |
 

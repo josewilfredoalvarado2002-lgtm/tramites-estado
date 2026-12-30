@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. SEDH-031-2023"
 emisor: "Secretaría de Estado en el Despacho de Derechos Humanos"
 gaceta_numero: 36266
 gaceta_fecha: "2023-06-27"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36266 (2023-06-27)|La Gaceta 36266]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36266 (2023-06-27) - Reglamento Interno Ejecución Presupuestaria +2|La Gaceta 36266]]"
 paginas: "A. 16 - 44"
 sumario: "Acuerdo Ministerial No. SEDH-031-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230627-36266/download"
@@ -21,7 +21,7 @@ huella: "03373ac0284476b2"
 | Tipo de acto | Acuerdo |
 | Número | SEDH-031-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Derechos Humanos |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36266 (2023-06-27)\|La Gaceta 36266]] del 2023-06-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36266 (2023-06-27) - Reglamento Interno Ejecución Presupuestaria +2\|La Gaceta 36266]] del 2023-06-27 |
 | Páginas | A. 16 - 44 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. SEDH-031-2023 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 44-2021"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35789
 gaceta_fecha: "2021-12-04"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35789 (2021-12-04)|La Gaceta 35789]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35789 (2021-12-04) - Acuerdo Voluntario con la Unión Europea|La Gaceta 35789]]"
 paginas: "A. 1 - 176"
 sumario: "Decreto No. 44-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211204-35789/download"
@@ -21,7 +21,7 @@ huella: "6fa3c1ab1cb5ce3e"
 | Tipo de acto | Decreto |
 | Número | 44-2021 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35789 (2021-12-04)\|La Gaceta 35789]] del 2021-12-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35789 (2021-12-04) - Acuerdo Voluntario con la Unión Europea\|La Gaceta 35789]] del 2021-12-04 |
 | Páginas | A. 1 - 176 |
 | Según el sumario de La Gaceta | Decreto No. 44-2021 |
 

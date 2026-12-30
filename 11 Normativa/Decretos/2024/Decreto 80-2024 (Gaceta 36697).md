@@ -6,7 +6,7 @@ titulo: "DECRETO No. 80-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36697
 gaceta_fecha: "2024-11-23"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36697 (2024-11-23)|La Gaceta 36697]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36697 (2024-11-23) - Ley de Formación para el Emprendimiento +3|La Gaceta 36697]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 80-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241123-36697/download"
@@ -21,7 +21,7 @@ huella: "7dba8406dcaa03f9"
 | Tipo de acto | Decreto |
 | Número | 80-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36697 (2024-11-23)\|La Gaceta 36697]] del 2024-11-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36697 (2024-11-23) - Ley de Formación para el Emprendimiento +3\|La Gaceta 36697]] del 2024-11-23 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 80-2024 |
 

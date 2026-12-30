@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 144-2017"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34310
 gaceta_fecha: "2017-04-07"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34310 (2017-04-07)|La Gaceta 34310]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34310 (2017-04-07) - Gastos de representación 2017 +2|La Gaceta 34310]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 144-2017 A."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170407-34310/download"
@@ -21,7 +21,7 @@ huella: "df82f78b30fc6d9b"
 | Tipo de acto | Acuerdo |
 | Número | 144-2017 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34310 (2017-04-07)\|La Gaceta 34310]] del 2017-04-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34310 (2017-04-07) - Gastos de representación 2017 +2\|La Gaceta 34310]] del 2017-04-07 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 144-2017 A. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-2017"
 emisor: "Agencia de Regulación Sanitaria REPÚBLICA DE HONDURAS"
 gaceta_numero: 34378
 gaceta_fecha: "2017-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30)|La Gaceta 34378]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30) - Ley Cuenta del Desafío del Milenio +11|La Gaceta 34378]]"
 paginas: "A. 24 - 28"
 sumario: "Acuerdo No. 001-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170630-34378/download"
@@ -21,7 +21,7 @@ huella: "eba423bc08934e7c"
 | Tipo de acto | Acuerdo |
 | Número | 001-2017 |
 | Emisor | Agencia de Regulación Sanitaria REPÚBLICA DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30)\|La Gaceta 34378]] del 2017-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30) - Ley Cuenta del Desafío del Milenio +11\|La Gaceta 34378]] del 2017-06-30 |
 | Páginas | A. 24 - 28 |
 | Según el sumario de La Gaceta | Acuerdo No. 001-2017 |
 

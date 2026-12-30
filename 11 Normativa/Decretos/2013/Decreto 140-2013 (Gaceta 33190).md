@@ -6,7 +6,7 @@ titulo: "DECRETO No. 140-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33190
 gaceta_fecha: "2013-07-31"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33190 (2013-07-31)|La Gaceta 33190]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33190 (2013-07-31) - Presupuesto de la ENP 2013 +1|La Gaceta 33190]]"
 paginas: "A. 1 - 3"
 sumario: "PODER LEGISLATIVO140-2013 Decreta: Aprobar el Presupuesto de Ingresos y Egresos de la Empresa Nacional Portuaria(ENP) para el Ejercicio Fiscal 2013, por un monto de MIL SEISCIENTOS SESENTA Y CINCO MILLONES SETECIENTOS VEINTIDOS MIL DOSCIENTOS CINCUENTA Y OCHO LEMPIRAS EXACTOS (L.1,665,722,258.00)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130731-33190/download"
@@ -21,7 +21,7 @@ huella: "18fe1cd59b3e5166"
 | Tipo de acto | Decreto |
 | Número | 140-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33190 (2013-07-31)\|La Gaceta 33190]] del 2013-07-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33190 (2013-07-31) - Presupuesto de la ENP 2013 +1\|La Gaceta 33190]] del 2013-07-31 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO140-2013 Decreta: Aprobar el Presupuesto de Ingresos y Egresos de la Empresa Nacional Portuaria(ENP) para el Ejercicio Fiscal 2013, por un monto de MIL SEISCIENTOS SESENTA Y CINCO MILLONES SETECIENTOS VEINTIDOS MIL DOSCIENTOS CINCUENTA Y OCHO LEMPIRAS EXACTOS (L.1,665,722,258.00). |
 

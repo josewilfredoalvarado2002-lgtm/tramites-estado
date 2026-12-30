@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 045-SJDDHH-"
 emisor: "Secretaría de Estado en los Despachos de Justicia y Derechos Humanos"
 gaceta_numero: 32941
 gaceta_fecha: "2012-10-05"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32941 (2012-10-05)|La Gaceta 32941]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32941 (2012-10-05) - Reglamento Fondo Rotatorio de la SERNA +4|La Gaceta 32941]]"
 paginas: "A. 8 - 9"
 sumario: "Acuerdo Ejecutivo Número045-SJDDHH-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121005-32941/download"
@@ -21,7 +21,7 @@ huella: "1ceaeb7e032c75f2"
 | Tipo de acto | Acuerdo |
 | Número | 045-SJDDHH |
 | Emisor | Secretaría de Estado en los Despachos de Justicia y Derechos Humanos |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32941 (2012-10-05)\|La Gaceta 32941]] del 2012-10-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32941 (2012-10-05) - Reglamento Fondo Rotatorio de la SERNA +4\|La Gaceta 32941]] del 2012-10-05 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número045-SJDDHH-2012. |
 

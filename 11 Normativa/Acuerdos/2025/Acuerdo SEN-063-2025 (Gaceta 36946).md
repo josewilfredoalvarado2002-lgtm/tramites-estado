@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-063-2025"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 36946
 gaceta_fecha: "2025-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36946 (2025-09-19)|La Gaceta 36946]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36946 (2025-09-19) - Reforma Acuerdo FGR-007-2018, reserva +3|La Gaceta 36946]]"
 paginas: "A. 9 - 10"
 sumario: "Acuerdo No. SEN-063-2025, SEN-072-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250919-36946/download"
@@ -21,7 +21,7 @@ huella: "6b08c7085f40d48e"
 | Tipo de acto | Acuerdo |
 | Número | SEN-063-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36946 (2025-09-19)\|La Gaceta 36946]] del 2025-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36946 (2025-09-19) - Reforma Acuerdo FGR-007-2018, reserva +3\|La Gaceta 36946]] del 2025-09-19 |
 | Páginas | A. 9 - 10 |
 | Según el sumario de La Gaceta | Acuerdo No. SEN-063-2025, SEN-072-2025 |
 

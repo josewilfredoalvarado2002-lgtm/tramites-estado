@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-004-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35483
 gaceta_fecha: "2021-01-10"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35483 (2021-01-10)|La Gaceta 35483]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35483 (2021-01-10) - Prórroga de restricción de derechos|La Gaceta 35483]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-004-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210110-35483/download"
@@ -21,7 +21,7 @@ huella: "53d6861f0f2da4ce"
 | Tipo de acto | Decreto |
 | Número | PCM-004-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35483 (2021-01-10)\|La Gaceta 35483]] del 2021-01-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35483 (2021-01-10) - Prórroga de restricción de derechos\|La Gaceta 35483]] del 2021-01-10 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-004-2021 |
 

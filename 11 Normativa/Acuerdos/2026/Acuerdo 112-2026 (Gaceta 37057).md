@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 112-2026"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 37057
 gaceta_fecha: "2026-01-30"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37057 (2026-01-30)|La Gaceta 37057]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37057 (2026-01-30) - Reglamento Interno de Biblioteca Jurídica +220|La Gaceta 37057]]"
 paginas: "A. 116 - 118"
 sumario: "Acuerdos No. 111-2026, 112-2026, 114-2026, 562-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260130-37057/download"
@@ -21,7 +21,7 @@ huella: "c085095595fcf4e8"
 | Tipo de acto | Acuerdo |
 | Número | 112-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37057 (2026-01-30)\|La Gaceta 37057]] del 2026-01-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37057 (2026-01-30) - Reglamento Interno de Biblioteca Jurídica +220\|La Gaceta 37057]] del 2026-01-30 |
 | Páginas | A. 116 - 118 |
 | Según el sumario de La Gaceta | Acuerdos No. 111-2026, 112-2026, 114-2026, 562-2025 |
 

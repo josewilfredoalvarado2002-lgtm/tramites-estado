@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-102-2024"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36547
 gaceta_fecha: "2024-05-30"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36547 (2024-05-30)|La Gaceta 36547]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36547 (2024-05-30) - Convenios de Facilitación Migratoria +4|La Gaceta 36547]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdos Nos. SAG-097-2024, SAG-102-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240530-36547/download"
@@ -21,7 +21,7 @@ huella: "f61bacea95758f7f"
 | Tipo de acto | Acuerdo |
 | Número | SAG-102-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36547 (2024-05-30)\|La Gaceta 36547]] del 2024-05-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36547 (2024-05-30) - Convenios de Facilitación Migratoria +4\|La Gaceta 36547]] del 2024-05-30 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SAG-097-2024, SAG-102-2024 |
 

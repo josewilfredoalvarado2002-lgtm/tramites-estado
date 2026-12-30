@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-025-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34960
 gaceta_fecha: "2019-06-03"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34960 (2019-06-03)|La Gaceta 34960]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34960 (2019-06-03) - Mesas Nacionales de Salud y Educación +1|La Gaceta 34960]]"
 paginas: "A. 4 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190603-34960/download"
@@ -21,7 +21,7 @@ huella: "bcade2d802c11c78"
 | Tipo de acto | Decreto |
 | Número | PCM-025-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34960 (2019-06-03)\|La Gaceta 34960]] del 2019-06-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34960 (2019-06-03) - Mesas Nacionales de Salud y Educación +1\|La Gaceta 34960]] del 2019-06-03 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 046-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33529
 gaceta_fecha: "2014-09-11"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33529 (2014-09-11)|La Gaceta 33529]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33529 (2014-09-11) - Reglamento Certificación Sanitaria de Frutas +6|La Gaceta 33529]]"
 paginas: "A. 5 - 6"
 sumario: "Decretos Ejecutivos Nos.: PCM-036-2014,PCM-046-2014, PCM-057-2014, PCM-0582014.SECRETARÍA DE ESTADO EN LOSDESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdos Nos.: 255-14, 256-14 y A714-14"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140911-33529/download"
@@ -21,7 +21,7 @@ huella: "83ff92c5f89b9cf8"
 | Tipo de acto | Decreto |
 | Número | PCM-046-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33529 (2014-09-11)\|La Gaceta 33529]] del 2014-09-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33529 (2014-09-11) - Reglamento Certificación Sanitaria de Frutas +6\|La Gaceta 33529]] del 2014-09-11 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.: PCM-036-2014,PCM-046-2014, PCM-057-2014, PCM-0582014.SECRETARÍA DE ESTADO EN LOSDESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdos Nos.: 255-14, 256-14 y A714-14 |
 

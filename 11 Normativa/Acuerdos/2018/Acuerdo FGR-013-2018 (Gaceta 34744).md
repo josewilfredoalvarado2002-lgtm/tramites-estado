@@ -6,7 +6,7 @@ titulo: "ACUERDO No. FGR-013-2018"
 emisor: "Ministerio Público Fiscalía General de la República"
 gaceta_numero: 34744
 gaceta_fecha: "2018-09-13"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34744 (2018-09-13)|La Gaceta 34744]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34744 (2018-09-13) - Presupuesto General 2019 +3|La Gaceta 34744]]"
 paginas: "A. 4 - 7"
 sumario: "Acuerdo No. FGR-013-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180913-34744/download"
@@ -21,7 +21,7 @@ huella: "b5313e133cee47b1"
 | Tipo de acto | Acuerdo |
 | Número | FGR-013-2018 |
 | Emisor | Ministerio Público Fiscalía General de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34744 (2018-09-13)\|La Gaceta 34744]] del 2018-09-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34744 (2018-09-13) - Presupuesto General 2019 +3\|La Gaceta 34744]] del 2018-09-13 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | Acuerdo No. FGR-013-2018 |
 

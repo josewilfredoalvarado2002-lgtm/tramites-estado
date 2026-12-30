@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 2902-A"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 34168
 gaceta_fecha: "2016-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34168 (2016-10-24)|La Gaceta 34168]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34168 (2016-10-24) - Amnistía Tributaria Municipal +5|La Gaceta 34168]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdo No. 2902-A."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161024-34168/download"
@@ -21,7 +21,7 @@ huella: "177a15d1f555cc73"
 | Tipo de acto | Acuerdo |
 | Número | 2902-A |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34168 (2016-10-24)\|La Gaceta 34168]] del 2016-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34168 (2016-10-24) - Amnistía Tributaria Municipal +5\|La Gaceta 34168]] del 2016-10-24 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 2902-A. |
 

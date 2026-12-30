@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 219-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35055
 gaceta_fecha: "2019-09-21"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35055 (2019-09-21)|La Gaceta 35055]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35055 (2019-09-21) - Delegación en Gobernación|La Gaceta 35055]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 219-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190921-35055/download"
@@ -21,7 +21,7 @@ huella: "d7946a32389ae2fc"
 | Tipo de acto | Acuerdo |
 | Número | 219-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35055 (2019-09-21)\|La Gaceta 35055]] del 2019-09-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35055 (2019-09-21) - Delegación en Gobernación\|La Gaceta 35055]] del 2019-09-21 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 219-2019 |
 

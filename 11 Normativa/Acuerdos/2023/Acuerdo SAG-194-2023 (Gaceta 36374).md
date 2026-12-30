@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-194-2023"
 emisor: "Secretaría de Estado en el Despacho de Agricultura y Ganadería"
 gaceta_numero: 36374
 gaceta_fecha: "2023-11-03"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36374 (2023-11-03)|La Gaceta 36374]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36374 (2023-11-03) - Reforma Estructura Organizacional del SAR +4|La Gaceta 36374]]"
 paginas: "A. 13 - 15"
 sumario: "Acuerdo No. SAG-194-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231103-36374/download"
@@ -21,7 +21,7 @@ huella: "67738bb0dc8e5716"
 | Tipo de acto | Acuerdo |
 | Número | SAG-194-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36374 (2023-11-03)\|La Gaceta 36374]] del 2023-11-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36374 (2023-11-03) - Reforma Estructura Organizacional del SAR +4\|La Gaceta 36374]] del 2023-11-03 |
 | Páginas | A. 13 - 15 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-194-2023 |
 

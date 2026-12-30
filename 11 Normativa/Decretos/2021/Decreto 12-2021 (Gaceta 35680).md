@@ -6,7 +6,7 @@ titulo: "DECRETO No. 12-2021"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35680
 gaceta_fecha: "2021-08-07"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35680 (2021-08-07)|La Gaceta 35680]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35680 (2021-08-07) - Reforma Ley de Fondos Privados de Pensiones +1|La Gaceta 35680]]"
 paginas: "A. 1 - 8"
 sumario: "Decretos Nos. 12-2021, 60-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210807-35680/download"
@@ -21,7 +21,7 @@ huella: "01ead7da88760b31"
 | Tipo de acto | Decreto |
 | Número | 12-2021 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35680 (2021-08-07)\|La Gaceta 35680]] del 2021-08-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35680 (2021-08-07) - Reforma Ley de Fondos Privados de Pensiones +1\|La Gaceta 35680]] del 2021-08-07 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decretos Nos. 12-2021, 60-2021 |
 

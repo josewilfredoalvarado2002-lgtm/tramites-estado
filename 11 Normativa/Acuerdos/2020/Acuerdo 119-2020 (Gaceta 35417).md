@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 119-2020"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35417
 gaceta_fecha: "2020-11-02"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35417 (2020-11-02)|La Gaceta 35417]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35417 (2020-11-02) - Emergencia en departamentos afectados +4|La Gaceta 35417]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdos números 118-2020, 119-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201102-35417/download"
@@ -21,7 +21,7 @@ huella: "b0f3d0807b3ed38a"
 | Tipo de acto | Acuerdo |
 | Número | 119-2020 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35417 (2020-11-02)\|La Gaceta 35417]] del 2020-11-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35417 (2020-11-02) - Emergencia en departamentos afectados +4\|La Gaceta 35417]] del 2020-11-02 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdos números 118-2020, 119-2020 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-081-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33900
 gaceta_fecha: "2015-12-04"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33900 (2015-12-04)|La Gaceta 33900]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33900 (2015-12-04) - Intervención del SENASA +2|La Gaceta 33900]]"
 paginas: "A. 6 - 9"
 sumario: "Decreto Ejecutivo Número PCM-081-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151204-33900/download"
@@ -21,7 +21,7 @@ huella: "2bddf01308c115c5"
 | Tipo de acto | Decreto |
 | Número | PCM-081-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33900 (2015-12-04)\|La Gaceta 33900]] del 2015-12-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33900 (2015-12-04) - Intervención del SENASA +2\|La Gaceta 33900]] del 2015-12-04 |
 | Páginas | A. 6 - 9 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-081-2015. |
 

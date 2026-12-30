@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 007-2026"
 emisor: "No consta en la fuente"
 gaceta_numero: 37278
 gaceta_fecha: "2026-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37278 (2026-10-26)|La Gaceta 37278]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37278 (2026-10-26) - Delegaciones del Sistema 911 (7)|La Gaceta 37278]]"
 paginas: "A. 9 - 11"
 sumario: "SISTEMA NACIONAL DE EMERGENCIAS 911Acuerdos Nos. 001-2026, 002-2026, 004-2026, 005-2026, de Delegación 006-2026, 007-2026, de Delegación 008-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261026-37278/download"
@@ -21,7 +21,7 @@ huella: "f61804ea5c4270ad"
 | Tipo de acto | Acuerdo |
 | Número | 007-2026 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37278 (2026-10-26)\|La Gaceta 37278]] del 2026-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37278 (2026-10-26) - Delegaciones del Sistema 911 (7)\|La Gaceta 37278]] del 2026-10-26 |
 | Páginas | A. 9 - 11 |
 | Según el sumario de La Gaceta | SISTEMA NACIONAL DE EMERGENCIAS 911Acuerdos Nos. 001-2026, 002-2026, 004-2026, 005-2026, de Delegación 006-2026, 007-2026, de Delegación 008-2026 |
 

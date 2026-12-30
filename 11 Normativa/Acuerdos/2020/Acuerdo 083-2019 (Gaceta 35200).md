@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 083-2019"
 emisor: "Agencia de Regulación Sanitaria"
 gaceta_numero: 35200
 gaceta_fecha: "2020-03-14"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35200 (2020-03-14)|La Gaceta 35200]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35200 (2020-03-14) - Contingente de maíz blanco +2|La Gaceta 35200]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos. 083-2019, 004-2020; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo Ministerial No. 019-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200314-35200/download"
@@ -21,7 +21,7 @@ huella: "0b206075477ff31b"
 | Tipo de acto | Acuerdo |
 | Número | 083-2019 |
 | Emisor | Agencia de Regulación Sanitaria |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35200 (2020-03-14)\|La Gaceta 35200]] del 2020-03-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35200 (2020-03-14) - Contingente de maíz blanco +2\|La Gaceta 35200]] del 2020-03-14 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 083-2019, 004-2020; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo Ministerial No. 019-2020 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 057-DP-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37312
 gaceta_fecha: "2026-12-04"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37312 (2026-12-04)|La Gaceta 37312]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37312 (2026-12-04) - Condecoración Cruz de Comendador +9|La Gaceta 37312]]"
 paginas: "A. 9 - 10"
 sumario: "Acuerdos Ejecutivos Números 057-DP-2026, 058-DP-2026, 059-DP-2026, 060-DP-2026, 061-DP-2026, 411-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261204-37312/download"
@@ -21,7 +21,7 @@ huella: "31480e4f74718e6c"
 | Tipo de acto | Acuerdo |
 | Número | 057-DP-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37312 (2026-12-04)\|La Gaceta 37312]] del 2026-12-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37312 (2026-12-04) - Condecoración Cruz de Comendador +9\|La Gaceta 37312]] del 2026-12-04 |
 | Páginas | A. 9 - 10 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números 057-DP-2026, 058-DP-2026, 059-DP-2026, 060-DP-2026, 061-DP-2026, 411-2026 |
 

@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 35851
 gaceta_fecha: "2022-02-17"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35851 (2022-02-17)|La Gaceta 35851]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35851 (2022-02-17) - Nombramiento de Subdirector Ejecutivo SAR +1|La Gaceta 35851]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220217-35851/download"
@@ -21,7 +21,7 @@ huella: "66c15eea5a3924ef"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35851 (2022-02-17)\|La Gaceta 35851]] del 2022-02-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35851 (2022-02-17) - Nombramiento de Subdirector Ejecutivo SAR +1\|La Gaceta 35851]] del 2022-02-17 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

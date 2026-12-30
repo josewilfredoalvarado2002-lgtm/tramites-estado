@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO DEI-SG-180-2014"
 emisor: "Dirección Ejecutiva de Ingresos"
 gaceta_numero: 33606
 gaceta_fecha: "2014-12-13"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33606 (2014-12-13)|La Gaceta 33606]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33606 (2014-12-13) - Unidad de Recursos de Reposición de la DEI|La Gaceta 33606]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Número DEI-SG-180-2014. Acuerdo Número DEI-SG-184-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141213-33606/download"
@@ -21,7 +21,7 @@ huella: "a9a8bad20b6dc2cf"
 | Tipo de acto | Acuerdo |
 | Número | DEI-SG-180-2014 |
 | Emisor | Dirección Ejecutiva de Ingresos |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33606 (2014-12-13)\|La Gaceta 33606]] del 2014-12-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33606 (2014-12-13) - Unidad de Recursos de Reposición de la DEI\|La Gaceta 33606]] del 2014-12-13 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número DEI-SG-180-2014. Acuerdo Número DEI-SG-184-2014. |
 

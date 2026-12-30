@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 218-GA/2012"
 emisor: "Secretaría de Relaciones Exteriores"
 gaceta_numero: 32898
 gaceta_fecha: "2012-08-14"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32898 (2012-08-14)|La Gaceta 32898]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32898 (2012-08-14) - Reforma Reglamento Programa de Becas +1|La Gaceta 32898]]"
 paginas: "A. 1 - 2"
 sumario: "SECRETARÍA DE RELACIONES EXTERIORES218-GA/2012Acuerda: Autorizar a la Secretaría de Estadoen los Despachos de Relaciones Exteriores,para que mediante el proceso decontratación directa proceda a la adquisición de bienes y servicios necesarios para el funcionamiento de la Comisión de Reforma de la Seguridad Pública, creada mediante Decreto No.4-2012 de fecha 21 de febrero del presente año."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120814-32898/download"
@@ -21,7 +21,7 @@ huella: "3161a3acc26a236a"
 | Tipo de acto | Acuerdo |
 | Número | 218-GA/2012 |
 | Emisor | Secretaría de Relaciones Exteriores |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32898 (2012-08-14)\|La Gaceta 32898]] del 2012-08-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32898 (2012-08-14) - Reforma Reglamento Programa de Becas +1\|La Gaceta 32898]] del 2012-08-14 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | SECRETARÍA DE RELACIONES EXTERIORES218-GA/2012Acuerda: Autorizar a la Secretaría de Estadoen los Despachos de Relaciones Exteriores,para que mediante el proceso decontratación directa proceda a la adquisición de bienes y servicios necesarios para el funcionamiento de la Comisión de Reforma de la Seguridad Pública, creada mediante Decreto No.4-2012 de fecha 21 de febrero del presente año. |
 

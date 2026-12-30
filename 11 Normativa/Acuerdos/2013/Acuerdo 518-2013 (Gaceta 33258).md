@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 518-2013"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33258
 gaceta_fecha: "2013-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33258 (2013-10-22)|La Gaceta 33258]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33258 (2013-10-22) - Estructura presupuestaria 2013 +3|La Gaceta 33258]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ejecutivos Nos.: 516-2013, 518-2013 y 540-2013.Acuerdo Ministerial No. 541-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131022-33258/download"
@@ -21,7 +21,7 @@ huella: "6547fa2426b2b735"
 | Tipo de acto | Acuerdo |
 | Número | 518-2013 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33258 (2013-10-22)\|La Gaceta 33258]] del 2013-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33258 (2013-10-22) - Estructura presupuestaria 2013 +3\|La Gaceta 33258]] del 2013-10-22 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 516-2013, 518-2013 y 540-2013.Acuerdo Ministerial No. 541-2013. |
 

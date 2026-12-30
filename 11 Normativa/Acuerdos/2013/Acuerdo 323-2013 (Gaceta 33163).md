@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 323-2013"
 emisor: "Secretaría de Estado Agricultura y Ganadería"
 gaceta_numero: 33163
 gaceta_fecha: "2013-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33163 (2013-06-29)|La Gaceta 33163]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33163 (2013-06-29) - Permiso sin goce de sueldo +2|La Gaceta 33163]]"
 paginas: "A. 3 - 8"
 sumario: "323-2013 SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerda: Crear la Comisión Interinstitucional de Agronegocios."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130629-33163/download"
@@ -21,7 +21,7 @@ huella: "4c342a64cca9f679"
 | Tipo de acto | Acuerdo |
 | Número | 323-2013 |
 | Emisor | Secretaría de Estado Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33163 (2013-06-29)\|La Gaceta 33163]] del 2013-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33163 (2013-06-29) - Permiso sin goce de sueldo +2\|La Gaceta 33163]] del 2013-06-29 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | 323-2013 SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerda: Crear la Comisión Interinstitucional de Agronegocios. |
 

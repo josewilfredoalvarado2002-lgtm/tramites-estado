@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 5-2026-PLENO/CN"
 emisor: "Poder Legislativo"
 gaceta_numero: 37146
 gaceta_fecha: "2026-05-20"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37146 (2026-05-20)|La Gaceta 37146]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37146 (2026-05-20) - Reglamento de Importación de Mascotas +2|La Gaceta 37146]]"
 paginas: "A. 13 - 16"
 sumario: "Resolución No 5-2026-PLENO/CN"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260520-37146/download"
@@ -21,7 +21,7 @@ huella: "bfd59ef60e65b4e3"
 | Tipo de acto | Resolución |
 | Número | 5-2026-PLENO/CN |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37146 (2026-05-20)\|La Gaceta 37146]] del 2026-05-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37146 (2026-05-20) - Reglamento de Importación de Mascotas +2\|La Gaceta 37146]] del 2026-05-20 |
 | Páginas | A. 13 - 16 |
 | Según el sumario de La Gaceta | Resolución No 5-2026-PLENO/CN |
 

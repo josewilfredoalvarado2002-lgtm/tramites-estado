@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 12-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36181
 gaceta_fecha: "2023-03-16"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36181 (2023-03-16)|La Gaceta 36181]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36181 (2023-03-16) - Comisión Directiva Transporte Terrestre|La Gaceta 36181]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número PCM 12-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230316-36181/download"
@@ -21,7 +21,7 @@ huella: "c133a5e1c0a15330"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36181 (2023-03-16)\|La Gaceta 36181]] del 2023-03-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36181 (2023-03-16) - Comisión Directiva Transporte Terrestre\|La Gaceta 36181]] del 2023-03-16 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 12-2023 |
 

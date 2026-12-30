@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: SECRETARÍA DE GOBERNACIÓN Y JUSTICIAC
 emisor: "No consta en la fuente"
 gaceta_numero: 33502
 gaceta_fecha: "2014-08-11"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33502 (2014-08-11)|La Gaceta 33502]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33502 (2014-08-11) - Personalidad jurídica agua Yoro, El Níspero|La Gaceta 33502]]"
 paginas: "A. 1 - 4"
 sumario: "SECRETARÍA DE GOBERNACIÓN Y JUSTICIACERTIFICACIÓN."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140811-33502/download"
@@ -21,7 +21,7 @@ huella: "8bc15fa81ca0bf3a"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33502 (2014-08-11)\|La Gaceta 33502]] del 2014-08-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33502 (2014-08-11) - Personalidad jurídica agua Yoro, El Níspero\|La Gaceta 33502]] del 2014-08-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | SECRETARÍA DE GOBERNACIÓN Y JUSTICIACERTIFICACIÓN. |
 

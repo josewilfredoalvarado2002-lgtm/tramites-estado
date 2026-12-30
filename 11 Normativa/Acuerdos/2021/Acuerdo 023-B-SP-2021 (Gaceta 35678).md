@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 023-B-SP-2021"
 emisor: "Presidencia"
 gaceta_numero: 35678
 gaceta_fecha: "2021-08-05"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35678 (2021-08-05)|La Gaceta 35678]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35678 (2021-08-05) - Reforma Decreto 32-2015, préstamo HO-P6 +3|La Gaceta 35678]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ejecutivos números 023-B-SP-2021, 024-B-SP-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210805-35678/download"
@@ -21,7 +21,7 @@ huella: "16cc671f3e5a0e23"
 | Tipo de acto | Acuerdo |
 | Número | 023-B-SP-2021 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35678 (2021-08-05)\|La Gaceta 35678]] del 2021-08-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35678 (2021-08-05) - Reforma Decreto 32-2015, préstamo HO-P6 +3\|La Gaceta 35678]] del 2021-08-05 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 023-B-SP-2021, 024-B-SP-2021 |
 

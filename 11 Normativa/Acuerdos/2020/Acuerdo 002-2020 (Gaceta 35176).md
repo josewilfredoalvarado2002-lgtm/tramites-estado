@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 002-2020"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35176
 gaceta_fecha: "2020-02-15"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35176 (2020-02-15)|La Gaceta 35176]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35176 (2020-02-15) - Financiamientos del Banco Mundial (3)|La Gaceta 35176]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos. 002-2020, 182-2020 SAG-SENASA"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200215-35176/download"
@@ -21,7 +21,7 @@ huella: "70f9e05e6e6812e5"
 | Tipo de acto | Acuerdo |
 | Número | 002-2020 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35176 (2020-02-15)\|La Gaceta 35176]] del 2020-02-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35176 (2020-02-15) - Financiamientos del Banco Mundial (3)\|La Gaceta 35176]] del 2020-02-15 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 002-2020, 182-2020 SAG-SENASA |
 

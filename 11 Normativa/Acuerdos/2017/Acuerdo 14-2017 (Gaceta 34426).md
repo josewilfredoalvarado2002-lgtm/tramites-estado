@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 14-2017"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 34426
 gaceta_fecha: "2017-08-25"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34426 (2017-08-25)|La Gaceta 34426]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34426 (2017-08-25) - Reglamento de Propaganda Electoral +1|La Gaceta 34426]]"
 paginas: "A. 2 - 8"
 sumario: "Acuerdo DGMM No. 008-2017; TRIBUNAL SUPREMO ELECTORAL: Acuerdo No. 14-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170825-34426/download"
@@ -21,7 +21,7 @@ huella: "dfa7d8cc4087d581"
 | Tipo de acto | Acuerdo |
 | Número | 14-2017 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34426 (2017-08-25)\|La Gaceta 34426]] del 2017-08-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34426 (2017-08-25) - Reglamento de Propaganda Electoral +1\|La Gaceta 34426]] del 2017-08-25 |
 | Páginas | A. 2 - 8 |
 | Según el sumario de La Gaceta | Acuerdo DGMM No. 008-2017; TRIBUNAL SUPREMO ELECTORAL: Acuerdo No. 14-2017 |
 

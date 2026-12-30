@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 004-2013"
 emisor: "Tribunal Supremo"
 gaceta_numero: 33120
 gaceta_fecha: "2013-05-10"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33120 (2013-05-10)|La Gaceta 33120]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33120 (2013-05-10) - Reglamento de Inscripción de Candidatos +3|La Gaceta 33120]]"
 paginas: "A. 13 - 20"
 sumario: "TRIBUNAL SUPREMO ELECTORAL 002-2013 Reglamento de Inscripción de Candidatos(as) de los Partidos Políticos. 003-2013 Reglamento para cambio de registro de domicilio. 004-2013 Reglamento de Inscripción de Candidatos Independientes."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130510-33120/download"
@@ -21,7 +21,7 @@ huella: "80b61b4cb9a6d0e4"
 | Tipo de acto | Acuerdo |
 | Número | 004-2013 |
 | Emisor | Tribunal Supremo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33120 (2013-05-10)\|La Gaceta 33120]] del 2013-05-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33120 (2013-05-10) - Reglamento de Inscripción de Candidatos +3\|La Gaceta 33120]] del 2013-05-10 |
 | Páginas | A. 13 - 20 |
 | Según el sumario de La Gaceta | TRIBUNAL SUPREMO ELECTORAL 002-2013 Reglamento de Inscripción de Candidatos(as) de los Partidos Políticos. 003-2013 Reglamento para cambio de registro de domicilio. 004-2013 Reglamento de Inscripción de Candidatos Independientes. |
 

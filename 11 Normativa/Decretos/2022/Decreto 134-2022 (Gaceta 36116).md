@@ -6,7 +6,7 @@ titulo: "DECRETO No. 134-2022"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36116
 gaceta_fecha: "2022-12-30"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36116 (2022-12-30)|La Gaceta 36116]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36116 (2022-12-30) - Financiamiento Banco Mundial IDA 7154-HN|La Gaceta 36116]]"
 paginas: "A. 1 - 16"
 sumario: "Decreto No. 134-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221230-36116/download"
@@ -21,7 +21,7 @@ huella: "1025951b6ef2ac3d"
 | Tipo de acto | Decreto |
 | Número | 134-2022 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36116 (2022-12-30)\|La Gaceta 36116]] del 2022-12-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36116 (2022-12-30) - Financiamiento Banco Mundial IDA 7154-HN\|La Gaceta 36116]] del 2022-12-30 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 134-2022 |
 

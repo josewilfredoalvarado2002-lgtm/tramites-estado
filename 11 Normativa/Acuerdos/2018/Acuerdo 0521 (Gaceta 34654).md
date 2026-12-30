@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0521"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34654
 gaceta_fecha: "2018-05-31"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34654 (2018-05-31)|La Gaceta 34654]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34654 (2018-05-31) - Traspaso de inmueble y sesiones del Congreso +2|La Gaceta 34654]]"
 paginas: "A. 12 - 14"
 sumario: "Acuerdo Ejecutivo No. 0521"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180531-34654/download"
@@ -21,7 +21,7 @@ huella: "ac726f7b996bdf02"
 | Tipo de acto | Acuerdo |
 | Número | 0521 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34654 (2018-05-31)\|La Gaceta 34654]] del 2018-05-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34654 (2018-05-31) - Traspaso de inmueble y sesiones del Congreso +2\|La Gaceta 34654]] del 2018-05-31 |
 | Páginas | A. 12 - 14 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 0521 |
 

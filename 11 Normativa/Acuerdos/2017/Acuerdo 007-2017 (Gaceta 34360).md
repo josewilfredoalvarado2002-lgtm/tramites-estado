@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 007-2017"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 34360
 gaceta_fecha: "2017-06-09"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34360 (2017-06-09)|La Gaceta 34360]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34360 (2017-06-09) - Modificación presupuestaria de la SAG +6|La Gaceta 34360]]"
 paginas: "A. 16 - 25"
 sumario: "Acuerdo No. 007-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170609-34360/download"
@@ -21,7 +21,7 @@ huella: "447900ff30158d08"
 | Tipo de acto | Acuerdo |
 | Número | 007-2017 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34360 (2017-06-09)\|La Gaceta 34360]] del 2017-06-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34360 (2017-06-09) - Modificación presupuestaria de la SAG +6\|La Gaceta 34360]] del 2017-06-09 |
 | Páginas | A. 16 - 25 |
 | Según el sumario de La Gaceta | Acuerdo No. 007-2017 |
 

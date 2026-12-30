@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DEI-SG-030-2012"
 emisor: "Dirección Ejecutiva de Ingresos"
 gaceta_numero: 32834
 gaceta_fecha: "2012-05-31"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32834 (2012-05-31)|La Gaceta 32834]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32834 (2012-05-31) - Bienes del ICF al CIBERTEC +1|La Gaceta 32834]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo No.DEI-SG-030-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120531-32834/download"
@@ -21,7 +21,7 @@ huella: "3d66130fd6bdda0a"
 | Tipo de acto | Acuerdo |
 | Número | DEI-SG-030-2012 |
 | Emisor | Dirección Ejecutiva de Ingresos |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32834 (2012-05-31)\|La Gaceta 32834]] del 2012-05-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32834 (2012-05-31) - Bienes del ICF al CIBERTEC +1\|La Gaceta 32834]] del 2012-05-31 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No.DEI-SG-030-2012. |
 

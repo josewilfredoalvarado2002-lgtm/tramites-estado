@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DNII-148-2024"
 emisor: "Dirección Nacional de Investigación e Inteligencia"
 gaceta_numero: 36573
 gaceta_fecha: "2024-07-01"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36573 (2024-07-01)|La Gaceta 36573]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36573 (2024-07-01) - Escuela de Seguridad de Aviación Civil|La Gaceta 36573]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. DNII-148-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240701-36573/download"
@@ -21,7 +21,7 @@ huella: "867b9c0f2d7a7ca6"
 | Tipo de acto | Acuerdo |
 | Número | DNII-148-2024 |
 | Emisor | Dirección Nacional de Investigación e Inteligencia |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36573 (2024-07-01)\|La Gaceta 36573]] del 2024-07-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36573 (2024-07-01) - Escuela de Seguridad de Aviación Civil\|La Gaceta 36573]] del 2024-07-01 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. DNII-148-2024 |
 

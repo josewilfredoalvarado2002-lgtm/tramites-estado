@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 007-2021"
 emisor: "PRESIDENCIA DE LA REPÚBLICA"
 gaceta_numero: 35520
 gaceta_fecha: "2021-02-18"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35520 (2021-02-18)|La Gaceta 35520]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35520 (2021-02-18) - Transferencia a INVEST-H +1|La Gaceta 35520]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo número 007-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210218-35520/download"
@@ -21,7 +21,7 @@ huella: "0f75a5f28d1d9227"
 | Tipo de acto | Acuerdo |
 | Número | 007-2021 |
 | Emisor | PRESIDENCIA DE LA REPÚBLICA |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35520 (2021-02-18)\|La Gaceta 35520]] del 2021-02-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35520 (2021-02-18) - Transferencia a INVEST-H +1\|La Gaceta 35520]] del 2021-02-18 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 007-2021 |
 

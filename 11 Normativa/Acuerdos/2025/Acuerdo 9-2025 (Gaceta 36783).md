@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 9-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36783
 gaceta_fecha: "2025-03-06"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36783 (2025-03-06)|La Gaceta 36783]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36783 (2025-03-06) - Nombramientos y cancelaciones (5)|La Gaceta 36783]]"
 paginas: "A. 2"
 sumario: "Acuerdos Ejecutivos Nos. 4-2025, 9-2025, 12-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250306-36783/download"
@@ -21,7 +21,7 @@ huella: "3187ad179fd0c876"
 | Tipo de acto | Acuerdo |
 | Número | 9-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36783 (2025-03-06)\|La Gaceta 36783]] del 2025-03-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36783 (2025-03-06) - Nombramientos y cancelaciones (5)\|La Gaceta 36783]] del 2025-03-06 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 4-2025, 9-2025, 12-2025 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 30-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 34932
 gaceta_fecha: "2019-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34932 (2019-04-30)|La Gaceta 34932]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34932 (2019-04-30) - Prórroga para préstamos de BANADESA +7|La Gaceta 34932]]"
 paginas: "A. 14 - 15"
 sumario: "Acuerdos Nos. 30-2019, 30-A-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190430-34932/download"
@@ -21,7 +21,7 @@ huella: "4f0b04ecd5ffa523"
 | Tipo de acto | Decreto |
 | Número | 30-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34932 (2019-04-30)\|La Gaceta 34932]] del 2019-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34932 (2019-04-30) - Prórroga para préstamos de BANADESA +7\|La Gaceta 34932]] del 2019-04-30 |
 | Páginas | A. 14 - 15 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 30-2019, 30-A-2019 |
 

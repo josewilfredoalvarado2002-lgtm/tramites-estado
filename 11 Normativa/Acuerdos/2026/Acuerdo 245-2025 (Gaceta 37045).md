@@ -6,7 +6,7 @@ titulo: "ACUERDO SDN No. 245-2025"
 emisor: "Secretaría de Estado en el Despacho de Defensa Nacional"
 gaceta_numero: 37045
 gaceta_fecha: "2026-01-16"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37045 (2026-01-16)|La Gaceta 37045]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37045 (2026-01-16) - Reglamento Fondos de Becas, Defensa|La Gaceta 37045]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo SDN No. 245-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260116-37045/download"
@@ -21,7 +21,7 @@ huella: "a38b264abdc256c0"
 | Tipo de acto | Acuerdo |
 | Número | 245-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37045 (2026-01-16)\|La Gaceta 37045]] del 2026-01-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37045 (2026-01-16) - Reglamento Fondos de Becas, Defensa\|La Gaceta 37045]] del 2026-01-16 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo SDN No. 245-2025 |
 

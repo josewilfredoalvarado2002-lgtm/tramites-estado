@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-039-2018"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34799
 gaceta_fecha: "2018-11-20"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34799 (2018-11-20)|La Gaceta 34799]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34799 (2018-11-20) - Reforma Ley Orgánica de la UNAH +4|La Gaceta 34799]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto Ejecutivo número PCM-039-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181120-34799/download"
@@ -21,7 +21,7 @@ huella: "2b5d4c15c8fcd928"
 | Tipo de acto | Decreto |
 | Número | PCM-039-2018 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34799 (2018-11-20)\|La Gaceta 34799]] del 2018-11-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34799 (2018-11-20) - Reforma Ley Orgánica de la UNAH +4\|La Gaceta 34799]] del 2018-11-20 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-039-2018 |
 

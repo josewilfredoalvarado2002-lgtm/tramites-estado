@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-064-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35654
 gaceta_fecha: "2021-07-12"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35654 (2021-07-12)|La Gaceta 35654]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35654 (2021-07-12) - Reforma Reglamento Compensación Electrónica +4|La Gaceta 35654]]"
 paginas: "A. 25 - 32"
 sumario: "Decreto Ejecutivo número PCM-064-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210712-35654/download"
@@ -21,7 +21,7 @@ huella: "7e3e808544263a65"
 | Tipo de acto | Decreto |
 | Número | PCM-064-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35654 (2021-07-12)\|La Gaceta 35654]] del 2021-07-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35654 (2021-07-12) - Reforma Reglamento Compensación Electrónica +4\|La Gaceta 35654]] del 2021-07-12 |
 | Páginas | A. 25 - 32 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-064-2021 |
 

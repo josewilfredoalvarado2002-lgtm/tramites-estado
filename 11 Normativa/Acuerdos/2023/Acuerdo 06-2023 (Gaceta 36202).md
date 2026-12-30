@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 06/2023"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 36202
 gaceta_fecha: "2023-04-12"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36202 (2023-04-12)|La Gaceta 36202]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36202 (2023-04-12) - Reglamento Interno, Planificación +4|La Gaceta 36202]]"
 paginas: "A. 97 - 108"
 sumario: "Acuerdo No. 04/2023, Resolución No. 97-3/2023, 05/2023, 06/2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230412-36202/download"
@@ -21,7 +21,7 @@ huella: "92846d1966514b33"
 | Tipo de acto | Acuerdo |
 | Número | 06/2023 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36202 (2023-04-12)\|La Gaceta 36202]] del 2023-04-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36202 (2023-04-12) - Reglamento Interno, Planificación +4\|La Gaceta 36202]] del 2023-04-12 |
 | Páginas | A. 97 - 108 |
 | Según el sumario de La Gaceta | Acuerdo No. 04/2023, Resolución No. 97-3/2023, 05/2023, 06/2023 |
 

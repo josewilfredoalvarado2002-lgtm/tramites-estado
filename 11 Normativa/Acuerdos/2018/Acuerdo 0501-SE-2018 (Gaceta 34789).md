@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 0501-SE-2018"
 emisor: "SECRETARÍA DE EDUCACIÓN"
 gaceta_numero: 34789
 gaceta_fecha: "2018-11-08"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34789 (2018-11-08)|La Gaceta 34789]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34789 (2018-11-08) - Interpretación Estatuto Cirujano Dentista +2|La Gaceta 34789]]"
 paginas: "A. 1 - 13"
 sumario: "Acuerdo Ministerial No. 0501-SE-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181108-34789/download"
@@ -21,7 +21,7 @@ huella: "a2e72b168e39e90a"
 | Tipo de acto | Acuerdo |
 | Número | 0501-SE-2018 |
 | Emisor | SECRETARÍA DE EDUCACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34789 (2018-11-08)\|La Gaceta 34789]] del 2018-11-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34789 (2018-11-08) - Interpretación Estatuto Cirujano Dentista +2\|La Gaceta 34789]] del 2018-11-08 |
 | Páginas | A. 1 - 13 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 0501-SE-2018 |
 

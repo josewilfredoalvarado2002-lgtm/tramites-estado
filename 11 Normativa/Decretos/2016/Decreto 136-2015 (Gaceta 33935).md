@@ -6,7 +6,7 @@ titulo: "DECRETO NO. 136-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33935
 gaceta_fecha: "2016-01-16"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33935 (2016-01-16)|La Gaceta 33935]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33935 (2016-01-16) - Reforma Decreto 369-2013, telecomunicaciones|La Gaceta 33935]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 136-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160116-33935/download"
@@ -21,7 +21,7 @@ huella: "98cdb0341ffb510e"
 | Tipo de acto | Decreto |
 | Número | 136-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33935 (2016-01-16)\|La Gaceta 33935]] del 2016-01-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33935 (2016-01-16) - Reforma Decreto 369-2013, telecomunicaciones\|La Gaceta 33935]] del 2016-01-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 136-2015. |
 

@@ -6,12 +6,12 @@ titulo: "DECRETO No. 20-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32826
 gaceta_fecha: "2012-05-22"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32826 (2012-05-22)|La Gaceta 32826]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32826 (2012-05-22) - Reforma Ley de Municipalidades +3|La Gaceta 32826]]"
 paginas: "A. 5 - 8"
 sumario: "Decretos Nos.: 17-2012, 20-2012,35-2012 y 55-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120522-32826/download"
-extraido: "2026-11-15"
-huella: "15a4141b94760e4a"
+extraido: "2026-12-28"
+huella: "ab67553aeab88629"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 20-2012
@@ -21,7 +21,7 @@ huella: "15a4141b94760e4a"
 | Tipo de acto | Decreto |
 | Número | 20-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32826 (2012-05-22)\|La Gaceta 32826]] del 2012-05-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32826 (2012-05-22) - Reforma Ley de Municipalidades +3\|La Gaceta 32826]] del 2012-05-22 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Decretos Nos.: 17-2012, 20-2012,35-2012 y 55-2012. |
 
@@ -36,6 +36,8 @@ CONSIDERANDO: Que el Contrato de Préstamo No. 1418P, suscrito el 01 de Febrero 
 CONSIDERANDO: Que el Proyecto contribuirá con la Estrategia de Reducción de la Pobreza del Gobierno de Honduras, facilitando la inserción de campesinos rurales y pequeños productores organizados a cadenas de valor para alcanzar mercados nacionales e internacionales, así incrementando el empleo y la seguridad alimentaria.
 
 CONSIDERANDO: Que de conformidad al Artículo 205, numerales 19,30, y 36 de la Constitución de la República corresponde al Congreso Nacional aprobar o improbar los contratos y convenios que lleven involucrados exenciones, incentivos y concesiones fiscales celebrados por el Poder Ejecutivo.
+
+POR TANTO, D E C R E TA:
 
 #### Artículo 1
 

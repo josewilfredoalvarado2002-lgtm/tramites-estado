@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 0851"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33037
 gaceta_fecha: "2013-01-29"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33037 (2013-01-29)|La Gaceta 33037]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33037 (2013-01-29) - Crédito con UniCredit Bank +3|La Gaceta 33037]]"
 paginas: "A. 3"
 sumario: "Acuerdos Ejecutivos Números: 0849,0850,0851 y 864-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130129-33037/download"
@@ -21,7 +21,7 @@ huella: "0cd469ae962931cd"
 | Tipo de acto | Acuerdo |
 | Número | 0851 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33037 (2013-01-29)\|La Gaceta 33037]] del 2013-01-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33037 (2013-01-29) - Crédito con UniCredit Bank +3\|La Gaceta 33037]] del 2013-01-29 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números: 0849,0850,0851 y 864-2012. |
 

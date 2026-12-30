@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 010-2021"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 35862
 gaceta_fecha: "2022-03-02"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35862 (2022-03-02)|La Gaceta 35862]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35862 (2022-03-02) - Zona sujeta a regularización|La Gaceta 35862]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo número 010-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220302-35862/download"
@@ -21,7 +21,7 @@ huella: "f37d7016b39b229d"
 | Tipo de acto | Acuerdo |
 | Número | 010-2021 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35862 (2022-03-02)\|La Gaceta 35862]] del 2022-03-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35862 (2022-03-02) - Zona sujeta a regularización\|La Gaceta 35862]] del 2022-03-02 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo número 010-2021 |
 

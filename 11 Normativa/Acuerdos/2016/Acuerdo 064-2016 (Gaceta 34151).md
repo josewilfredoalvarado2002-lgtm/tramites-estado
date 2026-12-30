@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 064-2016"
 emisor: "Presidencia de la República"
 gaceta_numero: 34151
 gaceta_fecha: "2016-09-30"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34151 (2016-09-30)|La Gaceta 34151]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34151 (2016-09-30) - Interpretación Decreto 72-2015, Chumbagua +3|La Gaceta 34151]]"
 paginas: "A. 4 - 5"
 sumario: "Decretos Nos. 83-2016, 86-2016; SECRETARÍA DE DESARROLLO EINCLUSIÓN SOCIAL: Acuerdo Ejecutivo No. 064-2016; SECRETARÍA DE DERECHOS HUMANOSJUSTICIA, GOBERNACIÓN YDESCENTRALIZACIÓN"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160930-34151/download"
@@ -21,7 +21,7 @@ huella: "53af7e4c6ca0579e"
 | Tipo de acto | Acuerdo |
 | Número | 064-2016 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34151 (2016-09-30)\|La Gaceta 34151]] del 2016-09-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34151 (2016-09-30) - Interpretación Decreto 72-2015, Chumbagua +3\|La Gaceta 34151]] del 2016-09-30 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Decretos Nos. 83-2016, 86-2016; SECRETARÍA DE DESARROLLO EINCLUSIÓN SOCIAL: Acuerdo Ejecutivo No. 064-2016; SECRETARÍA DE DERECHOS HUMANOSJUSTICIA, GOBERNACIÓN YDESCENTRALIZACIÓN |
 

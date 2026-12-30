@@ -6,7 +6,7 @@ titulo: "DECRETO No. 43-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36001
 gaceta_fecha: "2022-08-13"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36001 (2022-08-13)|La Gaceta 36001]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36001 (2022-08-13) - Ley Colegio de Ingeniería Ambiental|La Gaceta 36001]]"
 paginas: "A. 1 - 20"
 sumario: "Decreto No. 43-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220813-36001/download"
@@ -21,7 +21,7 @@ huella: "e952b6ee81c76443"
 | Tipo de acto | Decreto |
 | Número | 43-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36001 (2022-08-13)\|La Gaceta 36001]] del 2022-08-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36001 (2022-08-13) - Ley Colegio de Ingeniería Ambiental\|La Gaceta 36001]] del 2022-08-13 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Decreto No. 43-2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 138-2017"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34279
 gaceta_fecha: "2017-03-02"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34279 (2017-03-02)|La Gaceta 34279]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34279 (2017-03-02) - Transferencia a la Procuraduría +1|La Gaceta 34279]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ejecutivo número 138-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170302-34279/download"
@@ -21,7 +21,7 @@ huella: "ba4b763f718e5e4c"
 | Tipo de acto | Acuerdo |
 | Número | 138-2017 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34279 (2017-03-02)\|La Gaceta 34279]] del 2017-03-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34279 (2017-03-02) - Transferencia a la Procuraduría +1\|La Gaceta 34279]] del 2017-03-02 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 138-2017 |
 

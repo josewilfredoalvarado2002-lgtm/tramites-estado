@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "68A-2017"
 titulo: "ACUERDO No. 68A-2017"
-emisor: "DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA"
+emisor: "Dirección de Niñez Adolescencia y Familia"
 gaceta_numero: 34492
-gaceta_fecha: "2017-10-15"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34492 (2017-10-15)|La Gaceta 34492]]"
+gaceta_fecha: "2017-11-15"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34492 (2017-11-15) - Estipendio a Familias de Protección|La Gaceta 34492]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 68A-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171015-34492/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "8f6676287ed1fbc2"
 ---
 <!-- portal:inicio -->
@@ -20,8 +20,8 @@ huella: "8f6676287ed1fbc2"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 68A-2017 |
-| Emisor | DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34492 (2017-10-15)\|La Gaceta 34492]] del 2017-10-15 |
+| Emisor | Dirección de Niñez Adolescencia y Familia |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34492 (2017-11-15) - Estipendio a Familias de Protección\|La Gaceta 34492]] del 2017-11-15 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 68A-2017 |
 
@@ -113,7 +113,7 @@ La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus client
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34492 del 2017-10-15, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171015-34492/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34492 del 2017-11-15, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171015-34492/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

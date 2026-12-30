@@ -6,7 +6,7 @@ titulo: "DECRETO No. 141-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35838
 gaceta_fecha: "2022-02-02"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35838 (2022-02-02)|La Gaceta 35838]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35838 (2022-02-02) - Reforma Ley de Instituciones de Seguros|La Gaceta 35838]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 141-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220202-35838/download"
@@ -21,7 +21,7 @@ huella: "2d1247de2c1c17bb"
 | Tipo de acto | Decreto |
 | Número | 141-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35838 (2022-02-02)\|La Gaceta 35838]] del 2022-02-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35838 (2022-02-02) - Reforma Ley de Instituciones de Seguros\|La Gaceta 35838]] del 2022-02-02 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 141-2021 |
 

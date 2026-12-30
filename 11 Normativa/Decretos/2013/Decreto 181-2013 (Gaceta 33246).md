@@ -6,12 +6,12 @@ titulo: "DECRETO No. 181-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33246
 gaceta_fecha: "2013-10-05"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33246 (2013-10-05)|La Gaceta 33246]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33246 (2013-10-05) - Ley del Instituto del Diabético +4|La Gaceta 33246]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos.: 181-2013, 184-2013, 144-2013 y 218-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131005-33246/download"
-extraido: "2026-11-15"
-huella: "8b8911b0efa5d089"
+extraido: "2026-12-28"
+huella: "7688c0ea40847267"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 181-2013
@@ -21,11 +21,23 @@ huella: "8b8911b0efa5d089"
 | Tipo de acto | Decreto |
 | Número | 181-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33246 (2013-10-05)\|La Gaceta 33246]] del 2013-10-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33246 (2013-10-05) - Ley del Instituto del Diabético +4\|La Gaceta 33246]] del 2013-10-05 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos.: 181-2013, 184-2013, 144-2013 y 218-2013. |
 
 ## Texto
+
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que mediante Decreto No. 127-2011 de fecha 9 de agosto del 2011, el Congreso Nacional ordenó el traspaso de un inmueble propiedad del Ferrocarril Nacional de Honduras a la Municipalidad de Tela, a efecto de desarrollar el Proyecto de Ordenamiento Territorial e Infraestructura, que convertiría a Tela en un importante eje transversal del desarrollo turístico nacional.
+
+CONSIDERANDO: Que al momento de firmar la escritura respectiva, a pesar de ser inmueble otorgado en dominio útil, la Empresa Estatal Ferrocarril Nacional, ha manifestado por escrito su reserva, demandando se especifique de manera clara y precisa que dicho terreno se encuentra dentro de lo contemplado en el Artículo 2 del Decreto No. 127-2011 de fecha 9 de agosto del 2011.
+
+CONSIDERANDO: Que es de urgente necesidad la legalidad registral de dicho terreno a efecto de obtener el financiamiento correspondiente.
+
+CONSIDERANDO: Que es facultad del Congreso Nacional, crear, decretar, reformar, derogar e interpretar las leyes.
+
+POR TANTO,
 
 DECRETA:
 

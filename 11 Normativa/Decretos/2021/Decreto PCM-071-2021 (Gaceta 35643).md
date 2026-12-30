@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-071-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35643
 gaceta_fecha: "2021-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35643 (2021-06-30)|La Gaceta 35643]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35643 (2021-06-30) - Ampliación presupuestaria de Salud +3|La Gaceta 35643]]"
 paginas: "A. 21 - 24"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210630-35643/download"
@@ -21,7 +21,7 @@ huella: "285f2bcf1f9cb70d"
 | Tipo de acto | Decreto |
 | Número | PCM-071-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35643 (2021-06-30)\|La Gaceta 35643]] del 2021-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35643 (2021-06-30) - Ampliación presupuestaria de Salud +3\|La Gaceta 35643]] del 2021-06-30 |
 | Páginas | A. 21 - 24 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

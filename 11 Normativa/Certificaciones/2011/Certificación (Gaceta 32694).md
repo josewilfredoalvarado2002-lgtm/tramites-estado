@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32694
 gaceta_fecha: "2011-12-14"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32694 (2011-12-14)|La Gaceta 32694]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32694 (2011-12-14) - Traspaso de terreno, La Planada del Picacho +1|La Gaceta 32694]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111214-32694/download"
@@ -21,7 +21,7 @@ huella: "e143701efc8aaa9f"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32694 (2011-12-14)\|La Gaceta 32694]] del 2011-12-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32694 (2011-12-14) - Traspaso de terreno, La Planada del Picacho +1\|La Gaceta 32694]] del 2011-12-14 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

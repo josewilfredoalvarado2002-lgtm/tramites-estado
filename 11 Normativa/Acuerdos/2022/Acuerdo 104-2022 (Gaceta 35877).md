@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 104-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35877
 gaceta_fecha: "2022-03-19"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35877 (2022-03-19)|La Gaceta 35877]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35877 (2022-03-19) - Nombramiento de Subsecretaria de Estado +1|La Gaceta 35877]]"
 paginas: "A. 1"
 sumario: "Acuerdo Ejecutivo No. 104-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220319-35877/download"
@@ -21,7 +21,7 @@ huella: "8a85eac7744d6f39"
 | Tipo de acto | Acuerdo |
 | Número | 104-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35877 (2022-03-19)\|La Gaceta 35877]] del 2022-03-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35877 (2022-03-19) - Nombramiento de Subsecretaria de Estado +1\|La Gaceta 35877]] del 2022-03-19 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 104-2022 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 32-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32552
 gaceta_fecha: "2011-06-27"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32552 (2011-06-27)|La Gaceta 32552]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32552 (2011-06-27) - Ley de Fomento para las ONGD +6|La Gaceta 32552]]"
 paginas: "A. 1 - 7"
 sumario: "PODER LEGISLATIVO32-2011 Decreta: LEY ESPECIAL DE FOMENTO PARA LAS ORGANIZACIONES NOGUBERNAMENTALES DE DESARROLLO (ONGD)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110627-32552/download"
@@ -21,7 +21,7 @@ huella: "a99c6ecc108975d2"
 | Tipo de acto | Decreto |
 | Número | 32-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32552 (2011-06-27)\|La Gaceta 32552]] del 2011-06-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32552 (2011-06-27) - Ley de Fomento para las ONGD +6\|La Gaceta 32552]] del 2011-06-27 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO32-2011 Decreta: LEY ESPECIAL DE FOMENTO PARA LAS ORGANIZACIONES NOGUBERNAMENTALES DE DESARROLLO (ONGD). |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 002-2018"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 34544
 gaceta_fecha: "2018-01-17"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34544 (2018-01-17)|La Gaceta 34544]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34544 (2018-01-17) - Reglamento de Unidad Municipal de Agua +2|La Gaceta 34544]]"
 paginas: "A. 20"
 sumario: "Acuerdos Ejecutivos 001-2018, 002-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180117-34544/download"
@@ -21,7 +21,7 @@ huella: "d1a7ce20807e2be6"
 | Tipo de acto | Acuerdo |
 | Número | 002-2018 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34544 (2018-01-17)\|La Gaceta 34544]] del 2018-01-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34544 (2018-01-17) - Reglamento de Unidad Municipal de Agua +2\|La Gaceta 34544]] del 2018-01-17 |
 | Páginas | A. 20 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos 001-2018, 002-2018 |
 

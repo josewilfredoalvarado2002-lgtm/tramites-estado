@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-014-2017"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34356
 gaceta_fecha: "2017-06-05"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34356 (2017-06-05)|La Gaceta 34356]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34356 (2017-06-05) - Proyecto Centro Cívico Gubernamental +2|La Gaceta 34356]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-014-2017,018-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170605-34356/download"
@@ -21,7 +21,7 @@ huella: "768593b47d40f117"
 | Tipo de acto | Decreto |
 | Número | PCM-014-2017 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34356 (2017-06-05)\|La Gaceta 34356]] del 2017-06-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34356 (2017-06-05) - Proyecto Centro Cívico Gubernamental +2\|La Gaceta 34356]] del 2017-06-05 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-014-2017,018-2017 |
 

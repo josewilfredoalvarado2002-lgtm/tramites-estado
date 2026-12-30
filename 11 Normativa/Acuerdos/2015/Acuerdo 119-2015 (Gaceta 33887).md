@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 119-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33887
 gaceta_fecha: "2015-11-19"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33887 (2015-11-19)|La Gaceta 33887]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33887 (2015-11-19) - Precios máximos, Acuerdo 117-2015 +1|La Gaceta 33887]]"
 paginas: "A. 3 - 16"
 sumario: "Acuerdo No. 119-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151119-33887/download"
@@ -21,7 +21,7 @@ huella: "aba54982d4182629"
 | Tipo de acto | Acuerdo |
 | Número | 119-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33887 (2015-11-19)\|La Gaceta 33887]] del 2015-11-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33887 (2015-11-19) - Precios máximos, Acuerdo 117-2015 +1\|La Gaceta 33887]] del 2015-11-19 |
 | Páginas | A. 3 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 119-2015 |
 

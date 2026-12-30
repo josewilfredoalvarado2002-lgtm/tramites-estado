@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 224-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37090
 gaceta_fecha: "2026-03-10"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37090 (2026-03-10)|La Gaceta 37090]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37090 (2026-03-10) - Nombramientos y cancelaciones (7)|La Gaceta 37090]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdos Ejecutivos Nos. 208-2026, 213-2026, 216-2026, 217-2026, 218-2026, 224-2026, 228-2026."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260310-37090/download"
@@ -21,7 +21,7 @@ huella: "242315343b3bdf08"
 | Tipo de acto | Acuerdo |
 | Número | 224-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37090 (2026-03-10)\|La Gaceta 37090]] del 2026-03-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37090 (2026-03-10) - Nombramientos y cancelaciones (7)\|La Gaceta 37090]] del 2026-03-10 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 208-2026, 213-2026, 216-2026, 217-2026, 218-2026, 224-2026, 228-2026. |
 

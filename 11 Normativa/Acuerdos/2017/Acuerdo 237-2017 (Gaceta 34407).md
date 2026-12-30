@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 237-2017"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34407
 gaceta_fecha: "2017-08-03"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34407 (2017-08-03)|La Gaceta 34407]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34407 (2017-08-03) - Delegaciones (3)|La Gaceta 34407]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo No. 237-2017, 238-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170803-34407-2/download"
@@ -21,7 +21,7 @@ huella: "afe904fb8898887b"
 | Tipo de acto | Acuerdo |
 | Número | 237-2017 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34407 (2017-08-03)\|La Gaceta 34407]] del 2017-08-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34407 (2017-08-03) - Delegaciones (3)\|La Gaceta 34407]] del 2017-08-03 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 237-2017, 238-2017 |
 

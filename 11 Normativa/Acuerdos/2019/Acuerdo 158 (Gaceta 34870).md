@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 158"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34870
 gaceta_fecha: "2019-02-13"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34870 (2019-02-13)|La Gaceta 34870]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34870 (2019-02-13) - Reserva Ecológica Mico Quemado +2|La Gaceta 34870]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdos Nos. 157-2019, 158"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190213-34870/download"
@@ -21,7 +21,7 @@ huella: "2065c10e40be4b5c"
 | Tipo de acto | Acuerdo |
 | Número | 158 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34870 (2019-02-13)\|La Gaceta 34870]] del 2019-02-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34870 (2019-02-13) - Reserva Ecológica Mico Quemado +2\|La Gaceta 34870]] del 2019-02-13 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 157-2019, 158 |
 

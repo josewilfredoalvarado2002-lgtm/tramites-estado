@@ -6,12 +6,12 @@ titulo: "DECRETO No. 35-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32524
 gaceta_fecha: "2011-05-25"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32524 (2011-05-25)|La Gaceta 32524]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32524 (2011-05-25) - Ley Fortalecimiento de la Educación Pública +5|La Gaceta 32524]]"
 paginas: "A. 1 - 7"
 sumario: "35-2011 PODER LEGISLATIVO LEY DE FORTALECIMIENTO A LA EDUCACIÓN PÚBLICA Y LA PARTICIPACIÓN COMUNITARIA.Decreto No. 43-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110525-32524/download"
-extraido: "2026-11-15"
-huella: "7589ebbed15ef3d2"
+extraido: "2026-12-28"
+huella: "1efb1ebda4e3287e"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 35-2011
@@ -21,13 +21,21 @@ huella: "7589ebbed15ef3d2"
 | Tipo de acto | Decreto |
 | Número | 35-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32524 (2011-05-25)\|La Gaceta 32524]] del 2011-05-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32524 (2011-05-25) - Ley Fortalecimiento de la Educación Pública +5\|La Gaceta 32524]] del 2011-05-25 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | 35-2011 PODER LEGISLATIVO LEY DE FORTALECIMIENTO A LA EDUCACIÓN PÚBLICA Y LA PARTICIPACIÓN COMUNITARIA.Decreto No. 43-2011. |
 
 ## Texto
 
-de los problemas del municipio y nombrar consejeros y comisionados.
+CONGRESO NACIONAL,
+
+CONSIDERANDO: Que mediante Decreto No. 286-2009 de fecha 13 de enero de 2010, publicado en el Diario Oficial La Gaceta, fue aprobada la Ley para el Establecimiento de una Visión de País 2010-2038, y la adopción de un Plan de Nación 2010-2022, para Honduras.
+
+CONSIDERANDO: Que dos (2) de los principios orientadores de desarrollo que deben prevalecer en el diseño, concepción e implementación de las intervenciones, específicos para el logro de metas en la Visión de País son: “La participación ciudadana como medio generador de gobernabilidad” y “Descentralización de la gestión y decisiones relacionadas al desarrollo” a través de las cuales se permite el fomento de incentivos ciudadanos que promueven la participación y auditoría social, procurando el acercamiento entre los ciudadanos y sus autoridades locales.
+
+CONSIDERANDO: Que es deber de todos los ciudadanos(as) participar en los procesos de mejora de la calidad educativa que se imparte en cada uno de los centros educativos del país.
+
+CONSIDERANDO: Que de conformidad con la Ley de Municipalidades, el gobierno local tiene como atribución elaborar y ejecutar planes de desarrollo, asegurar la participación de la comunidad en la solución de los problemas del municipio y nombrar consejeros y comisionados.
 
 POR TANTO:
 

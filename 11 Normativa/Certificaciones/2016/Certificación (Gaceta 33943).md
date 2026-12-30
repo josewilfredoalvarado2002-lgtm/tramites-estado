@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33943
 gaceta_fecha: "2016-01-26"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33943 (2016-01-26)|La Gaceta 33943]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33943 (2016-01-26) - Préstamo BID 2470-BL-HO-2 +1|La Gaceta 33943]]"
 paginas: "A. 25 - 28"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160126-33943/download"
@@ -21,7 +21,7 @@ huella: "43386f687f6d0692"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33943 (2016-01-26)\|La Gaceta 33943]] del 2016-01-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33943 (2016-01-26) - Préstamo BID 2470-BL-HO-2 +1\|La Gaceta 33943]] del 2016-01-26 |
 | Páginas | A. 25 - 28 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

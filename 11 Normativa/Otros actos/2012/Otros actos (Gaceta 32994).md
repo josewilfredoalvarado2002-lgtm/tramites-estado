@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo 1455"
 emisor: "SECRETARÍA DE ESTADO EN LOSDESPACHOS DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA"
 gaceta_numero: 32994
 gaceta_fecha: "2012-12-07"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32994 (2012-12-07)|La Gaceta 32994]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32994 (2012-12-07) - Bancos de materiales, Intibucá|La Gaceta 32994]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo 1455"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121207-32994/download"
@@ -21,7 +21,7 @@ huella: "f61d0fec2c54fa64"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE ESTADO EN LOSDESPACHOS DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32994 (2012-12-07)\|La Gaceta 32994]] del 2012-12-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32994 (2012-12-07) - Bancos de materiales, Intibucá\|La Gaceta 32994]] del 2012-12-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo 1455 |
 

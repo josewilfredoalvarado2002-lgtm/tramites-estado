@@ -6,7 +6,7 @@ titulo: "DECRETO No. 43-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 36855
 gaceta_fecha: "2025-06-04"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36855 (2025-06-04)|La Gaceta 36855]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36855 (2025-06-04) - Financiamiento público a Partidos Políticos +2|La Gaceta 36855]]"
 paginas: "A. 10 - 13"
 sumario: "Decretos Nos. 42-2025, 43-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250604-36855/download"
@@ -21,7 +21,7 @@ huella: "9ae6a8e4e79f0362"
 | Tipo de acto | Decreto |
 | Número | 43-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36855 (2025-06-04)\|La Gaceta 36855]] del 2025-06-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36855 (2025-06-04) - Financiamiento público a Partidos Políticos +2\|La Gaceta 36855]] del 2025-06-04 |
 | Páginas | A. 10 - 13 |
 | Según el sumario de La Gaceta | Decretos Nos. 42-2025, 43-2025 |
 

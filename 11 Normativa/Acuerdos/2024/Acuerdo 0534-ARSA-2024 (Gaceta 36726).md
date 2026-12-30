@@ -6,12 +6,12 @@ titulo: "ACUERDO No. 0534-ARSA-2024"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36726
 gaceta_fecha: "2024-12-28"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36726 (2024-12-28)|La Gaceta 36726]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36726 (2024-12-28) - Centro Nacional de Tecnovigilancia|La Gaceta 36726]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. 0534-ARSA-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241228-36726/download"
-extraido: "2026-11-14"
-huella: "05ca5a377bda030e"
+extraido: "2026-12-28"
+huella: "b4e3a2614bc6a8a7"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 0534-ARSA-2024
@@ -21,7 +21,7 @@ huella: "05ca5a377bda030e"
 | Tipo de acto | Acuerdo |
 | Número | 0534-ARSA-2024 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36726 (2024-12-28)\|La Gaceta 36726]] del 2024-12-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36726 (2024-12-28) - Centro Nacional de Tecnovigilancia\|La Gaceta 36726]] del 2024-12-28 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 0534-ARSA-2024 |
 
@@ -115,7 +115,7 @@ o. Recepción, identificación y evaluación de las notificaciones de incidentes
 
 QUINTO: La estructura orgánica del CENTRO NACIONAL DE TECNOVIGILANCIA (CNTV), estará conformado de la siguiente manera:
 
-Comisionada(o) Presidenta(e) Dirección de Dispositivos Médicos y otros dispositivos de interés sanitario Centro Nacional de Tecnovigilancia Sección de Promoción y Educación en Tecnovigilancia Sección Gestión de Riesgos de Tecnovigilancia
+Comisionada(o) Presidenta(e) Dirección de Dispositivos Médicos y otros dispositivos de interés sanitario Centro Nacional de Tecnovigilancia Sección de Promoción y Educación en Tecnovigilancia Sección Gestión de Riesgos de Sección de Notificación y Tecnovigilancia Análisis de Datos
 
 1. Centro Nacional de Tecnovigilancia.
 
@@ -267,7 +267,7 @@ f. Colaboración interinstitucional: Colaborará estrechamente con otras entidad
 
 VIGESIMOPRIMERO: El EL CENTRO NACIONAL DE ENFERMEDADES TRANSMITIDAS POR ALIMENTOS (CENETA) estará conformado de la siguiente manera:
 
-Comisionada(o) Presidenta(e) Dirección Nacional de Alimentos y Centro Nacional de Enfermedades Transmitidas por Alimentos Sección de Vigilancia Estadística de Enfermedades Transmitidas por Sección de Promoción y Educación en Inocuidad Sección de Inspección y Control de Alimentos
+Comisionada(o) Presidenta(e) Dirección Nacional de Alimentos y Bebidas Centro Nacional de Enfermedades Transmitidas por Alimentos Sección de Vigilancia Estadística de Enfermedades Transmitidas por Sección de Promoción y Educación en Inocuidad Sección de Inspección y Control de Alimentos
 
 1. Centro Nacional de Enfermedades Transmitidas por Alimentos.
 
@@ -281,7 +281,9 @@ VIGESIMOSEGUNDO: La Dirección de Alimentos y Bebidas de la ARSA, a través del 
 
 VIGESIMOTERCERO: Los establecimientos que fabriquen, elaboren, manipulen, importen y exporten alimentos y bebidas, deberán notificar ante el CENETA, la ocurrencia de eventos que impliquen la contaminación de alimentos y bebidas, presentando un plan de retiro del producto de mercado (recall) de conformidad al procedimiento establecido por la ARSA.
 
-VIGESIMOCUARTO: Todas las personas jurídicas de naturaleza pública o privada tienen la obligación de proporcionar la información requerida por los Centros de Alimentaria Vigilancia Especializada de la ARSA, para el cumplimiento de sus funciones y atribuciones.
+VIGESIMOCUARTO: Todas las personas jurídicas de naturaleza pública o privada tienen la obligación de proporcionar la información requerida por los Centros de Alimentos.
+
+Alimentaria Vigilancia Especializada de la ARSA, para el cumplimiento de sus funciones y atribuciones.
 
 VIGESIMOQUINTO: El presente acuerdo entrará en vigencia, veinte días (20) después de su publicación en el Diario Oficial “La Gaceta”.
 

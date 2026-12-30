@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 43-2013"
 emisor: "Secretaría de Estado en los Despachos de Industria y Comercio"
 gaceta_numero: 33253
 gaceta_fecha: "2013-10-15"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33253 (2013-10-15)|La Gaceta 33253]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33253 (2013-10-15) - Reglamento Técnico del pollo congelado|La Gaceta 33253]]"
 paginas: "A. 1 - 4"
 sumario: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INDUSTRIA Y COMERCIO43-2013 Acuerda: Emitir el presente Reglamento Técnico sobre el PROCEDIMIENTOPARA DETERMINAR LA PÉRDIDADE FLUIDOS EN POLLO ENTERO CONGELADO, el cual tiene por objeto regular el margen de tolerancia de pérdida de fluidos permitido en la República de Honduras para el pollo entero congelado"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131015-33253/download"
@@ -21,7 +21,7 @@ huella: "cac6ca9ec54c06e9"
 | Tipo de acto | Acuerdo |
 | Número | 43-2013 |
 | Emisor | Secretaría de Estado en los Despachos de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33253 (2013-10-15)\|La Gaceta 33253]] del 2013-10-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33253 (2013-10-15) - Reglamento Técnico del pollo congelado\|La Gaceta 33253]] del 2013-10-15 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INDUSTRIA Y COMERCIO43-2013 Acuerda: Emitir el presente Reglamento Técnico sobre el PROCEDIMIENTOPARA DETERMINAR LA PÉRDIDADE FLUIDOS EN POLLO ENTERO CONGELADO, el cual tiene por objeto regular el margen de tolerancia de pérdida de fluidos permitido en la República de Honduras para el pollo entero congelado |
 

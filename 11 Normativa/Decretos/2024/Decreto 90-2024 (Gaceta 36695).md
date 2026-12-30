@@ -6,7 +6,7 @@ titulo: "DECRETO No. 90-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36695
 gaceta_fecha: "2024-11-21"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36695 (2024-11-21)|La Gaceta 36695]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36695 (2024-11-21) - Préstamo BID 5878-BL-HO|La Gaceta 36695]]"
 paginas: "A. 1 - 96"
 sumario: "Decreto No. 90-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241121-36695/download"
@@ -21,7 +21,7 @@ huella: "6eed1cdc78fbda4c"
 | Tipo de acto | Decreto |
 | Número | 90-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36695 (2024-11-21)\|La Gaceta 36695]] del 2024-11-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36695 (2024-11-21) - Préstamo BID 5878-BL-HO\|La Gaceta 36695]] del 2024-11-21 |
 | Páginas | A. 1 - 96 |
 | Según el sumario de La Gaceta | Decreto No. 90-2024 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 157-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33055
 gaceta_fecha: "2013-02-19"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33055 (2013-02-19)|La Gaceta 33055]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33055 (2013-02-19) - Contrato consultoría Hospital del Sur|La Gaceta 33055]]"
 paginas: "A. 1 - 24"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130219-33055/download"
@@ -21,7 +21,7 @@ huella: "7248ce5c1e556204"
 | Tipo de acto | Decreto |
 | Número | 157-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33055 (2013-02-19)\|La Gaceta 33055]] del 2013-02-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33055 (2013-02-19) - Contrato consultoría Hospital del Sur\|La Gaceta 33055]] del 2013-02-19 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

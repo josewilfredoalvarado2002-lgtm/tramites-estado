@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 021-2019"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 34983
 gaceta_fecha: "2019-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34983 (2019-06-29)|La Gaceta 34983]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34983 (2019-06-29) - Reglamento de la Reserva, Fuerzas Armadas +5|La Gaceta 34983]]"
 paginas: "A. 26 - 33"
 sumario: "Acuerdo S.D.N. No. 021-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190629-34983/download"
@@ -21,7 +21,7 @@ huella: "565e829f359f85cd"
 | Tipo de acto | Acuerdo |
 | Número | 021-2019 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34983 (2019-06-29)\|La Gaceta 34983]] del 2019-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34983 (2019-06-29) - Reglamento de la Reserva, Fuerzas Armadas +5\|La Gaceta 34983]] del 2019-06-29 |
 | Páginas | A. 26 - 33 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 021-2019 |
 

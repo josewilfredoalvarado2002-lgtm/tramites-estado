@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 213-2025"
 emisor: "Secretaría de Estado en el Despacho de Defensa"
 gaceta_numero: 37027
 gaceta_fecha: "2025-12-24"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37027 (2025-12-24)|La Gaceta 37027]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37027 (2025-12-24) - Reforma Reglamento Ley de la Policía Militar +4|La Gaceta 37027]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo S.D.N. No. 213-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251224-37027/download"
@@ -21,7 +21,7 @@ huella: "88bda2305b78c1f7"
 | Tipo de acto | Acuerdo |
 | Número | 213-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37027 (2025-12-24)\|La Gaceta 37027]] del 2025-12-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37027 (2025-12-24) - Reforma Reglamento Ley de la Policía Militar +4\|La Gaceta 37027]] del 2025-12-24 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 213-2025 |
 

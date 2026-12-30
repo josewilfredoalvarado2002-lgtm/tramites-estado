@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO No. 120-2019"
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 35151
 gaceta_fecha: "2020-01-17"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35151 (2020-01-17)|La Gaceta 35151]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35151 (2020-01-17) - Materias primas para exportación|La Gaceta 35151]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo número 120-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200117-35151/download"
@@ -21,7 +21,7 @@ huella: "8cd357868a0ab3db"
 | Tipo de acto | Acuerdo |
 | Número | 120-2019 |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35151 (2020-01-17)\|La Gaceta 35151]] del 2020-01-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35151 (2020-01-17) - Materias primas para exportación\|La Gaceta 35151]] del 2020-01-17 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo número 120-2019 |
 

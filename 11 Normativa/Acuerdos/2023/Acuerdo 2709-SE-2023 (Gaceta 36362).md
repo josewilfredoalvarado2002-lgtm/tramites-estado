@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 2709-SE-2023"
 emisor: "Secretaría de Estado en el Despacho de Educación"
 gaceta_numero: 36362
 gaceta_fecha: "2023-10-19"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36362 (2023-10-19)|La Gaceta 36362]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36362 (2023-10-19) - Reglamento del Decreto PCM-34-2023 +8|La Gaceta 36362]]"
 paginas: "A. 8 - 16"
 sumario: "Acuerdo No. 2709-SE-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231019-36362/download"
@@ -21,7 +21,7 @@ huella: "9853168a45d02f75"
 | Tipo de acto | Acuerdo |
 | Número | 2709-SE-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36362 (2023-10-19)\|La Gaceta 36362]] del 2023-10-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36362 (2023-10-19) - Reglamento del Decreto PCM-34-2023 +8\|La Gaceta 36362]] del 2023-10-19 |
 | Páginas | A. 8 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 2709-SE-2023 |
 

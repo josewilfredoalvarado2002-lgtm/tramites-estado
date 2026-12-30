@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Normas Presupuestarias de la Alcaldía 
 emisor: "ALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL"
 gaceta_numero: 33415
 gaceta_fecha: "2014-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33415 (2014-04-30)|La Gaceta 33415]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33415 (2014-04-30) - Reglamento de Zonificación Distrito Central|La Gaceta 33415]]"
 paginas: "A. 1 - 184"
 sumario: "Normas Presupuestarias de la Alcaldía Municipal del Distrito Central, año 2014.Reglamento de Zonificación.Reformas al Plan de Arbitrios del año 2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140430-33415/download"
-extraido: "2026-11-15"
-huella: "ca8bb9358fe8b5c6"
+extraido: "2026-12-28"
+huella: "c552ad6f984b60ba"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Normas Presupuestarias de la Alcaldía Municipal del Distrito Central, año 2014.Reglamento de Zonificación.Reformas al Plan de Arbitrios del año 2013.
@@ -21,7 +21,7 @@ huella: "ca8bb9358fe8b5c6"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | ALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33415 (2014-04-30)\|La Gaceta 33415]] del 2014-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33415 (2014-04-30) - Reglamento de Zonificación Distrito Central\|La Gaceta 33415]] del 2014-04-30 |
 | Páginas | A. 1 - 184 |
 | Según el sumario de La Gaceta | Normas Presupuestarias de la Alcaldía Municipal del Distrito Central, año 2014.Reglamento de Zonificación.Reformas al Plan de Arbitrios del año 2013. |
 
@@ -949,7 +949,7 @@ COSSETTE A. LÓPEZ-OSORIO A.
 
 SECRETARIA MUNICIPAL
 
-Alcaldía Municipal del
+Alcaldía Municipal del Distrito Central
 
 CERTIFICACIÓN LA INFRASCRITA SECRETARIA MUNICIPAL DEL
 
@@ -961,7 +961,7 @@ CONSIDERANDO: Que los patrones actuales de crecimiento del Distrito Central est�
 
 CONSIDERANDO: Que la Administración de esta Municipalidad sometió al conocimiento y aprobación de la Honorable Corporación Municipal el Reglamento de la Zonificación, Obras y Uso del Suelo en el Distrito Central, el cual establecerá los parámetros de zonificación aplicables al Distrito Central, a la realización de obras y al uso del suelo, así como los procedimientos y requisitos para la emisión de autorizaciones municipales.
 
-POR TANTO: La Honorable Corporación Municipal del Distrito Central por unanimidad de votos en uso de sus Constitución de la República; 13, Numeral 2, 25 Numeral 1 y, 65 de la Ley de Municipalidades; 13 del Reglamento General de la Ley de Municipalidades y 118 de la Ley General de la Administración Pública, ACUERDA:
+POR TANTO: La Honorable Corporación Municipal del Distrito Central por unanimidad de votos en uso de sus atribuciones y en aplicación de los Artículos 296 de la Constitución de la República; 13, Numeral 2, 25 Numeral 1 y, 65 de la Ley de Municipalidades; 13 del Reglamento General de la Ley de Municipalidades y 118 de la Ley General de la Administración Pública, ACUERDA:
 
 ARTÍCULO
 
@@ -2227,9 +2227,23 @@ Plano de instalaciones especiales (si aplica).
 
 Planos en formato digital (AutoCad) Constancia de Zona de Riesgo (Segœn mapa de multiamenazas) Copia del documento de identidad.
 
-Constancia de Cuencas Hidrosanitarias (Segœn mapa de multiamenazas) Licencia Simplificada Solvencia Municipal vigente del propietario, condueæos o representante Legal Si el proyecto se localiza El Hatillo, Picacho o zonas aledaæas, deberÆ presentar Constancia de Fundaci n Amigos de La Tigra (AMITIGRA), ***Fundaci n de Parques Nacionales (FPN), Instituto de Conservaci n Forestal (ICF, antes COHDEFOR) y autorizaci n de corte de Ærboles extendida por la UGAM Cisternas.
+Constancia de Cuencas Hidrosanitarias (Segœn mapa de multiamenazas) Viviendas Unifamiliares.
+
+Licencia Simplificada Solvencia Municipal vigente del propietario, condueæos o representante Legal Si el proyecto se localiza El Hatillo, Picacho o zonas aledaæas, deberÆ presentar Constancia de Fundaci n Amigos de La Tigra (AMITIGRA), Ampliaciones y Remodelaciones de viviendas.
+
+***Fundaci n de Parques Nacionales (FPN), Instituto de Conservaci n Forestal (ICF, antes COHDEFOR) y autorizaci n de corte de Ærboles extendida por la UGAM Obras Complementarias.
+
+Acta de nombramiento de Representante Legal original o autenticada (cuando es una empresa o sociedad).
+
+Cisternas.
 
 Si la clave catastral del inmueble comienza en sectores 01, 02 y 06, deberÆ presentar autorizaci n de intervenci n emitido por la Gerencia de Centro Hist rico de la AMDC y el Instituto Hondureæo de Antropolog a e Historia (IHAH). AdemÆs los planos originales y la copia deberÆn presentarse debidamente sellados y firmados por la Gerencia de Centro Hist rico de la AMDC.
+
+Muros perimetrales Copia de Escritura pœblica del inmueble   Contrato de Promesa de Venta autenticada   constancia de legalizaci n de tierras ante la AMDC.
+
+Muros de Contenci n para vivienda.
+
+Cambios de Techo.
 
 Estado de Cuenta (Bienes Inmuebles) solvente al aæo en que se presente a realizar los trÆmites.
 
@@ -2239,7 +2253,9 @@ Etc.
 
 Constancia de Factibilidad de la Direcci n General de Carreteras de SOPTRAVI, si el proyecto se localiza sobre el Anillo PerifØrico o Boulevard Fuerzas Armadas.
 
-Copia del documento de Constancia de Zona de Riesgo (Segœn mapa de multiamenazas) Corresponde a la Gerencia de Control de la Construcción mediante formulario F01o instructivo, establecer los requisitos mínimos para el análisis y emisión de los permisos, informes, licencias o dictámenes que en función del reglamento le corresponde emitir.
+Formulario F-01 Copia del documento de Plano de localizaci n, acotado, identificando avenidas y calles circundantes.
+
+Constancia de Zona de Riesgo (Segœn mapa de multiamenazas) Corresponde a la Gerencia de Control de la Construcción mediante formulario F01o instructivo, establecer los requisitos mínimos para el análisis y emisión de los permisos, informes, licencias o dictámenes que en función del reglamento le corresponde emitir.
 
 El acceso a este formulario es electrónico a través de la Ventanilla de atención de trámites y de la página web institucional.
 

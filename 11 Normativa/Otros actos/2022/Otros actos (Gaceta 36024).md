@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos Nos. J.D. 001-10-08-2022, J.D.
 emisor: "CONSEJO NACIONAL SUPERVISOR DE COOPERATIVAS (CONSUCOOP)"
 gaceta_numero: 36024
 gaceta_fecha: "2022-09-09"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36024 (2022-09-09)|La Gaceta 36024]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36024 (2022-09-09) - Reglamento de Caja Chica|La Gaceta 36024]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdos Nos. J.D. 001-10-08-2022, J.D. 001-23-08-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220909-36024/download"
@@ -21,7 +21,7 @@ huella: "d2fd0c2aeb83c937"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | CONSEJO NACIONAL SUPERVISOR DE COOPERATIVAS (CONSUCOOP) |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36024 (2022-09-09)\|La Gaceta 36024]] del 2022-09-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36024 (2022-09-09) - Reglamento de Caja Chica\|La Gaceta 36024]] del 2022-09-09 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. J.D. 001-10-08-2022, J.D. 001-23-08-2022 |
 

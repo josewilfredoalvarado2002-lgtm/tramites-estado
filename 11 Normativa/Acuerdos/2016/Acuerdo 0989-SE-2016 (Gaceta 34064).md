@@ -6,12 +6,12 @@ titulo: "ACUERDO No. 0989-SE-2016"
 emisor: "Secretaría de Educación"
 gaceta_numero: 34064
 gaceta_fecha: "2016-06-20"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34064 (2016-06-20)|La Gaceta 34064]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34064 (2016-06-20) - Reglamento Ley de Transporte Terrestre +6|La Gaceta 34064]]"
 paginas: "A. 33 - 45"
 sumario: "Acuerdo No. 0989-SE-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160620-34064/download"
-extraido: "2026-11-15"
-huella: "cd7aa1a04468425a"
+extraido: "2026-12-28"
+huella: "1400aadfebc816ce"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 0989-SE-2016
@@ -21,7 +21,7 @@ huella: "cd7aa1a04468425a"
 | Tipo de acto | Acuerdo |
 | Número | 0989-SE-2016 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34064 (2016-06-20)\|La Gaceta 34064]] del 2016-06-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34064 (2016-06-20) - Reglamento Ley de Transporte Terrestre +6\|La Gaceta 34064]] del 2016-06-20 |
 | Páginas | A. 33 - 45 |
 | Según el sumario de La Gaceta | Acuerdo No. 0989-SE-2016 |
 
@@ -39,7 +39,7 @@ CONSIDERANDO: Que el Artículo 150 de la Constitución de la República establec
 
 CONSIDERANDO: Que el Artículo 13 del Código de Salud establece que todo estudiante deberá participar en los programas y prácticas de adecuación sobre salud y de nutrición complementaria, que la Secretaría de Estado en el Despacho de Educación implemente.
 
-Reglamento General de la Ley Fundamental de Educación establece que, para el logro gradual y progresivo de la calidad de la educación, en los planes estratégicos de corto, mediano y largo alcance, deben incorporarse como factores que interactúan, la atención de salud y alimentación para cada educando.
+CONSIDERANDO: Que el Artículo 7 inciso c del Reglamento General de la Ley Fundamental de Educación establece que, para el logro gradual y progresivo de la calidad de la educación, en los planes estratégicos de corto, mediano y largo alcance, deben incorporarse como factores que interactúan, la atención de salud y alimentación para cada educando.
 
 CONSIDERANDO: En virtud de lo antes mencionado, es una obligación jurídica del Estado a través de la Secretaría de Estado en el Despacho de Educación, establecer las medidas tendientes a la preservación de la salud nutricional y la seguridad e higiene alimentaria de las y los educandos que asisten a los centros educativos del país que consumen alimentos que compran en las cafeterías escolares.
 

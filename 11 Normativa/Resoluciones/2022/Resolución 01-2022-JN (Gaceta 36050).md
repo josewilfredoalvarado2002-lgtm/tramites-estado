@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 01-2022-JN"
 emisor: "PODER JUDICIAL CORTE SUPREMA DE JUSTICIA"
 gaceta_numero: 36050
 gaceta_fecha: "2022-10-13"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36050 (2022-10-13)|La Gaceta 36050]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36050 (2022-10-13) - Reglamento Ley Orgánica Junta Nominadora|La Gaceta 36050]]"
 paginas: "A. 1 - 16"
 sumario: "Resolución No. 01-2022-JN Convocatoria"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221013-36050/download"
@@ -21,7 +21,7 @@ huella: "3748c566d69f8ce0"
 | Tipo de acto | Resolución |
 | Número | 01-2022-JN |
 | Emisor | PODER JUDICIAL CORTE SUPREMA DE JUSTICIA |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36050 (2022-10-13)\|La Gaceta 36050]] del 2022-10-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36050 (2022-10-13) - Reglamento Ley Orgánica Junta Nominadora\|La Gaceta 36050]] del 2022-10-13 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Resolución No. 01-2022-JN Convocatoria |
 

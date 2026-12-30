@@ -2,30 +2,38 @@
 tipo: "norma"
 tipo_acto: "Decreto"
 numero: "16-2014"
-titulo: "Según el sumario de La Gaceta: Decreto No. 16-2014"
-emisor: "PODER LEGISLATIVO"
+titulo: "DECRETO No. 16-2014"
+emisor: "Poder Legislativo"
 gaceta_numero: 33479
 gaceta_fecha: "2014-07-15"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33479 (2014-07-15)|La Gaceta 33479]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33479 (2014-07-15) - Convenio de Donación Programa Umbral|La Gaceta 33479]]"
 paginas: "A. 1 - 32"
 sumario: "Decreto No. 16-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140715-33479/download"
-extraido: "2026-11-15"
-huella: "d29962d2988cc0dd"
+extraido: "2026-12-28"
+huella: "4ecb1228bd22983d"
 ---
 <!-- portal:inicio -->
-# Según el sumario de La Gaceta: Decreto No. 16-2014
+# DECRETO No. 16-2014
 
 | Dato | Valor |
 | --- | --- |
 | Tipo de acto | Decreto |
 | Número | 16-2014 |
-| Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33479 (2014-07-15)\|La Gaceta 33479]] del 2014-07-15 |
+| Emisor | Poder Legislativo |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33479 (2014-07-15) - Convenio de Donación Programa Umbral\|La Gaceta 33479]] del 2014-07-15 |
 | Páginas | A. 1 - 32 |
 | Según el sumario de La Gaceta | Decreto No. 16-2014 |
 
 ## Texto
+
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que según atribución 30 del Artículo 205 de la Constitución de la República, corresponde al Congreso Nacional aprobar o improbar los tratados y convenios internacionales que el Poder Ejecutivo haya celebrado.
+
+CONSIDERANDO: Que el “Convenio de Donación del Programa Umbral” de la Cuenta del Desafío del Milenio, por un monto de QUINCE MILLONES SEISCIENTOS CINCUENTA MIL DÓLARES DE LOS ESTADOS UNIDOS DE AMERICA (US$15,650,000.00) fue suscrito en fecha 28 de Agosto de 2013 entre la Representación del Gobierno de los Estados Unidos de América, a través de la Corporación del Desafío del Milenio y la Representante del Gobierno de la República de Honduras a través de la Secretaría del Estado del Despacho Presidencial.
+
+POR TANTO,
 
 DECRETA
 

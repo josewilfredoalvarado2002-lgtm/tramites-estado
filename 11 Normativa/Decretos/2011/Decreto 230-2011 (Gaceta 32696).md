@@ -6,7 +6,7 @@ titulo: "DECRETO No. 230-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32696
 gaceta_fecha: "2011-12-16"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32696 (2011-12-16)|La Gaceta 32696]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32696 (2011-12-16) - Bono Presidencial Ciudadano de Oro +2|La Gaceta 32696]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 230-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111216-32696/download"
@@ -21,7 +21,7 @@ huella: "756d051524afa8c9"
 | Tipo de acto | Decreto |
 | Número | 230-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32696 (2011-12-16)\|La Gaceta 32696]] del 2011-12-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32696 (2011-12-16) - Bono Presidencial Ciudadano de Oro +2\|La Gaceta 32696]] del 2011-12-16 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 230-2011. |
 

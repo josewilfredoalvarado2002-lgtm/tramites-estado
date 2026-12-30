@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-138-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35479
 gaceta_fecha: "2021-01-06"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35479 (2021-01-06)|La Gaceta 35479]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35479 (2021-01-06) - Megaproyectos de interés nacional +3|La Gaceta 35479]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto Ejecutivo número PCM-138-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210106-35479/download"
@@ -21,7 +21,7 @@ huella: "02da9e8f2e45ab7e"
 | Tipo de acto | Decreto |
 | Número | PCM-138-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35479 (2021-01-06)\|La Gaceta 35479]] del 2021-01-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35479 (2021-01-06) - Megaproyectos de interés nacional +3\|La Gaceta 35479]] del 2021-01-06 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-138-2020 |
 

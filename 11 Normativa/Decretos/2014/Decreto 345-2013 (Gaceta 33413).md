@@ -6,7 +6,7 @@ titulo: "DECRETO No. 345-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33413
 gaceta_fecha: "2014-04-28"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33413 (2014-04-28)|La Gaceta 33413]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33413 (2014-04-28) - Reforma Decreto 214-2012, contrato energía +1|La Gaceta 33413]]"
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140428-33413/download"
@@ -21,7 +21,7 @@ huella: "b9f54cd8005ecc63"
 | Tipo de acto | Decreto |
 | Número | 345-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33413 (2014-04-28)\|La Gaceta 33413]] del 2014-04-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33413 (2014-04-28) - Reforma Decreto 214-2012, contrato energía +1\|La Gaceta 33413]] del 2014-04-28 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

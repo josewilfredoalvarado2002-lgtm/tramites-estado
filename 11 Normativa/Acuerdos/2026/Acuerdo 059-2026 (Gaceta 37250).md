@@ -6,7 +6,7 @@ titulo: "ACUERDO OPCE NÚMERO 059-2026"
 emisor: "OFICINA PRESIDENCIAL DE COMERCIO EXTERIOR"
 gaceta_numero: 37250
 gaceta_fecha: "2026-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37250 (2026-09-19)|La Gaceta 37250]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37250 (2026-09-19) - Proyecto de Presupuesto General 2027 +6|La Gaceta 37250]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdos OPCE Números 059-2026,060-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260919-37250/download"
@@ -21,7 +21,7 @@ huella: "0a5b91a0c348ac37"
 | Tipo de acto | Acuerdo |
 | Número | 059-2026 |
 | Emisor | OFICINA PRESIDENCIAL DE COMERCIO EXTERIOR |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37250 (2026-09-19)\|La Gaceta 37250]] del 2026-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37250 (2026-09-19) - Proyecto de Presupuesto General 2027 +6\|La Gaceta 37250]] del 2026-09-19 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdos OPCE Números 059-2026,060-2026 |
 

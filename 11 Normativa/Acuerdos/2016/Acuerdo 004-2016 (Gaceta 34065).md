@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No.- 004-2016"
 emisor: "SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS"
 gaceta_numero: 34065
 gaceta_fecha: "2016-06-21"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34065 (2016-06-21)|La Gaceta 34065]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34065 (2016-06-21) - Reforma Reglamento Ley de Camaricultura +2|La Gaceta 34065]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdos Ejecutivos Números 026-2015 004-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160621-34065/download"
@@ -21,7 +21,7 @@ huella: "90494ce85ea41677"
 | Tipo de acto | Acuerdo |
 | Número | 004-2016 |
 | Emisor | SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34065 (2016-06-21)\|La Gaceta 34065]] del 2016-06-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34065 (2016-06-21) - Reforma Reglamento Ley de Camaricultura +2\|La Gaceta 34065]] del 2016-06-21 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números 026-2015 004-2016 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 071-2011"
 emisor: "Secretaría de Industria"
 gaceta_numero: 32576
 gaceta_fecha: "2011-07-25"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32576 (2011-07-25)|La Gaceta 32576]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32576 (2011-07-25) - Reglamento Ley Educación Pública +12|La Gaceta 32576]]"
 paginas: "A. 4"
 sumario: "Acuerdos Nos.: 061-2011, 062-2011, 063-2011, 064-2011, 066-2011, 068-2011, 070-2011, 071-2011, 074-2011, 075-2011, 076-2011y 077-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110725-32576/download"
@@ -21,7 +21,7 @@ huella: "f36310cc8d22dfd1"
 | Tipo de acto | Acuerdo |
 | Número | 071-2011 |
 | Emisor | Secretaría de Industria |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32576 (2011-07-25)\|La Gaceta 32576]] del 2011-07-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32576 (2011-07-25) - Reglamento Ley Educación Pública +12\|La Gaceta 32576]] del 2011-07-25 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 061-2011, 062-2011, 063-2011, 064-2011, 066-2011, 068-2011, 070-2011, 071-2011, 074-2011, 075-2011, 076-2011y 077-2011. |
 

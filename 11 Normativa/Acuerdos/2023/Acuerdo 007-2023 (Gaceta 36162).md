@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 007-2023"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36162
 gaceta_fecha: "2023-02-22"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36162 (2023-02-22)|La Gaceta 36162]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36162 (2023-02-22) - Derogación de acuerdos y memorando +3|La Gaceta 36162]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdo número 006-2023, AcuerdoEjecutivo número 007-2023, Acuerdo número 013-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230222-36162/download"
@@ -21,7 +21,7 @@ huella: "e5f12bab54c08ad0"
 | Tipo de acto | Acuerdo |
 | Número | 007-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36162 (2023-02-22)\|La Gaceta 36162]] del 2023-02-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36162 (2023-02-22) - Derogación de acuerdos y memorando +3\|La Gaceta 36162]] del 2023-02-22 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdo número 006-2023, AcuerdoEjecutivo número 007-2023, Acuerdo número 013-2023 |
 

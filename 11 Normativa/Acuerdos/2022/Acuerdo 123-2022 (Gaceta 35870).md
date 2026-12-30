@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 123-2022"
 emisor: "DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA-DINAF"
 gaceta_numero: 35870
 gaceta_fecha: "2022-03-11"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35870 (2022-03-11)|La Gaceta 35870]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35870 (2022-03-11) - Delegaciones (2)|La Gaceta 35870]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 123-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220311-35870/download"
@@ -21,7 +21,7 @@ huella: "9b8d7adab9044255"
 | Tipo de acto | Acuerdo |
 | Número | 123-2022 |
 | Emisor | DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA-DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35870 (2022-03-11)\|La Gaceta 35870]] del 2022-03-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35870 (2022-03-11) - Delegaciones (2)\|La Gaceta 35870]] del 2022-03-11 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 123-2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. SEDH-029-2023"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE DERECHOS HUMANOS"
 gaceta_numero: 36279
 gaceta_fecha: "2023-07-12"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36279 (2023-07-12)|La Gaceta 36279]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36279 (2023-07-12) - Comité de Mártires de la Resistencia|La Gaceta 36279]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial No. SEDH-029-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230712-36279/download"
@@ -21,7 +21,7 @@ huella: "894b84fb5007aa79"
 | Tipo de acto | Acuerdo |
 | Número | SEDH-029-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE DERECHOS HUMANOS |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36279 (2023-07-12)\|La Gaceta 36279]] del 2023-07-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36279 (2023-07-12) - Comité de Mártires de la Resistencia\|La Gaceta 36279]] del 2023-07-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. SEDH-029-2023 |
 

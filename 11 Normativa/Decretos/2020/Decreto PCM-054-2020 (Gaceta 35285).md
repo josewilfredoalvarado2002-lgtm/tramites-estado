@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-054-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35285
 gaceta_fecha: "2020-06-16"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35285 (2020-06-16)|La Gaceta 35285]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35285 (2020-06-16) - Prórroga Interventora Penitenciaria +2|La Gaceta 35285]]"
 paginas: "A. 5 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200616-35285/download"
@@ -21,7 +21,7 @@ huella: "5318ee146bf4bbfb"
 | Tipo de acto | Decreto |
 | Número | PCM-054-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35285 (2020-06-16)\|La Gaceta 35285]] del 2020-06-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35285 (2020-06-16) - Prórroga Interventora Penitenciaria +2\|La Gaceta 35285]] del 2020-06-16 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

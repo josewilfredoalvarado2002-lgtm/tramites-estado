@@ -6,7 +6,7 @@ titulo: "ACUERDO No.11/2021.- Sesión No.3910 del 9 de julio de"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35662
 gaceta_fecha: "2021-07-20"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35662 (2021-07-20)|La Gaceta 35662]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35662 (2021-07-20) - Reforma Reglamento Fondo de Garantía +1|La Gaceta 35662]]"
 paginas: "A. 2 - 20"
 sumario: "Acuerdo No. 11/2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210720-35662/download"
@@ -21,7 +21,7 @@ huella: "1260f66f9b0db209"
 | Tipo de acto | Acuerdo |
 | Número | 11/2021 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35662 (2021-07-20)\|La Gaceta 35662]] del 2021-07-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35662 (2021-07-20) - Reforma Reglamento Fondo de Garantía +1\|La Gaceta 35662]] del 2021-07-20 |
 | Páginas | A. 2 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 11/2021 |
 

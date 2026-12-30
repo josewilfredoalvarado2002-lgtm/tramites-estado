@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 27-A-2016"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34019
 gaceta_fecha: "2016-04-28"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34019 (2016-04-28)|La Gaceta 34019]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34019 (2016-04-28) - Personalidad agua Ojo de Agua y Los Patios +1|La Gaceta 34019]]"
 paginas: "A. 4"
 sumario: "Resolución No.1776-2015 Acuerdo No. 27-A-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160428-34019/download"
@@ -21,7 +21,7 @@ huella: "6d939284f35e6912"
 | Tipo de acto | Acuerdo |
 | Número | 27-A-2016 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34019 (2016-04-28)\|La Gaceta 34019]] del 2016-04-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34019 (2016-04-28) - Personalidad agua Ojo de Agua y Los Patios +1\|La Gaceta 34019]] del 2016-04-28 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Resolución No.1776-2015 Acuerdo No. 27-A-2016 |
 

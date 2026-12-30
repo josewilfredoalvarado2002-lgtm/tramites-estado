@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 030-2016"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33993
 gaceta_fecha: "2016-03-28"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33993 (2016-03-28)|La Gaceta 33993]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33993 (2016-03-28) - Ratificación y reintegros de personal +6|La Gaceta 33993]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 030-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160328-33993/download"
@@ -21,7 +21,7 @@ huella: "271e02e5dec94229"
 | Tipo de acto | Acuerdo |
 | Número | 030-2016 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33993 (2016-03-28)\|La Gaceta 33993]] del 2016-03-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33993 (2016-03-28) - Ratificación y reintegros de personal +6\|La Gaceta 33993]] del 2016-03-28 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 030-2016 |
 

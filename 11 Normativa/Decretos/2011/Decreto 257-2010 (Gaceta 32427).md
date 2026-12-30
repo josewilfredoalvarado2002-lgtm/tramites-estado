@@ -6,7 +6,7 @@ titulo: "DECRETO No. 257-2010"
 emisor: "Poder Legislativo"
 gaceta_numero: 32427
 gaceta_fecha: "2011-01-27"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32427 (2011-01-27)|La Gaceta 32427]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32427 (2011-01-27) - Ley General de Fortificación de Alimentos +1|La Gaceta 32427]]"
 paginas: "A. 4"
 sumario: "Decretos Nos.: 234-2010, y 257-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110127-32427/download"
@@ -21,7 +21,7 @@ huella: "283539a68206cf83"
 | Tipo de acto | Decreto |
 | Número | 257-2010 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32427 (2011-01-27)\|La Gaceta 32427]] del 2011-01-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32427 (2011-01-27) - Ley General de Fortificación de Alimentos +1\|La Gaceta 32427]] del 2011-01-27 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Decretos Nos.: 234-2010, y 257-2010. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 031-2022"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36097
 gaceta_fecha: "2022-12-08"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36097 (2022-12-08)|La Gaceta 36097]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36097 (2022-12-08) - Facultades al Procurador General|La Gaceta 36097]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo número 031-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221208-36097/download"
@@ -21,7 +21,7 @@ huella: "683d221573e82d73"
 | Tipo de acto | Acuerdo |
 | Número | 031-2022 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36097 (2022-12-08)\|La Gaceta 36097]] del 2022-12-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36097 (2022-12-08) - Facultades al Procurador General\|La Gaceta 36097]] del 2022-12-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 031-2022 |
 

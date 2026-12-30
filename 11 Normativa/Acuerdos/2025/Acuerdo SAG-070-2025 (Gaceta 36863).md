@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-070-2025"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36863
 gaceta_fecha: "2025-06-13"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36863 (2025-06-13)|La Gaceta 36863]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36863 (2025-06-13) - Delegaciones (3)|La Gaceta 36863]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdos Nos. SAG-068-2025, SAG-069-2025, SAG-070-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250613-36863/download"
@@ -21,7 +21,7 @@ huella: "e66e67125bd8b0e3"
 | Tipo de acto | Acuerdo |
 | Número | SAG-070-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36863 (2025-06-13)\|La Gaceta 36863]] del 2025-06-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36863 (2025-06-13) - Delegaciones (3)\|La Gaceta 36863]] del 2025-06-13 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SAG-068-2025, SAG-069-2025, SAG-070-2025 |
 

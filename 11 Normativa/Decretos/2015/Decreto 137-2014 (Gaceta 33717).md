@@ -6,7 +6,7 @@ titulo: "DECRETO No. 137-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33717
 gaceta_fecha: "2015-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33717 (2015-04-29)|La Gaceta 33717]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33717 (2015-04-29) - Reforma Ley del Impuesto sobre la Renta +2|La Gaceta 33717]]"
 paginas: "A. 1 - 8"
 sumario: "Decretos Nos. 137-2014, 125-2014 y 53-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150429-33717/download"
@@ -21,7 +21,7 @@ huella: "77812f16007e93c8"
 | Tipo de acto | Decreto |
 | Número | 137-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33717 (2015-04-29)\|La Gaceta 33717]] del 2015-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33717 (2015-04-29) - Reforma Ley del Impuesto sobre la Renta +2\|La Gaceta 33717]] del 2015-04-29 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decretos Nos. 137-2014, 125-2014 y 53-2015 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 02-2013"
 emisor: "Presidencia de la República"
 gaceta_numero: 33035
 gaceta_fecha: "2013-01-26"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33035 (2013-01-26)|La Gaceta 33035]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33035 (2013-01-26) - Acuerdos de Apoyo a proyectos de energía +4|La Gaceta 33035]]"
 paginas: "A. 102 - 104"
 sumario: "Decreto Ejecutivo No. 02-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130126-33035/download"
@@ -21,7 +21,7 @@ huella: "82647fbc1e7a19c5"
 | Tipo de acto | Decreto |
 | Número | 02-2013 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33035 (2013-01-26)\|La Gaceta 33035]] del 2013-01-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33035 (2013-01-26) - Acuerdos de Apoyo a proyectos de energía +4\|La Gaceta 33035]] del 2013-01-26 |
 | Páginas | A. 102 - 104 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo No. 02-2013. |
 

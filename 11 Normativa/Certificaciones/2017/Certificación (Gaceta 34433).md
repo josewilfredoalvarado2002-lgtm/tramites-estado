@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34433
 gaceta_fecha: "2017-09-02"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34433 (2017-09-02)|La Gaceta 34433]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34433 (2017-09-02) - Derogación Decreto 306-2013, fideicomiso +1|La Gaceta 34433]]"
 paginas: "A. 2 - 4"
 sumario: "Certificación del Acuerdo No. 80-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170902-34433/download"
@@ -21,7 +21,7 @@ huella: "ae7aba6dc1faa0a0"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34433 (2017-09-02)\|La Gaceta 34433]] del 2017-09-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34433 (2017-09-02) - Derogación Decreto 306-2013, fideicomiso +1\|La Gaceta 34433]] del 2017-09-02 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Certificación del Acuerdo No. 80-2017 |
 

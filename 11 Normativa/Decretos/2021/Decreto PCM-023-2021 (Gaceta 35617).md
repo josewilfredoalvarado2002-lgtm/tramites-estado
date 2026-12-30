@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-023-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35617
 gaceta_fecha: "2021-06-03"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35617 (2021-06-03)|La Gaceta 35617]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35617 (2021-06-03) - Financiamiento del Banco Mundial +4|La Gaceta 35617]]"
 paginas: "A. 17 - 24"
 sumario: "Decreto Ejecutivo número PCM-023-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210603-35617/download"
@@ -21,7 +21,7 @@ huella: "13343e3bb71d3962"
 | Tipo de acto | Decreto |
 | Número | PCM-023-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35617 (2021-06-03)\|La Gaceta 35617]] del 2021-06-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35617 (2021-06-03) - Financiamiento del Banco Mundial +4\|La Gaceta 35617]] del 2021-06-03 |
 | Páginas | A. 17 - 24 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-023-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. SEN-029-2020"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 35471
 gaceta_fecha: "2020-12-28"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35471 (2020-12-28)|La Gaceta 35471]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35471 (2020-12-28) - Reforma Código Tributario +5|La Gaceta 35471]]"
 paginas: "A. 29 - 30"
 sumario: "Acuerdo Ejecutivo No.SEN-029-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201228-35471/download"
@@ -21,7 +21,7 @@ huella: "942f7e20d99fe1cb"
 | Tipo de acto | Acuerdo |
 | Número | SEN-029-2020 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35471 (2020-12-28)\|La Gaceta 35471]] del 2020-12-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35471 (2020-12-28) - Reforma Código Tributario +5\|La Gaceta 35471]] del 2020-12-28 |
 | Páginas | A. 29 - 30 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No.SEN-029-2020 |
 

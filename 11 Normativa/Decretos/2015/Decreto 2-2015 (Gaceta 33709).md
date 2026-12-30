@@ -6,7 +6,7 @@ titulo: "DECRETO No. 2-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33709
 gaceta_fecha: "2015-04-20"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33709 (2015-04-20)|La Gaceta 33709]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33709 (2015-04-20) - Reforma Ley de Mercado de Valores +5|La Gaceta 33709]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Legislativos Nos.: 2-2015 y 42-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150420-33709/download"
@@ -21,7 +21,7 @@ huella: "689b0fc1ba6e6fab"
 | Tipo de acto | Decreto |
 | Número | 2-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33709 (2015-04-20)\|La Gaceta 33709]] del 2015-04-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33709 (2015-04-20) - Reforma Ley de Mercado de Valores +5\|La Gaceta 33709]] del 2015-04-20 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Legislativos Nos.: 2-2015 y 42-2014. |
 

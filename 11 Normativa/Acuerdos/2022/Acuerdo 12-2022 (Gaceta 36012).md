@@ -6,7 +6,7 @@ titulo: "ACUERDO No.12/2022.- Sesión No.3984 del 18 de agosto"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 36012
 gaceta_fecha: "2022-08-26"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36012 (2022-08-26)|La Gaceta 36012]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36012 (2022-08-26) - Reglamento Servicios de Dinero Electrónico +1|La Gaceta 36012]]"
 paginas: "A. 1 - 23"
 sumario: "Acuerdos Nos. 12/2022, 13/2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220826-36012/download"
@@ -21,7 +21,7 @@ huella: "b8ac1292064efe3a"
 | Tipo de acto | Acuerdo |
 | Número | 12/2022 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36012 (2022-08-26)\|La Gaceta 36012]] del 2022-08-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36012 (2022-08-26) - Reglamento Servicios de Dinero Electrónico +1\|La Gaceta 36012]] del 2022-08-26 |
 | Páginas | A. 1 - 23 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 12/2022, 13/2022 |
 

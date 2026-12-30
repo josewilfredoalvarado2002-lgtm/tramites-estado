@@ -6,12 +6,12 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 042-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33220
 gaceta_fecha: "2013-09-04"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33220 (2013-09-04)|La Gaceta 33220]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33220 (2013-09-04) - Reglamento Ley General de Minería|La Gaceta 33220]]"
 paginas: "A. 1 - 24"
 sumario: "PODER EJECUTIVO042-2013 Decreta: Aprobar REGLAMENTO DE LA LEY GENERAL DE LA MINERÍA."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130904-33220/download"
-extraido: "2026-11-15"
-huella: "1e3fef3fe4ff2450"
+extraido: "2026-12-28"
+huella: "828847676cdf84ca"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO NÚMERO 042-2013
@@ -21,13 +21,23 @@ huella: "1e3fef3fe4ff2450"
 | Tipo de acto | Acuerdo |
 | Número | 042-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33220 (2013-09-04)\|La Gaceta 33220]] del 2013-09-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33220 (2013-09-04) - Reglamento Ley General de Minería\|La Gaceta 33220]] del 2013-09-04 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | PODER EJECUTIVO042-2013 Decreta: Aprobar REGLAMENTO DE LA LEY GENERAL DE LA MINERÍA. |
 
 ## Texto
 
-en su reglamentación debe tenerse presente que Honduras decidió adherir a la Iniciativa para la Transparencia de las Industrias Extractivas (EITI) para garantizar la transparencia, rendición de cuentas y responsable aplicación fehaciente de todos los pagos vinculados a las actividades extractivas mineras al desarrollo humano sostenible de la población hondureña, conforme a lo dispuesto en la Ley para el Establecimiento de una Visión de País y la Adopción de un Plan de Nación para Honduras.
+EL PRESIDENTE DE LA REPÚBLICA,
+
+CONSIDERANDO: Que la Ley General de Minería fue aprobada mediante Decreto Legislativo Número 238-2012, de fecha 23 de enero del 2013, publicada en “La Gaceta”, Diario Oficial de la República de fecha 2 de abril de 2013 y, en su
+
+Artículo 112 se estableció expresamente que corresponde a la Secretaría de Estado en el Despacho Presidencial, la elaboración del Reglamento con el apoyo del Instituto Hondureño de Geología y Minas (INHGEOMIN), en consulta con la Secretaría de Estado en el Despacho de Recursos Naturales y Ambiente (SERNA).
+
+CONSIDERANDO: Que de conformidad al Numeral 11 del Artículo 245 de la Constitución de la República, es atribución del Presidente de la República, emitir acuerdos y decretos y expedir reglamentos y resoluciones conforme a la Ley.
+
+CONSIDERANDO: Que se hace indispensable contar con una reglamentación que regule la actividad minera, capaz de asegurar la defensa del ser humano como centro, razón y fin supremo de la sociedad y el Estado, que se traduzca en desarrollo del País y mejoramiento de la calidad de vida del ser humano.
+
+CONSIDERANDO: Que, en su preámbulo, la Ley General de la Minería, señala expresamente que es de utilidad y necesidad pública la explotación racional de los recursos naturales y que en su reglamentación debe tenerse presente que Honduras decidió adherir a la Iniciativa para la Transparencia de las Industrias Extractivas (EITI) para garantizar la transparencia, rendición de cuentas y responsable aplicación fehaciente de todos los pagos vinculados a las actividades extractivas mineras al desarrollo humano sostenible de la población hondureña, conforme a lo dispuesto en la Ley para el Establecimiento de una Visión de País y la Adopción de un Plan de Nación para Honduras.
 
 CONSIDERANDO: Que, el 22 de mayo de 2013, Honduras fue admitida como miembro, con el Estatuto de País Candidato, de la Asociación para la Iniciativa de Transparencia de las Industrias Extractivas (EITI), habiendo quedado sujeto al cumplimiento, a partir de esa fecha, de todos los requerimientos internacionales contenidos en los estándares o normas EITI que se adopten y apliquen por los órganos de dicha Asociación Internacional.
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 46-2016"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33976
 gaceta_fecha: "2016-03-04"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33976 (2016-03-04)|La Gaceta 33976]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33976 (2016-03-04) - Reglamento de Materiales de Propagación|La Gaceta 33976]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 46-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160304-33976/download"
@@ -21,7 +21,7 @@ huella: "14a3071297dc8bd5"
 | Tipo de acto | Acuerdo |
 | Número | 46-2016 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33976 (2016-03-04)\|La Gaceta 33976]] del 2016-03-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33976 (2016-03-04) - Reglamento de Materiales de Propagación\|La Gaceta 33976]] del 2016-03-04 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 46-2016 |
 

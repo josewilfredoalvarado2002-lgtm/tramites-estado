@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 023-2018"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas Y Vida Silvestre"
 gaceta_numero: 35299
 gaceta_fecha: "2020-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35299 (2020-06-30)|La Gaceta 35299]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35299 (2020-06-30) - Comercialización de madera de pino +2|La Gaceta 35299]]"
 paginas: "A. 34 - 40"
 sumario: "Acuerdo No. 023-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200630-35299/download"
@@ -21,7 +21,7 @@ huella: "e4b063fe9e99a74c"
 | Tipo de acto | Acuerdo |
 | Número | 023-2018 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas Y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35299 (2020-06-30)\|La Gaceta 35299]] del 2020-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35299 (2020-06-30) - Comercialización de madera de pino +2\|La Gaceta 35299]] del 2020-06-30 |
 | Páginas | A. 34 - 40 |
 | Según el sumario de La Gaceta | Acuerdo No. 023-2018 |
 

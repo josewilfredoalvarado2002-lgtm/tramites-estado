@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0030-ARSA-2025"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36800
 gaceta_fecha: "2025-03-26"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36800 (2025-03-26)|La Gaceta 36800]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36800 (2025-03-26) - Autorización de Escritura Pública, terreno +2|La Gaceta 36800]]"
 paginas: "A. 12"
 sumario: "Acuerdo No. 0030-ARSA-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250326-36800/download"
@@ -21,7 +21,7 @@ huella: "43787cab6a4c9ea5"
 | Tipo de acto | Acuerdo |
 | Número | 0030-ARSA-2025 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36800 (2025-03-26)\|La Gaceta 36800]] del 2025-03-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36800 (2025-03-26) - Autorización de Escritura Pública, terreno +2\|La Gaceta 36800]] del 2025-03-26 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 0030-ARSA-2025 |
 

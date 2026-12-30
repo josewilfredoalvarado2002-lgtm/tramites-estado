@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 02-A-2013"
 emisor: "INSTITUTO NACIONAL DECONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 33160
 gaceta_fecha: "2013-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33160 (2013-06-26)|La Gaceta 33160]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33160 (2013-06-26) - Acuerdo de Asociación con la Unión Europea +3|La Gaceta 33160]]"
 paginas: "A. 17 - 19"
 sumario: "Acuerdo Número 02-A-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130626-33160/download"
@@ -21,7 +21,7 @@ huella: "55ce2bc6c9c99b6e"
 | Tipo de acto | Acuerdo |
 | Número | 02-A-2013 |
 | Emisor | INSTITUTO NACIONAL DECONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33160 (2013-06-26)\|La Gaceta 33160]] del 2013-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33160 (2013-06-26) - Acuerdo de Asociación con la Unión Europea +3\|La Gaceta 33160]] del 2013-06-26 |
 | Páginas | A. 17 - 19 |
 | Según el sumario de La Gaceta | Acuerdo Número 02-A-2013. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 066-DP-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37317
 gaceta_fecha: "2026-12-10"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37317 (2026-12-10)|La Gaceta 37317]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37317 (2026-12-10) - Contratación directa del SAR +11|La Gaceta 37317]]"
 paginas: "A. 1 - 7"
 sumario: "Acuerdo Ejecutivo Número 066-DP-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261210-37317/download"
@@ -21,7 +21,7 @@ huella: "854d4c8d9d4666e5"
 | Tipo de acto | Acuerdo |
 | Número | 066-DP-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37317 (2026-12-10)\|La Gaceta 37317]] del 2026-12-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37317 (2026-12-10) - Contratación directa del SAR +11\|La Gaceta 37317]] del 2026-12-10 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 066-DP-2026 |
 

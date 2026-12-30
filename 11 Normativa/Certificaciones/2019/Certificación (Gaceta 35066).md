@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 35066
 gaceta_fecha: "2019-10-05"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35066 (2019-10-05)|La Gaceta 35066]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35066 (2019-10-05) - Personalidad agua La Mesa La Leona|La Gaceta 35066]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191005-35066/download"
@@ -21,7 +21,7 @@ huella: "f188f6f996519be2"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35066 (2019-10-05)\|La Gaceta 35066]] del 2019-10-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35066 (2019-10-05) - Personalidad agua La Mesa La Leona\|La Gaceta 35066]] del 2019-10-05 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

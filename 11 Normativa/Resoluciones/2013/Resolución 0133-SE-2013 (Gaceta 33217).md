@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 0133-SE-2013"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33217
 gaceta_fecha: "2013-08-20"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33217 (2013-08-20)|La Gaceta 33217]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33217 (2013-08-20) - Reglamento de Centros PROHECO +4|La Gaceta 33217]]"
 paginas: "A. 6 - 12"
 sumario: "Resolución No. 0133-SE-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130820-33217/download"
@@ -21,7 +21,7 @@ huella: "1d0be16a05a2a5b5"
 | Tipo de acto | Resolución |
 | Número | 0133-SE-2013 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33217 (2013-08-20)\|La Gaceta 33217]] del 2013-08-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33217 (2013-08-20) - Reglamento de Centros PROHECO +4\|La Gaceta 33217]] del 2013-08-20 |
 | Páginas | A. 6 - 12 |
 | Según el sumario de La Gaceta | Resolución No. 0133-SE-2013. |
 

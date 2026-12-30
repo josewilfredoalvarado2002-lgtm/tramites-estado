@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 088-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 36033
 gaceta_fecha: "2022-09-21"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36033 (2022-09-21)|La Gaceta 36033]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36033 (2022-09-21) - Contaduría General y Bienes del Estado +1|La Gaceta 36033]]"
 paginas: "A. 4"
 sumario: "Acuerdo Ministerial No. 088-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220921-36033/download"
@@ -21,7 +21,7 @@ huella: "6d8a2d80e969bf1f"
 | Tipo de acto | Acuerdo |
 | Número | 088-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36033 (2022-09-21)\|La Gaceta 36033]] del 2022-09-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36033 (2022-09-21) - Contaduría General y Bienes del Estado +1\|La Gaceta 36033]] del 2022-09-21 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 088-2022 |
 

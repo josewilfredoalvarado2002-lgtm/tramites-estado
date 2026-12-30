@@ -6,7 +6,7 @@ titulo: "DECRETO No. 94-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35083
 gaceta_fecha: "2019-10-28"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35083 (2019-10-28)|La Gaceta 35083]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35083 (2019-10-28) - Financiamiento Banco Mundial 6401-HN +3|La Gaceta 35083]]"
 paginas: "A. 8 - 24"
 sumario: "Decreto No. 94-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191028-35083/download"
@@ -21,7 +21,7 @@ huella: "11dd6c39e89d8c09"
 | Tipo de acto | Decreto |
 | Número | 94-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35083 (2019-10-28)\|La Gaceta 35083]] del 2019-10-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35083 (2019-10-28) - Financiamiento Banco Mundial 6401-HN +3\|La Gaceta 35083]] del 2019-10-28 |
 | Páginas | A. 8 - 24 |
 | Según el sumario de La Gaceta | Decreto No. 94-2019 |
 

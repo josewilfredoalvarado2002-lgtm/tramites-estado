@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO-022-2016"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34153
 gaceta_fecha: "2016-10-04"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34153 (2016-10-04)|La Gaceta 34153]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34153 (2016-10-04) - Gastos de representación 2016 +2|La Gaceta 34153]]"
 paginas: "A. 8"
 sumario: "Acuerdo Número 022-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161004-34153/download"
@@ -21,7 +21,7 @@ huella: "90dcdd6485ba2bf8"
 | Tipo de acto | Acuerdo |
 | Número | 022-2016 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34153 (2016-10-04)\|La Gaceta 34153]] del 2016-10-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34153 (2016-10-04) - Gastos de representación 2016 +2\|La Gaceta 34153]] del 2016-10-04 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdo Número 022-2016 |
 

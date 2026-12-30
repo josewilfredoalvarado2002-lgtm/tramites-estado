@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 936-13"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33399
 gaceta_fecha: "2014-04-07"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33399 (2014-04-07)|La Gaceta 33399]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33399 (2014-04-07) - Reglamento Convención CITES|La Gaceta 33399]]"
 paginas: "A. 1 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140407-33399/download"
@@ -21,7 +21,7 @@ huella: "3663336ca87024cf"
 | Tipo de acto | Acuerdo |
 | Número | 936-13 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33399 (2014-04-07)\|La Gaceta 33399]] del 2014-04-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33399 (2014-04-07) - Reglamento Convención CITES\|La Gaceta 33399]] del 2014-04-07 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Certificación"
 numero: "No consta en la fuente"
 titulo: "CERTIFICACIÓN"
-emisor: "Secretaría de Gobernación, Justicia y"
+emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35990
 gaceta_fecha: "2022-08-01"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35990 (2022-08-01)|La Gaceta 35990]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35990 (2022-08-01) - Nombramiento de Secretaria de Estado +6|La Gaceta 35990]]"
 paginas: "A. 5 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220801-35990/download"
-extraido: "2026-11-14"
-huella: "41a683c83c20336a"
+extraido: "2026-12-28"
+huella: "3a1c2c11882a72ad"
 ---
 <!-- portal:inicio -->
 # CERTIFICACIÓN
@@ -20,8 +20,8 @@ huella: "41a683c83c20336a"
 | --- | --- |
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
-| Emisor | Secretaría de Gobernación, Justicia y |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35990 (2022-08-01)\|La Gaceta 35990]] del 2022-08-01 |
+| Emisor | Secretaría de Gobernación, Justicia y Descentralización |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35990 (2022-08-01) - Nombramiento de Secretaria de Estado +6\|La Gaceta 35990]] del 2022-08-01 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
@@ -29,7 +29,13 @@ huella: "41a683c83c20336a"
 
 El infrascrito, Secretario General de la Secretaría de Estado en los Despachos de Gobernación, Justicia y Desentralización, Certifica: La Resolución que literalmente dice: “RESOLUCIÓN No. 1216-2021 SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN, Tegucigalpa, municipio del Distrito Central, departamento de Francisco Morazán, dieciocho de junio del año dos mil veintiuno.
 
-DIARIO OFICIAL DE LA REPÚBLICA DE HONDURAS DECANO DE LA PRENSA HONDUREÑA PARA MEJOR SEGURIDAD DE SUS PUBLICACIONES EDIS ANTONIO MONCADA Gerente General JORGE ALBERTO RICO SALINAS Coordinador y Supervisor EMPRESA NACIONAL DE ARTES GRÁFICAS E.N.A.G.
+VISTA: Para resolver la solicitud presentada al Poder Ejecutivo, por medio de esta Secretaría de Estado, en fecha quince de junio del año dos mil veintiuno, la cual corre agregada al expediente administrativo No. PJ-15062021-406 por la Abogada ROSA ISBELA SANTOS AGUILAR, actuando en su condición de Apoderada Legal de la JUNTA ADMINISTRADORA DE AGUA POTABLE Y SANEAMIENTO DE LA COMUNIDAD DE LAS PALMAS, MUNICIPIO DE PUERTO CORTÉS, DEPARTAMENTO DE CORTÉS, contraído a solicitar la Personalidad Jurídica a favor de su representada.
+
+ANTECEDENTE DE HECHO
+
+En fecha quince de junio del año dos mil veintiuno, compareció ante esta Secretaría de Estado, la Abogada ROSA ISBELA SANTOS AGUILAR, actuando en su condición de Apoderada Legal de la JUNTA ADMINISTRADORA DE AGUA POTABLE Y SANEAMIENTO DE LA COMUNIDAD DE LAS PALMAS, MUNICIPIO DE PUERTO CORTÉS, DEPARTAMENTO DE CORTÉS, a solicitar la Personalidad a favor de su representada MOTIVACIÓN FÁCTICA Y JURÍDICA
+
+PRIMERO: Resulta que en el caso que nos ocupa, la petición formulada por el impetrante, esta contraída a solicitar la Personalidad jurídica, de la JUNTA ADMINISTRADORA DE AGUA POTABLE Y SANEAMIENTO DE LA COMUNIDAD DE LAS PALMAS, MUNICIPIO DE DIARIO OFICIAL DE LA REPÚBLICA DE HONDURAS DECANO DE LA PRENSA HONDUREÑA PARA MEJOR SEGURIDAD DE SUS PUBLICACIONES EDIS ANTONIO MONCADA Gerente General JORGE ALBERTO RICO SALINAS Coordinador y Supervisor EMPRESA NACIONAL DE ARTES GRÁFICAS E.N.A.G.
 
 Colonia MirafIores Teléfono/Fax: Gerencia 2230-2520, 2230-1821 Administración: 2230-3026 CENTRO CÍVICO GUBERNAMENTAL PUERTO CORTÉS, DEPARTAMENTO DE CORTÉS, para lo cual, acompañó los documentos que se requieren para casos como el indicado y que a nuestro juicio, justifican la petición por él formulada.
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 614-2021"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA - DINAF"
 gaceta_numero: 35774
 gaceta_fecha: "2021-11-17"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35774 (2021-11-17)|La Gaceta 35774]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35774 (2021-11-17) - Procedimiento de empresas en Zona Libre +2|La Gaceta 35774]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdo No. 614-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211117-35774/download"
@@ -21,7 +21,7 @@ huella: "d7808b4486fef1b1"
 | Tipo de acto | Acuerdo |
 | Número | 614-2021 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA - DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35774 (2021-11-17)\|La Gaceta 35774]] del 2021-11-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35774 (2021-11-17) - Procedimiento de empresas en Zona Libre +2\|La Gaceta 35774]] del 2021-11-17 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdo No. 614-2021 |
 

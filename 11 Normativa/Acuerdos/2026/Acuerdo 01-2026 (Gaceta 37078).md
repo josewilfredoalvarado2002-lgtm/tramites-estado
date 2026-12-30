@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. 01/2026"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 37078
 gaceta_fecha: "2026-02-24"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37078 (2026-02-24)|La Gaceta 37078]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37078 (2026-02-24) - Reforma Reglamento Negociación de Divisas|La Gaceta 37078]]"
 paginas: "A. 1 - 44"
 sumario: "Certificación, Acuerdo No. 01/2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260224-37078/download"
@@ -21,7 +21,7 @@ huella: "62da235ac1d94a53"
 | Tipo de acto | Acuerdo |
 | Número | 01/2026 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37078 (2026-02-24)\|La Gaceta 37078]] del 2026-02-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37078 (2026-02-24) - Reforma Reglamento Negociación de Divisas\|La Gaceta 37078]] del 2026-02-24 |
 | Páginas | A. 1 - 44 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo No. 01/2026 |
 

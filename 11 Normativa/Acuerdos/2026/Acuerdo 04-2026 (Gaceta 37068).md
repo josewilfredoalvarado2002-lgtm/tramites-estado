@@ -6,12 +6,12 @@ titulo: "ACUERDO CREE No. 04-2026"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 37068
 gaceta_fecha: "2026-02-12"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37068 (2026-02-12)|La Gaceta 37068]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37068 (2026-02-12) - Ley Especial de Emergencia Vial +12|La Gaceta 37068]]"
 paginas: "A. 18 - 25"
 sumario: "Acuerdos Nos. CREE-04-2026, CREE-07-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260212-37068/download"
-extraido: "2026-11-09"
-huella: "64924074b3ac57a7"
+extraido: "2026-12-28"
+huella: "a46f6c299c75a3f2"
 ---
 <!-- portal:inicio -->
 # ACUERDO CREE No. 04-2026
@@ -21,7 +21,7 @@ huella: "64924074b3ac57a7"
 | Tipo de acto | Acuerdo |
 | Número | 04-2026 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37068 (2026-02-12)\|La Gaceta 37068]] del 2026-02-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37068 (2026-02-12) - Ley Especial de Emergencia Vial +12\|La Gaceta 37068]] del 2026-02-12 |
 | Páginas | A. 18 - 25 |
 | Según el sumario de La Gaceta | Acuerdos Nos. CREE-04-2026, CREE-07-2026 |
 
@@ -109,6 +109,10 @@ Expresado en Lempiras / kWh.
 
 ∆IPC: Variación porcentual del IPC, publicado por el Banco Central de Honduras, entre el período t- 1 y t, de acuerdo con lo definido anteriormente.
 
+𝐶𝐶𝑀𝑀௧
+
+ாൌ𝐶𝐶𝑀𝑀௧ିଵ Cargos de Energía (Generación):
+
 Para calcular el promedio ponderado del precio del combustible se aplicará la siguiente fórmula:
 
 𝑃𝑃𝐶𝐶௧ൌ∑𝑃𝑃𝑃𝑃𝑃𝑃𝑛𝑛௜,௧∗ ௡ ௜
@@ -153,6 +157,10 @@ CMPGt-1: Cargo máximo autorizado de Potencia Generada para el trimestre t-1.
 
 Cargos de Potencia Distribución:
 
+𝐶𝐶𝑀𝑀௧
+
+௉ಸൌ𝐶𝐶𝑀𝑀௧ିଵ Cargos de Potencia Generación:
+
 ௉ವ∗ሺ1 ൅∆𝐼𝐼𝐼𝐼𝐼𝐼ሻ∗ሺ1 െܨܽܿ ݐ݋ݎ 𝑋𝑋஽ሻ Donde:
 
 CMPDt: Cargo máximo autorizado de Potencia Distribución para el trimestre t.
@@ -165,7 +173,9 @@ Factor XD: Factor de Eficiencia de los costos de distribución. Para este este C
 
 Cargos Energizados de Distribución:
 
-ாವ∗ሺ1 ൅∆𝐼𝐼𝐼𝐼𝐼𝐼ሻ∗ሺ1 െܨܽܿ ݐ݋ݎ 𝑋𝑋஽ሻ Donde:
+𝐶𝐶𝑀𝑀௧
+
+௉ವൌ𝐶𝐶𝑀𝑀௧ିଵ ாವ∗ሺ1 ൅∆𝐼𝐼𝐼𝐼𝐼𝐼ሻ∗ሺ1 െܨܽܿ ݐ݋ݎ 𝑋𝑋஽ሻ Donde:
 
 CMEDt: Cargo máximo autorizado energizado de Distribución para el trimestre t.
 
@@ -177,7 +187,9 @@ Factor XD: Factor de Eficiencia de los costos de distribución. Para este este C
 
 Cargos de Pérdidas de Energía:
 
-௉ா∗ሺߙ∗ሺ1 ൅∆𝑃𝑃𝑃𝑃ሻ൅ߚ∗ሺ1 ൅∆𝐼𝐼𝐼𝐼𝐼𝐼ሻሻ ∗ሺ1 െܨܽܿ ݐ݋ݎ 𝑋𝑋௉ாሻ Donde:
+𝐶𝐶𝑀𝑀௧
+
+ாವൌ𝐶𝐶𝑀𝑀௧ିଵ ௉ா∗ሺߙ∗ሺ1 ൅∆𝑃𝑃𝑃𝑃ሻ൅ߚ∗ሺ1 ൅∆𝐼𝐼𝐼𝐼𝐼𝐼ሻሻ ∗ሺ1 െܨܽܿ ݐ݋ݎ 𝑋𝑋௉ாሻ Donde:
 
 CMPEt: Cargo máximo autorizado de Pérdidas de Energía para el trimestre t.
 
@@ -189,13 +201,17 @@ Factor XPE: Factor de Eficiencia de las pérdidas de energía. Para este este Ci
 
 Cargos de Pérdidas de Potencia:
 
-௉௉∗ሺ1 ൅∆𝐼𝐼𝐼𝐼𝐼𝐼ሻ∗ሺ1 െܨܽܿ ݐ݋ݎ 𝑋𝑋௉௉ሻ Donde:
+𝐶𝐶𝑀𝑀௧
+
+௉ாൌ𝐶𝐶𝑀𝑀௧ିଵ ௉௉∗ሺ1 ൅∆𝐼𝐼𝐼𝐼𝐼𝐼ሻ∗ሺ1 െܨܽܿ ݐ݋ݎ 𝑋𝑋௉௉ሻ Donde:
 
 CMPP t: Cargo máximo autorizado de Pérdidas de Potencia para el trimestre t.
 
 CMPPt-1: Cargo máximo autorizado de Pérdidas de Potencia para el trimestre t-1.
 
-∆IPC: Variación porcentual del IPC, publicado por el Banco Central de Honduras, entre el período t- 1 y t, de acuerdo con lo definido anteriormente.
+𝐶𝐶𝑀𝑀௧
+
+௉௉ൌ𝐶𝐶𝑀𝑀௧ିଵ ∆IPC: Variación porcentual del IPC, publicado por el Banco Central de Honduras, entre el período t- 1 y t, de acuerdo con lo definido anteriormente.
 
 Factor XPP: Factor de Eficiencia de las pérdidas de potencia. Para este este Ciclo Tarifario este factor es igual a cero.
 
@@ -211,7 +227,9 @@ CMCt-1: Cargo máximo autorizado de Comercialización para el trimestre t-1.
 
 Factor XC: Factor de Eficiencia de los costos comerciales. Para este este Ciclo Tarifario este factor es igual a cero.
 
-Para cada ciclo tarifario la Comisión Reguladora de Energía Eléctrica (CREE) podrá aplicar un Factor X de eficiencia que tomará en consideración la tendencia prevista del incremento de eficiencia operativa a lo largo del Ciclo Tarifario. El factor X se mantendrá inalterado durante todo el Ciclo Tarifario.
+𝐶𝐶𝑀𝑀௧
+
+஼ൌ𝐶𝐶𝑀𝑀௧ିଵ Para cada ciclo tarifario la Comisión Reguladora de Energía Eléctrica (CREE) podrá aplicar un Factor X de eficiencia que tomará en consideración la tendencia prevista del incremento de eficiencia operativa a lo largo del Ciclo Tarifario. El factor X se mantendrá inalterado durante todo el Ciclo Tarifario.
 
 Costo Base de Generación:
 

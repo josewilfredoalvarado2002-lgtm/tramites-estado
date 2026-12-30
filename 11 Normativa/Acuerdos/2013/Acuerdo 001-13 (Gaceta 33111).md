@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-13"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33111
 gaceta_fecha: "2013-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33111 (2013-04-29)|La Gaceta 33111]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33111 (2013-04-29) - Reglamento de Becas para Empleados Públicos +2|La Gaceta 33111]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo No. 001-13."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130429-33111/download"
@@ -21,7 +21,7 @@ huella: "f183a5547c22875a"
 | Tipo de acto | Acuerdo |
 | Número | 001-13 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33111 (2013-04-29)\|La Gaceta 33111]] del 2013-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33111 (2013-04-29) - Reglamento de Becas para Empleados Públicos +2\|La Gaceta 33111]] del 2013-04-29 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 001-13. |
 

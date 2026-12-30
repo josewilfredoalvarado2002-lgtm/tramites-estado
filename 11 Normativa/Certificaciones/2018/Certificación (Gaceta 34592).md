@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34592
 gaceta_fecha: "2018-03-14"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34592 (2018-03-14)|La Gaceta 34592]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34592 (2018-03-14) - Supervisión libramiento Zamorano-Güinope +1|La Gaceta 34592]]"
 paginas: "A. 10 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180314-34592/download"
@@ -21,7 +21,7 @@ huella: "fe3f5f1350f3a45d"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34592 (2018-03-14)\|La Gaceta 34592]] del 2018-03-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34592 (2018-03-14) - Supervisión libramiento Zamorano-Güinope +1\|La Gaceta 34592]] del 2018-03-14 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No.3-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32769
 gaceta_fecha: "2012-03-10"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32769 (2012-03-10)|La Gaceta 32769]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32769 (2012-03-10) - Préstamo a la Municipalidad de Copán Ruinas +1|La Gaceta 32769]]"
 paginas: "A. 2 - 12"
 sumario: "Decretos Nos: 264-2011, 3-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120310-32769/download"
@@ -21,7 +21,7 @@ huella: "1dbec4b302b59287"
 | Tipo de acto | Decreto |
 | Número | 3-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32769 (2012-03-10)\|La Gaceta 32769]] del 2012-03-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32769 (2012-03-10) - Préstamo a la Municipalidad de Copán Ruinas +1\|La Gaceta 32769]] del 2012-03-10 |
 | Páginas | A. 2 - 12 |
 | Según el sumario de La Gaceta | Decretos Nos: 264-2011, 3-2012. |
 

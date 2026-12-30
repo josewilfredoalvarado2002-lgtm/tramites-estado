@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 04-2025"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36743
 gaceta_fecha: "2025-01-18"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36743 (2025-01-18)|La Gaceta 36743]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36743 (2025-01-18) - Subsidio a gasolina y diésel|La Gaceta 36743]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número PCM 04-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250118-36743/download"
@@ -21,7 +21,7 @@ huella: "9b82d3b7e8b8d4d1"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36743 (2025-01-18)\|La Gaceta 36743]] del 2025-01-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36743 (2025-01-18) - Subsidio a gasolina y diésel\|La Gaceta 36743]] del 2025-01-18 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 04-2025 |
 

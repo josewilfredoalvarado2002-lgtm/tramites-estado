@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "574-2016"
 titulo: "ACUERDO No. 574-2016"
-emisor: "Secretaría de Derechos Gobernación y Descentralización"
+emisor: "SECRETARÍA DE DERECHOS,HUMANOS, JUSTICIA GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34287
 gaceta_fecha: "2017-03-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34287 (2017-03-11)|La Gaceta 34287]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34287 (2017-03-11) - Reglamento de Observación Electoral +9|La Gaceta 34287]]"
 paginas: "A. 4"
 sumario: "Acuerdos Nos. 565-2016, 572-2016, 573-2016, 574-2016, 578-2016, 584-2016, 586-A-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170311-34287/download"
-extraido: "2026-11-15"
-huella: "a556db33768f9452"
+extraido: "2026-12-28"
+huella: "9a14bee9db935221"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 574-2016
@@ -20,8 +20,8 @@ huella: "a556db33768f9452"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 574-2016 |
-| Emisor | Secretaría de Derechos Gobernación y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34287 (2017-03-11)\|La Gaceta 34287]] del 2017-03-11 |
+| Emisor | SECRETARÍA DE DERECHOS,HUMANOS, JUSTICIA GOBERNACIÓN Y DESCENTRALIZACIÓN |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34287 (2017-03-11) - Reglamento de Observación Electoral +9\|La Gaceta 34287]] del 2017-03-11 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 565-2016, 572-2016, 573-2016, 574-2016, 578-2016, 584-2016, 586-A-2016 |
 
@@ -45,7 +45,7 @@ Secretario de Estado
 
 RICARDO ALFREDO MONTES NÁJERA
 
-Secretario General Gobernación y Descentralización
+Secretario General Secretaría de Derechos Humanos, Justicia, Gobernación y Descentralización
 
 ## Fuente
 

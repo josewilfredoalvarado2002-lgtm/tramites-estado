@@ -6,7 +6,7 @@ titulo: "ACUERDO STSS-350-2019"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 35183
 gaceta_fecha: "2020-02-24"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35183 (2020-02-24)|La Gaceta 35183]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35183 (2020-02-24) - Reglamento Ley de Inspección de Trabajo +1|La Gaceta 35183]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo STSS-350-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200224-35183/download"
@@ -21,7 +21,7 @@ huella: "d1bbf12086568479"
 | Tipo de acto | Acuerdo |
 | Número | STSS-350-2019 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35183 (2020-02-24)\|La Gaceta 35183]] del 2020-02-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35183 (2020-02-24) - Reglamento Ley de Inspección de Trabajo +1\|La Gaceta 35183]] del 2020-02-24 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo STSS-350-2019 |
 

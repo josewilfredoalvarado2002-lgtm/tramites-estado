@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 70-2026"
 emisor: "PROGRAMA NACIONAL DE DESARROLLO RURAL Y URBANO SOSTENIBLE (PRONADERS)"
 gaceta_numero: 37257
 gaceta_fecha: "2026-09-28"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37257 (2026-09-28)|La Gaceta 37257]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37257 (2026-09-28) - Derogación Manual Operativo de PRONADERS|La Gaceta 37257]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo No. 70-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260928-37257/download"
@@ -21,7 +21,7 @@ huella: "1e09f16dd7fba497"
 | Tipo de acto | Acuerdo |
 | Número | 70-2026 |
 | Emisor | PROGRAMA NACIONAL DE DESARROLLO RURAL Y URBANO SOSTENIBLE (PRONADERS) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37257 (2026-09-28)\|La Gaceta 37257]] del 2026-09-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37257 (2026-09-28) - Derogación Manual Operativo de PRONADERS\|La Gaceta 37257]] del 2026-09-28 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 70-2026 |
 

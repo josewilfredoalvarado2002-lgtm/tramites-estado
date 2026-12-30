@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-047-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35018
 gaceta_fecha: "2019-08-09"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35018 (2019-08-09)|La Gaceta 35018]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35018 (2019-08-09) - Ley de Reducción de Derechos de Emisión +2|La Gaceta 35018]]"
 paginas: "A. 67 - 72"
 sumario: "Decretos Nos. 8-2015 y 60-2019; PODER EJECUTIVO: Decreto Ejecutivo Número PCM-047-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190809-35018/download"
@@ -21,7 +21,7 @@ huella: "d519ee99418e5ac3"
 | Tipo de acto | Decreto |
 | Número | PCM-047-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35018 (2019-08-09)\|La Gaceta 35018]] del 2019-08-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35018 (2019-08-09) - Ley de Reducción de Derechos de Emisión +2\|La Gaceta 35018]] del 2019-08-09 |
 | Páginas | A. 67 - 72 |
 | Según el sumario de La Gaceta | Decretos Nos. 8-2015 y 60-2019; PODER EJECUTIVO: Decreto Ejecutivo Número PCM-047-2019 |
 

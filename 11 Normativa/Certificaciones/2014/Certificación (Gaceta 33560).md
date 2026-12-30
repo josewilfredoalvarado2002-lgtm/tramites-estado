@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33560
 gaceta_fecha: "2014-10-20"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33560 (2014-10-20)|La Gaceta 33560]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33560 (2014-10-20) - Emergencia en diez departamentos +1|La Gaceta 33560]]"
 paginas: "A. 3 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141020-33560/download"
@@ -21,7 +21,7 @@ huella: "41ce92763bbd5e5c"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33560 (2014-10-20)\|La Gaceta 33560]] del 2014-10-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33560 (2014-10-20) - Emergencia en diez departamentos +1\|La Gaceta 33560]] del 2014-10-20 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

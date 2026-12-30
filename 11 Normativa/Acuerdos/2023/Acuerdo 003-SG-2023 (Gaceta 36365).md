@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 003-SG-2023"
 emisor: "Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 36365
 gaceta_fecha: "2023-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36365 (2023-10-24)|La Gaceta 36365]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36365 (2023-10-24) - Normas de Cierre Contable 2023 +1|La Gaceta 36365]]"
 paginas: "A. 17 - 20"
 sumario: "Acuerdo No. 003-SG-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231024-36365/download"
@@ -21,7 +21,7 @@ huella: "54f9a33132ea21ec"
 | Tipo de acto | Acuerdo |
 | Número | 003-SG-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36365 (2023-10-24)\|La Gaceta 36365]] del 2023-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36365 (2023-10-24) - Normas de Cierre Contable 2023 +1\|La Gaceta 36365]] del 2023-10-24 |
 | Páginas | A. 17 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 003-SG-2023 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 35097
 gaceta_fecha: "2019-11-13"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35097 (2019-11-13)|La Gaceta 35097]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35097 (2019-11-13) - Inscripción de vehículos no autopropulsados|La Gaceta 35097]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación del Acuerdo No. CD-IP-009-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191113-35097/download"
@@ -21,7 +21,7 @@ huella: "8c46eff558e363b5"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35097 (2019-11-13)\|La Gaceta 35097]] del 2019-11-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35097 (2019-11-13) - Inscripción de vehículos no autopropulsados\|La Gaceta 35097]] del 2019-11-13 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación del Acuerdo No. CD-IP-009-2019 |
 

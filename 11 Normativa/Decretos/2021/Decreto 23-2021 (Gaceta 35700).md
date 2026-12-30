@@ -6,7 +6,7 @@ titulo: "DECRETO No. 23-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35700
 gaceta_fecha: "2021-08-27"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35700 (2021-08-27)|La Gaceta 35700]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35700 (2021-08-27) - Terreno para la Guardia de Honor +2|La Gaceta 35700]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 23-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210827-35700/download"
@@ -21,7 +21,7 @@ huella: "5e9eddb033198dc3"
 | Tipo de acto | Decreto |
 | Número | 23-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35700 (2021-08-27)\|La Gaceta 35700]] del 2021-08-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35700 (2021-08-27) - Terreno para la Guardia de Honor +2\|La Gaceta 35700]] del 2021-08-27 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 23-2021 |
 

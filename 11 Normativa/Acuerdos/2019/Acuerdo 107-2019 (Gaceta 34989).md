@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 107-2019"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34989
 gaceta_fecha: "2019-07-06"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34989 (2019-07-06)|La Gaceta 34989]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34989 (2019-07-06) - Contrato de riego del Valle de Jamastrán +4|La Gaceta 34989]]"
 paginas: "A. 22 - 24"
 sumario: "Acuerdo No. 107-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190706-34989/download"
@@ -21,7 +21,7 @@ huella: "fc3e77edd8ba8323"
 | Tipo de acto | Acuerdo |
 | Número | 107-2019 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34989 (2019-07-06)\|La Gaceta 34989]] del 2019-07-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34989 (2019-07-06) - Contrato de riego del Valle de Jamastrán +4\|La Gaceta 34989]] del 2019-07-06 |
 | Páginas | A. 22 - 24 |
 | Según el sumario de La Gaceta | Acuerdo No. 107-2019 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-49-2025"
 emisor: "Comisión Reguladora de Energía Elétrica CREE"
 gaceta_numero: 36840
 gaceta_fecha: "2025-05-17"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36840 (2025-05-17)|La Gaceta 36840]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36840 (2025-05-17) - Ajuste tarifario de la ENEE (2)|La Gaceta 36840]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos CREE-49-2025, CREE-50-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250517-36840/download"
@@ -21,7 +21,7 @@ huella: "e4d3edd984e02785"
 | Tipo de acto | Acuerdo |
 | Número | CREE-49-2025 |
 | Emisor | Comisión Reguladora de Energía Elétrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36840 (2025-05-17)\|La Gaceta 36840]] del 2025-05-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36840 (2025-05-17) - Ajuste tarifario de la ENEE (2)\|La Gaceta 36840]] del 2025-05-17 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos CREE-49-2025, CREE-50-2025 |
 

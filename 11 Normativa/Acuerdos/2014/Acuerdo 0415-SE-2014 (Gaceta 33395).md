@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0415-SE-2014"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33395
 gaceta_fecha: "2014-04-02"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33395 (2014-04-02)|La Gaceta 33395]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33395 (2014-04-02) - Integración del FONAC +5|La Gaceta 33395]]"
 paginas: "A. 5 - 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140402-33395/download"
@@ -21,7 +21,7 @@ huella: "00d3fab71cb176c8"
 | Tipo de acto | Acuerdo |
 | Número | 0415-SE-2014 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33395 (2014-04-02)\|La Gaceta 33395]] del 2014-04-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33395 (2014-04-02) - Integración del FONAC +5\|La Gaceta 33395]] del 2014-04-02 |
 | Páginas | A. 5 - 9 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO 54-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35701
 gaceta_fecha: "2021-08-28"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35701 (2021-08-28)|La Gaceta 35701]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35701 (2021-08-28) - Redistribución de recursos del BID +1|La Gaceta 35701]]"
 paginas: "A. 8 - 12"
 sumario: "Decreto No. 54-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210828-35701/download"
@@ -21,7 +21,7 @@ huella: "7272901c6deb7745"
 | Tipo de acto | Decreto |
 | Número | 54-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35701 (2021-08-28)\|La Gaceta 35701]] del 2021-08-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35701 (2021-08-28) - Redistribución de recursos del BID +1\|La Gaceta 35701]] del 2021-08-28 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 54-2021 |
 

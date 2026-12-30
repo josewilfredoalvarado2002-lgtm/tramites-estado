@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 478-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36661
 gaceta_fecha: "2024-10-10"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36661 (2024-10-10)|La Gaceta 36661]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36661 (2024-10-10) - Delegación en Gerente Administrativo +1|La Gaceta 36661]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdos Nos. 486-2024, 478-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241010-36661/download"
@@ -21,7 +21,7 @@ huella: "0b35070eafb6dbf2"
 | Tipo de acto | Acuerdo |
 | Número | 478-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36661 (2024-10-10)\|La Gaceta 36661]] del 2024-10-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36661 (2024-10-10) - Delegación en Gerente Administrativo +1\|La Gaceta 36661]] del 2024-10-10 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 486-2024, 478-2024 |
 

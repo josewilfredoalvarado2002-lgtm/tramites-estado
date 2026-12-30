@@ -6,7 +6,7 @@ titulo: "DECRETO No. 313-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33451
 gaceta_fecha: "2014-06-12"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33451 (2014-06-12)|La Gaceta 33451]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33451 (2014-06-12) - Contrata de aguas Río Blanco +3|La Gaceta 33451]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Nos.: 313-2013, 341-2013, 327-2013 y 343-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140612-33451/download"
@@ -21,7 +21,7 @@ huella: "6f64c21aa83d2045"
 | Tipo de acto | Decreto |
 | Número | 313-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33451 (2014-06-12)\|La Gaceta 33451]] del 2014-06-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33451 (2014-06-12) - Contrata de aguas Río Blanco +3\|La Gaceta 33451]] del 2014-06-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos.: 313-2013, 341-2013, 327-2013 y 343-2013. |
 

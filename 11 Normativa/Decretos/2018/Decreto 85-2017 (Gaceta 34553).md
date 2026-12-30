@@ -6,7 +6,7 @@ titulo: "DECRETO No. 85-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34553
 gaceta_fecha: "2018-01-27"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34553 (2018-01-27)|La Gaceta 34553]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34553 (2018-01-27) - Contrato de energía y aguas nacionales +2|La Gaceta 34553]]"
 paginas: "A. 1 - 14"
 sumario: "Decreto No. 85-2017, 77-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180127-34553/download"
@@ -21,7 +21,7 @@ huella: "4d8538d52f40a687"
 | Tipo de acto | Decreto |
 | Número | 85-2017 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34553 (2018-01-27)\|La Gaceta 34553]] del 2018-01-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34553 (2018-01-27) - Contrato de energía y aguas nacionales +2\|La Gaceta 34553]] del 2018-01-27 |
 | Páginas | A. 1 - 14 |
 | Según el sumario de La Gaceta | Decreto No. 85-2017, 77-2017 |
 

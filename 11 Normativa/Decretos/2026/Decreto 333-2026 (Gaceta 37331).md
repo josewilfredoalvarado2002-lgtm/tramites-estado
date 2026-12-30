@@ -6,7 +6,7 @@ titulo: "DECRETO No. 333-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37331
 gaceta_fecha: "2026-12-28"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37331 (2026-12-28)|La Gaceta 37331]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37331 (2026-12-28) - Subsidio a gasolina y diésel +18|La Gaceta 37331]]"
 paginas: "A. 39 - 41"
 sumario: "Decretos Nos. 259-2026, 286-2026, 312-2026, 316-2026, 322-2026, 325-2026, 326-2026, 328-2026, 330-2026, 331-2026, 332-2026, 333-2026, 334-2026, 335-2026, 336-2026, 338-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261228-37331/download"
@@ -21,7 +21,7 @@ huella: "d3e70c70ac737e3b"
 | Tipo de acto | Decreto |
 | Número | 333-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37331 (2026-12-28)\|La Gaceta 37331]] del 2026-12-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37331 (2026-12-28) - Subsidio a gasolina y diésel +18\|La Gaceta 37331]] del 2026-12-28 |
 | Páginas | A. 39 - 41 |
 | Según el sumario de La Gaceta | Decretos Nos. 259-2026, 286-2026, 312-2026, 316-2026, 322-2026, 325-2026, 326-2026, 328-2026, 330-2026, 331-2026, 332-2026, 333-2026, 334-2026, 335-2026, 336-2026, 338-2026 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 35587
 gaceta_fecha: "2021-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35587 (2021-04-30)|La Gaceta 35587]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35587 (2021-04-30) - Reforma Presupuesto General 2021 +3|La Gaceta 35587]]"
 paginas: "A. 34 - 36"
 sumario: "Certificación del Acuerdo No. CD-IP-015-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210430-35587/download"
@@ -21,7 +21,7 @@ huella: "32184b4b805d6efc"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35587 (2021-04-30)\|La Gaceta 35587]] del 2021-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35587 (2021-04-30) - Reforma Presupuesto General 2021 +3\|La Gaceta 35587]] del 2021-04-30 |
 | Páginas | A. 34 - 36 |
 | Según el sumario de La Gaceta | Certificación del Acuerdo No. CD-IP-015-2019 |
 

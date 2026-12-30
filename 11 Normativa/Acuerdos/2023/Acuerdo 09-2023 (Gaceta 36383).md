@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 09-2023"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE ICF"
 gaceta_numero: 36383
 gaceta_fecha: "2023-11-14"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36383 (2023-11-14)|La Gaceta 36383]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36383 (2023-11-14) - Derogación Acuerdo 002-2021, madera de pino +1|La Gaceta 36383]]"
 paginas: "A. 1 - 34"
 sumario: "Acuerdos Nos. 09-2023, 020-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231114-36383/download"
@@ -21,7 +21,7 @@ huella: "6fb7f9706ac90b29"
 | Tipo de acto | Acuerdo |
 | Número | 09-2023 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36383 (2023-11-14)\|La Gaceta 36383]] del 2023-11-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36383 (2023-11-14) - Derogación Acuerdo 002-2021, madera de pino +1\|La Gaceta 36383]] del 2023-11-14 |
 | Páginas | A. 1 - 34 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 09-2023, 020-2023 |
 

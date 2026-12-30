@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0431"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34215
 gaceta_fecha: "2016-12-17"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34215 (2016-12-17)|La Gaceta 34215]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34215 (2016-12-17) - Reforma Ley de la Marina Mercante +5|La Gaceta 34215]]"
 paginas: "A. 43 - 46"
 sumario: "Acuerdos Nos. 3224, 4525 y 4826; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo No. 00421 yAcuerdo Ejecutivo No. 0431; PODER LEGISLATIVO: Decretos Número 120-2016 y 166-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161217-34215/download"
@@ -21,7 +21,7 @@ huella: "593cccad08e0d04f"
 | Tipo de acto | Acuerdo |
 | Número | 0431 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34215 (2016-12-17)\|La Gaceta 34215]] del 2016-12-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34215 (2016-12-17) - Reforma Ley de la Marina Mercante +5\|La Gaceta 34215]] del 2016-12-17 |
 | Páginas | A. 43 - 46 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 3224, 4525 y 4826; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo No. 00421 yAcuerdo Ejecutivo No. 0431; PODER LEGISLATIVO: Decretos Número 120-2016 y 166-2016. |
 

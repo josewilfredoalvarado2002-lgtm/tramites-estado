@@ -6,12 +6,12 @@ titulo: "ACUERDO DE DELEGACIÓN No. 008-2026"
 emisor: "No consta en la fuente"
 gaceta_numero: 37278
 gaceta_fecha: "2026-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37278 (2026-10-26)|La Gaceta 37278]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37278 (2026-10-26) - Delegaciones del Sistema 911 (7)|La Gaceta 37278]]"
 paginas: "A. 11 - 12"
 sumario: "SISTEMA NACIONAL DE EMERGENCIAS 911Acuerdos Nos. 001-2026, 002-2026, 004-2026, 005-2026, de Delegación 006-2026, 007-2026, de Delegación 008-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261026-37278/download"
-extraido: "2026-11-09"
-huella: "38b45ab08f0d1f42"
+extraido: "2026-12-28"
+huella: "7eb6d25ce3b6e7de"
 ---
 <!-- portal:inicio -->
 # ACUERDO DE DELEGACIÓN No. 008-2026
@@ -21,7 +21,7 @@ huella: "38b45ab08f0d1f42"
 | Tipo de acto | Acuerdo |
 | Número | 008-2026 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37278 (2026-10-26)\|La Gaceta 37278]] del 2026-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37278 (2026-10-26) - Delegaciones del Sistema 911 (7)\|La Gaceta 37278]] del 2026-10-26 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | SISTEMA NACIONAL DE EMERGENCIAS 911Acuerdos Nos. 001-2026, 002-2026, 004-2026, 005-2026, de Delegación 006-2026, 007-2026, de Delegación 008-2026 |
 
@@ -62,6 +62,10 @@ Dado en la Aldea El Ocotal, Tegucigalpa, Municipio del Distrito Central; al vein
 ABG. JOSÉ LEONARDO MEJÍA ESPINAL DIRECTOR NACIONAL
 
 ACUERDO EJECUTIVO N°059-2026 SISTEMA NACIONAL DE EMERGENCIAS NUEVE, UNO, UNO (911) ABG. JOSÉ HERNÁN BATRES RODRÍGUEZ SECRETARIO GENERAL
+
+ACUERDO DE DELEGACIÓN No. 004-2026
+
+SISTEMA NACIONAL DE EMERGENCIAS 911 NUEVE, UNO, UNO, (911)
 
 ## Fuente
 

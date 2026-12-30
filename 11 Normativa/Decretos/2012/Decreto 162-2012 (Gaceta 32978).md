@@ -6,7 +6,7 @@ titulo: "DECRETO No. 162-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32978
 gaceta_fecha: "2012-11-19"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32978 (2012-11-19)|La Gaceta 32978]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32978 (2012-11-19) - Contrato de bacheo CA-4, Santa Rosa de Copán +5|La Gaceta 32978]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto No. 162-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121119-32978/download"
@@ -21,7 +21,7 @@ huella: "46cff645a7887a53"
 | Tipo de acto | Decreto |
 | Número | 162-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32978 (2012-11-19)\|La Gaceta 32978]] del 2012-11-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32978 (2012-11-19) - Contrato de bacheo CA-4, Santa Rosa de Copán +5\|La Gaceta 32978]] del 2012-11-19 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto No. 162-2012. |
 

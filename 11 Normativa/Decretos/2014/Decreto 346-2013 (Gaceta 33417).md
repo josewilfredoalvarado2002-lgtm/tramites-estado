@@ -6,7 +6,7 @@ titulo: "DECRETO No. 346-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33417
 gaceta_fecha: "2014-05-03"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33417 (2014-05-03)|La Gaceta 33417]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33417 (2014-05-03) - Reglamento de la Ley del Voluntariado +3|La Gaceta 33417]]"
 paginas: "A. 1 - 11"
 sumario: "PODER LEGISLATIVO346-2013 Decreta: Aprobar en todas y cada una de sus partes el ADDENDUM No. 1 AL CONVENIO DE CONCESIÓN PARA LA PRESTACIÓN DEL SERVICIO DE TELEFONÍA MÓVIL CELULAR EN LA REPÚBLICA DE HONDURAS."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140503-33417/download"
@@ -21,7 +21,7 @@ huella: "51557e4f7f1ccb00"
 | Tipo de acto | Decreto |
 | Número | 346-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33417 (2014-05-03)\|La Gaceta 33417]] del 2014-05-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33417 (2014-05-03) - Reglamento de la Ley del Voluntariado +3\|La Gaceta 33417]] del 2014-05-03 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO346-2013 Decreta: Aprobar en todas y cada una de sus partes el ADDENDUM No. 1 AL CONVENIO DE CONCESIÓN PARA LA PRESTACIÓN DEL SERVICIO DE TELEFONÍA MÓVIL CELULAR EN LA REPÚBLICA DE HONDURAS. |
 

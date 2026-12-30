@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0006-DGAJTC-2026"
 emisor: "Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 37134
 gaceta_fecha: "2026-05-06"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37134 (2026-05-06)|La Gaceta 37134]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37134 (2026-05-06) - Reglamento Técnico de Cemento Hidráulico +7|La Gaceta 37134]]"
 paginas: "A. 19 - 23"
 sumario: "Acuerdos Ejecutivo No. 0006-DGAJTC-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260506-37134/download"
@@ -21,7 +21,7 @@ huella: "4d09d13df4e257b4"
 | Tipo de acto | Acuerdo |
 | Número | 0006-DGAJTC-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37134 (2026-05-06)\|La Gaceta 37134]] del 2026-05-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37134 (2026-05-06) - Reglamento Técnico de Cemento Hidráulico +7\|La Gaceta 37134]] del 2026-05-06 |
 | Páginas | A. 19 - 23 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivo No. 0006-DGAJTC-2026 |
 

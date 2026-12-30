@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-304-2024"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 36596
 gaceta_fecha: "2024-07-26"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36596 (2024-07-26)|La Gaceta 36596]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36596 (2024-07-26) - Prórroga de Pagos a Cuenta|La Gaceta 36596]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Número SAR-304-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240726-36596/download"
@@ -21,7 +21,7 @@ huella: "ec6f89aca271eac9"
 | Tipo de acto | Acuerdo |
 | Número | SAR-304-2024 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36596 (2024-07-26)\|La Gaceta 36596]] del 2024-07-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36596 (2024-07-26) - Prórroga de Pagos a Cuenta\|La Gaceta 36596]] del 2024-07-26 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número SAR-304-2024 |
 

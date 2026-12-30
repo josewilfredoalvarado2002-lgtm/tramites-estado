@@ -6,12 +6,12 @@ titulo: "ACUERDO EJECUTIVO No. 0812"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32939
 gaceta_fecha: "2012-10-02"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32939 (2012-10-02)|La Gaceta 32939]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32939 (2012-10-02) - Asignación al Despacho Presidencial +7|La Gaceta 32939]]"
 paginas: "A. 5"
 sumario: "Acuerdos Ejecutivos Nos.: 0755-2012, 0775,0810, 0811, y 0812.Acuerdo No. 789.2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121002-32939/download"
-extraido: "2026-11-15"
-huella: "2829ec92ea2eff03"
+extraido: "2026-12-28"
+huella: "d68dd693c4468a8e"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO No. 0812
@@ -21,7 +21,7 @@ huella: "2829ec92ea2eff03"
 | Tipo de acto | Acuerdo |
 | Número | 0812 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32939 (2012-10-02)\|La Gaceta 32939]] del 2012-10-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32939 (2012-10-02) - Asignación al Despacho Presidencial +7\|La Gaceta 32939]] del 2012-10-02 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 0755-2012, 0775,0810, 0811, y 0812.Acuerdo No. 789.2012. |
 
@@ -42,6 +42,8 @@ PRIMERO: Sin perjuicio de lo dispuesto en los Acuerdos 1326 del 01 de septiembre
 SEGUNDO: La delegada es responsable del ejercicio de la función delegada.
 
 TERCERO: Hacer las transcripciones de Ley.
+
+CUARTO: El presente Acuerdo es de ejecución inmediata.
 
 COMUNÍQUESE Y PUBLÍQUESE.
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No.- 063-2018"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34678
 gaceta_fecha: "2018-06-28"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34678 (2018-06-28)|La Gaceta 34678]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34678 (2018-06-28) - Gastos de representación 2018 +7|La Gaceta 34678]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdos Ministeriales Nos. 060-2018,061-2018, 062-2018, 063-2018, 064-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180628-34678/download"
@@ -21,7 +21,7 @@ huella: "c37a952e42f23ff3"
 | Tipo de acto | Acuerdo |
 | Número | 063-2018 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34678 (2018-06-28)\|La Gaceta 34678]] del 2018-06-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34678 (2018-06-28) - Gastos de representación 2018 +7\|La Gaceta 34678]] del 2018-06-28 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 060-2018,061-2018, 062-2018, 063-2018, 064-2018 |
 

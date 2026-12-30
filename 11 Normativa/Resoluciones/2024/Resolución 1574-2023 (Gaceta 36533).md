@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1574-2023"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36533
 gaceta_fecha: "2024-05-14"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36533 (2024-05-14)|La Gaceta 36533]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36533 (2024-05-14) - Personalidad jurídica agua Juticalpa|La Gaceta 36533]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 1574-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240514-36533/download"
@@ -21,7 +21,7 @@ huella: "ba4df737c53c35bb"
 | Tipo de acto | Resolución |
 | Número | 1574-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36533 (2024-05-14)\|La Gaceta 36533]] del 2024-05-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36533 (2024-05-14) - Personalidad jurídica agua Juticalpa\|La Gaceta 36533]] del 2024-05-14 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1574-2023 |
 

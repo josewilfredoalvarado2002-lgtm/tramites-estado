@@ -6,7 +6,7 @@ titulo: "DECRETO No. 142-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32689
 gaceta_fecha: "2011-12-08"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32689 (2011-12-08)|La Gaceta 32689]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32689 (2011-12-08) - Contrato supervisión carretera Amapa-Cortés|La Gaceta 32689]]"
 paginas: "A. 1 - 8"
 sumario: "PODER LEGISLATIVO142-2011 Decreta: Aprobar en todas y cada una de sus partes la MODIFICACIÓN No.2 AL CONTRATO DE SUPERVISIÓN DEL PROYECTO: PAVIMENTACIÓN DE LA CARRETERA AMAPA-SAN ANTONIO DE CORTÉS, DEPARTAMENTO DE CORTÉS."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111208-32689/download"
@@ -21,7 +21,7 @@ huella: "a56d4725c029a63d"
 | Tipo de acto | Decreto |
 | Número | 142-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32689 (2011-12-08)\|La Gaceta 32689]] del 2011-12-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32689 (2011-12-08) - Contrato supervisión carretera Amapa-Cortés\|La Gaceta 32689]] del 2011-12-08 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO142-2011 Decreta: Aprobar en todas y cada una de sus partes la MODIFICACIÓN No.2 AL CONTRATO DE SUPERVISIÓN DEL PROYECTO: PAVIMENTACIÓN DE LA CARRETERA AMAPA-SAN ANTONIO DE CORTÉS, DEPARTAMENTO DE CORTÉS. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 32-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36819
 gaceta_fecha: "2025-04-22"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36819 (2025-04-22)|La Gaceta 36819]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36819 (2025-04-22) - Nombramientos y cancelaciones (5)|La Gaceta 36819]]"
 paginas: "A. 2"
 sumario: "Acuerdos Ejecutivos Nos. 31-2025, 32-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250422-36819/download"
@@ -21,7 +21,7 @@ huella: "0c6b7e07bc00b8c8"
 | Tipo de acto | Acuerdo |
 | Número | 32-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36819 (2025-04-22)\|La Gaceta 36819]] del 2025-04-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36819 (2025-04-22) - Nombramientos y cancelaciones (5)\|La Gaceta 36819]] del 2025-04-22 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 31-2025, 32-2025 |
 

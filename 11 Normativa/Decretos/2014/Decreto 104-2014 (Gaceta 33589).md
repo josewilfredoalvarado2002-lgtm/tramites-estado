@@ -6,7 +6,7 @@ titulo: "DECRETO No. 104-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33589
 gaceta_fecha: "2014-11-24"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33589 (2014-11-24)|La Gaceta 33589]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33589 (2014-11-24) - Ampliación presupuestaria de Defensa +4|La Gaceta 33589]]"
 paginas: "A. 2"
 sumario: "Decretos Nos.: 103-2014, 104-2014,105-2014 y 106-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141124-33589/download"
@@ -21,7 +21,7 @@ huella: "61f9e049e37f7b78"
 | Tipo de acto | Decreto |
 | Número | 104-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33589 (2014-11-24)\|La Gaceta 33589]] del 2014-11-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33589 (2014-11-24) - Ampliación presupuestaria de Defensa +4\|La Gaceta 33589]] del 2014-11-24 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Decretos Nos.: 103-2014, 104-2014,105-2014 y 106-2014. |
 

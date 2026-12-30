@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-028-2022"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 35909
 gaceta_fecha: "2022-04-28"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35909 (2022-04-28)|La Gaceta 35909]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35909 (2022-04-28) - Derogación Ley de Empleo por Hora +2|La Gaceta 35909]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo No. SEN-028-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220428-35909/download"
@@ -21,7 +21,7 @@ huella: "17dc9be0e2332a63"
 | Tipo de acto | Acuerdo |
 | Número | SEN-028-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35909 (2022-04-28)\|La Gaceta 35909]] del 2022-04-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35909 (2022-04-28) - Derogación Ley de Empleo por Hora +2\|La Gaceta 35909]] del 2022-04-28 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. SEN-028-2022 |
 

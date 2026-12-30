@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34022
 gaceta_fecha: "2016-05-02"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34022 (2016-05-02)|La Gaceta 34022]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34022 (2016-05-02) - Personalidad agua El Derrumbo, Lempira|La Gaceta 34022]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160502-34022/download"
@@ -21,7 +21,7 @@ huella: "cce1ceed31d7a640"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34022 (2016-05-02)\|La Gaceta 34022]] del 2016-05-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34022 (2016-05-02) - Personalidad agua El Derrumbo, Lempira\|La Gaceta 34022]] del 2016-05-02 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

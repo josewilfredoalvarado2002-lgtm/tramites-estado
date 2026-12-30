@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 2484"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 33874
 gaceta_fecha: "2015-11-04"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33874 (2015-11-04)|La Gaceta 33874]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33874 (2015-11-04) - Comisión Consultiva de Mejora Regulatoria +2|La Gaceta 33874]]"
 paginas: "A. 2 - 8"
 sumario: "Acuerdos Nos.: 3520 y 2484."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151104-33874/download"
@@ -21,7 +21,7 @@ huella: "8b02699fb12c78a2"
 | Tipo de acto | Acuerdo |
 | Número | 2484 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33874 (2015-11-04)\|La Gaceta 33874]] del 2015-11-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33874 (2015-11-04) - Comisión Consultiva de Mejora Regulatoria +2\|La Gaceta 33874]] del 2015-11-04 |
 | Páginas | A. 2 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 3520 y 2484. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0281-SE-2020"
 emisor: "Secretaría de Educación"
 gaceta_numero: 35306
 gaceta_fecha: "2020-07-07"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35306 (2020-07-07)|La Gaceta 35306]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35306 (2020-07-07) - Lineamientos de evaluación de aprendizajes (2)|La Gaceta 35306]]"
 paginas: "A. 10 - 20"
 sumario: "Acuerdos Nos. 277-SE-2020, 0281-SE-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200707-35306-2/download"
@@ -21,7 +21,7 @@ huella: "53b11c592f13c925"
 | Tipo de acto | Acuerdo |
 | Número | 0281-SE-2020 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35306 (2020-07-07)\|La Gaceta 35306]] del 2020-07-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35306 (2020-07-07) - Lineamientos de evaluación de aprendizajes (2)\|La Gaceta 35306]] del 2020-07-07 |
 | Páginas | A. 10 - 20 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 277-SE-2020, 0281-SE-2020 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-027-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34749
 gaceta_fecha: "2018-09-20"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34749 (2018-09-20)|La Gaceta 34749]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34749 (2018-09-20) - Comisión de Transformación de Educación +3|La Gaceta 34749]]"
 paginas: "A. 5 - 8"
 sumario: "Decreto Ejecutivo número PCM-027-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180920-34749/download"
@@ -21,7 +21,7 @@ huella: "9d096398aed8ac26"
 | Tipo de acto | Decreto |
 | Número | PCM-027-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34749 (2018-09-20)\|La Gaceta 34749]] del 2018-09-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34749 (2018-09-20) - Comisión de Transformación de Educación +3\|La Gaceta 34749]] del 2018-09-20 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-027-2018 |
 

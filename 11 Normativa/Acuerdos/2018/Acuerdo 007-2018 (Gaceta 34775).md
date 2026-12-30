@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 007-2018"
 emisor: "Secretaría de Turismo"
 gaceta_numero: 34775
 gaceta_fecha: "2018-10-23"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34775 (2018-10-23)|La Gaceta 34775]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34775 (2018-10-23) - Cartera de proyectos, telecomunicaciones +5|La Gaceta 34775]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo Ejecutivo número 030-SP-2018; SECRETARÍA DE TURISMO: Acuerdo No. 007-2018; PODER EJECUTIVO: Decreto Ejecutivo número 017-2018Decreto Ejecutivo número 019-2018, 019-A-2018Decreto Ejecutivo número PCM-068-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181023-34775/download"
@@ -21,7 +21,7 @@ huella: "c74047e2c1ac4e88"
 | Tipo de acto | Acuerdo |
 | Número | 007-2018 |
 | Emisor | Secretaría de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34775 (2018-10-23)\|La Gaceta 34775]] del 2018-10-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34775 (2018-10-23) - Cartera de proyectos, telecomunicaciones +5\|La Gaceta 34775]] del 2018-10-23 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 030-SP-2018; SECRETARÍA DE TURISMO: Acuerdo No. 007-2018; PODER EJECUTIVO: Decreto Ejecutivo número 017-2018Decreto Ejecutivo número 019-2018, 019-A-2018Decreto Ejecutivo número PCM-068-2018 |
 

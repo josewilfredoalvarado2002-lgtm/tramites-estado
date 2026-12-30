@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 403-2026"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 37196
 gaceta_fecha: "2026-07-17"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37196 (2026-07-17)|La Gaceta 37196]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37196 (2026-07-17) - Reforma Reglamento Responsabilidad Fiscal +3|La Gaceta 37196]]"
 paginas: "A. 22 - 32"
 sumario: "Acuerdo Número 403-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260717-37196/download"
@@ -21,7 +21,7 @@ huella: "6cde56db5b652942"
 | Tipo de acto | Acuerdo |
 | Número | 403-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37196 (2026-07-17)\|La Gaceta 37196]] del 2026-07-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37196 (2026-07-17) - Reforma Reglamento Responsabilidad Fiscal +3\|La Gaceta 37196]] del 2026-07-17 |
 | Páginas | A. 22 - 32 |
 | Según el sumario de La Gaceta | Acuerdo Número 403-2026 |
 

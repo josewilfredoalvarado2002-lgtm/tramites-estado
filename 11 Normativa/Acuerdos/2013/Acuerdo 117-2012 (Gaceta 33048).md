@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 117-2012"
 emisor: "Secretaría de Estado en el Despacho de Cultura, Artes y Deportes"
 gaceta_numero: 33048
 gaceta_fecha: "2013-02-11"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33048 (2013-02-11)|La Gaceta 33048]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33048 (2013-02-11) - Dirección de Cine y Audiovisuales|La Gaceta 33048]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Número 117-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130211-33048/download"
@@ -21,7 +21,7 @@ huella: "2e70c2fae80a6615"
 | Tipo de acto | Acuerdo |
 | Número | 117-2012 |
 | Emisor | Secretaría de Estado en el Despacho de Cultura, Artes y Deportes |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33048 (2013-02-11)\|La Gaceta 33048]] del 2013-02-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33048 (2013-02-11) - Dirección de Cine y Audiovisuales\|La Gaceta 33048]] del 2013-02-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número 117-2012. |
 

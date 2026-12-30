@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 114-2014"
 emisor: "No consta en la fuente"
 gaceta_numero: 33476
 gaceta_fecha: "2014-07-11"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33476 (2014-07-11)|La Gaceta 33476]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33476 (2014-07-11) - Reforma Decreto 176-2013 +18|La Gaceta 33476]]"
 paginas: "A. 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140711-33476/download"
@@ -21,7 +21,7 @@ huella: "4edc1c3b6387fe5a"
 | Tipo de acto | Acuerdo |
 | Número | 114-2014 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33476 (2014-07-11)\|La Gaceta 33476]] del 2014-07-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33476 (2014-07-11) - Reforma Decreto 176-2013 +18\|La Gaceta 33476]] del 2014-07-11 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

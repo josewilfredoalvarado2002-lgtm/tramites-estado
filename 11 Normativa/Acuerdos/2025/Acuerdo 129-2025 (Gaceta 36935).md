@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 129-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36935
 gaceta_fecha: "2025-09-05"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36935 (2025-09-05)|La Gaceta 36935]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36935 (2025-09-05) - Revocación de delegación, Inquilinato +12|La Gaceta 36935]]"
 paginas: "A. 3"
 sumario: "Acuerdos Ejecutivos Nos. 123-2025,125-2025, 129-2025, 131-2025, 133-2025,135-2025, 136-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250905-36935/download"
@@ -21,7 +21,7 @@ huella: "6a48a23ba008fb9a"
 | Tipo de acto | Acuerdo |
 | Número | 129-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36935 (2025-09-05)\|La Gaceta 36935]] del 2025-09-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36935 (2025-09-05) - Revocación de delegación, Inquilinato +12\|La Gaceta 36935]] del 2025-09-05 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 123-2025,125-2025, 129-2025, 131-2025, 133-2025,135-2025, 136-2025 |
 

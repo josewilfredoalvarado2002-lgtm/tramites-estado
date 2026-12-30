@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 33-2021"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 35612
 gaceta_fecha: "2021-05-28"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35612 (2021-05-28)|La Gaceta 35612]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35612 (2021-05-28) - Levantamiento Catastral de Choluteca +2|La Gaceta 35612]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 33-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210528-35612/download"
@@ -21,7 +21,7 @@ huella: "d2aa5c2e710cf40f"
 | Tipo de acto | Acuerdo |
 | Número | 33-2021 |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35612 (2021-05-28)\|La Gaceta 35612]] del 2021-05-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35612 (2021-05-28) - Levantamiento Catastral de Choluteca +2\|La Gaceta 35612]] del 2021-05-28 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 33-2021 |
 

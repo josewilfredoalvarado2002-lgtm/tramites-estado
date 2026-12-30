@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 488"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34218
 gaceta_fecha: "2016-12-21"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34218 (2016-12-21)|La Gaceta 34218]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34218 (2016-12-21) - Licitación privada del IHTT +3|La Gaceta 34218]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ejecutivo número 057-2016; SECRETARÍA DE FINANZAS: Acuerdo Ejecutivo número 488Acuerdo Número: 528; COPRISAO"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161221-34218/download"
@@ -21,7 +21,7 @@ huella: "2dd7af06ff594819"
 | Tipo de acto | Acuerdo |
 | Número | 488 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34218 (2016-12-21)\|La Gaceta 34218]] del 2016-12-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34218 (2016-12-21) - Licitación privada del IHTT +3\|La Gaceta 34218]] del 2016-12-21 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 057-2016; SECRETARÍA DE FINANZAS: Acuerdo Ejecutivo número 488Acuerdo Número: 528; COPRISAO |
 

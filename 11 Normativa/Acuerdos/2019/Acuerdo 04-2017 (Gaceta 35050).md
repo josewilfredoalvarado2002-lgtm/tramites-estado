@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 04-2017"
 emisor: "Presidencia"
 gaceta_numero: 35050
 gaceta_fecha: "2019-09-16"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35050 (2019-09-16)|La Gaceta 35050]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35050 (2019-09-16) - Reforma Decreto Ejecutivo 007-2019 +5|La Gaceta 35050]]"
 paginas: "A. 7"
 sumario: "Acuerdo No. 04-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190916-35050/download"
@@ -21,7 +21,7 @@ huella: "9abcaa3936799a44"
 | Tipo de acto | Acuerdo |
 | Número | 04-2017 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35050 (2019-09-16)\|La Gaceta 35050]] del 2019-09-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35050 (2019-09-16) - Reforma Decreto Ejecutivo 007-2019 +5\|La Gaceta 35050]] del 2019-09-16 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdo No. 04-2017 |
 

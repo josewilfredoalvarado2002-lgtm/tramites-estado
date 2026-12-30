@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-039-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35023
 gaceta_fecha: "2019-08-15"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35023 (2019-08-15)|La Gaceta 35023]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35023 (2019-08-15) - Programa Con Chamba Vivís Mejor +4|La Gaceta 35023]]"
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190815-35023/download"
@@ -21,7 +21,7 @@ huella: "2a877c37c56d5a6c"
 | Tipo de acto | Decreto |
 | Número | PCM-039-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35023 (2019-08-15)\|La Gaceta 35023]] del 2019-08-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35023 (2019-08-15) - Programa Con Chamba Vivís Mejor +4\|La Gaceta 35023]] del 2019-08-15 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

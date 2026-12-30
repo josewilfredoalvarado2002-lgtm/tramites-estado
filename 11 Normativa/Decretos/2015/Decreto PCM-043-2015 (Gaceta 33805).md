@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-043-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33805
 gaceta_fecha: "2015-08-12"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33805 (2015-08-12)|La Gaceta 33805]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33805 (2015-08-12) - Reforma Reglamento Declaración Conjunta +7|La Gaceta 33805]]"
 paginas: "A. 5 - 7"
 sumario: "Acuerdo Ejecutivo Número 026-A-SP-2015. Decretos Ejecutivos Números:PCM-042-2015, PCM-043-2015; PCM-044-2015, PCM-045-2015; y, PCM-051-2015. A.2-10"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150812-33805/download"
@@ -21,7 +21,7 @@ huella: "cdce46497dea98c9"
 | Tipo de acto | Decreto |
 | Número | PCM-043-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33805 (2015-08-12)\|La Gaceta 33805]] del 2015-08-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33805 (2015-08-12) - Reforma Reglamento Declaración Conjunta +7\|La Gaceta 33805]] del 2015-08-12 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 026-A-SP-2015. Decretos Ejecutivos Números:PCM-042-2015, PCM-043-2015; PCM-044-2015, PCM-045-2015; y, PCM-051-2015. A.2-10 |
 

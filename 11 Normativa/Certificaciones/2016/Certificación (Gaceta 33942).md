@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Certificación"
 numero: "No consta en la fuente"
 titulo: "CERTIFICACIÓN"
-emisor: "Secretaría de Derechos Gobernación y Descentralización"
+emisor: "No consta en la fuente"
 gaceta_numero: 33942
 gaceta_fecha: "2016-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33942 (2016-01-25)|La Gaceta 33942]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33942 (2016-01-25) - Reforma Código Penal, artículo 332 +1|La Gaceta 33942]]"
 paginas: "A. 5 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160125-33942/download"
-extraido: "2026-11-15"
-huella: "58cf67bd59a3e0ae"
+extraido: "2026-12-28"
+huella: "7fd85016832d5c52"
 ---
 <!-- portal:inicio -->
 # CERTIFICACIÓN
@@ -20,8 +20,8 @@ huella: "58cf67bd59a3e0ae"
 | --- | --- |
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
-| Emisor | Secretaría de Derechos Gobernación y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33942 (2016-01-25)\|La Gaceta 33942]] del 2016-01-25 |
+| Emisor | No consta en la fuente |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33942 (2016-01-25) - Reforma Código Penal, artículo 332 +1\|La Gaceta 33942]] del 2016-01-25 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
@@ -43,7 +43,7 @@ CONSIDERANDO: Que la JUNTA ADMINISTRADORA DE AGUA POTABLE Y SANEAMIENTO DE LA CO
 
 CONSIDERANDO: Que el Presidente de la República emitió el Decreto Ejecutivo No. 002-2002 de fecha veintiocho de enero del año dos mil dos, por el que delega al Secretario de Estado en los Despachos de Gobernación y Justicia, competencia específica para la emisión de este acto administrativo de conformidad con los Artículos 16, 116, 119, 120 y 122 de la Ley General de la Administración Pública, Artículos.
 
-CONSIDERANDO: Que mediante Acuerdo Ejecutivo No. 03-A-2014 de fecha 24 de enero de 2014, se nombró al ciudadano RIGOBERTO CHANG CASTILLO, como
+CONSIDERANDO: Que mediante Acuerdo Ejecutivo No. 03-A-2014 de fecha 24 de enero de 2014, se nombró al ciudadano RIGOBERTO CHANG CASTILLO, como Secretario de Estado en los Despachos de Derechos Humanos, Justicia, Gobernación y Descentralización.
 
 POR TANTO: EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN, en uso de sus facultades y en aplicación a lo establecido en los Artículos 245, numeral 40 de la Constitución de la República, 56 y 58 del Código Civil, 29 reformado mediante Decreto 266-2013, publicado en el Diario Oficial La Gaceta, en fecha 23 de enero de 2014, 18 de la Ley Marco del Sector Agua Potable y Saneamiento, 34, 35, 36, 37, 38 y 39, del Reglamento General de la Ley Marco del Sector de Agua Potable y Saneamiento, 24, 25 y 83, de la Ley de Procedimiento Administrativo.
 

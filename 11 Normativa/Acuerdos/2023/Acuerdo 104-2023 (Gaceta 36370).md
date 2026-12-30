@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 104-2023"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36370
 gaceta_fecha: "2023-10-30"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36370 (2023-10-30)|La Gaceta 36370]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36370 (2023-10-30) - Ley de Transacciones de Carbono Forestal +2|La Gaceta 36370]]"
 paginas: "A. 17 - 20"
 sumario: "Acuerdo Ministerial No. 104-2023Acuerdo Ministerial No. 110-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231030-36370/download"
@@ -21,7 +21,7 @@ huella: "320fc4f7abb38391"
 | Tipo de acto | Acuerdo |
 | Número | 104-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36370 (2023-10-30)\|La Gaceta 36370]] del 2023-10-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36370 (2023-10-30) - Ley de Transacciones de Carbono Forestal +2\|La Gaceta 36370]] del 2023-10-30 |
 | Páginas | A. 17 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 104-2023Acuerdo Ministerial No. 110-2023 |
 

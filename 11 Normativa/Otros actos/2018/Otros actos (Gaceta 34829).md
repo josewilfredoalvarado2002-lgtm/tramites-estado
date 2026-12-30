@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34829
 gaceta_fecha: "2018-12-26"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34829 (2018-12-26)|La Gaceta 34829]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34829 (2018-12-26) - Reglamento de Estructura Orgánica de ARSA +1|La Gaceta 34829]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181226-34829/download"
-extraido: "2026-11-15"
-huella: "e20d6f4989d461d1"
+extraido: "2026-12-28"
+huella: "925376a0b5ea18dc"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,11 +21,13 @@ huella: "e20d6f4989d461d1"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34829 (2018-12-26)\|La Gaceta 34829]] del 2018-12-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34829 (2018-12-26) - Reglamento de Estructura Orgánica de ARSA +1\|La Gaceta 34829]] del 2018-12-26 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
+
+Secretaría de Finanzas
 
 ACUERDO NÚMERO: 841-2018
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-082-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33956
 gaceta_fecha: "2016-02-10"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33956 (2016-02-10)|La Gaceta 33956]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33956 (2016-02-10) - Supresión de la DEI +3|La Gaceta 33956]]"
 paginas: "A. 3 - 5"
 sumario: "Decretos Nos. PCM-082-2015 y PCM-083-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160210-33956/download"
@@ -21,7 +21,7 @@ huella: "954070a542db06ba"
 | Tipo de acto | Decreto |
 | Número | PCM-082-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33956 (2016-02-10)\|La Gaceta 33956]] del 2016-02-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33956 (2016-02-10) - Supresión de la DEI +3\|La Gaceta 33956]] del 2016-02-10 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | Decretos Nos. PCM-082-2015 y PCM-083-2015 |
 

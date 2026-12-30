@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 179-2020"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35150
 gaceta_fecha: "2020-01-16"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35150 (2020-01-16)|La Gaceta 35150]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35150 (2020-01-16) - Delegaciones (2)|La Gaceta 35150]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 179-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200116-35150/download"
@@ -21,7 +21,7 @@ huella: "553fce34b1c78af9"
 | Tipo de acto | Acuerdo |
 | Número | 179-2020 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35150 (2020-01-16)\|La Gaceta 35150]] del 2020-01-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35150 (2020-01-16) - Delegaciones (2)\|La Gaceta 35150]] del 2020-01-16 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 179-2020 |
 

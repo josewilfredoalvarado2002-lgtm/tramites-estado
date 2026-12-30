@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0387"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34136
 gaceta_fecha: "2016-09-12"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34136 (2016-09-12)|La Gaceta 34136]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34136 (2016-09-12) - Reglamento Código Protección de Buques +1|La Gaceta 34136]]"
 paginas: "A. 3 - 20"
 sumario: "Acuerdo Ejecutivo No. 0387"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160912-34136/download"
@@ -21,7 +21,7 @@ huella: "4b71b601f661bef2"
 | Tipo de acto | Acuerdo |
 | Número | 0387 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34136 (2016-09-12)\|La Gaceta 34136]] del 2016-09-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34136 (2016-09-12) - Reglamento Código Protección de Buques +1\|La Gaceta 34136]] del 2016-09-12 |
 | Páginas | A. 3 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 0387 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0831"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33005
 gaceta_fecha: "2012-12-20"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33005 (2012-12-20)|La Gaceta 33005]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33005 (2012-12-20) - Autorización a la Procuradora, casación +1|La Gaceta 33005]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 0831.SECRETARÍA DE ESTADO EN LOSDESPACHOS DEL INTERIOR YPOBLACIÓN: Acuerdo No. 512-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121220-33005/download"
@@ -21,7 +21,7 @@ huella: "36042e91bcc452e0"
 | Tipo de acto | Acuerdo |
 | Número | 0831 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33005 (2012-12-20)\|La Gaceta 33005]] del 2012-12-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33005 (2012-12-20) - Autorización a la Procuradora, casación +1\|La Gaceta 33005]] del 2012-12-20 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 0831.SECRETARÍA DE ESTADO EN LOSDESPACHOS DEL INTERIOR YPOBLACIÓN: Acuerdo No. 512-2011. |
 

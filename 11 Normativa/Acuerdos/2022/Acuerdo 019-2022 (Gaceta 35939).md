@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 019-2022"
 emisor: "Instituto Nacional de Conservación Forestal ICF"
 gaceta_numero: 35939
 gaceta_fecha: "2022-06-02"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35939 (2022-06-02)|La Gaceta 35939]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35939 (2022-06-02) - Acuerdo de la Unión Aduanera 02-2022 +2|La Gaceta 35939]]"
 paginas: "A. 4 - 32"
 sumario: "Acuerdo Número 019-2022,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220602-35939/download"
@@ -21,7 +21,7 @@ huella: "cea50bbfedcd2f77"
 | Tipo de acto | Acuerdo |
 | Número | 019-2022 |
 | Emisor | Instituto Nacional de Conservación Forestal ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35939 (2022-06-02)\|La Gaceta 35939]] del 2022-06-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35939 (2022-06-02) - Acuerdo de la Unión Aduanera 02-2022 +2\|La Gaceta 35939]] del 2022-06-02 |
 | Páginas | A. 4 - 32 |
 | Según el sumario de La Gaceta | Acuerdo Número 019-2022, |
 

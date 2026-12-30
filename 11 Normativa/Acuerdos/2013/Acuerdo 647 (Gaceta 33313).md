@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 647"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33313
 gaceta_fecha: "2013-12-26"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33313 (2013-12-26)|La Gaceta 33313]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33313 (2013-12-26) - Política de Cajas de Ahorro y Crédito +4|La Gaceta 33313]]"
 paginas: "A. 20"
 sumario: "Acuerdo Número 647."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131226-33313/download"
@@ -21,7 +21,7 @@ huella: "120c1b1ef90bbe17"
 | Tipo de acto | Acuerdo |
 | Número | 647 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33313 (2013-12-26)\|La Gaceta 33313]] del 2013-12-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33313 (2013-12-26) - Política de Cajas de Ahorro y Crédito +4\|La Gaceta 33313]] del 2013-12-26 |
 | Páginas | A. 20 |
 | Según el sumario de La Gaceta | Acuerdo Número 647. |
 

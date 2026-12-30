@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 483-2014"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33716
 gaceta_fecha: "2015-04-28"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33716 (2015-04-28)|La Gaceta 33716]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33716 (2015-04-28) - Reglamento Ley Reconversión de Deuda +2|La Gaceta 33716]]"
 paginas: "A. 1 - 10"
 sumario: "Acuerdo Ejecutivo Número 483-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150428-33716/download"
@@ -21,7 +21,7 @@ huella: "a8882955bfd7f712"
 | Tipo de acto | Acuerdo |
 | Número | 483-2014 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33716 (2015-04-28)\|La Gaceta 33716]] del 2015-04-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33716 (2015-04-28) - Reglamento Ley Reconversión de Deuda +2\|La Gaceta 33716]] del 2015-04-28 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 483-2014. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 104-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34164
 gaceta_fecha: "2016-10-18"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34164 (2016-10-18)|La Gaceta 34164]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34164 (2016-10-18) - Supervisión carretera Catacamas-Talgua|La Gaceta 34164]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 104-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161018-34164/download"
@@ -21,7 +21,7 @@ huella: "6595a79642841f3d"
 | Tipo de acto | Decreto |
 | Número | 104-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34164 (2016-10-18)\|La Gaceta 34164]] del 2016-10-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34164 (2016-10-18) - Supervisión carretera Catacamas-Talgua\|La Gaceta 34164]] del 2016-10-18 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 104-2016. |
 

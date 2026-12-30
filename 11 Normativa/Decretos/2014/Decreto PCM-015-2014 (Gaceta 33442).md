@@ -6,12 +6,12 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-015-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33442
 gaceta_fecha: "2014-06-02"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33442 (2014-06-02)|La Gaceta 33442]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33442 (2014-06-02) - Alfabetización de alto interés nacional +1|La Gaceta 33442]]"
 paginas: "A. 1 - 5"
 sumario: "Decretos Ejecutivos Nos. PCM-015-2014 y PCM-019-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140602-33442/download"
-extraido: "2026-11-15"
-huella: "2452b3c286cb0890"
+extraido: "2026-12-28"
+huella: "a7b613bf1c6852c7"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO NÚMERO PCM-015-2014
@@ -21,11 +21,19 @@ huella: "2452b3c286cb0890"
 | Tipo de acto | Decreto |
 | Número | PCM-015-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33442 (2014-06-02)\|La Gaceta 33442]] del 2014-06-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33442 (2014-06-02) - Alfabetización de alto interés nacional +1\|La Gaceta 33442]] del 2014-06-02 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos. PCM-015-2014 y PCM-019-2014 |
 
 ## Texto
+
+EL PRESIDENTE DE LA REPÚBLICA EN CONSEJO DE MINISTROS,
+
+CONSIDERANDO: Que el Presidente de la República tiene a su cargo la suprema dirección y coordinación de la Administración Pública centralizada y descentralizada y por lo tanto la administración general del Estado.
+
+CONSIDERANDO: Que de conformidad con la información que mantiene el Instituto Nacional de Estadísticas, obtenida de la encuesta permanente de hogares, realizada en el año 2013, la tasa de analfabetismo de Honduras es de 14.5%, lo que representan 1,271,818 hondureños y hondureñas, acentuada en las áreas rurales y las áreas urbanas en desarrollo.
+
+CONSIDERANDO: Que es atribución del Presidente de la República: Organizar, dirigir, orientar y fomentar la educación pública, erradicar el analfabetismo, difundir y perfeccionar la educación técnica.
 
 CONSIDERANDO: Que la educación en todos los niveles del Sistema Educativo formal, excepto el nivel superior, será autorizada, organizada, dirigida y supervisada, exclusivamente por el Poder Ejecutivo por medio de la Secretaría de Estado en el Despacho de Educación.
 

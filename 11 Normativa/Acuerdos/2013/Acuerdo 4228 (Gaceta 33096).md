@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 4228"
 emisor: "Secretaría de Salud"
 gaceta_numero: 33096
 gaceta_fecha: "2013-04-11"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33096 (2013-04-11)|La Gaceta 33096]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33096 (2013-04-11) - Comisión Nacional de Medicamentos +1|La Gaceta 33096]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdos Nos.: 07-2012 y 4228."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130411-33096/download"
@@ -21,7 +21,7 @@ huella: "1f8a7f80363d3778"
 | Tipo de acto | Acuerdo |
 | Número | 4228 |
 | Emisor | Secretaría de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33096 (2013-04-11)\|La Gaceta 33096]] del 2013-04-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33096 (2013-04-11) - Comisión Nacional de Medicamentos +1\|La Gaceta 33096]] del 2013-04-11 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 07-2012 y 4228. |
 

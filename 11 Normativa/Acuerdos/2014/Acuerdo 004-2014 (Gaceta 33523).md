@@ -6,7 +6,7 @@ titulo: "ACUERDO DE CANCELACIÓN No. 004-2014"
 emisor: "Comisión Especial de Transición del Sistema Penitenciario Nacional"
 gaceta_numero: 33523
 gaceta_fecha: "2014-09-04"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33523 (2014-09-04)|La Gaceta 33523]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33523 (2014-09-04) - Nombramientos y cancelaciones (3)|La Gaceta 33523]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdos de Cancelación Nos.: 002-2014, 003-2014 y 004-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140904-33523/download"
@@ -21,7 +21,7 @@ huella: "42c5b79944dce74d"
 | Tipo de acto | Acuerdo |
 | Número | 004-2014 |
 | Emisor | Comisión Especial de Transición del Sistema Penitenciario Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33523 (2014-09-04)\|La Gaceta 33523]] del 2014-09-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33523 (2014-09-04) - Nombramientos y cancelaciones (3)\|La Gaceta 33523]] del 2014-09-04 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdos de Cancelación Nos.: 002-2014, 003-2014 y 004-2014. |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACION"
 emisor: "No consta en la fuente"
 gaceta_numero: 33701
 gaceta_fecha: "2015-04-09"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33701 (2015-04-09)|La Gaceta 33701]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33701 (2015-04-09) - Delegación al Procurador General +1|La Gaceta 33701]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150409-33701/download"
@@ -21,7 +21,7 @@ huella: "e3b34e1007031a39"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33701 (2015-04-09)\|La Gaceta 33701]] del 2015-04-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33701 (2015-04-09) - Delegación al Procurador General +1\|La Gaceta 33701]] del 2015-04-09 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

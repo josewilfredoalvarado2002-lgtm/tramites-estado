@@ -6,7 +6,7 @@ titulo: "DECRETO No. 101-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37249
 gaceta_fecha: "2026-09-18"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37249 (2026-09-18)|La Gaceta 37249]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37249 (2026-09-18) - Asignación adicional a Gobernación 2027 +5|La Gaceta 37249]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos. 101-2026, 121-2026, 154-2026, 157-2026, 158-2026, 159-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260918-37249/download"
@@ -21,7 +21,7 @@ huella: "bb3890a6ebbe7f97"
 | Tipo de acto | Decreto |
 | Número | 101-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37249 (2026-09-18)\|La Gaceta 37249]] del 2026-09-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37249 (2026-09-18) - Asignación adicional a Gobernación 2027 +5\|La Gaceta 37249]] del 2026-09-18 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos. 101-2026, 121-2026, 154-2026, 157-2026, 158-2026, 159-2026 |
 

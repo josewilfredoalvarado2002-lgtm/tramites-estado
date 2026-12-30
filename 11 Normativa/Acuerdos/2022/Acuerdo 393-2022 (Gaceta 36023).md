@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 393-2022"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 36023
 gaceta_fecha: "2022-09-08"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36023 (2022-09-08)|La Gaceta 36023]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36023 (2022-09-08) - Reforma Reglamento Centros de Formación +5|La Gaceta 36023]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdos Ejecutivos números 380-2022, 386-2022, 393-2022, 394-2022, 416-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220908-36023/download"
@@ -21,7 +21,7 @@ huella: "7d31b0b5085de2a5"
 | Tipo de acto | Acuerdo |
 | Número | 393-2022 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36023 (2022-09-08)\|La Gaceta 36023]] del 2022-09-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36023 (2022-09-08) - Reforma Reglamento Centros de Formación +5\|La Gaceta 36023]] del 2022-09-08 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 380-2022, 386-2022, 393-2022, 394-2022, 416-2022 |
 

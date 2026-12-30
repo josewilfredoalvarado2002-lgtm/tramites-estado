@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0601"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 33827
 gaceta_fecha: "2015-09-05"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33827 (2015-09-05)|La Gaceta 33827]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33827 (2015-09-05) - Indemnizaciones por expropiación|La Gaceta 33827]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 0601."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150905-33827/download"
@@ -21,7 +21,7 @@ huella: "e7a456262e9e583b"
 | Tipo de acto | Acuerdo |
 | Número | 0601 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33827 (2015-09-05)\|La Gaceta 33827]] del 2015-09-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33827 (2015-09-05) - Indemnizaciones por expropiación\|La Gaceta 33827]] del 2015-09-05 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 0601. |
 

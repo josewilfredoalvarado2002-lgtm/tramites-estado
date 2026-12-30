@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 028-2018"
 emisor: "Presidencia de la República"
 gaceta_numero: 34771
 gaceta_fecha: "2018-10-18"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34771 (2018-10-18)|La Gaceta 34771]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34771 (2018-10-18) - Reforma Regl. Ley de Contratación del Estado +1|La Gaceta 34771]]"
 paginas: "A. 7 - 12"
 sumario: "Decreto Ejecutivo PCM-020-2018; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo número 028-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181018-34771/download"
@@ -21,7 +21,7 @@ huella: "6bafe228b11e2258"
 | Tipo de acto | Acuerdo |
 | Número | 028-2018 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34771 (2018-10-18)\|La Gaceta 34771]] del 2018-10-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34771 (2018-10-18) - Reforma Regl. Ley de Contratación del Estado +1\|La Gaceta 34771]] del 2018-10-18 |
 | Páginas | A. 7 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo PCM-020-2018; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo número 028-2018 |
 

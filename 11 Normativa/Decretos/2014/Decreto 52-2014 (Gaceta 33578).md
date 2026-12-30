@@ -6,7 +6,7 @@ titulo: "DECRETO No. 52-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33578
 gaceta_fecha: "2014-11-11"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33578 (2014-11-11)|La Gaceta 33578]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33578 (2014-11-11) - Fideicomiso en BANHPROVI +6|La Gaceta 33578]]"
 paginas: "A. 5 - 21"
 sumario: "Decretos Nos.: 23-2014, 24-2014, 25-2014,36-2014, 45-2014 y 52-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141111-33578/download"
@@ -21,7 +21,7 @@ huella: "cded91f2a48e69c1"
 | Tipo de acto | Decreto |
 | Número | 52-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33578 (2014-11-11)\|La Gaceta 33578]] del 2014-11-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33578 (2014-11-11) - Fideicomiso en BANHPROVI +6\|La Gaceta 33578]] del 2014-11-11 |
 | Páginas | A. 5 - 21 |
 | Según el sumario de La Gaceta | Decretos Nos.: 23-2014, 24-2014, 25-2014,36-2014, 45-2014 y 52-2014. |
 

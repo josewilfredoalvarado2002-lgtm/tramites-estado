@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-462-2026"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG)"
 gaceta_numero: 37311
 gaceta_fecha: "2026-12-03"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37311 (2026-12-03)|La Gaceta 37311]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37311 (2026-12-03) - Pavimentación de Tramo Carretero, SIT +3|La Gaceta 37311]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. SAG-462-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261203-37311/download"
@@ -21,7 +21,7 @@ huella: "64bc4c49619c027f"
 | Tipo de acto | Acuerdo |
 | Número | SAG-462-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37311 (2026-12-03)\|La Gaceta 37311]] del 2026-12-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37311 (2026-12-03) - Pavimentación de Tramo Carretero, SIT +3\|La Gaceta 37311]] del 2026-12-03 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-462-2026 |
 

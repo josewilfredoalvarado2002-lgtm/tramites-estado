@@ -6,7 +6,7 @@ titulo: "ACUERDO DGMM No. 007-2021"
 emisor: "DIRECCIÓN GENERAL DE LA MARINA MERCANTE"
 gaceta_numero: 35684
 gaceta_fecha: "2021-08-11"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35684 (2021-08-11)|La Gaceta 35684]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35684 (2021-08-11) - Reforma Reglamento Servicios Marina Mercante +2|La Gaceta 35684]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo DGMM No. 007-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210811-35684/download"
@@ -21,7 +21,7 @@ huella: "3619212956d26536"
 | Tipo de acto | Acuerdo |
 | Número | 007-2021 |
 | Emisor | DIRECCIÓN GENERAL DE LA MARINA MERCANTE |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35684 (2021-08-11)\|La Gaceta 35684]] del 2021-08-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35684 (2021-08-11) - Reforma Reglamento Servicios Marina Mercante +2\|La Gaceta 35684]] del 2021-08-11 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo DGMM No. 007-2021 |
 

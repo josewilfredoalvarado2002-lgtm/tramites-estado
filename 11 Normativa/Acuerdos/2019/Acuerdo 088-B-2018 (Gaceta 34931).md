@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 088-B-2018"
 emisor: "Presidencia de la República"
 gaceta_numero: 34931
 gaceta_fecha: "2019-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34931 (2019-04-29)|La Gaceta 34931]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34931 (2019-04-29) - Reglamento Especial de Minería Artesanal +6|La Gaceta 34931]]"
 paginas: "A. 25 - 33"
 sumario: "Acuerdo Ejecutivo No. 088-B-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190429-34931/download"
@@ -21,7 +21,7 @@ huella: "864967fb982b6297"
 | Tipo de acto | Acuerdo |
 | Número | 088-B-2018 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34931 (2019-04-29)\|La Gaceta 34931]] del 2019-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34931 (2019-04-29) - Reglamento Especial de Minería Artesanal +6\|La Gaceta 34931]] del 2019-04-29 |
 | Páginas | A. 25 - 33 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 088-B-2018 |
 

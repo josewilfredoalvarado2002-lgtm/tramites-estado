@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1152-SE-2018"
 emisor: "SECRETARÍA DE EDUCACIÓN"
 gaceta_numero: 34797
 gaceta_fecha: "2018-11-17"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34797 (2018-11-17)|La Gaceta 34797]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34797 (2018-11-17) - Plan Estratégico y planes de manejo +5|La Gaceta 34797]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 1152-SE-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181117-34797/download"
@@ -21,7 +21,7 @@ huella: "91fccb269cffefbe"
 | Tipo de acto | Acuerdo |
 | Número | 1152-SE-2018 |
 | Emisor | SECRETARÍA DE EDUCACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34797 (2018-11-17)\|La Gaceta 34797]] del 2018-11-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34797 (2018-11-17) - Plan Estratégico y planes de manejo +5\|La Gaceta 34797]] del 2018-11-17 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 1152-SE-2018 |
 

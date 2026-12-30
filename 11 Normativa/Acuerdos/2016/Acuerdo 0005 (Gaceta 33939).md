@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0005"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 33939
 gaceta_fecha: "2016-01-21"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33939 (2016-01-21)|La Gaceta 33939]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33939 (2016-01-21) - Reglamento Emisión de Refinanciamiento +4|La Gaceta 33939]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdos Ejecutivos Nos.: 0004 y 0005."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160121-33939/download"
@@ -21,7 +21,7 @@ huella: "2738b77c104afcf9"
 | Tipo de acto | Acuerdo |
 | Número | 0005 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33939 (2016-01-21)\|La Gaceta 33939]] del 2016-01-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33939 (2016-01-21) - Reglamento Emisión de Refinanciamiento +4\|La Gaceta 33939]] del 2016-01-21 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 0004 y 0005. |
 

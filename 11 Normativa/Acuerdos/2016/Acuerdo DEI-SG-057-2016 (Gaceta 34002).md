@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO DEI-SG-057-2016"
 emisor: "Dirección Ejecutiva de Ingresos DEI"
 gaceta_numero: 34002
 gaceta_fecha: "2016-04-07"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34002 (2016-04-07)|La Gaceta 34002]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34002 (2016-04-07) - Traslado de plazos por supresión de la DEI +4|La Gaceta 34002]]"
 paginas: "A. 7 - 10"
 sumario: "Acuerdo No. DEI-SG-057-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160407-34002/download"
@@ -21,7 +21,7 @@ huella: "413c0c8df134bb72"
 | Tipo de acto | Acuerdo |
 | Número | DEI-SG-057-2016 |
 | Emisor | Dirección Ejecutiva de Ingresos DEI |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34002 (2016-04-07)\|La Gaceta 34002]] del 2016-04-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34002 (2016-04-07) - Traslado de plazos por supresión de la DEI +4\|La Gaceta 34002]] del 2016-04-07 |
 | Páginas | A. 7 - 10 |
 | Según el sumario de La Gaceta | Acuerdo No. DEI-SG-057-2016 |
 

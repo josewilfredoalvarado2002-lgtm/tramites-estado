@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 108-2022"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36095
 gaceta_fecha: "2022-12-06"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36095 (2022-12-06)|La Gaceta 36095]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36095 (2022-12-06) - Reforma Reglamento Ascenso Policial +1|La Gaceta 36095]]"
 paginas: "A. 1"
 sumario: "Acuerdo Ejecutivo No. 108-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221206-36095/download"
@@ -21,7 +21,7 @@ huella: "b04a075fd7f33ce6"
 | Tipo de acto | Acuerdo |
 | Número | 108-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36095 (2022-12-06)\|La Gaceta 36095]] del 2022-12-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36095 (2022-12-06) - Reforma Reglamento Ascenso Policial +1\|La Gaceta 36095]] del 2022-12-06 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 108-2022 |
 

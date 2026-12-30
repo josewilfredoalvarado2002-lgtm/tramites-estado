@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 33674
 gaceta_fecha: "2015-03-05"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33674 (2015-03-05)|La Gaceta 33674]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33674 (2015-03-05) - Nombramiento de Asesor Presidencial +1|La Gaceta 33674]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150305-33674/download"
@@ -21,7 +21,7 @@ huella: "8b582886afe9b422"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33674 (2015-03-05)\|La Gaceta 33674]] del 2015-03-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33674 (2015-03-05) - Nombramiento de Asesor Presidencial +1\|La Gaceta 33674]] del 2015-03-05 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DGRP-IP-007-2024"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 36530
 gaceta_fecha: "2024-05-10"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36530 (2024-05-10)|La Gaceta 36530]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36530 (2024-05-10) - Reglamento Registro Deudores Alimentarios +1|La Gaceta 36530]]"
 paginas: "A. 17 - 20"
 sumario: "Acuerdo No. DGRP-IP-007-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240510-36530/download"
@@ -21,7 +21,7 @@ huella: "c1cac16750b5359d"
 | Tipo de acto | Acuerdo |
 | Número | DGRP-IP-007-2024 |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36530 (2024-05-10)\|La Gaceta 36530]] del 2024-05-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36530 (2024-05-10) - Reglamento Registro Deudores Alimentarios +1\|La Gaceta 36530]] del 2024-05-10 |
 | Páginas | A. 17 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. DGRP-IP-007-2024 |
 

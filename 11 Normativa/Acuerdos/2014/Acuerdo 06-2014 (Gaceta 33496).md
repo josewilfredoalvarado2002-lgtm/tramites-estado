@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 06-2014"
 emisor: "SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS"
 gaceta_numero: 33496
 gaceta_fecha: "2014-08-04"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33496 (2014-08-04)|La Gaceta 33496]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33496 (2014-08-04) - Comité de contrato de exploración|La Gaceta 33496]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo Ejecutivo No. 06-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140804-33496/download"
@@ -21,7 +21,7 @@ huella: "9a228b08a4f9a31f"
 | Tipo de acto | Acuerdo |
 | Número | 06-2014 |
 | Emisor | SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33496 (2014-08-04)\|La Gaceta 33496]] del 2014-08-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33496 (2014-08-04) - Comité de contrato de exploración\|La Gaceta 33496]] del 2014-08-04 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 06-2014 |
 

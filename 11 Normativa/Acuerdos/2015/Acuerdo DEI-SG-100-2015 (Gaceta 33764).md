@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DEI-SG-100-2015"
 emisor: "Dirección Ejecutiva de Ingresos DEI"
 gaceta_numero: 33764
 gaceta_fecha: "2015-06-24"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33764 (2015-06-24)|La Gaceta 33764]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33764 (2015-06-24) - Reglamento Venta de Mercancías Caídas +4|La Gaceta 33764]]"
 paginas: "A. 16"
 sumario: "Acuerdo No. DEI-SG-100-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150624-33764/download"
@@ -21,7 +21,7 @@ huella: "539c4122ab84b9c1"
 | Tipo de acto | Acuerdo |
 | Número | DEI-SG-100-2015 |
 | Emisor | Dirección Ejecutiva de Ingresos DEI |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33764 (2015-06-24)\|La Gaceta 33764]] del 2015-06-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33764 (2015-06-24) - Reglamento Venta de Mercancías Caídas +4\|La Gaceta 33764]] del 2015-06-24 |
 | Páginas | A. 16 |
 | Según el sumario de La Gaceta | Acuerdo No. DEI-SG-100-2015 |
 

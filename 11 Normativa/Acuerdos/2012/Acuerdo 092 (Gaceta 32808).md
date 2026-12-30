@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 092"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32808
 gaceta_fecha: "2012-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32808 (2012-04-30)|La Gaceta 32808]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32808 (2012-04-30) - Indultos +4|La Gaceta 32808]]"
 paginas: "A. 5"
 sumario: "Acuerdos Ejecutivos Nos.: 78-2012 y 092."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120430-32808/download"
@@ -21,7 +21,7 @@ huella: "70c801d41299c96f"
 | Tipo de acto | Acuerdo |
 | Número | 092 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32808 (2012-04-30)\|La Gaceta 32808]] del 2012-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32808 (2012-04-30) - Indultos +4\|La Gaceta 32808]] del 2012-04-30 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 78-2012 y 092. |
 

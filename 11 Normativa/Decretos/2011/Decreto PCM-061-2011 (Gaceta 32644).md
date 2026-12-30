@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-061-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32644
 gaceta_fecha: "2011-10-15"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32644 (2011-10-15)|La Gaceta 32644]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32644 (2011-10-15) - Premios Plan de Nación y Presupuesto +6|La Gaceta 32644]]"
 paginas: "A. 50 - 51"
 sumario: "Decretos Ejecutivos Números: PCM-061-2011, PCM-065-2011 y PCM-066-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111015-32644/download"
@@ -21,7 +21,7 @@ huella: "9bc1f0c88e666ed3"
 | Tipo de acto | Decreto |
 | Número | PCM-061-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32644 (2011-10-15)\|La Gaceta 32644]] del 2011-10-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32644 (2011-10-15) - Premios Plan de Nación y Presupuesto +6\|La Gaceta 32644]] del 2011-10-15 |
 | Páginas | A. 50 - 51 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números: PCM-061-2011, PCM-065-2011 y PCM-066-2011. |
 

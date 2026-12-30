@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-427-2026"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG)"
 gaceta_numero: 37298
 gaceta_fecha: "2026-11-18"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37298 (2026-11-18)|La Gaceta 37298]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37298 (2026-11-18) - Elección Junta del Operador del Sistema +2|La Gaceta 37298]]"
 paginas: "A. 4 - 12"
 sumario: "Acuerdo No. SAG-427-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261118-37298/download"
@@ -21,7 +21,7 @@ huella: "6823507652545290"
 | Tipo de acto | Acuerdo |
 | Número | SAG-427-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37298 (2026-11-18)\|La Gaceta 37298]] del 2026-11-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37298 (2026-11-18) - Elección Junta del Operador del Sistema +2\|La Gaceta 37298]] del 2026-11-18 |
 | Páginas | A. 4 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-427-2026 |
 

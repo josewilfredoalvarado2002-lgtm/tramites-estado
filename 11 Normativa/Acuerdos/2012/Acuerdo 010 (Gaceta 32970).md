@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 010"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32970
 gaceta_fecha: "2012-11-09"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32970 (2012-11-09)|La Gaceta 32970]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32970 (2012-11-09) - Dispensas de edictos matrimoniales (4)|La Gaceta 32970]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: GDO-022-2012, 010,012, y 013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121109-32970/download"
@@ -21,7 +21,7 @@ huella: "5ca2b69ba4765490"
 | Tipo de acto | Acuerdo |
 | Número | 010 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32970 (2012-11-09)\|La Gaceta 32970]] del 2012-11-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32970 (2012-11-09) - Dispensas de edictos matrimoniales (4)\|La Gaceta 32970]] del 2012-11-09 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-022-2012, 010,012, y 013. |
 

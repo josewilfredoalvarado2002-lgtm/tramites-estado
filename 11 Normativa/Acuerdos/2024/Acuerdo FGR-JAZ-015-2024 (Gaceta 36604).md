@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. FGR-JAZ-015-2024"
 emisor: "MINISTERIO PÚBLICO"
 gaceta_numero: 36604
 gaceta_fecha: "2024-08-05"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36604 (2024-08-05)|La Gaceta 36604]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36604 (2024-08-05) - Protocolo de Personas Desaparecidas|La Gaceta 36604]]"
 paginas: "A. 1 - 40"
 sumario: "Acuerdo No. FGR-JAZ-015-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240805-36604/download"
@@ -21,7 +21,7 @@ huella: "2416feebae19bf92"
 | Tipo de acto | Acuerdo |
 | Número | FGR-JAZ-015-2024 |
 | Emisor | MINISTERIO PÚBLICO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36604 (2024-08-05)\|La Gaceta 36604]] del 2024-08-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36604 (2024-08-05) - Protocolo de Personas Desaparecidas\|La Gaceta 36604]] del 2024-08-05 |
 | Páginas | A. 1 - 40 |
 | Según el sumario de La Gaceta | Acuerdo No. FGR-JAZ-015-2024 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33791
 gaceta_fecha: "2015-07-25"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33791 (2015-07-25)|La Gaceta 33791]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33791 (2015-07-25) - Aval del Estado, Fotovoltaica Los Prados +1|La Gaceta 33791]]"
 paginas: "A. 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150725-33791/download"
@@ -21,7 +21,7 @@ huella: "f2ac1f0c6c6db665"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33791 (2015-07-25)\|La Gaceta 33791]] del 2015-07-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33791 (2015-07-25) - Aval del Estado, Fotovoltaica Los Prados +1\|La Gaceta 33791]] del 2015-07-25 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

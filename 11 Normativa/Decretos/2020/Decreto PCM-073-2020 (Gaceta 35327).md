@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM- 073-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35327
 gaceta_fecha: "2020-07-28"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35327 (2020-07-28)|La Gaceta 35327]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35327 (2020-07-28) - Restricción de derechos fundamentales +2|La Gaceta 35327]]"
 paginas: "A. 1 - 10"
 sumario: "Decreto Ejecutivo número PCM-073-2020, Acuerdo Ejecutivo número 001-SE-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200728-35327/download"
@@ -21,7 +21,7 @@ huella: "28f06c4329c79e0e"
 | Tipo de acto | Decreto |
 | Número | PCM-073-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35327 (2020-07-28)\|La Gaceta 35327]] del 2020-07-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35327 (2020-07-28) - Restricción de derechos fundamentales +2\|La Gaceta 35327]] del 2020-07-28 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-073-2020, Acuerdo Ejecutivo número 001-SE-2020 |
 

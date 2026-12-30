@@ -6,7 +6,7 @@ titulo: "DECRETO No. 53-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33640
 gaceta_fecha: "2015-01-24"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33640 (2015-01-24)|La Gaceta 33640]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33640 (2015-01-24) - Memorándum con Guatemala y El Salvador|La Gaceta 33640]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150124-33640/download"
@@ -21,7 +21,7 @@ huella: "f71f717376d33e94"
 | Tipo de acto | Decreto |
 | Número | 53-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33640 (2015-01-24)\|La Gaceta 33640]] del 2015-01-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33640 (2015-01-24) - Memorándum con Guatemala y El Salvador\|La Gaceta 33640]] del 2015-01-24 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

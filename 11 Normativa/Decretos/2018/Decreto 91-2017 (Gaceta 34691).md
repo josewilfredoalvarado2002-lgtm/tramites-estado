@@ -6,7 +6,7 @@ titulo: "DECRETO No. 91-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34691
 gaceta_fecha: "2018-07-13"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34691 (2018-07-13)|La Gaceta 34691]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34691 (2018-07-13) - Contratos municipales para mercados +2|La Gaceta 34691]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 91-2017; SECRETARIA DE SALUD: Acuerdos Nos. 1550-2018, 1618-2018,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180713-34691/download"
@@ -21,7 +21,7 @@ huella: "3420b771d0c71138"
 | Tipo de acto | Decreto |
 | Número | 91-2017 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34691 (2018-07-13)\|La Gaceta 34691]] del 2018-07-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34691 (2018-07-13) - Contratos municipales para mercados +2\|La Gaceta 34691]] del 2018-07-13 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 91-2017; SECRETARIA DE SALUD: Acuerdos Nos. 1550-2018, 1618-2018, |
 

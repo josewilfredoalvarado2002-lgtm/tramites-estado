@@ -6,7 +6,7 @@ titulo: "DECRETO No. 175-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32666
 gaceta_fecha: "2011-11-11"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32666 (2011-11-11)|La Gaceta 32666]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32666 (2011-11-11) - Reforma Ley Fortalecimiento Ingresos +6|La Gaceta 32666]]"
 paginas: "A. 13"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111111-32666/download"
@@ -21,7 +21,7 @@ huella: "afd64357ec7c7edf"
 | Tipo de acto | Decreto |
 | Número | 175-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32666 (2011-11-11)\|La Gaceta 32666]] del 2011-11-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32666 (2011-11-11) - Reforma Ley Fortalecimiento Ingresos +6\|La Gaceta 32666]] del 2011-11-11 |
 | Páginas | A. 13 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

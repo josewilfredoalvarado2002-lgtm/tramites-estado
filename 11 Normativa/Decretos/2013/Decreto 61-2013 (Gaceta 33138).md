@@ -6,7 +6,7 @@ titulo: "DECRETO No. 61-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33138
 gaceta_fecha: "2013-05-31"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33138 (2013-05-31)|La Gaceta 33138]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33138 (2013-05-31) - Reforma Decreto 175-2008, fondos BANHPROVI +10|La Gaceta 33138]]"
 paginas: "A. 4 - 6"
 sumario: "Decreto No. 61-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130531-33138/download"
@@ -21,7 +21,7 @@ huella: "9ec8c54d4c82f424"
 | Tipo de acto | Decreto |
 | Número | 61-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33138 (2013-05-31)\|La Gaceta 33138]] del 2013-05-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33138 (2013-05-31) - Reforma Decreto 175-2008, fondos BANHPROVI +10\|La Gaceta 33138]] del 2013-05-31 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Decreto No. 61-2013. |
 

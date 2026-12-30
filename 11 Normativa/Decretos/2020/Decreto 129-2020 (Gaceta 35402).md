@@ -6,7 +6,7 @@ titulo: "DECRETO No. 129-2020"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35402
 gaceta_fecha: "2020-10-17"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35402 (2020-10-17)|La Gaceta 35402]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35402 (2020-10-17) - Ley Elecciones Primarias 2021 +1|La Gaceta 35402]]"
 paginas: "A. 1 - 44"
 sumario: "Decretos Nos. 129-2020, 130-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201017-35402/download"
@@ -21,7 +21,7 @@ huella: "090d2fd6520eb992"
 | Tipo de acto | Decreto |
 | Número | 129-2020 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35402 (2020-10-17)\|La Gaceta 35402]] del 2020-10-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35402 (2020-10-17) - Ley Elecciones Primarias 2021 +1\|La Gaceta 35402]] del 2020-10-17 |
 | Páginas | A. 1 - 44 |
 | Según el sumario de La Gaceta | Decretos Nos. 129-2020, 130-2020 |
 

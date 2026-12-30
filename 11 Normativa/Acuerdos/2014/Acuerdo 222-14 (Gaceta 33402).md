@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 222-14"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33402
 gaceta_fecha: "2014-04-11"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33402 (2014-04-11)|La Gaceta 33402]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33402 (2014-04-11) - Ley de Camaricultura +4|La Gaceta 33402]]"
 paginas: "A. 11 - 12"
 sumario: "Decreta: Reformar los Artículos 5 y 12 de la LEY PARA LA PRODUCCIÓN YCONSUMO DE BIOCOMBUSTIBLES.Decreta: Autorizar a la Municipalidad de Choluteca, Departamento de Choluteca, paraque pueda suscribir convenios de crédito con una o varias instituciones bancarias del Sistema Financiero Nacional.Decreta: LEY DE FORTALECIMIENTODE LA CAMARICULTURA.SECRETARÍA DE FINANZAS: Acuerda: Cancelar por Cesantía al ciudadano Roberto Alonso Zúñiga Barahona, en elcargo de Director General de Presupuesto.SECRETARÍA DE ESTADO EN LOSDESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdo No. 222-14.Acuerda: Autorizar a la Titular de la Secretaría General de este Despacho Ministerial paraque pueda firmar exclusivamente los OFICIOS, AUTOS Y PROVIDENCIAS."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140411-33402/download"
@@ -21,7 +21,7 @@ huella: "9d0987ab3014e929"
 | Tipo de acto | Acuerdo |
 | Número | 222-14 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33402 (2014-04-11)\|La Gaceta 33402]] del 2014-04-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33402 (2014-04-11) - Ley de Camaricultura +4\|La Gaceta 33402]] del 2014-04-11 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Decreta: Reformar los Artículos 5 y 12 de la LEY PARA LA PRODUCCIÓN YCONSUMO DE BIOCOMBUSTIBLES.Decreta: Autorizar a la Municipalidad de Choluteca, Departamento de Choluteca, paraque pueda suscribir convenios de crédito con una o varias instituciones bancarias del Sistema Financiero Nacional.Decreta: LEY DE FORTALECIMIENTODE LA CAMARICULTURA.SECRETARÍA DE FINANZAS: Acuerda: Cancelar por Cesantía al ciudadano Roberto Alonso Zúñiga Barahona, en elcargo de Director General de Presupuesto.SECRETARÍA DE ESTADO EN LOSDESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdo No. 222-14.Acuerda: Autorizar a la Titular de la Secretaría General de este Despacho Ministerial paraque pueda firmar exclusivamente los OFICIOS, AUTOS Y PROVIDENCIAS. |
 

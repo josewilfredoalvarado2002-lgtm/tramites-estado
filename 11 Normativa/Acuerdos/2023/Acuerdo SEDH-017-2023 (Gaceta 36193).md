@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEDH-017-2023"
 emisor: "Secretaría de Estado en el Despacho de Derechos Humanos"
 gaceta_numero: 36193
 gaceta_fecha: "2023-03-30"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36193 (2023-03-30)|La Gaceta 36193]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36193 (2023-03-30) - Cancelación de Secretaria General +1|La Gaceta 36193]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo Ejecutivo No. 475-2022; SECRETARÍA DE ESTADO EN EL DESPACHO DE DERECHOS HUMANOS: Acuerdo No. SEDH-017-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230330-36193/download"
@@ -21,7 +21,7 @@ huella: "ff1828e5a8a52ca0"
 | Tipo de acto | Acuerdo |
 | Número | SEDH-017-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Derechos Humanos |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36193 (2023-03-30)\|La Gaceta 36193]] del 2023-03-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36193 (2023-03-30) - Cancelación de Secretaria General +1\|La Gaceta 36193]] del 2023-03-30 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 475-2022; SECRETARÍA DE ESTADO EN EL DESPACHO DE DERECHOS HUMANOS: Acuerdo No. SEDH-017-2023 |
 

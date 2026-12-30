@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 260"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34958
 gaceta_fecha: "2019-05-31"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34958 (2019-05-31)|La Gaceta 34958]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34958 (2019-05-31) - Reforma Reglamento del Poder Ejecutivo +2|La Gaceta 34958]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo número 260"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190531-34958/download"
@@ -21,7 +21,7 @@ huella: "c60a7527743b5049"
 | Tipo de acto | Acuerdo |
 | Número | 260 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34958 (2019-05-31)\|La Gaceta 34958]] del 2019-05-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34958 (2019-05-31) - Reforma Reglamento del Poder Ejecutivo +2\|La Gaceta 34958]] del 2019-05-31 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 260 |
 

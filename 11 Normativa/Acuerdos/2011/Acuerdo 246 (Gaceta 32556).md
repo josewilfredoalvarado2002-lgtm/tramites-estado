@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 246"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32556
 gaceta_fecha: "2011-07-01"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32556 (2011-07-01)|La Gaceta 32556]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32556 (2011-07-01) - Dispensas de edictos matrimoniales (3)|La Gaceta 32556]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: 244, 245, 246, 247,G.D.F.M. -03-2011 y G.D.F.M. -04-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110701-32556/download"
@@ -21,7 +21,7 @@ huella: "78d4ccd061912d17"
 | Tipo de acto | Acuerdo |
 | Número | 246 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32556 (2011-07-01)\|La Gaceta 32556]] del 2011-07-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32556 (2011-07-01) - Dispensas de edictos matrimoniales (3)\|La Gaceta 32556]] del 2011-07-01 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 244, 245, 246, 247,G.D.F.M. -03-2011 y G.D.F.M. -04-2011. |
 

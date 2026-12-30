@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0509"
 emisor: "No consta en la fuente"
 gaceta_numero: 33148
 gaceta_fecha: "2013-06-12"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33148 (2013-06-12)|La Gaceta 33148]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33148 (2013-06-12) - Traspaso de terreno Hacienda La Soledad|La Gaceta 33148]]"
 paginas: "A. 1 - 4"
 sumario: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA0509 Acuerda: Autorizar a la Procuraduría General de la República para que comparezca ante Notario junto con los señores LUIS ENRIQUE ZACAPA MEJÍA, GUSTAVO ADOLFO ZACAPA MEJÍA, RICARDO ARTURO ZACAPA MEJÍA y JOSÉ WILFREDO ZACAPA MEJÍA, a efecto de proceder a otorgar la Escritura de Traspaso de Dominio a favor del Estado de Honduras, del Bien Inmueble ubicado en el terreno denominado Hacienda “LASOLEDAD”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130612-33148/download"
@@ -21,7 +21,7 @@ huella: "70508a2f50443f4b"
 | Tipo de acto | Acuerdo |
 | Número | 0509 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33148 (2013-06-12)\|La Gaceta 33148]] del 2013-06-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33148 (2013-06-12) - Traspaso de terreno Hacienda La Soledad\|La Gaceta 33148]] del 2013-06-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA0509 Acuerda: Autorizar a la Procuraduría General de la República para que comparezca ante Notario junto con los señores LUIS ENRIQUE ZACAPA MEJÍA, GUSTAVO ADOLFO ZACAPA MEJÍA, RICARDO ARTURO ZACAPA MEJÍA y JOSÉ WILFREDO ZACAPA MEJÍA, a efecto de proceder a otorgar la Escritura de Traspaso de Dominio a favor del Estado de Honduras, del Bien Inmueble ubicado en el terreno denominado Hacienda “LASOLEDAD”. |
 

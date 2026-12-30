@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-029-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33752
 gaceta_fecha: "2015-06-10"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33752 (2015-06-10)|La Gaceta 33752]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33752 (2015-06-10) - Adquisición inmediata de medicamentos +1|La Gaceta 33752]]"
 paginas: "A. 12 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150610-33752/download"
@@ -21,7 +21,7 @@ huella: "5e5f5504176911cd"
 | Tipo de acto | Decreto |
 | Número | PCM-029-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33752 (2015-06-10)\|La Gaceta 33752]] del 2015-06-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33752 (2015-06-10) - Adquisición inmediata de medicamentos +1\|La Gaceta 33752]] del 2015-06-10 |
 | Páginas | A. 12 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

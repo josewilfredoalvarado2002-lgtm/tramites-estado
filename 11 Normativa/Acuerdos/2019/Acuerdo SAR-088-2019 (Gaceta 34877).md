@@ -6,7 +6,7 @@ titulo: "ACUERDO-SAR-088-2019"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 34877
 gaceta_fecha: "2019-02-21"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34877 (2019-02-21)|La Gaceta 34877]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34877 (2019-02-21) - Comisión Nacional de Energía Atómica +3|La Gaceta 34877]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdo SAR-088-2019,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190221-34877/download"
@@ -21,7 +21,7 @@ huella: "2eb39a67ebf99b35"
 | Tipo de acto | Acuerdo |
 | Número | SAR-088-2019 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34877 (2019-02-21)\|La Gaceta 34877]] del 2019-02-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34877 (2019-02-21) - Comisión Nacional de Energía Atómica +3\|La Gaceta 34877]] del 2019-02-21 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdo SAR-088-2019, |
 

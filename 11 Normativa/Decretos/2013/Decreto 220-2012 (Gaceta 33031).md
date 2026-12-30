@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Decreto"
 numero: "220-2012"
 titulo: "DECRETO No. 220-2012"
-emisor: "PODER LEGISLATIVO"
+emisor: "Poder Legislativo"
 gaceta_numero: 33031
-gaceta_fecha: "2013-02-22"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33031 (2013-02-22)|La Gaceta 33031]]"
+gaceta_fecha: "2013-01-22"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33031 (2013-01-22) - Suspensión de exoneraciones aduaneras +4|La Gaceta 33031]]"
 paginas: "A. 13 - 16"
 sumario: "Decreta: Aprobar en todo y cada una de sus partes el “CONTRATO DE OPERACIÓNPARA LA GENERACIÓN DE POTENCIA Y ENERGÍA ELÉCTRICA”..Decretos Nos.: 187-2012, 188-2012,216-2012 y 220-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130222-33031/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "f360fa00fc070b47"
 ---
 <!-- portal:inicio -->
@@ -20,8 +20,8 @@ huella: "f360fa00fc070b47"
 | --- | --- |
 | Tipo de acto | Decreto |
 | Número | 220-2012 |
-| Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33031 (2013-02-22)\|La Gaceta 33031]] del 2013-02-22 |
+| Emisor | Poder Legislativo |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33031 (2013-01-22) - Suspensión de exoneraciones aduaneras +4\|La Gaceta 33031]] del 2013-01-22 |
 | Páginas | A. 13 - 16 |
 | Según el sumario de La Gaceta | Decreta: Aprobar en todo y cada una de sus partes el “CONTRATO DE OPERACIÓNPARA LA GENERACIÓN DE POTENCIA Y ENERGÍA ELÉCTRICA”..Decretos Nos.: 187-2012, 188-2012,216-2012 y 220-2012. |
 
@@ -203,7 +203,7 @@ Teléfono: 25519910. principal, costado Oeste A-8 y A-9 del Campo AGACH Tel.: 44
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 33031 del 2013-02-22, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20130222-33031/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 33031 del 2013-01-22, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20130222-33031/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

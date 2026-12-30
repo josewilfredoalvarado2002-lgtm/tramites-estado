@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 132-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33913
 gaceta_fecha: "2015-12-19"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33913 (2015-12-19)|La Gaceta 33913]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33913 (2015-12-19) - Exportación de frijol rojo +3|La Gaceta 33913]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdos Nos.: 131-2015 y 132-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151219-33913/download"
@@ -21,7 +21,7 @@ huella: "320b7efd1132d85d"
 | Tipo de acto | Acuerdo |
 | Número | 132-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33913 (2015-12-19)\|La Gaceta 33913]] del 2015-12-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33913 (2015-12-19) - Exportación de frijol rojo +3\|La Gaceta 33913]] del 2015-12-19 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 131-2015 y 132-2015. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0415-SE-2025"
 emisor: "Secretaría de Estado en el Despacho de Educación"
 gaceta_numero: 36808
 gaceta_fecha: "2025-04-04"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36808 (2025-04-04)|La Gaceta 36808]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36808 (2025-04-04) - Enseñanza de inglés y francés +1|La Gaceta 36808]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 0415-SE-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250404-36808/download"
@@ -21,7 +21,7 @@ huella: "42d2621ef76c3dc8"
 | Tipo de acto | Acuerdo |
 | Número | 0415-SE-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36808 (2025-04-04)\|La Gaceta 36808]] del 2025-04-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36808 (2025-04-04) - Enseñanza de inglés y francés +1\|La Gaceta 36808]] del 2025-04-04 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 0415-SE-2025 |
 

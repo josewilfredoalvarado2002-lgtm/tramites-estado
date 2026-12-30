@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 272-2022"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 36110
 gaceta_fecha: "2022-12-23"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36110 (2022-12-23)|La Gaceta 36110]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36110 (2022-12-23) - Financiamiento del Banco Mundial +4|La Gaceta 36110]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. 484-2022, Acuerdo Ejecutivo Número 488-2022, Acuerdos Números 272-2022, 273-2022, 531-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221223-36110/download"
@@ -21,7 +21,7 @@ huella: "9c5f9c4e8d603de4"
 | Tipo de acto | Acuerdo |
 | Número | 272-2022 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36110 (2022-12-23)\|La Gaceta 36110]] del 2022-12-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36110 (2022-12-23) - Financiamiento del Banco Mundial +4\|La Gaceta 36110]] del 2022-12-23 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 484-2022, Acuerdo Ejecutivo Número 488-2022, Acuerdos Números 272-2022, 273-2022, 531-2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. SEN-014-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35455
 gaceta_fecha: "2020-12-10"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35455 (2020-12-10)|La Gaceta 35455]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35455 (2020-12-10) - Reglamento Especial Catálogo del Emprendedor +2|La Gaceta 35455]]"
 paginas: "A. 16 - 22"
 sumario: "Acuerdo Ejecutivo número 050-2020,Acuerdo Ejecutivo No. SEN-014-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201210-35455/download"
@@ -21,7 +21,7 @@ huella: "8f5ee9885d7a5212"
 | Tipo de acto | Acuerdo |
 | Número | SEN-014-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35455 (2020-12-10)\|La Gaceta 35455]] del 2020-12-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35455 (2020-12-10) - Reglamento Especial Catálogo del Emprendedor +2\|La Gaceta 35455]] del 2020-12-10 |
 | Páginas | A. 16 - 22 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 050-2020,Acuerdo Ejecutivo No. SEN-014-2020 |
 

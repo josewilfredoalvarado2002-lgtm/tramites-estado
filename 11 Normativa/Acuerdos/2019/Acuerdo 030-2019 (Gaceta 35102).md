@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 030-2019"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 35102
 gaceta_fecha: "2019-11-19"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35102 (2019-11-19)|La Gaceta 35102]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35102 (2019-11-19) - Reglamento de Servicios de la Fuerza Naval +3|La Gaceta 35102]]"
 paginas: "A. 7"
 sumario: "Acuerdos números 028-2019, 030-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191119-35102/download"
@@ -21,7 +21,7 @@ huella: "603ed0ac9e1be843"
 | Tipo de acto | Acuerdo |
 | Número | 030-2019 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35102 (2019-11-19)\|La Gaceta 35102]] del 2019-11-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35102 (2019-11-19) - Reglamento de Servicios de la Fuerza Naval +3\|La Gaceta 35102]] del 2019-11-19 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdos números 028-2019, 030-2019 |
 

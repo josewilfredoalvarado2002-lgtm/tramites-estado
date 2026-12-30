@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 83-2017"
 emisor: "DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 34514
 gaceta_fecha: "2017-12-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34514 (2017-12-11)|La Gaceta 34514]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34514 (2017-12-11) - Delegaciones (2)|La Gaceta 34514]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Ejecutivos Nos. 83-2017, 84-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171211-34514/download"
@@ -21,7 +21,7 @@ huella: "84779ffd9540816f"
 | Tipo de acto | Acuerdo |
 | Número | 83-2017 |
 | Emisor | DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34514 (2017-12-11)\|La Gaceta 34514]] del 2017-12-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34514 (2017-12-11) - Delegaciones (2)\|La Gaceta 34514]] del 2017-12-11 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 83-2017, 84-2017 |
 

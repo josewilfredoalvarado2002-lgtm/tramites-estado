@@ -6,12 +6,12 @@ titulo: "DECRETO No. 200-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33045
 gaceta_fecha: "2013-02-07"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33045 (2013-02-07)|La Gaceta 33045]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33045 (2013-02-07) - Comisión Interventora de HONDUTEL +3|La Gaceta 33045]]"
 paginas: "A. 1 - 30"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130207-33045/download"
-extraido: "2026-11-15"
-huella: "04d7cbfd41c66504"
+extraido: "2026-12-28"
+huella: "5da0df2f46210e9b"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 200-2012
@@ -21,13 +21,19 @@ huella: "04d7cbfd41c66504"
 | Tipo de acto | Decreto |
 | Número | 200-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33045 (2013-02-07)\|La Gaceta 33045]] del 2013-02-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33045 (2013-02-07) - Comisión Interventora de HONDUTEL +3\|La Gaceta 33045]] del 2013-02-07 |
 | Páginas | A. 1 - 30 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
 
-sostenible del servicio de energía eléctrica, apoyando la generación de empleo e ingresos, así como el acceso a otros servicios públicos.
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que el Congreso Nacional de la República, mediante Decreto No. 17-2010 de fecha 21 de abril de 2010, en su Artículo 70, autoriza al Poder Ejecutivo para que suscriba los convenios sobre los empréstitos que considere necesario en virtud del Estado de emergencia actual de las Finanzas Públicas, y que deban ser financiados con capital externo; aprobándose para tal efecto los proyectos de convenio correspondientes, sin perjuicio de su posterior ratificación por parte del Congreso Nacional una vez firmados los mismos por el Poder Ejecutivo y el Organismo de Crédito Externo de que se trate.
+
+CONSIDERANDO: Que el Contrato de Préstamo No. 2038, suscrito el 13 de Noviembre de 2012 entre el Banco Centroamericano de Integración Económica (BCIE) en su condición de Prestamista y el Gobierno de la República de Honduras en su condición de Prestatario del Financiamiento de hasta un monto de veintinueve millones cuarenta y siete mil ochocientos diecinueve Dólares de los Estados Unidos de América (US$.29,047,819.00), fondos destinados a financiar la ejecución del “Programa Nacional de Electrificación Social Etapa ESSE-FN-2008”, se ampara en el Artículo 70 del Decreto 17-2010.
+
+CONSIDERANDO: Que el objetivo del programa es contribuir con la reducción de la pobreza en las comunidades beneficiadas, proporcionando el acceso equitativo, confiable y sostenible del servicio de energía eléctrica, apoyando la generación de empleo e ingresos, así como el acceso a otros servicios públicos.
 
 CONSIDERANDO: Que de conformidad al Artículo 205, numerales 19) y 36) de la Constitución de la República corresponde al Congreso Nacional aprobar o improbar los contratos y convenios que lleven involucrados exenciones, incentivos y concesiones fiscales celebrados por el Poder Ejecutivo.
 

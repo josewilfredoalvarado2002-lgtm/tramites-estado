@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-016-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32470
 gaceta_fecha: "2011-03-18"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32470 (2011-03-18)|La Gaceta 32470]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32470 (2011-03-18) - Reforma Reglamento del Ministerio Público +6|La Gaceta 32470]]"
 paginas: "A. 20 - 23"
 sumario: "Decreto Ejecutivo Número PCM-016-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110318-32470-2/download"
@@ -21,7 +21,7 @@ huella: "2f151e2d6178c638"
 | Tipo de acto | Decreto |
 | Número | PCM-016-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32470 (2011-03-18)\|La Gaceta 32470]] del 2011-03-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32470 (2011-03-18) - Reforma Reglamento del Ministerio Público +6\|La Gaceta 32470]] del 2011-03-18 |
 | Páginas | A. 20 - 23 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-016-2011. |
 

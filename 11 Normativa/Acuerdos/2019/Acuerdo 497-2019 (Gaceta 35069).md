@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 497-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35069
 gaceta_fecha: "2019-10-09"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35069 (2019-10-09)|La Gaceta 35069]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35069 (2019-10-09) - Normas para el Cierre Contable 2019 +1|La Gaceta 35069]]"
 paginas: "A. 1 - 14"
 sumario: "Acuerdos Nos. 497-2019, 518-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191009-35069/download"
@@ -21,7 +21,7 @@ huella: "171da2d8b51e111e"
 | Tipo de acto | Acuerdo |
 | Número | 497-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35069 (2019-10-09)\|La Gaceta 35069]] del 2019-10-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35069 (2019-10-09) - Normas para el Cierre Contable 2019 +1\|La Gaceta 35069]] del 2019-10-09 |
 | Páginas | A. 1 - 14 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 497-2019, 518-2019 |
 

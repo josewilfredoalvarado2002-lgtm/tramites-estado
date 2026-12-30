@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 071-2021"
 emisor: "Secretaría de Salud"
 gaceta_numero: 35532
 gaceta_fecha: "2021-03-02"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35532 (2021-03-02)|La Gaceta 35532]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35532 (2021-03-02) - Financiamiento del Banco Mundial +1|La Gaceta 35532]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 071-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210302-35532/download"
@@ -21,7 +21,7 @@ huella: "8d6588969ef3c0be"
 | Tipo de acto | Acuerdo |
 | Número | 071-2021 |
 | Emisor | Secretaría de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35532 (2021-03-02)\|La Gaceta 35532]] del 2021-03-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35532 (2021-03-02) - Financiamiento del Banco Mundial +1\|La Gaceta 35532]] del 2021-03-02 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 071-2021 |
 

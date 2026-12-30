@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-019-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35514
 gaceta_fecha: "2021-02-12"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35514 (2021-02-12)|La Gaceta 35514]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35514 (2021-02-12) - Reforma Decreto PCM-142-2020 +1|La Gaceta 35514]]"
 paginas: "A. 1 - 7"
 sumario: "Decreto Ejecutivo número PCM-019-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210212-35514/download"
@@ -21,7 +21,7 @@ huella: "fca648ce0fa2269a"
 | Tipo de acto | Decreto |
 | Número | PCM-019-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35514 (2021-02-12)\|La Gaceta 35514]] del 2021-02-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35514 (2021-02-12) - Reforma Decreto PCM-142-2020 +1\|La Gaceta 35514]] del 2021-02-12 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-019-2021 |
 

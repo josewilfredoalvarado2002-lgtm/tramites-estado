@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN 3055-2025"
 emisor: "Consejo Nacional Electoral"
 gaceta_numero: 37054
 gaceta_fecha: "2026-01-27"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37054 (2026-01-27)|La Gaceta 37054]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37054 (2026-01-27) - Declaratorias de Elecciones Generales (2)|La Gaceta 37054]]"
 paginas: "A. 11 - 240"
 sumario: "Certificaciones Nos. 3014-2025, 3055-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260127-37054/download"
@@ -21,7 +21,7 @@ huella: "34be520528a62182"
 | Tipo de acto | Certificación |
 | Número | 3055-2025 |
 | Emisor | Consejo Nacional Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37054 (2026-01-27)\|La Gaceta 37054]] del 2026-01-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37054 (2026-01-27) - Declaratorias de Elecciones Generales (2)\|La Gaceta 37054]] del 2026-01-27 |
 | Páginas | A. 11 - 240 |
 | Según el sumario de La Gaceta | Certificaciones Nos. 3014-2025, 3055-2025 |
 

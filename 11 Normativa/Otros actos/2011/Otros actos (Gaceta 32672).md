@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: SECRETARÍA DEL INTERIOR Y POBLACIÓN.C
 emisor: "No consta en la fuente"
 gaceta_numero: 32672
 gaceta_fecha: "2011-11-18"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32672 (2011-11-18)|La Gaceta 32672]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32672 (2011-11-18) - Facilidades migratorias Proyecto Victoria|La Gaceta 32672]]"
 paginas: "A. 1 - 4"
 sumario: "SECRETARÍA DEL INTERIOR Y POBLACIÓN.CONVENIO DE FACILITACIÓNMIGRATORIA CELEBRADO ENTRE LASECRETARÍA DE ESTADO EN LOSDESPACHOS DEL INTERIOR YPOBLACIÓN Y LA ASOCIACIÓNBRIGADAS DE AMOR CRISTIANO“PROYECTO VICTORIA”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111118-32672/download"
@@ -21,7 +21,7 @@ huella: "20b151854f9e4f8f"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32672 (2011-11-18)\|La Gaceta 32672]] del 2011-11-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32672 (2011-11-18) - Facilidades migratorias Proyecto Victoria\|La Gaceta 32672]] del 2011-11-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | SECRETARÍA DEL INTERIOR Y POBLACIÓN.CONVENIO DE FACILITACIÓNMIGRATORIA CELEBRADO ENTRE LASECRETARÍA DE ESTADO EN LOSDESPACHOS DEL INTERIOR YPOBLACIÓN Y LA ASOCIACIÓNBRIGADAS DE AMOR CRISTIANO“PROYECTO VICTORIA”. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 319-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33355
 gaceta_fecha: "2014-02-14"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33355 (2014-02-14)|La Gaceta 33355]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33355 (2014-02-14) - Firma de Convenio Marco en salud|La Gaceta 33355]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140214-33355/download"
@@ -21,7 +21,7 @@ huella: "0d5d52ac82b15399"
 | Tipo de acto | Decreto |
 | Número | 319-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33355 (2014-02-14)\|La Gaceta 33355]] del 2014-02-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33355 (2014-02-14) - Firma de Convenio Marco en salud\|La Gaceta 33355]] del 2014-02-14 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

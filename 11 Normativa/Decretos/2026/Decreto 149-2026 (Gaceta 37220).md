@@ -6,7 +6,7 @@ titulo: "DECRETO No. 149-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37220
 gaceta_fecha: "2026-08-14"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37220 (2026-08-14)|La Gaceta 37220]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37220 (2026-08-14) - Ley Ciudad Turística de Campamento +8|La Gaceta 37220]]"
 paginas: "A. 23 - 24"
 sumario: "Decretos Nos. 141-2026, 143-2026, 144-2026, 145-2026, 146-2026, 148-2026, 149-2026, 150-2026, 152-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260814-37220/download"
@@ -21,7 +21,7 @@ huella: "df4e0c3d708fe556"
 | Tipo de acto | Decreto |
 | Número | 149-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37220 (2026-08-14)\|La Gaceta 37220]] del 2026-08-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37220 (2026-08-14) - Ley Ciudad Turística de Campamento +8\|La Gaceta 37220]] del 2026-08-14 |
 | Páginas | A. 23 - 24 |
 | Según el sumario de La Gaceta | Decretos Nos. 141-2026, 143-2026, 144-2026, 145-2026, 146-2026, 148-2026, 149-2026, 150-2026, 152-2026 |
 

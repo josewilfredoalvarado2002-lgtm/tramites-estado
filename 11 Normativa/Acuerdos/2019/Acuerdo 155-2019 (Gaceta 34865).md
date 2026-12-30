@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 155-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34865
 gaceta_fecha: "2019-02-07"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34865 (2019-02-07)|La Gaceta 34865]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34865 (2019-02-07) - Reglamento del Directorio del BCH +1|La Gaceta 34865]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 155-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190207-34865/download"
@@ -21,7 +21,7 @@ huella: "35d837178a71779f"
 | Tipo de acto | Acuerdo |
 | Número | 155-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34865 (2019-02-07)\|La Gaceta 34865]] del 2019-02-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34865 (2019-02-07) - Reglamento del Directorio del BCH +1\|La Gaceta 34865]] del 2019-02-07 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 155-2019 |
 

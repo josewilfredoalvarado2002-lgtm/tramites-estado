@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36435
 gaceta_fecha: "2024-01-16"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36435 (2024-01-16)|La Gaceta 36435]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36435 (2024-01-16) - Junta Directiva del Congreso Nacional +2|La Gaceta 36435]]"
 paginas: "A. 1 - 2"
 sumario: "Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240116-36435/download"
@@ -21,7 +21,7 @@ huella: "ca890d42ad8561ed"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36435 (2024-01-16)\|La Gaceta 36435]] del 2024-01-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36435 (2024-01-16) - Junta Directiva del Congreso Nacional +2\|La Gaceta 36435]] del 2024-01-16 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Certificación |
 

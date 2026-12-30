@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 622-16"
 emisor: "Secretaría de Agricultura y"
 gaceta_numero: 34069
 gaceta_fecha: "2016-06-25"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34069 (2016-06-25)|La Gaceta 34069]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34069 (2016-06-25) - Contingente de maíz amarillo +4|La Gaceta 34069]]"
 paginas: "A. 8"
 sumario: "Acuerdo No. 24-2016, 313-2016, 564-16, 566-16, 622-16"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160625-34069/download"
@@ -21,7 +21,7 @@ huella: "52e04d3649de2160"
 | Tipo de acto | Acuerdo |
 | Número | 622-16 |
 | Emisor | Secretaría de Agricultura y |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34069 (2016-06-25)\|La Gaceta 34069]] del 2016-06-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34069 (2016-06-25) - Contingente de maíz amarillo +4\|La Gaceta 34069]] del 2016-06-25 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 24-2016, 313-2016, 564-16, 566-16, 622-16 |
 

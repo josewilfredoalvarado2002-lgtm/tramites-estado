@@ -6,7 +6,7 @@ titulo: "ACUERDO No.02/2021.- Sesión No.3876 del 14 de enero"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35492
 gaceta_fecha: "2021-01-20"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35492 (2021-01-20)|La Gaceta 35492]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35492 (2021-01-20) - Reforma normativa del Mercado de Divisas +1|La Gaceta 35492]]"
 paginas: "A. 8 - 16"
 sumario: "Acuerdos Nos. 01/2021, 02/2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210120-35492/download"
@@ -21,7 +21,7 @@ huella: "a7d391a04f85c166"
 | Tipo de acto | Acuerdo |
 | Número | 02/2021 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35492 (2021-01-20)\|La Gaceta 35492]] del 2021-01-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35492 (2021-01-20) - Reforma normativa del Mercado de Divisas +1\|La Gaceta 35492]] del 2021-01-20 |
 | Páginas | A. 8 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 01/2021, 02/2021 |
 

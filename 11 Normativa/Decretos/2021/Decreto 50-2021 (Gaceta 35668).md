@@ -6,7 +6,7 @@ titulo: "DECRETO No. 50-2021"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35668
 gaceta_fecha: "2021-07-26"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35668 (2021-07-26)|La Gaceta 35668]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35668 (2021-07-26) - Subsidio a consumidores de energía +3|La Gaceta 35668]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Nos. 50-2021, 59-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210726-35668/download"
@@ -21,7 +21,7 @@ huella: "5a7d0b7bef08eb15"
 | Tipo de acto | Decreto |
 | Número | 50-2021 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35668 (2021-07-26)\|La Gaceta 35668]] del 2021-07-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35668 (2021-07-26) - Subsidio a consumidores de energía +3\|La Gaceta 35668]] del 2021-07-26 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos. 50-2021, 59-2021 |
 

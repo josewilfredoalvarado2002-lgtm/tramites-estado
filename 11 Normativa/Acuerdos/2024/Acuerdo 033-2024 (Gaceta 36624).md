@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 033-2024"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 36624
 gaceta_fecha: "2024-08-28"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36624 (2024-08-28)|La Gaceta 36624]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36624 (2024-08-28) - Delegaciones (2)|La Gaceta 36624]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 033-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240828-36624/download"
@@ -21,7 +21,7 @@ huella: "026bd0833a268d4e"
 | Tipo de acto | Acuerdo |
 | Número | 033-2024 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36624 (2024-08-28)\|La Gaceta 36624]] del 2024-08-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36624 (2024-08-28) - Delegaciones (2)\|La Gaceta 36624]] del 2024-08-28 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 033-2024 |
 

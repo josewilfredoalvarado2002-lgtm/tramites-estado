@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35210
 gaceta_fecha: "2020-03-26"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35210 (2020-03-26)|La Gaceta 35210]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35210 (2020-03-26) - Personalidad agua Luminapa, Valle|La Gaceta 35210]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200326-35210/download"
@@ -21,7 +21,7 @@ huella: "a2c872dfbc5f282f"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35210 (2020-03-26)\|La Gaceta 35210]] del 2020-03-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35210 (2020-03-26) - Personalidad agua Luminapa, Valle\|La Gaceta 35210]] del 2020-03-26 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

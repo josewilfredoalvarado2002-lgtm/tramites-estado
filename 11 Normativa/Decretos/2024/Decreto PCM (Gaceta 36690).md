@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 35-2024"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36690
 gaceta_fecha: "2024-11-15"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36690 (2024-11-15)|La Gaceta 36690]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36690 (2024-11-15) - Emergencia por Tormenta Tropical Sara|La Gaceta 36690]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número PCM 35-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241115-36690/download"
@@ -21,7 +21,7 @@ huella: "7da24c0dcb506632"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36690 (2024-11-15)\|La Gaceta 36690]] del 2024-11-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36690 (2024-11-15) - Emergencia por Tormenta Tropical Sara\|La Gaceta 36690]] del 2024-11-15 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 35-2024 |
 

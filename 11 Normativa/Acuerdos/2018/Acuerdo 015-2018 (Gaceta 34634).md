@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO-015-2018"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF)"
 gaceta_numero: 34634
 gaceta_fecha: "2018-05-08"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34634 (2018-05-08)|La Gaceta 34634]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34634 (2018-05-08) - Zona de regularización, Sierra de Agalta +1|La Gaceta 34634]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo número-015-2018, Adendum al Acuerdo 030-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180508-34634/download"
@@ -21,7 +21,7 @@ huella: "a53fbf9323857679"
 | Tipo de acto | Acuerdo |
 | Número | 015-2018 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34634 (2018-05-08)\|La Gaceta 34634]] del 2018-05-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34634 (2018-05-08) - Zona de regularización, Sierra de Agalta +1\|La Gaceta 34634]] del 2018-05-08 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo número-015-2018, Adendum al Acuerdo 030-2013 |
 

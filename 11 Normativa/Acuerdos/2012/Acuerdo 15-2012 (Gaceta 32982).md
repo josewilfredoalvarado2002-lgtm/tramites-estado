@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "15-2012"
 titulo: "ACUERDO No. 15-2012"
-emisor: "Secretaría de Estado Interior y Población"
+emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32982
 gaceta_fecha: "2012-11-23"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32982 (2012-11-23)|La Gaceta 32982]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32982 (2012-11-23) - Evaluación del Rendimiento Académico +2|La Gaceta 32982]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos.: 15-2012 y 16-2012 Acuerdos Nos.: 11-2012, 12-2012 y 13-2012, Sección “B” Pág. 35 y 36."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121123-32982/download"
-extraido: "2026-11-15"
-huella: "275080ba02842d76"
+extraido: "2026-12-28"
+huella: "43d30740af5ed04e"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 15-2012
@@ -20,8 +20,8 @@ huella: "275080ba02842d76"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 15-2012 |
-| Emisor | Secretaría de Estado Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32982 (2012-11-23)\|La Gaceta 32982]] del 2012-11-23 |
+| Emisor | Secretaría de Estado en los Despachos del Interior y Población |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32982 (2012-11-23) - Evaluación del Rendimiento Académico +2\|La Gaceta 32982]] del 2012-11-23 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 15-2012 y 16-2012 Acuerdos Nos.: 11-2012, 12-2012 y 13-2012, Sección “B” Pág. 35 y 36. |
 
@@ -50,8 +50,6 @@ SEGUNDO: El presente Acuerdo es efectivo a partir de su fecha y deberá publicar
 PUBLÍQUESE.
 
 JUAN CARLOS LAGOS FUENTES GOBERNADOR DEPARTAMENTAL DE COPÁN
-
-Interior y Población
 
 ## Fuente
 

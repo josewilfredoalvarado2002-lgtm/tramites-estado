@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 30-2021"
 emisor: "Agencia de Regulación Sanitaria (ARSA)"
 gaceta_numero: 35723
 gaceta_fecha: "2021-09-20"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35723 (2021-09-20)|La Gaceta 35723]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35723 (2021-09-20) - Régimen de Carrera de la ARSA|La Gaceta 35723]]"
 paginas: "A. 1 - 28"
 sumario: "Acuerdo No. 30-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210920-35723/download"
@@ -21,7 +21,7 @@ huella: "78f4e07852ef229d"
 | Tipo de acto | Acuerdo |
 | Número | 30-2021 |
 | Emisor | Agencia de Regulación Sanitaria (ARSA) |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35723 (2021-09-20)\|La Gaceta 35723]] del 2021-09-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35723 (2021-09-20) - Régimen de Carrera de la ARSA\|La Gaceta 35723]] del 2021-09-20 |
 | Páginas | A. 1 - 28 |
 | Según el sumario de La Gaceta | Acuerdo No. 30-2021 |
 

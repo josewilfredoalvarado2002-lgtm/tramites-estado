@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 002-AMDC-UGA-2026"
 emisor: "Alcaldía Municipal del Distrito Central (AMDC)"
 gaceta_numero: 37310
 gaceta_fecha: "2026-12-02"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37310 (2026-12-02)|La Gaceta 37310]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37310 (2026-12-02) - Reforma Ley Industria Eléctrica +1|La Gaceta 37310]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo No. 002-AMDC-UGA-2026, Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261202-37310/download"
@@ -21,7 +21,7 @@ huella: "bf37ac6ef053ebae"
 | Tipo de acto | Acuerdo |
 | Número | 002-AMDC-UGA-2026 |
 | Emisor | Alcaldía Municipal del Distrito Central (AMDC) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37310 (2026-12-02)\|La Gaceta 37310]] del 2026-12-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37310 (2026-12-02) - Reforma Ley Industria Eléctrica +1\|La Gaceta 37310]] del 2026-12-02 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 002-AMDC-UGA-2026, Certificación |
 

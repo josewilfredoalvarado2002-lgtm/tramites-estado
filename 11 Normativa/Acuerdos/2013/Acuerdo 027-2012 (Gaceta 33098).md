@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 027-2012"
 emisor: "Secretaría de Estado en el Despacho de Seguridad"
 gaceta_numero: 33098
 gaceta_fecha: "2013-04-13"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33098 (2013-04-13)|La Gaceta 33098]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33098 (2013-04-13) - Ascensos en la Policía Nacional +2|La Gaceta 33098]]"
 paginas: "A. 2 - 3"
 sumario: "Oficio SEDS-SG-1178-2012.Acuerdo Número 027-2012.Acuerdo Número 028-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130413-33098/download"
@@ -21,7 +21,7 @@ huella: "75d61841f23bfb80"
 | Tipo de acto | Acuerdo |
 | Número | 027-2012 |
 | Emisor | Secretaría de Estado en el Despacho de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33098 (2013-04-13)\|La Gaceta 33098]] del 2013-04-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33098 (2013-04-13) - Ascensos en la Policía Nacional +2\|La Gaceta 33098]] del 2013-04-13 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Oficio SEDS-SG-1178-2012.Acuerdo Número 027-2012.Acuerdo Número 028-2011. |
 

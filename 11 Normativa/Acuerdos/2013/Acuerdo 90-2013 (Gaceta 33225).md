@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 90-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33225
 gaceta_fecha: "2013-09-10"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33225 (2013-09-10)|La Gaceta 33225]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33225 (2013-09-10) - Reforma Reglamento Letras de la Tesorería +3|La Gaceta 33225]]"
 paginas: "A. 7 - 12"
 sumario: "Acuerdo Ejecutivo Número 90-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130910-33225/download"
@@ -21,7 +21,7 @@ huella: "096c532ec0b9816e"
 | Tipo de acto | Acuerdo |
 | Número | 90-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33225 (2013-09-10)\|La Gaceta 33225]] del 2013-09-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33225 (2013-09-10) - Reforma Reglamento Letras de la Tesorería +3\|La Gaceta 33225]] del 2013-09-10 |
 | Páginas | A. 7 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 90-2013. |
 

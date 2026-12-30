@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-032-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33763
 gaceta_fecha: "2015-06-23"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33763 (2015-06-23)|La Gaceta 33763]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33763 (2015-06-23) - Ampliación de emergencia PCM-072-2014 +1|La Gaceta 33763]]"
 paginas: "A. 4 - 24"
 sumario: "Decretos Ejecutivos Números:PCM-031-2015 y PCM-032-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150623-33763/download"
@@ -21,7 +21,7 @@ huella: "800c2d3a149cb703"
 | Tipo de acto | Decreto |
 | Número | PCM-032-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33763 (2015-06-23)\|La Gaceta 33763]] del 2015-06-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33763 (2015-06-23) - Ampliación de emergencia PCM-072-2014 +1\|La Gaceta 33763]] del 2015-06-23 |
 | Páginas | A. 4 - 24 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números:PCM-031-2015 y PCM-032-2015. |
 

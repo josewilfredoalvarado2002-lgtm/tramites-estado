@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "49-2012"
 titulo: "ACUERDO NÚMERO 49-2012"
-emisor: "Secretaría de Industria y"
+emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32836
 gaceta_fecha: "2012-06-02"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32836 (2012-06-02)|La Gaceta 32836]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32836 (2012-06-02) - Convenio 102 de Seguridad Social +3|La Gaceta 32836]]"
 paginas: "A. 19 - 20"
 sumario: "Acuerdos Nos.: 198-A-2012, 48-2012, 49-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120602-32836/download"
-extraido: "2026-11-15"
-huella: "f01564c7591fcacb"
+extraido: "2026-12-28"
+huella: "202c73994307ab53"
 ---
 <!-- portal:inicio -->
 # ACUERDO NÚMERO 49-2012
@@ -20,8 +20,8 @@ huella: "f01564c7591fcacb"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 49-2012 |
-| Emisor | Secretaría de Industria y |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32836 (2012-06-02)\|La Gaceta 32836]] del 2012-06-02 |
+| Emisor | Secretaría de Industria y Comercio |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32836 (2012-06-02) - Convenio 102 de Seguridad Social +3\|La Gaceta 32836]] del 2012-06-02 |
 | Páginas | A. 19 - 20 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 198-A-2012, 48-2012, 49-2012. |
 
@@ -43,7 +43,7 @@ CONSIDERANDO: Que los informes técnicos que ha recibido el Poder Ejecutivo indi
 
 POR TANTO:
 
-En aplicación del Artículo 245, numerales 11 y 30 y demás aplicables de la Constitución de la República, del Decreto No. 94 de fecha 28 de abril de 1983, Artículo 10 del Decreto Ejecutivo número
+En aplicación del Artículo 245, numerales 11 y 30 y demás aplicables de la Constitución de la República, del Decreto No. 94 de fecha 28 de abril de 1983, Artículo 10 del Decreto Ejecutivo número PCM-02-2007, de fecha 13 de enero del 2007; Artículo 1 del Acuerdo Ejecutivo No. 016-2008 del 09 de abril del año 2008 y Artículos No. 1 y 2 del Decreto Ejecutivo No. PCM-M-37-2009 del 15 de diciembre de 2009, publicado el 16 de diciembre de 2009.
 
 ACUERDA:
 

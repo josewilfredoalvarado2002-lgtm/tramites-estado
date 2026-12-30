@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "16-2012"
 titulo: "ACUERDO No. 16-2012"
-emisor: "SECRETARÍA DEL INTERIOR Y POBLACIÓN"
+emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32982
 gaceta_fecha: "2012-11-23"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32982 (2012-11-23)|La Gaceta 32982]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32982 (2012-11-23) - Evaluación del Rendimiento Académico +2|La Gaceta 32982]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 15-2012 y 16-2012 Acuerdos Nos.: 11-2012, 12-2012 y 13-2012, Sección “B” Pág. 35 y 36."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121123-32982/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "6de0a11c3083bc28"
 ---
 <!-- portal:inicio -->
@@ -20,8 +20,8 @@ huella: "6de0a11c3083bc28"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 16-2012 |
-| Emisor | SECRETARÍA DEL INTERIOR Y POBLACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32982 (2012-11-23)\|La Gaceta 32982]] del 2012-11-23 |
+| Emisor | Secretaría de Estado en los Despachos del Interior y Población |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32982 (2012-11-23) - Evaluación del Rendimiento Académico +2\|La Gaceta 32982]] del 2012-11-23 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 15-2012 y 16-2012 Acuerdos Nos.: 11-2012, 12-2012 y 13-2012, Sección “B” Pág. 35 y 36. |
 

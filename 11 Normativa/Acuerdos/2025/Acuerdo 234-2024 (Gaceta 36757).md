@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 234-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36757
 gaceta_fecha: "2025-02-04"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36757 (2025-02-04)|La Gaceta 36757]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36757 (2025-02-04) - Nombramientos y cancelaciones (5)|La Gaceta 36757]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdos Ejecutivos Nos. 222-2024,232-2024, 233-2024, 234-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250204-36757/download"
@@ -21,7 +21,7 @@ huella: "3f966a17225966e8"
 | Tipo de acto | Acuerdo |
 | Número | 234-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36757 (2025-02-04)\|La Gaceta 36757]] del 2025-02-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36757 (2025-02-04) - Nombramientos y cancelaciones (5)\|La Gaceta 36757]] del 2025-02-04 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 222-2024,232-2024, 233-2024, 234-2024 |
 

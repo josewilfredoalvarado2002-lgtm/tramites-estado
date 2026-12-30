@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 130-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36935
 gaceta_fecha: "2025-09-05"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36935 (2025-09-05)|La Gaceta 36935]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36935 (2025-09-05) - Revocación de delegación, Inquilinato +12|La Gaceta 36935]]"
 paginas: "A. 9"
 sumario: "Acuerdos Ejecutivos Nos. 74-A-2025,114-2025, 124-2025, 130-2025Acuerdo Ministerial No. 260-2025,Acuerdo No. 311-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250905-36935/download"
@@ -21,7 +21,7 @@ huella: "1204fa7f694646b3"
 | Tipo de acto | Acuerdo |
 | Número | 130-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36935 (2025-09-05)\|La Gaceta 36935]] del 2025-09-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36935 (2025-09-05) - Revocación de delegación, Inquilinato +12\|La Gaceta 36935]] del 2025-09-05 |
 | Páginas | A. 9 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 74-A-2025,114-2025, 124-2025, 130-2025Acuerdo Ministerial No. 260-2025,Acuerdo No. 311-2025 |
 

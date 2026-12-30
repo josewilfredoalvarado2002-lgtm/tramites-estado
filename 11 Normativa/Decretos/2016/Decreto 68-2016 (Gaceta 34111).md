@@ -6,7 +6,7 @@ titulo: "DECRETO No. 68-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34111
 gaceta_fecha: "2016-08-13"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34111 (2016-08-13)|La Gaceta 34111]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34111 (2016-08-13) - Reglamento Junta de Industria Militar +2|La Gaceta 34111]]"
 paginas: "A. 1 - 18"
 sumario: "Decreto No. 68-2016, 22-2016; SECRETARÍA DE FINANZAS: Acuerdos S.D.M. No. 003-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160813-34111/download"
@@ -21,7 +21,7 @@ huella: "02b10f41886f3c52"
 | Tipo de acto | Decreto |
 | Número | 68-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34111 (2016-08-13)\|La Gaceta 34111]] del 2016-08-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34111 (2016-08-13) - Reglamento Junta de Industria Militar +2\|La Gaceta 34111]] del 2016-08-13 |
 | Páginas | A. 1 - 18 |
 | Según el sumario de La Gaceta | Decreto No. 68-2016, 22-2016; SECRETARÍA DE FINANZAS: Acuerdos S.D.M. No. 003-2015 |
 

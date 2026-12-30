@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 09-DGAJTC-2025"
 emisor: "Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 36847
 gaceta_fecha: "2025-05-26"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36847 (2025-05-26)|La Gaceta 36847]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36847 (2025-05-26) - Convenio Iberoamericano de Talento|La Gaceta 36847]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo Ejecutivo No. 09-DGAJTC-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250526-36847/download"
@@ -21,7 +21,7 @@ huella: "5cd242a91d998a0d"
 | Tipo de acto | Acuerdo |
 | Número | 09-DGAJTC-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36847 (2025-05-26)\|La Gaceta 36847]] del 2025-05-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36847 (2025-05-26) - Convenio Iberoamericano de Talento\|La Gaceta 36847]] del 2025-05-26 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 09-DGAJTC-2025 |
 

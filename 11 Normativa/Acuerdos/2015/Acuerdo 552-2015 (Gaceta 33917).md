@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 552-2015"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33917
 gaceta_fecha: "2015-12-24"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33917 (2015-12-24)|La Gaceta 33917]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33917 (2015-12-24) - Transferencia a la Universidad de Agricultura +1|La Gaceta 33917]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo Número 552-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151224-33917/download"
@@ -21,7 +21,7 @@ huella: "94da8dec5350155e"
 | Tipo de acto | Acuerdo |
 | Número | 552-2015 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33917 (2015-12-24)\|La Gaceta 33917]] del 2015-12-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33917 (2015-12-24) - Transferencia a la Universidad de Agricultura +1\|La Gaceta 33917]] del 2015-12-24 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 552-2015 |
 

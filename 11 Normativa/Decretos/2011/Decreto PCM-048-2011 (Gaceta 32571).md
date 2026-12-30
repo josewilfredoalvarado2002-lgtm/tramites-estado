@@ -6,12 +6,12 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-048-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32571
 gaceta_fecha: "2011-07-19"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32571 (2011-07-19)|La Gaceta 32571]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32571 (2011-07-19) - Unidad de Cambio Climático en Finanzas|La Gaceta 32571]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo No.: PCM-048-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110719-32571/download"
-extraido: "2026-11-15"
-huella: "62c2a193fe320f83"
+extraido: "2026-12-28"
+huella: "ec40e67484df079b"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO NÚMERO PCM-048-2011
@@ -21,11 +21,19 @@ huella: "62c2a193fe320f83"
 | Tipo de acto | Decreto |
 | Número | PCM-048-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32571 (2011-07-19)\|La Gaceta 32571]] del 2011-07-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32571 (2011-07-19) - Unidad de Cambio Climático en Finanzas\|La Gaceta 32571]] del 2011-07-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo No.: PCM-048-2011. |
 
 ## Texto
+
+EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA, EN CONSEJO DE MINISTROS(AS)
+
+CONSIDERANDO: Que la República de Honduras es suscriptora del Convenio Marco de las Naciones Unidas sobre Cambio Climático (CMNUCC), el cual fue ratificado por el Congreso Nacional, mediante el Decreto Legislativo No. 26-95 de fecha 29 de Julio de 1995, habiendo asumido con su firma compromisos, algunos de los cuales, por ser su competencia, son responsabilidad de la Secretaría de Estado en los Despachos de Recursos Naturales y Ambiente (SERNA) y que además se desempeña como punto focal político.
+
+CONSIDERANDO: Que el Convenio Marco de las Naciones Unidas sobre Cambio Climático (CMNUCC), fue suscrito por 154 países en la Cumbre de la Tierra celebrada en Río de Janeiro, Brasil, en el año 1992, reconociéndose con su firma que las actividades humanas de producción y consumo de bienes puede llegar a representar una de las más grandes amenazas para el ambiente y desarrollo económico mundial, al aumentar las emisiones de Gases de Efecto Invernadero (GEI).
+
+CONSIDERANDO: Que el objeto fundamental de dicho Convenio es lograr la estabilización de las concentraciones de los Gases de Efecto Invernadero en la atmósfera a un nivel que impida interferencias antropógenas o efectos peligrosos en el sistema climático.
 
 CONSIDERANDO: Que mediante Decreto Ejecutivo Número PCM-046-2010 de fecha 29 de Noviembre de 2010, publicado en el Diario Oficial La Gaceta No. 32,392 de fecha 15 de Diciembre de 2010, se crea corno Política de Gobierno la “Estrategia Nacional de Cambio Climático de la República de Honduras”.
 

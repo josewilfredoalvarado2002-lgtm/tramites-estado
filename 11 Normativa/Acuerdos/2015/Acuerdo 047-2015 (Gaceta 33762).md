@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 047-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33762
 gaceta_fecha: "2015-06-22"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33762 (2015-06-22)|La Gaceta 33762]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33762 (2015-06-22) - Registro de la Marca Honduras +3|La Gaceta 33762]]"
 paginas: "A. 3"
 sumario: "Acuerdos Ministeriales Nos.: 047-2015 y 060-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150622-33762/download"
@@ -21,7 +21,7 @@ huella: "afa44747c5c32e03"
 | Tipo de acto | Acuerdo |
 | Número | 047-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33762 (2015-06-22)\|La Gaceta 33762]] del 2015-06-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33762 (2015-06-22) - Registro de la Marca Honduras +3\|La Gaceta 33762]] del 2015-06-22 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos.: 047-2015 y 060-2015 |
 

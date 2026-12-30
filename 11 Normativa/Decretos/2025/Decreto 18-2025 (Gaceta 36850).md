@@ -6,7 +6,7 @@ titulo: "DECRETO No. 18-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 36850
 gaceta_fecha: "2025-05-29"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36850 (2025-05-29)|La Gaceta 36850]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36850 (2025-05-29) - Reforma Decreto 69-2024, préstamo municipal +5|La Gaceta 36850]]"
 paginas: "A. 1 - 13"
 sumario: "Decretos Nos. 18-2025, 22-2025, 35-2025,36-2025, 37-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250529-36850/download"
@@ -21,7 +21,7 @@ huella: "6f13fcdc1680bcc3"
 | Tipo de acto | Decreto |
 | Número | 18-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36850 (2025-05-29)\|La Gaceta 36850]] del 2025-05-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36850 (2025-05-29) - Reforma Decreto 69-2024, préstamo municipal +5\|La Gaceta 36850]] del 2025-05-29 |
 | Páginas | A. 1 - 13 |
 | Según el sumario de La Gaceta | Decretos Nos. 18-2025, 22-2025, 35-2025,36-2025, 37-2025 |
 

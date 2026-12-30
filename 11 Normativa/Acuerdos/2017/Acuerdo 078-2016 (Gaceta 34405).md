@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 078-2016"
 emisor: "PRESIDENCIA DE LA REPÚBLICA"
 gaceta_numero: 34405
 gaceta_fecha: "2017-08-01"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34405 (2017-08-01)|La Gaceta 34405]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34405 (2017-08-01) - Autorización al Procurador General|La Gaceta 34405]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo Número 078-2016; SECRETARÍA DE FINANZAS: Acuerdo Número: 502"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170801-34405/download"
@@ -21,7 +21,7 @@ huella: "3213ce795b08c1ce"
 | Tipo de acto | Acuerdo |
 | Número | 078-2016 |
 | Emisor | PRESIDENCIA DE LA REPÚBLICA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34405 (2017-08-01)\|La Gaceta 34405]] del 2017-08-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34405 (2017-08-01) - Autorización al Procurador General\|La Gaceta 34405]] del 2017-08-01 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 078-2016; SECRETARÍA DE FINANZAS: Acuerdo Número: 502 |
 

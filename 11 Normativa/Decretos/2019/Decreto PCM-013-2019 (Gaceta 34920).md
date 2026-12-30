@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-013-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34920
 gaceta_fecha: "2019-04-12"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34920 (2019-04-12)|La Gaceta 34920]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34920 (2019-04-12) - Reforma Ley del RNP +7|La Gaceta 34920]]"
 paginas: "A. 9 - 11"
 sumario: "Decreto Ejecutivo número PCM-013-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190412-34920/download"
@@ -21,7 +21,7 @@ huella: "812aa70eac1e7c8c"
 | Tipo de acto | Decreto |
 | Número | PCM-013-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34920 (2019-04-12)\|La Gaceta 34920]] del 2019-04-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34920 (2019-04-12) - Reforma Ley del RNP +7\|La Gaceta 34920]] del 2019-04-12 |
 | Páginas | A. 9 - 11 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-013-2019 |
 

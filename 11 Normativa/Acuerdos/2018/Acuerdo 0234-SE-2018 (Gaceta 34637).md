@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0234-SE-2018"
 emisor: "Secretaría de Educación"
 gaceta_numero: 34637
 gaceta_fecha: "2018-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34637 (2018-05-11)|La Gaceta 34637]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34637 (2018-05-11) - Nulidad del concurso docente 2017 +1|La Gaceta 34637]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdo No. 0234-SE-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180511-34637/download"
@@ -21,7 +21,7 @@ huella: "09d38b6106f97ea5"
 | Tipo de acto | Acuerdo |
 | Número | 0234-SE-2018 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34637 (2018-05-11)\|La Gaceta 34637]] del 2018-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34637 (2018-05-11) - Nulidad del concurso docente 2017 +1\|La Gaceta 34637]] del 2018-05-11 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 0234-SE-2018 |
 

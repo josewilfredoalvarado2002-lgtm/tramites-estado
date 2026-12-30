@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 018-2023"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36152
 gaceta_fecha: "2023-02-10"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36152 (2023-02-10)|La Gaceta 36152]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36152 (2023-02-10) - Delegación, Regional Nor-Occidental +1|La Gaceta 36152]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdos Ministeriales Nos. 017-2023,018-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230210-36152/download"
@@ -21,7 +21,7 @@ huella: "4c1b4b6c44beee85"
 | Tipo de acto | Acuerdo |
 | Número | 018-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36152 (2023-02-10)\|La Gaceta 36152]] del 2023-02-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36152 (2023-02-10) - Delegación, Regional Nor-Occidental +1\|La Gaceta 36152]] del 2023-02-10 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 017-2023,018-2023 |
 

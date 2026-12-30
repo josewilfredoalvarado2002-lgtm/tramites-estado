@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación, Acuerdo Número 04-2023
 emisor: "UNIVERSIDAD NACIONAL AUTÓNOMA DE HONDURAS"
 gaceta_numero: 36240
 gaceta_fecha: "2023-05-29"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36240 (2023-05-29)|La Gaceta 36240]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36240 (2023-05-29) - Reglamento Junta de Dirección Universitaria|La Gaceta 36240]]"
 paginas: "A. 1 - 12"
 sumario: "Certificación, Acuerdo Número 04-2023-JDU-UNAH"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230529-36240/download"
@@ -21,7 +21,7 @@ huella: "05c06cc97ea2c6fe"
 | Tipo de acto | Acuerdo |
 | Número | 04-2023-JDU-UNAH |
 | Emisor | UNIVERSIDAD NACIONAL AUTÓNOMA DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36240 (2023-05-29)\|La Gaceta 36240]] del 2023-05-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36240 (2023-05-29) - Reglamento Junta de Dirección Universitaria\|La Gaceta 36240]] del 2023-05-29 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo Número 04-2023-JDU-UNAH |
 

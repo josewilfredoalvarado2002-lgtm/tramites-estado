@@ -6,7 +6,7 @@ titulo: "DECRETO No. 154-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34219
 gaceta_fecha: "2016-12-22"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34219 (2016-12-22)|La Gaceta 34219]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34219 (2016-12-22) - Consultoría para proyectos APP, COALIANZA +3|La Gaceta 34219]]"
 paginas: "A. 6"
 sumario: "Decreto Ejecutivo número PCM-080-2016.PODER LEGISLATIVO: Decretos números: 154-2016 y 158-2016.SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161222-34219/download"
@@ -21,7 +21,7 @@ huella: "4dd631f116a9f07f"
 | Tipo de acto | Decreto |
 | Número | 154-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34219 (2016-12-22)\|La Gaceta 34219]] del 2016-12-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34219 (2016-12-22) - Consultoría para proyectos APP, COALIANZA +3\|La Gaceta 34219]] del 2016-12-22 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-080-2016.PODER LEGISLATIVO: Decretos números: 154-2016 y 158-2016.SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
 

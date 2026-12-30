@@ -6,7 +6,7 @@ titulo: "ACUERDO - 036-2017"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34574
 gaceta_fecha: "2018-02-21"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34574 (2018-02-21)|La Gaceta 34574]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34574 (2018-02-21) - Reglamento de la Matrícula Consular +3|La Gaceta 34574]]"
 paginas: "A. 12 - 13"
 sumario: "Acuerdo - 036-2017, 006-2018, 007-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180221-34574-2/download"
@@ -21,7 +21,7 @@ huella: "1a7315b51310ebbf"
 | Tipo de acto | Acuerdo |
 | Número | 036-2017 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34574 (2018-02-21)\|La Gaceta 34574]] del 2018-02-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34574 (2018-02-21) - Reglamento de la Matrícula Consular +3\|La Gaceta 34574]] del 2018-02-21 |
 | Páginas | A. 12 - 13 |
 | Según el sumario de La Gaceta | Acuerdo - 036-2017, 006-2018, 007-2018 |
 

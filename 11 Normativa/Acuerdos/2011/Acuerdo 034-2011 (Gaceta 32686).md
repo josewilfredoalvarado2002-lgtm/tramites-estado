@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 034-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32686
 gaceta_fecha: "2011-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32686 (2011-12-05)|La Gaceta 32686]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32686 (2011-12-05) - Reglamento Ley Especial Simplificación +5|La Gaceta 32686]]"
 paginas: "A. 1 - 5"
 sumario: "PODER EJECUTIVO034-2011 Acuerda: “REGLAMENTO DE LA LEYESPECIAL PARA LA SIMPLIFICACIÓNDE LOS PROCEDIMIENTOS DEINVERSIÓN EN INFRAESTRUCTURA PÚBLICA."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111205-32686/download"
@@ -21,7 +21,7 @@ huella: "5865857e28ea6120"
 | Tipo de acto | Acuerdo |
 | Número | 034-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32686 (2011-12-05)\|La Gaceta 32686]] del 2011-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32686 (2011-12-05) - Reglamento Ley Especial Simplificación +5\|La Gaceta 32686]] del 2011-12-05 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | PODER EJECUTIVO034-2011 Acuerda: “REGLAMENTO DE LA LEYESPECIAL PARA LA SIMPLIFICACIÓNDE LOS PROCEDIMIENTOS DEINVERSIÓN EN INFRAESTRUCTURA PÚBLICA. |
 

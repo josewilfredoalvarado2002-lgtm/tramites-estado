@@ -6,7 +6,7 @@ titulo: "DECRETO No. 165-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35187
 gaceta_fecha: "2020-02-28"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35187 (2020-02-28)|La Gaceta 35187]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35187 (2020-02-28) - Reforma Decreto 37-2018, contrato de AMDC|La Gaceta 35187]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 165-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200228-35187/download"
@@ -21,7 +21,7 @@ huella: "5b8e4bd33581a8a1"
 | Tipo de acto | Decreto |
 | Número | 165-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35187 (2020-02-28)\|La Gaceta 35187]] del 2020-02-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35187 (2020-02-28) - Reforma Decreto 37-2018, contrato de AMDC\|La Gaceta 35187]] del 2020-02-28 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 165-2019 |
 

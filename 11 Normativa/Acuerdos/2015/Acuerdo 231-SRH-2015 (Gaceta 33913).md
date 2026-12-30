@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 231-SRH-2015"
 emisor: "Secretaría de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 33913
 gaceta_fecha: "2015-12-19"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33913 (2015-12-19)|La Gaceta 33913]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33913 (2015-12-19) - Exportación de frijol rojo +3|La Gaceta 33913]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. 231-SRH-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151219-33913/download"
@@ -21,7 +21,7 @@ huella: "2efd527947317549"
 | Tipo de acto | Acuerdo |
 | Número | 231-SRH-2015 |
 | Emisor | Secretaría de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33913 (2015-12-19)\|La Gaceta 33913]] del 2015-12-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33913 (2015-12-19) - Exportación de frijol rojo +3\|La Gaceta 33913]] del 2015-12-19 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 231-SRH-2015. |
 

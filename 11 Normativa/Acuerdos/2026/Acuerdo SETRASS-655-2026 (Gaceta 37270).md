@@ -6,7 +6,7 @@ titulo: "ACUERDO N° SETRASS-655-2026"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 37270
 gaceta_fecha: "2026-10-15"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37270 (2026-10-15)|La Gaceta 37270]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37270 (2026-10-15) - Reglamento pasaportes diplomáticos +3|La Gaceta 37270]]"
 paginas: "A. 12 - 15"
 sumario: "Acuerdo Nos. SETRASS-655-2026, SETRASS-659-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261015-37270/download"
@@ -21,7 +21,7 @@ huella: "5ee16e74446bac9e"
 | Tipo de acto | Acuerdo |
 | Número | SETRASS-655-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37270 (2026-10-15)\|La Gaceta 37270]] del 2026-10-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37270 (2026-10-15) - Reglamento pasaportes diplomáticos +3\|La Gaceta 37270]] del 2026-10-15 |
 | Páginas | A. 12 - 15 |
 | Según el sumario de La Gaceta | Acuerdo Nos. SETRASS-655-2026, SETRASS-659-2026 |
 

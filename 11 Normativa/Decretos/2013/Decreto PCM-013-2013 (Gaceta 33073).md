@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-013-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33073
 gaceta_fecha: "2013-03-12"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33073 (2013-03-12)|La Gaceta 33073]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33073 (2013-03-12) - Política Pública de Derechos Humanos +3|La Gaceta 33073]]"
 paginas: "A. 5 - 8"
 sumario: "Decreta: Aprobar la “Política Pública y PlanNacional de Acción en Derechos Humanos”anexos al presente Decreto Ejecutivo.Decreto Ejecutivo Número PCM-013-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130312-33073/download"
@@ -21,7 +21,7 @@ huella: "f4ff6f7023b040b2"
 | Tipo de acto | Decreto |
 | Número | PCM-013-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33073 (2013-03-12)\|La Gaceta 33073]] del 2013-03-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33073 (2013-03-12) - Política Pública de Derechos Humanos +3\|La Gaceta 33073]] del 2013-03-12 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Decreta: Aprobar la “Política Pública y PlanNacional de Acción en Derechos Humanos”anexos al presente Decreto Ejecutivo.Decreto Ejecutivo Número PCM-013-2013. |
 

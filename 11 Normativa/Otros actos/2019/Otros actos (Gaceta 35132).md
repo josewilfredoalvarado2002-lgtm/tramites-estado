@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 35132
 gaceta_fecha: "2019-12-24"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35132 (2019-12-24)|La Gaceta 35132]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35132 (2019-12-24) - Delegación de funciones en Finanzas +2|La Gaceta 35132]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191224-35132/download"
@@ -21,7 +21,7 @@ huella: "586f5fe8aacc2876"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35132 (2019-12-24)\|La Gaceta 35132]] del 2019-12-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35132 (2019-12-24) - Delegación de funciones en Finanzas +2\|La Gaceta 35132]] del 2019-12-24 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

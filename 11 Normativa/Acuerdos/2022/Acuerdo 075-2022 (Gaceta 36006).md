@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL 075-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 36006
 gaceta_fecha: "2022-08-19"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36006 (2022-08-19)|La Gaceta 36006]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36006 (2022-08-19) - TLC México, incorporación al orden interno +2|La Gaceta 36006]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ministerial 075-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220819-36006/download"
@@ -21,7 +21,7 @@ huella: "fa4bfa9fe928c49e"
 | Tipo de acto | Acuerdo |
 | Número | 075-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36006 (2022-08-19)\|La Gaceta 36006]] del 2022-08-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36006 (2022-08-19) - TLC México, incorporación al orden interno +2\|La Gaceta 36006]] del 2022-08-19 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial 075-2022 |
 

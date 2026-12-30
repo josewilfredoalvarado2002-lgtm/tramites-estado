@@ -6,12 +6,12 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 03-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33641
 gaceta_fecha: "2015-01-26"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33641 (2015-01-26)|La Gaceta 33641]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33641 (2015-01-26) - Abastecimiento de medicamentos en Salud +3|La Gaceta 33641]]"
 paginas: "A. 5 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150126-33641/download"
-extraido: "2026-11-15"
-huella: "1e71d16586cc73e9"
+extraido: "2026-12-28"
+huella: "80ecefecc0615381"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO NÚMERO PCM 03-2015
@@ -21,7 +21,7 @@ huella: "1e71d16586cc73e9"
 | Tipo de acto | Decreto |
 | Número | PCM-03-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33641 (2015-01-26)\|La Gaceta 33641]] del 2015-01-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33641 (2015-01-26) - Abastecimiento de medicamentos en Salud +3\|La Gaceta 33641]] del 2015-01-26 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
@@ -39,7 +39,7 @@ CONSIDERANDO: Que es competencia del Presidente de la República a través de la
 
 CONSIDERANDO: Que conforme al Artículo 9 de la Ley de Contratación del Estado, es atribución del Presidente de la República en Consejo de Ministros, DECLARAR ESTADO DE EMERGENCIA en caso de calamidad pública.
 
-CONSIDERANDO: Que la Red Integrada de Servicios en Salud presenta niveles críticos de hondureña.
+CONSIDERANDO: Que la Red Integrada de Servicios en Salud presenta niveles críticos de desabastecimiento de Medicamento e Insumos vitales y esenciales poniendo en precario la salud de la población hondureña.
 
 CONSIDERANDO: Que el Presidente de la República tiene a su cargo la suprema dirección y coordinación de la Administración Pública Centralizada y Descentralizada y que para el mejor funcionamiento de las mismas podrá crear, para propósitos de interés público, comisiones integradas por funcionarios públicos y representantes de los diversos sectores de la vida nacional.
 

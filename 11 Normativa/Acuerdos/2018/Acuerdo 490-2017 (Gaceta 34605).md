@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 490-2017"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34605
 gaceta_fecha: "2018-04-02"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34605 (2018-04-02)|La Gaceta 34605]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34605 (2018-04-02) - Convenio de compra de maíz, sorgo y soya +1|La Gaceta 34605]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 490-2017; SECRETARÍA DE DERECHOSHUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Resolución No. 989-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180402-34605/download"
@@ -21,7 +21,7 @@ huella: "4620de98c4ae451e"
 | Tipo de acto | Acuerdo |
 | Número | 490-2017 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34605 (2018-04-02)\|La Gaceta 34605]] del 2018-04-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34605 (2018-04-02) - Convenio de compra de maíz, sorgo y soya +1\|La Gaceta 34605]] del 2018-04-02 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 490-2017; SECRETARÍA DE DERECHOSHUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Resolución No. 989-2017 |
 

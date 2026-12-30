@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 85-2021"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35645
 gaceta_fecha: "2021-07-02"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35645 (2021-07-02)|La Gaceta 35645]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35645 (2021-07-02) - Reforma Reglamento Ley de Migración +4|La Gaceta 35645]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo número 85-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210702-35645/download"
@@ -21,7 +21,7 @@ huella: "fbe117c27a01d53e"
 | Tipo de acto | Acuerdo |
 | Número | 85-2021 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35645 (2021-07-02)\|La Gaceta 35645]] del 2021-07-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35645 (2021-07-02) - Reforma Reglamento Ley de Migración +4\|La Gaceta 35645]] del 2021-07-02 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo número 85-2021 |
 

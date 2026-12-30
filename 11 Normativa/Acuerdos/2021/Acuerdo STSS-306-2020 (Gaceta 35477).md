@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-306-2020"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 35477
 gaceta_fecha: "2021-01-04"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35477 (2021-01-04)|La Gaceta 35477]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35477 (2021-01-04) - Ampliación presupuestaria de la Presidencia +27|La Gaceta 35477]]"
 paginas: "A. 17"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210104-35477/download"
@@ -21,7 +21,7 @@ huella: "12d713d4a353f5c8"
 | Tipo de acto | Acuerdo |
 | Número | STSS-306-2020 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35477 (2021-01-04)\|La Gaceta 35477]] del 2021-01-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35477 (2021-01-04) - Ampliación presupuestaria de la Presidencia +27\|La Gaceta 35477]] del 2021-01-04 |
 | Páginas | A. 17 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

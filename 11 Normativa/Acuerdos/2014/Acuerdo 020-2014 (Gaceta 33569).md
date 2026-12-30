@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 020-2014"
 emisor: "No consta en la fuente"
 gaceta_numero: 33569
 gaceta_fecha: "2014-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33569 (2014-10-31)|La Gaceta 33569]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33569 (2014-10-31) - Zonas de regularización, áreas protegidas +1|La Gaceta 33569]]"
 paginas: "A. 6 - 7"
 sumario: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE “ICF”.Acuerdo No. 016-2014.Acuerdo No. 020-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141031-33569/download"
@@ -21,7 +21,7 @@ huella: "ac38412c35260976"
 | Tipo de acto | Acuerdo |
 | Número | 020-2014 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33569 (2014-10-31)\|La Gaceta 33569]] del 2014-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33569 (2014-10-31) - Zonas de regularización, áreas protegidas +1\|La Gaceta 33569]] del 2014-10-31 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE “ICF”.Acuerdo No. 016-2014.Acuerdo No. 020-2014. |
 

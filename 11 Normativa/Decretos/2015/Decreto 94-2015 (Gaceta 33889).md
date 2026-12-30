@@ -6,7 +6,7 @@ titulo: "DECRETO No. 94-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33889
 gaceta_fecha: "2015-11-21"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33889 (2015-11-21)|La Gaceta 33889]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33889 (2015-11-21) - Convenios con la Fundación Convive Mejor|La Gaceta 33889]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 94-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151121-33889/download"
@@ -21,7 +21,7 @@ huella: "46f41bec35b55815"
 | Tipo de acto | Decreto |
 | Número | 94-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33889 (2015-11-21)\|La Gaceta 33889]] del 2015-11-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33889 (2015-11-21) - Convenios con la Fundación Convive Mejor\|La Gaceta 33889]] del 2015-11-21 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 94-2015. |
 

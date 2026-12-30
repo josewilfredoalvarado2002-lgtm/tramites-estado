@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 37014
 gaceta_fecha: "2025-12-09"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37014 (2025-12-09)|La Gaceta 37014]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37014 (2025-12-09) - Guía de Inclusión, Personas Discapacidad +1|La Gaceta 37014]]"
 paginas: "A. 1 - 44"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251209-37014/download"
-extraido: "2026-11-14"
-huella: "6256164866e7fd03"
+extraido: "2026-12-28"
+huella: "76cf671e115ef01d"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,7 +21,7 @@ huella: "6256164866e7fd03"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37014 (2025-12-09)\|La Gaceta 37014]] del 2025-12-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37014 (2025-12-09) - Guía de Inclusión, Personas Discapacidad +1\|La Gaceta 37014]] del 2025-12-09 |
 | Páginas | A. 1 - 44 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
@@ -469,7 +469,7 @@ Personacon hipoacusia Personacon discapacidadfísica. Personacon movilidadreduci
 
 17. Valoración funcional del puesto de trabajo. Determina la capacidad física del trabajador o aspirante a un puesto de trabajo en función de las tareas requeridas por el puesto laboral.
 
-Factores cognitivos Comprensión Atención OrientaciónEspacial Memoria Visual Memoria Auditiva Factores Sensoriales Agudeza Auditiva AgudezaVisual Resistencia Aptitudes Físicas Sentido del Olfato Percepción Táctil Coordinación Manipulativa Fuerza Factores Académicos Lectura Escritura Autonomía Personal Toma de Decisiones Desplazamiento Adaptabilidad Iniciativa Habilidadessociales ycomunicativas Expresión Verbal Escucha Activa Empatía
+Factores cognitivos Comprensión Atención OrientaciónEspacial Memoria Visual Memoria Auditiva Factores Sensoriales Discriminación Visual Agudeza Auditiva AgudezaVisual Resistencia Aptitudes Físicas Sentido del Olfato Percepción Táctil Coordinación Manipulativa Fuerza Factores Académicos Lectura Escritura Autonomía Personal Toma de Decisiones Desplazamiento Adaptabilidad Iniciativa Habilidadessociales ycomunicativas Expresión Verbal Escucha Activa Empatía
 
 10.1 Bolsa Virtual de Empleos La Secretaría de Desarrollo Social (SEDESOL) a través de la Dirección General de Desarrollo para las Personas con Discapacidad (DIGEDEPDI) ha creado la "Bolsa Virtual de Empleo para personas con Discapacidad", para generar oportunidades y condiciones de igualdad para este sector poblacional, garantizando el respeto a sus derechos humanos y laborales.
 
@@ -523,11 +523,11 @@ El entorno físico de trabajo ylos servicios de atención deben ser accesibles, 
 
 1. Deberde realizaruna identificación de necesidades segúnla discapacidad de la persona:
 
-a) Demandas Físicas Zonas de alcance: horizontal y vertical, tanto lateral como frontal Movimientos requeridos para realizar las tareas Movimientos con las manos: destreza, potencia en el agarre o manipulación simple, con una o ambas manos
+a) Demandas Físicas Zonas de alcance: horizontal y vertical, tanto lateral como frontal Postura Movimientos requeridos para realizar las tareas Movimientos con las manos: destreza, potencia en el agarre o manipulación simple, con una o ambas manos
 
 b) Demandas Visuales Tamaño del objeto (agudeza visual) Visión periférica Distancia entre el ojo y el objeto observado (acomodación) Iluminación (adaptación /cambios de iluminación) Contraste (figura/fondo)
 
-c) Demandas auditivas Avisos (megáfonos, sirenas) Mensajes orales (persona-persona, persona-grupo) Existencia de ruidos/fuentes de sonido
+c) Demandas auditivas Percepción de colores Avisos (megáfonos, sirenas) Mensajes orales (persona-persona, persona-grupo) Existencia de ruidos/fuentes de sonido Llamadas telefónicas (fijo, móvil)
 
 d) Demandas cognitivas Cantidad de información que se recibe Complejidad de la información Cantidad de tiempo para dar respuesta Cantidad de tiempo con atención
 

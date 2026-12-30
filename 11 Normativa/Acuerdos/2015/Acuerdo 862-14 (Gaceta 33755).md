@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 862-14"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33755
 gaceta_fecha: "2015-06-13"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33755 (2015-06-13)|La Gaceta 33755]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33755 (2015-06-13) - Convenio de compra de grano nacional +2|La Gaceta 33755]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdos Nos.: A-316-15, A-788-14 y 862-14."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150613-33755/download"
@@ -21,7 +21,7 @@ huella: "a4ceba3a670e2028"
 | Tipo de acto | Acuerdo |
 | Número | 862-14 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33755 (2015-06-13)\|La Gaceta 33755]] del 2015-06-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33755 (2015-06-13) - Convenio de compra de grano nacional +2\|La Gaceta 33755]] del 2015-06-13 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: A-316-15, A-788-14 y 862-14. |
 

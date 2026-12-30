@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMRO PCM-061-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33341
 gaceta_fecha: "2014-01-29"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33341 (2014-01-29)|La Gaceta 33341]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33341 (2014-01-29) - Reforma Reglamento del Poder Ejecutivo +1|La Gaceta 33341]]"
 paginas: "A. 16 - 20"
 sumario: "Decreto Ejecutivo Número PCM-061-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140129-33341/download"
@@ -21,7 +21,7 @@ huella: "89b2ab1acf20c5f9"
 | Tipo de acto | Decreto |
 | Número | PCM-061-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33341 (2014-01-29)\|La Gaceta 33341]] del 2014-01-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33341 (2014-01-29) - Reforma Reglamento del Poder Ejecutivo +1\|La Gaceta 33341]] del 2014-01-29 |
 | Páginas | A. 16 - 20 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-061-2013. |
 

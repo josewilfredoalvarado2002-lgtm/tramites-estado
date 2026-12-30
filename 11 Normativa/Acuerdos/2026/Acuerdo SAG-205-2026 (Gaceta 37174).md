@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-205-2026"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 37174
 gaceta_fecha: "2026-06-22"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37174 (2026-06-22)|La Gaceta 37174]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37174 (2026-06-22) - Delegaciones (3)|La Gaceta 37174]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Nos. SAG-205-2026, SAG-206-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260622-37174/download"
@@ -21,7 +21,7 @@ huella: "fee6b83a720730d3"
 | Tipo de acto | Acuerdo |
 | Número | SAG-205-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37174 (2026-06-22)\|La Gaceta 37174]] del 2026-06-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37174 (2026-06-22) - Delegaciones (3)\|La Gaceta 37174]] del 2026-06-22 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SAG-205-2026, SAG-206-2026 |
 

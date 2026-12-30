@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 009-2016"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33972
 gaceta_fecha: "2016-02-29"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33972 (2016-02-29)|La Gaceta 33972]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33972 (2016-02-29) - Nombramientos en Cuerpo de Bomberos +53|La Gaceta 33972]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 009-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160229-33972/download"
@@ -21,7 +21,7 @@ huella: "a77aee3a650a4f9d"
 | Tipo de acto | Acuerdo |
 | Número | 009-2016 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33972 (2016-02-29)\|La Gaceta 33972]] del 2016-02-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33972 (2016-02-29) - Nombramientos en Cuerpo de Bomberos +53\|La Gaceta 33972]] del 2016-02-29 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 009-2016 |
 

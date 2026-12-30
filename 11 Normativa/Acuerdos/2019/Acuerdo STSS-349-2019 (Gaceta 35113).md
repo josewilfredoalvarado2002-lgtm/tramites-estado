@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-349-2019"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 35113
 gaceta_fecha: "2019-12-02"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35113 (2019-12-02)|La Gaceta 35113]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35113 (2019-12-02) - Terminación de contratos de servicios +8|La Gaceta 35113]]"
 paginas: "A. 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191202-35113/download"
@@ -21,7 +21,7 @@ huella: "0f24ca1253ed02ea"
 | Tipo de acto | Acuerdo |
 | Número | STSS-349-2019 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35113 (2019-12-02)\|La Gaceta 35113]] del 2019-12-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35113 (2019-12-02) - Terminación de contratos de servicios +8\|La Gaceta 35113]] del 2019-12-02 |
 | Páginas | A. 9 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

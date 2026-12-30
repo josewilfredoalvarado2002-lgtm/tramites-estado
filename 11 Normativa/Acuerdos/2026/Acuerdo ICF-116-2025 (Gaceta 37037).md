@@ -6,12 +6,12 @@ titulo: "ACUERDO INSTITUCIONAL No. ICF-116-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 37037
 gaceta_fecha: "2026-01-07"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37037 (2026-01-07)|La Gaceta 37037]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37037 (2026-01-07) - Zonas de Protección, Microcuenca Martínez (5)|La Gaceta 37037]]"
 paginas: "A. 5 - 9"
 sumario: "Acuerdos Institucionales Nos. ICF-113-2025, ICF-116-2025, ICF-117-2025, ICF-119-2025, ICF-120-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260107-37037/download"
-extraido: "2026-11-09"
-huella: "3635c8d41a473aaf"
+extraido: "2026-12-28"
+huella: "00da641927e8e361"
 ---
 <!-- portal:inicio -->
 # ACUERDO INSTITUCIONAL No. ICF-116-2025
@@ -21,7 +21,7 @@ huella: "3635c8d41a473aaf"
 | Tipo de acto | Acuerdo |
 | Número | ICF-116-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37037 (2026-01-07)\|La Gaceta 37037]] del 2026-01-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37037 (2026-01-07) - Zonas de Protección, Microcuenca Martínez (5)\|La Gaceta 37037]] del 2026-01-07 |
 | Páginas | A. 5 - 9 |
 | Según el sumario de La Gaceta | Acuerdos Institucionales Nos. ICF-113-2025, ICF-116-2025, ICF-117-2025, ICF-119-2025, ICF-120-2025 |
 
@@ -77,7 +77,9 @@ WGS-84
 
 Municipio Depto.
 
-X Y 1 Cerro la Derrumbason 307754 307702 1632542 1632289 Santa Rosa de Copan Copan 1568 11.796111
+No.
+
+Nombre X Y 1 Cerro la Derrumbason 307754 307702 1632542 1632289 Santa Rosa de Área (ha) Beneficiarias Copan Copan 1568 11.796111
 
 SEGUNDO: El beneficio a las comunidades y a la población en general es un objetivo de la Ley Forestal, Áreas Protegidas y Vida Silvestre, a través de la declaratoria de microcuencas como zonas de protección forestal, ya que al protegerlas se les garantiza la captación, filtración y almacenamiento de agua, con un flujo constante y la calidad del recurso, mejorando la salud y las condiciones de vida de estas.
 

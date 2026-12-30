@@ -6,7 +6,7 @@ titulo: "DECRETO No. 89-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33867
 gaceta_fecha: "2015-10-27"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33867 (2015-10-27)|La Gaceta 33867]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33867 (2015-10-27) - Interpretación Ley de Municipalidades|La Gaceta 33867]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 89-2015; SECRETARÍA DE FINANZAS: Acuerdo Número: 471-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151027-33867/download"
@@ -21,7 +21,7 @@ huella: "02c76660dcb2b05a"
 | Tipo de acto | Decreto |
 | Número | 89-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33867 (2015-10-27)\|La Gaceta 33867]] del 2015-10-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33867 (2015-10-27) - Interpretación Ley de Municipalidades\|La Gaceta 33867]] del 2015-10-27 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 89-2015; SECRETARÍA DE FINANZAS: Acuerdo Número: 471-2015 |
 

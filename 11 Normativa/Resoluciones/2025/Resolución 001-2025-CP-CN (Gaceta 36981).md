@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 001-2025-CP/CN"
 emisor: "Poder Legislativo"
 gaceta_numero: 36981
 gaceta_fecha: "2025-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36981 (2025-10-31)|La Gaceta 36981]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36981 (2025-10-31) - Comisión Permanente del Congreso Nacional +3|La Gaceta 36981]]"
 paginas: "A. 1 - 2"
 sumario: "Resolución No. 001-2025-CP/CN"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251031-36981/download"
@@ -21,7 +21,7 @@ huella: "3001ac0c07485e5a"
 | Tipo de acto | Resolución |
 | Número | 001-2025-CP/CN |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36981 (2025-10-31)\|La Gaceta 36981]] del 2025-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36981 (2025-10-31) - Comisión Permanente del Congreso Nacional +3\|La Gaceta 36981]] del 2025-10-31 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Resolución No. 001-2025-CP/CN |
 

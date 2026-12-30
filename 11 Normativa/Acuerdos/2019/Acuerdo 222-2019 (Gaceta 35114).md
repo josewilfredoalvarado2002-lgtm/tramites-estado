@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 222-2019"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 35114
 gaceta_fecha: "2019-12-03"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35114 (2019-12-03)|La Gaceta 35114]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35114 (2019-12-03) - Exención de impuesto a energía eléctrica +3|La Gaceta 35114]]"
 paginas: "A. 4 - 6"
 sumario: "Acuerdo No. 222-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191203-35114/download"
@@ -21,7 +21,7 @@ huella: "5a664806638c881a"
 | Tipo de acto | Acuerdo |
 | Número | 222-2019 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35114 (2019-12-03)\|La Gaceta 35114]] del 2019-12-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35114 (2019-12-03) - Exención de impuesto a energía eléctrica +3\|La Gaceta 35114]] del 2019-12-03 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Acuerdo No. 222-2019 |
 

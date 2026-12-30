@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 202-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35810
 gaceta_fecha: "2021-12-30"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35810 (2021-12-30)|La Gaceta 35810]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35810 (2021-12-30) - Prórroga Decreto 29-2020 +3|La Gaceta 35810]]"
 paginas: "A. 13 - 15"
 sumario: "Acuerdo Ministerial No. 202-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211230-35810/download"
@@ -21,7 +21,7 @@ huella: "fb2984a6cd3fe278"
 | Tipo de acto | Acuerdo |
 | Número | 202-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35810 (2021-12-30)\|La Gaceta 35810]] del 2021-12-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35810 (2021-12-30) - Prórroga Decreto 29-2020 +3\|La Gaceta 35810]] del 2021-12-30 |
 | Páginas | A. 13 - 15 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 202-2021 |
 

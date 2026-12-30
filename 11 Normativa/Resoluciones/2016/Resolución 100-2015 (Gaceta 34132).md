@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Resolución No. 100-2015"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34132
 gaceta_fecha: "2016-09-07"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34132 (2016-09-07)|La Gaceta 34132]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34132 (2016-09-07) - Personalidad agua Maraita Centro|La Gaceta 34132]]"
 paginas: "A. 1 - 4"
 sumario: "Resolución No. 100-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160907-34132/download"
@@ -21,7 +21,7 @@ huella: "a1692d78efea6494"
 | Tipo de acto | Resolución |
 | Número | 100-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34132 (2016-09-07)\|La Gaceta 34132]] del 2016-09-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34132 (2016-09-07) - Personalidad agua Maraita Centro\|La Gaceta 34132]] del 2016-09-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Resolución No. 100-2015 |
 

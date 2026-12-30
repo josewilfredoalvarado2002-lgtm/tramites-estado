@@ -6,12 +6,12 @@ titulo: "DECRETO No. 136-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34241
 gaceta_fecha: "2017-01-17"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34241 (2017-01-17)|La Gaceta 34241]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34241 (2017-01-17) - Plazo para Precios de Transferencia +1|La Gaceta 34241]]"
 paginas: "A. 1 - 7"
 sumario: "Decreto No. 136-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170117-34241/download"
-extraido: "2026-11-15"
-huella: "3ffed24e8d37bdc7"
+extraido: "2026-12-28"
+huella: "7a0f94612bd2d9eb"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 136-2016
@@ -21,13 +21,19 @@ huella: "3ffed24e8d37bdc7"
 | Tipo de acto | Decreto |
 | Número | 136-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34241 (2017-01-17)\|La Gaceta 34241]] del 2017-01-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34241 (2017-01-17) - Plazo para Precios de Transferencia +1\|La Gaceta 34241]] del 2017-01-17 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decreto No. 136-2016 |
 
 ## Texto
 
-Declaración Jurada Informativa correspondiente al período fiscal 2014, se debe presentar tres (3) meses posterior a la publicación del reglamento.
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que de conformidad al Artículo 328 de la Constitución de la República, el Sistema Económico de Honduras se fundamenta, entre otros, en los principios de eficiencia en la producción y justicia social en la distribución de la riqueza y los ingresos nacionales. Asimismo, el Artículo 315 del mismo alto cuerpo legal, establece que el Sistema Tributario se regirá por los principios de legalidad y equidad, de acuerdo a la capacidad económica del contribuyente.
+
+CONSIDERANDO: Que el Decreto No. 232-2011 de fecha 8 de Diciembre de 2011 contentivo de la Ley de Regulación de Precios de Transferencia tiene como finalidad regular las operaciones comerciales y financieras que se realizan entre partes relacionadas o vinculadas, valoradas de acuerdo con el principio de libre o plena competencia.
+
+CONSIDERANDO: Que el Artículo 31 del Reglamento de la Ley relacionada en el considerando precedente establece los plazos para presentar la respectiva declaración de la manera siguiente: a) Los contribuyentes con períodos fiscales que coincidan con el año civil o calendario, presentarán la declaración del uno (1) de Enero al treinta (30) de Abril o siguiente día hábil de cada año. Los contribuyentes con períodos fiscales especiales, presentarán la declaración a más tardar dentro de los tres (3) meses siguientes al cierre del período fiscal. En cuento a la Declaración Jurada Informativa correspondiente al período fiscal 2014, se debe presentar tres (3) meses posterior a la publicación del reglamento.
 
 CONSIDERANDO: Que el Artículo 221 del Decreto No. 168-2015 de fecha 17 de Diciembre de 2015, amplió el plazo para la presentación de la Declaración Jurada del 18 de Diciembre de 2015 hasta el 31 de Marzo de 2016, para los contribuyentes obligados de conformidad Artículo 2 del Decreto No. 232-2011 y su reglamento; estando exentos de multas, intereses y recargos al momento de la presentación de la declaración.
 

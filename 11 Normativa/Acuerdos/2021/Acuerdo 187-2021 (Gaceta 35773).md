@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 187-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35773
 gaceta_fecha: "2021-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35773 (2021-11-16)|La Gaceta 35773]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35773 (2021-11-16) - Bono de Solidaridad +2|La Gaceta 35773]]"
 paginas: "A. 9 - 10"
 sumario: "Acuerdo Ministerial No. 187-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211116-35773/download"
@@ -21,7 +21,7 @@ huella: "4a84d8ba90770f56"
 | Tipo de acto | Acuerdo |
 | Número | 187-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35773 (2021-11-16)\|La Gaceta 35773]] del 2021-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35773 (2021-11-16) - Bono de Solidaridad +2\|La Gaceta 35773]] del 2021-11-16 |
 | Páginas | A. 9 - 10 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 187-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 019-2014"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 33528
 gaceta_fecha: "2014-09-10"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33528 (2014-09-10)|La Gaceta 33528]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33528 (2014-09-10) - Reglamento Ley de Camaricultura +3|La Gaceta 33528]]"
 paginas: "A. 30 - 31"
 sumario: "Decreto No. 41-2014.SECRETARÍA DE ESTADO EN LOSDESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdo No. 768-14.INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdo No. 019-2014.PODER EJECUTIVO: Decreto Ejecutivo No. 010-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140910-33528/download"
@@ -21,7 +21,7 @@ huella: "65597bb5f70f4445"
 | Tipo de acto | Acuerdo |
 | Número | 019-2014 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33528 (2014-09-10)\|La Gaceta 33528]] del 2014-09-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33528 (2014-09-10) - Reglamento Ley de Camaricultura +3\|La Gaceta 33528]] del 2014-09-10 |
 | Páginas | A. 30 - 31 |
 | Según el sumario de La Gaceta | Decreto No. 41-2014.SECRETARÍA DE ESTADO EN LOSDESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdo No. 768-14.INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdo No. 019-2014.PODER EJECUTIVO: Decreto Ejecutivo No. 010-2014. |
 

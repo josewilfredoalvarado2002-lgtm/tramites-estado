@@ -6,7 +6,7 @@ titulo: "DECRETO No. 174-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33344
 gaceta_fecha: "2014-02-01"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33344 (2014-02-01)|La Gaceta 33344]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33344 (2014-02-01) - Reforma Ley del INPREMA +3|La Gaceta 33344]]"
 paginas: "A. 9 - 26"
 sumario: "Decreto No. 174-2013. Decreto No. 258-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140201-33344/download"
@@ -21,7 +21,7 @@ huella: "676b9bd27aef388b"
 | Tipo de acto | Decreto |
 | Número | 174-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33344 (2014-02-01)\|La Gaceta 33344]] del 2014-02-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33344 (2014-02-01) - Reforma Ley del INPREMA +3\|La Gaceta 33344]] del 2014-02-01 |
 | Páginas | A. 9 - 26 |
 | Según el sumario de La Gaceta | Decreto No. 174-2013. Decreto No. 258-2013 |
 

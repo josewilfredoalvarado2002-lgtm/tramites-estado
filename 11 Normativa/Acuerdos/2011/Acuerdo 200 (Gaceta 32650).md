@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 200"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32650
 gaceta_fecha: "2011-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32650 (2011-10-24)|La Gaceta 32650]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32650 (2011-10-24) - Dispensas de edictos matrimoniales +4|La Gaceta 32650]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: GDO-046-2011, GDO047-2011, 027-2011, 028-2011, 029-2011, y 200."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111024-32650/download"
@@ -21,7 +21,7 @@ huella: "20afb04c38724ab2"
 | Tipo de acto | Acuerdo |
 | Número | 200 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32650 (2011-10-24)\|La Gaceta 32650]] del 2011-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32650 (2011-10-24) - Dispensas de edictos matrimoniales +4\|La Gaceta 32650]] del 2011-10-24 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-046-2011, GDO047-2011, 027-2011, 028-2011, 029-2011, y 200. |
 

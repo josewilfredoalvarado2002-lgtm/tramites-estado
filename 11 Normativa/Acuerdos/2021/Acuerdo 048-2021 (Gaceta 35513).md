@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 048-2021"
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 35513
 gaceta_fecha: "2021-02-11"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35513 (2021-02-11)|La Gaceta 35513]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35513 (2021-02-11) - Delegación en asesora legal +1|La Gaceta 35513]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ministerial No. 048-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210211-35513/download"
@@ -21,7 +21,7 @@ huella: "fd1ea6155a7f8652"
 | Tipo de acto | Acuerdo |
 | Número | 048-2021 |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35513 (2021-02-11)\|La Gaceta 35513]] del 2021-02-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35513 (2021-02-11) - Delegación en asesora legal +1\|La Gaceta 35513]] del 2021-02-11 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 048-2021 |
 

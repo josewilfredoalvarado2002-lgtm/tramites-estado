@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 122-2023"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO"
 gaceta_numero: 36395
 gaceta_fecha: "2023-11-28"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36395 (2023-11-28)|La Gaceta 36395]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36395 (2023-11-28) - Contingentes arancelarios 2024 +1|La Gaceta 36395]]"
 paginas: "A. 1 - 9"
 sumario: "Acuerdos Ministeriales Nos. 122-2023, 125-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231128-36395/download"
@@ -21,7 +21,7 @@ huella: "a156a6728b6f694f"
 | Tipo de acto | Acuerdo |
 | Número | 122-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36395 (2023-11-28)\|La Gaceta 36395]] del 2023-11-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36395 (2023-11-28) - Contingentes arancelarios 2024 +1\|La Gaceta 36395]] del 2023-11-28 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 122-2023, 125-2023 |
 

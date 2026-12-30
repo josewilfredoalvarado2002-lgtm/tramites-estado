@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1142-2023"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36814
 gaceta_fecha: "2025-04-11"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36814 (2025-04-11)|La Gaceta 36814]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36814 (2025-04-11) - Personalidad jurídica agua El Rodeo|La Gaceta 36814]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 1142-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250411-36814/download"
@@ -21,7 +21,7 @@ huella: "b58e51a6de6839dc"
 | Tipo de acto | Resolución |
 | Número | 1142-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36814 (2025-04-11)\|La Gaceta 36814]] del 2025-04-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36814 (2025-04-11) - Personalidad jurídica agua El Rodeo\|La Gaceta 36814]] del 2025-04-11 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1142-2023 |
 

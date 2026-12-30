@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 35854
 gaceta_fecha: "2022-02-21"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35854 (2022-02-21)|La Gaceta 35854]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35854 (2022-02-21) - Convocatoria del Congreso Nacional +2|La Gaceta 35854]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220221-35854/download"
@@ -21,7 +21,7 @@ huella: "3afd2b376ee56a96"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35854 (2022-02-21)\|La Gaceta 35854]] del 2022-02-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35854 (2022-02-21) - Convocatoria del Congreso Nacional +2\|La Gaceta 35854]] del 2022-02-21 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

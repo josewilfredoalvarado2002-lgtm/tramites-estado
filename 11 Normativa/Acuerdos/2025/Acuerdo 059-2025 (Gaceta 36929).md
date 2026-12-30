@@ -6,12 +6,12 @@ titulo: "ACUERDO N°. 059-2025"
 emisor: "No consta en la fuente"
 gaceta_numero: 36929
 gaceta_fecha: "2025-08-29"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36929 (2025-08-29)|La Gaceta 36929]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36929 (2025-08-29) - Zonas de Protección Forestal, Auastingni (4)|La Gaceta 36929]]"
 paginas: "A. 4 - 17"
 sumario: "Acuerdos Nos. DE-DCHA-047-2025, 059-2025, 60-2025,62-2025."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250829-36929/download"
-extraido: "2026-11-14"
-huella: "d51163f5c3230ec9"
+extraido: "2026-12-28"
+huella: "55e24a4324ae7c4f"
 ---
 <!-- portal:inicio -->
 # ACUERDO N°. 059-2025
@@ -21,7 +21,7 @@ huella: "d51163f5c3230ec9"
 | Tipo de acto | Acuerdo |
 | Número | 059-2025 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36929 (2025-08-29)\|La Gaceta 36929]] del 2025-08-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36929 (2025-08-29) - Zonas de Protección Forestal, Auastingni (4)\|La Gaceta 36929]] del 2025-08-29 |
 | Páginas | A. 4 - 17 |
 | Según el sumario de La Gaceta | Acuerdos Nos. DE-DCHA-047-2025, 059-2025, 60-2025,62-2025. |
 
@@ -91,7 +91,9 @@ WGS-84
 
 Municipio Depto.
 
-Familias Área (ha) Subcuenca Cuenca X Y Concepción Copán Río Chamelecon 2 Río Palania 285845 1623326 La Unión Copán 1204 439.228637 Higuito Río Ulua 3 El Carreto 288260 1622757 La Unión Copán 230 100.757187 Higuito Río Ulua 289615 1636578 4 La Ceibita 1636136 La Unión Copán 2 289473 408 58.279801 Higuito Río Ulua 5 El Cedro 289882 1634949 La Unión Copán 46 5.235878 Higuito Río Ulua Ocotepeque 600 95.521473 Mocal Río Lempa 7 Tango 306240 1600820 Belén Gualcho Ocotepeque 600 25.889815 Mocal Río Lempa 8 El Durazno 311341 1603180 Belén Gualcho Ocotepeque 38 7.491419 Mocal Río Lempa 9 El Cipresal 310927 1603208 Belén Gualcho Ocotepeque 38 7.584111 Mocal Río Lempa 304398 304541 1619661 1619380 Cucuyagua Copán 143 45.358259 Higuito Río Ulua 11 Río Gualtupa 301939 1618845 Cucuyagua Copán 766 302.272189 Higuito Río Ulua TOTAL 4,445 1,100.29778 Las que a partir de la fecha forman parte de las áreas sujetas a régimen especial de manejo por lo que debe protegerse y conservarse a perpetuidad.
+Familias Área (ha) Subcuenca Cuenca X Y No.
+
+Nombre Concepción Copán Río Chamelecon 2 Río Palania 285845 1623326 La Unión Copán 1204 439.228637 Higuito Río Ulua 3 El Carreto 288260 1622757 La Unión Copán 230 100.757187 Higuito Río Ulua 1 Vertientes 297239 1647701 289615 1636578 4 La Ceibita 1636136 La Unión Copán 2 289473 372 12.679007 Chamelecón Alta 408 58.279801 Higuito Río Ulua 5 El Cedro 289882 1634949 La Unión Copán 46 5.235878 Higuito Río Ulua Ocotepeque 6 Cerro Verde 308689 1606803 Belén Gualcho 600 95.521473 Mocal Río Lempa 7 Tango 306240 1600820 Belén Gualcho Ocotepeque 600 25.889815 Mocal Río Lempa 8 El Durazno 311341 1603180 Belén Gualcho Ocotepeque 38 7.491419 Mocal Río Lempa 9 El Cipresal 310927 1603208 Belén Gualcho Ocotepeque 38 7.584111 Mocal Río Lempa 304398 304541 1619661 1619380 Cucuyagua Copán 143 45.358259 Higuito Río Ulua 10 La Joya 1 11 Río Gualtupa 301939 1618845 Cucuyagua Copán 766 302.272189 Higuito Río Ulua TOTAL 4,445 1,100.29778 Las que a partir de la fecha forman parte de las áreas sujetas a régimen especial de manejo por lo que debe protegerse y conservarse a perpetuidad.
 
 La relación de medida del polígono de las microcuencas declaradas:
 

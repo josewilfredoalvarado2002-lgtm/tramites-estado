@@ -6,7 +6,7 @@ titulo: "DECRETO No. 125-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34615
 gaceta_fecha: "2018-04-13"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34615 (2018-04-13)|La Gaceta 34615]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34615 (2018-04-13) - Arrendamiento de terreno ejidal, La Unión +3|La Gaceta 34615]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 125-2017; SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdos Nos. 27-2018, 36-2018; SECRETARÍA DE RECURSOS NATURALES, AMBIENTE Y MINAS: Acuerdo No. 0710-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180413-34615/download"
@@ -21,7 +21,7 @@ huella: "066d27bacf1a6beb"
 | Tipo de acto | Decreto |
 | Número | 125-2017 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34615 (2018-04-13)\|La Gaceta 34615]] del 2018-04-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34615 (2018-04-13) - Arrendamiento de terreno ejidal, La Unión +3\|La Gaceta 34615]] del 2018-04-13 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 125-2017; SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdos Nos. 27-2018, 36-2018; SECRETARÍA DE RECURSOS NATURALES, AMBIENTE Y MINAS: Acuerdo No. 0710-2018 |
 

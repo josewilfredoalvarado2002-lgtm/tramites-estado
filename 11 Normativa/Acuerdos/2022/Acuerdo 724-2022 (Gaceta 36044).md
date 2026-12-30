@@ -6,7 +6,7 @@ titulo: "ACUERDO NO. 724-2022"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36044
 gaceta_fecha: "2022-10-05"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36044 (2022-10-05)|La Gaceta 36044]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36044 (2022-10-05) - Ampliación Acuerdo 664-2022, delegación +1|La Gaceta 36044]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 724-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221005-36044/download"
@@ -21,7 +21,7 @@ huella: "323d2f25a850eaf4"
 | Tipo de acto | Acuerdo |
 | Número | 724-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36044 (2022-10-05)\|La Gaceta 36044]] del 2022-10-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36044 (2022-10-05) - Ampliación Acuerdo 664-2022, delegación +1\|La Gaceta 36044]] del 2022-10-05 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 724-2022 |
 

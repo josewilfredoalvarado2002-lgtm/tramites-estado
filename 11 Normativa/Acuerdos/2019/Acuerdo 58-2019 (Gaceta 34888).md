@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 58-2019"
 emisor: "DIRECCIÓ DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 34888
 gaceta_fecha: "2019-03-06"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34888 (2019-03-06)|La Gaceta 34888]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34888 (2019-03-06) - Reglamento Ley de Maternidad y Paternidad +5|La Gaceta 34888]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 58-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190306-34888/download"
@@ -21,7 +21,7 @@ huella: "c328deba415292c1"
 | Tipo de acto | Acuerdo |
 | Número | 58-2019 |
 | Emisor | DIRECCIÓ DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34888 (2019-03-06)\|La Gaceta 34888]] del 2019-03-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34888 (2019-03-06) - Reglamento Ley de Maternidad y Paternidad +5\|La Gaceta 34888]] del 2019-03-06 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 58-2019 |
 

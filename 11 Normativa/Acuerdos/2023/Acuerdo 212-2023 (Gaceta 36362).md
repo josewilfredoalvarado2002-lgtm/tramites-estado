@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 212-2023"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36362
 gaceta_fecha: "2023-10-19"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36362 (2023-10-19)|La Gaceta 36362]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36362 (2023-10-19) - Reglamento del Decreto PCM-34-2023 +8|La Gaceta 36362]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdos Ejecutivos Nos. 196-2023, 209-2023, 212-2023, 216-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231019-36362/download"
@@ -21,7 +21,7 @@ huella: "d58aca3bbffe2db2"
 | Tipo de acto | Acuerdo |
 | Número | 212-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36362 (2023-10-19)\|La Gaceta 36362]] del 2023-10-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36362 (2023-10-19) - Reglamento del Decreto PCM-34-2023 +8\|La Gaceta 36362]] del 2023-10-19 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 196-2023, 209-2023, 212-2023, 216-2023 |
 

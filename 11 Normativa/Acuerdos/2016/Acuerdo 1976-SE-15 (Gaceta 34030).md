@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1976-SE-15"
 emisor: "Secretaría de Educación"
 gaceta_numero: 34030
 gaceta_fecha: "2016-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34030 (2016-05-11)|La Gaceta 34030]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34030 (2016-05-11) - Cooperación con Banco Europeo de Inversiones +1|La Gaceta 34030]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo No. 1976-SE-15"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160511-34030/download"
@@ -21,7 +21,7 @@ huella: "870b64bd3fa1840c"
 | Tipo de acto | Acuerdo |
 | Número | 1976-SE-15 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34030 (2016-05-11)\|La Gaceta 34030]] del 2016-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34030 (2016-05-11) - Cooperación con Banco Europeo de Inversiones +1\|La Gaceta 34030]] del 2016-05-11 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 1976-SE-15 |
 

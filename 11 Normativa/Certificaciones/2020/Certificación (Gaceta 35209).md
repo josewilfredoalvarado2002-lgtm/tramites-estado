@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35209
 gaceta_fecha: "2020-03-25"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35209 (2020-03-25)|La Gaceta 35209]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35209 (2020-03-25) - Personalidad agua El Alto, Nacaome|La Gaceta 35209]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200325-35209/download"
@@ -21,7 +21,7 @@ huella: "96e4f170e4d195f2"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35209 (2020-03-25)\|La Gaceta 35209]] del 2020-03-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35209 (2020-03-25) - Personalidad agua El Alto, Nacaome\|La Gaceta 35209]] del 2020-03-25 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

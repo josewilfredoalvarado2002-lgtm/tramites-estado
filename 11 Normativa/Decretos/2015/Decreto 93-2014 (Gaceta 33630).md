@@ -6,7 +6,7 @@ titulo: "DECRETO No. 93-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33630
 gaceta_fecha: "2015-01-13"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33630 (2015-01-13)|La Gaceta 33630]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33630 (2015-01-13) - Reforma Ley Protección Especial Funcionarios +4|La Gaceta 33630]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150113-33630/download"
@@ -21,7 +21,7 @@ huella: "45b4a7f140889955"
 | Tipo de acto | Decreto |
 | Número | 93-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33630 (2015-01-13)\|La Gaceta 33630]] del 2015-01-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33630 (2015-01-13) - Reforma Ley Protección Especial Funcionarios +4\|La Gaceta 33630]] del 2015-01-13 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

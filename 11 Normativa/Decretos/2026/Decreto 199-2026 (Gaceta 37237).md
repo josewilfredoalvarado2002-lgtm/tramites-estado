@@ -6,7 +6,7 @@ titulo: "DECRETO No. 199-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37237
 gaceta_fecha: "2026-09-03"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37237 (2026-09-03)|La Gaceta 37237]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37237 (2026-09-03) - Reforma Presupuesto General 2026 +2|La Gaceta 37237]]"
 paginas: "A. 8 - 18"
 sumario: "Decreto No. 199-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260903-37237/download"
@@ -21,7 +21,7 @@ huella: "637c9c90ac88b880"
 | Tipo de acto | Decreto |
 | Número | 199-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37237 (2026-09-03)\|La Gaceta 37237]] del 2026-09-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37237 (2026-09-03) - Reforma Presupuesto General 2026 +2\|La Gaceta 37237]] del 2026-09-03 |
 | Páginas | A. 8 - 18 |
 | Según el sumario de La Gaceta | Decreto No. 199-2026 |
 

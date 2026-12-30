@@ -6,7 +6,7 @@ titulo: "DECRETO No. 96-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33181
 gaceta_fecha: "2013-07-20"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33181 (2013-07-20)|La Gaceta 33181]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33181 (2013-07-20) - Ley de Alfabetización en Tecnologías +2|La Gaceta 33181]]"
 paginas: "A. 1 - 3"
 sumario: "96-2013 Decreta: LEY DE ALFABETIZACIÓN EN TECNOLOGÍAS DE INFORMACIÓNY COMUNICACIÓN."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130720-33181/download"
@@ -21,7 +21,7 @@ huella: "4c401cf8dc9853c8"
 | Tipo de acto | Decreto |
 | Número | 96-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33181 (2013-07-20)\|La Gaceta 33181]] del 2013-07-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33181 (2013-07-20) - Ley de Alfabetización en Tecnologías +2\|La Gaceta 33181]] del 2013-07-20 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | 96-2013 Decreta: LEY DE ALFABETIZACIÓN EN TECNOLOGÍAS DE INFORMACIÓNY COMUNICACIÓN. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-040-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34377
 gaceta_fecha: "2017-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34377 (2017-06-29)|La Gaceta 34377]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34377 (2017-06-29) - Expropiación Colonia 19 de Abril, Trujillo +4|La Gaceta 34377]]"
 paginas: "A. 12 - 15"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170629-34377/download"
@@ -21,7 +21,7 @@ huella: "1de33b5320036b72"
 | Tipo de acto | Decreto |
 | Número | PCM-040-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34377 (2017-06-29)\|La Gaceta 34377]] del 2017-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34377 (2017-06-29) - Expropiación Colonia 19 de Abril, Trujillo +4\|La Gaceta 34377]] del 2017-06-29 |
 | Páginas | A. 12 - 15 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

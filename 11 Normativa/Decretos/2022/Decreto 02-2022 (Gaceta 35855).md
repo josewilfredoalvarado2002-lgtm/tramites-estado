@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO No. 02-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35855
 gaceta_fecha: "2022-02-22"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35855 (2022-02-22)|La Gaceta 35855]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35855 (2022-02-22) - Préstamo JICA HO-C2 +12|La Gaceta 35855]]"
 paginas: "A. 21 - 24"
 sumario: "Decreto Ejecutivo No. 02-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220222-35855/download"
@@ -21,7 +21,7 @@ huella: "a1d860f5c188ce20"
 | Tipo de acto | Decreto |
 | Número | 02-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35855 (2022-02-22)\|La Gaceta 35855]] del 2022-02-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35855 (2022-02-22) - Préstamo JICA HO-C2 +12\|La Gaceta 35855]] del 2022-02-22 |
 | Páginas | A. 21 - 24 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo No. 02-2022 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 167-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33943
 gaceta_fecha: "2016-01-26"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33943 (2016-01-26)|La Gaceta 33943]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33943 (2016-01-26) - Préstamo BID 2470-BL-HO-2 +1|La Gaceta 33943]]"
 paginas: "A. 1 - 25"
 sumario: "Decreto No. 167-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160126-33943/download"
@@ -21,7 +21,7 @@ huella: "3ba6773200b89cc1"
 | Tipo de acto | Decreto |
 | Número | 167-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33943 (2016-01-26)\|La Gaceta 33943]] del 2016-01-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33943 (2016-01-26) - Préstamo BID 2470-BL-HO-2 +1\|La Gaceta 33943]] del 2016-01-26 |
 | Páginas | A. 1 - 25 |
 | Según el sumario de La Gaceta | Decreto No. 167-2015 |
 

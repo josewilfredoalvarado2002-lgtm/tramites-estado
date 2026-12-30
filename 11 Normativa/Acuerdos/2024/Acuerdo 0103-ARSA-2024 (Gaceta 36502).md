@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0103-ARSA-2024"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36502
 gaceta_fecha: "2024-04-06"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36502 (2024-04-06)|La Gaceta 36502]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36502 (2024-04-06) - Equipo de Monitoreo de Contratación, Salud +5|La Gaceta 36502]]"
 paginas: "A. 6"
 sumario: "Acuerdo No. 0103-ARSA-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240406-36502/download"
@@ -21,7 +21,7 @@ huella: "7a6908d9623a8a5e"
 | Tipo de acto | Acuerdo |
 | Número | 0103-ARSA-2024 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36502 (2024-04-06)\|La Gaceta 36502]] del 2024-04-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36502 (2024-04-06) - Equipo de Monitoreo de Contratación, Salud +5\|La Gaceta 36502]] del 2024-04-06 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Acuerdo No. 0103-ARSA-2024 |
 

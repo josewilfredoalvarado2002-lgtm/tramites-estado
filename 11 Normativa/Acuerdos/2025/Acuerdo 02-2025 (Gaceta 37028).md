@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 02-2025"
 emisor: "Instituto Nacional Penitenciario"
 gaceta_numero: 37028
 gaceta_fecha: "2025-12-26"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37028 (2025-12-26)|La Gaceta 37028]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37028 (2025-12-26) - Obra vial Limones-Salamá +2|La Gaceta 37028]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdos Números 01-2025, 02-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251226-37028/download"
@@ -21,7 +21,7 @@ huella: "22eb759f03fa72e1"
 | Tipo de acto | Acuerdo |
 | Número | 02-2025 |
 | Emisor | Instituto Nacional Penitenciario |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37028 (2025-12-26)\|La Gaceta 37028]] del 2025-12-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37028 (2025-12-26) - Obra vial Limones-Salamá +2\|La Gaceta 37028]] del 2025-12-26 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Números 01-2025, 02-2025 |
 

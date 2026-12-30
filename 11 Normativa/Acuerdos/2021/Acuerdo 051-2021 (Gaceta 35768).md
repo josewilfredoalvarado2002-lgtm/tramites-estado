@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 051-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35768
 gaceta_fecha: "2021-11-10"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35768 (2021-11-10)|La Gaceta 35768]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35768 (2021-11-10) - Préstamo BCIE +1|La Gaceta 35768]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ejecutivo Número 051-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211110-35768/download"
@@ -21,7 +21,7 @@ huella: "ab0738d1bb030cf2"
 | Tipo de acto | Acuerdo |
 | Número | 051-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35768 (2021-11-10)\|La Gaceta 35768]] del 2021-11-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35768 (2021-11-10) - Préstamo BCIE +1\|La Gaceta 35768]] del 2021-11-10 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 051-2021 |
 

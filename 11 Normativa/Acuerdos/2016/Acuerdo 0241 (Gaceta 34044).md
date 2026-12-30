@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0241"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34044
 gaceta_fecha: "2016-05-27"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34044 (2016-05-27)|La Gaceta 34044]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34044 (2016-05-27) - Rectificación Acuerdo 0283, traspaso +1|La Gaceta 34044]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo No. 0241"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160527-34044/download"
@@ -21,7 +21,7 @@ huella: "ec0b74ab703bfb19"
 | Tipo de acto | Acuerdo |
 | Número | 0241 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34044 (2016-05-27)\|La Gaceta 34044]] del 2016-05-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34044 (2016-05-27) - Rectificación Acuerdo 0283, traspaso +1\|La Gaceta 34044]] del 2016-05-27 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 0241 |
 

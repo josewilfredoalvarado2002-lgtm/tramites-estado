@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 050-2017"
 emisor: "Presidencia de la República"
 gaceta_numero: 34516
 gaceta_fecha: "2017-12-13"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34516 (2017-12-13)|La Gaceta 34516]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34516 (2017-12-13) - Gastos de representación 2017 +5|La Gaceta 34516]]"
 paginas: "A. 11 - 12"
 sumario: "050-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171213-34516/download"
@@ -21,7 +21,7 @@ huella: "0eb2425f94e9f7d9"
 | Tipo de acto | Acuerdo |
 | Número | 050-2017 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34516 (2017-12-13)\|La Gaceta 34516]] del 2017-12-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34516 (2017-12-13) - Gastos de representación 2017 +5\|La Gaceta 34516]] del 2017-12-13 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | 050-2017. |
 

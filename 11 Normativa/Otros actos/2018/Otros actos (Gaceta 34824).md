@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34824
 gaceta_fecha: "2018-12-19"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34824 (2018-12-19)|La Gaceta 34824]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34824 (2018-12-19) - Prórroga Reglamento Transitorio de ARSA +4|La Gaceta 34824]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181219-34824/download"
-extraido: "2026-11-15"
-huella: "2c2041223bf29087"
+extraido: "2026-12-28"
+huella: "ce6f5eb6054b9fb3"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,11 +21,13 @@ huella: "2c2041223bf29087"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34824 (2018-12-19)\|La Gaceta 34824]] del 2018-12-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34824 (2018-12-19) - Prórroga Reglamento Transitorio de ARSA +4\|La Gaceta 34824]] del 2018-12-19 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
+
+Instituto de la Propiedad
 
 CERTIFICACIÓN
 

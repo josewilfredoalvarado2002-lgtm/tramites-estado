@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 085-2013"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33116
 gaceta_fecha: "2013-05-06"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33116 (2013-05-06)|La Gaceta 33116]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33116 (2013-05-06) - Opinión legal, Acuerdo de Compra de bonos +2|La Gaceta 33116]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ejecutivo No. 084-2013 y085-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130506-33116/download"
@@ -21,7 +21,7 @@ huella: "f82d3c75e4ec7f04"
 | Tipo de acto | Acuerdo |
 | Número | 085-2013 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33116 (2013-05-06)\|La Gaceta 33116]] del 2013-05-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33116 (2013-05-06) - Opinión legal, Acuerdo de Compra de bonos +2\|La Gaceta 33116]] del 2013-05-06 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 084-2013 y085-2013 |
 

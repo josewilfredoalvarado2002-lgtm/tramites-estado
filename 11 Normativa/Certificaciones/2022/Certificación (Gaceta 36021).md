@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 36021
 gaceta_fecha: "2022-09-06"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36021 (2022-09-06)|La Gaceta 36021]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36021 (2022-09-06) - Clave catastral +2|La Gaceta 36021]]"
 paginas: "A. 4 - 8"
 sumario: "Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220906-36021/download"
@@ -21,7 +21,7 @@ huella: "94f38b2e3f445615"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36021 (2022-09-06)\|La Gaceta 36021]] del 2022-09-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36021 (2022-09-06) - Clave catastral +2\|La Gaceta 36021]] del 2022-09-06 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Certificación |
 

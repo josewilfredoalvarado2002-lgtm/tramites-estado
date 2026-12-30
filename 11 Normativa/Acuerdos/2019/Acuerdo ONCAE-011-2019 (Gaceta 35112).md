@@ -6,7 +6,7 @@ titulo: "ACUERDO-ONCAE-011-2019"
 emisor: "Secretaria General Oficina Normativa de Contratación y Adquisiciones del Estado"
 gaceta_numero: 35112
 gaceta_fecha: "2019-11-30"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35112 (2019-11-30)|La Gaceta 35112]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35112 (2019-11-30) - Reforma Reglamento de Bonos RBCP-2016 +7|La Gaceta 35112]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo-ONCAE-011-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191130-35112/download"
@@ -21,7 +21,7 @@ huella: "a78901b5488b3732"
 | Tipo de acto | Acuerdo |
 | Número | ONCAE-011-2019 |
 | Emisor | Secretaria General Oficina Normativa de Contratación y Adquisiciones del Estado |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35112 (2019-11-30)\|La Gaceta 35112]] del 2019-11-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35112 (2019-11-30) - Reforma Reglamento de Bonos RBCP-2016 +7\|La Gaceta 35112]] del 2019-11-30 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo-ONCAE-011-2019 |
 

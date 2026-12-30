@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-045-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35255
 gaceta_fecha: "2020-05-17"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35255 (2020-05-17)|La Gaceta 35255]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35255 (2020-05-17) - Restricción gradual de garantías, COVID-19 +1|La Gaceta 35255]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-045-2020; SECRETARÍA DE EDUCACIÓN: Acuerdo No. 0154-SE-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200517-35255-2/download"
@@ -21,7 +21,7 @@ huella: "f53fda0018b7bdec"
 | Tipo de acto | Decreto |
 | Número | PCM-045-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35255 (2020-05-17)\|La Gaceta 35255]] del 2020-05-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35255 (2020-05-17) - Restricción gradual de garantías, COVID-19 +1\|La Gaceta 35255]] del 2020-05-17 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-045-2020; SECRETARÍA DE EDUCACIÓN: Acuerdo No. 0154-SE-2020 |
 

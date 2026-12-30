@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 09-2024"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36500
 gaceta_fecha: "2024-04-04"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36500 (2024-04-04)|La Gaceta 36500]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36500 (2024-04-04) - Prórroga de restricción de derechos|La Gaceta 36500]]"
 paginas: "A. 1 - 16"
 sumario: "Decreto Ejecutivo Número PCM 09-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240404-36500/download"
@@ -21,7 +21,7 @@ huella: "fc407ef45b5007c4"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36500 (2024-04-04)\|La Gaceta 36500]] del 2024-04-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36500 (2024-04-04) - Prórroga de restricción de derechos\|La Gaceta 36500]] del 2024-04-04 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 09-2024 |
 

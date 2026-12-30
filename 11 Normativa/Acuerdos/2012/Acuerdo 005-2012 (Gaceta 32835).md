@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 005-2012"
 emisor: "Secretaría de Recursos Naturales y Ambiente"
 gaceta_numero: 32835
 gaceta_fecha: "2012-06-01"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32835 (2012-06-01)|La Gaceta 32835]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32835 (2012-06-01) - Acuerdo de Apoyo, contrato de electricidad +7|La Gaceta 32835]]"
 paginas: "A. 7 - 8"
 sumario: "SECRETARÍA DE RECURSOS NATURALES Y AMBIENTE “SERNA”.Acuerdo No. 005-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120601-32835/download"
@@ -21,7 +21,7 @@ huella: "0a7b49ebcd2e9abd"
 | Tipo de acto | Acuerdo |
 | Número | 005-2012 |
 | Emisor | Secretaría de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32835 (2012-06-01)\|La Gaceta 32835]] del 2012-06-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32835 (2012-06-01) - Acuerdo de Apoyo, contrato de electricidad +7\|La Gaceta 32835]] del 2012-06-01 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | SECRETARÍA DE RECURSOS NATURALES Y AMBIENTE “SERNA”.Acuerdo No. 005-2012. |
 

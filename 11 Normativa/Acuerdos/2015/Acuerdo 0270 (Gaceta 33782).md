@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0270"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 33782
 gaceta_fecha: "2015-07-15"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33782 (2015-07-15)|La Gaceta 33782]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33782 (2015-07-15) - Escritura con Zona Industrial Tegucigalpa|La Gaceta 33782]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 0270."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150715-33782/download"
@@ -21,7 +21,7 @@ huella: "23242bc34887a78e"
 | Tipo de acto | Acuerdo |
 | Número | 0270 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33782 (2015-07-15)\|La Gaceta 33782]] del 2015-07-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33782 (2015-07-15) - Escritura con Zona Industrial Tegucigalpa\|La Gaceta 33782]] del 2015-07-15 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 0270. |
 

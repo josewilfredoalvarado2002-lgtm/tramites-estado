@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 21-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33121
 gaceta_fecha: "2013-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33121 (2013-05-11)|La Gaceta 33121]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33121 (2013-05-11) - Delegaciones en el INFOP +2|La Gaceta 33121]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: 21-2013 y 22-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130511-33121/download"
@@ -21,7 +21,7 @@ huella: "d9ef668024416f4f"
 | Tipo de acto | Acuerdo |
 | Número | 21-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33121 (2013-05-11)\|La Gaceta 33121]] del 2013-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33121 (2013-05-11) - Delegaciones en el INFOP +2\|La Gaceta 33121]] del 2013-05-11 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 21-2013 y 22-2013 |
 

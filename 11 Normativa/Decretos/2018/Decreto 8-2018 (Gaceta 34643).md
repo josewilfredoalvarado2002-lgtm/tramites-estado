@@ -6,7 +6,7 @@ titulo: "DECRETO No. 8-2018"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34643
 gaceta_fecha: "2018-05-18"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34643 (2018-05-18)|La Gaceta 34643]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34643 (2018-05-18) - Distrito Turístico Joya de los Lagos +1|La Gaceta 34643]]"
 paginas: "A. 1 - 10"
 sumario: "Decreto No. 8-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180518-34643/download"
@@ -21,7 +21,7 @@ huella: "b01ce8cf18207bc2"
 | Tipo de acto | Decreto |
 | Número | 8-2018 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34643 (2018-05-18)\|La Gaceta 34643]] del 2018-05-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34643 (2018-05-18) - Distrito Turístico Joya de los Lagos +1\|La Gaceta 34643]] del 2018-05-18 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Decreto No. 8-2018 |
 

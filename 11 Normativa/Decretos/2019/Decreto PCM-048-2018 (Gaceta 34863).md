@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-048-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34863
 gaceta_fecha: "2019-02-05"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34863 (2019-02-05)|La Gaceta 34863]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34863 (2019-02-05) - Reforma Decreto PCM-077-2018 +4|La Gaceta 34863]]"
 paginas: "A. 4 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190205-34863/download"
@@ -21,7 +21,7 @@ huella: "9fd71eb357ebcf4b"
 | Tipo de acto | Decreto |
 | Número | PCM-048-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34863 (2019-02-05)\|La Gaceta 34863]] del 2019-02-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34863 (2019-02-05) - Reforma Decreto PCM-077-2018 +4\|La Gaceta 34863]] del 2019-02-05 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

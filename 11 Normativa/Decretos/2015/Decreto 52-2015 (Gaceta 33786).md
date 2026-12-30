@@ -6,7 +6,7 @@ titulo: "DECRETO No. 52-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33786
 gaceta_fecha: "2015-07-20"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33786 (2015-07-20)|La Gaceta 33786]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33786 (2015-07-20) - Terminal Portuaria de Punta Castilla +2|La Gaceta 33786]]"
 paginas: "A. 1 - 7"
 sumario: "Decreto No. 52-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150720-33786/download"
@@ -21,7 +21,7 @@ huella: "cddd2b2b94e1146f"
 | Tipo de acto | Decreto |
 | Número | 52-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33786 (2015-07-20)\|La Gaceta 33786]] del 2015-07-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33786 (2015-07-20) - Terminal Portuaria de Punta Castilla +2\|La Gaceta 33786]] del 2015-07-20 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decreto No. 52-2015 |
 

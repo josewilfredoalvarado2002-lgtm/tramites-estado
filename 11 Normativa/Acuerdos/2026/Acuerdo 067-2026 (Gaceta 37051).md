@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 067-2026"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 37051
 gaceta_fecha: "2026-01-23"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37051 (2026-01-23)|La Gaceta 37051]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37051 (2026-01-23) - Ley de Centros de Cuidados Infantiles +9|La Gaceta 37051]]"
 paginas: "A. 15 - 16"
 sumario: "Acuerdo Número 067-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260123-37051/download"
@@ -21,7 +21,7 @@ huella: "a00c425d22ef0779"
 | Tipo de acto | Acuerdo |
 | Número | 067-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37051 (2026-01-23)\|La Gaceta 37051]] del 2026-01-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37051 (2026-01-23) - Ley de Centros de Cuidados Infantiles +9\|La Gaceta 37051]] del 2026-01-23 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Número 067-2026 |
 

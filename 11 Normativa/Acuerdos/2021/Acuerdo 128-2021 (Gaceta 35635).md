@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 128-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35635
 gaceta_fecha: "2021-06-22"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35635 (2021-06-22)|La Gaceta 35635]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35635 (2021-06-22) - Contingente de arroz granza +3|La Gaceta 35635]]"
 paginas: "A. 4 - 8"
 sumario: "No. 128-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210622-35635/download"
@@ -21,7 +21,7 @@ huella: "bac5bb9a470a1250"
 | Tipo de acto | Acuerdo |
 | Número | 128-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35635 (2021-06-22)\|La Gaceta 35635]] del 2021-06-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35635 (2021-06-22) - Contingente de arroz granza +3\|La Gaceta 35635]] del 2021-06-22 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | No. 128-2021 |
 

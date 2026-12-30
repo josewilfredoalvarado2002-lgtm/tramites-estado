@@ -5,13 +5,13 @@ numero: "618-A-2017"
 titulo: "ACUERDO No. 618-A-2017"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34486
-gaceta_fecha: "2017-10-08"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34486 (2017-10-08)|La Gaceta 34486]]"
+gaceta_fecha: "2017-11-08"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34486 (2017-11-08) - Interpretación Ley Protección de Inversiones +7|La Gaceta 34486]]"
 paginas: "A. 9 - 24"
 sumario: "Decretos Nos. 104-2017, 117-2017, 119-2017, 120-2017, 121-2017, 124-2017; SECRETARÍA DE DEFENSA: Acuerdo Ejecutivo No. C.G. 038-2017; SECRETARÍA DE FINANZAS: Acuerdo No. 618-A-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171008-34486/download"
-extraido: "2026-11-15"
-huella: "7510f7ed933e0c04"
+extraido: "2026-12-28"
+huella: "0611275fae37b598"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 618-A-2017
@@ -21,7 +21,7 @@ huella: "7510f7ed933e0c04"
 | Tipo de acto | Acuerdo |
 | Número | 618-A-2017 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34486 (2017-10-08)\|La Gaceta 34486]] del 2017-10-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34486 (2017-11-08) - Interpretación Ley Protección de Inversiones +7\|La Gaceta 34486]] del 2017-11-08 |
 | Páginas | A. 9 - 24 |
 | Según el sumario de La Gaceta | Decretos Nos. 104-2017, 117-2017, 119-2017, 120-2017, 121-2017, 124-2017; SECRETARÍA DE DEFENSA: Acuerdo Ejecutivo No. C.G. 038-2017; SECRETARÍA DE FINANZAS: Acuerdo No. 618-A-2017 |
 
@@ -123,7 +123,7 @@ DEMANDA TURÍSTICA:
 
 11. El conjunto de turistas que de forma individual o colectiva están motivados por una serie de productos o servicios turísticos con el objetivo de cubrir sus necesidades.
 
-D E P O RT ES EXTREMOS:
+DEPO RT ES EXTREMOS:
 
 12. Son todos aquellos deportes o actividades de ocio, o profesional con algún componente deportivo que comportan una real o aparente peligrosidad por las condiciones difíciles o extremas en las que se practican.
 
@@ -775,7 +775,7 @@ Secretaria de Estado en el Despacho de Finanzas, por Ley
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34486 del 2017-10-08, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171008-34486/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34486 del 2017-11-08, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171008-34486/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

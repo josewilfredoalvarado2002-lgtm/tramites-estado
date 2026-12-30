@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 24-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36918
 gaceta_fecha: "2025-08-16"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36918 (2025-08-16)|La Gaceta 36918]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36918 (2025-08-16) - Prórroga de restricción de derechos +1|La Gaceta 36918]]"
 paginas: "A. 1 - 17"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250816-36918/download"
@@ -21,7 +21,7 @@ huella: "6b687af22b118483"
 | Tipo de acto | Decreto |
 | Número | PCM-24-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36918 (2025-08-16)\|La Gaceta 36918]] del 2025-08-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36918 (2025-08-16) - Prórroga de restricción de derechos +1\|La Gaceta 36918]] del 2025-08-16 |
 | Páginas | A. 1 - 17 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-170-2022"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 35958
 gaceta_fecha: "2022-06-24"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35958 (2022-06-24)|La Gaceta 35958]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35958 (2022-06-24) - Alianza de compra de granos básicos +3|La Gaceta 35958]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdos Nos. SAG-170-2022, 171-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220624-35958/download"
@@ -21,7 +21,7 @@ huella: "bf344c2095e330d4"
 | Tipo de acto | Acuerdo |
 | Número | SAG-170-2022 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35958 (2022-06-24)\|La Gaceta 35958]] del 2022-06-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35958 (2022-06-24) - Alianza de compra de granos básicos +3\|La Gaceta 35958]] del 2022-06-24 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SAG-170-2022, 171-2022 |
 

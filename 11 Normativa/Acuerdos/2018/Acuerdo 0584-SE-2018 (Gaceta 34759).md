@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0584-SE-2018"
 emisor: "Secretaría de Educación"
 gaceta_numero: 34759
 gaceta_fecha: "2018-10-02"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34759 (2018-10-02)|La Gaceta 34759]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34759 (2018-10-02) - Interpretación Código Tributario +1|La Gaceta 34759]]"
 paginas: "A. 1 - 7"
 sumario: "Acuerdo No. 0584-SE-2018.PODER LEGISLATIVO: Decreto No. 98-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181002-34759/download"
@@ -21,7 +21,7 @@ huella: "529a30076dc77895"
 | Tipo de acto | Acuerdo |
 | Número | 0584-SE-2018 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34759 (2018-10-02)\|La Gaceta 34759]] del 2018-10-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34759 (2018-10-02) - Interpretación Código Tributario +1\|La Gaceta 34759]] del 2018-10-02 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Acuerdo No. 0584-SE-2018.PODER LEGISLATIVO: Decreto No. 98-2018 |
 

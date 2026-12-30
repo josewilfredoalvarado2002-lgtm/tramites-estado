@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-113-2026"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 37240
 gaceta_fecha: "2026-09-07"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37240 (2026-09-07)|La Gaceta 37240]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37240 (2026-09-07) - Representantes, Contrato de Hidrocarburos +2|La Gaceta 37240]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdos Nos. SEN-107-2026, SEN-112-2026, SEN-113-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260907-37240/download"
@@ -21,7 +21,7 @@ huella: "43cd4671ad8e3c8e"
 | Tipo de acto | Acuerdo |
 | Número | SEN-113-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37240 (2026-09-07)\|La Gaceta 37240]] del 2026-09-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37240 (2026-09-07) - Representantes, Contrato de Hidrocarburos +2\|La Gaceta 37240]] del 2026-09-07 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SEN-107-2026, SEN-112-2026, SEN-113-2026 |
 

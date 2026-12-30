@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 038-2018"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34954
 gaceta_fecha: "2019-05-27"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34954 (2019-05-27)|La Gaceta 34954]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34954 (2019-05-27) - Reforma Decreto 117-2018, contrato de AMDC +2|La Gaceta 34954]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. 038-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190527-34954/download"
@@ -21,7 +21,7 @@ huella: "1ea528aa9163b8e3"
 | Tipo de acto | Acuerdo |
 | Número | 038-2018 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34954 (2019-05-27)\|La Gaceta 34954]] del 2019-05-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34954 (2019-05-27) - Reforma Decreto 117-2018, contrato de AMDC +2\|La Gaceta 34954]] del 2019-05-27 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 038-2018 |
 

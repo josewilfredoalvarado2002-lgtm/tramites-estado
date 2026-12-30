@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 292-2025"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36909
 gaceta_fecha: "2025-08-06"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36909 (2025-08-06)|La Gaceta 36909]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36909 (2025-08-06) - Declaratoria de Monumento Nacional +6|La Gaceta 36909]]"
 paginas: "A. 16 - 17"
 sumario: "Acuerdo Número 292-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250806-36909/download"
@@ -21,7 +21,7 @@ huella: "41f7a4e4bfcfd687"
 | Tipo de acto | Acuerdo |
 | Número | 292-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36909 (2025-08-06)\|La Gaceta 36909]] del 2025-08-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36909 (2025-08-06) - Declaratoria de Monumento Nacional +6\|La Gaceta 36909]] del 2025-08-06 |
 | Páginas | A. 16 - 17 |
 | Según el sumario de La Gaceta | Acuerdo Número 292-2025 |
 

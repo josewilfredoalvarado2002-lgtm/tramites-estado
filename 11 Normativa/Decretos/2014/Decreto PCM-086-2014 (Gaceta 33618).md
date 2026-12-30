@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO PCM-086-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33618
 gaceta_fecha: "2014-12-29"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33618 (2014-12-29)|La Gaceta 33618]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33618 (2014-12-29) - Competencia Imagen País +8|La Gaceta 33618]]"
 paginas: "A. 16"
 sumario: "Decretos Ejecutivos Nos.: PCM-066-2014,PCM-77-2014, PCM-078-2014 yPCM-086-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141229-33618/download"
@@ -21,7 +21,7 @@ huella: "33e19fca0d07044b"
 | Tipo de acto | Decreto |
 | Número | PCM-086-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33618 (2014-12-29)\|La Gaceta 33618]] del 2014-12-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33618 (2014-12-29) - Competencia Imagen País +8\|La Gaceta 33618]] del 2014-12-29 |
 | Páginas | A. 16 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.: PCM-066-2014,PCM-77-2014, PCM-078-2014 yPCM-086-2014. |
 

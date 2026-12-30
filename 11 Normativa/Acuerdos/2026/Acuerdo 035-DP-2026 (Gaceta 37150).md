@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 035-DP-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37150
 gaceta_fecha: "2026-05-25"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37150 (2026-05-25)|La Gaceta 37150]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37150 (2026-05-25) - Prórroga Préstamo BCIE 2239 +4|La Gaceta 37150]]"
 paginas: "A. 15 - 16"
 sumario: "Decreto Ejecutivo Número 014-2026Acuerdo Ejecutivo No. 035-DP-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260525-37150/download"
@@ -21,7 +21,7 @@ huella: "623c76290896399a"
 | Tipo de acto | Acuerdo |
 | Número | 035-DP-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37150 (2026-05-25)\|La Gaceta 37150]] del 2026-05-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37150 (2026-05-25) - Prórroga Préstamo BCIE 2239 +4\|La Gaceta 37150]] del 2026-05-25 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 014-2026Acuerdo Ejecutivo No. 035-DP-2026 |
 

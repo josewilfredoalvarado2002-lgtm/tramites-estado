@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaria General, por Ley Acuerdo de Delegación 611-2019 del 10 de diciembre de 2019 ________ Coprisao"
 gaceta_numero: 35139
 gaceta_fecha: "2020-01-03"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35139 (2020-01-03)|La Gaceta 35139]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35139 (2020-01-03) - Operaciones pendientes de registro +1|La Gaceta 35139]]"
 paginas: "A. 2 - 4"
 sumario: "Certificación - Acuerdo No. COPRISAONo. 61-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200103-35139/download"
@@ -21,7 +21,7 @@ huella: "a4614ee11522d2ad"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaria General, por Ley Acuerdo de Delegación 611-2019 del 10 de diciembre de 2019 ________ Coprisao |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35139 (2020-01-03)\|La Gaceta 35139]] del 2020-01-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35139 (2020-01-03) - Operaciones pendientes de registro +1\|La Gaceta 35139]] del 2020-01-03 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Certificación - Acuerdo No. COPRISAONo. 61-2019 |
 

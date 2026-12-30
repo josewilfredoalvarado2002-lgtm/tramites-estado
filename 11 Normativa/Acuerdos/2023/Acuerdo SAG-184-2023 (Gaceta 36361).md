@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-184-2023"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36361
 gaceta_fecha: "2023-10-18"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36361 (2023-10-18)|La Gaceta 36361]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36361 (2023-10-18) - Dirección General de Urbanismo Municipal +1|La Gaceta 36361]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. SAG-184-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231018-36361/download"
@@ -21,7 +21,7 @@ huella: "5533103ff8eec533"
 | Tipo de acto | Acuerdo |
 | Número | SAG-184-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36361 (2023-10-18)\|La Gaceta 36361]] del 2023-10-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36361 (2023-10-18) - Dirección General de Urbanismo Municipal +1\|La Gaceta 36361]] del 2023-10-18 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-184-2023 |
 

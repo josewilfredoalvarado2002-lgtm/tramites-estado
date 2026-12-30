@@ -6,7 +6,7 @@ titulo: "ACUERDO No. A-902-15"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33863
 gaceta_fecha: "2015-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33863 (2015-10-22)|La Gaceta 33863]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33863 (2015-10-22) - Reglamento de Corredores Biológicos +4|La Gaceta 33863]]"
 paginas: "A. 9 - 10"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151022-33863/download"
@@ -21,7 +21,7 @@ huella: "9ea68dfc3f74e5e7"
 | Tipo de acto | Acuerdo |
 | Número | A-902-15 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33863 (2015-10-22)\|La Gaceta 33863]] del 2015-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33863 (2015-10-22) - Reglamento de Corredores Biológicos +4\|La Gaceta 33863]] del 2015-10-22 |
 | Páginas | A. 9 - 10 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

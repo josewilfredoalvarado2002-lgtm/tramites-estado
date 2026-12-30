@@ -6,7 +6,7 @@ titulo: "ACUERDO INSTITUCIONAL No. ICF-015-2026"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF)"
 gaceta_numero: 37129
 gaceta_fecha: "2026-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37129 (2026-04-29)|La Gaceta 37129]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37129 (2026-04-29) - Límites, Refugio de Vida Silvestre Puca +2|La Gaceta 37129]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo Institucional No. ICF-015-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260429-37129/download"
@@ -21,7 +21,7 @@ huella: "6a25c83157b51d5a"
 | Tipo de acto | Acuerdo |
 | Número | ICF-015-2026 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37129 (2026-04-29)\|La Gaceta 37129]] del 2026-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37129 (2026-04-29) - Límites, Refugio de Vida Silvestre Puca +2\|La Gaceta 37129]] del 2026-04-29 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Institucional No. ICF-015-2026 |
 

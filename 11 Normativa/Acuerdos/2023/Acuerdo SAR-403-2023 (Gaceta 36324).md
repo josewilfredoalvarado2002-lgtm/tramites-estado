@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-403-2023"
 emisor: "Servicio de Administración de Rentas (SAR)"
 gaceta_numero: 36324
 gaceta_fecha: "2023-09-02"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36324 (2023-09-02)|La Gaceta 36324]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36324 (2023-09-02) - Obra vial Agua Salada-San Sebastián +1|La Gaceta 36324]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo Número SAR-403-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230902-36324/download"
@@ -21,7 +21,7 @@ huella: "048bf62217aaef17"
 | Tipo de acto | Acuerdo |
 | Número | SAR-403-2023 |
 | Emisor | Servicio de Administración de Rentas (SAR) |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36324 (2023-09-02)\|La Gaceta 36324]] del 2023-09-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36324 (2023-09-02) - Obra vial Agua Salada-San Sebastián +1\|La Gaceta 36324]] del 2023-09-02 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Número SAR-403-2023 |
 

@@ -5,12 +5,12 @@ numero: "PCM-075-2017"
 titulo: "DECRETO EJECUTIVO NÚMERO PCM-075-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34497
-gaceta_fecha: "2017-10-21"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34497 (2017-10-21)|La Gaceta 34497]]"
+gaceta_fecha: "2017-11-21"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34497 (2017-11-21) - Reforma Acuerdo Ejecutivo 052-2016 +3|La Gaceta 34497]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo No. 639-2017; SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo Ejecutivo No. 055-2017 SECRETARÍA DE TRABAJO Y SEGURIDAD SOCIAL: Certificación del Acuerdo No. STSS-159-2017; PODER EJECUTIVO: Decreto Ejecutivo número PCM-075-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171021-34497/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "5429c3ff5570c5ca"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "5429c3ff5570c5ca"
 | Tipo de acto | Decreto |
 | Número | PCM-075-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34497 (2017-10-21)\|La Gaceta 34497]] del 2017-10-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34497 (2017-11-21) - Reforma Acuerdo Ejecutivo 052-2016 +3\|La Gaceta 34497]] del 2017-11-21 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 639-2017; SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo Ejecutivo No. 055-2017 SECRETARÍA DE TRABAJO Y SEGURIDAD SOCIAL: Certificación del Acuerdo No. STSS-159-2017; PODER EJECUTIVO: Decreto Ejecutivo número PCM-075-2017 |
 
@@ -97,7 +97,7 @@ La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus client
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34497 del 2017-10-21, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171021-34497/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34497 del 2017-11-21, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171021-34497/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

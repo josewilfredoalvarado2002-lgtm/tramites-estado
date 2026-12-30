@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 531-2011"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 32579
 gaceta_fecha: "2011-07-28"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32579 (2011-07-28)|La Gaceta 32579]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32579 (2011-07-28) - Consejera Propietaria de BANHPROVI +4|La Gaceta 32579]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. 531-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110728-32579/download"
@@ -21,7 +21,7 @@ huella: "623a981801f90d92"
 | Tipo de acto | Acuerdo |
 | Número | 531-2011 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32579 (2011-07-28)\|La Gaceta 32579]] del 2011-07-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32579 (2011-07-28) - Consejera Propietaria de BANHPROVI +4\|La Gaceta 32579]] del 2011-07-28 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 531-2011. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 064-2021"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 35819
 gaceta_fecha: "2022-01-11"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35819 (2022-01-11)|La Gaceta 35819]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35819 (2022-01-11) - Reglamento Comisión Escalafón Diplomático +3|La Gaceta 35819]]"
 paginas: "A. 17 - 24"
 sumario: "Acuerdo S.D.N. No. 064-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220111-35819/download"
@@ -21,7 +21,7 @@ huella: "3186f5f564c10911"
 | Tipo de acto | Acuerdo |
 | Número | 064-2021 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35819 (2022-01-11)\|La Gaceta 35819]] del 2022-01-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35819 (2022-01-11) - Reglamento Comisión Escalafón Diplomático +3\|La Gaceta 35819]] del 2022-01-11 |
 | Páginas | A. 17 - 24 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 064-2021 |
 

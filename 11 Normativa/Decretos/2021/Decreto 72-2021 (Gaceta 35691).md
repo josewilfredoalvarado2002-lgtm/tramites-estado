@@ -6,7 +6,7 @@ titulo: "DECRETO No. 72-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35691
 gaceta_fecha: "2021-08-18"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35691 (2021-08-18)|La Gaceta 35691]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35691 (2021-08-18) - Reforma Decreto PCM-004-2020, AEPAS-H +1|La Gaceta 35691]]"
 paginas: "A. 8 - 68"
 sumario: "Decreto No. 72-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210818-35691/download"
@@ -21,7 +21,7 @@ huella: "3825965600b34298"
 | Tipo de acto | Decreto |
 | Número | 72-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35691 (2021-08-18)\|La Gaceta 35691]] del 2021-08-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35691 (2021-08-18) - Reforma Decreto PCM-004-2020, AEPAS-H +1\|La Gaceta 35691]] del 2021-08-18 |
 | Páginas | A. 8 - 68 |
 | Según el sumario de La Gaceta | Decreto No. 72-2021 |
 

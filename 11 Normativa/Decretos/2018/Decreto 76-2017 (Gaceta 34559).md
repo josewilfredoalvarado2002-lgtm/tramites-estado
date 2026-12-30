@@ -6,7 +6,7 @@ titulo: "DECRETO No. 76-2017"
 emisor: "Poder Legislativo"
 gaceta_numero: 34559
 gaceta_fecha: "2018-02-03"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34559 (2018-02-03)|La Gaceta 34559]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34559 (2018-02-03) - Beneficios a jubilados y pensionados +1|La Gaceta 34559]]"
 paginas: "A. 7 - 8"
 sumario: "Decreto No. 76-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180203-34559/download"
@@ -21,7 +21,7 @@ huella: "b86e1533b68c2374"
 | Tipo de acto | Decreto |
 | Número | 76-2017 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34559 (2018-02-03)\|La Gaceta 34559]] del 2018-02-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34559 (2018-02-03) - Beneficios a jubilados y pensionados +1\|La Gaceta 34559]] del 2018-02-03 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 76-2017 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 002-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36461
 gaceta_fecha: "2024-02-15"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36461 (2024-02-15)|La Gaceta 36461]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36461 (2024-02-15) - Reforma Acuerdo 222-2020, Instructivo +2|La Gaceta 36461]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo 002-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240215-36461/download"
@@ -21,7 +21,7 @@ huella: "ffc5ebb3e0d5f377"
 | Tipo de acto | Acuerdo |
 | Número | 002-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36461 (2024-02-15)\|La Gaceta 36461]] del 2024-02-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36461 (2024-02-15) - Reforma Acuerdo 222-2020, Instructivo +2\|La Gaceta 36461]] del 2024-02-15 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 002-2024 |
 

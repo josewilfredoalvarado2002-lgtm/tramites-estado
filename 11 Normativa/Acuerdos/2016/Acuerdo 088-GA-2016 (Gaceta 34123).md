@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 088-GA-2016"
 emisor: "Secretaría de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 34123
 gaceta_fecha: "2016-08-27"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34123 (2016-08-27)|La Gaceta 34123]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34123 (2016-08-27) - Reglamento de vehículos de Educación +1|La Gaceta 34123]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 088-GA-2016; SECRETARÍA DE EDUCACIÓN: Acuerdo No. 1278-SE-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160827-34123/download"
@@ -21,7 +21,7 @@ huella: "797893b155b16cf1"
 | Tipo de acto | Acuerdo |
 | Número | 088-GA-2016 |
 | Emisor | Secretaría de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34123 (2016-08-27)\|La Gaceta 34123]] del 2016-08-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34123 (2016-08-27) - Reglamento de vehículos de Educación +1\|La Gaceta 34123]] del 2016-08-27 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 088-GA-2016; SECRETARÍA DE EDUCACIÓN: Acuerdo No. 1278-SE-2016 |
 

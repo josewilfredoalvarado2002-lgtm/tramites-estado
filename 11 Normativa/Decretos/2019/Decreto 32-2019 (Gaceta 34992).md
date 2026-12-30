@@ -6,7 +6,7 @@ titulo: "DECRETO No. 32-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 34992
 gaceta_fecha: "2019-07-10"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34992 (2019-07-10)|La Gaceta 34992]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34992 (2019-07-10) - Préstamo BID 4619-BL-HO +2|La Gaceta 34992]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 32-2019, 50-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190710-34992/download"
@@ -21,7 +21,7 @@ huella: "d07ec76de28b7e98"
 | Tipo de acto | Decreto |
 | Número | 32-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34992 (2019-07-10)\|La Gaceta 34992]] del 2019-07-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34992 (2019-07-10) - Préstamo BID 4619-BL-HO +2\|La Gaceta 34992]] del 2019-07-10 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 32-2019, 50-2019 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 076-2026"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 37232
 gaceta_fecha: "2026-08-28"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37232 (2026-08-28)|La Gaceta 37232]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37232 (2026-08-28) - Plataforma SOL, Registro de Licencias|La Gaceta 37232]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial No. 076-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260828-37232/download"
@@ -21,7 +21,7 @@ huella: "9644780f40f0e995"
 | Tipo de acto | Acuerdo |
 | Número | 076-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37232 (2026-08-28)\|La Gaceta 37232]] del 2026-08-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37232 (2026-08-28) - Plataforma SOL, Registro de Licencias\|La Gaceta 37232]] del 2026-08-28 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 076-2026 |
 

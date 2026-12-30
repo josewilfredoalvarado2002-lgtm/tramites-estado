@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Interior y Población"
 gaceta_numero: 33499
 gaceta_fecha: "2014-08-07"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33499 (2014-08-07)|La Gaceta 33499]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33499 (2014-08-07) - Personalidad jurídica agua Nuevas Tejeras|La Gaceta 33499]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140807-33499/download"
@@ -21,7 +21,7 @@ huella: "4ddd0f4852b137b2"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33499 (2014-08-07)\|La Gaceta 33499]] del 2014-08-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33499 (2014-08-07) - Personalidad jurídica agua Nuevas Tejeras\|La Gaceta 33499]] del 2014-08-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

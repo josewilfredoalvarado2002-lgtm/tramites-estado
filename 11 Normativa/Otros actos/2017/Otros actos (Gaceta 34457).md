@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número 015-2017.; Ac
 emisor: "PRESIDENCIA DE LA REPÚBLICA"
 gaceta_numero: 34457
 gaceta_fecha: "2017-10-02"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34457 (2017-10-02)|La Gaceta 34457]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34457 (2017-10-02) - Comisión de Transición, Sec. Energía|La Gaceta 34457]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número 015-2017.; Acuerdo No. 609-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171002-34457/download"
-extraido: "2026-11-15"
-huella: "9b0157af6eb64782"
+extraido: "2026-12-28"
+huella: "3e45b49f2d8be119"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Decreto Ejecutivo Número 015-2017.; Acuerdo No. 609-2017
@@ -21,13 +21,13 @@ huella: "9b0157af6eb64782"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | PRESIDENCIA DE LA REPÚBLICA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34457 (2017-10-02)\|La Gaceta 34457]] del 2017-10-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34457 (2017-10-02) - Comisión de Transición, Sec. Energía\|La Gaceta 34457]] del 2017-10-02 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 015-2017.; Acuerdo No. 609-2017 |
 
 ## Texto
 
-República decreto ejecutivo número 015-2017 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA,
+Presidencia de la República decreto ejecutivo número 015-2017 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA,
 
 CONSIDERANDO: Que de conformidad al Artículo 245 numeral 35 de la Constitución de la República de Honduras, corresponde al Presidente de la República, mantener y suprimir los servicios públicos y tomar las medidas que sean necesarias para el buen funcionamiento de los mismos.
 
@@ -135,7 +135,7 @@ ARTÍCULO 1. 11, 15 Numeral 6 inciso c), 17 Numeral 4, 20 Numeral 5 inciso c), 2
 
 36. RANGO AUTORIZADO: Es la cantidad de Comprobantes Fiscales y/o Documentos Complementarios autorizados por la Administración Tributaria, el cual es definido por el Obligado Tributario al momento de la solicitud de la autorización de impresión, sin perjuicio de las limitaciones o condiciones que la Administración Tributaria disponga”.
 
-“ A RT Í C U L O 11 . R E Q U I S I TO S A S E R COMPLETADOS AL MOMENTO DE LA EMISIÓN DE LA FACTURA.
+“ A RT Í C U L O 11 . REQUISI TO S A S E R COMPLETADOS AL MOMENTO DE LA EMISIÓN DE LA FACTURA.
 
 Cuando la venta de bienes y/o prestación de servicios …
 

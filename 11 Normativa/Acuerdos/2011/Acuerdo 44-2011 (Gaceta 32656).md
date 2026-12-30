@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 44-2011"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN"
 gaceta_numero: 32656
 gaceta_fecha: "2011-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32656 (2011-10-31)|La Gaceta 32656]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32656 (2011-10-31) - Reconocimiento Nacional al Patriotismo +12|La Gaceta 32656]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 41-A-2011, 44-2011,45-2011,47-2011, 59-2011, 60-2011,62-2011, 63-2011, 221-A-2010,221-B-2010, 3735-A-2011 y 033-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111031-32656/download"
@@ -21,7 +21,7 @@ huella: "146e31e2d15778ca"
 | Tipo de acto | Acuerdo |
 | Número | 44-2011 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32656 (2011-10-31)\|La Gaceta 32656]] del 2011-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32656 (2011-10-31) - Reconocimiento Nacional al Patriotismo +12\|La Gaceta 32656]] del 2011-10-31 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 41-A-2011, 44-2011,45-2011,47-2011, 59-2011, 60-2011,62-2011, 63-2011, 221-A-2010,221-B-2010, 3735-A-2011 y 033-2011. |
 

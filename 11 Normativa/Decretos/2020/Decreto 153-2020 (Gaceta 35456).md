@@ -6,7 +6,7 @@ titulo: "DECRETO No. 153-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35456
 gaceta_fecha: "2020-12-11"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35456 (2020-12-11)|La Gaceta 35456]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35456 (2020-12-11) - Reforma Presupuesto 2020, artículo 192 +1|La Gaceta 35456]]"
 paginas: "A. 5 - 80"
 sumario: "Decretos Nos. 144-2020, 153-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201211-35456/download"
@@ -21,7 +21,7 @@ huella: "2140a28497eb19a3"
 | Tipo de acto | Decreto |
 | Número | 153-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35456 (2020-12-11)\|La Gaceta 35456]] del 2020-12-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35456 (2020-12-11) - Reforma Presupuesto 2020, artículo 192 +1\|La Gaceta 35456]] del 2020-12-11 |
 | Páginas | A. 5 - 80 |
 | Según el sumario de La Gaceta | Decretos Nos. 144-2020, 153-2020 |
 

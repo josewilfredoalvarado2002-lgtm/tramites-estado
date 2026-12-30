@@ -6,7 +6,7 @@ titulo: "DECRETO No. 181-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35469
 gaceta_fecha: "2020-12-24"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35469 (2020-12-24)|La Gaceta 35469]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35469 (2020-12-24) - Elección de Titular del CONADEH|La Gaceta 35469]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 181-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201224-35469/download"
@@ -21,7 +21,7 @@ huella: "19413726cdb562b2"
 | Tipo de acto | Decreto |
 | Número | 181-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35469 (2020-12-24)\|La Gaceta 35469]] del 2020-12-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35469 (2020-12-24) - Elección de Titular del CONADEH\|La Gaceta 35469]] del 2020-12-24 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 181-2020 |
 

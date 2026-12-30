@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 739-2026"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 37314
 gaceta_fecha: "2026-12-07"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37314 (2026-12-07)|La Gaceta 37314]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37314 (2026-12-07) - Estructura Organizativa de la SECAPPH +2|La Gaceta 37314]]"
 paginas: "A. 41 - 56"
 sumario: "Acuerdo No. 739-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261207-37314/download"
@@ -21,7 +21,7 @@ huella: "a3f951032c86e504"
 | Tipo de acto | Acuerdo |
 | Número | 739-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37314 (2026-12-07)\|La Gaceta 37314]] del 2026-12-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37314 (2026-12-07) - Estructura Organizativa de la SECAPPH +2\|La Gaceta 37314]] del 2026-12-07 |
 | Páginas | A. 41 - 56 |
 | Según el sumario de La Gaceta | Acuerdo No. 739-2026 |
 

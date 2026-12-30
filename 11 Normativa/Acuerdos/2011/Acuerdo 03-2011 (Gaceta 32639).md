@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 03-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32639
 gaceta_fecha: "2011-10-08"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32639 (2011-10-08)|La Gaceta 32639]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32639 (2011-10-08) - Préstamo temporal con BANHPROVI +3|La Gaceta 32639]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111008-32639/download"
@@ -21,7 +21,7 @@ huella: "ea39c7f86d42d098"
 | Tipo de acto | Acuerdo |
 | Número | 03-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32639 (2011-10-08)\|La Gaceta 32639]] del 2011-10-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32639 (2011-10-08) - Préstamo temporal con BANHPROVI +3\|La Gaceta 32639]] del 2011-10-08 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

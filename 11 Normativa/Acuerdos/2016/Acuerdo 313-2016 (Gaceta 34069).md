@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 313-2016"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34069
 gaceta_fecha: "2016-06-25"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34069 (2016-06-25)|La Gaceta 34069]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34069 (2016-06-25) - Contingente de maíz amarillo +4|La Gaceta 34069]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo No. 24-2016, 313-2016, 564-16, 566-16, 622-16"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160625-34069/download"
@@ -21,7 +21,7 @@ huella: "0af1fe551970eb19"
 | Tipo de acto | Acuerdo |
 | Número | 313-2016 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34069 (2016-06-25)\|La Gaceta 34069]] del 2016-06-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34069 (2016-06-25) - Contingente de maíz amarillo +4\|La Gaceta 34069]] del 2016-06-25 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 24-2016, 313-2016, 564-16, 566-16, 622-16 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 115-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32941
 gaceta_fecha: "2012-10-05"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32941 (2012-10-05)|La Gaceta 32941]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32941 (2012-10-05) - Reglamento Fondo Rotatorio de la SERNA +4|La Gaceta 32941]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No.115-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121005-32941/download"
@@ -21,7 +21,7 @@ huella: "367b656b86aba8a0"
 | Tipo de acto | Decreto |
 | Número | 115-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32941 (2012-10-05)\|La Gaceta 32941]] del 2012-10-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32941 (2012-10-05) - Reglamento Fondo Rotatorio de la SERNA +4\|La Gaceta 32941]] del 2012-10-05 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No.115-2012 |
 

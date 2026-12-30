@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO 01-2016"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34209
 gaceta_fecha: "2016-12-10"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34209 (2016-12-10)|La Gaceta 34209]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34209 (2016-12-10) - Comisión Sentencias Corte Interamericana +2|La Gaceta 34209]]"
 paginas: "A. 9 - 12"
 sumario: "Decreto No. 92-2016; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo No. 00423; SECRETARÍA DE DERECHOS HUMANOS Y DESCENTRALIZACIÓN, JUSTICIA, GOBERNACIÓN: Decreto No. 01-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161210-34209/download"
@@ -21,7 +21,7 @@ huella: "8ad8875c38fe80cf"
 | Tipo de acto | Decreto |
 | Número | 01-2016 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34209 (2016-12-10)\|La Gaceta 34209]] del 2016-12-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34209 (2016-12-10) - Comisión Sentencias Corte Interamericana +2\|La Gaceta 34209]] del 2016-12-10 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 92-2016; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo No. 00423; SECRETARÍA DE DERECHOS HUMANOS Y DESCENTRALIZACIÓN, JUSTICIA, GOBERNACIÓN: Decreto No. 01-2016 |
 

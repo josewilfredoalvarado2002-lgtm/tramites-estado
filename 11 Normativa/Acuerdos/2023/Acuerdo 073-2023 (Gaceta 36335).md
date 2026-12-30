@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 073-2023"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO"
 gaceta_numero: 36335
 gaceta_fecha: "2023-09-16"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36335 (2023-09-16)|La Gaceta 36335]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36335 (2023-09-16) - Reforma Acuerdo 011-2023, representación|La Gaceta 36335]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial No. 073-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230916-36335/download"
@@ -21,7 +21,7 @@ huella: "ac17f4d724f75417"
 | Tipo de acto | Acuerdo |
 | Número | 073-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36335 (2023-09-16)\|La Gaceta 36335]] del 2023-09-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36335 (2023-09-16) - Reforma Acuerdo 011-2023, representación\|La Gaceta 36335]] del 2023-09-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 073-2023 |
 

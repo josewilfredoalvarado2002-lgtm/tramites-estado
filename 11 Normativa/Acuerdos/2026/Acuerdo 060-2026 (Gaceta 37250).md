@@ -6,7 +6,7 @@ titulo: "ACUERDO OPCE NÚMERO 060-2026"
 emisor: "Secretaria General Acuerdo Ejecutivo No. 349-2026 Oficina Presidencial de Comercio Exterior"
 gaceta_numero: 37250
 gaceta_fecha: "2026-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37250 (2026-09-19)|La Gaceta 37250]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37250 (2026-09-19) - Proyecto de Presupuesto General 2027 +6|La Gaceta 37250]]"
 paginas: "A. 6 - 11"
 sumario: "Acuerdos OPCE Números 059-2026,060-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260919-37250/download"
@@ -21,7 +21,7 @@ huella: "38267df40e647e30"
 | Tipo de acto | Acuerdo |
 | Número | 060-2026 |
 | Emisor | Secretaria General Acuerdo Ejecutivo No. 349-2026 Oficina Presidencial de Comercio Exterior |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37250 (2026-09-19)\|La Gaceta 37250]] del 2026-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37250 (2026-09-19) - Proyecto de Presupuesto General 2027 +6\|La Gaceta 37250]] del 2026-09-19 |
 | Páginas | A. 6 - 11 |
 | Según el sumario de La Gaceta | Acuerdos OPCE Números 059-2026,060-2026 |
 

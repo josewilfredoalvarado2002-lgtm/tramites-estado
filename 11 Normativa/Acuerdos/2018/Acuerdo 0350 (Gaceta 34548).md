@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. 0350"
 emisor: "SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 gaceta_numero: 34548
 gaceta_fecha: "2018-01-22"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34548 (2018-01-22)|La Gaceta 34548]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34548 (2018-01-22) - Bancos de materiales, Choluteca-San Bernardo|La Gaceta 34548]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 0350"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180122-34548/download"
@@ -21,7 +21,7 @@ huella: "030d911bd011ec31"
 | Tipo de acto | Acuerdo |
 | Número | 0350 |
 | Emisor | SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34548 (2018-01-22)\|La Gaceta 34548]] del 2018-01-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34548 (2018-01-22) - Bancos de materiales, Choluteca-San Bernardo\|La Gaceta 34548]] del 2018-01-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 0350 |
 

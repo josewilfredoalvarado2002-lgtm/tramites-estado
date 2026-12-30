@@ -6,7 +6,7 @@ titulo: "DECRETO No. 291-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33359
 gaceta_fecha: "2014-02-19"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33359 (2014-02-19)|La Gaceta 33359]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33359 (2014-02-19) - Reforma Ley del Consejo de la Judicatura +2|La Gaceta 33359]]"
 paginas: "A. 1 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140219-33359/download"
@@ -21,7 +21,7 @@ huella: "218f815597358a81"
 | Tipo de acto | Decreto |
 | Número | 291-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33359 (2014-02-19)\|La Gaceta 33359]] del 2014-02-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33359 (2014-02-19) - Reforma Ley del Consejo de la Judicatura +2\|La Gaceta 33359]] del 2014-02-19 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

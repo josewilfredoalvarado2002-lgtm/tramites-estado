@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 38-2025"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 37020
 gaceta_fecha: "2025-12-16"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37020 (2025-12-16)|La Gaceta 37020]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37020 (2025-12-16) - Reintegro de recursos a la Cuenta Única|La Gaceta 37020]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número PCM 38-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251216-37020/download"
@@ -21,7 +21,7 @@ huella: "0d2e0da41593ca0b"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37020 (2025-12-16)\|La Gaceta 37020]] del 2025-12-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37020 (2025-12-16) - Reintegro de recursos a la Cuenta Única\|La Gaceta 37020]] del 2025-12-16 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 38-2025 |
 

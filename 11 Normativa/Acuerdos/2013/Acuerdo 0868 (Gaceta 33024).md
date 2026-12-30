@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 0868"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33024
 gaceta_fecha: "2013-01-14"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33024 (2013-01-14)|La Gaceta 33024]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33024 (2013-01-14) - Crédito con UniCredit Bank +4|La Gaceta 33024]]"
 paginas: "A. 2"
 sumario: "Acuerdos Ejecutivos Números: 0848, 0867, 0868, 0853 y 0883."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130114-33024/download"
@@ -21,7 +21,7 @@ huella: "e3058fa62936a47b"
 | Tipo de acto | Acuerdo |
 | Número | 0868 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33024 (2013-01-14)\|La Gaceta 33024]] del 2013-01-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33024 (2013-01-14) - Crédito con UniCredit Bank +4\|La Gaceta 33024]] del 2013-01-14 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números: 0848, 0867, 0868, 0853 y 0883. |
 

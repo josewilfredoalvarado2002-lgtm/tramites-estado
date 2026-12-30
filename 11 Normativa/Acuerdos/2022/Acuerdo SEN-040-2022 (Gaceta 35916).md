@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-040-2022"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 35916
 gaceta_fecha: "2022-05-06"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35916 (2022-05-06)|La Gaceta 35916]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35916 (2022-05-06) - Cancelación de Subcomisionado Nacional +2|La Gaceta 35916]]"
 paginas: "A. 3 - 16"
 sumario: "Acuerdo No. SEN-040-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220506-35916/download"
@@ -21,7 +21,7 @@ huella: "df196d0f7fc69ce4"
 | Tipo de acto | Acuerdo |
 | Número | SEN-040-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35916 (2022-05-06)\|La Gaceta 35916]] del 2022-05-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35916 (2022-05-06) - Cancelación de Subcomisionado Nacional +2\|La Gaceta 35916]] del 2022-05-06 |
 | Páginas | A. 3 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. SEN-040-2022 |
 

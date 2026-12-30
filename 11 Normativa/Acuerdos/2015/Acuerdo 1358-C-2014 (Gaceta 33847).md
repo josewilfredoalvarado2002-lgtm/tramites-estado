@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1358-C-2014"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33847
 gaceta_fecha: "2015-09-30"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33847 (2015-09-30)|La Gaceta 33847]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33847 (2015-09-30) - Traslados de personal +5|La Gaceta 33847]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Nos.: 1358-A-2014, 1358-B-2014, 1358-C-2014, 1358-E-2014, 1359-F-2014y 1362-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150930-33847/download"
@@ -21,7 +21,7 @@ huella: "12b465d512dc179a"
 | Tipo de acto | Acuerdo |
 | Número | 1358-C-2014 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33847 (2015-09-30)\|La Gaceta 33847]] del 2015-09-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33847 (2015-09-30) - Traslados de personal +5\|La Gaceta 33847]] del 2015-09-30 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 1358-A-2014, 1358-B-2014, 1358-C-2014, 1358-E-2014, 1359-F-2014y 1362-2014. |
 

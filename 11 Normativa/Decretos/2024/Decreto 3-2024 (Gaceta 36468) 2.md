@@ -6,7 +6,7 @@ titulo: "DECRETO No. 3-2024"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36468
 gaceta_fecha: "2024-02-23"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36468 (2024-02-23)|La Gaceta 36468]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36468 (2024-02-23) - Financiamiento 7142-HN +1|La Gaceta 36468]]"
 paginas: "A. 24"
 sumario: "Decretos Nos. 3-2024, 4-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240223-36468/download"
@@ -21,7 +21,7 @@ huella: "d1fca341d8c0467a"
 | Tipo de acto | Decreto |
 | Número | 3-2024 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36468 (2024-02-23)\|La Gaceta 36468]] del 2024-02-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36468 (2024-02-23) - Financiamiento 7142-HN +1\|La Gaceta 36468]] del 2024-02-23 |
 | Páginas | A. 24 |
 | Según el sumario de La Gaceta | Decretos Nos. 3-2024, 4-2024 |
 

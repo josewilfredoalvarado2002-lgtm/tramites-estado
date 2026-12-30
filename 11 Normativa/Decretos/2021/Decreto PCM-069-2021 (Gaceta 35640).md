@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-069-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35640
 gaceta_fecha: "2021-06-27"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35640 (2021-06-27)|La Gaceta 35640]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35640 (2021-06-27) - Prórroga de restricción de derechos|La Gaceta 35640]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-069-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210627-35640/download"
@@ -21,7 +21,7 @@ huella: "3cf8732c66e9609f"
 | Tipo de acto | Decreto |
 | Número | PCM-069-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35640 (2021-06-27)\|La Gaceta 35640]] del 2021-06-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35640 (2021-06-27) - Prórroga de restricción de derechos\|La Gaceta 35640]] del 2021-06-27 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-069-2021 |
 

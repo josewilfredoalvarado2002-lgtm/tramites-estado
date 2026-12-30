@@ -6,7 +6,7 @@ titulo: "DECRETO No. 88-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36046
 gaceta_fecha: "2022-10-07"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36046 (2022-10-07)|La Gaceta 36046]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36046 (2022-10-07) - Contratos de consultoría (3)|La Gaceta 36046]]"
 paginas: "A. 26 - 36"
 sumario: "Decretos Nos. 86-2022, 87-2022, 88-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221007-36046/download"
@@ -21,7 +21,7 @@ huella: "9e8a5a517baaff8d"
 | Tipo de acto | Decreto |
 | Número | 88-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36046 (2022-10-07)\|La Gaceta 36046]] del 2022-10-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36046 (2022-10-07) - Contratos de consultoría (3)\|La Gaceta 36046]] del 2022-10-07 |
 | Páginas | A. 26 - 36 |
 | Según el sumario de La Gaceta | Decretos Nos. 86-2022, 87-2022, 88-2022 |
 

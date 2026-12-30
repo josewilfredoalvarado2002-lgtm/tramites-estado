@@ -6,7 +6,7 @@ titulo: "DECRETO No. 265-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32767
 gaceta_fecha: "2012-03-08"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32767 (2012-03-08)|La Gaceta 32767]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32767 (2012-03-08) - Ampliación presupuestaria de DINADERS +2|La Gaceta 32767]]"
 paginas: "A. 2"
 sumario: "Decretos Nos: 200-2011, 265-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120308-32767/download"
@@ -21,7 +21,7 @@ huella: "d1c244c3a24399d9"
 | Tipo de acto | Decreto |
 | Número | 265-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32767 (2012-03-08)\|La Gaceta 32767]] del 2012-03-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32767 (2012-03-08) - Ampliación presupuestaria de DINADERS +2\|La Gaceta 32767]] del 2012-03-08 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Decretos Nos: 200-2011, 265-2011. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 29-2010"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32447
 gaceta_fecha: "2011-02-19"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32447 (2011-02-19)|La Gaceta 32447]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32447 (2011-02-19) - Dispensas de edictos matrimoniales +4|La Gaceta 32447]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: 30-2010, 29-2010, 27-2010 y 26-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110219-32447/download"
@@ -21,7 +21,7 @@ huella: "21c637ccb38b266f"
 | Tipo de acto | Acuerdo |
 | Número | 29-2010 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32447 (2011-02-19)\|La Gaceta 32447]] del 2011-02-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32447 (2011-02-19) - Dispensas de edictos matrimoniales +4\|La Gaceta 32447]] del 2011-02-19 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 30-2010, 29-2010, 27-2010 y 26-2010. |
 

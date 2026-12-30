@@ -6,7 +6,7 @@ titulo: "DECRETO No. 60-2023"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36449
 gaceta_fecha: "2024-02-01"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36449 (2024-02-01)|La Gaceta 36449]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36449 (2024-02-01) - Amnistía Vehicular +1|La Gaceta 36449]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Nos. 60-2023, 61-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240201-36449/download"
@@ -21,7 +21,7 @@ huella: "bdebd094969f0eed"
 | Tipo de acto | Decreto |
 | Número | 60-2023 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36449 (2024-02-01)\|La Gaceta 36449]] del 2024-02-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36449 (2024-02-01) - Amnistía Vehicular +1\|La Gaceta 36449]] del 2024-02-01 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos. 60-2023, 61-2023 |
 

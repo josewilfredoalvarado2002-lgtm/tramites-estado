@@ -6,12 +6,12 @@ titulo: "ACUERDO MINISTERIAL No. 046-2014"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33439
 gaceta_fecha: "2014-05-29"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33439 (2014-05-29)|La Gaceta 33439]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33439 (2014-05-29) - Cuotas de azúcar y carne de bovino +1|La Gaceta 33439]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ministeriales Nos.: 046-2014 y 047-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140529-33439/download"
-extraido: "2026-11-15"
-huella: "67c421d4c89d322d"
+extraido: "2026-12-28"
+huella: "0d0003dd7dca138d"
 ---
 <!-- portal:inicio -->
 # ACUERDO MINISTERIAL No. 046-2014
@@ -21,13 +21,25 @@ huella: "67c421d4c89d322d"
 | Tipo de acto | Acuerdo |
 | Número | 046-2014 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33439 (2014-05-29)\|La Gaceta 33439]] del 2014-05-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33439 (2014-05-29) - Cuotas de azúcar y carne de bovino +1\|La Gaceta 33439]] del 2014-05-29 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos.: 046-2014 y 047-2014. |
 
 ## Texto
 
-General de la Administración Pública; 4 y 5 de la Ley de Procedimiento Administrativo, Artículos 24 y 26 numeral 2) del Decreto Ejecutivo PCM-008-97. Artículo 2 del Decreto No. 210-2012 que aprueba el Acuerdo por el que se establece una Asociación entre Centroamérica, por un lado; y la Unión Europea y sus Estados Miembros, por otro; y demás Artículos aplicables de dicho Acuerdo de Asociación.
+LA SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO
+
+CONSIDERANDO: Que mediante Decreto No. 266-2013 del 23 de enero de 2013, “Ley para Optimizar la Administración Pública, mejorar los Servicios a la Ciudadanía, y Fortalecimiento de las Transparencia en el Gobierno”, la Secretaría de Estado en el Despacho de Desarrollo Económico, subrogó en sus funciones a la Secretaría de Estado en los Despachos de Industria y Comercio.
+
+CONSIDERANDO: Que el órgano Superior puede delegar sus funciones en determinada materia al órgano inmediatamente inferior.
+
+CONSIDERANDO: Que mediante Acuerdo Ministerial No. 32-2013 de fecha uno de agosto de 2013, en el ordinal segundo se delegó la facultad al titular de la Dirección General de Administración de Tratados de firmar: (a) Certificados de Contingentes de Exportación, (b) Certificados de Exportación de Banano a la Unión Europea; y, (c) Certificados de Circulación de Mercancías EUR. 1 hacia la Unión Europea.
+
+CONSIDERANDO: Que para ejercer una mejor coordinación y control en la emisión y firma de los Certificados nominados en el Considerando anterior se hace necesario actualizar las firmas autorizadas.
+
+POR TANTO:
+
+En uso de sus atribuciones y en aplicación de los Artículos 36 numerales 8) y 19), 116 y 118 numeral 1) de la Ley General de la Administración Pública; 4 y 5 de la Ley de Procedimiento Administrativo, Artículos 24 y 26 numeral 2) del Decreto Ejecutivo PCM-008-97. Artículo 2 del Decreto No. 210-2012 que aprueba el Acuerdo por el que se establece una Asociación entre Centroamérica, por un lado; y la Unión Europea y sus Estados Miembros, por otro; y demás Artículos aplicables de dicho Acuerdo de Asociación.
 
 ACUERDA:
 

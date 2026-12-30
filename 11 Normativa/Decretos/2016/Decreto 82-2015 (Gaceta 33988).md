@@ -6,7 +6,7 @@ titulo: "DECRETO No. 82-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33988
 gaceta_fecha: "2016-03-18"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33988 (2016-03-18)|La Gaceta 33988]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33988 (2016-03-18) - Contrato 084-2014 de energía|La Gaceta 33988]]"
 paginas: "A. 1 - 52"
 sumario: "Decreto No. 82-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160318-33988/download"
@@ -21,7 +21,7 @@ huella: "2d6a1c944f39bc16"
 | Tipo de acto | Decreto |
 | Número | 82-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33988 (2016-03-18)\|La Gaceta 33988]] del 2016-03-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33988 (2016-03-18) - Contrato 084-2014 de energía\|La Gaceta 33988]] del 2016-03-18 |
 | Páginas | A. 1 - 52 |
 | Según el sumario de La Gaceta | Decreto No. 82-2015 |
 

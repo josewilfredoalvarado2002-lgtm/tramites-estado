@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 76-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36885
 gaceta_fecha: "2025-07-09"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36885 (2025-07-09)|La Gaceta 36885]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36885 (2025-07-09) - Procedimientos de declaratoria Microcuencas +1|La Gaceta 36885]]"
 paginas: "A. 1"
 sumario: "Acuerdo Ejecutivo No. 76-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250709-36885/download"
@@ -21,7 +21,7 @@ huella: "32c44c687f5123a9"
 | Tipo de acto | Acuerdo |
 | Número | 76-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36885 (2025-07-09)\|La Gaceta 36885]] del 2025-07-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36885 (2025-07-09) - Procedimientos de declaratoria Microcuencas +1\|La Gaceta 36885]] del 2025-07-09 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 76-2025 |
 

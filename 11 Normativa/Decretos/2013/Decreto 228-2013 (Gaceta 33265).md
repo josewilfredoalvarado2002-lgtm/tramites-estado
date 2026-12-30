@@ -6,7 +6,7 @@ titulo: "DECRETO No. 228-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33265
 gaceta_fecha: "2013-10-30"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33265 (2013-10-30)|La Gaceta 33265]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33265 (2013-10-30) - Ley Especial de Cremación +5|La Gaceta 33265]]"
 paginas: "A. 4 - 7"
 sumario: "228- 2013 Decreta: LEY ESPECIAL DE CREMACIÓN EN HONDURAS.PODER EJECUTIVO"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131030-33265/download"
@@ -21,7 +21,7 @@ huella: "27b9704ca0c337c8"
 | Tipo de acto | Decreto |
 | Número | 228-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33265 (2013-10-30)\|La Gaceta 33265]] del 2013-10-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33265 (2013-10-30) - Ley Especial de Cremación +5\|La Gaceta 33265]] del 2013-10-30 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | 228- 2013 Decreta: LEY ESPECIAL DE CREMACIÓN EN HONDURAS.PODER EJECUTIVO |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Instituto de Acceso a la Información Pública"
 gaceta_numero: 35180
 gaceta_fecha: "2020-02-20"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35180 (2020-02-20)|La Gaceta 35180]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35180 (2020-02-20) - Ley del Cuerpo de Bomberos +1|La Gaceta 35180]]"
 paginas: "A. 26 - 28"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200220-35180/download"
@@ -21,7 +21,7 @@ huella: "f9a1f9f49ca8886e"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Instituto de Acceso a la Información Pública |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35180 (2020-02-20)\|La Gaceta 35180]] del 2020-02-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35180 (2020-02-20) - Ley del Cuerpo de Bomberos +1\|La Gaceta 35180]] del 2020-02-20 |
 | Páginas | A. 26 - 28 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

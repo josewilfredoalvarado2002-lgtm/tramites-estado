@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 36794
 gaceta_fecha: "2025-03-19"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36794 (2025-03-19)|La Gaceta 36794]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36794 (2025-03-19) - Reglamento de Elecciones del CPTSH +1|La Gaceta 36794]]"
 paginas: "A. 1 - 28"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250319-36794/download"
@@ -21,7 +21,7 @@ huella: "0088039bcf12abf0"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36794 (2025-03-19)\|La Gaceta 36794]] del 2025-03-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36794 (2025-03-19) - Reglamento de Elecciones del CPTSH +1\|La Gaceta 36794]] del 2025-03-19 |
 | Páginas | A. 1 - 28 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

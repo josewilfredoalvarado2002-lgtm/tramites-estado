@@ -6,7 +6,7 @@ titulo: "DECRETO No. 163-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37217
 gaceta_fecha: "2026-08-11"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37217 (2026-08-11)|La Gaceta 37217]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37217 (2026-08-11) - Préstamo BID 6144-BL-HO +1|La Gaceta 37217]]"
 paginas: "A. 68 - 76"
 sumario: "Decretos Nos. 162-2026, 163-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260811-37217/download"
@@ -21,7 +21,7 @@ huella: "bf7c9be3a0ee4de5"
 | Tipo de acto | Decreto |
 | Número | 163-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37217 (2026-08-11)\|La Gaceta 37217]] del 2026-08-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37217 (2026-08-11) - Préstamo BID 6144-BL-HO +1\|La Gaceta 37217]] del 2026-08-11 |
 | Páginas | A. 68 - 76 |
 | Según el sumario de La Gaceta | Decretos Nos. 162-2026, 163-2026 |
 

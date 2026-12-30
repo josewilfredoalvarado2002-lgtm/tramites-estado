@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 063-2018"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 35001
 gaceta_fecha: "2019-07-20"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35001 (2019-07-20)|La Gaceta 35001]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35001 (2019-07-20) - Subasta de chatarra del Estado +9|La Gaceta 35001]]"
 paginas: "A. 1"
 sumario: "Acuerdos Nos. 063-2018, 089-2018,129-2018, 135-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190720-35001/download"
@@ -21,7 +21,7 @@ huella: "dc5f913325783247"
 | Tipo de acto | Acuerdo |
 | Número | 063-2018 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35001 (2019-07-20)\|La Gaceta 35001]] del 2019-07-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35001 (2019-07-20) - Subasta de chatarra del Estado +9\|La Gaceta 35001]] del 2019-07-20 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 063-2018, 089-2018,129-2018, 135-2018 |
 

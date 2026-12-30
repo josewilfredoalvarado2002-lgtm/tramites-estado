@@ -6,7 +6,7 @@ titulo: "ACUERDO DGMM No. 008/2020"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 35347
 gaceta_fecha: "2020-08-19"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35347 (2020-08-19)|La Gaceta 35347]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35347 (2020-08-19) - Reforma Reglamento de Contaminación Marina +1|La Gaceta 35347]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo DGMM No. 008/2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200819-35347/download"
@@ -21,7 +21,7 @@ huella: "ba8410dd5546e3b0"
 | Tipo de acto | Acuerdo |
 | Número | 008/2020 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35347 (2020-08-19)\|La Gaceta 35347]] del 2020-08-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35347 (2020-08-19) - Reforma Reglamento de Contaminación Marina +1\|La Gaceta 35347]] del 2020-08-19 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo DGMM No. 008/2020 |
 

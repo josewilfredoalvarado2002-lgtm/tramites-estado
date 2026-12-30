@@ -6,7 +6,7 @@ titulo: "DECRETO No. 96-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37180
 gaceta_fecha: "2026-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37180 (2026-06-29)|La Gaceta 37180]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37180 (2026-06-29) - Contrato Hospital San Isidro de Tocoa +1|La Gaceta 37180]]"
 paginas: "A. 1 - 454"
 sumario: "Decreto No. 96-2026Tomo I"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260629-37180/download"
@@ -21,7 +21,7 @@ huella: "418b5a9e5f2b0893"
 | Tipo de acto | Decreto |
 | Número | 96-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37180 (2026-06-29)\|La Gaceta 37180]] del 2026-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37180 (2026-06-29) - Contrato Hospital San Isidro de Tocoa +1\|La Gaceta 37180]] del 2026-06-29 |
 | Páginas | A. 1 - 454 |
 | Según el sumario de La Gaceta | Decreto No. 96-2026Tomo I |
 

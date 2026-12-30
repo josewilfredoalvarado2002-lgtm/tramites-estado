@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 238-2019"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA, DINAF"
 gaceta_numero: 35152
 gaceta_fecha: "2020-01-18"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35152 (2020-01-18)|La Gaceta 35152]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35152 (2020-01-18) - Delegaciones (2)|La Gaceta 35152]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos números 238-2019, 111-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200118-35152/download"
@@ -21,7 +21,7 @@ huella: "0f9977752d26e070"
 | Tipo de acto | Acuerdo |
 | Número | 238-2019 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA, DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35152 (2020-01-18)\|La Gaceta 35152]] del 2020-01-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35152 (2020-01-18) - Delegaciones (2)\|La Gaceta 35152]] del 2020-01-18 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos números 238-2019, 111-2020 |
 

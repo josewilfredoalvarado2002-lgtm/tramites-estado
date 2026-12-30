@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 31-2014"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 33486
 gaceta_fecha: "2014-07-23"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33486 (2014-07-23)|La Gaceta 33486]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33486 (2014-07-23) - Contrata de aguas Río Blanco La Puerta +11|La Gaceta 33486]]"
 paginas: "A. 38"
 sumario: "Decretos Nos.: 370-2013, 371-2013, 375-2013 y 388-2013.SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN: Acuerdos Nos.: 22-2014, 23-2014, 24-2014,25-2014, 26-2014, 27-2014, 28-2014 y 31-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140723-33486/download"
@@ -21,7 +21,7 @@ huella: "01b1d2dd5e9ac781"
 | Tipo de acto | Acuerdo |
 | Número | 31-2014 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33486 (2014-07-23)\|La Gaceta 33486]] del 2014-07-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33486 (2014-07-23) - Contrata de aguas Río Blanco La Puerta +11\|La Gaceta 33486]] del 2014-07-23 |
 | Páginas | A. 38 |
 | Según el sumario de La Gaceta | Decretos Nos.: 370-2013, 371-2013, 375-2013 y 388-2013.SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN: Acuerdos Nos.: 22-2014, 23-2014, 24-2014,25-2014, 26-2014, 27-2014, 28-2014 y 31-2014. |
 

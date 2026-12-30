@@ -6,7 +6,7 @@ titulo: "DECRETO No. 134-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32626
 gaceta_fecha: "2011-09-22"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32626 (2011-09-22)|La Gaceta 32626]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32626 (2011-09-22) - Reforma Ley Orgánica del TSC|La Gaceta 32626]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110922-32626/download"
@@ -21,7 +21,7 @@ huella: "7c89b14a299b4b95"
 | Tipo de acto | Decreto |
 | Número | 134-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32626 (2011-09-22)\|La Gaceta 32626]] del 2011-09-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32626 (2011-09-22) - Reforma Ley Orgánica del TSC\|La Gaceta 32626]] del 2011-09-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

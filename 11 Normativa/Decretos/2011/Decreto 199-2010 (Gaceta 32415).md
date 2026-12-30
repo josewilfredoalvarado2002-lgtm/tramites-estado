@@ -6,7 +6,7 @@ titulo: "DECRETO No. 199-2010"
 emisor: "Poder Legislativo"
 gaceta_numero: 32415
 gaceta_fecha: "2011-01-13"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32415 (2011-01-13)|La Gaceta 32415]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32415 (2011-01-13) - Programa Bono 10 Mil para familias policiales +2|La Gaceta 32415]]"
 paginas: "A. 9 - 13"
 sumario: "Decretos Nos.: 198-2010 y 199-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110113-32415/download"
@@ -21,7 +21,7 @@ huella: "3cde6980e72820c5"
 | Tipo de acto | Decreto |
 | Número | 199-2010 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32415 (2011-01-13)\|La Gaceta 32415]] del 2011-01-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32415 (2011-01-13) - Programa Bono 10 Mil para familias policiales +2\|La Gaceta 32415]] del 2011-01-13 |
 | Páginas | A. 9 - 13 |
 | Según el sumario de La Gaceta | Decretos Nos.: 198-2010 y 199-2010. |
 

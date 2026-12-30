@@ -6,7 +6,7 @@ titulo: "DECRETO No. 12-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36479
 gaceta_fecha: "2024-03-07"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36479 (2024-03-07)|La Gaceta 36479]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36479 (2024-03-07) - Ratificación Decreto PCM-52-2023 +2|La Gaceta 36479]]"
 paginas: "A. 77 - 92"
 sumario: "Decretos Nos. 9-2024, 12-2024, 13-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240307-36479/download"
@@ -21,7 +21,7 @@ huella: "a9f977f1c837f903"
 | Tipo de acto | Decreto |
 | Número | 12-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36479 (2024-03-07)\|La Gaceta 36479]] del 2024-03-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36479 (2024-03-07) - Ratificación Decreto PCM-52-2023 +2\|La Gaceta 36479]] del 2024-03-07 |
 | Páginas | A. 77 - 92 |
 | Según el sumario de La Gaceta | Decretos Nos. 9-2024, 12-2024, 13-2024 |
 

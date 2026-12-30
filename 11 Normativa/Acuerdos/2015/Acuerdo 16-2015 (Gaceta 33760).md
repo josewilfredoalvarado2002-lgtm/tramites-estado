@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 16-2015"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33760
 gaceta_fecha: "2015-06-19"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33760 (2015-06-19)|La Gaceta 33760]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33760 (2015-06-19) - Contrato de energía Planta BECO 60 +5|La Gaceta 33760]]"
 paginas: "A. 14 - 15"
 sumario: "Acuerdos Nos.: 16-2015, 17-2015, 18-2015, 19-2015 y 20-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150619-33760/download"
@@ -21,7 +21,7 @@ huella: "62fbbef68339fdf9"
 | Tipo de acto | Acuerdo |
 | Número | 16-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33760 (2015-06-19)\|La Gaceta 33760]] del 2015-06-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33760 (2015-06-19) - Contrato de energía Planta BECO 60 +5\|La Gaceta 33760]] del 2015-06-19 |
 | Páginas | A. 14 - 15 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 16-2015, 17-2015, 18-2015, 19-2015 y 20-2015 |
 

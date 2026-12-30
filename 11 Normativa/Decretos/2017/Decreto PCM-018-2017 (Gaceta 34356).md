@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-018-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34356
 gaceta_fecha: "2017-06-05"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34356 (2017-06-05)|La Gaceta 34356]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34356 (2017-06-05) - Proyecto Centro Cívico Gubernamental +2|La Gaceta 34356]]"
 paginas: "A. 4 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170605-34356/download"
@@ -21,7 +21,7 @@ huella: "a7ec3b0e5e3ace96"
 | Tipo de acto | Decreto |
 | Número | PCM-018-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34356 (2017-06-05)\|La Gaceta 34356]] del 2017-06-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34356 (2017-06-05) - Proyecto Centro Cívico Gubernamental +2\|La Gaceta 34356]] del 2017-06-05 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

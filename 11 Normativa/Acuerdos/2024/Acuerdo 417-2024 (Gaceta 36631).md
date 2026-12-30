@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 417-2024"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36631
 gaceta_fecha: "2024-09-05"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36631 (2024-09-05)|La Gaceta 36631]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36631 (2024-09-05) - Nombramiento, Comisión Técnica Liquidadora|La Gaceta 36631]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Número 417-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240905-36631/download"
@@ -21,7 +21,7 @@ huella: "df21fe2fc02c4f0a"
 | Tipo de acto | Acuerdo |
 | Número | 417-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36631 (2024-09-05)\|La Gaceta 36631]] del 2024-09-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36631 (2024-09-05) - Nombramiento, Comisión Técnica Liquidadora\|La Gaceta 36631]] del 2024-09-05 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Número 417-2024 |
 

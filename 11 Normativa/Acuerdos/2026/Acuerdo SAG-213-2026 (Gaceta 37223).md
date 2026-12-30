@@ -6,12 +6,12 @@ titulo: "ACUERDO No. SAG-213-2026"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería SAG"
 gaceta_numero: 37223
 gaceta_fecha: "2026-08-18"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37223 (2026-08-18)|La Gaceta 37223]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37223 (2026-08-18) - Fe de erratas, Reglamento Capital Semilla +1|La Gaceta 37223]]"
 paginas: "A. 3 - 12"
 sumario: "Acuerdo No. SAG-213-2026, Fe de Errata No. 001-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260818-37223/download"
-extraido: "2026-11-14"
-huella: "b0a86c156e5ca61e"
+extraido: "2026-12-28"
+huella: "054a31a9c7c58c6b"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. SAG-213-2026
@@ -21,7 +21,7 @@ huella: "b0a86c156e5ca61e"
 | Tipo de acto | Acuerdo |
 | Número | SAG-213-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería SAG |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37223 (2026-08-18)\|La Gaceta 37223]] del 2026-08-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37223 (2026-08-18) - Fe de erratas, Reglamento Capital Semilla +1\|La Gaceta 37223]] del 2026-08-18 |
 | Páginas | A. 3 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-213-2026, Fe de Errata No. 001-2026 |
 
@@ -65,7 +65,11 @@ No.
 
 RTN EMPRESAS COMPRAS
 
-QQ 4 08901979026740
+% Importación
+
+TOTALES
+
+Tm QQ 4 08901979026740
 
 MIGUEL ABRAHAM HILSACA/ BENEFICIO DE ARROZ LA UNION
 
@@ -75,7 +79,11 @@ No.
 
 RTN EMPRESAS COMPRAS
 
-QQ 4 08019024605802
+% Importación
+
+TOTALES
+
+Tm QQ 4 08019024605802
 
 BENEFICIO DE ARROZ LA UNION, S.A.
 

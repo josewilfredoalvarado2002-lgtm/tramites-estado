@@ -6,7 +6,7 @@ titulo: "DECRETO No. 195-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33084
 gaceta_fecha: "2013-03-25"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33084 (2013-03-25)|La Gaceta 33084]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33084 (2013-03-25) - Contrato supervisión Choluteca-Yusguare|La Gaceta 33084]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130325-33084/download"
@@ -21,7 +21,7 @@ huella: "734a5dc80d5ab74c"
 | Tipo de acto | Decreto |
 | Número | 195-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33084 (2013-03-25)\|La Gaceta 33084]] del 2013-03-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33084 (2013-03-25) - Contrato supervisión Choluteca-Yusguare\|La Gaceta 33084]] del 2013-03-25 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

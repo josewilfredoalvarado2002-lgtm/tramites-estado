@@ -6,7 +6,7 @@ titulo: "DECRETO No. 74-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 34283
 gaceta_fecha: "2017-03-07"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34283 (2017-03-07)|La Gaceta 34283]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34283 (2017-03-07) - Contrato 004-2013 de Agricultura +10|La Gaceta 34283]]"
 paginas: "A. 1 - 20"
 sumario: "Decretos Nos. 74-2015, 123-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170307-34283/download"
@@ -21,7 +21,7 @@ huella: "4686a5fa3b6187e9"
 | Tipo de acto | Decreto |
 | Número | 74-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34283 (2017-03-07)\|La Gaceta 34283]] del 2017-03-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34283 (2017-03-07) - Contrato 004-2013 de Agricultura +10\|La Gaceta 34283]] del 2017-03-07 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Decretos Nos. 74-2015, 123-2016 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 247-15"
 emisor: "Secretaría de Estado en"
 gaceta_numero: 33661
 gaceta_fecha: "2015-02-18"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33661 (2015-02-18)|La Gaceta 33661]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33661 (2015-02-18) - Reforma Acuerdo 383-2014, sanciones +1|La Gaceta 33661]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 247-15"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150218-33661/download"
@@ -21,7 +21,7 @@ huella: "1099037444b861b8"
 | Tipo de acto | Acuerdo |
 | Número | 247-15 |
 | Emisor | Secretaría de Estado en |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33661 (2015-02-18)\|La Gaceta 33661]] del 2015-02-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33661 (2015-02-18) - Reforma Acuerdo 383-2014, sanciones +1\|La Gaceta 33661]] del 2015-02-18 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 247-15 |
 

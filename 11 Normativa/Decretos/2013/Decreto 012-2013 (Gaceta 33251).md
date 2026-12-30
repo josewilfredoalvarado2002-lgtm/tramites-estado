@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 012-2013"
 emisor: "Presidencia de la República"
 gaceta_numero: 33251
 gaceta_fecha: "2013-10-11"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33251 (2013-10-11)|La Gaceta 33251]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33251 (2013-10-11) - Comité Técnico del Fondo de Seguridad +2|La Gaceta 33251]]"
 paginas: "A. 2 - 3"
 sumario: "Decreto Ejecutivo Número 012-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131011-33251/download"
@@ -21,7 +21,7 @@ huella: "5ee6b4f5545e82ae"
 | Tipo de acto | Decreto |
 | Número | 012-2013 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33251 (2013-10-11)\|La Gaceta 33251]] del 2013-10-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33251 (2013-10-11) - Comité Técnico del Fondo de Seguridad +2\|La Gaceta 33251]] del 2013-10-11 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 012-2013. |
 

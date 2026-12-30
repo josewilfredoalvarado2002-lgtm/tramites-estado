@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34624
 gaceta_fecha: "2018-04-25"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34624 (2018-04-25)|La Gaceta 34624]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34624 (2018-04-25) - Gastos de representación 2018 +2|La Gaceta 34624]]"
 paginas: "A. 7 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180425-34624/download"
@@ -21,7 +21,7 @@ huella: "47e343b9aedd21ff"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34624 (2018-04-25)\|La Gaceta 34624]] del 2018-04-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34624 (2018-04-25) - Gastos de representación 2018 +2\|La Gaceta 34624]] del 2018-04-25 |
 | Páginas | A. 7 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

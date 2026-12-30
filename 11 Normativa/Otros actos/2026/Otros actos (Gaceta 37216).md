@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Acuerdos; AVANCE"
 emisor: "COLEGIO DE INGENIEROS CIVILES DE HONDURAS"
 gaceta_numero: 37216
 gaceta_fecha: "2026-08-10"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37216 (2026-08-10)|La Gaceta 37216]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37216 (2026-08-10) - Reglamento Sedes Territoriales del CICH|La Gaceta 37216]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdos; AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260810-37216/download"
-extraido: "2026-11-14"
-huella: "a48f85e1489a348e"
+extraido: "2026-12-28"
+huella: "01d46f1910efb0bf"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdos; AVANCE
@@ -21,7 +21,7 @@ huella: "a48f85e1489a348e"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | COLEGIO DE INGENIEROS CIVILES DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37216 (2026-08-10)\|La Gaceta 37216]] del 2026-08-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37216 (2026-08-10) - Reglamento Sedes Territoriales del CICH\|La Gaceta 37216]] del 2026-08-10 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdos; AVANCE |
 
@@ -33,7 +33,7 @@ CONSIDERANDO: Que, conforme a la Ley Orgánica del Colegio de Ingenieros Civiles
 
 CONSIDERANDO: La Asamblea General del CICH, es la máxima autoridad del Colegio y el único órgano con facultad legal para aprobar, reformar o derogar los reglamentos internos, y en bases al artículo 16, de Ley Orgánica del Colegio de Ingenieros Civiles de Honduras;
 
-Otorga expresamente a la Asamblea General la atribución AVANCE de aprobar los Reglamentos necesarios para que este Colegio cumpla sus funciones.
+Otorga expresamente a la Asamblea General la atribución de aprobar los Reglamentos necesarios para que este Colegio cumpla sus funciones.
 
 CONSIDERANDO: Que la Junta Directiva es el órgano ejecutivo encargado de la dirección y gobierno del Colegio, con las atribuciones que le confieren la Ley Orgánica y sus Reglamentos.
 

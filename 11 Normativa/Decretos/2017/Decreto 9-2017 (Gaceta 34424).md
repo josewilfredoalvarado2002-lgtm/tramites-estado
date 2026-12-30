@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto No. 9-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34424
 gaceta_fecha: "2017-08-23"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34424 (2017-08-23)|La Gaceta 34424]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34424 (2017-08-23) - Protocolo de Salvaguardias con el OIEA|La Gaceta 34424]]"
 paginas: "A. 1 - 28"
 sumario: "Decreto No. 9-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170823-34424/download"
@@ -21,7 +21,7 @@ huella: "5cc7312541fc0987"
 | Tipo de acto | Decreto |
 | Número | 9-2017 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34424 (2017-08-23)\|La Gaceta 34424]] del 2017-08-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34424 (2017-08-23) - Protocolo de Salvaguardias con el OIEA\|La Gaceta 34424]] del 2017-08-23 |
 | Páginas | A. 1 - 28 |
 | Según el sumario de La Gaceta | Decreto No. 9-2017 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-408-2026"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG)"
 gaceta_numero: 37297
 gaceta_fecha: "2026-11-17"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37297 (2026-11-17)|La Gaceta 37297]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37297 (2026-11-17) - Reforma Presupuesto General 2026 +3|La Gaceta 37297]]"
 paginas: "A. 5 - 6"
 sumario: "Decreto No. 267-2026; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE (SIT)Acuerdo Ministerial No. 1608-2026; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA (SAG)Acuerdo No. SAG-408-2026; DIRECCIÓN NACIONAL DE INVESTIGACIÓN E INTELIGENCIA: Acuerdo DNII No. 100-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261117-37297/download"
@@ -21,7 +21,7 @@ huella: "ee411c1d448d533e"
 | Tipo de acto | Acuerdo |
 | Número | SAG-408-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37297 (2026-11-17)\|La Gaceta 37297]] del 2026-11-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37297 (2026-11-17) - Reforma Presupuesto General 2026 +3\|La Gaceta 37297]] del 2026-11-17 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Decreto No. 267-2026; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE (SIT)Acuerdo Ministerial No. 1608-2026; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA (SAG)Acuerdo No. SAG-408-2026; DIRECCIÓN NACIONAL DE INVESTIGACIÓN E INTELIGENCIA: Acuerdo DNII No. 100-2026 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 016-2015"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 33886
 gaceta_fecha: "2015-11-18"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33886 (2015-11-18)|La Gaceta 33886]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33886 (2015-11-18) - Reglamento Técnico Turismo de Aventura +2|La Gaceta 33886]]"
 paginas: "A. 33 - 35"
 sumario: "Acuerdos Nos.: 016-2015 y 027-2015. A.33-38"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151118-33886/download"
@@ -21,7 +21,7 @@ huella: "291568f8b868eaf9"
 | Tipo de acto | Acuerdo |
 | Número | 016-2015 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33886 (2015-11-18)\|La Gaceta 33886]] del 2015-11-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33886 (2015-11-18) - Reglamento Técnico Turismo de Aventura +2\|La Gaceta 33886]] del 2015-11-18 |
 | Páginas | A. 33 - 35 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 016-2015 y 027-2015. A.33-38 |
 

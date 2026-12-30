@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDFM 10-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33000
 gaceta_fecha: "2012-12-14"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33000 (2012-12-14)|La Gaceta 33000]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33000 (2012-12-14) - Prórroga de contrato de arrendamiento +2|La Gaceta 33000]]"
 paginas: "A. 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121214-33000/download"
@@ -21,7 +21,7 @@ huella: "480e865ac5f3b11d"
 | Tipo de acto | Acuerdo |
 | Número | GDFM-10-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33000 (2012-12-14)\|La Gaceta 33000]] del 2012-12-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33000 (2012-12-14) - Prórroga de contrato de arrendamiento +2\|La Gaceta 33000]] del 2012-12-14 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

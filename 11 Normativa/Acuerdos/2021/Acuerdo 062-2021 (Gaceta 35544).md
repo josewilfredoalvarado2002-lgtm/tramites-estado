@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 062-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35544
 gaceta_fecha: "2021-03-15"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35544 (2021-03-15)|La Gaceta 35544]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35544 (2021-03-15) - Reglamento de Fondos para la Niñez +1|La Gaceta 35544]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ministerial No. 062-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210315-35544/download"
@@ -21,7 +21,7 @@ huella: "0682c98140260ea5"
 | Tipo de acto | Acuerdo |
 | Número | 062-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35544 (2021-03-15)\|La Gaceta 35544]] del 2021-03-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35544 (2021-03-15) - Reglamento de Fondos para la Niñez +1\|La Gaceta 35544]] del 2021-03-15 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 062-2021 |
 

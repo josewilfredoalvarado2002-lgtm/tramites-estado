@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 047-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35422
 gaceta_fecha: "2020-11-07"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35422 (2020-11-07)|La Gaceta 35422]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35422 (2020-11-07) - Reglamento Ley de Desarrollo Científico +1|La Gaceta 35422]]"
 paginas: "A. 1 - 31"
 sumario: "Acuerdo Ejecutivo número 047-2020, Decreto Ejecutivo número PCM-113-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201107-35422/download"
@@ -21,7 +21,7 @@ huella: "fba95b22b4928b6f"
 | Tipo de acto | Acuerdo |
 | Número | 047-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35422 (2020-11-07)\|La Gaceta 35422]] del 2020-11-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35422 (2020-11-07) - Reglamento Ley de Desarrollo Científico +1\|La Gaceta 35422]] del 2020-11-07 |
 | Páginas | A. 1 - 31 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 047-2020, Decreto Ejecutivo número PCM-113-2020 |
 

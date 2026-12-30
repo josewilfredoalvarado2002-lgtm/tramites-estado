@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 02-2021"
 emisor: "FUERZA DE SEGURIDAD INTERINSTITUCIONAL NACIONAL (FUSINA)"
 gaceta_numero: 35608
 gaceta_fecha: "2021-05-24"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35608 (2021-05-24)|La Gaceta 35608]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35608 (2021-05-24) - Reglamento de la Academia Penitenciaria +4|La Gaceta 35608]]"
 paginas: "A. 17 - 38"
 sumario: "Acuerdos números 01-2021, 02-2021, 03-2021,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210524-35608/download"
@@ -21,7 +21,7 @@ huella: "1044e89a334c4cc4"
 | Tipo de acto | Acuerdo |
 | Número | 02-2021 |
 | Emisor | FUERZA DE SEGURIDAD INTERINSTITUCIONAL NACIONAL (FUSINA) |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35608 (2021-05-24)\|La Gaceta 35608]] del 2021-05-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35608 (2021-05-24) - Reglamento de la Academia Penitenciaria +4\|La Gaceta 35608]] del 2021-05-24 |
 | Páginas | A. 17 - 38 |
 | Según el sumario de La Gaceta | Acuerdos números 01-2021, 02-2021, 03-2021, |
 

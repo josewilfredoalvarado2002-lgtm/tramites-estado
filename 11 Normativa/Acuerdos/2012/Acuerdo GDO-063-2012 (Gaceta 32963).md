@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-063-2012"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN"
 gaceta_numero: 32963
 gaceta_fecha: "2012-11-01"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32963 (2012-11-01)|La Gaceta 32963]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32963 (2012-11-01) - Dispensas de edictos matrimoniales (5)|La Gaceta 32963]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: GDO-058-2012, GDO059-2012, GDO-060-2012, GDO-061- 2012, GDO-062-2012 y GDO-063-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121101-32963/download"
@@ -21,7 +21,7 @@ huella: "84c7e26266b91453"
 | Tipo de acto | Acuerdo |
 | Número | GDO-063-2012 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32963 (2012-11-01)\|La Gaceta 32963]] del 2012-11-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32963 (2012-11-01) - Dispensas de edictos matrimoniales (5)\|La Gaceta 32963]] del 2012-11-01 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-058-2012, GDO059-2012, GDO-060-2012, GDO-061- 2012, GDO-062-2012 y GDO-063-2012. |
 

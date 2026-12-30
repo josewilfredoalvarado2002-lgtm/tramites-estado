@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 008"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32929
 gaceta_fecha: "2012-09-20"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32929 (2012-09-20)|La Gaceta 32929]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32929 (2012-09-20) - Dispensas de edictos matrimoniales +2|La Gaceta 32929]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 01-M-GDSB-2012, 18-2012 y 008."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120920-32929/download"
@@ -21,7 +21,7 @@ huella: "1a9b9d9c86a89cba"
 | Tipo de acto | Acuerdo |
 | Número | 008 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32929 (2012-09-20)\|La Gaceta 32929]] del 2012-09-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32929 (2012-09-20) - Dispensas de edictos matrimoniales +2\|La Gaceta 32929]] del 2012-09-20 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 01-M-GDSB-2012, 18-2012 y 008. |
 

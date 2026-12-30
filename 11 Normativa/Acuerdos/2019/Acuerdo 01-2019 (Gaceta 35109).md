@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 01-2019"
 emisor: "Instituto Nacional Penitenciario"
 gaceta_numero: 35109
 gaceta_fecha: "2019-11-27"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35109 (2019-11-27)|La Gaceta 35109]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35109 (2019-11-27) - Reglamento Régimen Penitenciario Especial +5|La Gaceta 35109]]"
 paginas: "A. 2 - 10"
 sumario: "Acuerdo número 01-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191127-35109/download"
@@ -21,7 +21,7 @@ huella: "4b738a26b78f8043"
 | Tipo de acto | Acuerdo |
 | Número | 01-2019 |
 | Emisor | Instituto Nacional Penitenciario |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35109 (2019-11-27)\|La Gaceta 35109]] del 2019-11-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35109 (2019-11-27) - Reglamento Régimen Penitenciario Especial +5\|La Gaceta 35109]] del 2019-11-27 |
 | Páginas | A. 2 - 10 |
 | Según el sumario de La Gaceta | Acuerdo número 01-2019 |
 

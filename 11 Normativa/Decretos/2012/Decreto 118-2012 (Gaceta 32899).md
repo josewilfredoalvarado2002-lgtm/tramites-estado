@@ -6,7 +6,7 @@ titulo: "DECRETO No. 118-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32899
 gaceta_fecha: "2012-08-15"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32899 (2012-08-15)|La Gaceta 32899]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32899 (2012-08-15) - Reducción del gasto público 2012 +1|La Gaceta 32899]]"
 paginas: "A. 1 - 2"
 sumario: "PODER LEGISLATIVO118-2012 Decreta: Exonerar por esta única vez a la Dirección Ejecutiva de Ingresos (DEI), para que pueda introducir libre del pago de losderechos arancelarios y demás gravámenes aplicables a la importación, incluyendo el Impuesto Sobre Venta y cualquier otro importe que cause la importación y/o adquisición en el mercado nacional de las Placas para identificación de los vehículos automotores terrestres y motocicletas queconforman el parque vehicular de la República de Honduras."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120815-32899/download"
@@ -21,7 +21,7 @@ huella: "720770710c5f8d3a"
 | Tipo de acto | Decreto |
 | Número | 118-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32899 (2012-08-15)\|La Gaceta 32899]] del 2012-08-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32899 (2012-08-15) - Reducción del gasto público 2012 +1\|La Gaceta 32899]] del 2012-08-15 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO118-2012 Decreta: Exonerar por esta única vez a la Dirección Ejecutiva de Ingresos (DEI), para que pueda introducir libre del pago de losderechos arancelarios y demás gravámenes aplicables a la importación, incluyendo el Impuesto Sobre Venta y cualquier otro importe que cause la importación y/o adquisición en el mercado nacional de las Placas para identificación de los vehículos automotores terrestres y motocicletas queconforman el parque vehicular de la República de Honduras. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 047-2023"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE DEFENSA NACIONAL"
 gaceta_numero: 36222
 gaceta_fecha: "2023-05-08"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36222 (2023-05-08)|La Gaceta 36222]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36222 (2023-05-08) - Reglamento Ayudas Sociales, Defensa +1|La Gaceta 36222]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo S.D.N. No. 047-2023; AGENCIA DE REGULACIÓN SANITARIA ARSA: Acuerdo No. 211-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230508-36222/download"
@@ -21,7 +21,7 @@ huella: "e168f743dfed3161"
 | Tipo de acto | Acuerdo |
 | Número | 047-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE DEFENSA NACIONAL |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36222 (2023-05-08)\|La Gaceta 36222]] del 2023-05-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36222 (2023-05-08) - Reglamento Ayudas Sociales, Defensa +1\|La Gaceta 36222]] del 2023-05-08 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 047-2023; AGENCIA DE REGULACIÓN SANITARIA ARSA: Acuerdo No. 211-2023 |
 

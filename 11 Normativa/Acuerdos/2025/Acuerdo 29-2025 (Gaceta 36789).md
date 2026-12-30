@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. 29-2025"
 emisor: "Consejo Nacional Electoral CNE"
 gaceta_numero: 36789
 gaceta_fecha: "2025-03-13"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36789 (2025-03-13)|La Gaceta 36789]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36789 (2025-03-13) - Reglamento de Reclamos Electorales|La Gaceta 36789]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Acuerdo No. 29-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250313-36789/download"
@@ -21,7 +21,7 @@ huella: "9ffd3e4daeeadff2"
 | Tipo de acto | Acuerdo |
 | Número | 29-2025 |
 | Emisor | Consejo Nacional Electoral CNE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36789 (2025-03-13)\|La Gaceta 36789]] del 2025-03-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36789 (2025-03-13) - Reglamento de Reclamos Electorales\|La Gaceta 36789]] del 2025-03-13 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo No. 29-2025 |
 

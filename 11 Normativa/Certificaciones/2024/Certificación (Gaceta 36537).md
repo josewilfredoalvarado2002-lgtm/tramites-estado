@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Estado en el Despacho de Seguridad"
 gaceta_numero: 36537
 gaceta_fecha: "2024-05-18"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36537 (2024-05-18)|La Gaceta 36537]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36537 (2024-05-18) - Reglamento Ley de Alerta AMBER +3|La Gaceta 36537]]"
 paginas: "A. 11 - 28"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240518-36537/download"
@@ -21,7 +21,7 @@ huella: "b7d1bdbeccd269c8"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Estado en el Despacho de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36537 (2024-05-18)\|La Gaceta 36537]] del 2024-05-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36537 (2024-05-18) - Reglamento Ley de Alerta AMBER +3\|La Gaceta 36537]] del 2024-05-18 |
 | Páginas | A. 11 - 28 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

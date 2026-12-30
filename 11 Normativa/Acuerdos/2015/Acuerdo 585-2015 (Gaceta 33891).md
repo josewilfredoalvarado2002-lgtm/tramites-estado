@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 585-2015"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 33891
 gaceta_fecha: "2015-11-24"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33891 (2015-11-24)|La Gaceta 33891]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33891 (2015-11-24) - Convalidación de actuaciones +4|La Gaceta 33891]]"
 paginas: "A. 2 - 5"
 sumario: "Acuerdos Nos.: 578-2015, 585-2015, Acuerdos Ejecutivos Nos.:590-2015, 591-2015 y 592-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151124-33891/download"
@@ -21,7 +21,7 @@ huella: "1b028a772dc3ca65"
 | Tipo de acto | Acuerdo |
 | Número | 585-2015 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33891 (2015-11-24)\|La Gaceta 33891]] del 2015-11-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33891 (2015-11-24) - Convalidación de actuaciones +4\|La Gaceta 33891]] del 2015-11-24 |
 | Páginas | A. 2 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 578-2015, 585-2015, Acuerdos Ejecutivos Nos.:590-2015, 591-2015 y 592-2015. |
 

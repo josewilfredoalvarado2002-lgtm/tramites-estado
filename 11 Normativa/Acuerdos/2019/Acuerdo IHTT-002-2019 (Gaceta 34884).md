@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO IHTT-002-2019"
 emisor: "Instituto Hondureño del Transporte Terrestre"
 gaceta_numero: 34884
 gaceta_fecha: "2019-03-01"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34884 (2019-03-01)|La Gaceta 34884]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34884 (2019-03-01) - Reglamento Especial de Tarifas Mínimas +5|La Gaceta 34884]]"
 paginas: "A. 15 - 20"
 sumario: "Acuerdo Ejecutivo Número IHTT-002-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190301-34884/download"
@@ -21,7 +21,7 @@ huella: "97dc75bcfb4e2970"
 | Tipo de acto | Acuerdo |
 | Número | IHTT-002-2019 |
 | Emisor | Instituto Hondureño del Transporte Terrestre |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34884 (2019-03-01)\|La Gaceta 34884]] del 2019-03-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34884 (2019-03-01) - Reglamento Especial de Tarifas Mínimas +5\|La Gaceta 34884]] del 2019-03-01 |
 | Páginas | A. 15 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número IHTT-002-2019 |
 

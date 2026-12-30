@@ -6,7 +6,7 @@ titulo: "DECRETO No. 64-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33118
 gaceta_fecha: "2013-05-08"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33118 (2013-05-08)|La Gaceta 33118]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33118 (2013-05-08) - Junta Interventora del Ministerio Público +5|La Gaceta 33118]]"
 paginas: "A. 1"
 sumario: "Decreto No. 64-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130508-33118/download"
@@ -21,7 +21,7 @@ huella: "33d399c523c2a2a1"
 | Tipo de acto | Decreto |
 | Número | 64-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33118 (2013-05-08)\|La Gaceta 33118]] del 2013-05-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33118 (2013-05-08) - Junta Interventora del Ministerio Público +5\|La Gaceta 33118]] del 2013-05-08 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Decreto No. 64-2013 |
 

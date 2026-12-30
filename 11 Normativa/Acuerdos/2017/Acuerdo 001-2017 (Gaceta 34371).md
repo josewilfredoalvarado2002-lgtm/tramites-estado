@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 001-2017"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34371
 gaceta_fecha: "2017-06-22"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34371 (2017-06-22)|La Gaceta 34371]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34371 (2017-06-22) - Reforma Reglamento de Tasas del SENASA +1|La Gaceta 34371]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdo número-001-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170622-34371/download"
@@ -21,7 +21,7 @@ huella: "442dc16e12735db5"
 | Tipo de acto | Acuerdo |
 | Número | 001-2017 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34371 (2017-06-22)\|La Gaceta 34371]] del 2017-06-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34371 (2017-06-22) - Reforma Reglamento de Tasas del SENASA +1\|La Gaceta 34371]] del 2017-06-22 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdo número-001-2017 |
 

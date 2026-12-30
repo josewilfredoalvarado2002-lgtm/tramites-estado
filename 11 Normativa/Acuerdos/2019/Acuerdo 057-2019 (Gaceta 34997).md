@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 057-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34997
 gaceta_fecha: "2019-07-16"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34997 (2019-07-16)|La Gaceta 34997]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34997 (2019-07-16) - Acuerdos y resoluciones del COMIECO (4)|La Gaceta 34997]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdos Ministeriales Nos. 055-2019, 056-2019, 057-2019, 058-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190716-34997/download"
@@ -21,7 +21,7 @@ huella: "71e2d86a2f3b8a97"
 | Tipo de acto | Acuerdo |
 | Número | 057-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34997 (2019-07-16)\|La Gaceta 34997]] del 2019-07-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34997 (2019-07-16) - Acuerdos y resoluciones del COMIECO (4)\|La Gaceta 34997]] del 2019-07-16 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 055-2019, 056-2019, 057-2019, 058-2019 |
 

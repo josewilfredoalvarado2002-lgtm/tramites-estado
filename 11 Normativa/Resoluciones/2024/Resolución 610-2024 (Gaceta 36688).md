@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 610-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36688
 gaceta_fecha: "2024-11-13"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36688 (2024-11-13)|La Gaceta 36688]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36688 (2024-11-13) - Personalidad jurídica agua El Naranjo|La Gaceta 36688]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 610-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241113-36688/download"
@@ -21,7 +21,7 @@ huella: "7d68d70286d4158d"
 | Tipo de acto | Resolución |
 | Número | 610-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36688 (2024-11-13)\|La Gaceta 36688]] del 2024-11-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36688 (2024-11-13) - Personalidad jurídica agua El Naranjo\|La Gaceta 36688]] del 2024-11-13 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 610-2024 |
 

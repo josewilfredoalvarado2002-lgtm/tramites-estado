@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 231-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35450
 gaceta_fecha: "2020-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35450 (2020-12-05)|La Gaceta 35450]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35450 (2020-12-05) - Aduana Aérea El Golosón +4|La Gaceta 35450]]"
 paginas: "A. 6 - 10"
 sumario: "Acuerdo Ministerial No. 231-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201205-35450/download"
@@ -21,7 +21,7 @@ huella: "20f3574f371dc03f"
 | Tipo de acto | Acuerdo |
 | Número | 231-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35450 (2020-12-05)\|La Gaceta 35450]] del 2020-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35450 (2020-12-05) - Aduana Aérea El Golosón +4\|La Gaceta 35450]] del 2020-12-05 |
 | Páginas | A. 6 - 10 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 231-2020 |
 

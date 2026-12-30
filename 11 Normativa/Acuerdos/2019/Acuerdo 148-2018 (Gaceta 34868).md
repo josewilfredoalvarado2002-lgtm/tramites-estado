@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 148-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34868
 gaceta_fecha: "2019-02-11"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34868 (2019-02-11)|La Gaceta 34868]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34868 (2019-02-11) - Reforma Decreto 65-2015, Puerto Cortés +11|La Gaceta 34868]]"
 paginas: "A. 55 - 56"
 sumario: "Acuerdo No. 148-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190211-34868/download"
@@ -21,7 +21,7 @@ huella: "4b0cd0f6d9f395d0"
 | Tipo de acto | Acuerdo |
 | Número | 148-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34868 (2019-02-11)\|La Gaceta 34868]] del 2019-02-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34868 (2019-02-11) - Reforma Decreto 65-2015, Puerto Cortés +11\|La Gaceta 34868]] del 2019-02-11 |
 | Páginas | A. 55 - 56 |
 | Según el sumario de La Gaceta | Acuerdo No. 148-2018 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 614-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35123
 gaceta_fecha: "2019-12-13"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35123 (2019-12-13)|La Gaceta 35123]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35123 (2019-12-13) - Reglamento de Valores Gubernamentales +5|La Gaceta 35123]]"
 paginas: "A. 32"
 sumario: "Acuerdos números 606-A-2019, 614-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191213-35123/download"
@@ -21,7 +21,7 @@ huella: "6366dce6de590da2"
 | Tipo de acto | Acuerdo |
 | Número | 614-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35123 (2019-12-13)\|La Gaceta 35123]] del 2019-12-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35123 (2019-12-13) - Reglamento de Valores Gubernamentales +5\|La Gaceta 35123]] del 2019-12-13 |
 | Páginas | A. 32 |
 | Según el sumario de La Gaceta | Acuerdos números 606-A-2019, 614-2019 |
 

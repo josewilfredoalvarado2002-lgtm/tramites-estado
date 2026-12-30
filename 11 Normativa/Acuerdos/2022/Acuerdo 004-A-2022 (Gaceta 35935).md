@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 004-A-2022"
 emisor: "PRESIDENCIA DE LA REPÚBLICA"
 gaceta_numero: 35935
 gaceta_fecha: "2022-05-28"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35935 (2022-05-28)|La Gaceta 35935]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35935 (2022-05-28) - Reforma, Operaciones de Mercado Abierto +3|La Gaceta 35935]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo número 004-A-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220528-35935/download"
@@ -21,7 +21,7 @@ huella: "b5cd84a59f200f31"
 | Tipo de acto | Acuerdo |
 | Número | 004-A-2022 |
 | Emisor | PRESIDENCIA DE LA REPÚBLICA |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35935 (2022-05-28)\|La Gaceta 35935]] del 2022-05-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35935 (2022-05-28) - Reforma, Operaciones de Mercado Abierto +3\|La Gaceta 35935]] del 2022-05-28 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 004-A-2022 |
 

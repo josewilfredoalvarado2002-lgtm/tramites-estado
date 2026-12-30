@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 29-2022"
 emisor: "No consta en la fuente"
 gaceta_numero: 36093
 gaceta_fecha: "2022-12-03"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36093 (2022-12-03)|La Gaceta 36093]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36093 (2022-12-03) - Restricción de derechos por seguridad|La Gaceta 36093]]"
 paginas: "A. 1 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221203-36093/download"
@@ -21,7 +21,7 @@ huella: "3b335743641f7377"
 | Tipo de acto | Decreto |
 | Número | PCM-29-2022 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36093 (2022-12-03)\|La Gaceta 36093]] del 2022-12-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36093 (2022-12-03) - Restricción de derechos por seguridad\|La Gaceta 36093]] del 2022-12-03 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

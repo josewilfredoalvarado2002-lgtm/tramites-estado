@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0841"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32580
 gaceta_fecha: "2011-07-29"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32580 (2011-07-29)|La Gaceta 32580]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32580 (2011-07-29) - Contrato arrendamiento terreno El Faro +4|La Gaceta 32580]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo Ejecutivo No. 856.Acuerdo No. 0841 y 0842."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110729-32580/download"
@@ -21,7 +21,7 @@ huella: "85852e23883bf1c8"
 | Tipo de acto | Acuerdo |
 | Número | 0841 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32580 (2011-07-29)\|La Gaceta 32580]] del 2011-07-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32580 (2011-07-29) - Contrato arrendamiento terreno El Faro +4\|La Gaceta 32580]] del 2011-07-29 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 856.Acuerdo No. 0841 y 0842. |
 

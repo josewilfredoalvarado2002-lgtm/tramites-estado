@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 149-2018"
 emisor: "SECRETARÍA DE GOBERNACIÓN,JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 34677
 gaceta_fecha: "2018-06-27"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34677 (2018-06-27)|La Gaceta 34677]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34677 (2018-06-27) - Ascensos póstumos (2)|La Gaceta 34677]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 149-2018, 150-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180627-34677/download"
@@ -21,7 +21,7 @@ huella: "d05309181d068549"
 | Tipo de acto | Acuerdo |
 | Número | 149-2018 |
 | Emisor | SECRETARÍA DE GOBERNACIÓN,JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34677 (2018-06-27)\|La Gaceta 34677]] del 2018-06-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34677 (2018-06-27) - Ascensos póstumos (2)\|La Gaceta 34677]] del 2018-06-27 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 149-2018, 150-2018 |
 

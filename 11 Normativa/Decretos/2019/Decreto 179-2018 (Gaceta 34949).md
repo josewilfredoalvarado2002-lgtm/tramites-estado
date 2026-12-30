@@ -6,7 +6,7 @@ titulo: "DECRETO No. 179-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34949
 gaceta_fecha: "2019-05-21"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34949 (2019-05-21)|La Gaceta 34949]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34949 (2019-05-21) - Reforma Reglamento del Programa Avícola +3|La Gaceta 34949]]"
 paginas: "A. 5 - 6"
 sumario: "Decretos Nos. 179-2018, 190-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190521-34949/download"
@@ -21,7 +21,7 @@ huella: "f9383c7843c4974c"
 | Tipo de acto | Decreto |
 | Número | 179-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34949 (2019-05-21)\|La Gaceta 34949]] del 2019-05-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34949 (2019-05-21) - Reforma Reglamento del Programa Avícola +3\|La Gaceta 34949]] del 2019-05-21 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Decretos Nos. 179-2018, 190-2018 |
 

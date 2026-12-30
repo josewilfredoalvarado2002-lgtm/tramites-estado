@@ -6,7 +6,7 @@ titulo: "DECRETO No. 78-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33152
 gaceta_fecha: "2013-06-17"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33152 (2013-06-17)|La Gaceta 33152]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33152 (2013-06-17) - Reglamento Ley de Fomento para las ONGD +1|La Gaceta 33152]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 78-2013.SECRETARÍA DE ESTADO EN LOSDESPACHOS DEL INTERIOR Y POBLACIÓN: Acuerdo Ejecutivo Número 65-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130617-33152/download"
@@ -21,7 +21,7 @@ huella: "46f4b5e7340eb51b"
 | Tipo de acto | Decreto |
 | Número | 78-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33152 (2013-06-17)\|La Gaceta 33152]] del 2013-06-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33152 (2013-06-17) - Reglamento Ley de Fomento para las ONGD +1\|La Gaceta 33152]] del 2013-06-17 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 78-2013.SECRETARÍA DE ESTADO EN LOSDESPACHOS DEL INTERIOR Y POBLACIÓN: Acuerdo Ejecutivo Número 65-2013. |
 

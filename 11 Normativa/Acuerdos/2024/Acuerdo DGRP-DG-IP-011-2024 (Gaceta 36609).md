@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DGRP-DG-IP-011-2024"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 36609
 gaceta_fecha: "2024-08-10"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36609 (2024-08-10)|La Gaceta 36609]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36609 (2024-08-10) - Validación de Levantamiento Catastral|La Gaceta 36609]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240810-36609/download"
@@ -21,7 +21,7 @@ huella: "54d073815765c199"
 | Tipo de acto | Acuerdo |
 | Número | DGRP-DG-IP-011-2024 |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36609 (2024-08-10)\|La Gaceta 36609]] del 2024-08-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36609 (2024-08-10) - Validación de Levantamiento Catastral\|La Gaceta 36609]] del 2024-08-10 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

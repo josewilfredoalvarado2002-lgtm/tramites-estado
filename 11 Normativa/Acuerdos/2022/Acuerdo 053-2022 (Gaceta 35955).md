@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 053-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35955
 gaceta_fecha: "2022-06-21"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35955 (2022-06-21)|La Gaceta 35955]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35955 (2022-06-21) - Contingente de leche descremada|La Gaceta 35955]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial número 053-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220621-35955/download"
@@ -21,7 +21,7 @@ huella: "6372ad47e3fb63c3"
 | Tipo de acto | Acuerdo |
 | Número | 053-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35955 (2022-06-21)\|La Gaceta 35955]] del 2022-06-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35955 (2022-06-21) - Contingente de leche descremada\|La Gaceta 35955]] del 2022-06-21 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número 053-2022 |
 

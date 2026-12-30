@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1092-SE-2019"
 emisor: "Secretaría de Educación"
 gaceta_numero: 35105
 gaceta_fecha: "2019-11-22"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35105 (2019-11-22)|La Gaceta 35105]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35105 (2019-11-22) - Reglamento de Viáticos del RNP +1|La Gaceta 35105]]"
 paginas: "A. 11 - 16"
 sumario: "Acuerdo No. 1092-SE-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191122-35105/download"
@@ -21,7 +21,7 @@ huella: "7d72b625eb6c7de2"
 | Tipo de acto | Acuerdo |
 | Número | 1092-SE-2019 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35105 (2019-11-22)\|La Gaceta 35105]] del 2019-11-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35105 (2019-11-22) - Reglamento de Viáticos del RNP +1\|La Gaceta 35105]] del 2019-11-22 |
 | Páginas | A. 11 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 1092-SE-2019 |
 

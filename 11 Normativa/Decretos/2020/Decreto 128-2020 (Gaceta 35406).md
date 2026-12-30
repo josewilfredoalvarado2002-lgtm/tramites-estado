@@ -6,7 +6,7 @@ titulo: "DECRETO No. 128-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35406
 gaceta_fecha: "2020-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35406 (2020-10-22)|La Gaceta 35406]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35406 (2020-10-22) - Interpretación Decreto 53-2015, impuesto +2|La Gaceta 35406]]"
 paginas: "A. 3 - 4"
 sumario: "Decreto No. 124-2020, 128-2020; SECRETARÍA DE EDUCACIÓN: Acuerdo No. 0332-SE-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201022-35406/download"
@@ -21,7 +21,7 @@ huella: "7173af9aaf01c95c"
 | Tipo de acto | Decreto |
 | Número | 128-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35406 (2020-10-22)\|La Gaceta 35406]] del 2020-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35406 (2020-10-22) - Interpretación Decreto 53-2015, impuesto +2\|La Gaceta 35406]] del 2020-10-22 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 124-2020, 128-2020; SECRETARÍA DE EDUCACIÓN: Acuerdo No. 0332-SE-2020 |
 

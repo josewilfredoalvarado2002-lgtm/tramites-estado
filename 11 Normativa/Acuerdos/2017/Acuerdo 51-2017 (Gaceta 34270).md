@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 51-2017"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34270
 gaceta_fecha: "2017-02-19"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34270 (2017-02-19)|La Gaceta 34270]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34270 (2017-02-19) - Bajas deshonrosas en Bomberos +2|La Gaceta 34270]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 50-2017, Acuerdo Ministerial No. 51-2017,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170219-34270/download"
@@ -21,7 +21,7 @@ huella: "548c92aa14a3f8ba"
 | Tipo de acto | Acuerdo |
 | Número | 51-2017 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34270 (2017-02-19)\|La Gaceta 34270]] del 2017-02-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34270 (2017-02-19) - Bajas deshonrosas en Bomberos +2\|La Gaceta 34270]] del 2017-02-19 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 50-2017, Acuerdo Ministerial No. 51-2017, |
 

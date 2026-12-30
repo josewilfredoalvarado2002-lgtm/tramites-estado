@@ -5,12 +5,12 @@ numero: "070-2017"
 titulo: "DECRETO EJECUTIVO No. 070-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34490
-gaceta_fecha: "2017-10-13"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34490 (2017-10-13)|La Gaceta 34490]]"
+gaceta_fecha: "2017-11-13"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34490 (2017-11-13) - Reforma Reglamento del Poder Ejecutivo +2|La Gaceta 34490]]"
 paginas: "A. 3 - 9"
 sumario: "Decreto No. 122-2017; PODER EJECUTIVO: Decreto Ejecutivo No. 070-2017, Decreto Ejecutivo número PCM-073-2017; SECRETARÍA DE FINANZAS: Acuerdo número: 635"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171013-34490/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "5b1e1db22fb4dc72"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "5b1e1db22fb4dc72"
 | Tipo de acto | Decreto |
 | Número | 070-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34490 (2017-10-13)\|La Gaceta 34490]] del 2017-10-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34490 (2017-11-13) - Reforma Reglamento del Poder Ejecutivo +2\|La Gaceta 34490]] del 2017-11-13 |
 | Páginas | A. 3 - 9 |
 | Según el sumario de La Gaceta | Decreto No. 122-2017; PODER EJECUTIVO: Decreto Ejecutivo No. 070-2017, Decreto Ejecutivo número PCM-073-2017; SECRETARÍA DE FINANZAS: Acuerdo número: 635 |
 
@@ -235,7 +235,7 @@ JUAN ORLANDO HERNÁNDEZ ALVARADO PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA JORG
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34490 del 2017-10-13, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171013-34490/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34490 del 2017-11-13, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171013-34490/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

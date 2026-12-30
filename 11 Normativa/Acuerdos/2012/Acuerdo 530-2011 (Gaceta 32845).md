@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 530-2011"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32845
 gaceta_fecha: "2012-06-13"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32845 (2012-06-13)|La Gaceta 32845]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32845 (2012-06-13) - Precios de los combustibles (3)|La Gaceta 32845]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdo No. 21-2012, 24-2012 y 530-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120613-32845/download"
@@ -21,7 +21,7 @@ huella: "e273fb2d238c42af"
 | Tipo de acto | Acuerdo |
 | Número | 530-2011 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32845 (2012-06-13)\|La Gaceta 32845]] del 2012-06-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32845 (2012-06-13) - Precios de los combustibles (3)\|La Gaceta 32845]] del 2012-06-13 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 21-2012, 24-2012 y 530-2011. |
 

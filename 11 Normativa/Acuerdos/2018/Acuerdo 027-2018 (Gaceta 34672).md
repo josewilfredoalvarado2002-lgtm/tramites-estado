@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 027-2018"
 emisor: "Agencia de Regulación Sanitaria"
 gaceta_numero: 34672
 gaceta_fecha: "2018-06-21"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34672 (2018-06-21)|La Gaceta 34672]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34672 (2018-06-21) - Prórroga Reglamento Transitorio de ARSA +2|La Gaceta 34672]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo No. 027-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180621-34672/download"
@@ -21,7 +21,7 @@ huella: "aaf5ca56c94fa402"
 | Tipo de acto | Acuerdo |
 | Número | 027-2018 |
 | Emisor | Agencia de Regulación Sanitaria |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34672 (2018-06-21)\|La Gaceta 34672]] del 2018-06-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34672 (2018-06-21) - Prórroga Reglamento Transitorio de ARSA +2\|La Gaceta 34672]] del 2018-06-21 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 027-2018 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Poder Judicial"
 gaceta_numero: 37140
 gaceta_fecha: "2026-05-13"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37140 (2026-05-13)|La Gaceta 37140]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37140 (2026-05-13) - Prórroga de elección de Consejeros del CNE +1|La Gaceta 37140]]"
 paginas: "A. 4 - 40"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260513-37140/download"
@@ -21,7 +21,7 @@ huella: "73a0be7a4b4f4465"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Poder Judicial |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37140 (2026-05-13)\|La Gaceta 37140]] del 2026-05-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37140 (2026-05-13) - Prórroga de elección de Consejeros del CNE +1\|La Gaceta 37140]] del 2026-05-13 |
 | Páginas | A. 4 - 40 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

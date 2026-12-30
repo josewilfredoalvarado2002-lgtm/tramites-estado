@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 03-DGTC"
 emisor: "Secretaría de Relaciones Exteriores"
 gaceta_numero: 33127
 gaceta_fecha: "2013-05-18"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33127 (2013-05-18)|La Gaceta 33127]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33127 (2013-05-18) - Convenio Zona de Turismo del Caribe +1|La Gaceta 33127]]"
 paginas: "A. 2 - 8"
 sumario: "Acuerdo No. 03-DGTC"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130518-33127/download"
@@ -21,7 +21,7 @@ huella: "b4ca6bd3f0247ff1"
 | Tipo de acto | Acuerdo |
 | Número | 03-DGTC |
 | Emisor | Secretaría de Relaciones Exteriores |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33127 (2013-05-18)\|La Gaceta 33127]] del 2013-05-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33127 (2013-05-18) - Convenio Zona de Turismo del Caribe +1\|La Gaceta 33127]] del 2013-05-18 |
 | Páginas | A. 2 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 03-DGTC |
 

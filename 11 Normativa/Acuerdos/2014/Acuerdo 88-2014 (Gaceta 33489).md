@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 88-2014"
 emisor: "No consta en la fuente"
 gaceta_numero: 33489
 gaceta_fecha: "2014-07-26"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33489 (2014-07-26)|La Gaceta 33489]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33489 (2014-07-26) - Reglamento Dirección de Bienes Nacionales +14|La Gaceta 33489]]"
 paginas: "A. 38 - 39"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140726-33489/download"
@@ -21,7 +21,7 @@ huella: "40ea5c46ddc3b9ed"
 | Tipo de acto | Acuerdo |
 | Número | 88-2014 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33489 (2014-07-26)\|La Gaceta 33489]] del 2014-07-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33489 (2014-07-26) - Reglamento Dirección de Bienes Nacionales +14\|La Gaceta 33489]] del 2014-07-26 |
 | Páginas | A. 38 - 39 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

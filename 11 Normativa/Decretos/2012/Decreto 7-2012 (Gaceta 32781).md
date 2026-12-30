@@ -6,7 +6,7 @@ titulo: "DECRETO No. 7-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32781
 gaceta_fecha: "2012-03-24"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32781 (2012-03-24)|La Gaceta 32781]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32781 (2012-03-24) - Reforma Disposiciones del Presupuesto 2012 +2|La Gaceta 32781]]"
 paginas: "A. 2"
 sumario: "Decretos Nos.: 6-2012, 7-2012 y 13-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120324-32781/download"
@@ -21,7 +21,7 @@ huella: "ea44e6145bf5246e"
 | Tipo de acto | Decreto |
 | Número | 7-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32781 (2012-03-24)\|La Gaceta 32781]] del 2012-03-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32781 (2012-03-24) - Reforma Disposiciones del Presupuesto 2012 +2\|La Gaceta 32781]] del 2012-03-24 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Decretos Nos.: 6-2012, 7-2012 y 13-2012 |
 

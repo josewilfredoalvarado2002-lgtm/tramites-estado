@@ -6,7 +6,7 @@ titulo: "DECRETO No. 166-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33915
 gaceta_fecha: "2015-12-22"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33915 (2015-12-22)|La Gaceta 33915]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33915 (2015-12-22) - Préstamo BID 3590-BL-HO +3|La Gaceta 33915]]"
 paginas: "A. 37 - 44"
 sumario: "Decretos Nos.: 156-2015, 157-2015 y 166- 2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151222-33915/download"
@@ -21,7 +21,7 @@ huella: "e621dc5d3983c3e1"
 | Tipo de acto | Decreto |
 | Número | 166-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33915 (2015-12-22)\|La Gaceta 33915]] del 2015-12-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33915 (2015-12-22) - Préstamo BID 3590-BL-HO +3\|La Gaceta 33915]] del 2015-12-22 |
 | Páginas | A. 37 - 44 |
 | Según el sumario de La Gaceta | Decretos Nos.: 156-2015, 157-2015 y 166- 2015 |
 

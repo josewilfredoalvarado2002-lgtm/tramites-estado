@@ -6,7 +6,7 @@ titulo: "DECRETO No. 45-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36029
 gaceta_fecha: "2022-09-16"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36029 (2022-09-16)|La Gaceta 36029]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36029 (2022-09-16) - Contrato Edificio AMDC-AER|La Gaceta 36029]]"
 paginas: "A. 1 - 652"
 sumario: "Decreto No. 45-2022Contratos Nos. 0403/GLA/AMDC/2021,0429/GLA/AMDC/2021, 0011/GLA/AMDC/2020, 0460/GLA/AMDC/2021,0970/GLA/AMDC/2021, 0465/GLA/AMDC/2021, 0745/GLA/AMDC/2021, 1310/GLA/AMDC/2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220916-36029/download"
@@ -21,7 +21,7 @@ huella: "d77732516c73760b"
 | Tipo de acto | Decreto |
 | Número | 45-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36029 (2022-09-16)\|La Gaceta 36029]] del 2022-09-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36029 (2022-09-16) - Contrato Edificio AMDC-AER\|La Gaceta 36029]] del 2022-09-16 |
 | Páginas | A. 1 - 652 |
 | Según el sumario de La Gaceta | Decreto No. 45-2022Contratos Nos. 0403/GLA/AMDC/2021,0429/GLA/AMDC/2021, 0011/GLA/AMDC/2020, 0460/GLA/AMDC/2021,0970/GLA/AMDC/2021, 0465/GLA/AMDC/2021, 0745/GLA/AMDC/2021, 1310/GLA/AMDC/2021 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Banco Hondureño para"
 gaceta_numero: 33600
 gaceta_fecha: "2014-12-06"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33600 (2014-12-06)|La Gaceta 33600]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33600 (2014-12-06) - Vigencia de Tarjetas de Identidad vencidas +3|La Gaceta 33600]]"
 paginas: "A. 9 - 24"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141206-33600/download"
@@ -21,7 +21,7 @@ huella: "f4ffd7bd2956c682"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Banco Hondureño para |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33600 (2014-12-06)\|La Gaceta 33600]] del 2014-12-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33600 (2014-12-06) - Vigencia de Tarjetas de Identidad vencidas +3\|La Gaceta 33600]] del 2014-12-06 |
 | Páginas | A. 9 - 24 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

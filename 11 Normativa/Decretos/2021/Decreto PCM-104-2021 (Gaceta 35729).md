@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-104-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35729
 gaceta_fecha: "2021-09-26"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35729 (2021-09-26)|La Gaceta 35729]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35729 (2021-09-26) - Prórroga de restricción de derechos|La Gaceta 35729]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-104-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210926-35729/download"
@@ -21,7 +21,7 @@ huella: "f100b1e9cb4221b1"
 | Tipo de acto | Decreto |
 | Número | PCM-104-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35729 (2021-09-26)\|La Gaceta 35729]] del 2021-09-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35729 (2021-09-26) - Prórroga de restricción de derechos\|La Gaceta 35729]] del 2021-09-26 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-104-2021 |
 

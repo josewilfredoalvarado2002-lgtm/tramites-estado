@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO 30-2025"
 emisor: "Consejo Nacional Electoral CNE"
 gaceta_numero: 36791
 gaceta_fecha: "2025-03-15"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36791 (2025-03-15)|La Gaceta 36791]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36791 (2025-03-15) - Contratación directa, Guardia de Honor +1|La Gaceta 36791]]"
 paginas: "A. 3 - 4"
 sumario: "Certificación, Acuerdo 30-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250315-36791/download"
@@ -21,7 +21,7 @@ huella: "f01cbab128cf63df"
 | Tipo de acto | Acuerdo |
 | Número | 30-2025 |
 | Emisor | Consejo Nacional Electoral CNE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36791 (2025-03-15)\|La Gaceta 36791]] del 2025-03-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36791 (2025-03-15) - Contratación directa, Guardia de Honor +1\|La Gaceta 36791]] del 2025-03-15 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo 30-2025 |
 

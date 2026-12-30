@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 32670
 gaceta_fecha: "2011-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32670 (2011-11-16)|La Gaceta 32670]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32670 (2011-11-16) - Personalidad jurídica patronato Cerro Grande|La Gaceta 32670]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111116-32670/download"
@@ -21,7 +21,7 @@ huella: "8996905b9fd2d091"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32670 (2011-11-16)\|La Gaceta 32670]] del 2011-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32670 (2011-11-16) - Personalidad jurídica patronato Cerro Grande\|La Gaceta 32670]] del 2011-11-16 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

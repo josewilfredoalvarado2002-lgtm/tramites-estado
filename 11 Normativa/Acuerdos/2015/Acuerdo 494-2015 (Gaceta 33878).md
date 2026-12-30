@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 494-2015"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33878
 gaceta_fecha: "2015-11-09"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33878 (2015-11-09)|La Gaceta 33878]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33878 (2015-11-09) - Anexo III del Convenio MARPOL +7|La Gaceta 33878]]"
 paginas: "A. 38 - 39"
 sumario: "Acuerdo No. 494-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151109-33878/download"
@@ -21,7 +21,7 @@ huella: "7b85c68189057d8b"
 | Tipo de acto | Acuerdo |
 | Número | 494-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33878 (2015-11-09)\|La Gaceta 33878]] del 2015-11-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33878 (2015-11-09) - Anexo III del Convenio MARPOL +7\|La Gaceta 33878]] del 2015-11-09 |
 | Páginas | A. 38 - 39 |
 | Según el sumario de La Gaceta | Acuerdo No. 494-2015 |
 

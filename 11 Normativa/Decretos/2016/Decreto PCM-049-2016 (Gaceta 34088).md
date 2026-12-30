@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-049-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34088
 gaceta_fecha: "2016-07-18"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34088 (2016-07-18)|La Gaceta 34088]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34088 (2016-07-18) - Prórroga de intervención del SANAA +1|La Gaceta 34088]]"
 paginas: "A. 1 - 3"
 sumario: "DECRETO EJECUTIVO NÚMEROPCM-049-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160718-34088/download"
@@ -21,7 +21,7 @@ huella: "4dea0bfcdcda82cf"
 | Tipo de acto | Decreto |
 | Número | PCM-049-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34088 (2016-07-18)\|La Gaceta 34088]] del 2016-07-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34088 (2016-07-18) - Prórroga de intervención del SANAA +1\|La Gaceta 34088]] del 2016-07-18 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | DECRETO EJECUTIVO NÚMEROPCM-049-2016 |
 

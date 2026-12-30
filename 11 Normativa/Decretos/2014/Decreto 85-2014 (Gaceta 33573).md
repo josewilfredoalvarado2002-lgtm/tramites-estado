@@ -6,7 +6,7 @@ titulo: "DECRETO No. 85-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33573
 gaceta_fecha: "2014-11-05"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33573 (2014-11-05)|La Gaceta 33573]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33573 (2014-11-05) - Reglamento de Multas Forestales +2|La Gaceta 33573]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141105-33573/download"
@@ -21,7 +21,7 @@ huella: "06a187ea1bccb334"
 | Tipo de acto | Decreto |
 | Número | 85-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33573 (2014-11-05)\|La Gaceta 33573]] del 2014-11-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33573 (2014-11-05) - Reglamento de Multas Forestales +2\|La Gaceta 33573]] del 2014-11-05 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

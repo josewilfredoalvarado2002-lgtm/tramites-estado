@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 519-2011"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32595
 gaceta_fecha: "2011-08-16"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32595 (2011-08-16)|La Gaceta 32595]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32595 (2011-08-16) - Prórroga del arancel cero al frijol rojo +3|La Gaceta 32595]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Nos.: 518-2011, 519-2011, 520-2011 y 522-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110816-32595/download"
@@ -21,7 +21,7 @@ huella: "34bd662737563388"
 | Tipo de acto | Acuerdo |
 | Número | 519-2011 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32595 (2011-08-16)\|La Gaceta 32595]] del 2011-08-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32595 (2011-08-16) - Prórroga del arancel cero al frijol rojo +3\|La Gaceta 32595]] del 2011-08-16 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 518-2011, 519-2011, 520-2011 y 522-2011. |
 

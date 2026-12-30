@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 06-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36143
 gaceta_fecha: "2023-01-31"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36143 (2023-01-31)|La Gaceta 36143]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36143 (2023-01-31) - Ratificación Resolución 341-7-2022 del BCH|La Gaceta 36143]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número PCM 06-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230131-36143/download"
@@ -21,7 +21,7 @@ huella: "7f069e12fa9e54e0"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36143 (2023-01-31)\|La Gaceta 36143]] del 2023-01-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36143 (2023-01-31) - Ratificación Resolución 341-7-2022 del BCH\|La Gaceta 36143]] del 2023-01-31 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 06-2023 |
 

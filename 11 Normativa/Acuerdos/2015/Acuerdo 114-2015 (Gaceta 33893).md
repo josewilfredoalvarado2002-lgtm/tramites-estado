@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 114-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33893
 gaceta_fecha: "2015-11-26"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33893 (2015-11-26)|La Gaceta 33893]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33893 (2015-11-26) - Reglamento y Plan de Manejo de pesca +13|La Gaceta 33893]]"
 paginas: "A. 10 - 11"
 sumario: "Acuerdos Ministeriales Nos.: 110-2015, 111-2015, 112-2015, 113-2015, 114-2015 y 122-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151126-33893/download"
@@ -21,7 +21,7 @@ huella: "3376c7c9d23ff822"
 | Tipo de acto | Acuerdo |
 | Número | 114-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33893 (2015-11-26)\|La Gaceta 33893]] del 2015-11-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33893 (2015-11-26) - Reglamento y Plan de Manejo de pesca +13\|La Gaceta 33893]] del 2015-11-26 |
 | Páginas | A. 10 - 11 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos.: 110-2015, 111-2015, 112-2015, 113-2015, 114-2015 y 122-2015. |
 

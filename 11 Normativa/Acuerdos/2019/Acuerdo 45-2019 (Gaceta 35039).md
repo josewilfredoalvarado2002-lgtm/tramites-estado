@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 45-2019."
 emisor: "Secretaría de Gobernación Justicia y Descentralización"
 gaceta_numero: 35039
 gaceta_fecha: "2019-09-03"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35039 (2019-09-03)|La Gaceta 35039]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35039 (2019-09-03) - Contratos de energía 265 y 189-2014 +2|La Gaceta 35039]]"
 paginas: "A. 127 - 128"
 sumario: "Acuerdo No. 45-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190903-35039/download"
@@ -21,7 +21,7 @@ huella: "fe02d4569ed774d5"
 | Tipo de acto | Acuerdo |
 | Número | 45-2019 |
 | Emisor | Secretaría de Gobernación Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35039 (2019-09-03)\|La Gaceta 35039]] del 2019-09-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35039 (2019-09-03) - Contratos de energía 265 y 189-2014 +2\|La Gaceta 35039]] del 2019-09-03 |
 | Páginas | A. 127 - 128 |
 | Según el sumario de La Gaceta | Acuerdo No. 45-2019 |
 

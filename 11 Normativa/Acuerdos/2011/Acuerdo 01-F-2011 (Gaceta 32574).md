@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01-F-2011"
 emisor: "Dirección General de Migración y Extranjería"
 gaceta_numero: 32574
 gaceta_fecha: "2011-07-22"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32574 (2011-07-22)|La Gaceta 32574]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32574 (2011-07-22) - Reforma Ley Marco de Telecomunicaciones +2|La Gaceta 32574]]"
 paginas: "A. 18 - 20"
 sumario: "DIRECCIÓN GENERAL DE MIGRACIÓN Y EXTRANJERÍA01-F-2011Acuerda: Encargar provisionalmente del Departamento de Extranjería de la Dirección General de Migración y Extranjería, al Abogado ERICK FELIPEHERNÁNDEZ SÁNCHEZ."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110722-32574/download"
@@ -21,7 +21,7 @@ huella: "b2a984b4d908c7fe"
 | Tipo de acto | Acuerdo |
 | Número | 01-F-2011 |
 | Emisor | Dirección General de Migración y Extranjería |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32574 (2011-07-22)\|La Gaceta 32574]] del 2011-07-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32574 (2011-07-22) - Reforma Ley Marco de Telecomunicaciones +2\|La Gaceta 32574]] del 2011-07-22 |
 | Páginas | A. 18 - 20 |
 | Según el sumario de La Gaceta | DIRECCIÓN GENERAL DE MIGRACIÓN Y EXTRANJERÍA01-F-2011Acuerda: Encargar provisionalmente del Departamento de Extranjería de la Dirección General de Migración y Extranjería, al Abogado ERICK FELIPEHERNÁNDEZ SÁNCHEZ. |
 

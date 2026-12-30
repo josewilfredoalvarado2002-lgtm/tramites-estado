@@ -6,7 +6,7 @@ titulo: "DECRETO No. 6-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33453
 gaceta_fecha: "2014-06-14"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33453 (2014-06-14)|La Gaceta 33453]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33453 (2014-06-14) - Contrata de aguas Geotérmico Azacualpa +4|La Gaceta 33453]]"
 paginas: "A. 4 - 11"
 sumario: "Decretos Nos.: 378-2013, 6-2014, 11-2014, 12-2014 y 398-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140614-33453/download"
@@ -21,7 +21,7 @@ huella: "c62a47ecdbe109f9"
 | Tipo de acto | Decreto |
 | Número | 6-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33453 (2014-06-14)\|La Gaceta 33453]] del 2014-06-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33453 (2014-06-14) - Contrata de aguas Geotérmico Azacualpa +4\|La Gaceta 33453]] del 2014-06-14 |
 | Páginas | A. 4 - 11 |
 | Según el sumario de La Gaceta | Decretos Nos.: 378-2013, 6-2014, 11-2014, 12-2014 y 398-2013. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 044-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32703
 gaceta_fecha: "2011-12-24"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32703 (2011-12-24)|La Gaceta 32703]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32703 (2011-12-24) - Contrato CA-5 Norte, La Barca-Pimienta +1|La Gaceta 32703]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. 044-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111224-32703/download"
@@ -21,7 +21,7 @@ huella: "b2f436ad46d3bef4"
 | Tipo de acto | Acuerdo |
 | Número | 044-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32703 (2011-12-24)\|La Gaceta 32703]] del 2011-12-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32703 (2011-12-24) - Contrato CA-5 Norte, La Barca-Pimienta +1\|La Gaceta 32703]] del 2011-12-24 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 044-2011. |
 

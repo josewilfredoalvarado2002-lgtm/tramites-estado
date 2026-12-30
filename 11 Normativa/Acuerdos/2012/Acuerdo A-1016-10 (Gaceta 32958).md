@@ -6,7 +6,7 @@ titulo: "ACUERDO No. A-1016-10"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 32958
 gaceta_fecha: "2012-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32958 (2012-10-26)|La Gaceta 32958]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32958 (2012-10-26) - Indultos +2|La Gaceta 32958]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. A-1016-10"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121026-32958/download"
@@ -21,7 +21,7 @@ huella: "9f228b2e80962d60"
 | Tipo de acto | Acuerdo |
 | Número | A-1016-10 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32958 (2012-10-26)\|La Gaceta 32958]] del 2012-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32958 (2012-10-26) - Indultos +2\|La Gaceta 32958]] del 2012-10-26 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. A-1016-10 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-610-2020"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 35486
 gaceta_fecha: "2021-01-13"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35486 (2021-01-13)|La Gaceta 35486]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35486 (2021-01-13) - Licencia no remunerada +7|La Gaceta 35486]]"
 paginas: "A. 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210113-35486/download"
@@ -21,7 +21,7 @@ huella: "3dcd7c3caf7fe534"
 | Tipo de acto | Acuerdo |
 | Número | STSS-610-2020 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35486 (2021-01-13)\|La Gaceta 35486]] del 2021-01-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35486 (2021-01-13) - Licencia no remunerada +7\|La Gaceta 35486]] del 2021-01-13 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

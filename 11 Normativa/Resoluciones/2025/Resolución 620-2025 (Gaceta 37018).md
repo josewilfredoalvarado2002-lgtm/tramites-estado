@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 620-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 37018
 gaceta_fecha: "2025-12-13"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37018 (2025-12-13)|La Gaceta 37018]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37018 (2025-12-13) - Personalidad jurídica agua El Centro|La Gaceta 37018]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 620-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251213-37018/download"
@@ -21,7 +21,7 @@ huella: "effc1b124116ae92"
 | Tipo de acto | Resolución |
 | Número | 620-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37018 (2025-12-13)\|La Gaceta 37018]] del 2025-12-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37018 (2025-12-13) - Personalidad jurídica agua El Centro\|La Gaceta 37018]] del 2025-12-13 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 620-2025 |
 

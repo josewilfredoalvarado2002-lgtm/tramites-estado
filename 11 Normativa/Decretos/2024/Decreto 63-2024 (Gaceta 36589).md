@@ -6,7 +6,7 @@ titulo: "DECRETO No. 63-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36589
 gaceta_fecha: "2024-07-18"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36589 (2024-07-18)|La Gaceta 36589]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36589 (2024-07-18) - Reforma Ley Forestal +1|La Gaceta 36589]]"
 paginas: "A. 5 - 8"
 sumario: "Decretos Nos. 60-2024, 63-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240718-36589/download"
@@ -21,7 +21,7 @@ huella: "cd247ef0d8ac1275"
 | Tipo de acto | Decreto |
 | Número | 63-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36589 (2024-07-18)\|La Gaceta 36589]] del 2024-07-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36589 (2024-07-18) - Reforma Ley Forestal +1\|La Gaceta 36589]] del 2024-07-18 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Decretos Nos. 60-2024, 63-2024 |
 

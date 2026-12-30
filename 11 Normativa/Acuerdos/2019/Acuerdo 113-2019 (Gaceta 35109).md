@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 113-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35109
 gaceta_fecha: "2019-11-27"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35109 (2019-11-27)|La Gaceta 35109]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35109 (2019-11-27) - Reglamento Régimen Penitenciario Especial +5|La Gaceta 35109]]"
 paginas: "A. 12"
 sumario: "Acuerdos Nos. 111-2019, 110-2019, 112-2019, 113-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191127-35109/download"
@@ -21,7 +21,7 @@ huella: "7f0c3fcdbb984f05"
 | Tipo de acto | Acuerdo |
 | Número | 113-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35109 (2019-11-27)\|La Gaceta 35109]] del 2019-11-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35109 (2019-11-27) - Reglamento Régimen Penitenciario Especial +5\|La Gaceta 35109]] del 2019-11-27 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 111-2019, 110-2019, 112-2019, 113-2019 |
 

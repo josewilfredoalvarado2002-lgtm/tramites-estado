@@ -6,7 +6,7 @@ titulo: "DECRETO No. 386-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37321
 gaceta_fecha: "2026-12-15"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37321 (2026-12-15)|La Gaceta 37321]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37321 (2026-12-15) - Ascensos en las Fuerzas Armadas +12|La Gaceta 37321]]"
 paginas: "A. 68 - 80"
 sumario: "Decreto No. 386-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261215-37321/download"
@@ -21,7 +21,7 @@ huella: "be548e8c115a7dcb"
 | Tipo de acto | Decreto |
 | Número | 386-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37321 (2026-12-15)\|La Gaceta 37321]] del 2026-12-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37321 (2026-12-15) - Ascensos en las Fuerzas Armadas +12\|La Gaceta 37321]] del 2026-12-15 |
 | Páginas | A. 68 - 80 |
 | Según el sumario de La Gaceta | Decreto No. 386-2026 |
 

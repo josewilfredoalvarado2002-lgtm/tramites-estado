@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 182-2017"
 emisor: "SECRETARÍA DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34396
 gaceta_fecha: "2017-07-21"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34396 (2017-07-21)|La Gaceta 34396]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34396 (2017-07-21) - Reforma Presupuesto General 2017 +2|La Gaceta 34396]]"
 paginas: "A. 1 - 7"
 sumario: "Acuerdo No. 182-2017; PODER LEGISLATIVO: Decretos Nos. 35-2017 y 45-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170721-34396/download"
@@ -21,7 +21,7 @@ huella: "e3175d22cc05286c"
 | Tipo de acto | Acuerdo |
 | Número | 182-2017 |
 | Emisor | SECRETARÍA DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34396 (2017-07-21)\|La Gaceta 34396]] del 2017-07-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34396 (2017-07-21) - Reforma Presupuesto General 2017 +2\|La Gaceta 34396]] del 2017-07-21 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Acuerdo No. 182-2017; PODER LEGISLATIVO: Decretos Nos. 35-2017 y 45-2017 |
 

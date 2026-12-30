@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1913-2021"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36399
 gaceta_fecha: "2023-12-02"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36399 (2023-12-02)|La Gaceta 36399]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36399 (2023-12-02) - Personalidad jurídica agua El Socorro|La Gaceta 36399]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 1913-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231202-36399/download"
@@ -21,7 +21,7 @@ huella: "bfbde6adc668b507"
 | Tipo de acto | Resolución |
 | Número | 1913-2021 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36399 (2023-12-02)\|La Gaceta 36399]] del 2023-12-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36399 (2023-12-02) - Personalidad jurídica agua El Socorro\|La Gaceta 36399]] del 2023-12-02 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1913-2021 |
 

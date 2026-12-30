@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Acuerdos 0053, 0057, 0059"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE (SIT)"
 gaceta_numero: 36125
 gaceta_fecha: "2023-01-10"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36125 (2023-01-10)|La Gaceta 36125]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36125 (2023-01-10) - Pavimento tramo San Juan-Mapulaca|La Gaceta 36125]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdos 0053, 0057, 0059"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230110-36125/download"
-extraido: "2026-11-14"
-huella: "3ad8d3698ef6959b"
+extraido: "2026-12-28"
+huella: "2f17ce7f3dae7e5c"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdos 0053, 0057, 0059
@@ -21,13 +21,13 @@ huella: "3ad8d3698ef6959b"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE (SIT) |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36125 (2023-01-10)\|La Gaceta 36125]] del 2023-01-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36125 (2023-01-10) - Pavimento tramo San Juan-Mapulaca\|La Gaceta 36125]] del 2023-01-10 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdos 0053, 0057, 0059 |
 
 ## Texto
 
-en los Despachos de Infraestructura y Transporte (SIT)
+Secretaría de Estado en los Despachos de Infraestructura y Transporte (SIT)
 
 ACUERDO 0053
 

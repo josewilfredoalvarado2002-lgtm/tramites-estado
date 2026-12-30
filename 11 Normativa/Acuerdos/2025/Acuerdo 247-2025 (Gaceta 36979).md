@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 247-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36979
 gaceta_fecha: "2025-10-29"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36979 (2025-10-29)|La Gaceta 36979]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36979 (2025-10-29) - Fuerzas Armadas, proceso electoral (2)|La Gaceta 36979]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Ejecutivos Números 247-2025,248-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251029-36979/download"
@@ -21,7 +21,7 @@ huella: "b8df64364984098d"
 | Tipo de acto | Acuerdo |
 | Número | 247-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36979 (2025-10-29)\|La Gaceta 36979]] del 2025-10-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36979 (2025-10-29) - Fuerzas Armadas, proceso electoral (2)\|La Gaceta 36979]] del 2025-10-29 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números 247-2025,248-2025 |
 

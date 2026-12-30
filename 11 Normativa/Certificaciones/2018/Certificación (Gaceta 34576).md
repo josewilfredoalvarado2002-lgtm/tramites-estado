@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34576
 gaceta_fecha: "2018-02-23"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34576 (2018-02-23)|La Gaceta 34576]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34576 (2018-02-23) - Prórroga Decreto 172-2016, UNA +3|La Gaceta 34576]]"
 paginas: "A. 79 - 84"
 sumario: "Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180223-34576/download"
@@ -21,7 +21,7 @@ huella: "1aa03cffc3960784"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34576 (2018-02-23)\|La Gaceta 34576]] del 2018-02-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34576 (2018-02-23) - Prórroga Decreto 172-2016, UNA +3\|La Gaceta 34576]] del 2018-02-23 |
 | Páginas | A. 79 - 84 |
 | Según el sumario de La Gaceta | Certificación |
 

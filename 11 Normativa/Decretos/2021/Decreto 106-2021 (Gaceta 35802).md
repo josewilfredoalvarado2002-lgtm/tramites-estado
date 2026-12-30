@@ -6,7 +6,7 @@ titulo: "DECRETO No. 106-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35802
 gaceta_fecha: "2021-12-20"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35802 (2021-12-20)|La Gaceta 35802]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35802 (2021-12-20) - Reforma Ley Protección Especial Funcionarios|La Gaceta 35802]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 106-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211220-35802/download"
@@ -21,7 +21,7 @@ huella: "7b2e67430ad23bf4"
 | Tipo de acto | Decreto |
 | Número | 106-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35802 (2021-12-20)\|La Gaceta 35802]] del 2021-12-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35802 (2021-12-20) - Reforma Ley Protección Especial Funcionarios\|La Gaceta 35802]] del 2021-12-20 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 106-2021 |
 

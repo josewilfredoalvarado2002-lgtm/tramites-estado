@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-024-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34685
 gaceta_fecha: "2018-07-06"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34685 (2018-07-06)|La Gaceta 34685]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34685 (2018-07-06) - Reglamento de Caja Chica de la DINAF +4|La Gaceta 34685]]"
 paginas: "A. 17 - 19"
 sumario: "Acuerdos Nos. 184-2018, 244-2018; PODER EJECUTIVO: Decretos Ejecutivos números PCM-024-2018, 037-2018 y 045-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180706-34685/download"
@@ -21,7 +21,7 @@ huella: "e15e3a4343754f17"
 | Tipo de acto | Decreto |
 | Número | PCM-024-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34685 (2018-07-06)\|La Gaceta 34685]] del 2018-07-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34685 (2018-07-06) - Reglamento de Caja Chica de la DINAF +4\|La Gaceta 34685]] del 2018-07-06 |
 | Páginas | A. 17 - 19 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 184-2018, 244-2018; PODER EJECUTIVO: Decretos Ejecutivos números PCM-024-2018, 037-2018 y 045-2018. |
 

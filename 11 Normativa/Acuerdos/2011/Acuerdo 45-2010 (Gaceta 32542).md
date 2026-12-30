@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 45-2010"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32542
 gaceta_fecha: "2011-06-15"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32542 (2011-06-15)|La Gaceta 32542]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32542 (2011-06-15) - Dispensas de edictos matrimoniales (5)|La Gaceta 32542]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: 44-2010, 45-2010,46-2010, 53-2010 y 56-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110615-32542/download"
@@ -21,7 +21,7 @@ huella: "ea04cb3c68e0c819"
 | Tipo de acto | Acuerdo |
 | Número | 45-2010 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32542 (2011-06-15)\|La Gaceta 32542]] del 2011-06-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32542 (2011-06-15) - Dispensas de edictos matrimoniales (5)\|La Gaceta 32542]] del 2011-06-15 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 44-2010, 45-2010,46-2010, 53-2010 y 56-2010. |
 

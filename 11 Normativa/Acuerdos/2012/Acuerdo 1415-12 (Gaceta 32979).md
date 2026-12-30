@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1415-12"
 emisor: "Secretaría de Estado Agricultura y Ganadería"
 gaceta_numero: 32979
 gaceta_fecha: "2012-11-20"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32979 (2012-11-20)|La Gaceta 32979]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32979 (2012-11-20) - Proyecto de infraestructura, Ley Especial +1|La Gaceta 32979]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. 1415-12."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121120-32979/download"
@@ -21,7 +21,7 @@ huella: "4f4c02963bcf4487"
 | Tipo de acto | Acuerdo |
 | Número | 1415-12 |
 | Emisor | Secretaría de Estado Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32979 (2012-11-20)\|La Gaceta 32979]] del 2012-11-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32979 (2012-11-20) - Proyecto de infraestructura, Ley Especial +1\|La Gaceta 32979]] del 2012-11-20 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 1415-12. |
 

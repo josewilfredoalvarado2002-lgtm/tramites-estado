@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 17-2023"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36211
 gaceta_fecha: "2023-04-24"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36211 (2023-04-24)|La Gaceta 36211]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36211 (2023-04-24) - Reforma Decreto PCM-03-2022 +1|La Gaceta 36211]]"
 paginas: "A. 7 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230424-36211/download"
@@ -21,7 +21,7 @@ huella: "23ecea27798a5924"
 | Tipo de acto | Decreto |
 | Número | PCM-17-2023 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36211 (2023-04-24)\|La Gaceta 36211]] del 2023-04-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36211 (2023-04-24) - Reforma Decreto PCM-03-2022 +1\|La Gaceta 36211]] del 2023-04-24 |
 | Páginas | A. 7 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

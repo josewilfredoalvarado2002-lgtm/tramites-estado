@@ -6,7 +6,7 @@ titulo: "DECRETO No. 149-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35429
 gaceta_fecha: "2020-11-14"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35429 (2020-11-14)|La Gaceta 35429]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35429 (2020-11-14) - Ley de Asistencia Humanitaria Internacional +2|La Gaceta 35429]]"
 paginas: "A. 11 - 15"
 sumario: "Decretos Nos. 147-2020, 149-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201114-35429/download"
@@ -21,7 +21,7 @@ huella: "c2fe7cfc963b4268"
 | Tipo de acto | Decreto |
 | Número | 149-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35429 (2020-11-14)\|La Gaceta 35429]] del 2020-11-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35429 (2020-11-14) - Ley de Asistencia Humanitaria Internacional +2\|La Gaceta 35429]] del 2020-11-14 |
 | Páginas | A. 11 - 15 |
 | Según el sumario de La Gaceta | Decretos Nos. 147-2020, 149-2020 |
 

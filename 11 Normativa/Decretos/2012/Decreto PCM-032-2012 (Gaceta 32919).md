@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-032-2012"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32919
 gaceta_fecha: "2012-09-07"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32919 (2012-09-07)|La Gaceta 32919]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32919 (2012-09-07) - Reglamento de Transmisión de Resultados TREP +5|La Gaceta 32919]]"
 paginas: "A. 33 - 35"
 sumario: "Decretos Ejecutivos Números: PCM-031-2012, PCM-032-2012 y PCM-033-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120907-32919/download"
@@ -21,7 +21,7 @@ huella: "74143aac05058035"
 | Tipo de acto | Decreto |
 | Número | PCM-032-2012 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32919 (2012-09-07)\|La Gaceta 32919]] del 2012-09-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32919 (2012-09-07) - Reglamento de Transmisión de Resultados TREP +5\|La Gaceta 32919]] del 2012-09-07 |
 | Páginas | A. 33 - 35 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números: PCM-031-2012, PCM-032-2012 y PCM-033-2012. |
 

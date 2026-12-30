@@ -6,7 +6,7 @@ titulo: "DECRETO No. 81-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33657
 gaceta_fecha: "2015-02-13"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33657 (2015-02-13)|La Gaceta 33657]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33657 (2015-02-13) - Addendum contrato de consultoría AMDC +1|La Gaceta 33657]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 81-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150213-33657/download"
@@ -21,7 +21,7 @@ huella: "1d3eb4adce04647d"
 | Tipo de acto | Decreto |
 | Número | 81-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33657 (2015-02-13)\|La Gaceta 33657]] del 2015-02-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33657 (2015-02-13) - Addendum contrato de consultoría AMDC +1\|La Gaceta 33657]] del 2015-02-13 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 81-2014 |
 

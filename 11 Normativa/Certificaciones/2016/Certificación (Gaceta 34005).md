@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 34005
 gaceta_fecha: "2016-04-11"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34005 (2016-04-11)|La Gaceta 34005]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34005 (2016-04-11) - Transferencia a la Coordinación General +1|La Gaceta 34005]]"
 paginas: "A. 4 - 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160411-34005-2/download"
@@ -21,7 +21,7 @@ huella: "ec879b5d34880638"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34005 (2016-04-11)\|La Gaceta 34005]] del 2016-04-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34005 (2016-04-11) - Transferencia a la Coordinación General +1\|La Gaceta 34005]] del 2016-04-11 |
 | Páginas | A. 4 - 9 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

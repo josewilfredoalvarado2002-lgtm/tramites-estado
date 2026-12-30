@@ -6,7 +6,7 @@ titulo: "DECRETO No. 111-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33872
 gaceta_fecha: "2015-11-02"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33872 (2015-11-02)|La Gaceta 33872]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33872 (2015-11-02) - Ampliación presupuestaria 2015 +2|La Gaceta 33872]]"
 paginas: "A. 1 - 7"
 sumario: "Decreto No. 111-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151102-33872/download"
@@ -21,7 +21,7 @@ huella: "2fd4a1a8ee7d2666"
 | Tipo de acto | Decreto |
 | Número | 111-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33872 (2015-11-02)\|La Gaceta 33872]] del 2015-11-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33872 (2015-11-02) - Ampliación presupuestaria 2015 +2\|La Gaceta 33872]] del 2015-11-02 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decreto No. 111-2015. |
 

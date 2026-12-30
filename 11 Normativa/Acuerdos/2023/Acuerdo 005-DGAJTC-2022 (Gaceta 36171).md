@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 005-DGAJTC-2022"
 emisor: "Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 36171
 gaceta_fecha: "2023-03-04"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36171 (2023-03-04)|La Gaceta 36171]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36171 (2023-03-04) - Convenio de Cooperación con Venezuela|La Gaceta 36171]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 005-DGAJTC-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230304-36171/download"
@@ -21,7 +21,7 @@ huella: "8b5c7a7210f6b95a"
 | Tipo de acto | Acuerdo |
 | Número | 005-DGAJTC-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36171 (2023-03-04)\|La Gaceta 36171]] del 2023-03-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36171 (2023-03-04) - Convenio de Cooperación con Venezuela\|La Gaceta 36171]] del 2023-03-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 005-DGAJTC-2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 281-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35923
 gaceta_fecha: "2022-05-14"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35923 (2022-05-14)|La Gaceta 35923]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35923 (2022-05-14) - Tarjeta de Identidad en el extranjero +5|La Gaceta 35923]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdos Ejecutivos Nos. 277-2022, 278-2022, 279-2022, 280-2022, 281-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220514-35923/download"
@@ -21,7 +21,7 @@ huella: "0ef82d28b882976e"
 | Tipo de acto | Acuerdo |
 | Número | 281-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35923 (2022-05-14)\|La Gaceta 35923]] del 2022-05-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35923 (2022-05-14) - Tarjeta de Identidad en el extranjero +5\|La Gaceta 35923]] del 2022-05-14 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 277-2022, 278-2022, 279-2022, 280-2022, 281-2022 |
 

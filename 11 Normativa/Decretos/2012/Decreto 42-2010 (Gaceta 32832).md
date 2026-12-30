@@ -6,7 +6,7 @@ titulo: "DECRETO No. 42-2010"
 emisor: "Poder Legislativo"
 gaceta_numero: 32832
 gaceta_fecha: "2012-05-29"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32832 (2012-05-29)|La Gaceta 32832]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32832 (2012-05-29) - Interpretación Ley de Seguridad Poblacional +6|La Gaceta 32832]]"
 paginas: "A. 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120529-32832/download"
@@ -21,7 +21,7 @@ huella: "3a92e07f243a10cf"
 | Tipo de acto | Decreto |
 | Número | 42-2010 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32832 (2012-05-29)\|La Gaceta 32832]] del 2012-05-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32832 (2012-05-29) - Interpretación Ley de Seguridad Poblacional +6\|La Gaceta 32832]] del 2012-05-29 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

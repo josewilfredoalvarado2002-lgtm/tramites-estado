@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-23-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33732
 gaceta_fecha: "2015-05-18"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33732 (2015-05-18)|La Gaceta 33732]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33732 (2015-05-18) - Reforma Decreto PCM-001-2014, gabinetes +4|La Gaceta 33732]]"
 paginas: "A. 57 - 60"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150518-33732/download"
@@ -21,7 +21,7 @@ huella: "6b1eba65e1edf7b5"
 | Tipo de acto | Decreto |
 | Número | PCM-23-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33732 (2015-05-18)\|La Gaceta 33732]] del 2015-05-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33732 (2015-05-18) - Reforma Decreto PCM-001-2014, gabinetes +4\|La Gaceta 33732]] del 2015-05-18 |
 | Páginas | A. 57 - 60 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 17-2012"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32940
 gaceta_fecha: "2012-10-04"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32940 (2012-10-04)|La Gaceta 32940]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32940 (2012-10-04) - Precios de los combustibles (6)|La Gaceta 32940]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdos Nos.: 17-2012 y 18-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121004-32940/download"
@@ -21,7 +21,7 @@ huella: "4b656b86f9dac65f"
 | Tipo de acto | Acuerdo |
 | Número | 17-2012 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32940 (2012-10-04)\|La Gaceta 32940]] del 2012-10-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32940 (2012-10-04) - Precios de los combustibles (6)\|La Gaceta 32940]] del 2012-10-04 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 17-2012 y 18-2012. |
 

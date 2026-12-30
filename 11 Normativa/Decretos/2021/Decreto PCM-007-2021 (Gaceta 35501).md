@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-007-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35501
 gaceta_fecha: "2021-01-29"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35501 (2021-01-29)|La Gaceta 35501]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35501 (2021-01-29) - Reforma Decreto PCM-088-2018, vivienda +5|La Gaceta 35501]]"
 paginas: "A. 5 - 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210129-35501/download"
@@ -21,7 +21,7 @@ huella: "de00ead219733fe5"
 | Tipo de acto | Decreto |
 | Número | PCM-007-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35501 (2021-01-29)\|La Gaceta 35501]] del 2021-01-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35501 (2021-01-29) - Reforma Decreto PCM-088-2018, vivienda +5\|La Gaceta 35501]] del 2021-01-29 |
 | Páginas | A. 5 - 9 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

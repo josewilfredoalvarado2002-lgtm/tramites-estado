@@ -6,7 +6,7 @@ titulo: "DECRETO No. 51-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33484
 gaceta_fecha: "2014-07-21"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33484 (2014-07-21)|La Gaceta 33484]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33484 (2014-07-21) - Reforma Ley contra Lavado de Activos +12|La Gaceta 33484]]"
 paginas: "A. 29 - 45"
 sumario: "Acuedos Nos.: 256-2014, 258-A-2014, 258-2014.SECRETARÍA DE FINANZAS: Acuerdos Nos.: 471-2014, 478-2014.Acuerdo No. 462-2014.PODER LEGISLATIVO: Decreto No. 51-2014.SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y SERVICIOS PÚBLICOS(INSEP)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140721-33484/download"
@@ -21,7 +21,7 @@ huella: "2569369da1979779"
 | Tipo de acto | Decreto |
 | Número | 51-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33484 (2014-07-21)\|La Gaceta 33484]] del 2014-07-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33484 (2014-07-21) - Reforma Ley contra Lavado de Activos +12\|La Gaceta 33484]] del 2014-07-21 |
 | Páginas | A. 29 - 45 |
 | Según el sumario de La Gaceta | Acuedos Nos.: 256-2014, 258-A-2014, 258-2014.SECRETARÍA DE FINANZAS: Acuerdos Nos.: 471-2014, 478-2014.Acuerdo No. 462-2014.PODER LEGISLATIVO: Decreto No. 51-2014.SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y SERVICIOS PÚBLICOS(INSEP) |
 

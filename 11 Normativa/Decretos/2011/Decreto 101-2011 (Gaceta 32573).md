@@ -6,7 +6,7 @@ titulo: "DECRETO No. 101-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32573
 gaceta_fecha: "2011-07-21"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32573 (2011-07-21)|La Gaceta 32573]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32573 (2011-07-21) - Reorientación de fondos Decreto 253-2010 +2|La Gaceta 32573]]"
 paginas: "A. 2 - 5"
 sumario: "PODER LEGISLATIVO80-2011 Decreta: Se autoriza a la Secretaría de Estado en el Despacho de Finanzas a reorientar los fondos asignados según el Artìculo 3 del Decreto No. 253-2010. 101-2011 Decreta: Aprobar la Ampliación No. 1 al Contrato No. 007/2010 “SUMINISTRO DE MAQUINARIAS Y EQUIPOS DE POTENCIA PARA SUBESTACIONES Y CENTRALES DEL SISTEMA INTERCONECTADO NACIONAL”,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110721-32573/download"
@@ -21,7 +21,7 @@ huella: "07bee3b7d8d1f64f"
 | Tipo de acto | Decreto |
 | Número | 101-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32573 (2011-07-21)\|La Gaceta 32573]] del 2011-07-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32573 (2011-07-21) - Reorientación de fondos Decreto 253-2010 +2\|La Gaceta 32573]] del 2011-07-21 |
 | Páginas | A. 2 - 5 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO80-2011 Decreta: Se autoriza a la Secretaría de Estado en el Despacho de Finanzas a reorientar los fondos asignados según el Artìculo 3 del Decreto No. 253-2010. 101-2011 Decreta: Aprobar la Ampliación No. 1 al Contrato No. 007/2010 “SUMINISTRO DE MAQUINARIAS Y EQUIPOS DE POTENCIA PARA SUBESTACIONES Y CENTRALES DEL SISTEMA INTERCONECTADO NACIONAL”, |
 

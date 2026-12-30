@@ -6,7 +6,7 @@ titulo: "DECRETO No.267-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32768
 gaceta_fecha: "2012-03-09"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32768 (2012-03-09)|La Gaceta 32768]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32768 (2012-03-09) - Conversión Escuela José Trinidad Cabañas +4|La Gaceta 32768]]"
 paginas: "A. 3"
 sumario: "Decretos Nos: 173-2011, 174-2011, 267-2011, 10-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120309-32768/download"
@@ -21,7 +21,7 @@ huella: "9dbbfcd2feeb0cb8"
 | Tipo de acto | Decreto |
 | Número | 267-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32768 (2012-03-09)\|La Gaceta 32768]] del 2012-03-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32768 (2012-03-09) - Conversión Escuela José Trinidad Cabañas +4\|La Gaceta 32768]] del 2012-03-09 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Decretos Nos: 173-2011, 174-2011, 267-2011, 10-2012. |
 

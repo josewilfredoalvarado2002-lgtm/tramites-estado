@@ -6,7 +6,7 @@ titulo: "DECRETO No. 72-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33151
 gaceta_fecha: "2013-06-15"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33151 (2013-06-15)|La Gaceta 33151]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33151 (2013-06-15) - Reforma Decreto 215-2012 +1|La Gaceta 33151]]"
 paginas: "A. 2 - 24"
 sumario: "72-2013 Decreta: Aprobar en todas y cada una de suspartes el Contrato de Préstamo No. 2895/ BL-HO."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130615-33151/download"
@@ -21,7 +21,7 @@ huella: "c2019535d7682273"
 | Tipo de acto | Decreto |
 | Número | 72-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33151 (2013-06-15)\|La Gaceta 33151]] del 2013-06-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33151 (2013-06-15) - Reforma Decreto 215-2012 +1\|La Gaceta 33151]] del 2013-06-15 |
 | Páginas | A. 2 - 24 |
 | Según el sumario de La Gaceta | 72-2013 Decreta: Aprobar en todas y cada una de suspartes el Contrato de Préstamo No. 2895/ BL-HO. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 87-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34551
 gaceta_fecha: "2018-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34551 (2018-01-25)|La Gaceta 34551]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34551 (2018-01-25) - Prórroga Decreto 21-2016, depuración policial +3|La Gaceta 34551]]"
 paginas: "A. 1 - 7"
 sumario: "Decreto No. 87-2017, 80-2017, 81-2017, 136-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180125-34551/download"
@@ -21,7 +21,7 @@ huella: "4f2b093176209270"
 | Tipo de acto | Decreto |
 | Número | 87-2017 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34551 (2018-01-25)\|La Gaceta 34551]] del 2018-01-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34551 (2018-01-25) - Prórroga Decreto 21-2016, depuración policial +3\|La Gaceta 34551]] del 2018-01-25 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decreto No. 87-2017, 80-2017, 81-2017, 136-2017 |
 

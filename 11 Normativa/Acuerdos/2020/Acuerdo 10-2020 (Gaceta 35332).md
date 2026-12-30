@@ -6,7 +6,7 @@ titulo: "ACUERDO No.10/2020.- Sesión No.3847 del 24 de julio de"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35332
 gaceta_fecha: "2020-08-03"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35332 (2020-08-03)|La Gaceta 35332]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35332 (2020-08-03) - Reforma Reglamento de Garantía, Mayor Tamaño|La Gaceta 35332]]"
 paginas: "A. 1 - 24"
 sumario: "Acuerdo No. 10/2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200803-35332/download"
@@ -21,7 +21,7 @@ huella: "f401c1a9cde6c96b"
 | Tipo de acto | Acuerdo |
 | Número | 10/2020 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35332 (2020-08-03)\|La Gaceta 35332]] del 2020-08-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35332 (2020-08-03) - Reforma Reglamento de Garantía, Mayor Tamaño\|La Gaceta 35332]] del 2020-08-03 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Acuerdo No. 10/2020 |
 

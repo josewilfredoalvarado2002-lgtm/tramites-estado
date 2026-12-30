@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 255-2014"
 emisor: "No consta en la fuente"
 gaceta_numero: 33434
 gaceta_fecha: "2014-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33434 (2014-05-23)|La Gaceta 33434]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33434 (2014-05-23) - Día de la Reconciliación +3|La Gaceta 33434]]"
 paginas: "A. 14 - 16"
 sumario: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN255-2014 Acuerda: Crear la Comisión Interinstitucional de Delimitación Territorial que tiene como objeto la delimitación y demarcación del territorio de los 298 Municipios."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140523-33434/download"
@@ -21,7 +21,7 @@ huella: "3307ef1bbca12140"
 | Tipo de acto | Acuerdo |
 | Número | 255-2014 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33434 (2014-05-23)\|La Gaceta 33434]] del 2014-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33434 (2014-05-23) - Día de la Reconciliación +3\|La Gaceta 33434]] del 2014-05-23 |
 | Páginas | A. 14 - 16 |
 | Según el sumario de La Gaceta | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN255-2014 Acuerda: Crear la Comisión Interinstitucional de Delimitación Territorial que tiene como objeto la delimitación y demarcación del territorio de los 298 Municipios. |
 

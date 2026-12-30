@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-170-2010"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32465
 gaceta_fecha: "2011-03-12"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32465 (2011-03-12)|La Gaceta 32465]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32465 (2011-03-12) - Dispensas de edictos matrimoniales (6)|La Gaceta 32465]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: GDO-168-2010, GDO169-2010, GDO-170-2010, GDO-171-2010, GDO-172-2010, GDO-173-2010, GDO-175-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110312-32465/download"
@@ -21,7 +21,7 @@ huella: "a9da554b07097eed"
 | Tipo de acto | Acuerdo |
 | Número | GDO-170-2010 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32465 (2011-03-12)\|La Gaceta 32465]] del 2011-03-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32465 (2011-03-12) - Dispensas de edictos matrimoniales (6)\|La Gaceta 32465]] del 2011-03-12 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-168-2010, GDO169-2010, GDO-170-2010, GDO-171-2010, GDO-172-2010, GDO-173-2010, GDO-175-2010. |
 

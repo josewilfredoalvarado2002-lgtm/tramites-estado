@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 106-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33254
 gaceta_fecha: "2013-10-16"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33254 (2013-10-16)|La Gaceta 33254]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33254 (2013-10-16) - Estrategia Nacional Propiedad Intelectual +8|La Gaceta 33254]]"
 paginas: "A. 13"
 sumario: "Acuerdos Nos.: 94-2013, 103-2013,104-2013, 105-2013, 106-2013 y 1962-2013.DIRECCIÓN GENERAL DE LA MARINA MERCANTE036-2013 Acuerda: IMPLEMENTAR el Documento deIdentificación y Titulación de los Patrones uOperadores de las embarcaciones menoresde cinco (5) unidades de Arqueo Bruto y lasde cinco (5) a veinte (20) unidades de ArqueoBruto."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131016-33254/download"
@@ -21,7 +21,7 @@ huella: "f256e1fb82f7dc0a"
 | Tipo de acto | Acuerdo |
 | Número | 106-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33254 (2013-10-16)\|La Gaceta 33254]] del 2013-10-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33254 (2013-10-16) - Estrategia Nacional Propiedad Intelectual +8\|La Gaceta 33254]] del 2013-10-16 |
 | Páginas | A. 13 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 94-2013, 103-2013,104-2013, 105-2013, 106-2013 y 1962-2013.DIRECCIÓN GENERAL DE LA MARINA MERCANTE036-2013 Acuerda: IMPLEMENTAR el Documento deIdentificación y Titulación de los Patrones uOperadores de las embarcaciones menoresde cinco (5) unidades de Arqueo Bruto y lasde cinco (5) a veinte (20) unidades de ArqueoBruto. |
 

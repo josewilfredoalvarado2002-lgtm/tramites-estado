@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-35-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33766
 gaceta_fecha: "2015-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33766 (2015-06-26)|La Gaceta 33766]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33766 (2015-06-26) - Reforma Reglamento del Poder Ejecutivo +1|La Gaceta 33766]]"
 paginas: "A. 4 - 8"
 sumario: "Decretos Ejecutivos Números:PCM-034-2015 y PCM-35-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150626-33766/download"
@@ -21,7 +21,7 @@ huella: "5f66da9f32f059b0"
 | Tipo de acto | Decreto |
 | Número | PCM-35-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33766 (2015-06-26)\|La Gaceta 33766]] del 2015-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33766 (2015-06-26) - Reforma Reglamento del Poder Ejecutivo +1\|La Gaceta 33766]] del 2015-06-26 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números:PCM-034-2015 y PCM-35-2015. |
 

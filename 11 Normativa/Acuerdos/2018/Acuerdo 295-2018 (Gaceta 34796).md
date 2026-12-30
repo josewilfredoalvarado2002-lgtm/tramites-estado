@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 295-2018"
 emisor: "DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 34796
 gaceta_fecha: "2018-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34796 (2018-11-16)|La Gaceta 34796]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34796 (2018-11-16) - Delegaciones (2)|La Gaceta 34796]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 295-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181116-34796/download"
@@ -21,7 +21,7 @@ huella: "0743ba01e62ee03f"
 | Tipo de acto | Acuerdo |
 | Número | 295-2018 |
 | Emisor | DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34796 (2018-11-16)\|La Gaceta 34796]] del 2018-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34796 (2018-11-16) - Delegaciones (2)\|La Gaceta 34796]] del 2018-11-16 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 295-2018 |
 

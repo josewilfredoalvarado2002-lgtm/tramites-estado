@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 047-2010"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN Y JUSTICIA"
 gaceta_numero: 32484
 gaceta_fecha: "2011-04-04"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32484 (2011-04-04)|La Gaceta 32484]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32484 (2011-04-04) - Dispensas de edictos matrimoniales (2)|La Gaceta 32484]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Nos.: 046-2010, 047-2010, N 01-I-GDSB-2010 y N-01-K-GDSB 2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110404-32484/download"
@@ -21,7 +21,7 @@ huella: "c6c3ec30140638e7"
 | Tipo de acto | Acuerdo |
 | Número | 047-2010 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN Y JUSTICIA |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32484 (2011-04-04)\|La Gaceta 32484]] del 2011-04-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32484 (2011-04-04) - Dispensas de edictos matrimoniales (2)\|La Gaceta 32484]] del 2011-04-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 046-2010, 047-2010, N 01-I-GDSB-2010 y N-01-K-GDSB 2010. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0298"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 33801
 gaceta_fecha: "2015-08-06"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33801 (2015-08-06)|La Gaceta 33801]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33801 (2015-08-06) - Reforma Código del Notariado +4|La Gaceta 33801]]"
 paginas: "A. 17 - 20"
 sumario: "Acuerdo No. 0298."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150806-33801/download"
@@ -21,7 +21,7 @@ huella: "908998b2eec6c3a0"
 | Tipo de acto | Acuerdo |
 | Número | 0298 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33801 (2015-08-06)\|La Gaceta 33801]] del 2015-08-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33801 (2015-08-06) - Reforma Código del Notariado +4\|La Gaceta 33801]] del 2015-08-06 |
 | Páginas | A. 17 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 0298. |
 

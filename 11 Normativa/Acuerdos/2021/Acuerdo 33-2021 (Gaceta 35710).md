@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 33-2021"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35710
 gaceta_fecha: "2021-09-06"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35710 (2021-09-06)|La Gaceta 35710]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35710 (2021-09-06) - Endeudamiento de Municipalidad de Danlí +2|La Gaceta 35710]]"
 paginas: "A. 5"
 sumario: "Acuerdo No. 33-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210906-35710/download"
@@ -21,7 +21,7 @@ huella: "151debc5cf6b979e"
 | Tipo de acto | Acuerdo |
 | Número | 33-2021 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35710 (2021-09-06)\|La Gaceta 35710]] del 2021-09-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35710 (2021-09-06) - Endeudamiento de Municipalidad de Danlí +2\|La Gaceta 35710]] del 2021-09-06 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 33-2021 |
 

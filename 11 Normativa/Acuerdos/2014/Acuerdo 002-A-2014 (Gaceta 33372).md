@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 002-A-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33372
 gaceta_fecha: "2014-03-06"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33372 (2014-03-06)|La Gaceta 33372]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33372 (2014-03-06) - Ley Superintendencia Pruebas de Confianza +4|La Gaceta 33372]]"
 paginas: "A. 10"
 sumario: "Acuerdo Ejecutivo Número 010-2014 y 002-A-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140306-33372/download"
@@ -21,7 +21,7 @@ huella: "bf0cc64ada806431"
 | Tipo de acto | Acuerdo |
 | Número | 002-A-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33372 (2014-03-06)\|La Gaceta 33372]] del 2014-03-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33372 (2014-03-06) - Ley Superintendencia Pruebas de Confianza +4\|La Gaceta 33372]] del 2014-03-06 |
 | Páginas | A. 10 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 010-2014 y 002-A-2014. |
 

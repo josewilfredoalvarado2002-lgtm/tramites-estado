@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 185-2019"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 35088
 gaceta_fecha: "2019-11-02"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35088 (2019-11-02)|La Gaceta 35088]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35088 (2019-11-02) - Estudio biométrico de la medusa|La Gaceta 35088]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 185-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191102-35088/download"
@@ -21,7 +21,7 @@ huella: "c3b9792387f3159c"
 | Tipo de acto | Acuerdo |
 | Número | 185-2019 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35088 (2019-11-02)\|La Gaceta 35088]] del 2019-11-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35088 (2019-11-02) - Estudio biométrico de la medusa\|La Gaceta 35088]] del 2019-11-02 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 185-2019 |
 

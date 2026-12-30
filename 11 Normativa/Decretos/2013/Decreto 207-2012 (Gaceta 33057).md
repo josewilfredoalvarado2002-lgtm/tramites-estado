@@ -6,7 +6,7 @@ titulo: "DECRETO No. 207-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33057
 gaceta_fecha: "2013-02-21"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33057 (2013-02-21)|La Gaceta 33057]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33057 (2013-02-21) - Contrato pavimentación Catacamas-Río Tinto|La Gaceta 33057]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130221-33057/download"
@@ -21,7 +21,7 @@ huella: "590c93d5b4856ee0"
 | Tipo de acto | Decreto |
 | Número | 207-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33057 (2013-02-21)\|La Gaceta 33057]] del 2013-02-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33057 (2013-02-21) - Contrato pavimentación Catacamas-Río Tinto\|La Gaceta 33057]] del 2013-02-21 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

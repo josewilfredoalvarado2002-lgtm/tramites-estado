@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 025-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 36042
 gaceta_fecha: "2022-10-01"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36042 (2022-10-01)|La Gaceta 36042]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36042 (2022-10-01) - Facultades al Procurador General|La Gaceta 36042]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo número 025-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221001-36042/download"
@@ -21,7 +21,7 @@ huella: "63fc90ca9aeeaaea"
 | Tipo de acto | Acuerdo |
 | Número | 025-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36042 (2022-10-01)\|La Gaceta 36042]] del 2022-10-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36042 (2022-10-01) - Facultades al Procurador General\|La Gaceta 36042]] del 2022-10-01 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 025-2022 |
 

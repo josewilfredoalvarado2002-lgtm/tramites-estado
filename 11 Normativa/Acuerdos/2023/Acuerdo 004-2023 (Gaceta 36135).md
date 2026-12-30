@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 004-2023"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA"
 gaceta_numero: 36135
 gaceta_fecha: "2023-01-21"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36135 (2023-01-21)|La Gaceta 36135]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36135 (2023-01-21) - Derogación Acuerdo 629-2015 +2|La Gaceta 36135]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 004-2023; SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO: Acuerdos Ministeriales Nos. 007-2023, 008-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230121-36135/download"
@@ -21,7 +21,7 @@ huella: "45fbf7dacbac2dad"
 | Tipo de acto | Acuerdo |
 | Número | 004-2023 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36135 (2023-01-21)\|La Gaceta 36135]] del 2023-01-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36135 (2023-01-21) - Derogación Acuerdo 629-2015 +2\|La Gaceta 36135]] del 2023-01-21 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 004-2023; SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO: Acuerdos Ministeriales Nos. 007-2023, 008-2023 |
 

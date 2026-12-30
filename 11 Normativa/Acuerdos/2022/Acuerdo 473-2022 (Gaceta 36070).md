@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 473-2022"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 36070
 gaceta_fecha: "2022-11-07"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36070 (2022-11-07)|La Gaceta 36070]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36070 (2022-11-07) - Reglamento Unidad Contingencias Fiscales +3|La Gaceta 36070]]"
 paginas: "A. 8 - 9"
 sumario: "Acuerdos Nos. 379-2022, 473-2022Acuerdos Ejecutivos Nos. 472-2022, 475-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221107-36070/download"
@@ -21,7 +21,7 @@ huella: "570ed60151d14165"
 | Tipo de acto | Acuerdo |
 | Número | 473-2022 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36070 (2022-11-07)\|La Gaceta 36070]] del 2022-11-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36070 (2022-11-07) - Reglamento Unidad Contingencias Fiscales +3\|La Gaceta 36070]] del 2022-11-07 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 379-2022, 473-2022Acuerdos Ejecutivos Nos. 472-2022, 475-2022 |
 

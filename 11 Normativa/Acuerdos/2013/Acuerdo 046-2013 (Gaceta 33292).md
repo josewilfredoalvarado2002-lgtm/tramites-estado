@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 046-2013"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 33292
 gaceta_fecha: "2013-11-30"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33292 (2013-11-30)|La Gaceta 33292]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33292 (2013-11-30) - Convenio Defensa, Fuerzas Armadas e IPM +3|La Gaceta 33292]]"
 paginas: "A. 5 - 7"
 sumario: "Acuerdos Nos.: 044-2013, 045-2013 y 046-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131130-33292/download"
@@ -21,7 +21,7 @@ huella: "035f8fabf7526d90"
 | Tipo de acto | Acuerdo |
 | Número | 046-2013 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33292 (2013-11-30)\|La Gaceta 33292]] del 2013-11-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33292 (2013-11-30) - Convenio Defensa, Fuerzas Armadas e IPM +3\|La Gaceta 33292]] del 2013-11-30 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 044-2013, 045-2013 y 046-2013. |
 

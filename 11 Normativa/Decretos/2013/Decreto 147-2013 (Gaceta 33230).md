@@ -6,12 +6,12 @@ titulo: "DECRETO No. 147-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33230
 gaceta_fecha: "2013-09-16"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33230 (2013-09-16)|La Gaceta 33230]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33230 (2013-09-16) - Contrato vial CA11-El Paraíso, Copán +2|La Gaceta 33230]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto No. 147-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130916-33230/download"
-extraido: "2026-11-15"
-huella: "714b1fc5fbdd734b"
+extraido: "2026-12-28"
+huella: "6a52c921ec81c09d"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 147-2013
@@ -21,11 +21,17 @@ huella: "714b1fc5fbdd734b"
 | Tipo de acto | Decreto |
 | Número | 147-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33230 (2013-09-16)\|La Gaceta 33230]] del 2013-09-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33230 (2013-09-16) - Contrato vial CA11-El Paraíso, Copán +2\|La Gaceta 33230]] del 2013-09-16 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto No. 147-2013. |
 
 ## Texto
+
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que en virtud de la imperante necesidad de efectuar una readecuación de cantidades de obras objeto del contrato, cambios en las obras de drenaje y otras obras orientadas a reducir el riesgo de vulnerabilidad, es necesario efectuar la Modificación No. 4 al Contrato de Construcción de Obras de Mejoramiento y Pavimentación Nueva en el Camino CA11 - San Antonio- El Paraíso, Longitud 21-04 Kilómetros, localizado en los municipios de Florida, San Antonio y El Paraíso, en el departamento de Copán.
+
+CONSIDERANDO: Que de conformidad con el Artículo 205, atribución 19) de la Constitución de la República, es competencia del Congreso Nacional aprobar o improbar los contratos que lleven involucrados exenciones, incentivos y concesiones fiscales, o cualquier otro contrato que haya de producir o prolongar sus efectos al siguiente período de Gobierno de la República.
 
 CONSIDERANDO: Que es potestad del Congreso Nacional, crear, decretar, interpretar, reformar y derogar las leyes, de conformidad al Artículo 205, atribución 1) de la Constitución de la República.
 

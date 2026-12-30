@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0451-ARSA-2024"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36641
 gaceta_fecha: "2024-09-16"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36641 (2024-09-16)|La Gaceta 36641]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36641 (2024-09-16) - Delegaciones (2)|La Gaceta 36641]]"
 paginas: "A. 4 - 12"
 sumario: "Acuerdo No. 0451-ARSA-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240916-36641/download"
@@ -21,7 +21,7 @@ huella: "45b1a72ca82c4a9e"
 | Tipo de acto | Acuerdo |
 | Número | 0451-ARSA-2024 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36641 (2024-09-16)\|La Gaceta 36641]] del 2024-09-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36641 (2024-09-16) - Delegaciones (2)\|La Gaceta 36641]] del 2024-09-16 |
 | Páginas | A. 4 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 0451-ARSA-2024 |
 

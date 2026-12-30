@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 581"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34680
 gaceta_fecha: "2018-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34680 (2018-06-30)|La Gaceta 34680]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34680 (2018-06-30) - Préstamo del BID, Convivencia Ciudadana +2|La Gaceta 34680]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo número: 573, 575Acuerdo Ejecutivo número 581"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180630-34680/download"
@@ -21,7 +21,7 @@ huella: "7aeb068dae13d516"
 | Tipo de acto | Acuerdo |
 | Número | 581 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34680 (2018-06-30)\|La Gaceta 34680]] del 2018-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34680 (2018-06-30) - Préstamo del BID, Convivencia Ciudadana +2\|La Gaceta 34680]] del 2018-06-30 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo número: 573, 575Acuerdo Ejecutivo número 581 |
 

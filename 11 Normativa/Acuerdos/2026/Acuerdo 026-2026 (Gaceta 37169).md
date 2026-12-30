@@ -6,7 +6,7 @@ titulo: "ACUERDO DGMM No. 026-2026"
 emisor: "Dirección General de Marina Mercante (DGMM)"
 gaceta_numero: 37169
 gaceta_fecha: "2026-06-16"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37169 (2026-06-16)|La Gaceta 37169]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37169 (2026-06-16) - Reforma Reglamento Unidad de Auténticas +1|La Gaceta 37169]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo DGMM No. 026-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260616-37169/download"
@@ -21,7 +21,7 @@ huella: "154bf56edaf221bb"
 | Tipo de acto | Acuerdo |
 | Número | 026-2026 |
 | Emisor | Dirección General de Marina Mercante (DGMM) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37169 (2026-06-16)\|La Gaceta 37169]] del 2026-06-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37169 (2026-06-16) - Reforma Reglamento Unidad de Auténticas +1\|La Gaceta 37169]] del 2026-06-16 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo DGMM No. 026-2026 |
 

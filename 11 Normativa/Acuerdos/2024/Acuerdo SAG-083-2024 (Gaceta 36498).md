@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-083-2024"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36498
 gaceta_fecha: "2024-04-02"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36498 (2024-04-02)|La Gaceta 36498]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36498 (2024-04-02) - Delegación en Subsecretario de Caficultura|La Gaceta 36498]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. SAG-083-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240402-36498/download"
@@ -21,7 +21,7 @@ huella: "a7bd11879693ebae"
 | Tipo de acto | Acuerdo |
 | Número | SAG-083-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36498 (2024-04-02)\|La Gaceta 36498]] del 2024-04-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36498 (2024-04-02) - Delegación en Subsecretario de Caficultura\|La Gaceta 36498]] del 2024-04-02 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-083-2024 |
 

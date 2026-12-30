@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 053-DP-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33103
 gaceta_fecha: "2013-04-19"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33103 (2013-04-19)|La Gaceta 33103]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33103 (2013-04-19) - Reglamento de Ayudas Sociales +1|La Gaceta 33103]]"
 paginas: "A. 77 - 80"
 sumario: "PODER EJECUTIVO053-DP-2013 Acuerda: Aprobar el presente “REGLAMENTO INTERNO PARA LA ADMINISTRACIÓN DE FONDOS PARA AYUDAS SOCIALES O DONACIONES Y BECAS DE LA SECRETARÍA DE ESTADO DEL DESPACHO PRESIDENCIAL”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130419-33103/download"
@@ -21,7 +21,7 @@ huella: "387056ab7d4b6310"
 | Tipo de acto | Acuerdo |
 | Número | 053-DP-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33103 (2013-04-19)\|La Gaceta 33103]] del 2013-04-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33103 (2013-04-19) - Reglamento de Ayudas Sociales +1\|La Gaceta 33103]] del 2013-04-19 |
 | Páginas | A. 77 - 80 |
 | Según el sumario de La Gaceta | PODER EJECUTIVO053-DP-2013 Acuerda: Aprobar el presente “REGLAMENTO INTERNO PARA LA ADMINISTRACIÓN DE FONDOS PARA AYUDAS SOCIALES O DONACIONES Y BECAS DE LA SECRETARÍA DE ESTADO DEL DESPACHO PRESIDENCIAL”. |
 

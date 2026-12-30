@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0249"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE OBRAS PÚBLICAS,TRANSPORTE Y VIVIENDA"
 gaceta_numero: 33125
 gaceta_fecha: "2013-05-16"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33125 (2013-05-16)|La Gaceta 33125]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33125 (2013-05-16) - Disposiciones Consejo Consultivo DIGEDEPDI +8|La Gaceta 33125]]"
 paginas: "A. 6 - 9"
 sumario: "Acuerdo No. 0249 y 1465."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130516-33125/download"
@@ -21,7 +21,7 @@ huella: "fea9888190930862"
 | Tipo de acto | Acuerdo |
 | Número | 0249 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE OBRAS PÚBLICAS,TRANSPORTE Y VIVIENDA |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33125 (2013-05-16)\|La Gaceta 33125]] del 2013-05-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33125 (2013-05-16) - Disposiciones Consejo Consultivo DIGEDEPDI +8\|La Gaceta 33125]] del 2013-05-16 |
 | Páginas | A. 6 - 9 |
 | Según el sumario de La Gaceta | Acuerdo No. 0249 y 1465. |
 

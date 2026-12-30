@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33946
 gaceta_fecha: "2016-01-29"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33946 (2016-01-29)|La Gaceta 33946]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33946 (2016-01-29) - Reintegros y licencias de personal +5|La Gaceta 33946]]"
 paginas: "A. 5 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160129-33946/download"
@@ -21,7 +21,7 @@ huella: "c9062b1aa5be9869"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33946 (2016-01-29)\|La Gaceta 33946]] del 2016-01-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33946 (2016-01-29) - Reintegros y licencias de personal +5\|La Gaceta 33946]] del 2016-01-29 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

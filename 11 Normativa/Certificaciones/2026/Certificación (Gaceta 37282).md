@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Universidad Nacional Autónoma de Honduras UNAH"
 gaceta_numero: 37282
 gaceta_fecha: "2026-10-30"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37282 (2026-10-30)|La Gaceta 37282]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37282 (2026-10-30) - Ley contra asociaciones terroristas y maras +3|La Gaceta 37282]]"
 paginas: "A. 33 - 48"
 sumario: "Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261030-37282/download"
@@ -21,7 +21,7 @@ huella: "a8dfa23a100f0d87"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Universidad Nacional Autónoma de Honduras UNAH |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37282 (2026-10-30)\|La Gaceta 37282]] del 2026-10-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37282 (2026-10-30) - Ley contra asociaciones terroristas y maras +3\|La Gaceta 37282]] del 2026-10-30 |
 | Páginas | A. 33 - 48 |
 | Según el sumario de La Gaceta | Certificación |
 

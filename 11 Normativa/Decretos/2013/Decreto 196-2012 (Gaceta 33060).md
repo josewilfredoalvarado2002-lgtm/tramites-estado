@@ -6,7 +6,7 @@ titulo: "DECRETO No. 196-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33060
 gaceta_fecha: "2013-02-25"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33060 (2013-02-25)|La Gaceta 33060]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33060 (2013-02-25) - Contrato supervisión Catacamas-Río Tinto +1|La Gaceta 33060]]"
 paginas: "A. 1 - 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130225-33060/download"
@@ -21,7 +21,7 @@ huella: "3dbdd263d1c718e2"
 | Tipo de acto | Decreto |
 | Número | 196-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33060 (2013-02-25)\|La Gaceta 33060]] del 2013-02-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33060 (2013-02-25) - Contrato supervisión Catacamas-Río Tinto +1\|La Gaceta 33060]] del 2013-02-25 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

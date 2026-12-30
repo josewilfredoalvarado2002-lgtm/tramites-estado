@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-050-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33845
 gaceta_fecha: "2015-09-28"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33845 (2015-09-28)|La Gaceta 33845]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33845 (2015-09-28) - Convenios de salud con fundaciones +8|La Gaceta 33845]]"
 paginas: "A. 31 - 42"
 sumario: "Decretos Ejecutivos Números:PCM-039-2015 y PCM-050-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150928-33845/download"
@@ -21,7 +21,7 @@ huella: "5a1ae96996502edf"
 | Tipo de acto | Decreto |
 | Número | PCM-050-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33845 (2015-09-28)\|La Gaceta 33845]] del 2015-09-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33845 (2015-09-28) - Convenios de salud con fundaciones +8\|La Gaceta 33845]] del 2015-09-28 |
 | Páginas | A. 31 - 42 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números:PCM-039-2015 y PCM-050-2015. |
 

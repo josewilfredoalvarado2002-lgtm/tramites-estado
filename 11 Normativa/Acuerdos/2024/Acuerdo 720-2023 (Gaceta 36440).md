@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 720-2023"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36440
 gaceta_fecha: "2024-01-22"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36440 (2024-01-22)|La Gaceta 36440]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36440 (2024-01-22) - Nombramiento, Consejo Nacional de Inversiones +1|La Gaceta 36440]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo No. 720-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240122-36440/download"
@@ -21,7 +21,7 @@ huella: "ea81fdf613244a4c"
 | Tipo de acto | Acuerdo |
 | Número | 720-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36440 (2024-01-22)\|La Gaceta 36440]] del 2024-01-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36440 (2024-01-22) - Nombramiento, Consejo Nacional de Inversiones +1\|La Gaceta 36440]] del 2024-01-22 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 720-2023 |
 

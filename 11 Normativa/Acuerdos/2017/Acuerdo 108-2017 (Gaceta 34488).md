@@ -5,12 +5,12 @@ numero: "108-2017"
 titulo: "ACUERDO MINISTERIAL No. 108-2017"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34488
-gaceta_fecha: "2017-10-10"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34488 (2017-10-10)|La Gaceta 34488]]"
+gaceta_fecha: "2017-11-10"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34488 (2017-11-10) - Licencias de importación de cebolla +1|La Gaceta 34488]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 110-2017 Acuerdo Ministerial No. 108-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171010-34488/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "15c73780d9bd16d8"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "15c73780d9bd16d8"
 | Tipo de acto | Acuerdo |
 | Número | 108-2017 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34488 (2017-10-10)\|La Gaceta 34488]] del 2017-10-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34488 (2017-11-10) - Licencias de importación de cebolla +1\|La Gaceta 34488]] del 2017-11-10 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 110-2017 Acuerdo Ministerial No. 108-2017 |
 
@@ -69,7 +69,7 @@ Secretario de Estado en el Despacho de Desarrollo Económico DUNIA GRISEL FUENTE
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34488 del 2017-10-10, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171010-34488/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34488 del 2017-11-10, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171010-34488/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

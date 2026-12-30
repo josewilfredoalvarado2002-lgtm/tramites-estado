@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 14-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36817
 gaceta_fecha: "2025-04-16"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36817 (2025-04-16)|La Gaceta 36817]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36817 (2025-04-16) - Nombramiento Comisionado Presidente, IHTT +2|La Gaceta 36817]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ejecutivos Nos. 13-2025, 14-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250416-36817/download"
@@ -21,7 +21,7 @@ huella: "a72eee499a9389d4"
 | Tipo de acto | Acuerdo |
 | Número | 14-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36817 (2025-04-16)\|La Gaceta 36817]] del 2025-04-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36817 (2025-04-16) - Nombramiento Comisionado Presidente, IHTT +2\|La Gaceta 36817]] del 2025-04-16 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 13-2025, 14-2025 |
 

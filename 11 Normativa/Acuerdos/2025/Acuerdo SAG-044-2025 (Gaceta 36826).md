@@ -6,12 +6,12 @@ titulo: "ACUERDO No. SAG-044-2025"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36826
 gaceta_fecha: "2025-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36826 (2025-04-30)|La Gaceta 36826]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36826 (2025-04-30) - Marco Macro Fiscal 2026-2029 +4|La Gaceta 36826]]"
 paginas: "A. 12"
 sumario: "Acuerdos Nos. SAG-020-2025, SAG-022-2025, SAG-044-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250430-36826/download"
-extraido: "2026-11-14"
-huella: "eb3d4ea2188b44ed"
+extraido: "2026-12-28"
+huella: "60fb249ba5fdd535"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. SAG-044-2025
@@ -21,7 +21,7 @@ huella: "eb3d4ea2188b44ed"
 | Tipo de acto | Acuerdo |
 | Número | SAG-044-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36826 (2025-04-30)\|La Gaceta 36826]] del 2025-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36826 (2025-04-30) - Marco Macro Fiscal 2026-2029 +4\|La Gaceta 36826]] del 2025-04-30 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SAG-020-2025, SAG-022-2025, SAG-044-2025 |
 
@@ -54,6 +54,10 @@ TERCERO: El presente Acuerdo es de ejecución inmediata y deberá ser publicado 
 CÚMPLASE Y COMUNÍQUESE.
 
 ING. JOSE ANGEL ACOSTA ZAVALA SECRETARIO DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA, POR LEY
+
+ACUERDO DE DELEGACION No. SAG-020-2025
+
+ABG. ROGER EMILIO MEDINA ORELLANA SECRETARIO GENERAL
 
 ## Fuente
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. CSJ-02-2021"
 emisor: "Corte Suprema de Justicia"
 gaceta_numero: 35686
 gaceta_fecha: "2021-08-13"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35686 (2021-08-13)|La Gaceta 35686]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35686 (2021-08-13) - Reglamento para el Pago de Información +4|La Gaceta 35686]]"
 paginas: "A. 12 - 15"
 sumario: "Acuerdo No. CSJ-02-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210813-35686/download"
@@ -21,7 +21,7 @@ huella: "e9a8d08310abcec2"
 | Tipo de acto | Acuerdo |
 | Número | CSJ-02-2021 |
 | Emisor | Corte Suprema de Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35686 (2021-08-13)\|La Gaceta 35686]] del 2021-08-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35686 (2021-08-13) - Reglamento para el Pago de Información +4\|La Gaceta 35686]] del 2021-08-13 |
 | Páginas | A. 12 - 15 |
 | Según el sumario de La Gaceta | Acuerdo No. CSJ-02-2021 |
 

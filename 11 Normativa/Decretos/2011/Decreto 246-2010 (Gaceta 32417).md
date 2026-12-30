@@ -6,7 +6,7 @@ titulo: "DECRETO No. 246-2010"
 emisor: "Poder Legislativo"
 gaceta_numero: 32417
 gaceta_fecha: "2011-01-15"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32417 (2011-01-15)|La Gaceta 32417]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32417 (2011-01-15) - Ley de Órganos Jurisdiccionales +1|La Gaceta 32417]]"
 paginas: "A. 1"
 sumario: "Decreto No.: 246-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110115-32417-2/download"
@@ -21,7 +21,7 @@ huella: "1d76878a9c73cd92"
 | Tipo de acto | Decreto |
 | Número | 246-2010 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32417 (2011-01-15)\|La Gaceta 32417]] del 2011-01-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32417 (2011-01-15) - Ley de Órganos Jurisdiccionales +1\|La Gaceta 32417]] del 2011-01-15 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Decreto No.: 246-2010. |
 

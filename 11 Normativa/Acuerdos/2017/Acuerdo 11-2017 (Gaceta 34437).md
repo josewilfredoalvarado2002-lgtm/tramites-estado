@@ -6,7 +6,7 @@ titulo: "ACUERDO COPRISAO No. 11-2017"
 emisor: "COPRISAO"
 gaceta_numero: 34437
 gaceta_fecha: "2017-09-07"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34437 (2017-09-07)|La Gaceta 34437]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34437 (2017-09-07) - Administración de aeródromos por la AHAC +4|La Gaceta 34437]]"
 paginas: "A. 5 - 7"
 sumario: "Acuerdos Nos. 10-2017, 11-2017, 12-2017,13-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170907-34437/download"
@@ -21,7 +21,7 @@ huella: "d3b91e4a51bc2527"
 | Tipo de acto | Acuerdo |
 | Número | 11-2017 |
 | Emisor | COPRISAO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34437 (2017-09-07)\|La Gaceta 34437]] del 2017-09-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34437 (2017-09-07) - Administración de aeródromos por la AHAC +4\|La Gaceta 34437]] del 2017-09-07 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 10-2017, 11-2017, 12-2017,13-2017 |
 

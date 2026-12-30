@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 41-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36483
 gaceta_fecha: "2024-03-12"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36483 (2024-03-12)|La Gaceta 36483]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36483 (2024-03-12) - Nombramientos y cancelaciones (16)|La Gaceta 36483]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdos Ejecutivos Nos. 17-2024, 182024, 35-2024, 38-2024, 41-2024, 42-2024, 45-2024, 51-2024, 52-2024, 64-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240312-36483/download"
@@ -21,7 +21,7 @@ huella: "cd81a5e574a485b7"
 | Tipo de acto | Acuerdo |
 | Número | 41-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36483 (2024-03-12)\|La Gaceta 36483]] del 2024-03-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36483 (2024-03-12) - Nombramientos y cancelaciones (16)\|La Gaceta 36483]] del 2024-03-12 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 17-2024, 182024, 35-2024, 38-2024, 41-2024, 42-2024, 45-2024, 51-2024, 52-2024, 64-2024 |
 

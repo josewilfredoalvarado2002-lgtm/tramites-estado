@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34091
 gaceta_fecha: "2016-07-21"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34091 (2016-07-21)|La Gaceta 34091]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34091 (2016-07-21) - Reforma Ley Marco de Protección Social +3|La Gaceta 34091]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160721-34091/download"
@@ -21,7 +21,7 @@ huella: "c3098a0eb466326e"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34091 (2016-07-21)\|La Gaceta 34091]] del 2016-07-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34091 (2016-07-21) - Reforma Ley Marco de Protección Social +3\|La Gaceta 34091]] del 2016-07-21 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

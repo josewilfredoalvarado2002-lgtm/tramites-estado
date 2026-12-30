@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO-001-2019"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 34874
 gaceta_fecha: "2019-02-18"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34874 (2019-02-18)|La Gaceta 34874]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34874 (2019-02-18) - Gastos de representación 2019 +1|La Gaceta 34874]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo número 001-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190218-34874/download"
@@ -21,7 +21,7 @@ huella: "7fbd139722d98ad4"
 | Tipo de acto | Acuerdo |
 | Número | 001-2019 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34874 (2019-02-18)\|La Gaceta 34874]] del 2019-02-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34874 (2019-02-18) - Gastos de representación 2019 +1\|La Gaceta 34874]] del 2019-02-18 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo número 001-2019 |
 

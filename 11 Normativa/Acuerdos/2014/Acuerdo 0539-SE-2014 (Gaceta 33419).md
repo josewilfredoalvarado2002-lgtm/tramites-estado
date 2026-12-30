@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 0539-SE-2014"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33419
 gaceta_fecha: "2014-05-06"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33419 (2014-05-06)|La Gaceta 33419]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33419 (2014-05-06) - Resoluciones de Educación +2|La Gaceta 33419]]"
 paginas: "A. 25 - 26"
 sumario: "Acuerdos Nos. 0487-SE-2014, Acuerdos Ministeriales Nos.: 0538-SE-2014 y 0539-SE-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140506-33419/download"
@@ -21,7 +21,7 @@ huella: "91dabe54b02abb62"
 | Tipo de acto | Acuerdo |
 | Número | 0539-SE-2014 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33419 (2014-05-06)\|La Gaceta 33419]] del 2014-05-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33419 (2014-05-06) - Resoluciones de Educación +2\|La Gaceta 33419]] del 2014-05-06 |
 | Páginas | A. 25 - 26 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 0487-SE-2014, Acuerdos Ministeriales Nos.: 0538-SE-2014 y 0539-SE-2014. |
 

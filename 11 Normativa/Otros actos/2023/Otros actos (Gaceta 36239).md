@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Acuerdo 0003"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE (SIT)"
 gaceta_numero: 36239
 gaceta_fecha: "2023-05-27"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36239 (2023-05-27)|La Gaceta 36239]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36239 (2023-05-27) - Bancos de Préstamo, Las Lomas-El Jicarito|La Gaceta 36239]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo 0003"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230527-36239/download"
-extraido: "2026-11-14"
-huella: "d84986647ebd96ff"
+extraido: "2026-12-28"
+huella: "71099ca64066db0f"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo 0003
@@ -21,13 +21,13 @@ huella: "d84986647ebd96ff"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE (SIT) |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36239 (2023-05-27)\|La Gaceta 36239]] del 2023-05-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36239 (2023-05-27) - Bancos de Préstamo, Las Lomas-El Jicarito\|La Gaceta 36239]] del 2023-05-27 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo 0003 |
 
 ## Texto
 
-en los Despachos de Infraestructura y Transporte (SIT)
+Secretaría de Estado en los Despachos de Infraestructura y Transporte (SIT)
 
 ACUERDO 0003
 

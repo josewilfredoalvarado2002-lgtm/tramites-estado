@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1001-12"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 32810
 gaceta_fecha: "2012-05-03"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32810 (2012-05-03)|La Gaceta 32810]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32810 (2012-05-03) - Indultos +5|La Gaceta 32810]]"
 paginas: "A. 5 - 20"
 sumario: "Acuerdo No. 1001-12."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120503-32810/download"
@@ -21,7 +21,7 @@ huella: "e952367a56e2f4e7"
 | Tipo de acto | Acuerdo |
 | Número | 1001-12 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32810 (2012-05-03)\|La Gaceta 32810]] del 2012-05-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32810 (2012-05-03) - Indultos +5\|La Gaceta 32810]] del 2012-05-03 |
 | Páginas | A. 5 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 1001-12. |
 

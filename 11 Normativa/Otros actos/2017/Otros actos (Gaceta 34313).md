@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34313
 gaceta_fecha: "2017-04-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34313 (2017-04-11)|La Gaceta 34313]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34313 (2017-04-11) - Bancos de materiales, COVIHONDURAS +2|La Gaceta 34313]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170411-34313/download"
-extraido: "2026-11-15"
-huella: "598f8681abe3502f"
+extraido: "2026-12-28"
+huella: "077a6c3b6a359141"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,13 +21,21 @@ huella: "598f8681abe3502f"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34313 (2017-04-11)\|La Gaceta 34313]] del 2017-04-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34313 (2017-04-11) - Bancos de materiales, COVIHONDURAS +2\|La Gaceta 34313]] del 2017-04-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
 
 Secretaría de Infraestructura y Servicios Públicos
+
+ACUERDO 0119
+
+17 de marzo del 2017
+
+EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE INFRAFSTRUCTURA Y SERVICIOS PÚBLICOS (INSEP) Y COORDINADOR DEL GABINETE SECTORIAL DE INFRAESTRUCTURA PRODUCTIVA, POR LEY
+
+CONSIDERANDO: Que mediante Decreto Legislativo No. 58-2011, publicado en el Diario Oficial La Gaceta en fecha 13 de julio 2011, fue aprobada la Ley Especial para la Simplificación de los Procedimientos de Inversión en Infraestructura Pública, la cual tiene por objeto simplificar y agilizar los procedimientos de ejecución de proyectos de infraestructura pública, con el propósito de generar empleo y lograr mayor crecimiento económico a través de la modernización de la infraestructura nacional, las normas y procedimientos establecidos en esta Ley serán aplicables a las unidades ejecutoras de la Administración Pública Centralizada y Descentralizada a cargo de proyectos de infraestructura pública de cualquier naturaleza.
 
 CONSIDERANDO: Que el artículo 22 de la Ley Especial para la Simplificación de los Procedimientos de Inversión en Infraestructura Pública, establece que los dueños de terrenos continuos o cercanos a cualquier obra de infraestructura pública, cuyos predios hayan sido identificados por la respectiva unidad ejecutora a cargo del proyecto como idóneos para servir como bancos de materiales, están obligados a facilitar y permitir la extracción de todo el material que sea necesario para la apertura, construcción, mantenimiento del proyecto, sin costo alguno para el Estado o sus contratistas, previa notificación al propietario.
 

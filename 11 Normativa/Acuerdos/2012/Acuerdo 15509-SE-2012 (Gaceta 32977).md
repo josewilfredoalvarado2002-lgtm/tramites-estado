@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 15509-SE-2012"
 emisor: "Secretaría de Educación"
 gaceta_numero: 32977
 gaceta_fecha: "2012-11-17"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32977 (2012-11-17)|La Gaceta 32977]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32977 (2012-11-17) - Reglamento de Alimentación Escolar +1|La Gaceta 32977]]"
 paginas: "A. 6 - 16"
 sumario: "Acuerdo Número 15509-SE-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121117-32977/download"
@@ -21,7 +21,7 @@ huella: "82e3ab71e733de2f"
 | Tipo de acto | Acuerdo |
 | Número | 15509-SE-2012 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32977 (2012-11-17)\|La Gaceta 32977]] del 2012-11-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32977 (2012-11-17) - Reglamento de Alimentación Escolar +1\|La Gaceta 32977]] del 2012-11-17 |
 | Páginas | A. 6 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Número 15509-SE-2012. |
 

@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34202
 gaceta_fecha: "2016-12-02"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34202 (2016-12-02)|La Gaceta 34202]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34202 (2016-12-02) - Bancos de materiales, COVIHONDURAS +1|La Gaceta 34202]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161202-34202/download"
-extraido: "2026-11-15"
-huella: "754e5d8605c66cf6"
+extraido: "2026-12-28"
+huella: "7cc644b8830a3886"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,13 +21,23 @@ huella: "754e5d8605c66cf6"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34202 (2016-12-02)\|La Gaceta 34202]] del 2016-12-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34202 (2016-12-02) - Bancos de materiales, COVIHONDURAS +1\|La Gaceta 34202]] del 2016-12-02 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
 
-Secretaría de Infraestructura y Servicios Públicos unidad ejecutora, a cargo del proyecto como idóneos para servir como bancos de materiales, están obligados a facilitar y permitir la extracción de todo el material que sea necesario para la apertura, construcción, mantenimiento del proyecto, sin costo alguno para el Estado o sus contratistas, previa notificación al propietario.
+Secretaría de Infraestructura y Servicios Públicos
+
+ACUERDO 00418
+
+28 de octubre del 2016
+
+EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS (INSEP) Y COORDINADOR DEL GABINETE SECTORIAL DE INFRAESTRUCTURA PRODUCTIVA
+
+CONSIDERANDO: Que mediante Decreto Legislativo No. 58-2011, publicado en el Diario Oficial La Gaceta en fecha 13 de julio 2011, fue aprobada la Ley Especial para la Simplificación de los Procedimientos de Inversión en Infraestructura Pública, la cual tiene por objeto simplificar y agilizar los procedimientos de ejecución de proyectos de infraestructura pública, con el propósito de generar empleo y lograr mayor crecimiento económico a través de la modernización de la infraestructura nacional, las normas y procedimientos establecidos en esta Ley serán aplicables a las unidades ejecutoras de la Administración Pública. Centralizada y Descentralizada a cargo de proyectos de infraestructura pública de cualquier naturaleza.
+
+CONSIDERANDO: Que el artículo 22 de la Ley Especial para la Simplificación de los Procedimientos de Inversión en Infraestructura Pública, establece que los dueños de terrenos continuos o cercanos a cualquier obra de infraestructura pública, cuyos. predios hayan sido identificados por la respectiva unidad ejecutora, a cargo del proyecto como idóneos para servir como bancos de materiales, están obligados a facilitar y permitir la extracción de todo el material que sea necesario para la apertura, construcción, mantenimiento del proyecto, sin costo alguno para el Estado o sus contratistas, previa notificación al propietario.
 
 CONSIDERANDO: Que de conformidad al Artículo 24 de la Ley Especial para la Simplif icación, de los Procedimientos de Inversión en Infraestructura Pública, para que el Estado realic el aprovechamiento racional de los materiales requeridos, la Secretaría de Estado en los Despachos de Infraestructura y Servicios Públicos (INSEP) podrá otorgar autorizaciones a los órganos estatales, encargados de la ejecución de los diferentes proyectos de infraestructura pública y/o a las empresas constructoras por dichos órganos ejecutores, para procedan a la extracción y acarreo de los materiales, de conformidad con los respectivos contratos de obra pública.
 

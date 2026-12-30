@@ -2,32 +2,34 @@
 tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "152-2017"
-titulo: "Según el sumario de La Gaceta: Acuerdo No. 152-2017"
-emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA"
+titulo: "ACUERDO No. 152-2017"
+emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 34383
 gaceta_fecha: "2017-07-06"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34383 (2017-07-06)|La Gaceta 34383]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34383 (2017-07-06) - Arrendamiento de terreno salino, SAG 78-2017|La Gaceta 34383]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 152-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170706-34383/download"
-extraido: "2026-11-15"
-huella: "79f1cc7e76b37552"
+extraido: "2026-12-28"
+huella: "ee2ac8bff51287f4"
 ---
 <!-- portal:inicio -->
-# Según el sumario de La Gaceta: Acuerdo No. 152-2017
+# ACUERDO No. 152-2017
 
 | Dato | Valor |
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 152-2017 |
-| Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34383 (2017-07-06)\|La Gaceta 34383]] del 2017-07-06 |
+| Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34383 (2017-07-06) - Arrendamiento de terreno salino, SAG 78-2017\|La Gaceta 34383]] del 2017-07-06 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 152-2017 |
 
 ## Texto
 
-en los Despachos de Agricultura y Ganadería Tegucigalpa, M.D.C., 02 May. 2017 EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA
+Tegucigalpa, M.D.C., 02 May. 2017
+
+EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA
 
 CONSIDERANDO: Que mediante Acuerdo Ejecutivo Número 229 del 4 de julio de 1991, la responsabilidad sobre el manejo y la legislación de los Playones del Golfo de Fonseca, destinados al cultivo de camarón, pasa a ser competencia de la Dirección General de Pesca y Acuicultura, dependiente de la Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG), la cual, asumirá las funciones normativas de fomento y protección del recurso pesquero, marítimo y continental, así como las funciones correspondientes a la Acuicultura, Investigación y Política Pesquera en General.
 

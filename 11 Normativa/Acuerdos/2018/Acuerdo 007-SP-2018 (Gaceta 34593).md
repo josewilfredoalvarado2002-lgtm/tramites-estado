@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 007-SP-2018"
 emisor: "Presidencia"
 gaceta_numero: 34593
 gaceta_fecha: "2018-03-15"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34593 (2018-03-15)|La Gaceta 34593]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34593 (2018-03-15) - Derogación de delegación +3|La Gaceta 34593]]"
 paginas: "A. 1"
 sumario: "Acuerdo número 007-SP-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180315-34593/download"
@@ -21,7 +21,7 @@ huella: "12dc11b8064ed340"
 | Tipo de acto | Acuerdo |
 | Número | 007-SP-2018 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34593 (2018-03-15)\|La Gaceta 34593]] del 2018-03-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34593 (2018-03-15) - Derogación de delegación +3\|La Gaceta 34593]] del 2018-03-15 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo número 007-SP-2018 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 349-2022"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35957
 gaceta_fecha: "2022-06-23"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35957 (2022-06-23)|La Gaceta 35957]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35957 (2022-06-23) - Reglamento Disposiciones del Presupuesto|La Gaceta 35957]]"
 paginas: "A. 1 - 60"
 sumario: "Acuerdo Ejecutivo No. 349-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220623-35957/download"
@@ -21,7 +21,7 @@ huella: "3192711d8b0af5b7"
 | Tipo de acto | Acuerdo |
 | Número | 349-2022 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35957 (2022-06-23)\|La Gaceta 35957]] del 2022-06-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35957 (2022-06-23) - Reglamento Disposiciones del Presupuesto\|La Gaceta 35957]] del 2022-06-23 |
 | Páginas | A. 1 - 60 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 349-2022 |
 

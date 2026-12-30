@@ -6,7 +6,7 @@ titulo: "DECRETO No. 125-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35114
 gaceta_fecha: "2019-12-03"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35114 (2019-12-03)|La Gaceta 35114]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35114 (2019-12-03) - Exención de impuesto a energía eléctrica +3|La Gaceta 35114]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 125-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191203-35114/download"
@@ -21,7 +21,7 @@ huella: "afdf58c3c200dc3f"
 | Tipo de acto | Decreto |
 | Número | 125-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35114 (2019-12-03)\|La Gaceta 35114]] del 2019-12-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35114 (2019-12-03) - Exención de impuesto a energía eléctrica +3\|La Gaceta 35114]] del 2019-12-03 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 125-2019 |
 

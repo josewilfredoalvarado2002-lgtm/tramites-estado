@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 008-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE SIT"
 gaceta_numero: 36319
 gaceta_fecha: "2023-08-28"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36319 (2023-08-28)|La Gaceta 36319]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36319 (2023-08-28) - Banco de Préstamo, Naco-La Entrada +1|La Gaceta 36319]]"
 paginas: "A. 1 - 9"
 sumario: "Acuerdo Ministerial No. 008-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230828-36319/download"
@@ -21,7 +21,7 @@ huella: "51c44ea8c303553b"
 | Tipo de acto | Acuerdo |
 | Número | 008-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE SIT |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36319 (2023-08-28)\|La Gaceta 36319]] del 2023-08-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36319 (2023-08-28) - Banco de Préstamo, Naco-La Entrada +1\|La Gaceta 36319]] del 2023-08-28 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 008-2023 |
 

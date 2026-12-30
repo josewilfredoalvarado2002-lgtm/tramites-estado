@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN NÚMERO 057-2018.- DEL PUNTO"
 emisor: "PATRONATO NACIONAL DE LA INFANCIA (PANI)"
 gaceta_numero: 34853
 gaceta_fecha: "2019-01-24"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34853 (2019-01-24)|La Gaceta 34853]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34853 (2019-01-24) - Reglamento Ley Orgánica del PANI +5|La Gaceta 34853]]"
 paginas: "A. 8"
 sumario: "Reglamento de la Ley Orgánica del Patronato Nacional de la Infancia (PANI)Resolución número 057-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190124-34853/download"
@@ -21,7 +21,7 @@ huella: "6c70a19c5d71bef0"
 | Tipo de acto | Resolución |
 | Número | 057-2018 |
 | Emisor | PATRONATO NACIONAL DE LA INFANCIA (PANI) |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34853 (2019-01-24)\|La Gaceta 34853]] del 2019-01-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34853 (2019-01-24) - Reglamento Ley Orgánica del PANI +5\|La Gaceta 34853]] del 2019-01-24 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Reglamento de la Ley Orgánica del Patronato Nacional de la Infancia (PANI)Resolución número 057-2018. |
 

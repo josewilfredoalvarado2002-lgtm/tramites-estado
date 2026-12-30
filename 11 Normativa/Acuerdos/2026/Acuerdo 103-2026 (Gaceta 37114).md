@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 103-2026"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 37114
 gaceta_fecha: "2026-04-10"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37114 (2026-04-10)|La Gaceta 37114]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37114 (2026-04-10) - Delegación, Consejo Nacional de Educación +3|La Gaceta 37114]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo No. SETRASS-188-2026 Acuerdos Ejecutivos No. 102-2026,103-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260410-37114/download"
@@ -21,7 +21,7 @@ huella: "ef7001148fc08a5a"
 | Tipo de acto | Acuerdo |
 | Número | 103-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37114 (2026-04-10)\|La Gaceta 37114]] del 2026-04-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37114 (2026-04-10) - Delegación, Consejo Nacional de Educación +3\|La Gaceta 37114]] del 2026-04-10 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. SETRASS-188-2026 Acuerdos Ejecutivos No. 102-2026,103-2026 |
 

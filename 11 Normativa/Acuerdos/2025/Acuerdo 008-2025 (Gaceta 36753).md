@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 008-2025"
 emisor: "UNIDAD ESPECIAL DE PROTECCIÓN"
 gaceta_numero: 36753
 gaceta_fecha: "2025-01-30"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36753 (2025-01-30)|La Gaceta 36753]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36753 (2025-01-30) - Reglamento Protección Especial Funcionarios +3|La Gaceta 36753]]"
 paginas: "A. 14 - 20"
 sumario: "Acuerdos Nos. 007-2025, 008-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250130-36753/download"
@@ -21,7 +21,7 @@ huella: "9f0c1412262d959d"
 | Tipo de acto | Acuerdo |
 | Número | 008-2025 |
 | Emisor | UNIDAD ESPECIAL DE PROTECCIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36753 (2025-01-30)\|La Gaceta 36753]] del 2025-01-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36753 (2025-01-30) - Reglamento Protección Especial Funcionarios +3\|La Gaceta 36753]] del 2025-01-30 |
 | Páginas | A. 14 - 20 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 007-2025, 008-2025 |
 

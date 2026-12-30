@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 67-2024"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG)"
 gaceta_numero: 36467
 gaceta_fecha: "2024-02-22"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36467 (2024-02-22)|La Gaceta 36467]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36467 (2024-02-22) - Periodo de veda pesquera +1|La Gaceta 36467]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 67-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240222-36467/download"
@@ -21,7 +21,7 @@ huella: "7470ede2737f9de7"
 | Tipo de acto | Acuerdo |
 | Número | 67-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36467 (2024-02-22)\|La Gaceta 36467]] del 2024-02-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36467 (2024-02-22) - Periodo de veda pesquera +1\|La Gaceta 36467]] del 2024-02-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 67-2024 |
 

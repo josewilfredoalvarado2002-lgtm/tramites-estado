@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 080-SJDDHH-2011"
 emisor: "Secretaría de Estado en Humanos"
 gaceta_numero: 32794
 gaceta_fecha: "2012-04-12"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32794 (2012-04-12)|La Gaceta 32794]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32794 (2012-04-12) - Indultos +8|La Gaceta 32794]]"
 paginas: "A. 25 - 32"
 sumario: "Acuerdos Ejecutivos Nos. 001-SJDDHH-2012,002-SJDDHH-2012, 95-SJDDHH-2011,003-SJDDHH-2012, 004-SJDDHH-2012,77-SJDDHH-2011, 079-SJDDHH-2011,080-SJDDHH-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120412-32794/download"
@@ -21,7 +21,7 @@ huella: "63b5276da38378a3"
 | Tipo de acto | Acuerdo |
 | Número | 080-SJDDHH-2011 |
 | Emisor | Secretaría de Estado en Humanos |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32794 (2012-04-12)\|La Gaceta 32794]] del 2012-04-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32794 (2012-04-12) - Indultos +8\|La Gaceta 32794]] del 2012-04-12 |
 | Páginas | A. 25 - 32 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 001-SJDDHH-2012,002-SJDDHH-2012, 95-SJDDHH-2011,003-SJDDHH-2012, 004-SJDDHH-2012,77-SJDDHH-2011, 079-SJDDHH-2011,080-SJDDHH-2011. |
 

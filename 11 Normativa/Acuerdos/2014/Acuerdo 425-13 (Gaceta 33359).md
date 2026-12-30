@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 425-13"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33359
 gaceta_fecha: "2014-02-19"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33359 (2014-02-19)|La Gaceta 33359]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33359 (2014-02-19) - Reforma Ley del Consejo de la Judicatura +2|La Gaceta 33359]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. 425-13."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140219-33359/download"
@@ -21,7 +21,7 @@ huella: "3b9520404a89663d"
 | Tipo de acto | Acuerdo |
 | Número | 425-13 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33359 (2014-02-19)\|La Gaceta 33359]] del 2014-02-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33359 (2014-02-19) - Reforma Ley del Consejo de la Judicatura +2\|La Gaceta 33359]] del 2014-02-19 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 425-13. |
 

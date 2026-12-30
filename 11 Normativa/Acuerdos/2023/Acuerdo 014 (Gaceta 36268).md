@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. 014"
 emisor: "Alcaldía Municipal del Distrito Central"
 gaceta_numero: 36268
 gaceta_fecha: "2023-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36268 (2023-06-29)|La Gaceta 36268]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36268 (2023-06-29) - Prevención de incendios, Distrito Central +2|La Gaceta 36268]]"
 paginas: "A. 3 - 4"
 sumario: "Certificación, Acuerdo No. 014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230629-36268/download"
@@ -21,7 +21,7 @@ huella: "515bb5bad58dc8b6"
 | Tipo de acto | Acuerdo |
 | Número | 014 |
 | Emisor | Alcaldía Municipal del Distrito Central |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36268 (2023-06-29)\|La Gaceta 36268]] del 2023-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36268 (2023-06-29) - Prevención de incendios, Distrito Central +2\|La Gaceta 36268]] del 2023-06-29 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo No. 014 |
 

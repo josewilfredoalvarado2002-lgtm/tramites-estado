@@ -6,12 +6,12 @@ titulo: "Según el sumario de La Gaceta: Acuerdos CREE-074, CREE-075, CREE-076, 
 emisor: "COMISIÓN REGULADORA DE ENERGIA ELÉCTRICA CREE"
 gaceta_numero: 35302
 gaceta_fecha: "2020-07-03"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35302 (2020-07-03)|La Gaceta 35302]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35302 (2020-07-03) - Reforma Resolución CREE-009|La Gaceta 35302]]"
 paginas: "A. 1 - 144"
 sumario: "Acuerdos CREE-074, CREE-075, CREE-076, CREE-077"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200703-35302/download"
-extraido: "2026-11-14"
-huella: "05bc61c05d332806"
+extraido: "2026-12-28"
+huella: "fb5f6d8b1f880445"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdos CREE-074, CREE-075, CREE-076, CREE-077
@@ -21,15 +21,13 @@ huella: "05bc61c05d332806"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | COMISIÓN REGULADORA DE ENERGIA ELÉCTRICA CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35302 (2020-07-03)\|La Gaceta 35302]] del 2020-07-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35302 (2020-07-03) - Reforma Resolución CREE-009\|La Gaceta 35302]] del 2020-07-03 |
 | Páginas | A. 1 - 144 |
 | Según el sumario de La Gaceta | Acuerdos CREE-074, CREE-075, CREE-076, CREE-077 |
 
 ## Texto
 
-Energía Eléctrica
-
-CREE
+Comisión Reguladora de Energía Eléctrica CREE
 
 ACUERDO CREE - 074 COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA. TEGUCIGALPA, MUNICIPIO DE DISTRITO CENTRAL, A LOS TREINTA DÍAS DE JUNIO DE DOS MIL VEINTE.
 
@@ -37,7 +35,7 @@ RESULTANDO
 
 Que desde el año 2019 la Comisión Reguladora de Energía Eléctrica ha llevado a cabo un proceso de revisión integral para la mejora del Reglamento de la Ley General de la Industria Eléctrica, aprobado mediante Resolución CREE-009 de fecha 11 de noviembre de 2015 y publicado en fecha 18 de noviembre de ese mismo año en el Diario Oficial “La Gaceta”.
 
-Que durante el período de tiempo comprendido entre el 8 y el 30 de abril de 2020 se llevó a cabo la consulta pública denominada “Incorporación de elementos normativos relacionados a Consumidores Calificados y Comercializadores en el Reglamento de la Ley General de la Industria Eléctrica y el Reglamento de Operación del Sistema y Administración del Mercado Mayorista”, y que por medio de esta consulta, además Sección A Decretos y Acuerdos COMISIÓN REGULADORA DE ENERGIA ELÉCTRICA CREE Acuerdos CREE-074, CREE-075, CREE-076, CREE-077 A. 1-144 de la modificación de varios artículos del Reglamento a la Ley General de la Industria Eléctrica, se propuso la modificación del Artículo 6, 7 y 8 del Reglamento de Operación del Sistema y Administración del Mercado Mayorista.
+Que durante el período de tiempo comprendido entre el 8 y el 30 de abril de 2020 se llevó a cabo la consulta pública denominada “Incorporación de elementos normativos relacionados a Consumidores Calificados y Comercializadores en el Reglamento de la Ley General de la Industria Eléctrica y el Reglamento de Operación del Sistema y Administración del Mercado Mayorista”, y que por medio de esta consulta, además SUMARIO Sección A Decretos y Acuerdos COMISIÓN REGULADORA DE ENERGIA ELÉCTRICA CREE Acuerdos CREE-074, CREE-075, CREE-076, CREE-077 A. 1-144 de la modificación de varios artículos del Reglamento a la Ley General de la Industria Eléctrica, se propuso la modificación del Artículo 6, 7 y 8 del Reglamento de Operación del Sistema y Administración del Mercado Mayorista.
 
 Que como resultado de este proceso de consulta pública se identificó oportunidades de mejora en el Reglamento de la Ley General de la Industria Eléctrica con el fin de introducir los siguientes elementos regulatorios: la impugnación y recursos sobre las decisiones del ODS; el procedimiento para exigir información; el Procedimiento Sancionatorio; los usuarios autoproductores; las Empresas Comercializadoras; al mecanismo de licitación para la expansión de la red de transmisión y la regulación de las licitaciones públicas internacionales para la compra de energía y potencia firme.
 

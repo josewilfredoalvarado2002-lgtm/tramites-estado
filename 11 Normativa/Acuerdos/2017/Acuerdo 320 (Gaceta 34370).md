@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 320"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34370
 gaceta_fecha: "2017-06-21"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34370 (2017-06-21)|La Gaceta 34370]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34370 (2017-06-21) - Delegaciones (2)|La Gaceta 34370]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdos números: 319, 320"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170621-34370/download"
@@ -21,7 +21,7 @@ huella: "497752da842dde6c"
 | Tipo de acto | Acuerdo |
 | Número | 320 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34370 (2017-06-21)\|La Gaceta 34370]] del 2017-06-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34370 (2017-06-21) - Delegaciones (2)\|La Gaceta 34370]] del 2017-06-21 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdos números: 319, 320 |
 

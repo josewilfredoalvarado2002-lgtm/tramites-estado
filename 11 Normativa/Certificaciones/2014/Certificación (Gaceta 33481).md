@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33481
 gaceta_fecha: "2014-07-17"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33481 (2014-07-17)|La Gaceta 33481]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33481 (2014-07-17) - Retiro por Baja Honrosa de militares +2|La Gaceta 33481]]"
 paginas: "A. 2 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140717-33481/download"
@@ -21,7 +21,7 @@ huella: "a6571f79c9f0fe39"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33481 (2014-07-17)\|La Gaceta 33481]] del 2014-07-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33481 (2014-07-17) - Retiro por Baja Honrosa de militares +2\|La Gaceta 33481]] del 2014-07-17 |
 | Páginas | A. 2 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

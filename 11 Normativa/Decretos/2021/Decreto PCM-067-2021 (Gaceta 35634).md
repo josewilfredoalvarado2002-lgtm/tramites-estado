@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-067-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35634
 gaceta_fecha: "2021-06-21"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35634 (2021-06-21)|La Gaceta 35634]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35634 (2021-06-21) - Sector agropecuario, prioridad nacional +3|La Gaceta 35634]]"
 paginas: "A. 1 - 9"
 sumario: "Decreto Ejecutivo número PCM-067-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210621-35634/download"
@@ -21,7 +21,7 @@ huella: "3c1f7afc32f02979"
 | Tipo de acto | Decreto |
 | Número | PCM-067-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35634 (2021-06-21)\|La Gaceta 35634]] del 2021-06-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35634 (2021-06-21) - Sector agropecuario, prioridad nacional +3\|La Gaceta 35634]] del 2021-06-21 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-067-2021 |
 

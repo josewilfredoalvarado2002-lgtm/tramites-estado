@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 498-2016"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACION Y DESCENTRALIZACIÓN"
 gaceta_numero: 34343
 gaceta_fecha: "2017-05-20"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34343 (2017-05-20)|La Gaceta 34343]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34343 (2017-05-20) - Comisión de Evaluación de licitación +5|La Gaceta 34343]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos. 466-2016, 498-2016, 507-2016, 511-2016, 590-A-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170520-34343/download"
@@ -21,7 +21,7 @@ huella: "166e55e9445fc733"
 | Tipo de acto | Acuerdo |
 | Número | 498-2016 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACION Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34343 (2017-05-20)\|La Gaceta 34343]] del 2017-05-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34343 (2017-05-20) - Comisión de Evaluación de licitación +5\|La Gaceta 34343]] del 2017-05-20 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 466-2016, 498-2016, 507-2016, 511-2016, 590-A-2016 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DNII-004-2021"
 emisor: "No consta en la fuente"
 gaceta_numero: 35647
 gaceta_fecha: "2021-07-05"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35647 (2021-07-05)|La Gaceta 35647]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35647 (2021-07-05) - Ley Rutas Aéreas de Bajo Costo +12|La Gaceta 35647]]"
 paginas: "A. 10 - 13"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210705-35647/download"
@@ -21,7 +21,7 @@ huella: "4443b4a379e6ec87"
 | Tipo de acto | Acuerdo |
 | Número | DNII-004-2021 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35647 (2021-07-05)\|La Gaceta 35647]] del 2021-07-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35647 (2021-07-05) - Ley Rutas Aéreas de Bajo Costo +12\|La Gaceta 35647]] del 2021-07-05 |
 | Páginas | A. 10 - 13 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

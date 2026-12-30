@@ -6,7 +6,7 @@ titulo: "DECRETO No. 158-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33960
 gaceta_fecha: "2016-02-15"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33960 (2016-02-15)|La Gaceta 33960]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33960 (2016-02-15) - Supervisión carretera Tegucigalpa-Catacamas|La Gaceta 33960]]"
 paginas: "A. 1 - 16"
 sumario: "Decreto No.158-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160215-33960/download"
@@ -21,7 +21,7 @@ huella: "41bf7987d7cb9375"
 | Tipo de acto | Decreto |
 | Número | 158-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33960 (2016-02-15)\|La Gaceta 33960]] del 2016-02-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33960 (2016-02-15) - Supervisión carretera Tegucigalpa-Catacamas\|La Gaceta 33960]] del 2016-02-15 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Decreto No.158-2015 |
 

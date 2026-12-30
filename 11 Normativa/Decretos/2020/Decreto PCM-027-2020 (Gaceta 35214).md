@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-027-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35214
 gaceta_fecha: "2020-03-31"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35214 (2020-03-31)|La Gaceta 35214]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35214 (2020-03-31) - Sesiones extraordinarias del Congreso +2|La Gaceta 35214]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto Ejecutivo número PCM-027-2020; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo Ministerial No. 025-2020, 028-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200331-35214/download"
@@ -21,7 +21,7 @@ huella: "4661790bb7330f0a"
 | Tipo de acto | Decreto |
 | Número | PCM-027-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35214 (2020-03-31)\|La Gaceta 35214]] del 2020-03-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35214 (2020-03-31) - Sesiones extraordinarias del Congreso +2\|La Gaceta 35214]] del 2020-03-31 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-027-2020; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo Ministerial No. 025-2020, 028-2020 |
 

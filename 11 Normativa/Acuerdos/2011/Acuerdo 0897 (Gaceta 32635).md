@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0897"
 emisor: "No consta en la fuente"
 gaceta_numero: 32635
 gaceta_fecha: "2011-10-04"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32635 (2011-10-04)|La Gaceta 32635]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32635 (2011-10-04) - Ley Fomento del Turismo Rural Sostenible +3|La Gaceta 32635]]"
 paginas: "A. 6 - 8"
 sumario: "SECRETARÍA DE ESTADO EN EL DESPACHO DE OBRAS PÚBLICAS,TRANSPORTE Y VIVIENDA “SOPTRAVI”Acuerdo No. 0897."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111004-32635/download"
@@ -21,7 +21,7 @@ huella: "4eabf3f51ed72023"
 | Tipo de acto | Acuerdo |
 | Número | 0897 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32635 (2011-10-04)\|La Gaceta 32635]] del 2011-10-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32635 (2011-10-04) - Ley Fomento del Turismo Rural Sostenible +3\|La Gaceta 32635]] del 2011-10-04 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | SECRETARÍA DE ESTADO EN EL DESPACHO DE OBRAS PÚBLICAS,TRANSPORTE Y VIVIENDA “SOPTRAVI”Acuerdo No. 0897. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01-2011"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32457
 gaceta_fecha: "2011-03-03"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32457 (2011-03-03)|La Gaceta 32457]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32457 (2011-03-03) - Préstamo Export-Import Bank de China +4|La Gaceta 32457]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Nos.: 01-2011 y 1308-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110303-32457/download"
@@ -21,7 +21,7 @@ huella: "6910c9cf4832e8a7"
 | Tipo de acto | Acuerdo |
 | Número | 01-2011 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32457 (2011-03-03)\|La Gaceta 32457]] del 2011-03-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32457 (2011-03-03) - Préstamo Export-Import Bank de China +4\|La Gaceta 32457]] del 2011-03-03 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 01-2011 y 1308-2010. |
 

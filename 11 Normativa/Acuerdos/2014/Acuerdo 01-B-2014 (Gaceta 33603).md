@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01-B-2014"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓNY DESCENTRALIZACIÓN"
 gaceta_numero: 33603
 gaceta_fecha: "2014-12-10"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33603 (2014-12-10)|La Gaceta 33603]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33603 (2014-12-10) - Licencias no remuneradas +8|La Gaceta 33603]]"
 paginas: "A. 1"
 sumario: "Acuerdos Nos.: 01-B-2014, 03-2014,413-2014, 416-2014, 418-2014,420-2014, 421-A-2014, 422-F-2014 y 422-G-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141210-33603/download"
@@ -21,7 +21,7 @@ huella: "e83df97b0c77cc1c"
 | Tipo de acto | Acuerdo |
 | Número | 01-B-2014 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓNY DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33603 (2014-12-10)\|La Gaceta 33603]] del 2014-12-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33603 (2014-12-10) - Licencias no remuneradas +8\|La Gaceta 33603]] del 2014-12-10 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 01-B-2014, 03-2014,413-2014, 416-2014, 418-2014,420-2014, 421-A-2014, 422-F-2014 y 422-G-2014. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 31-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37103
 gaceta_fecha: "2026-03-25"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37103 (2026-03-25)|La Gaceta 37103]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37103 (2026-03-25) - Ratificación Acuerdo 001-SRECIDSM-2026 +5|La Gaceta 37103]]"
 paginas: "A. 8 - 10"
 sumario: "Decretos Nos. 28-2026, 29-2026, 31-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260325-37103/download"
@@ -21,7 +21,7 @@ huella: "137e1a6f8f090a6a"
 | Tipo de acto | Decreto |
 | Número | 31-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37103 (2026-03-25)\|La Gaceta 37103]] del 2026-03-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37103 (2026-03-25) - Ratificación Acuerdo 001-SRECIDSM-2026 +5\|La Gaceta 37103]] del 2026-03-25 |
 | Páginas | A. 8 - 10 |
 | Según el sumario de La Gaceta | Decretos Nos. 28-2026, 29-2026, 31-2026 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 311-2018"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 34857
 gaceta_fecha: "2019-01-29"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34857 (2019-01-29)|La Gaceta 34857]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34857 (2019-01-29) - Reforma Reglamento de Medicina Forense +7|La Gaceta 34857]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdo Ejecutivo número 311-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190129-34857/download"
@@ -21,7 +21,7 @@ huella: "086080fb15e7ec4f"
 | Tipo de acto | Acuerdo |
 | Número | 311-2018 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34857 (2019-01-29)\|La Gaceta 34857]] del 2019-01-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34857 (2019-01-29) - Reforma Reglamento de Medicina Forense +7\|La Gaceta 34857]] del 2019-01-29 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 311-2018 |
 

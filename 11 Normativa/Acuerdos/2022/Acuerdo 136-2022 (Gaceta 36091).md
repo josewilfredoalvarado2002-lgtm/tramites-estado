@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 136-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 36091
 gaceta_fecha: "2022-12-01"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36091 (2022-12-01)|La Gaceta 36091]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36091 (2022-12-01) - Ley Programa de Caminos Productivos +2|La Gaceta 36091]]"
 paginas: "A. 31 - 36"
 sumario: "Acuerdos Ministeriales Nos. 133-2022, 136-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221201-36091/download"
@@ -21,7 +21,7 @@ huella: "0b292a29e0807415"
 | Tipo de acto | Acuerdo |
 | Número | 136-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36091 (2022-12-01)\|La Gaceta 36091]] del 2022-12-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36091 (2022-12-01) - Ley Programa de Caminos Productivos +2\|La Gaceta 36091]] del 2022-12-01 |
 | Páginas | A. 31 - 36 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 133-2022, 136-2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. PRS-DE-166-2024"
 emisor: "PROGRAMA DE LA RED SOLIDARIA"
 gaceta_numero: 36682
 gaceta_fecha: "2024-11-06"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36682 (2024-11-06)|La Gaceta 36682]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36682 (2024-11-06) - Reglamento de Ayudas Sociales +1|La Gaceta 36682]]"
 paginas: "A. 4 - 12"
 sumario: "Acuerdo No. PRS-DE-166-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241106-36682/download"
@@ -21,7 +21,7 @@ huella: "fcd236a51e2de0e9"
 | Tipo de acto | Acuerdo |
 | Número | PRS-DE-166-2024 |
 | Emisor | PROGRAMA DE LA RED SOLIDARIA |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36682 (2024-11-06)\|La Gaceta 36682]] del 2024-11-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36682 (2024-11-06) - Reglamento de Ayudas Sociales +1\|La Gaceta 36682]] del 2024-11-06 |
 | Páginas | A. 4 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. PRS-DE-166-2024 |
 

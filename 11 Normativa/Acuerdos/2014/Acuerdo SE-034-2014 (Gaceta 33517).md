@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SE-034-2014"
 emisor: "Instituto de Acceso a la Información Pública"
 gaceta_numero: 33517
 gaceta_fecha: "2014-08-28"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33517 (2014-08-28)|La Gaceta 33517]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33517 (2014-08-28) - Delegación en Servicios Legales|La Gaceta 33517]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140828-33517/download"
@@ -21,7 +21,7 @@ huella: "a45b3bc4da05a8f1"
 | Tipo de acto | Acuerdo |
 | Número | SE-034-2014 |
 | Emisor | Instituto de Acceso a la Información Pública |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33517 (2014-08-28)\|La Gaceta 33517]] del 2014-08-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33517 (2014-08-28) - Delegación en Servicios Legales\|La Gaceta 33517]] del 2014-08-28 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

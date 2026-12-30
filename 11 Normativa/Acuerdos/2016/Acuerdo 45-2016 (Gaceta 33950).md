@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 45-2016"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33950
 gaceta_fecha: "2016-02-03"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33950 (2016-02-03)|La Gaceta 33950]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33950 (2016-02-03) - Cesantías en Cuerpo de Bomberos +7|La Gaceta 33950]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo No.45-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160203-33950/download"
@@ -21,7 +21,7 @@ huella: "29ee3a9db838e365"
 | Tipo de acto | Acuerdo |
 | Número | 45-2016 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33950 (2016-02-03)\|La Gaceta 33950]] del 2016-02-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33950 (2016-02-03) - Cesantías en Cuerpo de Bomberos +7\|La Gaceta 33950]] del 2016-02-03 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No.45-2016 |
 

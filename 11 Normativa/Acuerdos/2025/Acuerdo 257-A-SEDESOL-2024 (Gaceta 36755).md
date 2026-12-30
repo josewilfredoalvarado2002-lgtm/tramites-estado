@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 257-A-SEDESOL-2024"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Social"
 gaceta_numero: 36755
 gaceta_fecha: "2025-02-01"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36755 (2025-02-01)|La Gaceta 36755]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36755 (2025-02-01) - Reforma Acuerdo 972-2010, granos básicos +3|La Gaceta 36755]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo Ministerial No. 257-A-SEDESOL-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250201-36755/download"
@@ -21,7 +21,7 @@ huella: "9a501c41c4866b45"
 | Tipo de acto | Acuerdo |
 | Número | 257-A-SEDESOL-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Social |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36755 (2025-02-01)\|La Gaceta 36755]] del 2025-02-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36755 (2025-02-01) - Reforma Acuerdo 972-2010, granos básicos +3\|La Gaceta 36755]] del 2025-02-01 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 257-A-SEDESOL-2024 |
 

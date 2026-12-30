@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0041-SE-2016"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33975
 gaceta_fecha: "2016-03-03"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33975 (2016-03-03)|La Gaceta 33975]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33975 (2016-03-03) - Bachillerato Acelerado para Adultos +1|La Gaceta 33975]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo No. 0041-SE-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160303-33975/download"
@@ -21,7 +21,7 @@ huella: "69e602962ad825de"
 | Tipo de acto | Acuerdo |
 | Número | 0041-SE-2016 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33975 (2016-03-03)\|La Gaceta 33975]] del 2016-03-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33975 (2016-03-03) - Bachillerato Acelerado para Adultos +1\|La Gaceta 33975]] del 2016-03-03 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 0041-SE-2016 |
 

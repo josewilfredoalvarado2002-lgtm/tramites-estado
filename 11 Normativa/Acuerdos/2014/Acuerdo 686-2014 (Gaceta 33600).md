@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 686-2014"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33600
 gaceta_fecha: "2014-12-06"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33600 (2014-12-06)|La Gaceta 33600]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33600 (2014-12-06) - Vigencia de Tarjetas de Identidad vencidas +3|La Gaceta 33600]]"
 paginas: "A. 8"
 sumario: "Acuerdos Números: 473-2014, 623-2014 y Acuerdo Ejecutivo Número 686-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141206-33600/download"
@@ -21,7 +21,7 @@ huella: "139c119304c3e0cb"
 | Tipo de acto | Acuerdo |
 | Número | 686-2014 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33600 (2014-12-06)\|La Gaceta 33600]] del 2014-12-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33600 (2014-12-06) - Vigencia de Tarjetas de Identidad vencidas +3\|La Gaceta 33600]] del 2014-12-06 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdos Números: 473-2014, 623-2014 y Acuerdo Ejecutivo Número 686-2014. |
 

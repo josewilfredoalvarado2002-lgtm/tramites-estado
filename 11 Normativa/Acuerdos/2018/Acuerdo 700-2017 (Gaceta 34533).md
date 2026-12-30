@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 700-2017"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34533
 gaceta_fecha: "2018-01-04"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34533 (2018-01-04)|La Gaceta 34533]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34533 (2018-01-04) - Reforma Decreto PCM-071-2017, Palmerola +3|La Gaceta 34533]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdo No. 700-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180104-34533/download"
@@ -21,7 +21,7 @@ huella: "56f33dbcb6b54a67"
 | Tipo de acto | Acuerdo |
 | Número | 700-2017 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34533 (2018-01-04)\|La Gaceta 34533]] del 2018-01-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34533 (2018-01-04) - Reforma Decreto PCM-071-2017, Palmerola +3\|La Gaceta 34533]] del 2018-01-04 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 700-2017 |
 

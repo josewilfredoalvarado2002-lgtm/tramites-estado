@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 004-2016"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 34135
 gaceta_fecha: "2016-09-10"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34135 (2016-09-10)|La Gaceta 34135]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34135 (2016-09-10) - Convocatoria a Elecciones Primarias|La Gaceta 34135]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo No. 004-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160910-34135/download"
@@ -21,7 +21,7 @@ huella: "a1d9c94b60b7ec01"
 | Tipo de acto | Acuerdo |
 | Número | 004-2016 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34135 (2016-09-10)\|La Gaceta 34135]] del 2016-09-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34135 (2016-09-10) - Convocatoria a Elecciones Primarias\|La Gaceta 34135]] del 2016-09-10 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 004-2016 |
 

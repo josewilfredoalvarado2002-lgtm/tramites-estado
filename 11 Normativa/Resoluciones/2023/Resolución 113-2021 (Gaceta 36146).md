@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 113-2021"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36146
 gaceta_fecha: "2023-02-03"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36146 (2023-02-03)|La Gaceta 36146]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36146 (2023-02-03) - Personalidad jurídica agua Pinal Chiligatoro|La Gaceta 36146]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 113-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230203-36146/download"
@@ -21,7 +21,7 @@ huella: "c460d68af572c813"
 | Tipo de acto | Resolución |
 | Número | 113-2021 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36146 (2023-02-03)\|La Gaceta 36146]] del 2023-02-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36146 (2023-02-03) - Personalidad jurídica agua Pinal Chiligatoro\|La Gaceta 36146]] del 2023-02-03 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 113-2021 |
 

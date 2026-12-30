@@ -6,7 +6,7 @@ titulo: "DECRETO No. 49-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37148
 gaceta_fecha: "2026-05-22"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37148 (2026-05-22)|La Gaceta 37148]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37148 (2026-05-22) - Reforma Código Penal +2|La Gaceta 37148]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos. 49-2026, 84-2026, 86-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260522-37148/download"
@@ -21,7 +21,7 @@ huella: "58978a6bca3bc84e"
 | Tipo de acto | Decreto |
 | Número | 49-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37148 (2026-05-22)\|La Gaceta 37148]] del 2026-05-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37148 (2026-05-22) - Reforma Código Penal +2\|La Gaceta 37148]] del 2026-05-22 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos. 49-2026, 84-2026, 86-2026 |
 

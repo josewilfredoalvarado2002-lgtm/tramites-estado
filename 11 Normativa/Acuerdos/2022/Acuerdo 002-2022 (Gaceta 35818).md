@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 002-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35818
 gaceta_fecha: "2022-01-10"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35818 (2022-01-10)|La Gaceta 35818]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35818 (2022-01-10) - Prórroga de contingentes arancelarios +3|La Gaceta 35818]]"
 paginas: "A. 7 - 12"
 sumario: "Acuerdos Ministeriales Nos. 205-2021, 002-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220110-35818/download"
@@ -21,7 +21,7 @@ huella: "694fdbd4eed191be"
 | Tipo de acto | Acuerdo |
 | Número | 002-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35818 (2022-01-10)\|La Gaceta 35818]] del 2022-01-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35818 (2022-01-10) - Prórroga de contingentes arancelarios +3\|La Gaceta 35818]] del 2022-01-10 |
 | Páginas | A. 7 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 205-2021, 002-2022 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Servicio Autónomo Nacional de Acueductos y Alcantarillados"
 gaceta_numero: 32818
 gaceta_fecha: "2012-05-12"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32818 (2012-05-12)|La Gaceta 32818]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32818 (2012-05-12) - Reglamento Clínicas Médicas Móviles +3|La Gaceta 32818]]"
 paginas: "A. 5"
 sumario: "Certificación.Acuerdos Nos.: 01-2010.CertificaciónReglamento para Regular el Uso de los Sistemas de Agua Potable, Alcantarillado Sanitario y Pluvial, para UrbanizacionesFraccionamientos y Edificios para el Área del Distrito Central."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120512-32818/download"
@@ -21,7 +21,7 @@ huella: "b8d6243ba17fd181"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Servicio Autónomo Nacional de Acueductos y Alcantarillados |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32818 (2012-05-12)\|La Gaceta 32818]] del 2012-05-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32818 (2012-05-12) - Reglamento Clínicas Médicas Móviles +3\|La Gaceta 32818]] del 2012-05-12 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Certificación.Acuerdos Nos.: 01-2010.CertificaciónReglamento para Regular el Uso de los Sistemas de Agua Potable, Alcantarillado Sanitario y Pluvial, para UrbanizacionesFraccionamientos y Edificios para el Área del Distrito Central. |
 

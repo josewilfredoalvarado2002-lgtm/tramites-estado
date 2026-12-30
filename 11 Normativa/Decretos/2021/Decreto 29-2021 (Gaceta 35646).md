@@ -6,7 +6,7 @@ titulo: "DECRETO No. 29-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35646
 gaceta_fecha: "2021-07-03"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35646 (2021-07-03)|La Gaceta 35646]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35646 (2021-07-03) - Contrato SAR-BID-3541-B-002-2021|La Gaceta 35646]]"
 paginas: "A. 1 - 112"
 sumario: "Decreto No. 29-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210703-35646/download"
@@ -21,7 +21,7 @@ huella: "3da4dce757887d81"
 | Tipo de acto | Decreto |
 | Número | 29-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35646 (2021-07-03)\|La Gaceta 35646]] del 2021-07-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35646 (2021-07-03) - Contrato SAR-BID-3541-B-002-2021\|La Gaceta 35646]] del 2021-07-03 |
 | Páginas | A. 1 - 112 |
 | Según el sumario de La Gaceta | Decreto No. 29-2021 |
 

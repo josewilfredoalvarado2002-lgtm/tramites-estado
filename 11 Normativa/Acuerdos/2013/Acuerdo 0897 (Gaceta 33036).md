@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 0897"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33036
 gaceta_fecha: "2013-01-28"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33036 (2013-01-28)|La Gaceta 33036]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33036 (2013-01-28) - Delegaciones de firma +4|La Gaceta 33036]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Número 0841-2012.Acuerdo Ejecutivo Número 0896.Acuerdo Número 0897.Acuerdo Ejecutivo Número 0900"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130128-33036/download"
@@ -21,7 +21,7 @@ huella: "0a22ae1e9f77cd42"
 | Tipo de acto | Acuerdo |
 | Número | 0897 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33036 (2013-01-28)\|La Gaceta 33036]] del 2013-01-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33036 (2013-01-28) - Delegaciones de firma +4\|La Gaceta 33036]] del 2013-01-28 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número 0841-2012.Acuerdo Ejecutivo Número 0896.Acuerdo Número 0897.Acuerdo Ejecutivo Número 0900 |
 

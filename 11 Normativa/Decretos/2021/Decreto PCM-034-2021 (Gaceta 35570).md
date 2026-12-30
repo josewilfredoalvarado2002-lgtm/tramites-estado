@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-034-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35570
 gaceta_fecha: "2021-04-13"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35570 (2021-04-13)|La Gaceta 35570]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35570 (2021-04-13) - Bono Cafetalero para la Fertilización +2|La Gaceta 35570]]"
 paginas: "A. 7 - 13"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210413-35570/download"
@@ -21,7 +21,7 @@ huella: "9bd6471020d6961c"
 | Tipo de acto | Decreto |
 | Número | PCM-034-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35570 (2021-04-13)\|La Gaceta 35570]] del 2021-04-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35570 (2021-04-13) - Bono Cafetalero para la Fertilización +2\|La Gaceta 35570]] del 2021-04-13 |
 | Páginas | A. 7 - 13 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

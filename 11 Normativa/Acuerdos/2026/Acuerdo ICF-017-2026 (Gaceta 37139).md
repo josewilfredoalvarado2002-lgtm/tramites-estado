@@ -6,7 +6,7 @@ titulo: "ACUERDO INSTITUCIONAL No. ICF-017-2026"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF)"
 gaceta_numero: 37139
 gaceta_fecha: "2026-05-12"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37139 (2026-05-12)|La Gaceta 37139]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37139 (2026-05-12) - Reglamento Negociación de Valores +1|La Gaceta 37139]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdo Ejecutivo No. ICF-017-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260512-37139/download"
@@ -21,7 +21,7 @@ huella: "d49c8a5450e0a461"
 | Tipo de acto | Acuerdo |
 | Número | ICF-017-2026 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37139 (2026-05-12)\|La Gaceta 37139]] del 2026-05-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37139 (2026-05-12) - Reglamento Negociación de Valores +1\|La Gaceta 37139]] del 2026-05-12 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. ICF-017-2026 |
 

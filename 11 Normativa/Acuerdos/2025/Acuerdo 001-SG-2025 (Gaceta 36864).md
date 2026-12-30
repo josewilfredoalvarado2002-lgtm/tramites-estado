@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-SG-2025"
 emisor: "Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 36864
 gaceta_fecha: "2025-06-14"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36864 (2025-06-14)|La Gaceta 36864]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36864 (2025-06-14) - Reglamento de Pasaportes Diplomáticos +1|La Gaceta 36864]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdos Nos. 001-SG-2025, 002-SG-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250614-36864/download"
@@ -21,7 +21,7 @@ huella: "c860357a44b8a75a"
 | Tipo de acto | Acuerdo |
 | Número | 001-SG-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36864 (2025-06-14)\|La Gaceta 36864]] del 2025-06-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36864 (2025-06-14) - Reglamento de Pasaportes Diplomáticos +1\|La Gaceta 36864]] del 2025-06-14 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 001-SG-2025, 002-SG-2025 |
 

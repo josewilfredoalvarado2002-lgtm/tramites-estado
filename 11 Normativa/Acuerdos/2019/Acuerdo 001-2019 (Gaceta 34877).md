@@ -6,7 +6,7 @@ titulo: "ACUERDO SETUR No. 001-2019"
 emisor: "Secretaría de Turismo"
 gaceta_numero: 34877
 gaceta_fecha: "2019-02-21"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34877 (2019-02-21)|La Gaceta 34877]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34877 (2019-02-21) - Comisión Nacional de Energía Atómica +3|La Gaceta 34877]]"
 paginas: "A. 7 - 8"
 sumario: "Decreto Ejecutivo número 001-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190221-34877/download"
@@ -21,7 +21,7 @@ huella: "16de3a45e7da8161"
 | Tipo de acto | Acuerdo |
 | Número | 001-2019 |
 | Emisor | Secretaría de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34877 (2019-02-21)\|La Gaceta 34877]] del 2019-02-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34877 (2019-02-21) - Comisión Nacional de Energía Atómica +3\|La Gaceta 34877]] del 2019-02-21 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número 001-2019 |
 

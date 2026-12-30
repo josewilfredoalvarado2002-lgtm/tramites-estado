@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 488-SEDESOL-2026"
 emisor: "Secretaría de Estado en el Despacho de Desarrolo Social"
 gaceta_numero: 37186
 gaceta_fecha: "2026-07-06"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37186 (2026-07-06)|La Gaceta 37186]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37186 (2026-07-06) - Manual de Transferencias Monetarias +1|La Gaceta 37186]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdos Ministeriales Nos. 471-SEDESOL-2026, 488-SEDESOL-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260706-37186/download"
@@ -21,7 +21,7 @@ huella: "1003e25e874f9ea5"
 | Tipo de acto | Acuerdo |
 | Número | 488-SEDESOL-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrolo Social |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37186 (2026-07-06)\|La Gaceta 37186]] del 2026-07-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37186 (2026-07-06) - Manual de Transferencias Monetarias +1\|La Gaceta 37186]] del 2026-07-06 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 471-SEDESOL-2026, 488-SEDESOL-2026 |
 

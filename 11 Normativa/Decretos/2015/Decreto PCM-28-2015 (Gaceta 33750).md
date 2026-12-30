@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-28-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33750
 gaceta_fecha: "2015-06-08"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33750 (2015-06-08)|La Gaceta 33750]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33750 (2015-06-08) - Sistema de Seguridad Alimentaria|La Gaceta 33750]]"
 paginas: "A. 1 - 4"
 sumario: "PODER EJECUTIVO DECRETO EJECUTIVO NÚMEROPCM-28-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150608-33750/download"
@@ -21,7 +21,7 @@ huella: "80323426aca87bc4"
 | Tipo de acto | Decreto |
 | Número | PCM-28-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33750 (2015-06-08)\|La Gaceta 33750]] del 2015-06-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33750 (2015-06-08) - Sistema de Seguridad Alimentaria\|La Gaceta 33750]] del 2015-06-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER EJECUTIVO DECRETO EJECUTIVO NÚMEROPCM-28-2015 |
 

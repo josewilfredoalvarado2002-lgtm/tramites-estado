@@ -6,12 +6,12 @@ titulo: "ACUERDO CREE-34-2025"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 36804
 gaceta_fecha: "2025-03-31"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36804 (2025-03-31)|La Gaceta 36804]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36804 (2025-03-31) - Traslado de ajustes del CND|La Gaceta 36804]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo CREE-34-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250331-36804/download"
-extraido: "2026-11-14"
-huella: "fc06cb422349d6a5"
+extraido: "2026-12-28"
+huella: "b550fd371e0df4e1"
 ---
 <!-- portal:inicio -->
 # ACUERDO CREE-34-2025
@@ -21,7 +21,7 @@ huella: "fc06cb422349d6a5"
 | Tipo de acto | Acuerdo |
 | Número | CREE-34-2025 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36804 (2025-03-31)\|La Gaceta 36804]] del 2025-03-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36804 (2025-03-31) - Traslado de ajustes del CND\|La Gaceta 36804]] del 2025-03-31 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo CREE-34-2025 |
 
@@ -31,7 +31,7 @@ huella: "fc06cb422349d6a5"
 
 Resultando I.
 
-Que mediante Resolución CREE-016, la Comisión Reguladora de Energía Eléctrica (CREE o “Comisión”) aprobó el Reglamento para el Cálculo de Tarifas Provisionales que aplica la Empresa Nacional de Energía Eléctrica (ENEE) a sus AVANCE clientes, el que fue modificado por medio de los Acuerdos CREE-065; CREE-36-2023; CREE 54-2023; CREE-83-2024 y CREE-123-2024 de fechas veintisiete (27) de junio de dos mil veinte (2020), veinticuatro (24) de junio de dos mil veintidós (2022); veintinueve (29) de junio de dos mil veintitrés (2023); diecinueve (19) de agosto de dos mil veinticuatro (2024) y doce (12) de diciembre de dos mil veinticuatro (2024) respectivamente.
+Que mediante Resolución CREE-016, la Comisión Reguladora de Energía Eléctrica (CREE o “Comisión”) aprobó el Reglamento para el Cálculo de Tarifas Provisionales que aplica la Empresa Nacional de Energía Eléctrica (ENEE) a sus clientes, el que fue modificado por medio de los Acuerdos CREE-065; CREE-36-2023; CREE 54-2023; CREE-83-2024 y CREE-123-2024 de fechas veintisiete (27) de junio de dos mil veinte (2020), veinticuatro (24) de junio de dos mil veintidós (2022); veintinueve (29) de junio de dos mil veintitrés (2023); diecinueve (19) de agosto de dos mil veinticuatro (2024) y doce (12) de diciembre de dos mil veinticuatro (2024) respectivamente.
 
 Dicho reglamento es la norma aplicada para el ajuste trimestral al costo base de generación y el consecuente ajuste a la tarifa.
 
@@ -133,7 +133,11 @@ CUARTO: Aprobar, como consecuencia de los cálculos descritos en el presente act
 
 QUINTO: Aprobar un ajuste a la estructura tarifaria para la facturación que debe practicar la Empresa Nacional de Energía Eléctrica (ENEE) a partir del mes de abril de 2025, de conformidad con la tabla siguiente:
 
-Cargo Fijo Precio de la HNL/abonado-m HNL/kW-mes HNL/kWh Servicio Residencial Consumo de 0 a 50 kWh/mes 58.17 4.4722 Consumo mayor de 50 kWh/mes 58.17 Primeros 50 kWh/mes 4.4722 Siguientes kWh/mes Servicio General en Baja Tensión 58.17 5.8273 Servicio en Media Tensión 2,574.76 324.2580 3.8012 Servicio en Alta Tensión 6,436.90 279.9264 3.5852 SERVICIO Cargo Fijo Precio de la Energía HNL/lámpara-m HNL/kWh Alumbrado Público 66.27 4.5800
+Cargo Fijo Precio de la
+
+SERVICIO
+
+Precio de la Potencia Energía HNL/abonado-m HNL/kW-mes HNL/kWh Servicio Residencial Consumo de 0 a 50 kWh/mes 58.17 4.4722 Consumo mayor de 50 kWh/mes 58.17 Primeros 50 kWh/mes 4.4722 Siguientes kWh/mes 5.8195 Servicio General en Baja Tensión 58.17 5.8273 Servicio en Media Tensión 2,574.76 324.2580 3.8012 Servicio en Alta Tensión 6,436.90 279.9264 3.5852 SERVICIO Cargo Fijo Precio de la Energía HNL/lámpara-m HNL/kWh Alumbrado Público 66.27 4.5800
 
 SEXTO: Instruir a la Secretaría General para que, de conformidad con el artículo 3 literal D romano XII de la Ley General de la Industria Eléctrica (LGIE), proceda a publicar en la página web de la Comisión el presente Acto Administrativo.
 

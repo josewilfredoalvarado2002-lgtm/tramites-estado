@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 356-SE-2026"
 emisor: "Secretaría de Estado en el Despacho de Educación"
 gaceta_numero: 37119
 gaceta_fecha: "2026-04-17"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37119 (2026-04-17)|La Gaceta 37119]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37119 (2026-04-17) - Reforma Ley Orgánica del Poder Legislativo +2|La Gaceta 37119]]"
 paginas: "A. 1 - 8"
 sumario: "Transcripción del Acuerdo Ministerial No. 356-SE-2026."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260417-37119/download"
@@ -21,7 +21,7 @@ huella: "a6e0ed95c4ea6dea"
 | Tipo de acto | Acuerdo |
 | Número | 356-SE-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37119 (2026-04-17)\|La Gaceta 37119]] del 2026-04-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37119 (2026-04-17) - Reforma Ley Orgánica del Poder Legislativo +2\|La Gaceta 37119]] del 2026-04-17 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Transcripción del Acuerdo Ministerial No. 356-SE-2026. |
 

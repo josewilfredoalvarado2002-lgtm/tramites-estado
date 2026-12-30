@@ -6,12 +6,12 @@ titulo: "DECRETO No. 62-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33150
 gaceta_fecha: "2013-06-14"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33150 (2013-06-14)|La Gaceta 33150]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33150 (2013-06-14) - Reforma Presupuesto General 2013 +3|La Gaceta 33150]]"
 paginas: "A. 1 - 8"
 sumario: "PODER LEGISLATIVO62-2013 Decreta: Aprobar en todas y cada una de sus partes LA MODIFICACIÓN No. 3 AL CONTRATO DE LA SUPERVISIÓNDEL PROYECTO: CONSTRUCCIÓN Y PAVIMENTACIÓN DE LA CARRETERA COLOLACA-VALLADOLID, EN LOSDEPARTAMENTOS DE OCOTEPEQUE Y LEMPIRA.Decreto No. 87-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130614-33150/download"
-extraido: "2026-11-15"
-huella: "45df13df2fe7fec6"
+extraido: "2026-12-28"
+huella: "0e48b0f58a022b1b"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 62-2013
@@ -21,13 +21,25 @@ huella: "45df13df2fe7fec6"
 | Tipo de acto | Decreto |
 | Número | 62-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33150 (2013-06-14)\|La Gaceta 33150]] del 2013-06-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33150 (2013-06-14) - Reforma Presupuesto General 2013 +3\|La Gaceta 33150]] del 2013-06-14 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO62-2013 Decreta: Aprobar en todas y cada una de sus partes LA MODIFICACIÓN No. 3 AL CONTRATO DE LA SUPERVISIÓNDEL PROYECTO: CONSTRUCCIÓN Y PAVIMENTACIÓN DE LA CARRETERA COLOLACA-VALLADOLID, EN LOSDEPARTAMENTOS DE OCOTEPEQUE Y LEMPIRA.Decreto No. 87-2013. |
 
 ## Texto
 
-para el cual se utilizará el saldo que no se ejecutó en la Modificación No. 2 de Cuatro Millones Trescientos Cincuenta Mil Setecientos Cuarenta y Siete Lempiras con 49/00 (L. 4,350,747.49), incrementando el contrato original a un monto total de CUARENTA Y DOS MILLONES OCHOCIENTOS CINCUENTA Y SIETE MIL OCHOCIENTOS SESENTA Y OCHO LEMPIRAS CON 06/00 (L. 42,857,868.06), suscrita entre el Ingeniero MIGUEL ANGEL GAMEZ, actuando en su condición de Secretario de Estado en los Despachos de Obras Públicas, Transporte y Vivienda (SOPTRAVI) y el Ingeniero JOSE RAMIRO ZUNIGA, actuando en su condición de Representante Legal de la Empresa Consorcio ICSA-SETCCO-SEPROSCO, suscrito el 27 de agosto del año 2012; que literalmente dice:
+El Congreso Nacional,
+
+CONSIDERANDO: Que de conformidad con el Artículo 205, atribución 19) de la Constitución de la República, corresponde al Congreso Nacional aprobar o improbar los contratos que lleven involucrados exenciones, incentivos y concesiones fiscales, o cualquier otro contrato que haya de producir o prolongar sus efectos al siguiente período de Gobierno de la República.
+
+CONSIDERANDO: Que en virtud de las modificaciones efectuados al Contrato del Proyecto: Construcción y Pavimentación de la Carretera Cololaca – Valladolid, en los Departamentos de Ocotepeque y Lempira, es necesario realizar la Modificación No. 3 del correspondiente Contrato de supervisión.
+
+POR TANTO,
+
+DECRETA:
+
+#### Artículo 1
+
+ARTÍCULO 1.- Aprobar en todas y cada una de sus partes LA MODIFICACION No: 3 AL CONTRATO DE LA SUPERVISION DEL PROYECTO: CONSTRUCCION Y PAVIMENTACION DE LA CARRETERA COLOLACA- VALLADOLID, EN LOS DEPARTAMENTOS DE OCOTEPEQUE Y LEMPIRA, CON UNA LONGITUD APROXIMADA DE 29.4 KMS., por un valor de Doce Millones Cuatrocientos Treinta Mil Novecientos Cuarenta y Cinco Lempiras con 76/00 (L.12,430,945.76), para el cual se utilizará el saldo que no se ejecutó en la Modificación No. 2 de Cuatro Millones Trescientos Cincuenta Mil Setecientos Cuarenta y Siete Lempiras con 49/00 (L. 4,350,747.49), incrementando el contrato original a un monto total de CUARENTA Y DOS MILLONES OCHOCIENTOS CINCUENTA Y SIETE MIL OCHOCIENTOS SESENTA Y OCHO LEMPIRAS CON 06/00 (L. 42,857,868.06), suscrita entre el Ingeniero MIGUEL ANGEL GAMEZ, actuando en su condición de Secretario de Estado en los Despachos de Obras Públicas, Transporte y Vivienda (SOPTRAVI) y el Ingeniero JOSE RAMIRO ZUNIGA, actuando en su condición de Representante Legal de la Empresa Consorcio ICSA-SETCCO-SEPROSCO, suscrito el 27 de agosto del año 2012; que literalmente dice:
 
 “SECRETARÍA DE ESTADO EN LOS DESPACHO DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA “SOPTRAVI”. MODIFICACIÓN No. 3: AL CONTRATO DE LA SUPERVISIÓN EL PROYECTO:
 

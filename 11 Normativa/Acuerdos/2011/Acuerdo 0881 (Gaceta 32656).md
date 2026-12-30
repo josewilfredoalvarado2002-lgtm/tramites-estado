@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0881"
 emisor: "Secretaría de Estado en el Despacho de Obras Públicas, Transporte y Vivienda “SOPTRAVI”"
 gaceta_numero: 32656
 gaceta_fecha: "2011-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32656 (2011-10-31)|La Gaceta 32656]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32656 (2011-10-31) - Reconocimiento Nacional al Patriotismo +12|La Gaceta 32656]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo No. 0881."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111031-32656/download"
@@ -21,7 +21,7 @@ huella: "6179598a6da1cf6e"
 | Tipo de acto | Acuerdo |
 | Número | 0881 |
 | Emisor | Secretaría de Estado en el Despacho de Obras Públicas, Transporte y Vivienda “SOPTRAVI” |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32656 (2011-10-31)\|La Gaceta 32656]] del 2011-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32656 (2011-10-31) - Reconocimiento Nacional al Patriotismo +12\|La Gaceta 32656]] del 2011-10-31 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 0881. |
 

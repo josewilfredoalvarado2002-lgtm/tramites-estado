@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 047-2017"
 emisor: "PRESIDENCIA DE LA REPÚBLICA"
 gaceta_numero: 34427
 gaceta_fecha: "2017-08-26"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34427 (2017-08-26)|La Gaceta 34427]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34427 (2017-08-26) - Designación de suplente en el FHIS +1|La Gaceta 34427]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo número 047-2017; SECRETARÍA DE FINANZAS: Acuerdo número: 528-2017; SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 84-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170826-34427/download"
@@ -21,7 +21,7 @@ huella: "0e8c0e7c509aa0d1"
 | Tipo de acto | Acuerdo |
 | Número | 047-2017 |
 | Emisor | PRESIDENCIA DE LA REPÚBLICA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34427 (2017-08-26)\|La Gaceta 34427]] del 2017-08-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34427 (2017-08-26) - Designación de suplente en el FHIS +1\|La Gaceta 34427]] del 2017-08-26 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 047-2017; SECRETARÍA DE FINANZAS: Acuerdo número: 528-2017; SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 84-2017 |
 

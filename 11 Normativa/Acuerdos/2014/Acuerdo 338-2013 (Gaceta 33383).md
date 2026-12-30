@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 338-2013"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33383
 gaceta_fecha: "2014-03-19"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33383 (2014-03-19)|La Gaceta 33383]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33383 (2014-03-19) - Convenio de compra de maíz blanco +5|La Gaceta 33383]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos: 332-2013, 338-2013, 417-13, 931-13, 932-13 y 933-13."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140319-33383/download"
@@ -21,7 +21,7 @@ huella: "6226b662bbc5c0d4"
 | Tipo de acto | Acuerdo |
 | Número | 338-2013 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33383 (2014-03-19)\|La Gaceta 33383]] del 2014-03-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33383 (2014-03-19) - Convenio de compra de maíz blanco +5\|La Gaceta 33383]] del 2014-03-19 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos: 332-2013, 338-2013, 417-13, 931-13, 932-13 y 933-13. |
 

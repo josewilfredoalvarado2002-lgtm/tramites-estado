@@ -6,7 +6,7 @@ titulo: "ACUERDO CONACAFE S.O. No. 149/2018"
 emisor: "Consejo Nacional del Café"
 gaceta_numero: 34757
 gaceta_fecha: "2018-09-29"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34757 (2018-09-29)|La Gaceta 34757]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34757 (2018-09-29) - Reglamento Decreto Legislativo 93-2018|La Gaceta 34757]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Conacafe S.O. No. 149/2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180929-34757-2/download"
@@ -21,7 +21,7 @@ huella: "f6074fe3191fbce5"
 | Tipo de acto | Acuerdo |
 | Número | 149/2018 |
 | Emisor | Consejo Nacional del Café |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34757 (2018-09-29)\|La Gaceta 34757]] del 2018-09-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34757 (2018-09-29) - Reglamento Decreto Legislativo 93-2018\|La Gaceta 34757]] del 2018-09-29 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Conacafe S.O. No. 149/2018 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-046-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35576
 gaceta_fecha: "2021-04-19"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35576 (2021-04-19)|La Gaceta 35576]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35576 (2021-04-19) - Reactivación del transporte de pasajeros|La Gaceta 35576]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-046-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210419-35576-2/download"
@@ -21,7 +21,7 @@ huella: "1f9e6157a36b82e7"
 | Tipo de acto | Decreto |
 | Número | PCM-046-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35576 (2021-04-19)\|La Gaceta 35576]] del 2021-04-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35576 (2021-04-19) - Reactivación del transporte de pasajeros\|La Gaceta 35576]] del 2021-04-19 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-046-2021 |
 

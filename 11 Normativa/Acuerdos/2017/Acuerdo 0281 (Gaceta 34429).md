@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. 0281"
 emisor: "SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 gaceta_numero: 34429
 gaceta_fecha: "2017-08-29"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34429 (2017-08-29)|La Gaceta 34429]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34429 (2017-08-29) - Banco de materiales, Gabriel Couto|La Gaceta 34429]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 0281"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170829-34429/download"
@@ -21,7 +21,7 @@ huella: "1e31ec6e8bed5990"
 | Tipo de acto | Acuerdo |
 | Número | 0281 |
 | Emisor | SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34429 (2017-08-29)\|La Gaceta 34429]] del 2017-08-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34429 (2017-08-29) - Banco de materiales, Gabriel Couto\|La Gaceta 34429]] del 2017-08-29 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 0281 |
 

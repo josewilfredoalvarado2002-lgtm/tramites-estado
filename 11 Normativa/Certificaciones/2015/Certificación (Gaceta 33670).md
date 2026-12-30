@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33670
 gaceta_fecha: "2015-02-28"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33670 (2015-02-28)|La Gaceta 33670]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33670 (2015-02-28) - Gasto de funcionamiento de Danlí +1|La Gaceta 33670]]"
 paginas: "A. 2 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150228-33670/download"
@@ -21,7 +21,7 @@ huella: "b1f69fe9136b90fc"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33670 (2015-02-28)\|La Gaceta 33670]] del 2015-02-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33670 (2015-02-28) - Gasto de funcionamiento de Danlí +1\|La Gaceta 33670]] del 2015-02-28 |
 | Páginas | A. 2 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-017-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35204
 gaceta_fecha: "2020-03-19"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35204 (2020-03-19)|La Gaceta 35204]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35204 (2020-03-19) - Programa Crédito Solidario|La Gaceta 35204]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-017-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200319-35204/download"
@@ -21,7 +21,7 @@ huella: "0776c046517ad1d0"
 | Tipo de acto | Decreto |
 | Número | PCM-017-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35204 (2020-03-19)\|La Gaceta 35204]] del 2020-03-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35204 (2020-03-19) - Programa Crédito Solidario\|La Gaceta 35204]] del 2020-03-19 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-017-2020 |
 

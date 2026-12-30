@@ -6,7 +6,7 @@ titulo: "DECRETO No. 61-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37125
 gaceta_fecha: "2026-04-24"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37125 (2026-04-24)|La Gaceta 37125]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37125 (2026-04-24) - Reforma Constitución de la República +1|La Gaceta 37125]]"
 paginas: "A. 10 - 20"
 sumario: "Decretos Nos. 53-2026, 61-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260424-37125/download"
@@ -21,7 +21,7 @@ huella: "96098e454bb5d467"
 | Tipo de acto | Decreto |
 | Número | 61-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37125 (2026-04-24)\|La Gaceta 37125]] del 2026-04-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37125 (2026-04-24) - Reforma Constitución de la República +1\|La Gaceta 37125]] del 2026-04-24 |
 | Páginas | A. 10 - 20 |
 | Según el sumario de La Gaceta | Decretos Nos. 53-2026, 61-2026 |
 

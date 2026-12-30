@@ -6,7 +6,7 @@ titulo: "DECRETO No. 70-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 35995
 gaceta_fecha: "2022-08-06"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35995 (2022-08-06)|La Gaceta 35995]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35995 (2022-08-06) - Crédito, Municipalidad de Cucuyagua +2|La Gaceta 35995]]"
 paginas: "A. 3 - 6"
 sumario: "Decretos Nos. 69-2022, 70-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220806-35995/download"
@@ -21,7 +21,7 @@ huella: "03eed7580d50866c"
 | Tipo de acto | Decreto |
 | Número | 70-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35995 (2022-08-06)\|La Gaceta 35995]] del 2022-08-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35995 (2022-08-06) - Crédito, Municipalidad de Cucuyagua +2\|La Gaceta 35995]] del 2022-08-06 |
 | Páginas | A. 3 - 6 |
 | Según el sumario de La Gaceta | Decretos Nos. 69-2022, 70-2022 |
 

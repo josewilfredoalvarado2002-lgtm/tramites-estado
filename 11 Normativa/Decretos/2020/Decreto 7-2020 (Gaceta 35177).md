@@ -6,7 +6,7 @@ titulo: "DECRETO No. 7-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35177
 gaceta_fecha: "2020-02-17"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35177 (2020-02-17)|La Gaceta 35177]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35177 (2020-02-17) - Reforma Presupuesto General 2020|La Gaceta 35177]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 7-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200217-35177/download"
@@ -21,7 +21,7 @@ huella: "6b8e19d7e3e12cd2"
 | Tipo de acto | Decreto |
 | Número | 7-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35177 (2020-02-17)\|La Gaceta 35177]] del 2020-02-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35177 (2020-02-17) - Reforma Presupuesto General 2020\|La Gaceta 35177]] del 2020-02-17 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 7-2020 |
 

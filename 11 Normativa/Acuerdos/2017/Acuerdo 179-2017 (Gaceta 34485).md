@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "179-2017"
 titulo: "ACUERDO EJECUTIVO No. 179-2017"
-emisor: "SERVICIO DE ADMINISTRACIÓN DE RENTAS"
+emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria"
 gaceta_numero: 34485
-gaceta_fecha: "2017-10-07"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34485 (2017-10-07)|La Gaceta 34485]]"
+gaceta_fecha: "2017-11-07"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34485 (2017-11-07) - Soporte técnico ORACLE del SAR +1|La Gaceta 34485]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 179-2017Acuerdo Ejecutivo No. SAR-036-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171007-34485/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "8dad06f47061dfcb"
 ---
 <!-- portal:inicio -->
@@ -20,8 +20,8 @@ huella: "8dad06f47061dfcb"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 179-2017 |
-| Emisor | SERVICIO DE ADMINISTRACIÓN DE RENTAS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34485 (2017-10-07)\|La Gaceta 34485]] del 2017-10-07 |
+| Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34485 (2017-11-07) - Soporte técnico ORACLE del SAR +1\|La Gaceta 34485]] del 2017-11-07 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 179-2017Acuerdo Ejecutivo No. SAR-036-2017 |
 
@@ -65,7 +65,7 @@ RICARDO ARTURO PAZ MEJÍA DIRECTOR GENERAL DEL SERVICIO NACIONAL DE SANIDAD E IN
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34485 del 2017-10-07, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171007-34485/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34485 del 2017-11-07, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171007-34485/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

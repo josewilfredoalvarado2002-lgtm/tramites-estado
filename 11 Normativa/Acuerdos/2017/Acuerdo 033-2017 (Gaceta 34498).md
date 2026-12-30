@@ -5,12 +5,12 @@ numero: "033-2017"
 titulo: "ACUERDO NÚMERO 033-2017"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34498
-gaceta_fecha: "2017-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34498 (2017-10-22)|La Gaceta 34498]]"
+gaceta_fecha: "2017-11-22"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34498 (2017-11-22) - Reforma Decreto PCM-057-2017, Código Verde +4|La Gaceta 34498]]"
 paginas: "A. 8"
 sumario: "Decreto Ejecutivo número PCM-077-2017; INSTITUTO DE CONSERVACIÓN FORESTAL: Acuerdos 017-2017, 021-2017, 029-2016,033-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171022-34498/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "fa7c4cf46959dcc8"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "fa7c4cf46959dcc8"
 | Tipo de acto | Acuerdo |
 | Número | 033-2017 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34498 (2017-10-22)\|La Gaceta 34498]] del 2017-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34498 (2017-11-22) - Reforma Decreto PCM-057-2017, Código Verde +4\|La Gaceta 34498]] del 2017-11-22 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-077-2017; INSTITUTO DE CONSERVACIÓN FORESTAL: Acuerdos 017-2017, 021-2017, 029-2016,033-2017 |
 
@@ -55,7 +55,7 @@ MISAEL LEÓN CARVAJAL DIRECTOR EJECUTIVO ICF GUDIT MARIEL MUÑOZ SECRETARIA GENE
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34498 del 2017-10-22, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171022-34498/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34498 del 2017-11-22, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171022-34498/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

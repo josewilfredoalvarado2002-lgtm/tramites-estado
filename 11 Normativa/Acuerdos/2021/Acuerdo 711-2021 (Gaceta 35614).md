@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 711-2021"
 emisor: "Secretaría de Recursos Naturales y Ambiente"
 gaceta_numero: 35614
 gaceta_fecha: "2021-05-31"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35614 (2021-05-31)|La Gaceta 35614]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35614 (2021-05-31) - Marco Macro Fiscal 2022-2025 +1|La Gaceta 35614]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo No. 711-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210531-35614/download"
@@ -21,7 +21,7 @@ huella: "5cbba14abc44365c"
 | Tipo de acto | Acuerdo |
 | Número | 711-2021 |
 | Emisor | Secretaría de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35614 (2021-05-31)\|La Gaceta 35614]] del 2021-05-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35614 (2021-05-31) - Marco Macro Fiscal 2022-2025 +1\|La Gaceta 35614]] del 2021-05-31 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 711-2021 |
 

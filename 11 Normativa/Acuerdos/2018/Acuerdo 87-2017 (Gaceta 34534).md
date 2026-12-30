@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 87-2017"
 emisor: "DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 34534
 gaceta_fecha: "2018-01-05"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34534 (2018-01-05)|La Gaceta 34534]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34534 (2018-01-05) - Prórroga de delegación +1|La Gaceta 34534]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ejecutivos Nos. 86-2017, 87-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180105-34534/download"
@@ -21,7 +21,7 @@ huella: "50aa126098a3f4b9"
 | Tipo de acto | Acuerdo |
 | Número | 87-2017 |
 | Emisor | DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34534 (2018-01-05)\|La Gaceta 34534]] del 2018-01-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34534 (2018-01-05) - Prórroga de delegación +1\|La Gaceta 34534]] del 2018-01-05 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 86-2017, 87-2017 |
 

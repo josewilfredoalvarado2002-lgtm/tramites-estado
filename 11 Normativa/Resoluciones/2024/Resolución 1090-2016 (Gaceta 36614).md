@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1090-2016"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36614
 gaceta_fecha: "2024-08-16"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36614 (2024-08-16)|La Gaceta 36614]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36614 (2024-08-16) - Personalidad jurídica agua El Sauce|La Gaceta 36614]]"
 paginas: "A. 1 - 12"
 sumario: "Resolución No. 1090-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240816-36614/download"
@@ -21,7 +21,7 @@ huella: "9ff412bd534e46b2"
 | Tipo de acto | Resolución |
 | Número | 1090-2016 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36614 (2024-08-16)\|La Gaceta 36614]] del 2024-08-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36614 (2024-08-16) - Personalidad jurídica agua El Sauce\|La Gaceta 36614]] del 2024-08-16 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Resolución No. 1090-2016 |
 

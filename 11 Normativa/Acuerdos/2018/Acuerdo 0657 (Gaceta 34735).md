@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0657"
 emisor: "SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 gaceta_numero: 34735
 gaceta_fecha: "2018-09-03"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34735 (2018-09-03)|La Gaceta 34735]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34735 (2018-09-03) - Bancos de materiales, PRODECON CA-5|La Gaceta 34735]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 0657"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180903-34735/download"
@@ -21,7 +21,7 @@ huella: "631dff816bd6c47c"
 | Tipo de acto | Acuerdo |
 | Número | 0657 |
 | Emisor | SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34735 (2018-09-03)\|La Gaceta 34735]] del 2018-09-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34735 (2018-09-03) - Bancos de materiales, PRODECON CA-5\|La Gaceta 34735]] del 2018-09-03 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 0657 |
 

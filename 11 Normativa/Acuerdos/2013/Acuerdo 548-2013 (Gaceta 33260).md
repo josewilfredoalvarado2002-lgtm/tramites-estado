@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 548-2013"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33260
 gaceta_fecha: "2013-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33260 (2013-10-24)|La Gaceta 33260]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33260 (2013-10-24) - Reglamento de Bonos del Fideicomiso ENEE +3|La Gaceta 33260]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo Ejecutivo No. 548-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131024-33260/download"
@@ -21,7 +21,7 @@ huella: "80a37a419291ef02"
 | Tipo de acto | Acuerdo |
 | Número | 548-2013 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33260 (2013-10-24)\|La Gaceta 33260]] del 2013-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33260 (2013-10-24) - Reglamento de Bonos del Fideicomiso ENEE +3\|La Gaceta 33260]] del 2013-10-24 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 548-2013. |
 

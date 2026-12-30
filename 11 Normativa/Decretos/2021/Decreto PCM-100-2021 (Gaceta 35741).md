@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-100-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35741
 gaceta_fecha: "2021-10-08"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35741 (2021-10-08)|La Gaceta 35741]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35741 (2021-10-08) - Reforma Decreto PCM-02-2007, combustibles|La Gaceta 35741]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número PCM-100-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211008-35741/download"
@@ -21,7 +21,7 @@ huella: "7ea7dea0ab734e9a"
 | Tipo de acto | Decreto |
 | Número | PCM-100-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35741 (2021-10-08)\|La Gaceta 35741]] del 2021-10-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35741 (2021-10-08) - Reforma Decreto PCM-02-2007, combustibles\|La Gaceta 35741]] del 2021-10-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-100-2021 |
 

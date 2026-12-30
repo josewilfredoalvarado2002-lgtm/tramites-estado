@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación, Resolución No. 1556-20
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 37137
 gaceta_fecha: "2026-05-09"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37137 (2026-05-09)|La Gaceta 37137]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37137 (2026-05-09) - Personalidad jurídica agua Sicatacare|La Gaceta 37137]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 1556-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260509-37137/download"
@@ -21,7 +21,7 @@ huella: "d624a4f155ca03a7"
 | Tipo de acto | Resolución |
 | Número | 1556-2025 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37137 (2026-05-09)\|La Gaceta 37137]] del 2026-05-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37137 (2026-05-09) - Personalidad jurídica agua Sicatacare\|La Gaceta 37137]] del 2026-05-09 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1556-2025 |
 

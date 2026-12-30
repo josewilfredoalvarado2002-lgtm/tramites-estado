@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 074-SEDIS-2019"
 emisor: "Secretaría de Desarrollo e Inclusión Social"
 gaceta_numero: 35101
 gaceta_fecha: "2019-11-18"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35101 (2019-11-18)|La Gaceta 35101]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35101 (2019-11-18) - Reparaciones menores de embarcaciones +1|La Gaceta 35101]]"
 paginas: "A. 4 - 12"
 sumario: "Acuerdo Ministerial número 074-SEDIS-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191118-35101/download"
@@ -21,7 +21,7 @@ huella: "3a81d81810f63bb2"
 | Tipo de acto | Acuerdo |
 | Número | 074-SEDIS-2019 |
 | Emisor | Secretaría de Desarrollo e Inclusión Social |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35101 (2019-11-18)\|La Gaceta 35101]] del 2019-11-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35101 (2019-11-18) - Reparaciones menores de embarcaciones +1\|La Gaceta 35101]] del 2019-11-18 |
 | Páginas | A. 4 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número 074-SEDIS-2019 |
 

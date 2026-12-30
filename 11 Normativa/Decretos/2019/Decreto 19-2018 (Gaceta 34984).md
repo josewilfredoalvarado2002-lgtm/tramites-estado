@@ -6,7 +6,7 @@ titulo: "DECRETO No. 19-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34984
 gaceta_fecha: "2019-07-01"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34984 (2019-07-01)|La Gaceta 34984]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34984 (2019-07-01) - Reglamento Ley de Aeronáutica Civil +1|La Gaceta 34984]]"
 paginas: "A. 1 - 18"
 sumario: "Decreto No. 19-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190701-34984/download"
@@ -21,7 +21,7 @@ huella: "243af0d645bff35c"
 | Tipo de acto | Decreto |
 | Número | 19-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34984 (2019-07-01)\|La Gaceta 34984]] del 2019-07-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34984 (2019-07-01) - Reglamento Ley de Aeronáutica Civil +1\|La Gaceta 34984]] del 2019-07-01 |
 | Páginas | A. 1 - 18 |
 | Según el sumario de La Gaceta | Decreto No. 19-2018 |
 

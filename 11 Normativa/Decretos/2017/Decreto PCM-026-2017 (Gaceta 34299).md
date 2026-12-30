@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-026-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34299
 gaceta_fecha: "2017-03-25"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34299 (2017-03-25)|La Gaceta 34299]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34299 (2017-03-25) - Pruebas de confianza y polígrafo +2|La Gaceta 34299]]"
 paginas: "A. 6 - 8"
 sumario: "Decretos Ejecutivos números PCM-026-2017, 027-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170325-34299/download"
@@ -21,7 +21,7 @@ huella: "bb853ddcb80c2860"
 | Tipo de acto | Decreto |
 | Número | PCM-026-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34299 (2017-03-25)\|La Gaceta 34299]] del 2017-03-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34299 (2017-03-25) - Pruebas de confianza y polígrafo +2\|La Gaceta 34299]] del 2017-03-25 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-026-2017, 027-2017 |
 

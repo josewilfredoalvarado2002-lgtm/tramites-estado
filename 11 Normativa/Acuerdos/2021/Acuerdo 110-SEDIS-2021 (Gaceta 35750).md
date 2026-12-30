@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 110-SEDIS-2021"
 emisor: "Secretaría de Desarrollo e Inclusión Social"
 gaceta_numero: 35750
 gaceta_fecha: "2021-10-19"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35750 (2021-10-19)|La Gaceta 35750]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35750 (2021-10-19) - Ley de Descentralización del Estado +1|La Gaceta 35750]]"
 paginas: "A. 17 - 20"
 sumario: "Acuerdo Ministerial número 110-SEDIS-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211019-35750/download"
@@ -21,7 +21,7 @@ huella: "3cdcad152df494b9"
 | Tipo de acto | Acuerdo |
 | Número | 110-SEDIS-2021 |
 | Emisor | Secretaría de Desarrollo e Inclusión Social |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35750 (2021-10-19)\|La Gaceta 35750]] del 2021-10-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35750 (2021-10-19) - Ley de Descentralización del Estado +1\|La Gaceta 35750]] del 2021-10-19 |
 | Páginas | A. 17 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número 110-SEDIS-2021 |
 

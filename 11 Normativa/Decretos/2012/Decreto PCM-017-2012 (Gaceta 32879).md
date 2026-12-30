@@ -2,30 +2,42 @@
 tipo: "norma"
 tipo_acto: "Decreto"
 numero: "PCM-017-2012"
-titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM-017-2012."
-emisor: "PRESIDENCIA DE LA REPÚBLICA"
+titulo: "DECRETO EJECUTIVO NÚMERO PCM-017-2012"
+emisor: "Presidencia de la República"
 gaceta_numero: 32879
 gaceta_fecha: "2012-07-23"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32879 (2012-07-23)|La Gaceta 32879]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32879 (2012-07-23) - Unidad de Recuperación de Especies, SERNA|La Gaceta 32879]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número PCM-017-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120723-32879/download"
-extraido: "2026-11-15"
-huella: "c998f5fb7c96067b"
+extraido: "2026-12-28"
+huella: "a388ad2422a0ece6"
 ---
 <!-- portal:inicio -->
-# Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM-017-2012.
+# DECRETO EJECUTIVO NÚMERO PCM-017-2012
 
 | Dato | Valor |
 | --- | --- |
 | Tipo de acto | Decreto |
 | Número | PCM-017-2012 |
-| Emisor | PRESIDENCIA DE LA REPÚBLICA |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32879 (2012-07-23)\|La Gaceta 32879]] del 2012-07-23 |
+| Emisor | Presidencia de la República |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32879 (2012-07-23) - Unidad de Recuperación de Especies, SERNA\|La Gaceta 32879]] del 2012-07-23 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-017-2012. |
 
 ## Texto
+
+EL PRESIDENTE DE LA REPÚBLICA EN CONSEJO DE MINISTROS,
+
+CONSIDERANDO: Que es de interés nacional velar por la protección y conservación de la flora y fauna silvestre, que constituyen una parte importante del bienestar humano y de la diversidad biológica del país.
+
+CONSIDERANDO: Que los sitios de belleza natural, monumentos y zonas reservadas, estarán bajo la protección del Estado.
+
+CONSIDERANDO: Que la fauna animal protegida debe ser objeto de protección especial por su rareza, condición y diversidad genética.
+
+CONSIDERANDO: Que es de conveniencia nacional la conservación de algunos especímenes que se encuentran en peligro de extinción.
+
+CONSIDERANDO: Que Honduras ratificó el 21 de febrero de 1995 el Convenio Internacional sobre Diversidad Biológica, y que en su Artículo 9 establece que las acciones de conservación in situ, que se desarrollan en el hábitat natural de las especies, deben complementarse con las medidas de conservación ex situ.
 
 CONSIDERANDO: Que el actual Zoológico Metropolitano del Distrito Central denominado: “Centro Nacional de Conservación y Recuperación de Especies Rosy Walther”, funciona como único centro de acopio y recolección de especies decomisadas a nivel nacional.
 

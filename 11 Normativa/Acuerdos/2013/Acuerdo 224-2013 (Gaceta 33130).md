@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 224-2013"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33130
 gaceta_fecha: "2013-05-22"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33130 (2013-05-22)|La Gaceta 33130]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33130 (2013-05-22) - Estructura presupuestaria 2013 +2|La Gaceta 33130]]"
 paginas: "A. 1 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130522-33130/download"
@@ -21,7 +21,7 @@ huella: "d671078e516626e9"
 | Tipo de acto | Acuerdo |
 | Número | 224-2013 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33130 (2013-05-22)\|La Gaceta 33130]] del 2013-05-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33130 (2013-05-22) - Estructura presupuestaria 2013 +2\|La Gaceta 33130]] del 2013-05-22 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

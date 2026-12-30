@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 045-2014"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 33448
 gaceta_fecha: "2014-06-09"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33448 (2014-06-09)|La Gaceta 33448]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33448 (2014-06-09) - Parque Natural La Montañita, vida silvestre +1|La Gaceta 33448]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo No. 045-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140609-33448/download"
@@ -21,7 +21,7 @@ huella: "b5f313c371e55688"
 | Tipo de acto | Acuerdo |
 | Número | 045-2014 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33448 (2014-06-09)\|La Gaceta 33448]] del 2014-06-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33448 (2014-06-09) - Parque Natural La Montañita, vida silvestre +1\|La Gaceta 33448]] del 2014-06-09 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 045-2014 |
 

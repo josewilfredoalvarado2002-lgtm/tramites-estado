@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 1-2022"
 emisor: "No consta en la fuente"
 gaceta_numero: 35922
 gaceta_fecha: "2022-05-13"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35922 (2022-05-13)|La Gaceta 35922]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35922 (2022-05-13) - Delegación de firma, nombramientos del IP +1|La Gaceta 35922]]"
 paginas: "A. 1 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220513-35922/download"
@@ -21,7 +21,7 @@ huella: "26c363e43a47e712"
 | Tipo de acto | Acuerdo |
 | Número | 1-2022 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35922 (2022-05-13)\|La Gaceta 35922]] del 2022-05-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35922 (2022-05-13) - Delegación de firma, nombramientos del IP +1\|La Gaceta 35922]] del 2022-05-13 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 92-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33883
 gaceta_fecha: "2015-11-14"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33883 (2015-11-14)|La Gaceta 33883]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33883 (2015-11-14) - Reforma Decreto 53-2015, Cooperativas +1|La Gaceta 33883]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 92-2015. A. 1-3"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151114-33883/download"
@@ -21,7 +21,7 @@ huella: "d1006edc462c310c"
 | Tipo de acto | Decreto |
 | Número | 92-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33883 (2015-11-14)\|La Gaceta 33883]] del 2015-11-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33883 (2015-11-14) - Reforma Decreto 53-2015, Cooperativas +1\|La Gaceta 33883]] del 2015-11-14 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 92-2015. A. 1-3 |
 

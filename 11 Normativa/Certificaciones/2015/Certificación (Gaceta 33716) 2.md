@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33716
 gaceta_fecha: "2015-04-28"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33716 (2015-04-28)|La Gaceta 33716]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33716 (2015-04-28) - Reglamento Ley Reconversión de Deuda +2|La Gaceta 33716]]"
 paginas: "A. 11 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150428-33716/download"
@@ -21,7 +21,7 @@ huella: "4faeb3b38b1d6e45"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33716 (2015-04-28)\|La Gaceta 33716]] del 2015-04-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33716 (2015-04-28) - Reglamento Ley Reconversión de Deuda +2\|La Gaceta 33716]] del 2015-04-28 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

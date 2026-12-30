@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 014-2008"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE CULTURA, ARTES Y DEPORTES"
 gaceta_numero: 32792
 gaceta_fecha: "2012-04-10"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32792 (2012-04-10)|La Gaceta 32792]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32792 (2012-04-10) - Reforma Ley de Privación de Dominio +4|La Gaceta 32792]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo Ejecutivo No. 014-2008."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120410-32792/download"
@@ -21,7 +21,7 @@ huella: "c03f0f9f7d01cdc9"
 | Tipo de acto | Acuerdo |
 | Número | 014-2008 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE CULTURA, ARTES Y DEPORTES |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32792 (2012-04-10)\|La Gaceta 32792]] del 2012-04-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32792 (2012-04-10) - Reforma Ley de Privación de Dominio +4\|La Gaceta 32792]] del 2012-04-10 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 014-2008. |
 

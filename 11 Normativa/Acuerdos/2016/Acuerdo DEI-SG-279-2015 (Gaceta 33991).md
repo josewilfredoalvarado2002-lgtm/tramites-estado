@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DEI-SG-279-2015"
 emisor: "Dirección Ejecutiva de Ingresos DEI"
 gaceta_numero: 33991
 gaceta_fecha: "2016-03-22"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33991 (2016-03-22)|La Gaceta 33991]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33991 (2016-03-22) - Comprobante de Compras Eventuales|La Gaceta 33991]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo No.DEI-SG-279-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160322-33991/download"
@@ -21,7 +21,7 @@ huella: "785a8b7c340729a8"
 | Tipo de acto | Acuerdo |
 | Número | DEI-SG-279-2015 |
 | Emisor | Dirección Ejecutiva de Ingresos DEI |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33991 (2016-03-22)\|La Gaceta 33991]] del 2016-03-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33991 (2016-03-22) - Comprobante de Compras Eventuales\|La Gaceta 33991]] del 2016-03-22 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No.DEI-SG-279-2015 |
 

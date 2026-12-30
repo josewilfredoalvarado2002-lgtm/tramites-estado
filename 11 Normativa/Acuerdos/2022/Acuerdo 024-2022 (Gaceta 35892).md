@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 024-2022"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 35892
 gaceta_fecha: "2022-04-06"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35892 (2022-04-06)|La Gaceta 35892]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35892 (2022-04-06) - Sector agropecuario, prioridad nacional +2|La Gaceta 35892]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdos Ministeriales Nos. 023-2022, 024-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220406-35892/download"
@@ -21,7 +21,7 @@ huella: "ae44b20bf633326c"
 | Tipo de acto | Acuerdo |
 | Número | 024-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35892 (2022-04-06)\|La Gaceta 35892]] del 2022-04-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35892 (2022-04-06) - Sector agropecuario, prioridad nacional +2\|La Gaceta 35892]] del 2022-04-06 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 023-2022, 024-2022 |
 

@@ -6,12 +6,12 @@ titulo: "ACUERDO CREE-42-2025"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 36833
 gaceta_fecha: "2025-05-09"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36833 (2025-05-09)|La Gaceta 36833]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36833 (2025-05-09) - Reforma Ley de Fomento para la Lectura +2|La Gaceta 36833]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo CREE-42-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250509-36833/download"
-extraido: "2026-11-14"
-huella: "5585fbc8e7ebefc0"
+extraido: "2026-12-28"
+huella: "7354f7d70de21d65"
 ---
 <!-- portal:inicio -->
 # ACUERDO CREE-42-2025
@@ -21,7 +21,7 @@ huella: "5585fbc8e7ebefc0"
 | Tipo de acto | Acuerdo |
 | Número | CREE-42-2025 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36833 (2025-05-09)\|La Gaceta 36833]] del 2025-05-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36833 (2025-05-09) - Reforma Ley de Fomento para la Lectura +2\|La Gaceta 36833]] del 2025-05-09 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo CREE-42-2025 |
 
@@ -95,7 +95,7 @@ Cada periodo de ajuste considera los costos reales del último mes del periodo d
 
 6. La CREE realizará la suma algebraica entre el costo de generación previsto para el período p, la diferencia acumulada descrita anteriormente y si aplica, otros ajustes solicitados por el operador del municipio de Guanaja. De manera que la CREE realizará el ajuste tarifario de la siguiente forma:
 
-𝐶𝐶𝐶𝐶𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔= 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔+ 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔−1 −𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔−1 + 𝑂𝑂𝑂𝑂𝑂𝑂𝑂𝑂𝑔𝑔𝑔𝑔 𝐶𝐶𝐶𝐶𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔= 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑 𝑔𝑔𝑔𝑔𝑑𝑑𝑑𝑑𝑔𝑔𝑔𝑔𝑑𝑑𝑑𝑑𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔ó𝑔𝑔𝑔𝑔 𝑝𝑝𝑝𝑝𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 𝑑𝑑𝑑𝑑𝑒𝑒𝑒𝑒 𝑝𝑝𝑝𝑝𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑 𝑔𝑔𝑔𝑔𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 𝑝𝑝𝑝𝑝 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔= 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑 𝑔𝑔𝑔𝑔𝑑𝑑𝑑𝑑𝑔𝑔𝑔𝑔𝑑𝑑𝑑𝑑𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔ó𝑔𝑔𝑔𝑔 𝑝𝑝𝑝𝑝𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑝𝑝𝑝𝑝𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 𝑝𝑝𝑝𝑝𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 𝑑𝑑𝑑𝑑𝑒𝑒𝑒𝑒 𝑝𝑝𝑝𝑝𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑í𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 𝑝𝑝𝑝𝑝 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔−1 = 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑 𝑔𝑔𝑔𝑔𝑑𝑑𝑑𝑑𝑔𝑔𝑔𝑔𝑑𝑑𝑑𝑑𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔ó𝑔𝑔𝑔𝑔 𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 𝑝𝑝𝑝𝑝𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 𝑑𝑑𝑑𝑑𝑒𝑒𝑒𝑒 𝑝𝑝𝑝𝑝𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑í𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 𝑝𝑝𝑝𝑝−1 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔−1 = 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑 𝑔𝑔𝑔𝑔𝑑𝑑𝑑𝑑𝑔𝑔𝑔𝑔𝑑𝑑𝑑𝑑𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔ó𝑔𝑔𝑔𝑔 𝑝𝑝𝑝𝑝𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑝𝑝𝑝𝑝𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 𝑝𝑝𝑝𝑝𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 𝑑𝑑𝑑𝑑𝑒𝑒𝑒𝑒 𝑝𝑝𝑝𝑝𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑í𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 𝑝𝑝𝑝𝑝−1 𝑂𝑂𝑂𝑂𝑂𝑂𝑂𝑂𝑔𝑔𝑔𝑔= 𝑂𝑂𝑂𝑂𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 𝑔𝑔𝑔𝑔𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 𝑝𝑝𝑝𝑝𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 𝑑𝑑𝑑𝑑𝑒𝑒𝑒𝑒 𝑝𝑝𝑝𝑝𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑í𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 𝑝𝑝𝑝𝑝 𝐸𝐸𝐸𝐸𝐶𝐶𝐶𝐶𝑔𝑔𝑔𝑔= 𝐸𝐸𝐸𝐸𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔í𝑔𝑔𝑔𝑔 𝑝𝑝𝑝𝑝𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑝𝑝𝑝𝑝𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 𝑝𝑝𝑝𝑝𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 𝑑𝑑𝑑𝑑𝑒𝑒𝑒𝑒 𝑝𝑝𝑝𝑝𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑í𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 𝑝𝑝𝑝𝑝 Para cada ajuste trimestral, el cálculo tarifario y el costo de generación se expresarán en lempiras y el tipo de cambio a utilizar para actualizar los activos y las inversiones, será el del día anterior de la fecha de aprobación”.
+𝐶𝐶𝐶𝐶𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔= 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔+ 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔−1 −𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔−1 + 𝑂𝑂𝑂𝑂𝑂𝑂𝑂𝑂𝑔𝑔𝑔𝑔 𝐸𝐸𝐸𝐸𝐶𝐶𝐶𝐶𝑔𝑔𝑔𝑔 𝐶𝐶𝐶𝐶𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔= 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑 𝑔𝑔𝑔𝑔𝑑𝑑𝑑𝑑𝑔𝑔𝑔𝑔𝑑𝑑𝑑𝑑𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔ó𝑔𝑔𝑔𝑔 𝑝𝑝𝑝𝑝𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 𝑑𝑑𝑑𝑑𝑒𝑒𝑒𝑒 𝑝𝑝𝑝𝑝𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑 𝑔𝑔𝑔𝑔𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 𝑝𝑝𝑝𝑝 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔= 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑 𝑔𝑔𝑔𝑔𝑑𝑑𝑑𝑑𝑔𝑔𝑔𝑔𝑑𝑑𝑑𝑑𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔ó𝑔𝑔𝑔𝑔 𝑝𝑝𝑝𝑝𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑝𝑝𝑝𝑝𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 𝑝𝑝𝑝𝑝𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 𝑑𝑑𝑑𝑑𝑒𝑒𝑒𝑒 𝑝𝑝𝑝𝑝𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑í𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 𝑝𝑝𝑝𝑝 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔−1 = 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑 𝑔𝑔𝑔𝑔𝑑𝑑𝑑𝑑𝑔𝑔𝑔𝑔𝑑𝑑𝑑𝑑𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔ó𝑔𝑔𝑔𝑔 𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 𝑝𝑝𝑝𝑝𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 𝑑𝑑𝑑𝑑𝑒𝑒𝑒𝑒 𝑝𝑝𝑝𝑝𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑í𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 𝑝𝑝𝑝𝑝−1 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔−1 = 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑 𝑔𝑔𝑔𝑔𝑑𝑑𝑑𝑑𝑔𝑔𝑔𝑔𝑑𝑑𝑑𝑑𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔ó𝑔𝑔𝑔𝑔 𝑝𝑝𝑝𝑝𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑝𝑝𝑝𝑝𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 𝑝𝑝𝑝𝑝𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 𝑑𝑑𝑑𝑑𝑒𝑒𝑒𝑒 𝑝𝑝𝑝𝑝𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑í𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 𝑝𝑝𝑝𝑝−1 𝑂𝑂𝑂𝑂𝑂𝑂𝑂𝑂𝑔𝑔𝑔𝑔= 𝑂𝑂𝑂𝑂𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 𝑔𝑔𝑔𝑔𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 𝑝𝑝𝑝𝑝𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 𝑑𝑑𝑑𝑑𝑒𝑒𝑒𝑒 𝑝𝑝𝑝𝑝𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑í𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 𝑝𝑝𝑝𝑝 𝐸𝐸𝐸𝐸𝐶𝐶𝐶𝐶𝑔𝑔𝑔𝑔= 𝐸𝐸𝐸𝐸𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔í𝑔𝑔𝑔𝑔 𝑝𝑝𝑝𝑝𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑝𝑝𝑝𝑝𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 𝑝𝑝𝑝𝑝𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 𝑑𝑑𝑑𝑑𝑒𝑒𝑒𝑒 𝑝𝑝𝑝𝑝𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑í𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 𝑝𝑝𝑝𝑝 Para cada ajuste trimestral, el cálculo tarifario y el costo de generación se expresarán en lempiras y el tipo de cambio a utilizar para actualizar los activos y las inversiones, será el del día anterior de la fecha de aprobación”.
 
 SEGUNDO: Instruir a la Secretaría General de la Comisión Reguladora de Energía Eléctrica (CREE), para que proceda a requerir al represente o apoderado legal de la Secretaría de Energía para que en su calidad de interventor realice lo siguiente: i. Presente el costo de generación previsto para el primer ajuste trimestral (mayo-julio) del 2025 y toda la documentación relacionada con las ventas de energía y los costos de generación (tanto de energía y potencia incluyendo los costos de combustible) de enero, febrero y marzo de 2025 del municipio de Guanaja, dicha información deberá de ser presentada a más tardar el 24 de abril del 2025; ii.
 

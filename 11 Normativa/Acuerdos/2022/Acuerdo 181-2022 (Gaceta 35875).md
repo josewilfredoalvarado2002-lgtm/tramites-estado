@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 181-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35875
 gaceta_fecha: "2022-03-17"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35875 (2022-03-17)|La Gaceta 35875]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35875 (2022-03-17) - Reforma Reglamento Mercado de Divisas +2|La Gaceta 35875]]"
 paginas: "A. 1 - 7"
 sumario: "Acuerdo Ejecutivo número 181-2022Decreto Ejecutivo PCM-02-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220317-35875/download"
@@ -21,7 +21,7 @@ huella: "97dff24be7d9347a"
 | Tipo de acto | Acuerdo |
 | Número | 181-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35875 (2022-03-17)\|La Gaceta 35875]] del 2022-03-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35875 (2022-03-17) - Reforma Reglamento Mercado de Divisas +2\|La Gaceta 35875]] del 2022-03-17 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 181-2022Decreto Ejecutivo PCM-02-2022 |
 

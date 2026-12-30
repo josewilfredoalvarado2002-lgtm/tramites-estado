@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 279-2025"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36940
 gaceta_fecha: "2025-09-11"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36940 (2025-09-11)|La Gaceta 36940]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36940 (2025-09-11) - Reforma Ley de Tránsito +1|La Gaceta 36940]]"
 paginas: "A. 5 - 24"
 sumario: "Acuerdo No. 279-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250911-36940/download"
@@ -21,7 +21,7 @@ huella: "962a2f7b03f14162"
 | Tipo de acto | Acuerdo |
 | Número | 279-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36940 (2025-09-11)\|La Gaceta 36940]] del 2025-09-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36940 (2025-09-11) - Reforma Ley de Tránsito +1\|La Gaceta 36940]] del 2025-09-11 |
 | Páginas | A. 5 - 24 |
 | Según el sumario de La Gaceta | Acuerdo No. 279-2025 |
 

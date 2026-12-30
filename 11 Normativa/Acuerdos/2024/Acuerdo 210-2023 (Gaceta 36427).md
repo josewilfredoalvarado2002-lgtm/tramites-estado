@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. NO. 210-2023"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE DEFENSA NACIONAL"
 gaceta_numero: 36427
 gaceta_fecha: "2024-01-06"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36427 (2024-01-06)|La Gaceta 36427]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36427 (2024-01-06) - Reforma Reglamento de Becas, Defensa +1|La Gaceta 36427]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo S.D.N. No. 210-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240106-36427/download"
@@ -21,7 +21,7 @@ huella: "af7b84085d38f8b0"
 | Tipo de acto | Acuerdo |
 | Número | 210-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE DEFENSA NACIONAL |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36427 (2024-01-06)\|La Gaceta 36427]] del 2024-01-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36427 (2024-01-06) - Reforma Reglamento de Becas, Defensa +1\|La Gaceta 36427]] del 2024-01-06 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 210-2023 |
 

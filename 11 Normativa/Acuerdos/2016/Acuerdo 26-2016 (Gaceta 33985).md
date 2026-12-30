@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 26-2016"
 emisor: "No consta en la fuente"
 gaceta_numero: 33985
 gaceta_fecha: "2016-03-15"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33985 (2016-03-15)|La Gaceta 33985]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33985 (2016-03-15) - Reglamento Certificación Productos Cárnicos +1|La Gaceta 33985]]"
 paginas: "A. 16"
 sumario: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN.Acuerdo No. 26-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160315-33985/download"
@@ -21,7 +21,7 @@ huella: "548d74760855003b"
 | Tipo de acto | Acuerdo |
 | Número | 26-2016 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33985 (2016-03-15)\|La Gaceta 33985]] del 2016-03-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33985 (2016-03-15) - Reglamento Certificación Productos Cárnicos +1\|La Gaceta 33985]] del 2016-03-15 |
 | Páginas | A. 16 |
 | Según el sumario de La Gaceta | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN.Acuerdo No. 26-2016 |
 

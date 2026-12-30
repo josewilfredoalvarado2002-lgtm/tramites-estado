@@ -6,7 +6,7 @@ titulo: "DECRETO No. 127-2017"
 emisor: "Poder Legislativo"
 gaceta_numero: 34636
 gaceta_fecha: "2018-05-10"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34636 (2018-05-10)|La Gaceta 34636]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34636 (2018-05-10) - Reforma Decreto 62-2017, INSEP +8|La Gaceta 34636]]"
 paginas: "A. 7"
 sumario: "Decretos Nos. 3-2018, 4-2018, 10-2018, 11-2018, 127-2017, 128-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180510-34636/download"
@@ -21,7 +21,7 @@ huella: "fbdf310e8bb528a3"
 | Tipo de acto | Decreto |
 | Número | 127-2017 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34636 (2018-05-10)\|La Gaceta 34636]] del 2018-05-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34636 (2018-05-10) - Reforma Decreto 62-2017, INSEP +8\|La Gaceta 34636]] del 2018-05-10 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Decretos Nos. 3-2018, 4-2018, 10-2018, 11-2018, 127-2017, 128-2017 |
 

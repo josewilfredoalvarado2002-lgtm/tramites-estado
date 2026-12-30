@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 517-2026"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 37265
 gaceta_fecha: "2026-10-08"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37265 (2026-10-08)|La Gaceta 37265]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37265 (2026-10-08) - Personalidad jurídica agua La Arboleda|La Gaceta 37265]]"
 paginas: "A. 1 - 8"
 sumario: "Resolución No. 517-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261008-37265/download"
@@ -21,7 +21,7 @@ huella: "df7216f8391e3d56"
 | Tipo de acto | Resolución |
 | Número | 517-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37265 (2026-10-08)\|La Gaceta 37265]] del 2026-10-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37265 (2026-10-08) - Personalidad jurídica agua La Arboleda\|La Gaceta 37265]] del 2026-10-08 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Resolución No. 517-2026 |
 

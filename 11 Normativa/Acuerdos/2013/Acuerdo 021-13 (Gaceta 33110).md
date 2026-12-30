@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 021-13"
 emisor: "Secretaría de Estado Agricultura y Ganadería"
 gaceta_numero: 33110
 gaceta_fecha: "2013-04-27"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33110 (2013-04-27)|La Gaceta 33110]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33110 (2013-04-27) - Fideicomiso de recursos del Bono Soberano +5|La Gaceta 33110]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. 021-13."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130427-33110/download"
@@ -21,7 +21,7 @@ huella: "04df394a73cd12fe"
 | Tipo de acto | Acuerdo |
 | Número | 021-13 |
 | Emisor | Secretaría de Estado Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33110 (2013-04-27)\|La Gaceta 33110]] del 2013-04-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33110 (2013-04-27) - Fideicomiso de recursos del Bono Soberano +5\|La Gaceta 33110]] del 2013-04-27 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 021-13. |
 

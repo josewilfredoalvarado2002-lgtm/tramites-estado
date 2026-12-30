@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 05-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36748
 gaceta_fecha: "2025-01-24"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36748 (2025-01-24)|La Gaceta 36748]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36748 (2025-01-24) - Reforma Decreto PCM-008-97 +1|La Gaceta 36748]]"
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250124-36748/download"
@@ -21,7 +21,7 @@ huella: "327c82ca1b5d47a2"
 | Tipo de acto | Decreto |
 | Número | PCM-05-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36748 (2025-01-24)\|La Gaceta 36748]] del 2025-01-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36748 (2025-01-24) - Reforma Decreto PCM-008-97 +1\|La Gaceta 36748]] del 2025-01-24 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

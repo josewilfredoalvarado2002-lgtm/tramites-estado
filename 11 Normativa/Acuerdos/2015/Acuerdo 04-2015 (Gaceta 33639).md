@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 04-2015"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33639
 gaceta_fecha: "2015-01-23"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33639 (2015-01-23)|La Gaceta 33639]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33639 (2015-01-23) - Nombramientos y cancelaciones (2)|La Gaceta 33639]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdos Nos.: 02-2015 y 04-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150123-33639/download"
@@ -21,7 +21,7 @@ huella: "f29b4d517a689287"
 | Tipo de acto | Acuerdo |
 | Número | 04-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33639 (2015-01-23)\|La Gaceta 33639]] del 2015-01-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33639 (2015-01-23) - Nombramientos y cancelaciones (2)\|La Gaceta 33639]] del 2015-01-23 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 02-2015 y 04-2015. |
 

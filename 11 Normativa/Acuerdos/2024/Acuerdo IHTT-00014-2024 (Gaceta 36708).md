@@ -6,7 +6,7 @@ titulo: "ACUERDO DE DELEGACIÓN No. IHTT-00014-2024"
 emisor: "Instituto Hondureño del Transporte Terrestre IHTT"
 gaceta_numero: 36708
 gaceta_fecha: "2024-12-06"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36708 (2024-12-06)|La Gaceta 36708]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36708 (2024-12-06) - Delegaciones (4)|La Gaceta 36708]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdo de Delegación No. IHTT-00014-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241206-36708/download"
@@ -21,7 +21,7 @@ huella: "71e314f6b3ac8a66"
 | Tipo de acto | Acuerdo |
 | Número | IHTT-00014-2024 |
 | Emisor | Instituto Hondureño del Transporte Terrestre IHTT |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36708 (2024-12-06)\|La Gaceta 36708]] del 2024-12-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36708 (2024-12-06) - Delegaciones (4)\|La Gaceta 36708]] del 2024-12-06 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdo de Delegación No. IHTT-00014-2024 |
 

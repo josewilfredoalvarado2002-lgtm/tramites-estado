@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 023-SP-2021"
 emisor: "Presidencia"
 gaceta_numero: 35658
 gaceta_fecha: "2021-07-16"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35658 (2021-07-16)|La Gaceta 35658]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35658 (2021-07-16) - Derogación Ley del IHNFA +2|La Gaceta 35658]]"
 paginas: "A. 25 - 28"
 sumario: "Acuerdo Ejecutivo número 023-SP-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210716-35658/download"
@@ -21,7 +21,7 @@ huella: "b07063a3f4d3af29"
 | Tipo de acto | Acuerdo |
 | Número | 023-SP-2021 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35658 (2021-07-16)\|La Gaceta 35658]] del 2021-07-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35658 (2021-07-16) - Derogación Ley del IHNFA +2\|La Gaceta 35658]] del 2021-07-16 |
 | Páginas | A. 25 - 28 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 023-SP-2021 |
 

@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "024-2011"
 titulo: "ACUERDO No. 024-2011"
-emisor: "Secretaría de Industria"
+emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32516
 gaceta_fecha: "2011-05-16"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32516 (2011-05-16)|La Gaceta 32516]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32516 (2011-05-16) - Precios de los combustibles +11|La Gaceta 32516]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos.: 016-2011, 020-2011, 021-2011, 022-2011, 024-2011, 025-2011, 026-2011, 298-2011. 315-2011, 316-2011 y 321-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110516-32516/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "723e1c721a747d44"
 ---
 <!-- portal:inicio -->
@@ -20,8 +20,8 @@ huella: "723e1c721a747d44"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 024-2011 |
-| Emisor | Secretaría de Industria |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32516 (2011-05-16)\|La Gaceta 32516]] del 2011-05-16 |
+| Emisor | Secretaría de Industria y Comercio |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32516 (2011-05-16) - Precios de los combustibles +11\|La Gaceta 32516]] del 2011-05-16 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 016-2011, 020-2011, 021-2011, 022-2011, 024-2011, 025-2011, 026-2011, 298-2011. 315-2011, 316-2011 y 321-2011. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 035-2023"
 emisor: "Secretaría de Estado en los Despachos de Infraestructura y Transporte (SIT)"
 gaceta_numero: 36455
 gaceta_fecha: "2024-02-08"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36455 (2024-02-08)|La Gaceta 36455]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36455 (2024-02-08) - Obra vial Trinidad-Naranjito +2|La Gaceta 36455]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdo Ministerial No. 035-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240208-36455/download"
@@ -21,7 +21,7 @@ huella: "36f6e137ed09ba63"
 | Tipo de acto | Acuerdo |
 | Número | 035-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Infraestructura y Transporte (SIT) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36455 (2024-02-08)\|La Gaceta 36455]] del 2024-02-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36455 (2024-02-08) - Obra vial Trinidad-Naranjito +2\|La Gaceta 36455]] del 2024-02-08 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 035-2023 |
 

@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 01-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36122
 gaceta_fecha: "2023-01-06"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36122 (2023-01-06)|La Gaceta 36122]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36122 (2023-01-06) - Prórroga de restricción de derechos|La Gaceta 36122]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto Ejecutivo Número PCM 01-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230106-36122/download"
@@ -21,7 +21,7 @@ huella: "062c0652b09b72d2"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36122 (2023-01-06)\|La Gaceta 36122]] del 2023-01-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36122 (2023-01-06) - Prórroga de restricción de derechos\|La Gaceta 36122]] del 2023-01-06 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 01-2023 |
 

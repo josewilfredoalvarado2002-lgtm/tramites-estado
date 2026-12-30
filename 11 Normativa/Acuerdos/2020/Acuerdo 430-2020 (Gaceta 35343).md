@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 430-2020"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35343
 gaceta_fecha: "2020-08-14"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35343 (2020-08-14)|La Gaceta 35343]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35343 (2020-08-14) - Reglamento Ley Soberanía del Espacio Aéreo +4|La Gaceta 35343]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo Ejecutivo número 266-2020, Acuerdo número 430-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200814-35343/download"
@@ -21,7 +21,7 @@ huella: "b43d3f8302c20b95"
 | Tipo de acto | Acuerdo |
 | Número | 430-2020 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35343 (2020-08-14)\|La Gaceta 35343]] del 2020-08-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35343 (2020-08-14) - Reglamento Ley Soberanía del Espacio Aéreo +4\|La Gaceta 35343]] del 2020-08-14 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 266-2020, Acuerdo número 430-2020 |
 

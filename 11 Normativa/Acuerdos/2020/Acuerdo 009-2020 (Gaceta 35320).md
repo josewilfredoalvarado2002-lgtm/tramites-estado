@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 009-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35320
 gaceta_fecha: "2020-07-21"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35320 (2020-07-21)|La Gaceta 35320]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35320 (2020-07-21) - Contratación directa del IHCIETI +1|La Gaceta 35320]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos números 009-2020, 013-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200721-35320/download"
@@ -21,7 +21,7 @@ huella: "b7ee432e4201971c"
 | Tipo de acto | Acuerdo |
 | Número | 009-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35320 (2020-07-21)\|La Gaceta 35320]] del 2020-07-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35320 (2020-07-21) - Contratación directa del IHCIETI +1\|La Gaceta 35320]] del 2020-07-21 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 009-2020, 013-2020 |
 

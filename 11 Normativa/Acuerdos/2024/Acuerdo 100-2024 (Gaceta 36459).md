@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 100-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36459
 gaceta_fecha: "2024-02-13"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36459 (2024-02-13)|La Gaceta 36459]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36459 (2024-02-13) - Papel de seguridad del año 2022 +4|La Gaceta 36459]]"
 paginas: "A. 3"
 sumario: "Acuerdo Ejecutivo No. 22-2024, Acuerdos Nos. 42-2024, 100-2024, 117-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240213-36459/download"
@@ -21,7 +21,7 @@ huella: "840286410e945ee2"
 | Tipo de acto | Acuerdo |
 | Número | 100-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36459 (2024-02-13)\|La Gaceta 36459]] del 2024-02-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36459 (2024-02-13) - Papel de seguridad del año 2022 +4\|La Gaceta 36459]] del 2024-02-13 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 22-2024, Acuerdos Nos. 42-2024, 100-2024, 117-2024 |
 

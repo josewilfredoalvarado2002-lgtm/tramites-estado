@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 2591-2021"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36183
 gaceta_fecha: "2023-03-18"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36183 (2023-03-18)|La Gaceta 36183]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36183 (2023-03-18) - Personalidad jurídica agua Hacienda Susuite|La Gaceta 36183]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 2591-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230318-36183/download"
@@ -21,7 +21,7 @@ huella: "a79d8db41378d898"
 | Tipo de acto | Resolución |
 | Número | 2591-2021 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36183 (2023-03-18)\|La Gaceta 36183]] del 2023-03-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36183 (2023-03-18) - Personalidad jurídica agua Hacienda Susuite\|La Gaceta 36183]] del 2023-03-18 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 2591-2021 |
 

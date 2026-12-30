@@ -6,12 +6,12 @@ titulo: "DECRETO EJECUTIVO PCM-028-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33455
 gaceta_fecha: "2014-06-17"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33455 (2014-06-17)|La Gaceta 33455]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33455 (2014-06-17) - Comisión de Reforma Administración Pública +2|La Gaceta 33455]]"
 paginas: "A. 1 - 5"
 sumario: "Decretos Ejecutivos Nos.: PCM-028-2014 y PCM-029-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140617-33455/download"
-extraido: "2026-11-15"
-huella: "48d011ff0a8b8d72"
+extraido: "2026-12-28"
+huella: "ca701a9981a46c1c"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO PCM-028-2014
@@ -21,13 +21,19 @@ huella: "48d011ff0a8b8d72"
 | Tipo de acto | Decreto |
 | Número | PCM-028-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33455 (2014-06-17)\|La Gaceta 33455]] del 2014-06-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33455 (2014-06-17) - Comisión de Reforma Administración Pública +2\|La Gaceta 33455]] del 2014-06-17 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.: PCM-028-2014 y PCM-029-2014. |
 
 ## Texto
 
-en forma sistemática las estructuras administrativas y las actuaciones del personal en cada dependencia.
+EL PRESIDENTE DE LA REPÚBLICA EN CONSEJO DE MINISTROS,
+
+CONSIDERANDO: Que de conformidad con el Artículo 245 numeral 2) de la Constitución de la República, el Presidente de la República tiene la atribución de dirigir la política general del Estado y representarlo.
+
+CONSIDERANDO: Que el Presidente de la República tiene a su cargo la suprema dirección y coordinación de la administración pública centralizada y descentralizada y está facultado para emitir por Decreto en Consejo de Secretarios de Estado, las normas requeridas para reorganizar aquellas dependencias que la eficiencia de la administración demande.
+
+CONSIDERANDO: Que los principios de eficiencia y racionalización que rigen la actividad y el funcionamiento de la administración pública, obligan a la adopción de medidas orientadas a satisfacer en forma oportuna el interés general de la población, haciendo un aprovechamiento óptimo de los recursos disponibles del Estado, para lo cual se hace imperativo revisar en forma sistemática las estructuras administrativas y las actuaciones del personal en cada dependencia.
 
 CONSIDERANDO: Que el actual Gobierno de la República, en apego a los objetivos y metas perfilados en el Plan de Nación y la Visión de País, procura el establecimiento de un Estado moderno, sencillo, responsable y competitivo, que además de proyectar la eficiencia en la actividad administrativa, genere ahorros importantes en el gasto público, contribuya a alcanzar un déficit fiscal sostenible y eleve su capacidad para atender con recursos propios, las necesidades de los grupos más vulnerables y de los viven en condiciones de pobreza, así como sus disponibilidades para inversión.
 

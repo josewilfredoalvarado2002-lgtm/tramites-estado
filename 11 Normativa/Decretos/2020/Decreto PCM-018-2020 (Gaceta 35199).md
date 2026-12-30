@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-018-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35199
 gaceta_fecha: "2020-03-13"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35199 (2020-03-13)|La Gaceta 35199]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35199 (2020-03-13) - Ley Especial de Aceleración Económica +3|La Gaceta 35199]]"
 paginas: "A. 6 - 9"
 sumario: "Acuerdo No. 01-DGAJTC-2020; PODER EJECUTIVO Decreto Ejecutivo número PCM-018-2020; PODER LEGISLATIVO: Decretos Nos. 30-2020, 31-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200313-35199/download"
@@ -21,7 +21,7 @@ huella: "640886116cfce14b"
 | Tipo de acto | Decreto |
 | Número | PCM-018-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35199 (2020-03-13)\|La Gaceta 35199]] del 2020-03-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35199 (2020-03-13) - Ley Especial de Aceleración Económica +3\|La Gaceta 35199]] del 2020-03-13 |
 | Páginas | A. 6 - 9 |
 | Según el sumario de La Gaceta | Acuerdo No. 01-DGAJTC-2020; PODER EJECUTIVO Decreto Ejecutivo número PCM-018-2020; PODER LEGISLATIVO: Decretos Nos. 30-2020, 31-2020 |
 

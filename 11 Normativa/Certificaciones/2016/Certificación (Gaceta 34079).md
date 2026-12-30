@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34079
 gaceta_fecha: "2016-07-07"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34079 (2016-07-07)|La Gaceta 34079]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34079 (2016-07-07) - Aval del Estado, contrato 070-2010 +1|La Gaceta 34079]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160707-34079/download"
@@ -21,7 +21,7 @@ huella: "7fc347b210907387"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34079 (2016-07-07)\|La Gaceta 34079]] del 2016-07-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34079 (2016-07-07) - Aval del Estado, contrato 070-2010 +1\|La Gaceta 34079]] del 2016-07-07 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

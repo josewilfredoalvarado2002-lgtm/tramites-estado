@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 80-2019"
 emisor: "Dirección de Niñez Adolescencia y Familia"
 gaceta_numero: 34888
 gaceta_fecha: "2019-03-06"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34888 (2019-03-06)|La Gaceta 34888]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34888 (2019-03-06) - Reglamento Ley de Maternidad y Paternidad +5|La Gaceta 34888]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdos Ejecutivos Nos. 75-2019 y 80-2019."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190306-34888/download"
@@ -21,7 +21,7 @@ huella: "9dfb683d0c433692"
 | Tipo de acto | Acuerdo |
 | Número | 80-2019 |
 | Emisor | Dirección de Niñez Adolescencia y Familia |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34888 (2019-03-06)\|La Gaceta 34888]] del 2019-03-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34888 (2019-03-06) - Reglamento Ley de Maternidad y Paternidad +5\|La Gaceta 34888]] del 2019-03-06 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 75-2019 y 80-2019. |
 

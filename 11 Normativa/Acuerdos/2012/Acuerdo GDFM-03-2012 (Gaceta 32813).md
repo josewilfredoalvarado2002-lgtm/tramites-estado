@@ -6,12 +6,12 @@ titulo: "ACUERDO No. GDFM 03-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32813
 gaceta_fecha: "2012-05-07"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32813 (2012-05-07)|La Gaceta 32813]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32813 (2012-05-07) - Reforma Acuerdo Ejecutivo 1770-2011 +3|La Gaceta 32813]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. GDFM-03-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120507-32813/download"
-extraido: "2026-11-15"
-huella: "1602375f3fe9682f"
+extraido: "2026-12-28"
+huella: "c844e992ecf8fefe"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. GDFM 03-2012
@@ -21,7 +21,7 @@ huella: "1602375f3fe9682f"
 | Tipo de acto | Acuerdo |
 | Número | GDFM-03-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32813 (2012-05-07)\|La Gaceta 32813]] del 2012-05-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32813 (2012-05-07) - Reforma Acuerdo Ejecutivo 1770-2011 +3\|La Gaceta 32813]] del 2012-05-07 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. GDFM-03-2012. |
 
@@ -53,7 +53,7 @@ RIGOBERTO HERRERA
 
 Gobernador Departamental, F.M.
 
-AVISO
+JUZGADO DE LETRAS SECCIONAL SIGUATEPEQUE, COMAYAGUA AVISO
 
 La suscrita, Secretaria adjunta del juzgado de Letras Seccional de Siguatepeque, departamento de Comayagua, al público en general y para los efectos de Ley, HACE SABER: Que en fecha cinco (05) de diciembre del año dos mil once (2011), el señor TOMAS ALBERTO AGUILAR, presentó SOLICITUD DE
 

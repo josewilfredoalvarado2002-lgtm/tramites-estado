@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN No. 159-2012"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33931
 gaceta_fecha: "2016-01-12"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33931 (2016-01-12)|La Gaceta 33931]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33931 (2016-01-12) - Cancelación y nombramiento de funcionarios +2|La Gaceta 33931]]"
 paginas: "A. 2 - 9"
 sumario: "Resolución No. 159-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160112-33931/download"
@@ -21,7 +21,7 @@ huella: "aa14f4d40d936389"
 | Tipo de acto | Certificación |
 | Número | 159-2012 |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33931 (2016-01-12)\|La Gaceta 33931]] del 2016-01-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33931 (2016-01-12) - Cancelación y nombramiento de funcionarios +2\|La Gaceta 33931]] del 2016-01-12 |
 | Páginas | A. 2 - 9 |
 | Según el sumario de La Gaceta | Resolución No. 159-2012. |
 

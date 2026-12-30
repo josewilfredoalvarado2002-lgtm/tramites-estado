@@ -6,7 +6,7 @@ titulo: "DECRETO No. 52-2023"
 emisor: "Poder Legislativo"
 gaceta_numero: 36293
 gaceta_fecha: "2023-07-28"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36293 (2023-07-28)|La Gaceta 36293]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36293 (2023-07-28) - Santa María del Real, Ciudad Turística +4|La Gaceta 36293]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 52-2023; SECRETARÍA DE ESTADO EN EL DESPACHO DE FINANZAS: Acuerdo No. 167-2023; SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO SOCIAL: Acuerdo Ministerial No. 042-SEDESOL-2023; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE RECURSOS NATURALES Y AMBIENTE: Acuerdos Ministeriales No. 405-2023, No. 406-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230728-36293/download"
@@ -21,7 +21,7 @@ huella: "4ac571fb50f07cb2"
 | Tipo de acto | Decreto |
 | Número | 52-2023 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36293 (2023-07-28)\|La Gaceta 36293]] del 2023-07-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36293 (2023-07-28) - Santa María del Real, Ciudad Turística +4\|La Gaceta 36293]] del 2023-07-28 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 52-2023; SECRETARÍA DE ESTADO EN EL DESPACHO DE FINANZAS: Acuerdo No. 167-2023; SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO SOCIAL: Acuerdo Ministerial No. 042-SEDESOL-2023; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE RECURSOS NATURALES Y AMBIENTE: Acuerdos Ministeriales No. 405-2023, No. 406-2023 |
 

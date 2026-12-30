@@ -6,7 +6,7 @@ titulo: "DECRETO No. 68-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34789
 gaceta_fecha: "2018-11-08"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34789 (2018-11-08)|La Gaceta 34789]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34789 (2018-11-08) - Interpretación Estatuto Cirujano Dentista +2|La Gaceta 34789]]"
 paginas: "A. 14"
 sumario: "Decreto No. 68-2018, 110-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181108-34789/download"
@@ -21,7 +21,7 @@ huella: "bda2410e58b659e2"
 | Tipo de acto | Decreto |
 | Número | 68-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34789 (2018-11-08)\|La Gaceta 34789]] del 2018-11-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34789 (2018-11-08) - Interpretación Estatuto Cirujano Dentista +2\|La Gaceta 34789]] del 2018-11-08 |
 | Páginas | A. 14 |
 | Según el sumario de La Gaceta | Decreto No. 68-2018, 110-2018 |
 

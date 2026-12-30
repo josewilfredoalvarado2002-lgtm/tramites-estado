@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 192-2023"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36224
 gaceta_fecha: "2023-05-10"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36224 (2023-05-10)|La Gaceta 36224]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36224 (2023-05-10) - Papel de seguridad del año 2022 +2|La Gaceta 36224]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo No. 77-2023; AGENCIA DE REGULACIÓN SANITARIA ARSA Acuerdo No. 192-2023; SECRETARÍA DE ESTADO EN EL DESPACHO DE FINANZAS Acuerdo Número 171-202"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230510-36224/download"
@@ -21,7 +21,7 @@ huella: "54c6ba4926d9852c"
 | Tipo de acto | Acuerdo |
 | Número | 192-2023 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36224 (2023-05-10)\|La Gaceta 36224]] del 2023-05-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36224 (2023-05-10) - Papel de seguridad del año 2022 +2\|La Gaceta 36224]] del 2023-05-10 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 77-2023; AGENCIA DE REGULACIÓN SANITARIA ARSA Acuerdo No. 192-2023; SECRETARÍA DE ESTADO EN EL DESPACHO DE FINANZAS Acuerdo Número 171-202 |
 

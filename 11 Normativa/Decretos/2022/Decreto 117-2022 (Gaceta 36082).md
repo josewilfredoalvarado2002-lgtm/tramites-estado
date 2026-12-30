@@ -6,7 +6,7 @@ titulo: "DECRETO No. 117-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36082
 gaceta_fecha: "2022-11-21"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36082 (2022-11-21)|La Gaceta 36082]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36082 (2022-11-21) - Comisión del Censo Agropecuario Nacional +3|La Gaceta 36082]]"
 paginas: "A. 13 - 14"
 sumario: "Decretos Nos. 117-2022, 121-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221121-36082/download"
@@ -21,7 +21,7 @@ huella: "7bdce38a4d919ba4"
 | Tipo de acto | Decreto |
 | Número | 117-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36082 (2022-11-21)\|La Gaceta 36082]] del 2022-11-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36082 (2022-11-21) - Comisión del Censo Agropecuario Nacional +3\|La Gaceta 36082]] del 2022-11-21 |
 | Páginas | A. 13 - 14 |
 | Según el sumario de La Gaceta | Decretos Nos. 117-2022, 121-2022 |
 

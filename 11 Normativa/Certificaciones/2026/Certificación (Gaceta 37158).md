@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Poder Judicial"
 gaceta_numero: 37158
 gaceta_fecha: "2026-06-03"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37158 (2026-06-03)|La Gaceta 37158]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37158 (2026-06-03) - Declaratoria de Congreso Abierto +1|La Gaceta 37158]]"
 paginas: "A. 6 - 32"
 sumario: "Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260603-37158/download"
@@ -21,7 +21,7 @@ huella: "27e0d67390c3c994"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Poder Judicial |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37158 (2026-06-03)\|La Gaceta 37158]] del 2026-06-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37158 (2026-06-03) - Declaratoria de Congreso Abierto +1\|La Gaceta 37158]] del 2026-06-03 |
 | Páginas | A. 6 - 32 |
 | Según el sumario de La Gaceta | Certificación |
 

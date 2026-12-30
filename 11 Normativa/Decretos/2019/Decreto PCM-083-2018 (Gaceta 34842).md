@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-083-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34842
 gaceta_fecha: "2019-01-11"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34842 (2019-01-11)|La Gaceta 34842]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34842 (2019-01-11) - Política Nacional de Cooperación +5|La Gaceta 34842]]"
 paginas: "A. 50 - 56"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190111-34842/download"
@@ -21,7 +21,7 @@ huella: "f69f82c6d7c68266"
 | Tipo de acto | Decreto |
 | Número | PCM-083-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34842 (2019-01-11)\|La Gaceta 34842]] del 2019-01-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34842 (2019-01-11) - Política Nacional de Cooperación +5\|La Gaceta 34842]] del 2019-01-11 |
 | Páginas | A. 50 - 56 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

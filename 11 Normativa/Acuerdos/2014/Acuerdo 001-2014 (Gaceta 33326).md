@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-2014"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 33326
 gaceta_fecha: "2014-01-11"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33326 (2014-01-11)|La Gaceta 33326]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33326 (2014-01-11) - Ascensos en la Policía Nacional +1|La Gaceta 33326]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. 001-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140111-33326/download"
@@ -21,7 +21,7 @@ huella: "9d2fb8f4d65ead9b"
 | Tipo de acto | Acuerdo |
 | Número | 001-2014 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33326 (2014-01-11)\|La Gaceta 33326]] del 2014-01-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33326 (2014-01-11) - Ascensos en la Policía Nacional +1\|La Gaceta 33326]] del 2014-01-11 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 001-2014. |
 

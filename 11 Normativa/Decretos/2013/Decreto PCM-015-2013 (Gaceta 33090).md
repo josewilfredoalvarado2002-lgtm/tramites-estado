@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-015-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33090
 gaceta_fecha: "2013-04-04"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33090 (2013-04-04)|La Gaceta 33090]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33090 (2013-04-04) - Ley de Indulto +2|La Gaceta 33090]]"
 paginas: "A. 12 - 15"
 sumario: "Decreta: LEY DE INDULTO.PODER EJECUTIVO: Decretos Nos.: PCM-015-2013 y PCM-015-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130404-33090/download"
@@ -21,7 +21,7 @@ huella: "73aec861ac601333"
 | Tipo de acto | Decreto |
 | Número | PCM-015-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33090 (2013-04-04)\|La Gaceta 33090]] del 2013-04-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33090 (2013-04-04) - Ley de Indulto +2\|La Gaceta 33090]] del 2013-04-04 |
 | Páginas | A. 12 - 15 |
 | Según el sumario de La Gaceta | Decreta: LEY DE INDULTO.PODER EJECUTIVO: Decretos Nos.: PCM-015-2013 y PCM-015-2013. |
 

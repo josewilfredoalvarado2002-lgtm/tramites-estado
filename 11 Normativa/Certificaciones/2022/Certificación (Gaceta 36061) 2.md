@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Corte Suprema de Justicia"
 gaceta_numero: 36061
 gaceta_fecha: "2022-10-27"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36061 (2022-10-27)|La Gaceta 36061]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36061 (2022-10-27) - Préstamo BCIE +3|La Gaceta 36061]]"
 paginas: "A. 9 - 16"
 sumario: "Certificación Fe de Errata"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221027-36061/download"
@@ -21,7 +21,7 @@ huella: "d92b3243a1c42434"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Corte Suprema de Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36061 (2022-10-27)\|La Gaceta 36061]] del 2022-10-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36061 (2022-10-27) - Préstamo BCIE +3\|La Gaceta 36061]] del 2022-10-27 |
 | Páginas | A. 9 - 16 |
 | Según el sumario de La Gaceta | Certificación Fe de Errata |
 

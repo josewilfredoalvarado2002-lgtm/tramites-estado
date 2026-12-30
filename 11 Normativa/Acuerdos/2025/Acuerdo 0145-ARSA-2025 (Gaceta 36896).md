@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0145-ARSA-2025"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36896
 gaceta_fecha: "2025-07-22"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36896 (2025-07-22)|La Gaceta 36896]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36896 (2025-07-22) - Contingente de maíz blanco +2|La Gaceta 36896]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. 0145-ARSA-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250722-36896/download"
@@ -21,7 +21,7 @@ huella: "bfb3a600b310b604"
 | Tipo de acto | Acuerdo |
 | Número | 0145-ARSA-2025 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36896 (2025-07-22)\|La Gaceta 36896]] del 2025-07-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36896 (2025-07-22) - Contingente de maíz blanco +2\|La Gaceta 36896]] del 2025-07-22 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 0145-ARSA-2025 |
 

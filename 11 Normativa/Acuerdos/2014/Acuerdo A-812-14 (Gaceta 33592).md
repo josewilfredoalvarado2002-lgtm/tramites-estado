@@ -6,7 +6,7 @@ titulo: "ACUERDO No. A-812-14"
 emisor: "Secretaría de Estado en los Despaachos de Agricultura y Ganadería"
 gaceta_numero: 33592
 gaceta_fecha: "2014-11-27"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33592 (2014-11-27)|La Gaceta 33592]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33592 (2014-11-27) - Financiamiento con Credit Suisse +5|La Gaceta 33592]]"
 paginas: "A. 9 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141127-33592/download"
@@ -21,7 +21,7 @@ huella: "363c360bd223f487"
 | Tipo de acto | Acuerdo |
 | Número | A-812-14 |
 | Emisor | Secretaría de Estado en los Despaachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33592 (2014-11-27)\|La Gaceta 33592]] del 2014-11-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33592 (2014-11-27) - Financiamiento con Credit Suisse +5\|La Gaceta 33592]] del 2014-11-27 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

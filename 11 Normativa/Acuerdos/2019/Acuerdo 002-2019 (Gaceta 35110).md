@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 002-2019"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 35110
 gaceta_fecha: "2019-11-28"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35110 (2019-11-28)|La Gaceta 35110]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35110 (2019-11-28) - Sistema de Monitoreo Forestal SIGMOF +1|La Gaceta 35110]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdo No. 002-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191128-35110/download"
@@ -21,7 +21,7 @@ huella: "e85e4693ee0a2416"
 | Tipo de acto | Acuerdo |
 | Número | 002-2019 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35110 (2019-11-28)\|La Gaceta 35110]] del 2019-11-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35110 (2019-11-28) - Sistema de Monitoreo Forestal SIGMOF +1\|La Gaceta 35110]] del 2019-11-28 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 002-2019 |
 

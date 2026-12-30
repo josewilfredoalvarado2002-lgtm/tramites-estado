@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-111-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35421
 gaceta_fecha: "2020-11-06"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35421 (2020-11-06)|La Gaceta 35421]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35421 (2020-11-06) - Secretaría de Transparencia +1|La Gaceta 35421]]"
 paginas: "A. 1 - 11"
 sumario: "Decretos Ejecutivos números PCM-111-2020, PCM-112-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201106-35421/download"
@@ -21,7 +21,7 @@ huella: "7ffd8b343631d9f4"
 | Tipo de acto | Decreto |
 | Número | PCM-111-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35421 (2020-11-06)\|La Gaceta 35421]] del 2020-11-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35421 (2020-11-06) - Secretaría de Transparencia +1\|La Gaceta 35421]] del 2020-11-06 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-111-2020, PCM-112-2020 |
 

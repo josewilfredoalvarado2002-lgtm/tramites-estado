@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34925
 gaceta_fecha: "2019-04-22"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34925 (2019-04-22)|La Gaceta 34925]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34925 (2019-04-22) - Sellos en obras intervenidas por la Alcaldía +1|La Gaceta 34925]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190422-34925/download"
-extraido: "2026-11-15"
-huella: "da12d35e81f70154"
+extraido: "2026-12-28"
+huella: "636a429d2ed542f2"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,13 +21,13 @@ huella: "da12d35e81f70154"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34925 (2019-04-22)\|La Gaceta 34925]] del 2019-04-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34925 (2019-04-22) - Sellos en obras intervenidas por la Alcaldía +1\|La Gaceta 34925]] del 2019-04-22 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
 
-Distrito Central
+Alcaldía Municipal del Distrito Central
 
 CERTIFICACIÓN LA INFRASCRITA, SECRETARIA MUNICIPAL DEL DISTRITO CENTRAL, CERTIFICA: EL ACUERDO No. 010 CONTENIDO EN EL ACTA No. 009 DE FECHA TRES DE ABRIL DEL AÑO DOS MIL DIECINUEVE Y QUE CORRESPONDE A LA ORDENANZA SOBRE LA IDENTIFICACIÓN VISUAL DE PROCESOS CONSTRUCTIVOS INTERVENIDOS EN EL DISTRITO CENTRAL, LA CUAL LITERALMENTE DICE:
 

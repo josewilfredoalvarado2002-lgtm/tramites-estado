@@ -6,7 +6,7 @@ titulo: "ACUERDO 013-2019"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 34902
 gaceta_fecha: "2019-03-22"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34902 (2019-03-22)|La Gaceta 34902]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34902 (2019-03-22) - Plan de Manejo Blanca Jeannette Kawas +1|La Gaceta 34902]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo 013-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190322-34902/download"
@@ -21,7 +21,7 @@ huella: "e6fe80e648d195b5"
 | Tipo de acto | Acuerdo |
 | Número | 013-2019 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34902 (2019-03-22)\|La Gaceta 34902]] del 2019-03-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34902 (2019-03-22) - Plan de Manejo Blanca Jeannette Kawas +1\|La Gaceta 34902]] del 2019-03-22 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo 013-2019 |
 

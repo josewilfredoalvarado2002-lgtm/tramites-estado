@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SCGG-00349-2021"
 emisor: "Secretaría de Coordinación General de Gobierno"
 gaceta_numero: 35791
 gaceta_fecha: "2021-12-07"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35791 (2021-12-07)|La Gaceta 35791]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35791 (2021-12-07) - Reglamento Rotación de Cargos, Aduanas +1|La Gaceta 35791]]"
 paginas: "A. 15 - 16"
 sumario: "Acuerdo No. SCGG-00349-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211207-35791/download"
@@ -21,7 +21,7 @@ huella: "6b9e594c6c0beace"
 | Tipo de acto | Acuerdo |
 | Número | SCGG-00349-2021 |
 | Emisor | Secretaría de Coordinación General de Gobierno |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35791 (2021-12-07)\|La Gaceta 35791]] del 2021-12-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35791 (2021-12-07) - Reglamento Rotación de Cargos, Aduanas +1\|La Gaceta 35791]] del 2021-12-07 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. SCGG-00349-2021 |
 

@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "005-2019"
 titulo: "ACUERDO C.D.SENASA 005-2019"
-emisor: "SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA"
+emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria"
 gaceta_numero: 34886
 gaceta_fecha: "2019-03-04"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34886 (2019-03-04)|La Gaceta 34886]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34886 (2019-03-04) - Reglamento de Tasas por Servicios +2|La Gaceta 34886]]"
 paginas: "A. 1 - 47"
 sumario: "Acuerdo C.D.SENASA 005-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190304-34886/download"
-extraido: "2026-11-15"
-huella: "ccf2220bdda1a9a9"
+extraido: "2026-12-28"
+huella: "0d93646e145079b9"
 ---
 <!-- portal:inicio -->
 # ACUERDO C.D.SENASA 005-2019
@@ -20,8 +20,8 @@ huella: "ccf2220bdda1a9a9"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 005-2019 |
-| Emisor | SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34886 (2019-03-04)\|La Gaceta 34886]] del 2019-03-04 |
+| Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34886 (2019-03-04) - Reglamento de Tasas por Servicios +2\|La Gaceta 34886]] del 2019-03-04 |
 | Páginas | A. 1 - 47 |
 | Según el sumario de La Gaceta | Acuerdo C.D.SENASA 005-2019 |
 
@@ -79,25 +79,29 @@ Artículo 3.- El SENASA, cobrará por los servicios prestados en el Departamento
 
 Registro 2 años Registro 5 años Renovación 2 años Renovación.
 
-5 años 1 Registro de fabricante 10,920 24,570 6,825 15,356 2 Registro de formulador 9,450 21,263 6,825 15,356 3 Registro de Importador de plaguicidas y fertilizantes 9,450 21,263 6,825 15,356 4 Registro de Exportador de plaguicidas y fertilizantes 6,825 15,356 6,825 15,356 5 Registro de Re envasador de plaguicidas y fertilizantes 7,875 17,719 6,825 15,356 6 Registro de Distribuidor de plaguicidas y fertilizantes 4,725 10,631 4,725 10,631 7 Registro de expendedor de plaguicidas y fertilizantes 3,990 8,978 2,415 5,434 8 Registro de empresa aplicadora de plaguicidas (2 años) 4,725 4,725 9 Registro de almacenadores de plaguicidas y fertilizantes 3,675 8,269 4,200 9,450 10 Registro de plaguicidas formulados y coadyuvantes (10 años) 9,450 11 Registro de fertilizantes formulados o materias primas (10 años) 5,460 12 Renovación de registro de plaguicidas y coadyuvantes (10 años) 8,400 13 Renovación de registro de fertilizantes formulados y materias primas (10 años) 5,250 14 Modificación al registro de empresas/casas 3,150 Modificación al registro de plaguicidas y coadyuvantes (10 años) (hasta 3 modificaciones, L. 1,000 por cada modificación adicional) 4,200 Modificación al registro de fertilizantes formulados y materias primas (10 años) (hasta 3 modificaciones, L. 1,000 por cada modificación adicional) 4,200 Actualización de etiquetas y panfletos por modificación de normativa de Reglamentos Técnicos Centroamericanos 1,500 18 Reposición del certificado de registro de plaguicidas y coadyuvantes (10 años) 2,100 19 Reposición de certificado de registro de fertilizantes 2,100 Extensión de certificado de libre venta de plaguicidas, coadyuvantes y fertilizantes (1 años) 2,100 Permiso de importación de plaguicidas y coadyuvantes transportados en contenedor/cisterna/carro- Permiso de importación de plaguicidas y coadyuvantes transportados en contenedor y tasa ambiental por recolección de envases vacíos.
+5 años 1 Registro de fabricante 10,920 24,570 6,825 15,356 2 Registro de formulador 9,450 21,263 6,825 15,356 No.
 
-1,365 Permiso de importación de plaguicidas y coadyuvantes transportados en cisterna/carro-tanque.
+Descripción 3 Registro de Importador de plaguicidas y fertilizantes 9,450 21,263 6,825 15,356 4 Registro de Exportador de plaguicidas y fertilizantes 6,825 15,356 6,825 15,356 5 Registro de Re envasador de plaguicidas y fertilizantes 7,875 17,719 6,825 15,356 6 Registro de Distribuidor de plaguicidas y fertilizantes 4,725 10,631 4,725 10,631 7 Registro de expendedor de plaguicidas y fertilizantes 3,990 8,978 2,415 5,434 8 Registro de empresa aplicadora de plaguicidas (2 años) 4,725 4,725 9 Registro de almacenadores de plaguicidas y fertilizantes 3,675 8,269 4,200 9,450 10 Registro de plaguicidas formulados y coadyuvantes (10 años) 9,450 11 Registro de fertilizantes formulados o materias primas (10 años) 5,460 12 Renovación de registro de plaguicidas y coadyuvantes (10 años) 8,400 13 Renovación de registro de fertilizantes formulados y materias primas (10 años) 5,250 14 Modificación al registro de empresas/casas 3,150 Modificación al registro de plaguicidas y coadyuvantes (10 años) (hasta 3 modificaciones, L. 1,000 por cada modificación adicional) 4,200 15 Modificación al registro de fertilizantes formulados y materias primas (10 años) (hasta 3 modificaciones, L. 1,000 por cada modificación adicional) 4,200 16 Actualización de etiquetas y panfletos por modificación de normativa de Reglamentos Técnicos Centroamericanos 1,500 17 18 Reposición del certificado de registro de plaguicidas y coadyuvantes (10 años) 2,100 19 Reposición de certificado de registro de fertilizantes 2,100 Extensión de certificado de libre venta de plaguicidas, coadyuvantes y fertilizantes (1 años) 2,100 Permiso de importación de plaguicidas y coadyuvantes transportados en contenedor/cisterna/carro- 20 tanque.
 
-2,100 Emisión de Permiso de importación de fertilizantes (30 días).
+Permiso de importación de plaguicidas y coadyuvantes transportados en contenedor y tasa ambiental por recolección de envases vacíos.
+
+1,365 21 Permiso de importación de plaguicidas y coadyuvantes transportados en cisterna/carro-tanque.
+
+2,100 22 Emisión de Permiso de importación de fertilizantes (30 días).
 
 23 Hasta 1,000,000 kg ó 1,000 toneladas largas.
 
 1,155 Por cada tonelada larga o fracción de tonelada adicional (1,000.00 kg ó 2,204.6 Lb).
 
-0.25 Renovación de permiso de importación de plaguicidas y coadyuvantes transportados en contenedor/cisterna/carro-tanque (30 días).
+0.25 24 Renovación de permiso de importación de plaguicidas y coadyuvantes transportados en contenedor/cisterna/carro-tanque (30 días).
 
-1,155 26 Renovación de permiso de importación de fertilizantes en kilogramos (30 días).
+1,155 25 26 Renovación de permiso de importación de fertilizantes en kilogramos (30 días).
 
-1,155 Modificación al permiso de importación de plaguicidas, coadyuvantes y fertilizantes (30 días) 840 28 Ensayo para establecimiento de eficacia de plaguicidas.
+1,155 Modificación al permiso de importación de plaguicidas, coadyuvantes y fertilizantes (30 días) 840 27 28 Ensayo para establecimiento de eficacia de plaguicidas.
 
-68,250 Comprobación de la calidad de los plaguicidas, formulaciones líquidas y sólidas (por cada muestra) 4,900 Costo por Inspección en caso de Retenciones, para cubrir viáticos, combustibles, depreciaciones y demás gastos administrativos (costo por día técnico regional).
+68,250 Comprobación de la calidad de los plaguicidas, formulaciones líquidas y sólidas (por cada muestra) 4,900 29 Costo por Inspección en caso de Retenciones, para cubrir viáticos, combustibles, depreciaciones y demás gastos administrativos (costo por día técnico regional).
 
-3,000 31 Emisión de Constancia Jurídicas.
+3,000 30 31 Emisión de Constancia Jurídicas.
 
 500 32 Constancia para productores o asociaciones de productores Revisión y validación de los protocolos para estudios de eficacia de Plaguicidas, Fertilizantes y sustancias afines 500 Seguimiento y evaluación de los estudios de eficacia de plaguicidas, fertilizantes y sustancias afines en campo.
 
@@ -119,7 +123,7 @@ Descripción Tasa (L) 1 Registro de fincas menor a 1 ha. (2 años) 150 2 Registr
 
 260 4.2.3 Picudo del camote 615 4.2.4 Picudo de la Palma (trampa Rhyncholure) 1,200 5 Cobro por Km Recorrido por instalación e inspección de trampeo. 6.0 6 Costo Mensual de mano de obra para instalación y monitoreo de trampas, plagas cuarentenarias y certificación de origen según el requerimiento de personal.
 
-7 Costo diario de mano de obra por técnico para monitoreo de exploración.
+18,250 7 Costo diario de mano de obra por técnico para monitoreo de exploración.
 
 1,750 8 Servicio de inspección y certificación fitosanitaria para exportación de productos y subproductos de origen vegetal (por contenedor).
 
@@ -217,23 +221,23 @@ No. Descripción Tasa (L) 1 Registro y renovación de registro de producto veter
 
 2,200 3 Emisión de Certificado de BPM para laboratorios de productos veterinarios, fábricas de alimentos para uso animal, fábricas de químicos industriales de uso veterinario.
 
-4 Registro y renovación de registro en fábricas, laboratorios, importadoras, distribuidoras de productos veterinarios y alimentos para animales (5 años).
+3,000 4 Registro y renovación de registro en fábricas, laboratorios, importadoras, distribuidoras de productos veterinarios y alimentos para animales (5 años).
 
-5 Registro y renovación de registro de establecimientos expendedores de productos veterinarios, farmacias y alimentos de uso animal, incluyendo sucursales (5 años).
+10,000 5 Registro y renovación de registro de establecimientos expendedores de productos veterinarios, farmacias y alimentos de uso animal, incluyendo sucursales (5 años).
 
-6 Registro y renovación de registros de químicos industriales utilizados en la industria procesadoras de alimentos, productos y subproductos de origen animal.
+5,000 6 Registro y renovación de registros de químicos industriales utilizados en la industria procesadoras de alimentos, productos y subproductos de origen animal.
 
-7 Modificación al registro de productos veterinarios y alimentos de uso animal.
+5,000 7 Modificación al registro de productos veterinarios y alimentos de uso animal.
 
 1,500 8 Reposición de certificado de registro de productos veterinarios y alimentos de uso animal.
 
 1,000 9 Modificación al permiso de importación de productos veterinarios. 1,000 g g p Inspecciones internacionales en origen (Pago por Inspección o Usuario). Adicionalmente el interesado deberá cubrir con los gastos según lo establecido en "El Reglamento de viáticos y otros gastos de viaje para funcionarios y empleados del Poder Ejecutivo" vigente, más el costo del pasaje aéreo. TASA EN US$.
 
-11 Inspección para Registro y Renovación de Establecimientos Importadores de Medicamentos Veterinarios.
+10 $500 o su equivalente en Lps. a la tasa de cambio vigente 11 Inspección para Registro y Renovación de Establecimientos Importadores de Medicamentos Veterinarios.
 
 2,500 12 Inspección para Registro y Renovación de Establecimientos Comercializadores, Importadores y Elaboradores de productos utilizados en la alimentación animal.
 
-13 Inspección para Registro y Renovación de Farmacias o Expendios de Medicamentos Veterinarios.
+2,500 13 Inspección para Registro y Renovación de Farmacias o Expendios de Medicamentos Veterinarios.
 
 1,000 14 Inspección para Registro y Renovación de Expendios o distribuidoras de productos utilizados en la alimentación animal.
 
@@ -309,7 +313,9 @@ Cuarentena Vegetal / Por Concepto de IMPORTACIONES g g p No.
 
 Descripción Tasa (L) Por Emisión o Revalidación de Permisos Fitosanitarios de Importación de Productos y Subproductos de Origen Vegetal:
 
-1.1 Productos Varios (Descripción en Kilogramos):
+1 1.1 Productos Varios (Descripción en Kilogramos):
+
+CARGA CONTENERIZADA
 
 1.1.1 Hasta 5,000 300 1.1.2 De 5,001 a 15,000 350 1.1.3 De 15,001 a 25,000 420 1.1.4 Para importaciones arriba de 25,000 kg se cobrará según corresponda a los rangos anteriores de la tabla.
 
@@ -329,9 +335,9 @@ Cuarentena Vegetal / Por Concepto de EXPORTACIONES:
 
 Correlativo Descripción Tasa (L) 1 Servicio de Inspección Fitosanitaria de Envíos para Exportación de Productos y Subproductos de Origen Vegetal:
 
-1.1 Servicio de inspección fitosanitaria de envíos para exportación de productos y subproductos de origen vegetal en el sitio de producción 1.2 Servicio de inspección fitosanitaria de envíos para exportación de productos y subproductos de origen vegetal en Centros de Inspección Oficial.
+1.1 Servicio de inspección fitosanitaria de envíos para exportación de productos y subproductos de origen vegetal en el sitio de producción 800 1.2 Servicio de inspección fitosanitaria de envíos para exportación de productos y subproductos de origen vegetal en Centros de Inspección Oficial.
 
-2 Por Emisión de Certificado Fitosanitario de Exportación para Productos y Subproductos de Origen Vegetal:
+500 2 Por Emisión de Certificado Fitosanitario de Exportación para Productos y Subproductos de Origen Vegetal:
 
 2.1 Hasta 25,000 kg 450 2.2 De 25,001 a 250,000 680 2.3 De 250,001 a 1,000,000 kg 1,350 2.4 Para exportaciones arriba de 1, 000,000 kg se cobrará según corresponda a los rangos anteriores de la tabla.
 
@@ -427,51 +433,53 @@ Descripción Tasa (L) 1 Medios de Transporte Terrestre: Productos Varios 1.1 Has
 
 685 3 Medios de Transporte Marítimo (medidos en toneladas métricas) 3.1 Hasta 2,000 tm 950 3.2 De 2,001 a 5,000 tm 1,660 3.3 De 5,001 a 10,000 tm 2,590 3.4 De 10,001 a 15,000 tm 3,310 3.5 Mayor a 15,000 tm 4,780 3.2 Inspección de Buques Graneleros 3.2.1 Hasta 5,000 tm 950 3.2.2 De 5,001 a 10,000 tm 1,655 3.2.3 De 10,001 a 20,000 tm 3,310 3.2.4 Mayor a 20,000 tm 4,780 4 Otras Inspecciones 4.1 Inspección de Bodegas, Almacenes, áreas de desecho y cocina de buques en aguas nacionales o atracados en puerto.
 
-4.2 Inspección de Lanchas que ingresan al país.
+830 4.2 Inspección de Lanchas que ingresan al país.
 
 340 4.3 Toma de muestras de productos y subproductos de origen Animal. (los costos del envío corren por cuenta del interesado).
 
-4.4 Inspección de Mascotas(perros y gatos) en el puesto de la aduana de ingreso.
+440 4.4 Inspección de Mascotas(perros y gatos) en el puesto de la aduana de ingreso.
 
 4.4.1 De 1 a 2 mascotas 525 4.4.2 Por cada mascota adicional 260 4.5 Toma de muestras de productos y subproductos de origen Vegetal e insumos para uso agrícola. (Los costos del envío corren por cuenta del interesado).
 
-4.6 Re inspección de cada medio de transporte por presencia de plaga cuarentenaria.
+335 4.6 Re inspección de cada medio de transporte por presencia de plaga cuarentenaria.
 
 1,365 4.7 Supervisión de Re-etiquetado de productos y subproductos de origen animal y vegetal, e insumos para uso agropecuario, por cada medio de transporte.
 
-4.8 Supervisión de remoción de carga por cada medio de transporte para tratamiento cuarentenario.
+850 4.8 Supervisión de remoción de carga por cada medio de transporte para tratamiento cuarentenario.
 
 1,025 4.9 Supervisión de transbordo de productos y subproductos de origen animal y vegetal, e insumos para uso agropecuario, por cada medio de transporte.
 
-Inspección a exportación de especies reguladas bajo la Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres (CITES), por cada medio de transporte.
+1,580 Inspección a exportación de especies reguladas bajo la Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres (CITES), por cada medio de transporte.
 
-4.11 Inspección de carga no agropecuaria, a solicitud del SENASA por declaratoria de emergencia o por riesgo de ingreso de plagas, por cada medio de transporte.
+4.10 1,050 4.11 Inspección de carga no agropecuaria, a solicitud del SENASA por declaratoria de emergencia o por riesgo de ingreso de plagas, por cada medio de transporte.
 
-4.12 Identificación de plagas insectiles u otros artrópodos.
+685 4.12 Identificación de plagas insectiles u otros artrópodos.
 
 315 Inspección de equipaje aéreo de pasajero Internacional mediante equipo de rayos X, pagadero en dólares americanos o su equivalente en lempiras al tiempo de cambio oficial.
 
-Inspección mediante el uso de rayos X de paquetes aéreos (Courier) y mercancías descargadas vía aérea que sean ingresadas a la zona primaria aduanera procedente del extranjero. g g p 5 Autorización de tránsito de productos y subproductos de origen vegetal y animal e insumos agropecuarios:
+4.13 US$2.70 Inspección mediante el uso de rayos X de paquetes aéreos (Courier) y mercancías descargadas vía aérea que sean ingresadas a la zona primaria aduanera procedente del extranjero.
+
+4.14 US$1.00 g g p 5 Autorización de tránsito de productos y subproductos de origen vegetal y animal e insumos agropecuarios:
 
 Autorización de tránsito internacional elaborada de animales vivos, productos y sub productos de origen vegetal y animal, e insumos agropecuarios. Se requiere una autorización de tránsito internacional por cada categoría de producto.
 
-Seguimiento de entrada y salida de animales vivos, productos y sub productos de origen animal y vegetal, e insumos agropecuarios en tránsito por el país con tecnología GPS. Tasa en Dólares (US$).
+5.1 300 Seguimiento de entrada y salida de animales vivos, productos y sub productos de origen animal y vegetal, e insumos agropecuarios en tránsito por el país con tecnología GPS. Tasa en Dólares (US$).
 
-Supervisión a descarga de animales vivos, productos y subproductos de origen animal y vegetal e insumos agropecuarios y no cuarentenarios cuando el medio de transporte circula por Honduras bajo la modalidad de tránsito internacional y se tiene que bajar algún tipo de estos productos en Honduras.
+5.2 US$16.00 Supervisión a descarga de animales vivos, productos y subproductos de origen animal y vegetal e insumos agropecuarios y no cuarentenarios cuando el medio de transporte circula por Honduras bajo la modalidad de tránsito internacional y se tiene que bajar algún tipo de estos productos en Honduras.
 
-7 Supervisión de descarga de basuras internacionales.
+6 1,500 7 Supervisión de descarga de basuras internacionales.
 
 1,500 Autorización de redestino de animales vivos, productos y subproductos de origen animal y vegetal, e insumos para uso agropecuario en la aduana de entrada, por cada medio de transporte.
 
-Por la supervisión de la destrucción/desnaturalización e incineración de productos y subproductos de origen animal y vegetal e insumos para usos agropecuario por cada medio de transporte.
+8 500 Por la supervisión de la destrucción/desnaturalización e incineración de productos y subproductos de origen animal y vegetal e insumos para usos agropecuario por cada medio de transporte.
 
-Por la supervisión de la destrucción/desnaturalización e incineración de productos y subproductos de origen animal y vegetal e insumos para uso agropecuario de pequeñas cantidades de 1 (uno) a 500 kg.
+9 3,000 Por la supervisión de la destrucción/desnaturalización e incineración de productos y subproductos de origen animal y vegetal e insumos para uso agropecuario de pequeñas cantidades de 1 (uno) a 500 kg.
 
-Inspección de vaciado de productos no agropecuarios en almacén fiscal, por cada medio de transporte que traslade productos agropecuarios en tránsito internacional.
+10 1,000 Inspección de vaciado de productos no agropecuarios en almacén fiscal, por cada medio de transporte que traslade productos agropecuarios en tránsito internacional.
 
-12 Supervisión de destrucción de productos y subproductos de origen animal, vegetal e insumos de uso agropecuario 1,000.00 Inspección por cada medio de transporte que acarrean productos de origen animal, vegetal e insumos de uso agropecuario redestinados que vengan consolidados y que contengan mas de 3 productos en adelante.
+11 1,000.00 12 Supervisión de destrucción de productos y subproductos de origen animal, vegetal e insumos de uso agropecuario 1,000.00 Inspección por cada medio de transporte que acarrean productos de origen animal, vegetal e insumos de uso agropecuario redestinados que vengan consolidados y que contengan mas de 3 productos en adelante.
 
-14 Por la elaboración en aduanas de Notificaciones MSF de oficio
+13 2,000.00 14 Por la elaboración en aduanas de Notificaciones MSF de oficio
 
 CAPÍTULO VI DE LA TASAS POR SERVICIOS DE LA SUBDIRECCION GENERAL DE INOCUIDAD AGROALIMENTARIA
 
@@ -495,21 +503,21 @@ No.
 
 Descripción Tasa por Servicio Inspección regional y evaluación documental periódica de unidades productivas, plantas de procesamiento, almacenamiento de productos y subproductos de origen animal y piensos con nivel de exportación. (Categorías según kg o Litros de producción, procesamiento, almacenamiento o exportación al año).
 
-5.1.1 Hasta 650,000 800.00 5.1.2 De 650,001 a 1,200,000 1,000.00 5.1.3 De 1,200,001 a 2,000,000 1,500.00 5.1.4 De 2,000,001 en adelante 2,000.00 Inspección regional y evaluación documental periódica de unidades productivas, plantas de procesamiento, almacenamiento de productos y subproductos de origen animal y piensos sin nivel de exportación. (Categorías según kg o Litros de producción, procesamiento, almacenamiento al año).
+5.1 5.1.1 Hasta 650,000 800.00 5.1.2 De 650,001 a 1,200,000 1,000.00 5.1.3 De 1,200,001 a 2,000,000 1,500.00 5.1.4 De 2,000,001 en adelante 2,000.00 Inspección regional y evaluación documental periódica de unidades productivas, plantas de procesamiento, almacenamiento de productos y subproductos de origen animal y piensos sin nivel de exportación. (Categorías según kg o Litros de producción, procesamiento, almacenamiento al año).
 
-5.2.1 Hasta 650,000 400.00 5.2.2 De 650,001 a 1,200,000 500.00 5.2.3 De 1,200,001 a 2,000,000 600.00 5.2.4 De 2,000,001 en adelante 1,000.00 5.3 Inspección regional y evaluación documental de embarcaciones pesqueras congeladoras 1,500.00 5.4 Inspección regional y evaluación documental periódica de establecimientos importadores de productos y subproductos de origen animal, frutas y hortalizas.
+5.2 5.2.1 Hasta 650,000 400.00 5.2.2 De 650,001 a 1,200,000 500.00 5.2.3 De 1,200,001 a 2,000,000 600.00 5.2.4 De 2,000,001 en adelante 1,000.00 5.3 Inspección regional y evaluación documental de embarcaciones pesqueras congeladoras 1,500.00 5.4 Inspección regional y evaluación documental periódica de establecimientos importadores de productos y subproductos de origen animal, frutas y hortalizas.
 
-Supervisión nacional y evaluación documental periódica de unidades productivas, plantas de procesamiento, almacenamiento de productos y subproductos de origen animal, frutas y hortalizas, piensos.
+2,000.00 Supervisión nacional y evaluación documental periódica de unidades productivas, plantas de procesamiento, almacenamiento de productos y subproductos de origen animal, frutas y hortalizas, piensos.
 
 Establecimientos importadores. (Categorías según kg o Litros de producción, procesamiento, almacenamiento o importación al año).
 
-Supervisión nacional y evaluación documental periódica de unidades productivas, plantas de procesamiento, almacenamiento de productos y subproductos de origen animal, frutas y hortalizas, piensos con nivel de exportación.
+6 Supervisión nacional y evaluación documental periódica de unidades productivas, plantas de procesamiento, almacenamiento de productos y subproductos de origen animal, frutas y hortalizas, piensos con nivel de exportación.
 
 Establecimientos importadores. (Categorías según kg o Litros de producción, procesamiento, almacenamiento, importación o exportación al año).
 
-6.1.1 Hasta 650,000 3,600.00 6.1.2 De 650,001 a 1,200,000 4,000.00 6.1.3 De 1,200,001 a 2,000,000 4,800.00 6.1.4 De 2,000,001 en adelante 5,500.00 Supervisión nacional y evaluación documental periódica de unidades productivas, plantas de procesamiento, almacenamiento de productos y subproductos de origen animal, frutas y hortalizas, piensos. Sin nivel de exportación. (Categorías según kg o Litros de producción, procesamiento o almacenamiento al año).
+6.1 6.1.1 Hasta 650,000 3,600.00 6.1.2 De 650,001 a 1,200,000 4,000.00 6.1.3 De 1,200,001 a 2,000,000 4,800.00 6.1.4 De 2,000,001 en adelante 5,500.00 Supervisión nacional y evaluación documental periódica de unidades productivas, plantas de procesamiento, almacenamiento de productos y subproductos de origen animal, frutas y hortalizas, piensos. Sin nivel de exportación. (Categorías según kg o Litros de producción, procesamiento o almacenamiento al año).
 
-6.2.1 Hasta 650,000 1,800.00 6.2.2 De 650,001 a 1,200,000 2,000.00 6.2.3 De 1,200,001 a 2,000,000 2,400.00 6.2.4 De 2,000,001 en adelante 2,750.00 No.
+6.2 6.2.1 Hasta 650,000 1,800.00 6.2.2 De 650,001 a 1,200,000 2,000.00 6.2.3 De 1,200,001 a 2,000,000 2,400.00 6.2.4 De 2,000,001 en adelante 2,750.00 No.
 
 Descripción Tasa por Servicio 7 Inspección Oficial Regional de Buenas Prácticas Agrícolas (BPA) en Unidades Productivas de Frutas y Hortalizas (excepto melón de exportación) producción/kg / año (Costo por Inspección o Visita).
 
@@ -521,37 +529,39 @@ Descripción Tasa por Servicio 7 Inspección Oficial Regional de Buenas Práctic
 
 8.1 Hasta 650,000 800.00 8.2 De 650,001 a 1,200,000 1,000.00 8.3 De 1,200,001 a 2,000,000 1,200.00 8.4 De 2,000,001 en adelante 2,000.00 9 Verificación documental del cumplimiento de acciones correctivas sobre los hallazgos reportados por SENASAo la Autoridad Competente de un país importador.
 
-Revisión Documental de Buenas Prácticas de Manufactura (BPM), Procedimientos Operativos Estándares de Saneamiento (POES) y emisión deconstancias para aprobación de registro temporal hasta 90 días.
+3,750.00 Revisión Documental de Buenas Prácticas de Manufactura (BPM), Procedimientos Operativos Estándares de Saneamiento (POES) y emisión deconstancias para aprobación de registro temporal hasta 90 días.
 
-11 Ampliación o modificación en elRegistro o Renovación de Registro de establecimientos.
+10 4,000.00 11 Ampliación o modificación en elRegistro o Renovación de Registro de establecimientos.
 
 4,000.00 12 Auditoría de Programa HACCP (Costo Diario por Técnico), para efectosde Certificación y/oreconocimiento oficial.
 
-13 Evaluación de los programas de gestión de inocuidad basados en Buenas Prácticas Agrícolas o Acuícolas (BPA) para efecto de certificación y/o reconocimientooficial.
+6,000.00 13 Evaluación de los programas de gestión de inocuidad basados en Buenas Prácticas Agrícolas o Acuícolas (BPA) para efecto de certificación y/o reconocimientooficial.
 
-Evaluación de programas de gestión de inocuidad basados en Buenas Prácticas Manufactura, Buenas Prácticas de Higiene (BPH) y Procedimientos Operativos Estándares de Saneamiento (POES) para efecto de certificación y/o reconocimientooficial.
+1,000.00 Evaluación de programas de gestión de inocuidad basados en Buenas Prácticas Manufactura, Buenas Prácticas de Higiene (BPH) y Procedimientos Operativos Estándares de Saneamiento (POES) para efecto de certificación y/o reconocimientooficial.
 
-15 Emisión de Certificados y/o reconocimiento oficial de los sistemas de gestión de inocuidad basados en BPM,BPH, BPA, BPA o HACCP.
+14 2,000.00 15 Emisión de Certificados y/o reconocimiento oficial de los sistemas de gestión de inocuidad basados en BPM,BPH, BPA, BPA o HACCP.
 
 600.00 Emisión de Certificado Veterinario o Certificado de Inspección Oficial para efectos de exportación en establecimientos de origen animal con Inspección Oficial Periódica (porCertificación de productos con volumen mayor a 100kg).
 
-Participación de técnicos de nivel central en inspecciones in situ y evaluación documental a establecimientos requeridos por la autoridad competente de un país importador (Categorías según kg o Litros de producción, procesamiento, almacenamiento al año).
+16 500.00 Participación de técnicos de nivel central en inspecciones in situ y evaluación documental a establecimientos requeridos por la autoridad competente de un país importador (Categorías según kg o Litros de producción, procesamiento, almacenamiento al año).
 
 (costo por técnico/establecimiento/día).
 
-17.1 Hasta 650,000 1,800.00 17.2 De 650,001 a 1,200,000 2,000.00 No.
+17.1 Hasta 650,000 1,800.00 17 17.2 De 650,001 a 1,200,000 2,000.00 No.
 
-Descripción Tasa por Servicio 17.3 De 1,200,001 a 2,000,000 2,500.00 17.4 De 2,000,001 en adelante 4,500.00 18 Servicio de Capacitaciones técnicas (Costo por Técnicopor Hora) 500.00 Inspecciones internacionales en origen pago por establecimiento.Adicionalmente el país interesado deberá cubrir los gastos según lo establecido en “El Reglamento de Viáticos y otros gastos de viaje para funcionarios y empleados del Poder Ejecutivo” vigente,más el costo del pasaje aéreo. TASA EN DOLARES 20 Inspección Local Permanente en establecimientos de procesamiento de productos cárnicos o avícolas.
+Descripción Tasa por Servicio 17.3 De 1,200,001 a 2,000,000 2,500.00 17.4 De 2,000,001 en adelante 4,500.00 18 Servicio de Capacitaciones técnicas (Costo por Técnicopor Hora) 500.00 Inspecciones internacionales en origen pago por establecimiento.Adicionalmente el país interesado deberá cubrir los gastos según lo establecido en “El Reglamento de Viáticos y otros gastos de viaje para funcionarios y empleados del Poder Ejecutivo” vigente,más el costo del pasaje aéreo. TASA EN DOLARES 19 $500.00 20 Inspección Local Permanente en establecimientos de procesamiento de productos cárnicos o avícolas.
 
 20.1 Inspección Ordinaria Oficial Veterinaria en Plantas Avícolas (Costo por Inspector Médico Veterinario pormes) 31,750.00 20.2 Inspección Ordinaria Oficial Auxiliar en Plantas Avícolas (Costo por Inspector por mes) 14,900.00 20.3 Inspección Ordinaria Oficial Veterinaria en Plantas cárnicas (Costo por Inspector Médico Veterinario por Mes).
 
 29,100.00 20.4 Inspección Ordinaria Oficial Auxiliar en Plantas Cárnicas (Costo por Inspector por mes).
 
-14,900.00 20.5 Inspección Técnica Oficial Ordinaria en Plantas de Procesamiento Cárnicos o Avícola (Costo por Inspector técnico por Mes) 21 Inspección regional a establecimientos productores y exportadores de melón.
+14,900.00 20.5 Inspección Técnica Oficial Ordinaria en Plantas de Procesamiento Cárnicos o Avícola (Costo por Inspector técnico por Mes) 24,300.00 21 Inspección regional a establecimientos productores y exportadores de melón.
 
 21.1 Inspección Oficial para evaluación de Buenas Prácticas Agrícolas (BPA) para la exportación de melón (Costo por Visita).
 
-21.2 Inspección Oficial para evaluación de Buenas Prácticas de Manufactura (BPM) para la exportación de melón. (Costo por Visita).
+2,547.00 21.2 Inspección Oficial para evaluación de Buenas Prácticas de Manufactura (BPM) para la exportación de melón. (Costo por Visita).
+
+2,547.00
 
 • El SENASA realizará convenios de Cooperación Técnico Financiero, el cual definirá los cobros de acuerdo a las necesidades del servicio de inspección oficial prestado, el que dependerá del rubro o sector productor, tipo de producto, horas de servicio, cantidad de producción, temporada de producción.
 
@@ -719,11 +729,11 @@ Por los Análisis de Residuos Químicos en Carne y Productos Cárnicos:
 
 No.
 
-Descripción Tasapor 1 Plaguicidas Clorinados 930.00 2 Bifenilos Policlorados (PCBs) 915.00 3 Plagucidas Fosforados 1,500.00 4 Avermectinas 1,582.00 5 Benzimidazoles 1,747.00 6 Antibióticos 745.00 7 Hormona DES 1,203.00 8 Sulfonamidas 2,300.00 9 Arsénico 990.00 10 Mercurio 990.00 11 Plomo 990.00 12 Cadmio 990.00 13 Cobre 990.00 14 Humedad 550.00 15 Análisis screening de Trenbolone (Método ELISA) 2,750.00 16 Análisis screening de Zeranol (Método ELISA) 2,139.00 17 Análisis screening de Ractopamina (Método ELISA) 3,375.00 18 Análisis screening de Clembuterol (Método ELISA) 3,690.00 19 Análisis de multiresiduos (Plaguicidas ) 4,900.00 20 Análisis de antibióticos screening Fluoroquinolonas (Método ELISA) 3,690.00 21 Hormona DES (Método ELISA) 3,690.00 22 Cloranfenicol (Método ELISA) 3,690.00 Por los Análisis de Residuos Químicos en Frutas y Vegetales:
+Descripción Tasapor servicio 1 Plaguicidas Clorinados 930.00 2 Bifenilos Policlorados (PCBs) 915.00 3 Plagucidas Fosforados 1,500.00 4 Avermectinas 1,582.00 5 Benzimidazoles 1,747.00 6 Antibióticos 745.00 7 Hormona DES 1,203.00 8 Sulfonamidas 2,300.00 9 Arsénico 990.00 10 Mercurio 990.00 11 Plomo 990.00 12 Cadmio 990.00 13 Cobre 990.00 14 Humedad 550.00 15 Análisis screening de Trenbolone (Método ELISA) 2,750.00 16 Análisis screening de Zeranol (Método ELISA) 2,139.00 17 Análisis screening de Ractopamina (Método ELISA) 3,375.00 18 Análisis screening de Clembuterol (Método ELISA) 3,690.00 19 Análisis de multiresiduos (Plaguicidas ) 4,900.00 20 Análisis de antibióticos screening Fluoroquinolonas (Método ELISA) 3,690.00 21 Hormona DES (Método ELISA) 3,690.00 22 Cloranfenicol (Método ELISA) 3,690.00 Por los Análisis de Residuos Químicos en Frutas y Vegetales:
 
 No. Descripción Tasa por servicio 1 Plaguicidas clorinados 930.00 g g p 2 Plaguicidas fosforados 1,500.00 3 Tiabendazol 1,747.00 4 Análisis de Multiresiduos (Plaguicidas) 4,900.00 5 Análisis de residuos de plaguicidas en frutas y hortalizas (prueba rápida) Por los Análisis Químicos en Agua:
 
-No. Descripción Tasa por servicio 1 Plaguicidas clorinados 930.00 2 Bifenilos policlorados (PCB`S) 915.00 3 Plaguicidas fosforados 1,500.00 4 Cloranfenicol 873.00 5 Ph 150.00 6 Nitritos 275.00 7 Nitratos 275.00 8 Bromo 195.00 9 Yodo 195.00 10 Nitrógeno amoniacal 195.00 11 Cianuro 260.00 12 Flúor 260.00 13 Fosfato 195.00 14 Cloro libre 195.00 15 Cloro combinado 195.00 16 Cloro total 195.00 17 Dureza total 325.00 18 Dureza de calcio 325.00 19 Dureza de magnesio 325.00 20 Sulfato 325.00 g g p 21 Oxígeno disuelto 325.00 22 Conductividad 325.00 23 Arsénico 650.00 24 Mercurio 650.00 25 Plomo 455.00 26 Cadmio 455.00 27 Cobre 455.00 28 Cromo 455.00 29 Potasio 455.00 30 Sodio 455.00 31 Calcio 455.00 32 Magnesio 455.00 33 Hierro 455.00 34 Cobalto 455.00 35 Zinc 455.00 36 Manganeso 455.00 37 Níquel 455.00 38 Análisis químicos multiresiduos 4,900.00 Por los Análisis Químicos en Suelo:
+150.00 No. Descripción Tasa por servicio 1 Plaguicidas clorinados 930.00 2 Bifenilos policlorados (PCB`S) 915.00 3 Plaguicidas fosforados 1,500.00 4 Cloranfenicol 873.00 5 Ph 150.00 6 Nitritos 275.00 7 Nitratos 275.00 8 Bromo 195.00 9 Yodo 195.00 10 Nitrógeno amoniacal 195.00 11 Cianuro 260.00 12 Flúor 260.00 13 Fosfato 195.00 14 Cloro libre 195.00 15 Cloro combinado 195.00 16 Cloro total 195.00 17 Dureza total 325.00 18 Dureza de calcio 325.00 19 Dureza de magnesio 325.00 20 Sulfato 325.00 g g p 21 Oxígeno disuelto 325.00 22 Conductividad 325.00 23 Arsénico 650.00 24 Mercurio 650.00 25 Plomo 455.00 26 Cadmio 455.00 27 Cobre 455.00 28 Cromo 455.00 29 Potasio 455.00 30 Sodio 455.00 31 Calcio 455.00 32 Magnesio 455.00 33 Hierro 455.00 34 Cobalto 455.00 35 Zinc 455.00 36 Manganeso 455.00 37 Níquel 455.00 38 Análisis químicos multiresiduos 4,900.00 Por los Análisis Químicos en Suelo:
 
 No.
 
@@ -739,11 +749,11 @@ Descripción Tasa por Servicio 1 Coliformes totales y fecales 400.00 2 Enterecoc
 
 No.
 
-Descripción Tasa por Servicio 1 Salmonella spp 800.00 2 Listeria monocytogenes 943.00 3 Especies (avícola) 1,855.00 4 Especies (Porcina) 1,854.00 5 Especies (Bovino) 1,735.00 6 Bacterias Aerobias Mesofilas 250.00 7 Determinación de E.coli 0157:H7 en productos cárnicos de exportación (Confirmatorio) 8 Determinación de E.coli 0157:H7 en productos cárnicos de exportación (Screening) 9 Determinación de E.coli STEC (6 serotipos) en productos cárnicos de exportación para stx y eae por PCR).
+Descripción Tasa por Servicio 1 Salmonella spp 800.00 2 Listeria monocytogenes 943.00 3 Especies (avícola) 1,855.00 4 Especies (Porcina) 1,854.00 5 Especies (Bovino) 1,735.00 6 Bacterias Aerobias Mesofilas 250.00 7 Determinación de E.coli 0157:H7 en productos cárnicos de exportación (Confirmatorio) 7,640.00 8 Determinación de E.coli 0157:H7 en productos cárnicos de exportación (Screening) 4,575.00 9 Determinación de E.coli STEC (6 serotipos) en productos cárnicos de exportación para stx y eae por PCR).
 
-10 Determinación de E.coli STEC (6 serotipos) en productos cárnicos de exportación (Panel 1 y panel 2 por PCR).
+4,222.00 10 Determinación de E.coli STEC (6 serotipos) en productos cárnicos de exportación (Panel 1 y panel 2 por PCR).
 
-11 Campylobacter screening por metodo Bax System 3,796.00 12 Campylobacter Bax System método confirmatorio 4,491.00 13 Aislamiento e Identificación de Campylobacter spp 3,600.00 Por los Análisis Microbiológico en Frutas y Vegetales:
+4,657.00 11 Campylobacter screening por metodo Bax System 3,796.00 12 Campylobacter Bax System método confirmatorio 4,491.00 13 Aislamiento e Identificación de Campylobacter spp 3,600.00 Por los Análisis Microbiológico en Frutas y Vegetales:
 
 No.
 
@@ -777,11 +787,11 @@ Descripción Tasa por Servicio 1 Región Norte 1,350.00 2 Región del Litoral At
 
 No.
 
-Descripción Tasa por Servicio 1 Prueba de Eficiencia de Escherichia coli genérico 990.00 2 Evaluación de laboratorios privados de análisis para la autorización de métodos de análisis de terceros (por método a autorizar por SENASA).
+Descripción Tasa por Servicio 1 Prueba de Eficiencia de Escherichia coli genérico 990.00 2 Evaluación de laboratorios privados de análisis para la autorización de métodos de 25,000.00 análisis de terceros (por método a autorizar por SENASA).
 
 3 Evaluación del laboratorio de la planta o establecimiento 4,500.00 4 Talleres de capacitación para empresas y otros usuarios (por persona)$ 325.00 5 Gastos por traslado del técnico para muestreo a solicitud del cliente, menor a 12 horas.
 
-6 Gastos por traslado del técnico para muestreo a solicitud del cliente, mayor a 12 horas y por cada día adicional 7 Transporte de muestras de Comayagua a Tegucigalpa (por envío) L250.00 8 Transporte de muestras de Olancho a Tegucigalpa (por envío) L450.00 9 Transporte de muestras de Choluteca a Tegucigalpa (por envío) L300.00 10 Transporte de muestras de San Pedro Sula a Tegucigalpa (por envío)L400.00 Tasas en dólares serán pagadas en su equivalente en Lps.
+$36.00 6 Gastos por traslado del técnico para muestreo a solicitud del cliente, mayor a 12 horas y por cada día adicional $ 90.00 7 Transporte de muestras de Comayagua a Tegucigalpa (por envío) L250.00 8 Transporte de muestras de Olancho a Tegucigalpa (por envío) L450.00 9 Transporte de muestras de Choluteca a Tegucigalpa (por envío) L300.00 10 Transporte de muestras de San Pedro Sula a Tegucigalpa (por envío)L400.00 Tasas en dólares serán pagadas en su equivalente en Lps.
 
 Nota 1: Por el análisis de muestra de alimentos balanceados o cualquier otro alimento de uso animal que sean para registro y renovación, se debe pagar el análisis proximal y mineral completo, más el monto de los análisis microbiológicos cuando corresponda.
 
@@ -881,17 +891,19 @@ No Descripción Tasa (L) 1 Análisis de humedad directa 50 2 Análisis de pureza
 
 Artículo 22: El SENASA cobrará por los servicios por concepto de trazabilidad y control de movilización de animales, productos y subproductos de origen animal las tasas siguientes:
 
-No. Descripción Tasa por Servicio 1 Identificación individual bovina y Registro en el Sistema Nacional de Rastreabilidad (Por Bovino) 2 Talonarios de 10 unidades de Guía Única de Movilización y Control Sanitario para Bovinos y Porcinos (GUIASA Bovina/Porcina) 3 Movilización Bovina (Por Animal) 25.00 4 Movilización Porcina (Por Animal) 10.00 5 Emisión de Guía Única de Movilización y Control Sanitario Acuícola (GUIASA Acuícola) 6 Movilización de Camarón de Cultivo para Exportación (Costo por Libra de camarón exportado).
+No. Descripción Tasa por Servicio 1 Identificación individual bovina y Registro en el Sistema Nacional de Rastreabilidad (Por Bovino) 65.00 2 Talonarios de 10 unidades de Guía Única de Movilización y Control Sanitario para Bovinos y Porcinos (GUIASA Bovina/Porcina) 115.00 3 Movilización Bovina (Por Animal) 25.00 4 Movilización Porcina (Por Animal) 10.00 5 Emisión de Guía Única de Movilización y Control Sanitario Acuícola (GUIASA Acuícola) 50.00 6 Movilización de Camarón de Cultivo para Exportación (Costo por Libra de camarón exportado).
 
-7 Movilización acuícola por millar de individuos. (Post larva).
+0.245 7 Movilización acuícola por millar de individuos. (Post larva).
 
 0.25 8 Talonarios de 10 unidades de Guía Única de Movilización y Control Sanitario para Productos Pesqueros (GUIASA de Productos Pesqueros).
 
-Etiquetas de identificación para trazabilidad de productos pesqueros, por bolsa, canasta o cualquier otro medio de embalaje usado para conservación y transporte desde la zona de captura hasta el punto de acopio o planta de proceso.
+115.00 Etiquetas de identificación para trazabilidad de productos pesqueros, por bolsa, canasta o cualquier otro medio de embalaje usado para conservación y transporte desde la zona de captura hasta el punto de acopio o planta de proceso.
 
-Tasa de movilización por libra de cola de langosta para exportación.
+12.50 Tasa de movilización por libra de cola de langosta para exportación.
 
 1.70 Movilización por libra de productos pesqueros para la exportación (Langosta, Caracol, Camarón, Pepino de Mar, Medusa y Escama).
+
+1.35
 
 CAPÍTULO VIII DEL MANEJO DE LOS FONDOS
 

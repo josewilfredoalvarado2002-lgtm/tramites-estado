@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 098-2023"
 emisor: "SECRETARIA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONOMICO"
 gaceta_numero: 36368
 gaceta_fecha: "2023-10-27"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36368 (2023-10-27)|La Gaceta 36368]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36368 (2023-10-27) - Reforma Decreto 25-2023, exoneración +2|La Gaceta 36368]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ministerial No. 098-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231027-36368-2/download"
@@ -21,7 +21,7 @@ huella: "bd4db2cb0b109f49"
 | Tipo de acto | Acuerdo |
 | Número | 098-2023 |
 | Emisor | SECRETARIA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONOMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36368 (2023-10-27)\|La Gaceta 36368]] del 2023-10-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36368 (2023-10-27) - Reforma Decreto 25-2023, exoneración +2\|La Gaceta 36368]] del 2023-10-27 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 098-2023 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 65-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 34853
 gaceta_fecha: "2019-01-24"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34853 (2019-01-24)|La Gaceta 34853]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34853 (2019-01-24) - Reglamento Ley Orgánica del PANI +5|La Gaceta 34853]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 65-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190124-34853/download"
@@ -21,7 +21,7 @@ huella: "f2893a6c30e6d57c"
 | Tipo de acto | Decreto |
 | Número | 65-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34853 (2019-01-24)\|La Gaceta 34853]] del 2019-01-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34853 (2019-01-24) - Reglamento Ley Orgánica del PANI +5\|La Gaceta 34853]] del 2019-01-24 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 65-2015 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 022-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33163
 gaceta_fecha: "2013-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33163 (2013-06-29)|La Gaceta 33163]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33163 (2013-06-29) - Permiso sin goce de sueldo +2|La Gaceta 33163]]"
 paginas: "A. 2"
 sumario: "022-2013 Acuerda: Delegar en el ciudadado ADOLFO RAQUEL QUAN, en su condición de Subsecretario de Estado de Obras Públicasy Vivienda, por el resto del actual período de Gobierno, la suscripción de todo tipo de actos y contratos y, ejercer en general la representación de la Secretaría de Estado en los Despachos de Obras Públicas, Transporte y Vivienda (SOPTRAVI)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130629-33163/download"
@@ -21,7 +21,7 @@ huella: "a00e7f35aa3d20ac"
 | Tipo de acto | Acuerdo |
 | Número | 022-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33163 (2013-06-29)\|La Gaceta 33163]] del 2013-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33163 (2013-06-29) - Permiso sin goce de sueldo +2\|La Gaceta 33163]] del 2013-06-29 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | 022-2013 Acuerda: Delegar en el ciudadado ADOLFO RAQUEL QUAN, en su condición de Subsecretario de Estado de Obras Públicasy Vivienda, por el resto del actual período de Gobierno, la suscripción de todo tipo de actos y contratos y, ejercer en general la representación de la Secretaría de Estado en los Despachos de Obras Públicas, Transporte y Vivienda (SOPTRAVI). |
 

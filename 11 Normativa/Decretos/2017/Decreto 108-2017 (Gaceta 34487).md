@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Decreto"
 numero: "108-2017"
 titulo: "DECRETO No. 108-2017"
-emisor: "PODER LEGISLATIVO"
+emisor: "Poder Legislativo"
 gaceta_numero: 34487
-gaceta_fecha: "2017-10-09"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34487 (2017-10-09)|La Gaceta 34487]]"
+gaceta_fecha: "2017-11-09"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34487 (2017-11-09) - Reforma Reglamento de Medicina Forense +4|La Gaceta 34487]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos. 108-2017, 116-2017; SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 61-B-2017; MINISTERIO PÚBLICOFISCALÍA GENERAL DE LA REPÚBLICA: Acuerdos Nos. FGR-014-2017, FGR-015-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171009-34487/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "17c8b2bca2a15c56"
 ---
 <!-- portal:inicio -->
@@ -20,8 +20,8 @@ huella: "17c8b2bca2a15c56"
 | --- | --- |
 | Tipo de acto | Decreto |
 | Número | 108-2017 |
-| Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34487 (2017-10-09)\|La Gaceta 34487]] del 2017-10-09 |
+| Emisor | Poder Legislativo |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34487 (2017-11-09) - Reforma Reglamento de Medicina Forense +4\|La Gaceta 34487]] del 2017-11-09 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos. 108-2017, 116-2017; SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 61-B-2017; MINISTERIO PÚBLICOFISCALÍA GENERAL DE LA REPÚBLICA: Acuerdos Nos. FGR-014-2017, FGR-015-2017 |
 
@@ -61,7 +61,7 @@ Por Tanto: Publíquese ________
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34487 del 2017-10-09, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171009-34487/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34487 del 2017-11-09, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171009-34487/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

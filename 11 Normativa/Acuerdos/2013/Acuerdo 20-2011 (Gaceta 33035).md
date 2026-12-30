@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 20/2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33035
 gaceta_fecha: "2013-01-26"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33035 (2013-01-26)|La Gaceta 33035]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33035 (2013-01-26) - Acuerdos de Apoyo a proyectos de energía +4|La Gaceta 33035]]"
 paginas: "A. 107 - 108"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130126-33035/download"
@@ -21,7 +21,7 @@ huella: "7ec54ab248d1c980"
 | Tipo de acto | Acuerdo |
 | Número | 20/2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33035 (2013-01-26)\|La Gaceta 33035]] del 2013-01-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33035 (2013-01-26) - Acuerdos de Apoyo a proyectos de energía +4\|La Gaceta 33035]] del 2013-01-26 |
 | Páginas | A. 107 - 108 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

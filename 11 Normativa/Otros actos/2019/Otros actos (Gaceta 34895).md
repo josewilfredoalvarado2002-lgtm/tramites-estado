@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34895
 gaceta_fecha: "2019-03-14"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34895 (2019-03-14)|La Gaceta 34895]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34895 (2019-03-14) - Reglamento del Comité de Control Interno, SAG +3|La Gaceta 34895]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190314-34895/download"
-extraido: "2026-11-15"
-huella: "3609552a54611143"
+extraido: "2026-12-28"
+huella: "456b35fc5d40316b"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,13 +21,13 @@ huella: "3609552a54611143"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34895 (2019-03-14)\|La Gaceta 34895]] del 2019-03-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34895 (2019-03-14) - Reglamento del Comité de Control Interno, SAG +3\|La Gaceta 34895]] del 2019-03-14 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
 
-y Ganadería
+Secretaría de Agricultura y Ganadería
 
 REGLAMENTO DEL COMITÉ DE CONTROL INTERNO DE LA SECRETARÍA DE AGRICULTURA Y GANADERÍA (SAG)
 

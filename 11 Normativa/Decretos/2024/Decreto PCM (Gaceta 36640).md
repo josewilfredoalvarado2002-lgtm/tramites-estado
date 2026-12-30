@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 29-2024"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36640
 gaceta_fecha: "2024-09-14"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36640 (2024-09-14)|La Gaceta 36640]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36640 (2024-09-14) - Emergencia por Gusano Barrenador|La Gaceta 36640]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número PCM 29-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240914-36640/download"
@@ -21,7 +21,7 @@ huella: "77e2979484817b90"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36640 (2024-09-14)\|La Gaceta 36640]] del 2024-09-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36640 (2024-09-14) - Emergencia por Gusano Barrenador\|La Gaceta 36640]] del 2024-09-14 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 29-2024 |
 

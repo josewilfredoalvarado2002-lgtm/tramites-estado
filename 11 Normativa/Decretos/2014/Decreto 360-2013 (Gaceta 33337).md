@@ -6,7 +6,7 @@ titulo: "DECRETO No. 360-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33337
 gaceta_fecha: "2014-01-24"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33337 (2014-01-24)|La Gaceta 33337]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33337 (2014-01-24) - Presupuesto General 2014 +5|La Gaceta 33337]]"
 paginas: "A. 1 - 51"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140124-33337/download"
@@ -21,7 +21,7 @@ huella: "26f0229eb49981ef"
 | Tipo de acto | Decreto |
 | Número | 360-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33337 (2014-01-24)\|La Gaceta 33337]] del 2014-01-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33337 (2014-01-24) - Presupuesto General 2014 +5\|La Gaceta 33337]] del 2014-01-24 |
 | Páginas | A. 1 - 51 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

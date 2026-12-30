@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. SCGG-00442-2016"
 emisor: "Secretaría de Coordinación General de Gobierno"
 gaceta_numero: 34179
 gaceta_fecha: "2016-11-05"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34179 (2016-11-05)|La Gaceta 34179]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34179 (2016-11-05) - Resolución COMIECO 375-2016 +1|La Gaceta 34179]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ministerial No. SCGG-00442-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161105-34179/download"
@@ -21,7 +21,7 @@ huella: "dde3b29ab6d99347"
 | Tipo de acto | Acuerdo |
 | Número | SCGG-00442-2016 |
 | Emisor | Secretaría de Coordinación General de Gobierno |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34179 (2016-11-05)\|La Gaceta 34179]] del 2016-11-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34179 (2016-11-05) - Resolución COMIECO 375-2016 +1\|La Gaceta 34179]] del 2016-11-05 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. SCGG-00442-2016 |
 

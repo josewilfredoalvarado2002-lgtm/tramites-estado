@@ -6,12 +6,12 @@ titulo: "DECRETO No. 55-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33113
 gaceta_fecha: "2013-05-02"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33113 (2013-05-02)|La Gaceta 33113]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33113 (2013-05-02) - Contrato comercial COPECO-001-2012 +5|La Gaceta 33113]]"
 paginas: "A. 1 - 129"
 sumario: "Decreto No. 55-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130502-33113/download"
-extraido: "2026-11-15"
-huella: "7939d66bed50c158"
+extraido: "2026-12-28"
+huella: "0f808e20d24fe05a"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 55-2013
@@ -21,13 +21,19 @@ huella: "7939d66bed50c158"
 | Tipo de acto | Decreto |
 | Número | 55-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33113 (2013-05-02)\|La Gaceta 33113]] del 2013-05-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33113 (2013-05-02) - Contrato comercial COPECO-001-2012 +5\|La Gaceta 33113]] del 2013-05-02 |
 | Páginas | A. 1 - 129 |
 | Según el sumario de La Gaceta | Decreto No. 55-2013. |
 
 ## Texto
 
-que habitan el país; debiendo asegurarse que la sociedad entera trabaje coordinadamente para lograr una existencia digna, frente a los fenómenos naturales, socio naturales o de origen humano, capaces de generar situaciones de emergencia o desastres dentro del territorio nacional, y que dentro de las obligaciones y atribuciones del Sistema Nacional de Gestión de Riesgos (SINAGER) en base a Ley, se les confiere promover y potenciar, actividades concretas entre los sectores de la sociedad, encaminadas a lograr una efectiva Gestión de Riesgos, por tanto es una función del Consejo Directivo del Sistema Nacional de Gestión de Riesgos(SINAGER), orientar actividades destinadas a adoptar medidas de prevención de emergencias y riesgos en el territorio nacional; y proponer la ejecución de estrategias para la reducción de efectos negativos.
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que es una obligación del Estado velar por la seguridad de los habitantes del país, garantizar la vida de las personas que habitan el territorio nacional, expuestas a los riesgos derivados de la ocurrencia de fenómenos naturales, actividades humanas y de accidentes tecnológicos y en aras de mejorar se debe de dotar a los órganos competentes y encargados de la Gestión Integral de Riesgos del equipamiento que sea necesario para fortalecer su capacidad de prevención y respuesta ante los inminentes riesgos a los que estamos expuestos.
+
+CONSIDERANDO: Que es de la mayor importancia para la seguridad y el desarrollo nacional incorporar la gestión del riesgo, como parte integral del proceso de transformación y desarrollo sostenible, en las políticas, planes, programas y proyectos en el ámbito local y nacional.
+
+CONSIDERANDO: Que el Sistema Nacional de Gestión de Riesgos (SINAGER)debe cumplir con el propósito fundamental de proteger la VIDA, los recursos materiales de existencia y el ambiente de todas las personas que habitan el país; debiendo asegurarse que la sociedad entera trabaje coordinadamente para lograr una existencia digna, frente a los fenómenos naturales, socio naturales o de origen humano, capaces de generar situaciones de emergencia o desastres dentro del territorio nacional, y que dentro de las obligaciones y atribuciones del Sistema Nacional de Gestión de Riesgos (SINAGER) en base a Ley, se les confiere promover y potenciar, actividades concretas entre los sectores de la sociedad, encaminadas a lograr una efectiva Gestión de Riesgos, por tanto es una función del Consejo Directivo del Sistema Nacional de Gestión de Riesgos(SINAGER), orientar actividades destinadas a adoptar medidas de prevención de emergencias y riesgos en el territorio nacional; y proponer la ejecución de estrategias para la reducción de efectos negativos.
 
 CONSIDERARANDO: Que es fundamental que la Comisión Permanente de Contingencias (COPECO), cuente con todo el equipo y logística necesaria para llevar a cabo su labor de la mejor manera posible.
 

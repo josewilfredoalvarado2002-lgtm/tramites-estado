@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 145-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35677
 gaceta_fecha: "2021-08-04"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35677 (2021-08-04)|La Gaceta 35677]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35677 (2021-08-04) - Contingente de jugo de naranja congelado +3|La Gaceta 35677]]"
 paginas: "A. 4 - 7"
 sumario: "Acuerdo número 145-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210804-35677/download"
@@ -21,7 +21,7 @@ huella: "59b881b76e03afe0"
 | Tipo de acto | Acuerdo |
 | Número | 145-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35677 (2021-08-04)\|La Gaceta 35677]] del 2021-08-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35677 (2021-08-04) - Contingente de jugo de naranja congelado +3\|La Gaceta 35677]] del 2021-08-04 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | Acuerdo número 145-2021 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 94-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37167
 gaceta_fecha: "2026-06-13"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37167 (2026-06-13)|La Gaceta 37167]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37167 (2026-06-13) - Contrato de Seguros de la ENP|La Gaceta 37167]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 94-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260613-37167/download"
@@ -21,7 +21,7 @@ huella: "ecc71b5191307f07"
 | Tipo de acto | Decreto |
 | Número | 94-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37167 (2026-06-13)\|La Gaceta 37167]] del 2026-06-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37167 (2026-06-13) - Contrato de Seguros de la ENP\|La Gaceta 37167]] del 2026-06-13 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 94-2026 |
 

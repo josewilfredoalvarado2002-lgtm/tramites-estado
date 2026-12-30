@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-087-2017"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34511
 gaceta_fecha: "2017-12-07"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34511 (2017-12-07)|La Gaceta 34511]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34511 (2017-12-07) - Reforma Decreto PCM-083-2017, armas +2|La Gaceta 34511]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-087-2017, PCM-088-2017, PCM-089-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171207-34511/download"
@@ -21,7 +21,7 @@ huella: "bc08c7ad1409e0b8"
 | Tipo de acto | Decreto |
 | Número | PCM-087-2017 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34511 (2017-12-07)\|La Gaceta 34511]] del 2017-12-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34511 (2017-12-07) - Reforma Decreto PCM-083-2017, armas +2\|La Gaceta 34511]] del 2017-12-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-087-2017, PCM-088-2017, PCM-089-2017 |
 

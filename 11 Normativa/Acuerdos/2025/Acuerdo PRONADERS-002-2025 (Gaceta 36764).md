@@ -6,7 +6,7 @@ titulo: "ACUERDO DE DELEGACIÓN No. PRONADERS-002-2025"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería SAG-PRONADERS"
 gaceta_numero: 36764
 gaceta_fecha: "2025-02-12"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36764 (2025-02-12)|La Gaceta 36764]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36764 (2025-02-12) - Programa de Vivienda Astros Catrachos +1|La Gaceta 36764]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo de DelegaciónNo. PRONADERS-002-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250212-36764/download"
@@ -21,7 +21,7 @@ huella: "6f800657343c650a"
 | Tipo de acto | Acuerdo |
 | Número | PRONADERS-002-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería SAG-PRONADERS |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36764 (2025-02-12)\|La Gaceta 36764]] del 2025-02-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36764 (2025-02-12) - Programa de Vivienda Astros Catrachos +1\|La Gaceta 36764]] del 2025-02-12 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo de DelegaciónNo. PRONADERS-002-2025 |
 

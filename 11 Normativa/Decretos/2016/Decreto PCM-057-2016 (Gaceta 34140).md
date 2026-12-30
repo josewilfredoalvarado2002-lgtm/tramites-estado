@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-057-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34140
 gaceta_fecha: "2016-09-16"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34140 (2016-09-16)|La Gaceta 34140]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34140 (2016-09-16) - Programa para personal de riesgo, IPM +2|La Gaceta 34140]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Ejecutivos Nos. PCM-057-2016,064-2016.SECRETARÍA DE DERECHOSHUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Resolución No. 1617-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160916-34140/download"
@@ -21,7 +21,7 @@ huella: "5692b5af42bc52b3"
 | Tipo de acto | Decreto |
 | Número | PCM-057-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34140 (2016-09-16)\|La Gaceta 34140]] del 2016-09-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34140 (2016-09-16) - Programa para personal de riesgo, IPM +2\|La Gaceta 34140]] del 2016-09-16 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos. PCM-057-2016,064-2016.SECRETARÍA DE DERECHOSHUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Resolución No. 1617-2015 |
 

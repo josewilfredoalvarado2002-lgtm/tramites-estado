@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 013-DP-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37069
 gaceta_fecha: "2026-02-13"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37069 (2026-02-13)|La Gaceta 37069]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37069 (2026-02-13) - Amnistía Tributaria Municipal +6|La Gaceta 37069]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ejecutivos Nos. 012-DP-2026, 013-DP-2026, 017-DP-2026, 019-DP-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260213-37069/download"
@@ -21,7 +21,7 @@ huella: "879c3b024276d0cd"
 | Tipo de acto | Acuerdo |
 | Número | 013-DP-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37069 (2026-02-13)\|La Gaceta 37069]] del 2026-02-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37069 (2026-02-13) - Amnistía Tributaria Municipal +6\|La Gaceta 37069]] del 2026-02-13 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 012-DP-2026, 013-DP-2026, 017-DP-2026, 019-DP-2026 |
 

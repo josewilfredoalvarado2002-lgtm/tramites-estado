@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 035-SJDDHH-2012"
 emisor: "Secretaría de Estado en los Despachos de Justicia y Derechos Humanos"
 gaceta_numero: 32925
 gaceta_fecha: "2012-09-14"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32925 (2012-09-14)|La Gaceta 32925]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32925 (2012-09-14) - Indulto +3|La Gaceta 32925]]"
 paginas: "A. 4"
 sumario: "Transcripción Acuerdo Ejecutivo Número035-SJDDHH-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120914-32925/download"
@@ -21,7 +21,7 @@ huella: "e566f85ede962b56"
 | Tipo de acto | Acuerdo |
 | Número | 035-SJDDHH-2012 |
 | Emisor | Secretaría de Estado en los Despachos de Justicia y Derechos Humanos |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32925 (2012-09-14)\|La Gaceta 32925]] del 2012-09-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32925 (2012-09-14) - Indulto +3\|La Gaceta 32925]] del 2012-09-14 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Transcripción Acuerdo Ejecutivo Número035-SJDDHH-2012. |
 

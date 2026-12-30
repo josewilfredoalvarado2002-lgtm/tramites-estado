@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 423-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36109
 gaceta_fecha: "2022-12-22"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36109 (2022-12-22)|La Gaceta 36109]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36109 (2022-12-22) - Ascensos a General de Brigada +2|La Gaceta 36109]]"
 paginas: "A. 2"
 sumario: "Acuerdos Ejecutivos Nos. 422-2022, 423-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221222-36109/download"
@@ -21,7 +21,7 @@ huella: "d8dc29f32ee6e35d"
 | Tipo de acto | Acuerdo |
 | Número | 423-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36109 (2022-12-22)\|La Gaceta 36109]] del 2022-12-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36109 (2022-12-22) - Ascensos a General de Brigada +2\|La Gaceta 36109]] del 2022-12-22 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 422-2022, 423-2022 |
 

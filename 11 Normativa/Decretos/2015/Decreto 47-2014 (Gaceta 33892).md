@@ -6,7 +6,7 @@ titulo: "DECRETO No. 47-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33892
 gaceta_fecha: "2015-11-25"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33892 (2015-11-25)|La Gaceta 33892]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33892 (2015-11-25) - Crédito 233.367 con UniCredit Bank +4|La Gaceta 33892]]"
 paginas: "A. 5 - 24"
 sumario: "Decreto No. 47-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151125-33892/download"
@@ -21,7 +21,7 @@ huella: "bd74cf427fff0d08"
 | Tipo de acto | Decreto |
 | Número | 47-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33892 (2015-11-25)\|La Gaceta 33892]] del 2015-11-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33892 (2015-11-25) - Crédito 233.367 con UniCredit Bank +4\|La Gaceta 33892]] del 2015-11-25 |
 | Páginas | A. 5 - 24 |
 | Según el sumario de La Gaceta | Decreto No. 47-2014. |
 

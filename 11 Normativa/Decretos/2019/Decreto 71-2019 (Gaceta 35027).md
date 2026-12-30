@@ -6,7 +6,7 @@ titulo: "DECRETO No. 71-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35027
 gaceta_fecha: "2019-08-20"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35027 (2019-08-20)|La Gaceta 35027]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35027 (2019-08-20) - Ley Especial de Autoridades Electorales +1|La Gaceta 35027]]"
 paginas: "A. 1 - 15"
 sumario: "Decreto No. 71-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190820-35027/download"
@@ -21,7 +21,7 @@ huella: "2022ba62cd70e2b8"
 | Tipo de acto | Decreto |
 | Número | 71-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35027 (2019-08-20)\|La Gaceta 35027]] del 2019-08-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35027 (2019-08-20) - Ley Especial de Autoridades Electorales +1\|La Gaceta 35027]] del 2019-08-20 |
 | Páginas | A. 1 - 15 |
 | Según el sumario de La Gaceta | Decreto No. 71-2019 |
 

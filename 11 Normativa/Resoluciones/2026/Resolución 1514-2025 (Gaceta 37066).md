@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación, Resolución No. 1514-20
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 37066
 gaceta_fecha: "2026-02-10"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37066 (2026-02-10)|La Gaceta 37066]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37066 (2026-02-10) - Personalidad jurídica agua Fuente de Vida|La Gaceta 37066]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 1514-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260210-37066/download"
@@ -21,7 +21,7 @@ huella: "4922963a801eb3e2"
 | Tipo de acto | Resolución |
 | Número | 1514-2025 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37066 (2026-02-10)\|La Gaceta 37066]] del 2026-02-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37066 (2026-02-10) - Personalidad jurídica agua Fuente de Vida\|La Gaceta 37066]] del 2026-02-10 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1514-2025 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 32686
 gaceta_fecha: "2011-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32686 (2011-12-05)|La Gaceta 32686]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32686 (2011-12-05) - Reglamento Ley Especial Simplificación +5|La Gaceta 32686]]"
 paginas: "A. 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111205-32686/download"
@@ -21,7 +21,7 @@ huella: "e04716c242a316fd"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32686 (2011-12-05)\|La Gaceta 32686]] del 2011-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32686 (2011-12-05) - Reglamento Ley Especial Simplificación +5\|La Gaceta 32686]] del 2011-12-05 |
 | Páginas | A. 9 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

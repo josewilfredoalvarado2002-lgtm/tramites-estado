@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 38-2016"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA (DINAF)"
 gaceta_numero: 34154
 gaceta_fecha: "2016-10-05"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34154 (2016-10-05)|La Gaceta 34154]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34154 (2016-10-05) - Derogación de delegación +3|La Gaceta 34154]]"
 paginas: "A. 3"
 sumario: "Acuerdo Ejecutivo No. 36-2016Acuerdos Nos.: 37-2016, 38-2016 y 39-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161005-34154/download"
@@ -21,7 +21,7 @@ huella: "31086d1aee5a5f50"
 | Tipo de acto | Acuerdo |
 | Número | 38-2016 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA (DINAF) |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34154 (2016-10-05)\|La Gaceta 34154]] del 2016-10-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34154 (2016-10-05) - Derogación de delegación +3\|La Gaceta 34154]] del 2016-10-05 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 36-2016Acuerdos Nos.: 37-2016, 38-2016 y 39-2016. |
 

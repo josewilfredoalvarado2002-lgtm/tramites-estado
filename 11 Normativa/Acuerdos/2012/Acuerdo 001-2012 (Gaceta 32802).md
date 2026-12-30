@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO INA 001-2012"
 emisor: "Instituto Nacional Agrario"
 gaceta_numero: 32802
 gaceta_fecha: "2012-04-23"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32802 (2012-04-23)|La Gaceta 32802]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32802 (2012-04-23) - Reconstrucción vial Sico-Jardines +1|La Gaceta 32802]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo INA 001-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120423-32802/download"
@@ -21,7 +21,7 @@ huella: "43c272b4c5e0d345"
 | Tipo de acto | Acuerdo |
 | Número | 001-2012 |
 | Emisor | Instituto Nacional Agrario |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32802 (2012-04-23)\|La Gaceta 32802]] del 2012-04-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32802 (2012-04-23) - Reconstrucción vial Sico-Jardines +1\|La Gaceta 32802]] del 2012-04-23 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo INA 001-2012. |
 

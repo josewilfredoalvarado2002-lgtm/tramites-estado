@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. 87-2017; Acuerdos Nos. 084-
 emisor: "SECRETARÍA DE LA PRESIDENCIA"
 gaceta_numero: 34436
 gaceta_fecha: "2017-09-06"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34436 (2017-09-06)|La Gaceta 34436]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34436 (2017-09-06) - Nombramiento de Comisionada de CONATEL|La Gaceta 34436]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 87-2017; Acuerdos Nos. 084-2017 y 086-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170906-34436/download"
@@ -21,7 +21,7 @@ huella: "62a4fd385cc34b19"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE LA PRESIDENCIA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34436 (2017-09-06)\|La Gaceta 34436]] del 2017-09-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34436 (2017-09-06) - Nombramiento de Comisionada de CONATEL\|La Gaceta 34436]] del 2017-09-06 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 87-2017; Acuerdos Nos. 084-2017 y 086-2017 |
 

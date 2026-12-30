@@ -6,7 +6,7 @@ titulo: "CERTIFICACION"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33708
 gaceta_fecha: "2015-04-18"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33708 (2015-04-18)|La Gaceta 33708]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33708 (2015-04-18) - Contrato de energía renovable 066-2014 +1|La Gaceta 33708]]"
 paginas: "A. 67 - 68"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150418-33708/download"
@@ -21,7 +21,7 @@ huella: "2ddaf045708a55bc"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33708 (2015-04-18)\|La Gaceta 33708]] del 2015-04-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33708 (2015-04-18) - Contrato de energía renovable 066-2014 +1\|La Gaceta 33708]] del 2015-04-18 |
 | Páginas | A. 67 - 68 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

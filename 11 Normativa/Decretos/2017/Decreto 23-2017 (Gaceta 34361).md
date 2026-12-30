@@ -6,7 +6,7 @@ titulo: "DECRETO No. 23-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34361
 gaceta_fecha: "2017-06-10"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34361 (2017-06-10)|La Gaceta 34361]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34361 (2017-06-10) - Interpretación Decreto 77-2015|La Gaceta 34361]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 23-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170610-34361/download"
@@ -21,7 +21,7 @@ huella: "c76137acc3713ac6"
 | Tipo de acto | Decreto |
 | Número | 23-2017 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34361 (2017-06-10)\|La Gaceta 34361]] del 2017-06-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34361 (2017-06-10) - Interpretación Decreto 77-2015\|La Gaceta 34361]] del 2017-06-10 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 23-2017 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. SETRASS-109-2024"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 36491
 gaceta_fecha: "2024-03-21"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36491 (2024-03-21)|La Gaceta 36491]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36491 (2024-03-21) - Salario Mínimo 2024-2025 +4|La Gaceta 36491]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdo Ejecutivo No. SETRASS-109-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240321-36491/download"
@@ -21,7 +21,7 @@ huella: "3c51faeec0ad8284"
 | Tipo de acto | Acuerdo |
 | Número | SETRASS-109-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36491 (2024-03-21)\|La Gaceta 36491]] del 2024-03-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36491 (2024-03-21) - Salario Mínimo 2024-2025 +4\|La Gaceta 36491]] del 2024-03-21 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. SETRASS-109-2024 |
 

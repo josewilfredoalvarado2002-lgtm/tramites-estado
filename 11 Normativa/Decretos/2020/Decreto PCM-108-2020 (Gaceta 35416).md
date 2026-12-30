@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-108-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35416
 gaceta_fecha: "2020-11-01"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35416 (2020-11-01)|La Gaceta 35416]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35416 (2020-11-01) - Prórroga de restricción de derechos|La Gaceta 35416]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número PCM-108-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201101-35416/download"
@@ -21,7 +21,7 @@ huella: "81e96da586326a28"
 | Tipo de acto | Decreto |
 | Número | PCM-108-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35416 (2020-11-01)\|La Gaceta 35416]] del 2020-11-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35416 (2020-11-01) - Prórroga de restricción de derechos\|La Gaceta 35416]] del 2020-11-01 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-108-2020 |
 

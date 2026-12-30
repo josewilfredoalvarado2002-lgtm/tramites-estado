@@ -6,7 +6,7 @@ titulo: "DECRETO No. 265-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33357
 gaceta_fecha: "2014-02-17"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33357 (2014-02-17)|La Gaceta 33357]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33357 (2014-02-17) - Ley de Evaluación de la Calidad Educativa +1|La Gaceta 33357]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140217-33357/download"
@@ -21,7 +21,7 @@ huella: "77f24e98958afa42"
 | Tipo de acto | Decreto |
 | Número | 265-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33357 (2014-02-17)\|La Gaceta 33357]] del 2014-02-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33357 (2014-02-17) - Ley de Evaluación de la Calidad Educativa +1\|La Gaceta 33357]] del 2014-02-17 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

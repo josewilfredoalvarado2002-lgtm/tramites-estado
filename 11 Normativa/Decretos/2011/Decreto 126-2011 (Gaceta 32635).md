@@ -6,7 +6,7 @@ titulo: "DECRETO No. 126-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32635
 gaceta_fecha: "2011-10-04"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32635 (2011-10-04)|La Gaceta 32635]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32635 (2011-10-04) - Ley Fomento del Turismo Rural Sostenible +3|La Gaceta 32635]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Nos.: 126-2011, 129-2011 y 161-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111004-32635/download"
@@ -21,7 +21,7 @@ huella: "bd859c1376522d61"
 | Tipo de acto | Decreto |
 | Número | 126-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32635 (2011-10-04)\|La Gaceta 32635]] del 2011-10-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32635 (2011-10-04) - Ley Fomento del Turismo Rural Sostenible +3\|La Gaceta 32635]] del 2011-10-04 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos.: 126-2011, 129-2011 y 161-2011. |
 

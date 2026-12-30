@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 0517-ARSA-2026"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 37251
 gaceta_fecha: "2026-09-21"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37251 (2026-09-21)|La Gaceta 37251]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37251 (2026-09-21) - Pinalejo, Cuna del Cardamomo +7|La Gaceta 37251]]"
 paginas: "A. 38 - 40"
 sumario: "Acuerdo Número 0517-ARSA-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260921-37251/download"
@@ -21,7 +21,7 @@ huella: "67350bfcd366a204"
 | Tipo de acto | Acuerdo |
 | Número | 0517-ARSA-2026 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37251 (2026-09-21)\|La Gaceta 37251]] del 2026-09-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37251 (2026-09-21) - Pinalejo, Cuna del Cardamomo +7\|La Gaceta 37251]] del 2026-09-21 |
 | Páginas | A. 38 - 40 |
 | Según el sumario de La Gaceta | Acuerdo Número 0517-ARSA-2026 |
 

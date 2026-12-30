@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 056-2019"
 emisor: "Presidencia de la República"
 gaceta_numero: 35119
 gaceta_fecha: "2019-12-09"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35119 (2019-12-09)|La Gaceta 35119]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35119 (2019-12-09) - Contratación directa de la CREE +1|La Gaceta 35119]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo Ejecutivo número 056-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191209-35119/download"
@@ -21,7 +21,7 @@ huella: "a6ff15d1e9a65606"
 | Tipo de acto | Acuerdo |
 | Número | 056-2019 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35119 (2019-12-09)\|La Gaceta 35119]] del 2019-12-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35119 (2019-12-09) - Contratación directa de la CREE +1\|La Gaceta 35119]] del 2019-12-09 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 056-2019 |
 

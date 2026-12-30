@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 22-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36880
 gaceta_fecha: "2025-07-03"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36880 (2025-07-03)|La Gaceta 36880]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36880 (2025-07-03) - Prórroga de restricción de derechos +1|La Gaceta 36880]]"
 paginas: "A. 1 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250703-36880/download"
@@ -21,7 +21,7 @@ huella: "601943676c8e785d"
 | Tipo de acto | Decreto |
 | Número | PCM-22-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36880 (2025-07-03)\|La Gaceta 36880]] del 2025-07-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36880 (2025-07-03) - Prórroga de restricción de derechos +1\|La Gaceta 36880]] del 2025-07-03 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

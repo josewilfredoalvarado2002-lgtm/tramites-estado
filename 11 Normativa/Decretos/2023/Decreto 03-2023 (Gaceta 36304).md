@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 03-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36304
 gaceta_fecha: "2023-08-10"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36304 (2023-08-10)|La Gaceta 36304]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36304 (2023-08-10) - Subsidio a combustibles +5|La Gaceta 36304]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto Ejecutivo Número 03-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230810-36304/download"
@@ -21,7 +21,7 @@ huella: "df85f39802127d78"
 | Tipo de acto | Decreto |
 | Número | 03-2023 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36304 (2023-08-10)\|La Gaceta 36304]] del 2023-08-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36304 (2023-08-10) - Subsidio a combustibles +5\|La Gaceta 36304]] del 2023-08-10 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 03-2023 |
 

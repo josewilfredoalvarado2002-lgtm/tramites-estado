@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 069-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34761
 gaceta_fecha: "2018-10-05"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34761 (2018-10-05)|La Gaceta 34761]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34761 (2018-10-05) - Transferencia a COALIANZA +1|La Gaceta 34761]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo Ministerial No. 105-2018; PODER EJECUTIVO: Acuerdo Ejecutivo No. 069-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181005-34761/download"
@@ -21,7 +21,7 @@ huella: "9a0db5ffb03d560d"
 | Tipo de acto | Acuerdo |
 | Número | 069-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34761 (2018-10-05)\|La Gaceta 34761]] del 2018-10-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34761 (2018-10-05) - Transferencia a COALIANZA +1\|La Gaceta 34761]] del 2018-10-05 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 105-2018; PODER EJECUTIVO: Acuerdo Ejecutivo No. 069-2018 |
 

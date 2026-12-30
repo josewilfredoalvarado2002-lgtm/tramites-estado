@@ -6,7 +6,7 @@ titulo: "DECRETO No. 418-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33373
 gaceta_fecha: "2014-03-07"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33373 (2014-03-07)|La Gaceta 33373]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33373 (2014-03-07) - Ley Clasificación de Documentos Públicos +4|La Gaceta 33373]]"
 paginas: "A. 9 - 13"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140307-33373/download"
@@ -21,7 +21,7 @@ huella: "c043e7bfe5eb3a89"
 | Tipo de acto | Decreto |
 | Número | 418-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33373 (2014-03-07)\|La Gaceta 33373]] del 2014-03-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33373 (2014-03-07) - Ley Clasificación de Documentos Públicos +4\|La Gaceta 33373]] del 2014-03-07 |
 | Páginas | A. 9 - 13 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

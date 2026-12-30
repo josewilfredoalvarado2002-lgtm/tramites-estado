@@ -6,7 +6,7 @@ titulo: "ACUERDO DGMM NO. 004-2019"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 35004
 gaceta_fecha: "2019-07-24"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35004 (2019-07-24)|La Gaceta 35004]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35004 (2019-07-24) - Reforma Reglamento de Contaminación Marina +1|La Gaceta 35004]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo DGMM No. 004-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190724-35004/download"
@@ -21,7 +21,7 @@ huella: "dd3940e6c73122a1"
 | Tipo de acto | Acuerdo |
 | Número | 004-2019 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35004 (2019-07-24)\|La Gaceta 35004]] del 2019-07-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35004 (2019-07-24) - Reforma Reglamento de Contaminación Marina +1\|La Gaceta 35004]] del 2019-07-24 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo DGMM No. 004-2019 |
 

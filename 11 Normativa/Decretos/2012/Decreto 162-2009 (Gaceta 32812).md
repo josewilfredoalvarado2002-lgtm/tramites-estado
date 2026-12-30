@@ -6,7 +6,7 @@ titulo: "DECRETO No. 162-2009"
 emisor: "Poder Legislativo"
 gaceta_numero: 32812
 gaceta_fecha: "2012-05-05"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32812 (2012-05-05)|La Gaceta 32812]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32812 (2012-05-05) - Contrato carretera Teupasenti-Las Crucitas +1|La Gaceta 32812]]"
 paginas: "A. 1 - 7"
 sumario: "Decreto No. 162-2009"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120505-32812/download"
@@ -21,7 +21,7 @@ huella: "6876ae49442d03b4"
 | Tipo de acto | Decreto |
 | Número | 162-2009 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32812 (2012-05-05)\|La Gaceta 32812]] del 2012-05-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32812 (2012-05-05) - Contrato carretera Teupasenti-Las Crucitas +1\|La Gaceta 32812]] del 2012-05-05 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decreto No. 162-2009 |
 

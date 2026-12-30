@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No 014-2018"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 34824
 gaceta_fecha: "2018-12-19"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34824 (2018-12-19)|La Gaceta 34824]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34824 (2018-12-19) - Prórroga Reglamento Transitorio de ARSA +4|La Gaceta 34824]]"
 paginas: "A. 4 - 5"
 sumario: "Certificación del Acuerdo No. CD-IP-011-2018; ARSA AGENCIA DE REGULACIÓN SANITARIA: Acuerdo No. 084-2018; SECRETARÍA DE SEGURIDAD: Acuerdo Ejecutivo No. 014-2018; PODER EJECUTIVO: Decreto Ejecutivo número PCM-087-2018; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo número 297-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181219-34824/download"
@@ -21,7 +21,7 @@ huella: "9779e89ed1fae038"
 | Tipo de acto | Acuerdo |
 | Número | 014-2018 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34824 (2018-12-19)\|La Gaceta 34824]] del 2018-12-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34824 (2018-12-19) - Prórroga Reglamento Transitorio de ARSA +4\|La Gaceta 34824]] del 2018-12-19 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Certificación del Acuerdo No. CD-IP-011-2018; ARSA AGENCIA DE REGULACIÓN SANITARIA: Acuerdo No. 084-2018; SECRETARÍA DE SEGURIDAD: Acuerdo Ejecutivo No. 014-2018; PODER EJECUTIVO: Decreto Ejecutivo número PCM-087-2018; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo número 297-2018 |
 

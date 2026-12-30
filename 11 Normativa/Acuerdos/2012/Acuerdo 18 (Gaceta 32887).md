@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 18"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32887
 gaceta_fecha: "2012-08-01"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32887 (2012-08-01)|La Gaceta 32887]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32887 (2012-08-01) - Dispensas de edictos matrimoniales (4)|La Gaceta 32887]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 17, 18, 60-2011 y 3775-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120801-32887/download"
@@ -21,7 +21,7 @@ huella: "fe1a86d6b542bf6d"
 | Tipo de acto | Acuerdo |
 | Número | 18 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32887 (2012-08-01)\|La Gaceta 32887]] del 2012-08-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32887 (2012-08-01) - Dispensas de edictos matrimoniales (4)\|La Gaceta 32887]] del 2012-08-01 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 17, 18, 60-2011 y 3775-2011. |
 

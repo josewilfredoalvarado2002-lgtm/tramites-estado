@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo 026-2017; Acuerdos Nos. 96-2017
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF)"
 gaceta_numero: 34472
 gaceta_fecha: "2017-10-23"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34472 (2017-10-23)|La Gaceta 34472]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34472 (2017-10-23) - Departamento de Sanidad Forestal|La Gaceta 34472]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo 026-2017; Acuerdos Nos. 96-2017, 231-2017; Fe de Errata; INSTITUTO DE LA PROPIEDAD; Acuerdo UEE-IP-005-2017; Decreto No. 31-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171023-34472/download"
@@ -21,7 +21,7 @@ huella: "f8e8f64cfa5141c4"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34472 (2017-10-23)\|La Gaceta 34472]] del 2017-10-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34472 (2017-10-23) - Departamento de Sanidad Forestal\|La Gaceta 34472]] del 2017-10-23 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo 026-2017; Acuerdos Nos. 96-2017, 231-2017; Fe de Errata; INSTITUTO DE LA PROPIEDAD; Acuerdo UEE-IP-005-2017; Decreto No. 31-2017 |
 

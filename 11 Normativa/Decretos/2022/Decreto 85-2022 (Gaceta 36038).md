@@ -6,7 +6,7 @@ titulo: "DECRETO No. 85-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36038
 gaceta_fecha: "2022-09-27"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36038 (2022-09-27)|La Gaceta 36038]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36038 (2022-09-27) - Contrato AEPAS-4449-0261-2021|La Gaceta 36038]]"
 paginas: "A. 1 - 516"
 sumario: "Decreto No. 85-2022Contratos Nos. AEPAS-4449-0261-2021, 4449-0260-2021, 4449-0258-2021, 4449-0259-2021, 4449-0268-2021, CI022-4449-2020, H-257-CI-2021, 4449-0264-2021, 4449-0211-2021, 4449-0262-2021, 4449-0128-2021, SS/4619-BL-HO/CI/027-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220927-36038/download"
@@ -21,7 +21,7 @@ huella: "80767e66384ae1cc"
 | Tipo de acto | Decreto |
 | Número | 85-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36038 (2022-09-27)\|La Gaceta 36038]] del 2022-09-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36038 (2022-09-27) - Contrato AEPAS-4449-0261-2021\|La Gaceta 36038]] del 2022-09-27 |
 | Páginas | A. 1 - 516 |
 | Según el sumario de La Gaceta | Decreto No. 85-2022Contratos Nos. AEPAS-4449-0261-2021, 4449-0260-2021, 4449-0258-2021, 4449-0259-2021, 4449-0268-2021, CI022-4449-2020, H-257-CI-2021, 4449-0264-2021, 4449-0211-2021, 4449-0262-2021, 4449-0128-2021, SS/4619-BL-HO/CI/027-2020 |
 

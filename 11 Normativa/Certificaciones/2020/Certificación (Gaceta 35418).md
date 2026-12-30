@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35418
 gaceta_fecha: "2020-11-03"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35418 (2020-11-03)|La Gaceta 35418]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35418 (2020-11-03) - Suspensión del Feriado Morazánico +7|La Gaceta 35418]]"
 paginas: "A. 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201103-35418/download"
@@ -21,7 +21,7 @@ huella: "1594d4aef3904152"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35418 (2020-11-03)\|La Gaceta 35418]] del 2020-11-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35418 (2020-11-03) - Suspensión del Feriado Morazánico +7\|La Gaceta 35418]] del 2020-11-03 |
 | Páginas | A. 9 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

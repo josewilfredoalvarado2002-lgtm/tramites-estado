@@ -6,7 +6,7 @@ titulo: "ACUERDO NO. FGR-023-2026"
 emisor: "Ministerio Público"
 gaceta_numero: 37301
 gaceta_fecha: "2026-11-21"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37301 (2026-11-21)|La Gaceta 37301]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37301 (2026-11-21) - Contratación Temporal de Energía, Sequías +2|La Gaceta 37301]]"
 paginas: "A. 26 - 28"
 sumario: "MINISTERIO PÚBLICOACUERDO NO. FGR-023-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261121-37301/download"
@@ -21,7 +21,7 @@ huella: "9c4fb9fed105c17f"
 | Tipo de acto | Acuerdo |
 | Número | FGR-023-2026 |
 | Emisor | Ministerio Público |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37301 (2026-11-21)\|La Gaceta 37301]] del 2026-11-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37301 (2026-11-21) - Contratación Temporal de Energía, Sequías +2\|La Gaceta 37301]] del 2026-11-21 |
 | Páginas | A. 26 - 28 |
 | Según el sumario de La Gaceta | MINISTERIO PÚBLICOACUERDO NO. FGR-023-2026 |
 

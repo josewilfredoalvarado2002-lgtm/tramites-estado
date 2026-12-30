@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34647
 gaceta_fecha: "2018-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34647 (2018-05-23)|La Gaceta 34647]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34647 (2018-05-23) - Reglamento de Retribución por Riesgo +2|La Gaceta 34647]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180523-34647/download"
-extraido: "2026-11-15"
-huella: "3368d22680a902b2"
+extraido: "2026-12-28"
+huella: "085e28dae8d0fd8b"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,13 +21,13 @@ huella: "3368d22680a902b2"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34647 (2018-05-23)\|La Gaceta 34647]] del 2018-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34647 (2018-05-23) - Reglamento de Retribución por Riesgo +2\|La Gaceta 34647]] del 2018-05-23 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
 
-Distrito Central Tegucigalpa, M.D.C., Honduras, C.A CERTIFICACIÓN LA INFRASCRITA, SECRETARIA MUNICIPAL DEL DISTRITO CENTRAL, CERTIFICA: EL ACUERDO No. 013 CONTENIDO EN EL ACTA No. 011 DE FECHA VEINTICINCO DE ABRIL DEL AÑO DOS MIL DIECIOCHO, EL CUAL LITERALMENTE DICE:
+Alcaldía Municipal del Distrito Central Tegucigalpa, M.D.C., Honduras, C.A CERTIFICACIÓN LA INFRASCRITA, SECRETARIA MUNICIPAL DEL DISTRITO CENTRAL, CERTIFICA: EL ACUERDO No. 013 CONTENIDO EN EL ACTA No. 011 DE FECHA VEINTICINCO DE ABRIL DEL AÑO DOS MIL DIECIOCHO, EL CUAL LITERALMENTE DICE:
 
 “ACUERDO No. 013.- CONSIDERANDO: Que la Corporación Municipal es el órgano deliberativo de la Municipalidad, electa por el pueblo y máxima autoridad dentro del término municipal, en consecuencia, le corresponde ejercer las facultades de recibir, aprobar o improbar todo tipo de solicitudes, informes, estudios y demás, que de acuerdo con la Ley deben ser sometidos a su consideración.- CONSIDERANDO: Que ha venido a conocimiento y aprobación de la Corporación Municipal por la administración municipal, la propuesta de reforma al Artículo 11 del Plan de Arbitrios vigente, aprobado mediante Acuerdo No. 053 del Acta No. 017 de fecha 20 de diciembre del año 2012, el cual se refiere al Impuesto Sobre Bienes Inmuebles, que es el tributo que recae sobre el valor del patrimonio inmobiliario ubicado en el término municipal, del Distrito Central.
 

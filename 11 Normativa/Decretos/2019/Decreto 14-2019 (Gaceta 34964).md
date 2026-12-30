@@ -6,7 +6,7 @@ titulo: "DECRETO No. 14-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 34964
 gaceta_fecha: "2019-06-07"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34964 (2019-06-07)|La Gaceta 34964]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34964 (2019-06-07) - Terminación de fideicomiso migratorio +3|La Gaceta 34964]]"
 paginas: "A. 1 - 6"
 sumario: "Decreto No. 14-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190607-34964/download"
@@ -21,7 +21,7 @@ huella: "5de7efa5a93854b4"
 | Tipo de acto | Decreto |
 | Número | 14-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34964 (2019-06-07)\|La Gaceta 34964]] del 2019-06-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34964 (2019-06-07) - Terminación de fideicomiso migratorio +3\|La Gaceta 34964]] del 2019-06-07 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decreto No. 14-2019 |
 

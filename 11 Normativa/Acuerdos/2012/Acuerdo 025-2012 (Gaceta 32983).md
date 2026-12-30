@@ -6,7 +6,7 @@ titulo: "ACUERDO No.025-2012"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 32983
 gaceta_fecha: "2012-11-24"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32983 (2012-11-24)|La Gaceta 32983]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32983 (2012-11-24) - Certificación de áreas forestales privadas +2|La Gaceta 32983]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No.025-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121124-32983/download"
@@ -21,7 +21,7 @@ huella: "411b84c1aed7880f"
 | Tipo de acto | Acuerdo |
 | Número | 025-2012 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32983 (2012-11-24)\|La Gaceta 32983]] del 2012-11-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32983 (2012-11-24) - Certificación de áreas forestales privadas +2\|La Gaceta 32983]] del 2012-11-24 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No.025-2012. |
 

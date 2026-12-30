@@ -6,7 +6,7 @@ titulo: "ACUERDO SEN-011-2021"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 35645
 gaceta_fecha: "2021-07-02"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35645 (2021-07-02)|La Gaceta 35645]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35645 (2021-07-02) - Reforma Reglamento Ley de Migración +4|La Gaceta 35645]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos SEN-011-2021, 012-2021, 014-2021,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210702-35645/download"
@@ -21,7 +21,7 @@ huella: "20eb96434fb9da3b"
 | Tipo de acto | Acuerdo |
 | Número | SEN-011-2021 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35645 (2021-07-02)\|La Gaceta 35645]] del 2021-07-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35645 (2021-07-02) - Reforma Reglamento Ley de Migración +4\|La Gaceta 35645]] del 2021-07-02 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos SEN-011-2021, 012-2021, 014-2021, |
 

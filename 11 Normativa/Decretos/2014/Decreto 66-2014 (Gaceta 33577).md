@@ -6,7 +6,7 @@ titulo: "DECRETO No. 66-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33577
 gaceta_fecha: "2014-11-10"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33577 (2014-11-10)|La Gaceta 33577]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33577 (2014-11-10) - Ley de Cambio Climático +3|La Gaceta 33577]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos.: 66-2014, 82-2014 , 297-2014. y 80-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141110-33577/download"
@@ -21,7 +21,7 @@ huella: "f7dcd7a76b0acfba"
 | Tipo de acto | Decreto |
 | Número | 66-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33577 (2014-11-10)\|La Gaceta 33577]] del 2014-11-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33577 (2014-11-10) - Ley de Cambio Climático +3\|La Gaceta 33577]] del 2014-11-10 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos.: 66-2014, 82-2014 , 297-2014. y 80-2014 |
 

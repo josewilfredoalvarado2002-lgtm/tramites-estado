@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-084-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34194
 gaceta_fecha: "2016-11-23"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34194 (2016-11-23)|La Gaceta 34194]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34194 (2016-11-23) - Intervención de BANADESA +1|La Gaceta 34194]]"
 paginas: "A. 64 - 68"
 sumario: "Decreto No. 2-2016,PODER EJECUTIVO AVANCE: Decreto Ejecutivo Número PCM-084-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161123-34194/download"
@@ -21,7 +21,7 @@ huella: "d138d3e15e9d1666"
 | Tipo de acto | Decreto |
 | Número | PCM-084-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34194 (2016-11-23)\|La Gaceta 34194]] del 2016-11-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34194 (2016-11-23) - Intervención de BANADESA +1\|La Gaceta 34194]] del 2016-11-23 |
 | Páginas | A. 64 - 68 |
 | Según el sumario de La Gaceta | Decreto No. 2-2016,PODER EJECUTIVO AVANCE: Decreto Ejecutivo Número PCM-084-2016 |
 

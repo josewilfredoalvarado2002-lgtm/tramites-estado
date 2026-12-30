@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "045-2020"
 titulo: "ACUERDO EJECUTIVO NÚMERO 045-2020"
-emisor: "PODER EJECUTIVO"
+emisor: "Poder Ejecutivo"
 gaceta_numero: 35398
 gaceta_fecha: "2020-10-13"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35398 (2020-10-13)|La Gaceta 35398]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35398 (2020-10-13) - Interpretación Código Procesal Penal +5|La Gaceta 35398]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo número 045-2020, 454-2020; SECRETARÍA DE FINANZAS: Acuerdo número 458-2020; PODER LEGISLATIVO: Decreto No. 57-2020, 121-2020; SECRETARÍA DE DESARROLLO E INCLUSIÓN SOCIAL: Acuerdo Ministerial No. 048-SEDIS-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201013-35398/download"
-extraido: "2026-11-14"
+extraido: "2026-12-28"
 huella: "74deea27f21b0089"
 ---
 <!-- portal:inicio -->
@@ -20,8 +20,8 @@ huella: "74deea27f21b0089"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 045-2020 |
-| Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35398 (2020-10-13)\|La Gaceta 35398]] del 2020-10-13 |
+| Emisor | Poder Ejecutivo |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35398 (2020-10-13) - Interpretación Código Procesal Penal +5\|La Gaceta 35398]] del 2020-10-13 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 045-2020, 454-2020; SECRETARÍA DE FINANZAS: Acuerdo número 458-2020; PODER LEGISLATIVO: Decreto No. 57-2020, 121-2020; SECRETARÍA DE DESARROLLO E INCLUSIÓN SOCIAL: Acuerdo Ministerial No. 048-SEDIS-2020 |
 

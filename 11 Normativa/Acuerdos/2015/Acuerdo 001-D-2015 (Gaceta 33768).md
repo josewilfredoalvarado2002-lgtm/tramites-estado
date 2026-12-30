@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 001-D-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33768
 gaceta_fecha: "2015-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33768 (2015-06-29)|La Gaceta 33768]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33768 (2015-06-29) - Reglamento Consejo de Ministros Electrónico +3|La Gaceta 33768]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo Número 001-D-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150629-33768/download"
@@ -21,7 +21,7 @@ huella: "f0f967a91bacf42c"
 | Tipo de acto | Acuerdo |
 | Número | 001-D-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33768 (2015-06-29)\|La Gaceta 33768]] del 2015-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33768 (2015-06-29) - Reglamento Consejo de Ministros Electrónico +3\|La Gaceta 33768]] del 2015-06-29 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 001-D-2015. |
 

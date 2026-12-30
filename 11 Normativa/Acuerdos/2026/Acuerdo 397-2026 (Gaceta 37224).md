@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 397-2026"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 37224
 gaceta_fecha: "2026-08-19"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37224 (2026-08-19)|La Gaceta 37224]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37224 (2026-08-19) - Emergencia por sequía en 75 municipios +1|La Gaceta 37224]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdo Número 397-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260819-37224/download"
@@ -21,7 +21,7 @@ huella: "c5fc3b8632b13202"
 | Tipo de acto | Acuerdo |
 | Número | 397-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37224 (2026-08-19)\|La Gaceta 37224]] del 2026-08-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37224 (2026-08-19) - Emergencia por sequía en 75 municipios +1\|La Gaceta 37224]] del 2026-08-19 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Número 397-2026 |
 

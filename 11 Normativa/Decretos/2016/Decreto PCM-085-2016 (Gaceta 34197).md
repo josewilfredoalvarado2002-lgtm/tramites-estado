@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-085-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34197
 gaceta_fecha: "2016-11-26"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34197 (2016-11-26)|La Gaceta 34197]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34197 (2016-11-26) - Reglamento de Amnistía del IHSS +7|La Gaceta 34197]]"
 paginas: "A. 5 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161126-34197/download"
@@ -21,7 +21,7 @@ huella: "95641a23f5fbea81"
 | Tipo de acto | Decreto |
 | Número | PCM-085-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34197 (2016-11-26)\|La Gaceta 34197]] del 2016-11-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34197 (2016-11-26) - Reglamento de Amnistía del IHSS +7\|La Gaceta 34197]] del 2016-11-26 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

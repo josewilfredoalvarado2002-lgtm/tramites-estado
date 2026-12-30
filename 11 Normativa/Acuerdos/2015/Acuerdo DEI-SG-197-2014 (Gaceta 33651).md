@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DEI-SG-197-2014"
 emisor: "Dirección Ejecutiva de Ingresos DEI"
 gaceta_numero: 33651
 gaceta_fecha: "2015-02-06"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33651 (2015-02-06)|La Gaceta 33651]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33651 (2015-02-06) - Departamento de Precios de Transferencia +1|La Gaceta 33651]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. DEI-SG-197-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150206-33651/download"
@@ -21,7 +21,7 @@ huella: "1d53297dea0cb6c6"
 | Tipo de acto | Acuerdo |
 | Número | DEI-SG-197-2014 |
 | Emisor | Dirección Ejecutiva de Ingresos DEI |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33651 (2015-02-06)\|La Gaceta 33651]] del 2015-02-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33651 (2015-02-06) - Departamento de Precios de Transferencia +1\|La Gaceta 33651]] del 2015-02-06 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. DEI-SG-197-2014. |
 

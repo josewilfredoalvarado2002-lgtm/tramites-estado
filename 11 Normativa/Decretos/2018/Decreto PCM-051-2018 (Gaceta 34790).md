@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-051-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34790
 gaceta_fecha: "2018-11-09"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34790 (2018-11-09)|La Gaceta 34790]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34790 (2018-11-09) - Transferencia a Gabinete de Seguridad +5|La Gaceta 34790]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdos Ejecutivos números 057-A-2018,068-2018, 068-A-2018 Decretos Ejecutivos números PCM-051-2018,059-2018, 071-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181109-34790/download"
@@ -21,7 +21,7 @@ huella: "cc1ec703615a62fb"
 | Tipo de acto | Decreto |
 | Número | PCM-051-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34790 (2018-11-09)\|La Gaceta 34790]] del 2018-11-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34790 (2018-11-09) - Transferencia a Gabinete de Seguridad +5\|La Gaceta 34790]] del 2018-11-09 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 057-A-2018,068-2018, 068-A-2018 Decretos Ejecutivos números PCM-051-2018,059-2018, 071-2018 |
 

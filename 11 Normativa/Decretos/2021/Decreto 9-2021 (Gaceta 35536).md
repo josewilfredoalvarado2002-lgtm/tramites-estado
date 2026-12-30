@@ -6,7 +6,7 @@ titulo: "DECRETO No. 9-2021"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35536
 gaceta_fecha: "2021-03-06"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35536 (2021-03-06)|La Gaceta 35536]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35536 (2021-03-06) - Reforma Decreto 188-2020, amnistía vehicular|La Gaceta 35536]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 9-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210306-35536/download"
@@ -21,7 +21,7 @@ huella: "17f41e53806e0c68"
 | Tipo de acto | Decreto |
 | Número | 9-2021 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35536 (2021-03-06)\|La Gaceta 35536]] del 2021-03-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35536 (2021-03-06) - Reforma Decreto 188-2020, amnistía vehicular\|La Gaceta 35536]] del 2021-03-06 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 9-2021 |
 

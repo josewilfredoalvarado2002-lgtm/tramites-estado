@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 33968
 gaceta_fecha: "2016-02-24"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33968 (2016-02-24)|La Gaceta 33968]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33968 (2016-02-24) - Reforma Decreto 307-2013, Centro Cívico +3|La Gaceta 33968]]"
 paginas: "A. 1 - 14"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160224-33968/download"
@@ -21,7 +21,7 @@ huella: "90ea1d5483710ab6"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33968 (2016-02-24)\|La Gaceta 33968]] del 2016-02-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33968 (2016-02-24) - Reforma Decreto 307-2013, Centro Cívico +3\|La Gaceta 33968]] del 2016-02-24 |
 | Páginas | A. 1 - 14 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 349-13"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33175
 gaceta_fecha: "2013-07-13"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33175 (2013-07-13)|La Gaceta 33175]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33175 (2013-07-13) - Consejo Nacional de Población (CONAPO) +2|La Gaceta 33175]]"
 paginas: "A. 16 - 20"
 sumario: "Acuerdo No.: 349-13."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130713-33175/download"
@@ -21,7 +21,7 @@ huella: "b7c76bcba8934fa5"
 | Tipo de acto | Acuerdo |
 | Número | 349-13 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33175 (2013-07-13)\|La Gaceta 33175]] del 2013-07-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33175 (2013-07-13) - Consejo Nacional de Población (CONAPO) +2\|La Gaceta 33175]] del 2013-07-13 |
 | Páginas | A. 16 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No.: 349-13. |
 

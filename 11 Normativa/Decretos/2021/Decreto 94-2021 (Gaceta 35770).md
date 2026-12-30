@@ -6,7 +6,7 @@ titulo: "DECRETO No. 94-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35770
 gaceta_fecha: "2021-11-12"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35770 (2021-11-12)|La Gaceta 35770]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35770 (2021-11-12) - Reforma Decreto PCM-118-2021, Vida Mejor +2|La Gaceta 35770]]"
 paginas: "A. 8 - 10"
 sumario: "Decreto No. 94-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211112-35770/download"
@@ -21,7 +21,7 @@ huella: "9afa71e07763420c"
 | Tipo de acto | Decreto |
 | Número | 94-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35770 (2021-11-12)\|La Gaceta 35770]] del 2021-11-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35770 (2021-11-12) - Reforma Decreto PCM-118-2021, Vida Mejor +2\|La Gaceta 35770]] del 2021-11-12 |
 | Páginas | A. 8 - 10 |
 | Según el sumario de La Gaceta | Decreto No. 94-2021 |
 

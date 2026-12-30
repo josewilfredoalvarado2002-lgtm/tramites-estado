@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 05-2014"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33385
 gaceta_fecha: "2014-03-21"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33385 (2014-03-21)|La Gaceta 33385]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33385 (2014-03-21) - Precio del Gas Licuado de Petróleo +1|La Gaceta 33385]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo No. 05-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140321-33385/download"
@@ -21,7 +21,7 @@ huella: "cdf1fc65f9ea9f40"
 | Tipo de acto | Acuerdo |
 | Número | 05-2014 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33385 (2014-03-21)\|La Gaceta 33385]] del 2014-03-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33385 (2014-03-21) - Precio del Gas Licuado de Petróleo +1\|La Gaceta 33385]] del 2014-03-21 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 05-2014. |
 

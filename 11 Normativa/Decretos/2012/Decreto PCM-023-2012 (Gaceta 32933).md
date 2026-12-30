@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-023-2012"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32933
 gaceta_fecha: "2012-09-25"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32933 (2012-09-25)|La Gaceta 32933]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32933 (2012-09-25) - Comisión en el Sector Salud +2|La Gaceta 32933]]"
 paginas: "A. 3 - 17"
 sumario: "Decreto Ejecutivo Número 007-2012.Decreto Ejecutivo Número PCM-023-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120925-32933/download"
@@ -21,7 +21,7 @@ huella: "bf95d2325907aa89"
 | Tipo de acto | Decreto |
 | Número | PCM-023-2012 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32933 (2012-09-25)\|La Gaceta 32933]] del 2012-09-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32933 (2012-09-25) - Comisión en el Sector Salud +2\|La Gaceta 32933]] del 2012-09-25 |
 | Páginas | A. 3 - 17 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 007-2012.Decreto Ejecutivo Número PCM-023-2012. |
 

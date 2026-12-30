@@ -6,7 +6,7 @@ titulo: "DECRETO No. 169-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33234
 gaceta_fecha: "2013-09-20"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33234 (2013-09-20)|La Gaceta 33234]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33234 (2013-09-20) - Reconocimiento a labor ambiental +1|La Gaceta 33234]]"
 paginas: "A. 1 - 2"
 sumario: "PODER LEGISLATIVO 169-2013 Decreta: Se garantiza en todo momento los derechos laborales de los empleados de la Empresa Nacional de Energía Eléctrica (ENEE) establecidos por la Ley, y la vigenciade las condiciones pactadas en el respectivo Contrato Colectivo."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130920-33234-2/download"
@@ -21,7 +21,7 @@ huella: "e7ed5e1181d4a536"
 | Tipo de acto | Decreto |
 | Número | 169-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33234 (2013-09-20)\|La Gaceta 33234]] del 2013-09-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33234 (2013-09-20) - Reconocimiento a labor ambiental +1\|La Gaceta 33234]] del 2013-09-20 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO 169-2013 Decreta: Se garantiza en todo momento los derechos laborales de los empleados de la Empresa Nacional de Energía Eléctrica (ENEE) establecidos por la Ley, y la vigenciade las condiciones pactadas en el respectivo Contrato Colectivo. |
 

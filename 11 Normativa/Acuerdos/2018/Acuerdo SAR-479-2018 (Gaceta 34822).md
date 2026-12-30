@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-479-2018"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 34822
 gaceta_fecha: "2018-12-17"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34822 (2018-12-17)|La Gaceta 34822]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34822 (2018-12-17) - Reforma Decreto Ejecutivo 013-2018 +2|La Gaceta 34822]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo No. 1515-2018; SERVICIO DE ADMINISTRACIÓN DE RENTAS: Acuerdo número SAR-479-2018; PODER EJECUTIVO: Decreto Ejecutivo número 029-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181217-34822/download"
@@ -21,7 +21,7 @@ huella: "80a9d378ebbbef48"
 | Tipo de acto | Acuerdo |
 | Número | SAR-479-2018 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34822 (2018-12-17)\|La Gaceta 34822]] del 2018-12-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34822 (2018-12-17) - Reforma Decreto Ejecutivo 013-2018 +2\|La Gaceta 34822]] del 2018-12-17 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 1515-2018; SERVICIO DE ADMINISTRACIÓN DE RENTAS: Acuerdo número SAR-479-2018; PODER EJECUTIVO: Decreto Ejecutivo número 029-2018 |
 

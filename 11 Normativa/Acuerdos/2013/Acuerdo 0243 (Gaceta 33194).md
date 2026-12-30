@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0243"
 emisor: "No consta en la fuente"
 gaceta_numero: 33194
 gaceta_fecha: "2013-08-05"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33194 (2013-08-05)|La Gaceta 33194]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33194 (2013-08-05) - Reforma Decreto 131-2013, Junta Interventora +6|La Gaceta 33194]]"
 paginas: "A. 11 - 18"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130805-33194/download"
@@ -21,7 +21,7 @@ huella: "e0abdb785d342709"
 | Tipo de acto | Acuerdo |
 | Número | 0243 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33194 (2013-08-05)\|La Gaceta 33194]] del 2013-08-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33194 (2013-08-05) - Reforma Decreto 131-2013, Junta Interventora +6\|La Gaceta 33194]] del 2013-08-05 |
 | Páginas | A. 11 - 18 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

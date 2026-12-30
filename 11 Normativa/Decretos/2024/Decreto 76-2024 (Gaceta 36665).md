@@ -6,7 +6,7 @@ titulo: "DECRETO No. 76-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36665
 gaceta_fecha: "2024-10-16"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36665 (2024-10-16)|La Gaceta 36665]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36665 (2024-10-16) - Reforma Ley del Voluntariado +2|La Gaceta 36665]]"
 paginas: "A. 3 - 5"
 sumario: "Decretos Nos. 68-2024, 76-2024, 83-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241016-36665/download"
@@ -21,7 +21,7 @@ huella: "cbef685a75f2600e"
 | Tipo de acto | Decreto |
 | Número | 76-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36665 (2024-10-16)\|La Gaceta 36665]] del 2024-10-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36665 (2024-10-16) - Reforma Ley del Voluntariado +2\|La Gaceta 36665]] del 2024-10-16 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | Decretos Nos. 68-2024, 76-2024, 83-2024 |
 

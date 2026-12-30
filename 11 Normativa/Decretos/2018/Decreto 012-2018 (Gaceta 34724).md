@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 012-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34724
 gaceta_fecha: "2018-08-21"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34724 (2018-08-21)|La Gaceta 34724]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34724 (2018-08-21) - Cartera de proyectos, pobreza extrema +3|La Gaceta 34724]]"
 paginas: "A. 24 - 28"
 sumario: "Acuerdos Nos. 139-2018 y 140-2018.SECRETARÍA DE TURISMO: Acuerdo No. 02-2018.PODER EJECUTIVO: Decreto Ejecutivo número 012-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180821-34724/download"
@@ -21,7 +21,7 @@ huella: "d4a4d11f81d53d83"
 | Tipo de acto | Decreto |
 | Número | 012-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34724 (2018-08-21)\|La Gaceta 34724]] del 2018-08-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34724 (2018-08-21) - Cartera de proyectos, pobreza extrema +3\|La Gaceta 34724]] del 2018-08-21 |
 | Páginas | A. 24 - 28 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 139-2018 y 140-2018.SECRETARÍA DE TURISMO: Acuerdo No. 02-2018.PODER EJECUTIVO: Decreto Ejecutivo número 012-2018 |
 

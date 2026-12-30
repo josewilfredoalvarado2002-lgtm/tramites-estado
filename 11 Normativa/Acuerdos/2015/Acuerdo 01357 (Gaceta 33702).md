@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01357"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 33702
 gaceta_fecha: "2015-04-10"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33702 (2015-04-10)|La Gaceta 33702]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33702 (2015-04-10) - Licencias y aumentos de personal +4|La Gaceta 33702]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdo No. 01357. A. 3-7"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150410-33702/download"
@@ -21,7 +21,7 @@ huella: "e10261325ea6ab79"
 | Tipo de acto | Acuerdo |
 | Número | 01357 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33702 (2015-04-10)\|La Gaceta 33702]] del 2015-04-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33702 (2015-04-10) - Licencias y aumentos de personal +4\|La Gaceta 33702]] del 2015-04-10 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 01357. A. 3-7 |
 

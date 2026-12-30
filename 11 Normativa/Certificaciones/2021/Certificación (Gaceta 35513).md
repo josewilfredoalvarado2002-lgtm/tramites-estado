@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35513
 gaceta_fecha: "2021-02-11"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35513 (2021-02-11)|La Gaceta 35513]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35513 (2021-02-11) - Delegación en asesora legal +1|La Gaceta 35513]]"
 paginas: "A. 2 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210211-35513/download"
@@ -21,7 +21,7 @@ huella: "485fc8abb3c50c0b"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35513 (2021-02-11)\|La Gaceta 35513]] del 2021-02-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35513 (2021-02-11) - Delegación en asesora legal +1\|La Gaceta 35513]] del 2021-02-11 |
 | Páginas | A. 2 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

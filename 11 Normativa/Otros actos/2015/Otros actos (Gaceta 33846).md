@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 33846
 gaceta_fecha: "2015-09-29"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33846 (2015-09-29)|La Gaceta 33846]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33846 (2015-09-29) - Reglamento de Tarifas de Agua Potable +54|La Gaceta 33846]]"
 paginas: "A. 1 - 17"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150929-33846/download"
@@ -21,7 +21,7 @@ huella: "3593d42ac2adec1b"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33846 (2015-09-29)\|La Gaceta 33846]] del 2015-09-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33846 (2015-09-29) - Reglamento de Tarifas de Agua Potable +54\|La Gaceta 33846]] del 2015-09-29 |
 | Páginas | A. 1 - 17 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,12 +6,12 @@ titulo: "ACUERDO No. 001-2024"
 emisor: "Municipalidad de Danlí"
 gaceta_numero: 36766
 gaceta_fecha: "2025-02-14"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36766 (2025-02-14)|La Gaceta 36766]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36766 (2025-02-14) - Unidad Municipal Aguas de Trinidad +2|La Gaceta 36766]]"
 paginas: "A. 8 - 16"
 sumario: "Acuerdos Nos. 001-2024, 006-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250214-36766/download"
-extraido: "2026-11-14"
-huella: "559da35b8791c583"
+extraido: "2026-12-28"
+huella: "c14a028ef7d052c1"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 001-2024
@@ -21,7 +21,7 @@ huella: "559da35b8791c583"
 | Tipo de acto | Acuerdo |
 | Número | 001-2024 |
 | Emisor | Municipalidad de Danlí |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36766 (2025-02-14)\|La Gaceta 36766]] del 2025-02-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36766 (2025-02-14) - Unidad Municipal Aguas de Trinidad +2\|La Gaceta 36766]] del 2025-02-14 |
 | Páginas | A. 8 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 001-2024, 006-2024 |
 
@@ -209,15 +209,47 @@ Todos los Barrios y Colonias del casco urbano de Danlí tendrán un ajuste en el
 
 VALOR/Has.
 
-Tierras de excelente calidad, casi planas, aptas para el cultivo intensivo de toda clase de cultivos sin ningún riesgo de erosión; se incluyen en esta clase de tierras las vegas de los ríos. Son suelos profundos y buena textura (sandía, granos básicos, hortalizas, pasto cultivado, tabaco, palma africana, rambután, plátano, coco, banano, etc.) II Tierras de muy buena calidad, con pendientes mínimas ligeramente susceptibles a la erosión que pueden ser cultivadas a través de métodos sencillos, suelos profundos y poca textura (fincas de café, piña, granos básicos, pasto cultivado, etc.) La mayoría de estos suelos que son casi planos y lentamente permeables, requieren para su explotación trabajos adicionales de drenaje, por lo general no pueden ser utilizados para cultivos en rotación. No permiten la ejecución de labores agrícolas en épocas de siembra. Son suelos arcillosos y poco profundos (fábricas de ladrillo y teja, pasto natural, arroz, piscicultura, etc.) Tierras cultivables con limitaciones severas que restringen su uso. Para su cultivo se deben efectuar costosas actividades de conservación. Se recomienda para ser utilizados para cultivos en rotación. (Granos básicos, pasto natural, pinares, robledales y a veces café, etc.) Aunque son casi planas, los suelos de esta clase limitan su uso al pastoreo, las actividades forestales y la vida silvestre. Suelos áridos Pedrosos, arenosos mínima profundidad de humus.
+Tierras de excelente calidad, casi planas, aptas para el cultivo intensivo de toda clase de cultivos sin ningún riesgo de erosión; se incluyen en esta clase de tierras las vegas de los ríos. Son suelos profundos y buena textura (sandía, granos básicos, hortalizas, pasto cultivado, tabaco, palma africana, rambután, plátano, coco, banano, etc.) I
 
-VI Tierras con bastantes limitaciones de uso en actividades agrícolas, solamente destinadas para pastos, la actividad forestal y la vida silvestre. (Pasto y bosque sin definición de área de cada rubro.
+L. 60,000.00
+
+L. 86,000.00 II
+
+Tierras de muy buena calidad, con pendientes mínimas ligeramente susceptibles a la erosión que pueden ser cultivadas a través de métodos sencillos, suelos profundos y poca textura (fincas de café, piña, granos básicos, pasto cultivado, etc.) L.55,000.00
+
+L. 78,800.00 La mayoría de estos suelos que son casi planos y lentamente permeables, requieren para su explotación trabajos adicionales de drenaje, por lo general no pueden ser utilizados para cultivos en rotación. No permiten la ejecución de labores agrícolas en épocas de siembra. Son suelos arcillosos y poco profundos (fábricas de ladrillo y teja, pasto natural, arroz, piscicultura, etc.) III
+
+L. 50,000.00
+
+L. 71,700.00 Tierras cultivables con limitaciones severas que restringen su uso. Para su cultivo se deben efectuar costosas actividades de conservación. Se recomienda para ser utilizados para cultivos en rotación. (Granos básicos, pasto natural, pinares, robledales y a veces café, etc.) IV L.45,000.00
+
+L. 64,500.00 Aunque son casi planas, los suelos de esta clase limitan su uso al pastoreo, las actividades forestales y la vida silvestre. Suelos áridos Pedrosos, arenosos mínima profundidad de humus.
+
+V
+
+L. 40,000.00
+
+L. 57,300.00 VI
+
+Tierras con bastantes limitaciones de uso en actividades agrícolas, solamente destinadas para pastos, la actividad forestal y la vida silvestre. (Pasto y bosque sin definición de área de cada rubro.
+
+L. 35,000.00
+
+L. 50,200.00
 
 VII
 
-Tierras no aptas para la agricultura, con severas limitaciones y consecuente con alto riesgo para ser utilizadas en el establecimiento de pastizales por las fuertes pendientes que presentan por consiguiente son altamente susceptibles a la erosión VIII A estas tierras pertenecen las de afloramiento rocoso entre las que se consideran las tierras extremadamente altas, por lo se restringen su uso a las actividades recreativas caza, campo.
+Tierras no aptas para la agricultura, con severas limitaciones y consecuente con alto riesgo para ser utilizadas en el establecimiento de pastizales por las fuertes pendientes que presentan por consiguiente son altamente susceptibles a la erosión L.30,000.00
 
-A.- Tierra urbana y rural destinada para el desarrollo urbanísticos / lotificaciones
+L. 43,000.00
+
+VIII
+
+A estas tierras pertenecen las de afloramiento rocoso entre las que se consideran las tierras extremadamente altas, por lo se restringen su uso a las actividades recreativas caza, campo.
+
+L.28,000.00
+
+L. 40,100.00 A.- Tierra urbana y rural destinada para el desarrollo urbanísticos / lotificaciones
 
 L. 350,000.00
 
@@ -227,15 +259,7 @@ L. 100,000.00
 
 L. 143,420.00 Parcela Típica
 
-FACTOR DE PARCELA URBANA
-
-450
-
-METROS CUADRADOS RURAL
-
--
-
-MANZANAS
+FACTOR DE PARCELA TIPICA DESCRIPCION UNIDAD DE MEDIDA URBANA 450 METROS CUADRADOS RURAL - MANZANAS
 
 1. Tabla De Valores Para Cultivo Permanente Constancias Catastrales.
 

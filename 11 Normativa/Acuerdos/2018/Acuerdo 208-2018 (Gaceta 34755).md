@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 208-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34755
 gaceta_fecha: "2018-09-27"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34755 (2018-09-27)|La Gaceta 34755]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34755 (2018-09-27) - Gastos de representación 2018 +5|La Gaceta 34755]]"
 paginas: "A. 22 - 23"
 sumario: "Acuerdo No. 208-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180927-34755/download"
@@ -21,7 +21,7 @@ huella: "026039f01621195d"
 | Tipo de acto | Acuerdo |
 | Número | 208-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34755 (2018-09-27)\|La Gaceta 34755]] del 2018-09-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34755 (2018-09-27) - Gastos de representación 2018 +5\|La Gaceta 34755]] del 2018-09-27 |
 | Páginas | A. 22 - 23 |
 | Según el sumario de La Gaceta | Acuerdo No. 208-2018 |
 

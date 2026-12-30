@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 606-2022"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36004
 gaceta_fecha: "2022-08-17"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36004 (2022-08-17)|La Gaceta 36004]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36004 (2022-08-17) - Delegaciones (2)|La Gaceta 36004]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos. 605-2022, 606-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220817-36004/download"
@@ -21,7 +21,7 @@ huella: "2315f31deb011dac"
 | Tipo de acto | Acuerdo |
 | Número | 606-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36004 (2022-08-17)\|La Gaceta 36004]] del 2022-08-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36004 (2022-08-17) - Delegaciones (2)\|La Gaceta 36004]] del 2022-08-17 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 605-2022, 606-2022 |
 

@@ -6,12 +6,12 @@ titulo: "DECRETO No. 55-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32826
 gaceta_fecha: "2012-05-22"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32826 (2012-05-22)|La Gaceta 32826]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32826 (2012-05-22) - Reforma Ley de Municipalidades +3|La Gaceta 32826]]"
 paginas: "A. 17 - 20"
 sumario: "Decretos Nos.: 17-2012, 20-2012,35-2012 y 55-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120522-32826/download"
-extraido: "2026-11-15"
-huella: "ce05f58f0bd6d574"
+extraido: "2026-12-28"
+huella: "d9b49ec0b0f5b958"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 55-2012
@@ -21,7 +21,7 @@ huella: "ce05f58f0bd6d574"
 | Tipo de acto | Decreto |
 | Número | 55-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32826 (2012-05-22)\|La Gaceta 32826]] del 2012-05-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32826 (2012-05-22) - Reforma Ley de Municipalidades +3\|La Gaceta 32826]] del 2012-05-22 |
 | Páginas | A. 17 - 20 |
 | Según el sumario de La Gaceta | Decretos Nos.: 17-2012, 20-2012,35-2012 y 55-2012. |
 
@@ -44,6 +44,8 @@ DECRETA:
 #### Artículo 1
 
 ARTÍCULO 1.- Reformar por adición el Decreto No. 134-90 de fecha 7 de Noviembre de 1990 que contiene la Ley de Municipalidades, en el sentido de agregar el Numeral 6) al Artículo 75, reformado mediante el Decreto No. 177-91 de fecha 13 de octubre de 1991, el que se leerá de la manera siguiente:
+
+“ARTÍCULO 75.-Tienen el carácter de impuestos municipales, los siguientes:
 
 \1) Bienes Inmuebles;
 

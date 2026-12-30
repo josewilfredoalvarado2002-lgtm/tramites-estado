@@ -6,7 +6,7 @@ titulo: "ACUERDO No. A-793-14"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33756
 gaceta_fecha: "2015-06-15"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33756 (2015-06-15)|La Gaceta 33756]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33756 (2015-06-15) - Contrato de fideicomiso SAG-BANADESA +1|La Gaceta 33756]]"
 paginas: "A. 5 - 12"
 sumario: "Acuerdos Nos.: 339-14 y A-793-14"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150615-33756/download"
@@ -21,7 +21,7 @@ huella: "b26a985b259704ea"
 | Tipo de acto | Acuerdo |
 | Número | A-793-14 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33756 (2015-06-15)\|La Gaceta 33756]] del 2015-06-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33756 (2015-06-15) - Contrato de fideicomiso SAG-BANADESA +1\|La Gaceta 33756]] del 2015-06-15 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 339-14 y A-793-14 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 20-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36462
 gaceta_fecha: "2024-02-16"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36462 (2024-02-16)|La Gaceta 36462]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36462 (2024-02-16) - Nombramientos y cancelaciones (4)|La Gaceta 36462]]"
 paginas: "A. 1"
 sumario: "Acuerdo Ejecutivo Nos. 20-2024, 29-2024, 31-2024, 34-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240216-36462/download"
@@ -21,7 +21,7 @@ huella: "04b1eaaa3ff55f5d"
 | Tipo de acto | Acuerdo |
 | Número | 20-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36462 (2024-02-16)\|La Gaceta 36462]] del 2024-02-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36462 (2024-02-16) - Nombramientos y cancelaciones (4)\|La Gaceta 36462]] del 2024-02-16 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Nos. 20-2024, 29-2024, 31-2024, 34-2024 |
 

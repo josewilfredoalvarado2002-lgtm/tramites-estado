@@ -6,7 +6,7 @@ titulo: "DECRETO No. 2-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 34864
 gaceta_fecha: "2019-02-06"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34864 (2019-02-06)|La Gaceta 34864]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34864 (2019-02-06) - Ratificación reforma de la Constitución|La Gaceta 34864]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 2-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190206-34864/download"
@@ -21,7 +21,7 @@ huella: "88d1981b2cb0853a"
 | Tipo de acto | Decreto |
 | Número | 2-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34864 (2019-02-06)\|La Gaceta 34864]] del 2019-02-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34864 (2019-02-06) - Ratificación reforma de la Constitución\|La Gaceta 34864]] del 2019-02-06 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 2-2019 |
 

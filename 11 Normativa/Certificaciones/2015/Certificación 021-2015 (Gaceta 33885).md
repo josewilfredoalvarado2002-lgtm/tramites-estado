@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN No. 021-2015"
 emisor: "SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS"
 gaceta_numero: 33885
 gaceta_fecha: "2015-11-17"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33885 (2015-11-17)|La Gaceta 33885]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33885 (2015-11-17) - Reglamento Interno de la CREE +1|La Gaceta 33885]]"
 paginas: "A. 7 - 12"
 sumario: "Acuerdo Ejecutivo No. 017-2015 Certificación No. 021-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151117-33885-2/download"
@@ -21,7 +21,7 @@ huella: "af89767dd1995364"
 | Tipo de acto | Certificación |
 | Número | 021-2015 |
 | Emisor | SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33885 (2015-11-17)\|La Gaceta 33885]] del 2015-11-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33885 (2015-11-17) - Reglamento Interno de la CREE +1\|La Gaceta 33885]] del 2015-11-17 |
 | Páginas | A. 7 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 017-2015 Certificación No. 021-2015. |
 

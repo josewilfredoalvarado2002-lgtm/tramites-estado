@@ -6,7 +6,7 @@ titulo: "ACUERDO SEN-013-2021"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 35707
 gaceta_fecha: "2021-09-03"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35707 (2021-09-03)|La Gaceta 35707]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35707 (2021-09-03) - Licitación privada de Aduanas +2|La Gaceta 35707]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos SEN-013-2021, 024-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210903-35707/download"
@@ -21,7 +21,7 @@ huella: "7b6e866fc7c50346"
 | Tipo de acto | Acuerdo |
 | Número | SEN-013-2021 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35707 (2021-09-03)\|La Gaceta 35707]] del 2021-09-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35707 (2021-09-03) - Licitación privada de Aduanas +2\|La Gaceta 35707]] del 2021-09-03 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos SEN-013-2021, 024-2021 |
 

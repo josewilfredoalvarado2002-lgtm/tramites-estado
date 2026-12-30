@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0406"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34200
 gaceta_fecha: "2016-11-30"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34200 (2016-11-30)|La Gaceta 34200]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34200 (2016-11-30) - Reforma Decreto 306-2013, fideicomiso +4|La Gaceta 34200]]"
 paginas: "A. 18 - 28"
 sumario: "Decretos Nos. 99-2016, 113-2016, 122-2016,169-2015; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo Ejecutivo No. 0406; COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA CREE: Resolución Cree 020; REGLAMENTO PARA EL USO DELFIDEICOMISO PARA PROMOVER YFORTALECER EL DEPORTE A NIVEL NACIONAL"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161130-34200/download"
@@ -21,7 +21,7 @@ huella: "e652f59defab241a"
 | Tipo de acto | Acuerdo |
 | Número | 0406 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34200 (2016-11-30)\|La Gaceta 34200]] del 2016-11-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34200 (2016-11-30) - Reforma Decreto 306-2013, fideicomiso +4\|La Gaceta 34200]] del 2016-11-30 |
 | Páginas | A. 18 - 28 |
 | Según el sumario de La Gaceta | Decretos Nos. 99-2016, 113-2016, 122-2016,169-2015; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo Ejecutivo No. 0406; COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA CREE: Resolución Cree 020; REGLAMENTO PARA EL USO DELFIDEICOMISO PARA PROMOVER YFORTALECER EL DEPORTE A NIVEL NACIONAL |
 

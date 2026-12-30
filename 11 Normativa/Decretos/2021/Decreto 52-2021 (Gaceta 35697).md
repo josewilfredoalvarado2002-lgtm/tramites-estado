@@ -6,7 +6,7 @@ titulo: "DECRETO No. 52-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35697
 gaceta_fecha: "2021-08-24"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35697 (2021-08-24)|La Gaceta 35697]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35697 (2021-08-24) - Compra de vehículos del CONSUCOOP +3|La Gaceta 35697]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 52-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210824-35697/download"
@@ -21,7 +21,7 @@ huella: "9bd12e4da7521d5f"
 | Tipo de acto | Decreto |
 | Número | 52-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35697 (2021-08-24)\|La Gaceta 35697]] del 2021-08-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35697 (2021-08-24) - Compra de vehículos del CONSUCOOP +3\|La Gaceta 35697]] del 2021-08-24 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 52-2021 |
 

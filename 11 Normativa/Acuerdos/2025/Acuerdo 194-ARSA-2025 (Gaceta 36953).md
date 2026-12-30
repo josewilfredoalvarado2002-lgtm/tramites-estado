@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 194-ARSA-2025"
 emisor: "Agencia de Regulación Sanitaria (ARSA)"
 gaceta_numero: 36953
 gaceta_fecha: "2025-09-27"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36953 (2025-09-27)|La Gaceta 36953]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36953 (2025-09-27) - Reglamento para la Farmacovigilancia +2|La Gaceta 36953]]"
 paginas: "A. 1 - 24"
 sumario: "Acuerdo No. 194-ARSA-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250927-36953/download"
@@ -21,7 +21,7 @@ huella: "25a70617996b1c70"
 | Tipo de acto | Acuerdo |
 | Número | 194-ARSA-2025 |
 | Emisor | Agencia de Regulación Sanitaria (ARSA) |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36953 (2025-09-27)\|La Gaceta 36953]] del 2025-09-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36953 (2025-09-27) - Reglamento para la Farmacovigilancia +2\|La Gaceta 36953]] del 2025-09-27 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Acuerdo No. 194-ARSA-2025 |
 

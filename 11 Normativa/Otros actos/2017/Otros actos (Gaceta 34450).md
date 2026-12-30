@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34450
 gaceta_fecha: "2017-09-23"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34450 (2017-09-23)|La Gaceta 34450]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34450 (2017-09-23) - Creación del INAMI +1|La Gaceta 34450]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170923-34450/download"
-extraido: "2026-11-15"
-huella: "8492657504ab5e6d"
+extraido: "2026-12-28"
+huella: "d49c5d480dc7076a"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,15 +21,13 @@ huella: "8492657504ab5e6d"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34450 (2017-09-23)\|La Gaceta 34450]] del 2017-09-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34450 (2017-09-23) - Creación del INAMI +1\|La Gaceta 34450]] del 2017-09-23 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
 
-decreto ejecutivo número pcm-061-2017
-
-EL PRESIDENTE DE LA REPUBLICA EN CONSEJO DE SECRETARIOS DE ESTADO
+Poder Ejecutivo decreto ejecutivo número pcm-061-2017 EL PRESIDENTE DE LA REPUBLICA EN CONSEJO DE SECRETARIOS DE ESTADO
 
 CONSIDERANDO: Que el Presidente de la República en Consejo de Secretarios de Estado, mediante Decreto Ejecutivo PCM 072-2016 de fecha siete de septiembre de dos mil dieciséis, publicado en el Diario Oficial La Gaceta No 34,133, creó el Instituto Nacional para la Atención a Menores Infractores (INAMI), como un órgano desconcentrado, dependiente de la Secretaría de Estado en los Despachos Derechos Humanos, Justicia, Gobernación y Descentralización, en cuya estructura orgánica y funcional se ha identificado áreas que requieren fortalecimiento.
 

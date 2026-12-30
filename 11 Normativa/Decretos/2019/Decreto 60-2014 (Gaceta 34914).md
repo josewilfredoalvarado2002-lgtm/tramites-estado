@@ -6,7 +6,7 @@ titulo: "DECRETO No. 60-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 34914
 gaceta_fecha: "2019-04-05"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34914 (2019-04-05)|La Gaceta 34914]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34914 (2019-04-05) - Reforma Reglamento Depositaria de Valores +2|La Gaceta 34914]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos. 60-2014, 129-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190405-34914/download"
@@ -21,7 +21,7 @@ huella: "de60defa411f8426"
 | Tipo de acto | Decreto |
 | Número | 60-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34914 (2019-04-05)\|La Gaceta 34914]] del 2019-04-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34914 (2019-04-05) - Reforma Reglamento Depositaria de Valores +2\|La Gaceta 34914]] del 2019-04-05 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos. 60-2014, 129-2015 |
 

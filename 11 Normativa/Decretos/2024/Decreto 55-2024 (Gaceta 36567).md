@@ -6,7 +6,7 @@ titulo: "DECRETO No. 55-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36567
 gaceta_fecha: "2024-06-22"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36567 (2024-06-22)|La Gaceta 36567]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36567 (2024-06-22) - Contrato Laboratorio Nacional de Vigilancia|La Gaceta 36567]]"
 paginas: "A. 1 - 408"
 sumario: "Decreto No. 55-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240622-36567/download"
@@ -21,7 +21,7 @@ huella: "3d71ac54032e7c05"
 | Tipo de acto | Decreto |
 | Número | 55-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36567 (2024-06-22)\|La Gaceta 36567]] del 2024-06-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36567 (2024-06-22) - Contrato Laboratorio Nacional de Vigilancia\|La Gaceta 36567]] del 2024-06-22 |
 | Páginas | A. 1 - 408 |
 | Según el sumario de La Gaceta | Decreto No. 55-2024 |
 

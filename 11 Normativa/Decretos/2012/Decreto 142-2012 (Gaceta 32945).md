@@ -6,7 +6,7 @@ titulo: "DECRETO No. 142-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32945
 gaceta_fecha: "2012-10-10"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32945 (2012-10-10)|La Gaceta 32945]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32945 (2012-10-10) - Reglamento Custodia de Material Electoral +1|La Gaceta 32945]]"
 paginas: "A. 1 - 7"
 sumario: "Decreto No. 142-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121010-32945/download"
@@ -21,7 +21,7 @@ huella: "6ced427c82146b1d"
 | Tipo de acto | Decreto |
 | Número | 142-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32945 (2012-10-10)\|La Gaceta 32945]] del 2012-10-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32945 (2012-10-10) - Reglamento Custodia de Material Electoral +1\|La Gaceta 32945]] del 2012-10-10 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decreto No. 142-2012. |
 

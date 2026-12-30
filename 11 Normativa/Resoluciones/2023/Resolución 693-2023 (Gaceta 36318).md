@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 693-2023"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36318
 gaceta_fecha: "2023-08-26"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36318 (2023-08-26)|La Gaceta 36318]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36318 (2023-08-26) - Obra de rehabilitación, tramo Limones +3|La Gaceta 36318]]"
 paginas: "A. 11 - 17"
 sumario: "Certificación, Resolución No. 693-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230826-36318/download"
@@ -21,7 +21,7 @@ huella: "fe436faf114430e6"
 | Tipo de acto | Resolución |
 | Número | 693-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36318 (2023-08-26)\|La Gaceta 36318]] del 2023-08-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36318 (2023-08-26) - Obra de rehabilitación, tramo Limones +3\|La Gaceta 36318]] del 2023-08-26 |
 | Páginas | A. 11 - 17 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 693-2023 |
 

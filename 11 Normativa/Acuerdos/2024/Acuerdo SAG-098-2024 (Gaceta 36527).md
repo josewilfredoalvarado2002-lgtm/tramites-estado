@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-098-2024"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36527
 gaceta_fecha: "2024-05-07"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36527 (2024-05-07)|La Gaceta 36527]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36527 (2024-05-07) - Reforma Ley Cultura Física y Deporte, Sambo +3|La Gaceta 36527]]"
 paginas: "A. 4 - 6"
 sumario: "Acuerdo No. SAG-098-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240507-36527/download"
@@ -21,7 +21,7 @@ huella: "da29fd93568d37e5"
 | Tipo de acto | Acuerdo |
 | Número | SAG-098-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36527 (2024-05-07)\|La Gaceta 36527]] del 2024-05-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36527 (2024-05-07) - Reforma Ley Cultura Física y Deporte, Sambo +3\|La Gaceta 36527]] del 2024-05-07 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-098-2024 |
 

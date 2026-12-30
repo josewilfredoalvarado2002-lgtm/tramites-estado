@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 007-2013"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 33109
 gaceta_fecha: "2013-04-26"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33109 (2013-04-26)|La Gaceta 33109]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33109 (2013-04-26) - Reglamento Interno del CIRT|La Gaceta 33109]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 007-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130426-33109/download"
@@ -21,7 +21,7 @@ huella: "e1ca43d74a07e8ee"
 | Tipo de acto | Acuerdo |
 | Número | 007-2013 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33109 (2013-04-26)\|La Gaceta 33109]] del 2013-04-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33109 (2013-04-26) - Reglamento Interno del CIRT\|La Gaceta 33109]] del 2013-04-26 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 007-2013. |
 

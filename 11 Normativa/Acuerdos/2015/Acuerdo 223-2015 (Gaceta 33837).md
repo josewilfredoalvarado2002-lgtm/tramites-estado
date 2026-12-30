@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 223-2015"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33837
 gaceta_fecha: "2015-09-18"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33837 (2015-09-18)|La Gaceta 33837]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33837 (2015-09-18) - Reglamento Ley Precios de Transferencia +3|La Gaceta 33837]]"
 paginas: "A. 17 - 23"
 sumario: "Acuerdos Nos.: 223-2015, Acuerdo Ejecutivo 257, 304-2015, 307, 331-2015 y394-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150918-33837/download"
@@ -21,7 +21,7 @@ huella: "167da154d9e92b3a"
 | Tipo de acto | Acuerdo |
 | Número | 223-2015 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33837 (2015-09-18)\|La Gaceta 33837]] del 2015-09-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33837 (2015-09-18) - Reglamento Ley Precios de Transferencia +3\|La Gaceta 33837]] del 2015-09-18 |
 | Páginas | A. 17 - 23 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 223-2015, Acuerdo Ejecutivo 257, 304-2015, 307, 331-2015 y394-2015. |
 

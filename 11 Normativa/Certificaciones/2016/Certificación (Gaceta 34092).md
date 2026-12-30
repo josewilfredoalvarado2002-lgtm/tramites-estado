@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34092
 gaceta_fecha: "2016-07-22"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34092 (2016-07-22)|La Gaceta 34092]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34092 (2016-07-22) - Plan de Manejo de Pesca, caracol gigante +1|La Gaceta 34092]]"
 paginas: "A. 10 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160722-34092/download"
@@ -21,7 +21,7 @@ huella: "13e0a35a6ee49b7c"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34092 (2016-07-22)\|La Gaceta 34092]] del 2016-07-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34092 (2016-07-22) - Plan de Manejo de Pesca, caracol gigante +1\|La Gaceta 34092]] del 2016-07-22 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 82-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33164
 gaceta_fecha: "2013-07-01"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33164 (2013-07-01)|La Gaceta 33164]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33164 (2013-07-01) - Diputada Emérita +3|La Gaceta 33164]]"
 paginas: "A. 1 - 68"
 sumario: "PODER LEGISLATIVO 82-2013 Decreta: Aprobar en todas y cada una de sus partes el CONTRATO DE SUMINISTRO DE ENERGÍA ELÉCTRICANo. 136-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130701-33164/download"
@@ -21,7 +21,7 @@ huella: "d2ebfee2d5a20778"
 | Tipo de acto | Decreto |
 | Número | 82-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33164 (2013-07-01)\|La Gaceta 33164]] del 2013-07-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33164 (2013-07-01) - Diputada Emérita +3\|La Gaceta 33164]] del 2013-07-01 |
 | Páginas | A. 1 - 68 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO 82-2013 Decreta: Aprobar en todas y cada una de sus partes el CONTRATO DE SUMINISTRO DE ENERGÍA ELÉCTRICANo. 136-2012. |
 

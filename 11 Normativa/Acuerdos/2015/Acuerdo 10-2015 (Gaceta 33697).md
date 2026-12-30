@@ -6,7 +6,7 @@ titulo: "ACUERDO DGMM No. 10-2015"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 33697
 gaceta_fecha: "2015-04-01"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33697 (2015-04-01)|La Gaceta 33697]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33697 (2015-04-01) - Cobro de registro por un solo viaje|La Gaceta 33697]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150401-33697/download"
@@ -21,7 +21,7 @@ huella: "66957b5187647d43"
 | Tipo de acto | Acuerdo |
 | Número | 10-2015 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33697 (2015-04-01)\|La Gaceta 33697]] del 2015-04-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33697 (2015-04-01) - Cobro de registro por un solo viaje\|La Gaceta 33697]] del 2015-04-01 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

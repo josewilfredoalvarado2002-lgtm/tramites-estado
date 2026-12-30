@@ -6,7 +6,7 @@ titulo: "ACUERDO INHGEOMIN No. SG-07-2025"
 emisor: "Instituto Hondureño de Geología y Minas “INHGEOMIN”"
 gaceta_numero: 36772
 gaceta_fecha: "2025-02-21"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36772 (2025-02-21)|La Gaceta 36772]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36772 (2025-02-21) - Bachillerato Virtual en Ciencias +3|La Gaceta 36772]]"
 paginas: "A. 5 - 8"
 sumario: "INSTITUTO HONDUREÑO DE GEOLOGÍA Y MINAS “INHGEOMIN”Acuerdo INHGEOMIN No. SG-07-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250221-36772/download"
@@ -21,7 +21,7 @@ huella: "9511133b58d0a2dd"
 | Tipo de acto | Acuerdo |
 | Número | SG-07-2025 |
 | Emisor | Instituto Hondureño de Geología y Minas “INHGEOMIN” |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36772 (2025-02-21)\|La Gaceta 36772]] del 2025-02-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36772 (2025-02-21) - Bachillerato Virtual en Ciencias +3\|La Gaceta 36772]] del 2025-02-21 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | INSTITUTO HONDUREÑO DE GEOLOGÍA Y MINAS “INHGEOMIN”Acuerdo INHGEOMIN No. SG-07-2025 |
 

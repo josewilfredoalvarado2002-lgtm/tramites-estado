@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "500-2013"
 titulo: "ACUERDO MINISTERIAL No. 500-2013"
-emisor: "Secretaría de Estado Interior y Población"
+emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33169
 gaceta_fecha: "2013-07-06"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33169 (2013-07-06)|La Gaceta 33169]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33169 (2013-07-06) - Reglamento Condecoraciones de Bomberos +4|La Gaceta 33169]]"
 paginas: "A. 28 - 36"
 sumario: "Acuerdos Ministeriales Nos.: 498-2013,499-2013 y 500-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130706-33169/download"
-extraido: "2026-11-15"
-huella: "80c5b90bd1cc9cfb"
+extraido: "2026-12-28"
+huella: "cd1b5f5d887f8721"
 ---
 <!-- portal:inicio -->
 # ACUERDO MINISTERIAL No. 500-2013
@@ -20,8 +20,8 @@ huella: "80c5b90bd1cc9cfb"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 500-2013 |
-| Emisor | Secretaría de Estado Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33169 (2013-07-06)\|La Gaceta 33169]] del 2013-07-06 |
+| Emisor | Secretaría de Estado en los Despachos del Interior y Población |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33169 (2013-07-06) - Reglamento Condecoraciones de Bomberos +4\|La Gaceta 33169]] del 2013-07-06 |
 | Páginas | A. 28 - 36 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos.: 498-2013,499-2013 y 500-2013. |
 
@@ -33,7 +33,9 @@ El Secretario de Estado en los Despachos del Interior y Población
 
 CONSIDERANDO: Que la búsqueda de formas y modelos que hagan posible el desarrollo armónico de los seres humanos, individual y colectivo propician escenarios de reflexión y acción que sustentan desde tiempos inmemorables, normas de ceremonial y protocolo.
 
-CONSIDERANDO: Que las ceremonias y el protocolo se han convertido en puntos de enlace fundamental en el desarrollo de los procesos de comunicación y convivencia de los hombres, lo cual ha permitido herramientas para la búsqueda de buenas relaciones entre las instituciones del Estado y los ciudadanos con la proyección de una imagen individual y organizacional, de acuerdo con las exigencias del cambiante mundo moderno. fuente estructural de la doctrina, la filosofía, la ciencia y la profesión bomberil, para lograr su máximo desarrollo el cual depende en buena parte que el Cuerpo de Bomberos como baluarte de la sociedad se constituya en un factor determinante de los cambios y fenómenos que la caracteriza.
+CONSIDERANDO: Que las ceremonias y el protocolo se han convertido en puntos de enlace fundamental en el desarrollo de los procesos de comunicación y convivencia de los hombres, lo cual ha permitido herramientas para la búsqueda de buenas relaciones entre las instituciones del Estado y los ciudadanos con la proyección de una imagen individual y organizacional, de acuerdo con las exigencias del cambiante mundo moderno.
+
+CONSIDERANDO: Que el Ceremonial y Protocolo debe ser entendido por todos los integrantes de la Institución como fuente estructural de la doctrina, la filosofía, la ciencia y la profesión bomberil, para lograr su máximo desarrollo el cual depende en buena parte que el Cuerpo de Bomberos como baluarte de la sociedad se constituya en un factor determinante de los cambios y fenómenos que la caracteriza.
 
 CONSIDERANDO: Que el Heroico y Benemérito Cuerpo de Bomberos de Honduras se crea mediante Decreto Legislativo No. 294-93 de fecha 16 de diciembre de 1993, publicado en el Diario Oficial La Gaceta el 11 de enero de 1994, constituyéndose como una institución desconcentrada de la Secretaría de Estado en los Despachos de Gobernación y Justicia, ahora Secretaría de Estado en los Despachos del Interior y Población, según Decreto Legislativo No. 177-2010, publicado en el Diario Oficial La Gaceta en fecha 7 de octubre del año 2010.
 

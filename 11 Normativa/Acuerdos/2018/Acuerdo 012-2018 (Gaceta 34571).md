@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 012-2018"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34571
 gaceta_fecha: "2018-02-17"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34571 (2018-02-17)|La Gaceta 34571]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34571 (2018-02-17) - Fe de errata, Gaceta 34446 +1|La Gaceta 34571]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ministerial número 012-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180217-34571/download"
@@ -21,7 +21,7 @@ huella: "23d6377fc7940076"
 | Tipo de acto | Acuerdo |
 | Número | 012-2018 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34571 (2018-02-17)\|La Gaceta 34571]] del 2018-02-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34571 (2018-02-17) - Fe de errata, Gaceta 34446 +1\|La Gaceta 34571]] del 2018-02-17 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número 012-2018 |
 

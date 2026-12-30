@@ -6,7 +6,7 @@ titulo: "DECRETO No. 127-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32943
 gaceta_fecha: "2012-10-08"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32943 (2012-10-08)|La Gaceta 32943]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32943 (2012-10-08) - Ley Montaña de Botaderos|La Gaceta 32943]]"
 paginas: "A. 1 - 8"
 sumario: "PODER LEGISLATIVO127-2012 Decreta: LEY DE DECLARATORIA DE ÁREA PROTEGIDA PARQUENACIONAL MONTAÑA DE BOTADEROS."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121008-32943/download"
@@ -21,7 +21,7 @@ huella: "2e4684be8d061868"
 | Tipo de acto | Decreto |
 | Número | 127-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32943 (2012-10-08)\|La Gaceta 32943]] del 2012-10-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32943 (2012-10-08) - Ley Montaña de Botaderos\|La Gaceta 32943]] del 2012-10-08 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO127-2012 Decreta: LEY DE DECLARATORIA DE ÁREA PROTEGIDA PARQUENACIONAL MONTAÑA DE BOTADEROS. |
 

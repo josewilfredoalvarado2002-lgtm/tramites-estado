@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 005-DP-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37063
 gaceta_fecha: "2026-02-06"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37063 (2026-02-06)|La Gaceta 37063]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37063 (2026-02-06) - Ley Medidas Excepcionales Salud +52|La Gaceta 37063]]"
 paginas: "A. 16 - 17"
 sumario: "Acuerdos Ejecutivos Números. 001-DP-2026, 002-DP-2026, 003-DP-2026, 004-DP-2026, 005-DP-2026, 006-DP-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260206-37063/download"
@@ -21,7 +21,7 @@ huella: "f1ebfc6622a6dda1"
 | Tipo de acto | Acuerdo |
 | Número | 005-DP-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37063 (2026-02-06)\|La Gaceta 37063]] del 2026-02-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37063 (2026-02-06) - Ley Medidas Excepcionales Salud +52\|La Gaceta 37063]] del 2026-02-06 |
 | Páginas | A. 16 - 17 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números. 001-DP-2026, 002-DP-2026, 003-DP-2026, 004-DP-2026, 005-DP-2026, 006-DP-2026 |
 

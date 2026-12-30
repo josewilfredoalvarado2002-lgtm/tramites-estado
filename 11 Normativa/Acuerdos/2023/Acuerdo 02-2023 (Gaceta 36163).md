@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "02/2023"
 titulo: "ACUERDO No. 02/2023"
-emisor: "BANCO CENTRAL DE HONDURAS"
+emisor: "Banco Central de Honduras"
 gaceta_numero: 36163
 gaceta_fecha: "2023-02-23"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36163 (2023-02-23)|La Gaceta 36163]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36163 (2023-02-23) - Reforma Reglamento Mercado de Divisas +1|La Gaceta 36163]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdos Nos. 02/2023, 03/2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230223-36163/download"
-extraido: "2026-11-14"
+extraido: "2026-12-28"
 huella: "12462d5191e2c51f"
 ---
 <!-- portal:inicio -->
@@ -20,8 +20,8 @@ huella: "12462d5191e2c51f"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 02/2023 |
-| Emisor | BANCO CENTRAL DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36163 (2023-02-23)\|La Gaceta 36163]] del 2023-02-23 |
+| Emisor | Banco Central de Honduras |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36163 (2023-02-23) - Reforma Reglamento Mercado de Divisas +1\|La Gaceta 36163]] del 2023-02-23 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 02/2023, 03/2023 |
 

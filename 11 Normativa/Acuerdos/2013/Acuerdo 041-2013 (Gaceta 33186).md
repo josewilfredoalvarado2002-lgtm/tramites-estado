@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 041-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33186
 gaceta_fecha: "2013-07-26"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33186 (2013-07-26)|La Gaceta 33186]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33186 (2013-07-26) - Reconocimiento Honoris Mortum +11|La Gaceta 33186]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ejecutivo Número 041-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130726-33186/download"
@@ -21,7 +21,7 @@ huella: "6518d38771e19bfe"
 | Tipo de acto | Acuerdo |
 | Número | 041-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33186 (2013-07-26)\|La Gaceta 33186]] del 2013-07-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33186 (2013-07-26) - Reconocimiento Honoris Mortum +11\|La Gaceta 33186]] del 2013-07-26 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 041-2013. |
 

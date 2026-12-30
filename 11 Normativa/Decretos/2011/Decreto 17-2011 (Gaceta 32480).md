@@ -6,12 +6,12 @@ titulo: "DECRETO No. 17-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32480
 gaceta_fecha: "2011-03-30"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32480 (2011-03-30)|La Gaceta 32480]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32480 (2011-03-30) - Ampliación presupuestaria de la ENP +1|La Gaceta 32480]]"
 paginas: "A. 1 - 23"
 sumario: "Decretos Nos.: 17-2011 y 20-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110330-32480/download"
-extraido: "2026-11-15"
-huella: "2f71221e482bc872"
+extraido: "2026-12-28"
+huella: "f84bd707a3babe79"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 17-2011
@@ -21,11 +21,19 @@ huella: "2f71221e482bc872"
 | Tipo de acto | Decreto |
 | Número | 17-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32480 (2011-03-30)\|La Gaceta 32480]] del 2011-03-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32480 (2011-03-30) - Ampliación presupuestaria de la ENP +1\|La Gaceta 32480]] del 2011-03-30 |
 | Páginas | A. 1 - 23 |
 | Según el sumario de La Gaceta | Decretos Nos.: 17-2011 y 20-2011. |
 
 ## Texto
+
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que el Congreso Nacional de la República mediante Resolución No. 10-2010, en el Punto No. 8, numeral 1) del Acta No. 53, que contiene la sesión celebrada el día miércoles veinticuatro de noviembre de dos mil diez, resolvió aprobar en todas y cada una de las partes las bases del Contrato de Préstamo No. 2418/BL-HO, a ser suscrito entre el Banco Interamericano de Desarrollo (BID), en su condición de Prestamista y el Gobierno de la República de Honduras, en su condición de Prestatario del financiamiento de hasta un monto de Veintisiete Millones Quinientos Mil Dólares de los Estados Unidos de América (US$. 27,500,000.00), fondos destinados a financiar la ejecución del “Programa de Fortalecimiento de la Gestión y Oferta Descentralizada de los Servicios de Salud”.
+
+CONSIDERANDO: Que el objetivo del Programa es contribuir con el mejoramiento de cobertura y calidad de los servicios de salud, haciendo énfasis en los servicios de atención maternoinfantil, bajo un modelo de financiamientos basados en metas logradas, priorizados en los departamentos de Copán, Cortés, Gracias a Dios, Intibucá, La Paz, Lempira, Ocotepeque, Olancho y Santa Bárbara.
+
+CONSIDERANDO: Que de conformidad al Artículo 205, numerales 19), 30) y 36) de la Constitución de la República corresponde al Congreso Nacional aprobar o improbar los contratos y convenios que llevan involucrados exenciones, incentivos y concesiones fiscales celebrados por el Poder Ejecutivo.
 
 POR TANTO,
 
@@ -343,7 +351,7 @@ Cuadro I-1. Indicadores Seleccionados de la Matriz de Resultados Población a
 
 III. Costo del Programa y plan de financiamiento 3.01 El Programa se financia a través del Financiamiento previsto en el presente Contrato de Préstamo 2418/BLHO, hasta por la cantidad de US$27,5 millones; así como con la aportación de recursos adicionales provenientes de la reformulación del préstamo 1619/SF HO, hasta por US$6,7 millones. El Financiamiento utilizará los Parámetros Financieros de País. La distribución de los recursos por fuente de financiamiento se muestra en el siguiente Cuadro.
 
-Cuadro de Costo del Programa Componente Monto 2418/BL-HO US$ Monto 1619/SF-HO US$ % Componente 1. Fortalecimiento de las Redes de los Servicios de Salud Subcomponente 1.1 Expansión y sostenibilidad de los modelos descentralizados de servicios básicos de salud Subcomponente 1.2 Fortalecimiento de la gestión hospitalaria Subcomponente 1.3 Fortalecimiento de la infraestructura y equipamiento de la red de servicios Componente 2. Fortalecimiento de la Función Rectora de la SESAL 17.655.300 2.950.000.
+Cuadro de Costo del Programa Componente Monto 2418/BL-HO US$ Monto 1619/SF-HO US$ % Componente 1. Fortalecimiento de las Redes de los Servicios de Salud Subcomponente 1.1 Expansión y sostenibilidad de los modelos descentralizados de servicios básicos de salud Subcomponente 1.2 Fortalecimiento de la gestión hospitalaria Subcomponente 1.3 Fortalecimiento de la infraestructura y equipamiento de la red de servicios Componente 2. Fortalecimiento de la Función Rectora de la SESAL 22.996.800 6.700.000 86,8% 17.655.300 2.950.000.
 
 4.517.800 823.700 3.750.000 2.199.900 6,4% Gestión del Programa 1.353.300 4,0% Auditoría social 100.000 0,3% Auditoría 250.000 0,7% Imprevistos 500.000 1,8% Intereses 100.000 TOTAL 27.500.000 6.700.000 100,0 IV.
 

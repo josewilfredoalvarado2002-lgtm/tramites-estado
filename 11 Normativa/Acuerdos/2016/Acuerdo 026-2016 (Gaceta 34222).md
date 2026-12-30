@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 026-2016"
 emisor: "Instituto de Conservación Forestal ICF"
 gaceta_numero: 34222
 gaceta_fecha: "2016-12-26"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34222 (2016-12-26)|La Gaceta 34222]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34222 (2016-12-26) - Reglamento Fortificación de Azúcar +4|La Gaceta 34222]]"
 paginas: "A. 8 - 9"
 sumario: "Acuerdo No. 4667; INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL,ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdos números 020-2016, 024-2016, 026-2016 y 027-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161226-34222/download"
@@ -21,7 +21,7 @@ huella: "837861afcfd2b2ec"
 | Tipo de acto | Acuerdo |
 | Número | 026-2016 |
 | Emisor | Instituto de Conservación Forestal ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34222 (2016-12-26)\|La Gaceta 34222]] del 2016-12-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34222 (2016-12-26) - Reglamento Fortificación de Azúcar +4\|La Gaceta 34222]] del 2016-12-26 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Acuerdo No. 4667; INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL,ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdos números 020-2016, 024-2016, 026-2016 y 027-2016. |
 

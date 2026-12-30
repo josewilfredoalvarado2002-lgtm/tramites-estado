@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 535-2015"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33909
 gaceta_fecha: "2015-12-15"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33909 (2015-12-15)|La Gaceta 33909]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33909 (2015-12-15) - Reforma Reglamento Alianza Público-Privada +5|La Gaceta 33909]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdos Nos.: 533-2015, 534-2015,535-2015, 549.Acuerdos Ejecutivos No.: 560-A-2015, 561-2015. A. 5-12Acuerdo Número: 560-B"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151215-33909-2/download"
@@ -21,7 +21,7 @@ huella: "b43911603a654247"
 | Tipo de acto | Acuerdo |
 | Número | 535-2015 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33909 (2015-12-15)\|La Gaceta 33909]] del 2015-12-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33909 (2015-12-15) - Reforma Reglamento Alianza Público-Privada +5\|La Gaceta 33909]] del 2015-12-15 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 533-2015, 534-2015,535-2015, 549.Acuerdos Ejecutivos No.: 560-A-2015, 561-2015. A. 5-12Acuerdo Número: 560-B |
 

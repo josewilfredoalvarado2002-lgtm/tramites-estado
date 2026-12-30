@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 3897"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 32988
 gaceta_fecha: "2012-11-30"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32988 (2012-11-30)|La Gaceta 32988]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32988 (2012-11-30) - Convenio Salud-JICA de voluntarios +1|La Gaceta 32988]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 3897."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121130-32988/download"
@@ -21,7 +21,7 @@ huella: "2242804dde2c20d8"
 | Tipo de acto | Acuerdo |
 | Número | 3897 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32988 (2012-11-30)\|La Gaceta 32988]] del 2012-11-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32988 (2012-11-30) - Convenio Salud-JICA de voluntarios +1\|La Gaceta 32988]] del 2012-11-30 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 3897. |
 

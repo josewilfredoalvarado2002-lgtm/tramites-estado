@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 099-A-SP-2014"
 emisor: "Secretaría de Estado de la Presidencia"
 gaceta_numero: 33892
 gaceta_fecha: "2015-11-25"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33892 (2015-11-25)|La Gaceta 33892]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33892 (2015-11-25) - Crédito 233.367 con UniCredit Bank +4|La Gaceta 33892]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 099-A-SP-2014. Acuerdo Ejecutivo No. 099-SP-2014 y Acuerdo Número 133-B-SP-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151125-33892/download"
@@ -21,7 +21,7 @@ huella: "815a807931441bf5"
 | Tipo de acto | Acuerdo |
 | Número | 099-A-SP-2014 |
 | Emisor | Secretaría de Estado de la Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33892 (2015-11-25)\|La Gaceta 33892]] del 2015-11-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33892 (2015-11-25) - Crédito 233.367 con UniCredit Bank +4\|La Gaceta 33892]] del 2015-11-25 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 099-A-SP-2014. Acuerdo Ejecutivo No. 099-SP-2014 y Acuerdo Número 133-B-SP-2014. |
 

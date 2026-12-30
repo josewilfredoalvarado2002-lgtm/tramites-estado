@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 07-DGTC"
 emisor: "Secretaría de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 33438
 gaceta_fecha: "2014-05-28"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33438 (2014-05-28)|La Gaceta 33438]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33438 (2014-05-28) - Supresión de visa oficial con Kuwait +1|La Gaceta 33438]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140528-33438/download"
@@ -21,7 +21,7 @@ huella: "95f38133d7ad517c"
 | Tipo de acto | Acuerdo |
 | Número | 07-DGTC |
 | Emisor | Secretaría de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33438 (2014-05-28)\|La Gaceta 33438]] del 2014-05-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33438 (2014-05-28) - Supresión de visa oficial con Kuwait +1\|La Gaceta 33438]] del 2014-05-28 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

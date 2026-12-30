@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34850
 gaceta_fecha: "2019-01-21"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34850 (2019-01-21)|La Gaceta 34850]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34850 (2019-01-21) - Licencias de importación de cebolla +10|La Gaceta 34850]]"
 paginas: "A. 18 - 24"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190121-34850/download"
@@ -21,7 +21,7 @@ huella: "360f6f02734c89f1"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34850 (2019-01-21)\|La Gaceta 34850]] del 2019-01-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34850 (2019-01-21) - Licencias de importación de cebolla +10\|La Gaceta 34850]] del 2019-01-21 |
 | Páginas | A. 18 - 24 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

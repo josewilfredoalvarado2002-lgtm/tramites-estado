@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 12-2017"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 34425
 gaceta_fecha: "2017-08-24"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34425 (2017-08-24)|La Gaceta 34425]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34425 (2017-08-24) - Reglamento Investigación Accidentes Aéreos +3|La Gaceta 34425]]"
 paginas: "A. 11"
 sumario: "Acuerdo SDN No. 014-2017; TRIBUNAL SUPREMO ELECTORAL: Acuerdos números 10-2017, 12-2017 y 13-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170824-34425/download"
@@ -21,7 +21,7 @@ huella: "5a697526d5dbc7e3"
 | Tipo de acto | Acuerdo |
 | Número | 12-2017 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34425 (2017-08-24)\|La Gaceta 34425]] del 2017-08-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34425 (2017-08-24) - Reglamento Investigación Accidentes Aéreos +3\|La Gaceta 34425]] del 2017-08-24 |
 | Páginas | A. 11 |
 | Según el sumario de La Gaceta | Acuerdo SDN No. 014-2017; TRIBUNAL SUPREMO ELECTORAL: Acuerdos números 10-2017, 12-2017 y 13-2017 |
 

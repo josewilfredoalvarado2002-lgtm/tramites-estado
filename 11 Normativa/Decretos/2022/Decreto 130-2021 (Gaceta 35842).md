@@ -6,7 +6,7 @@ titulo: "DECRETO No. 130-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35842
 gaceta_fecha: "2022-02-07"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35842 (2022-02-07)|La Gaceta 35842]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35842 (2022-02-07) - Reglamento Plataforma Ganadería Sostenible +1|La Gaceta 35842]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 130-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220207-35842/download"
@@ -21,7 +21,7 @@ huella: "affe6e2ce57533a9"
 | Tipo de acto | Decreto |
 | Número | 130-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35842 (2022-02-07)\|La Gaceta 35842]] del 2022-02-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35842 (2022-02-07) - Reglamento Plataforma Ganadería Sostenible +1\|La Gaceta 35842]] del 2022-02-07 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 130-2021 |
 

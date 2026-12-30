@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-2012"
 emisor: "FEDERACIÓN HONDUREÑA DE BOXEO (FEHDEBOX)"
 gaceta_numero: 32954
 gaceta_fecha: "2012-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32954 (2012-10-22)|La Gaceta 32954]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32954 (2012-10-22) - Contrato de energía hidroeléctrica Churune +2|La Gaceta 32954]]"
 paginas: "A. 15 - 16"
 sumario: "Acuerdo No. 001-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121022-32954/download"
@@ -21,7 +21,7 @@ huella: "2243cf317e424721"
 | Tipo de acto | Acuerdo |
 | Número | 001-2012 |
 | Emisor | FEDERACIÓN HONDUREÑA DE BOXEO (FEHDEBOX) |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32954 (2012-10-22)\|La Gaceta 32954]] del 2012-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32954 (2012-10-22) - Contrato de energía hidroeléctrica Churune +2\|La Gaceta 32954]] del 2012-10-22 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 001-2012 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 063-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33761
 gaceta_fecha: "2015-06-20"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33761 (2015-06-20)|La Gaceta 33761]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33761 (2015-06-20) - Reglamento Interno de MiAmbiente +2|La Gaceta 33761]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Número 063-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150620-33761/download"
@@ -21,7 +21,7 @@ huella: "b817c4d15f30b76f"
 | Tipo de acto | Acuerdo |
 | Número | 063-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33761 (2015-06-20)\|La Gaceta 33761]] del 2015-06-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33761 (2015-06-20) - Reglamento Interno de MiAmbiente +2\|La Gaceta 33761]] del 2015-06-20 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Número 063-2015 |
 

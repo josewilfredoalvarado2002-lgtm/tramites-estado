@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 117-2020"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35450
 gaceta_fecha: "2020-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35450 (2020-12-05)|La Gaceta 35450]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35450 (2020-12-05) - Aduana Aérea El Golosón +4|La Gaceta 35450]]"
 paginas: "A. 5"
 sumario: "Acuerdos Nos. 108-2020, 109-2020, 117-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201205-35450/download"
@@ -21,7 +21,7 @@ huella: "8881b59729f56b2a"
 | Tipo de acto | Acuerdo |
 | Número | 117-2020 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35450 (2020-12-05)\|La Gaceta 35450]] del 2020-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35450 (2020-12-05) - Aduana Aérea El Golosón +4\|La Gaceta 35450]] del 2020-12-05 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 108-2020, 109-2020, 117-2020 |
 

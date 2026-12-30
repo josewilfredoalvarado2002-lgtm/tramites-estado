@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 146-2020"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35517
 gaceta_fecha: "2021-02-15"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35517 (2021-02-15)|La Gaceta 35517]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35517 (2021-02-15) - Secretaria del Consejo de Inversiones +2|La Gaceta 35517]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos. 188-A-2018, 146-2020Resolución No. 1878-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210215-35517/download"
@@ -21,7 +21,7 @@ huella: "95b74f21f2c50eaf"
 | Tipo de acto | Acuerdo |
 | Número | 146-2020 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35517 (2021-02-15)\|La Gaceta 35517]] del 2021-02-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35517 (2021-02-15) - Secretaria del Consejo de Inversiones +2\|La Gaceta 35517]] del 2021-02-15 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 188-A-2018, 146-2020Resolución No. 1878-2019 |
 

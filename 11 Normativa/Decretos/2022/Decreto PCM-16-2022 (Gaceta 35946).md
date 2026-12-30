@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-16-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35946
 gaceta_fecha: "2022-06-10"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35946 (2022-06-10)|La Gaceta 35946]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35946 (2022-06-10) - Emergencia Sanitaria 2022 +2|La Gaceta 35946]]"
 paginas: "A. 12 - 16"
 sumario: "Decreto Ejecutivo número PCM-16-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220610-35946/download"
@@ -21,7 +21,7 @@ huella: "1bc7a21dd0d31131"
 | Tipo de acto | Decreto |
 | Número | PCM-16-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35946 (2022-06-10)\|La Gaceta 35946]] del 2022-06-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35946 (2022-06-10) - Emergencia Sanitaria 2022 +2\|La Gaceta 35946]] del 2022-06-10 |
 | Páginas | A. 12 - 16 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-16-2022 |
 

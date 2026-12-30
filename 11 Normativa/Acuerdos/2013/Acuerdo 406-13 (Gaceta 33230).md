@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 406-13"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 33230
 gaceta_fecha: "2013-09-16"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33230 (2013-09-16)|La Gaceta 33230]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33230 (2013-09-16) - Contrato vial CA11-El Paraíso, Copán +2|La Gaceta 33230]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo No. 406-13"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130916-33230/download"
@@ -21,7 +21,7 @@ huella: "21ca388a04f4b842"
 | Tipo de acto | Acuerdo |
 | Número | 406-13 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33230 (2013-09-16)\|La Gaceta 33230]] del 2013-09-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33230 (2013-09-16) - Contrato vial CA11-El Paraíso, Copán +2\|La Gaceta 33230]] del 2013-09-16 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 406-13 |
 

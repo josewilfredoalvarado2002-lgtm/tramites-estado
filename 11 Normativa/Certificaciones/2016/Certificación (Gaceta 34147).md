@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Certificación"
 numero: "No consta en la fuente"
 titulo: "CERTIFICACIÓN"
-emisor: "Secretaría de Derechos Gobernación y Descentralización"
+emisor: "No consta en la fuente"
 gaceta_numero: 34147
 gaceta_fecha: "2016-09-26"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34147 (2016-09-26)|La Gaceta 34147]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34147 (2016-09-26) - Reglamento Interno Instituto de la Juventud +1|La Gaceta 34147]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160926-34147/download"
-extraido: "2026-11-15"
-huella: "9ec5f29fd4cdb253"
+extraido: "2026-12-28"
+huella: "cc308180553922b9"
 ---
 <!-- portal:inicio -->
 # CERTIFICACIÓN
@@ -20,8 +20,8 @@ huella: "9ec5f29fd4cdb253"
 | --- | --- |
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
-| Emisor | Secretaría de Derechos Gobernación y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34147 (2016-09-26)\|La Gaceta 34147]] del 2016-09-26 |
+| Emisor | No consta en la fuente |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34147 (2016-09-26) - Reglamento Interno Instituto de la Juventud +1\|La Gaceta 34147]] del 2016-09-26 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
@@ -44,6 +44,8 @@ CONSIDERANDO: Que el Presidente de la República emitió el Decreto Ejecutivo No
 CONSIDERANDO: Que mediante Acuerdo Ejecutivo No. 03-2014 de fecha 24 de enero de 2014, se nombró al ciudadano RIGOBERTO CHANG CASTILLO, como Secretario de Estado en los Despachos de Derechos Humanos, Justicia, Gobernación y Descentralización, modificado mediante Acuerdo Ejecutivo No. 03-A-2014 de fecha 24 de enero de 2014.
 
 POR TANTO: El Secretario de Estado en los Despachos de Derechos Humanos, Justicia, Gobernación y Descentralización, en uso de sus facultades y en aplicación a lo establecido en los artículos 18 de la Ley Marco del Sector Agua Potable y Saneamiento; 34, 35, 36, 37, 38 y 39 del Reglamento General de la Ley Marco del Sector de Agua Potable y Saneamiento; 245 numeral 40 de la Constitución de la República; 29 reformado mediante Decreto 266-2013 publicado en fecha 23 de enero de 2014; 116 y 120 de la Ley General de la Administración Pública; 56 y 58 del Código Civil; 24, 25 y 83 de la Ley de Procedimiento Administrativo.
+
+RESUELVE:
 
 PRIMERO: Conceder Personalidad Jurídica a la JUNTA ADMINISTRADORA DE AGUA POTABLE Y SANEAMIENTO DE LA COMUNIDAD DE LA LEONA KM. 12, el municipio de Arizona, departamento de Atlántida, asimismo se aprueban sus Estatutos en la forma siguiente:
 

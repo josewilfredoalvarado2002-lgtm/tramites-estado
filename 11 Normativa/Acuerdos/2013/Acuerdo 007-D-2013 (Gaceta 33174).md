@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 007-D-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33174
 gaceta_fecha: "2013-07-12"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33174 (2013-07-12)|La Gaceta 33174]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33174 (2013-07-12) - Reglamento Reservas Naturales Privadas +3|La Gaceta 33174]]"
 paginas: "A. 8 - 9"
 sumario: "Acuerdos Ejecutivos Nos.: 007-D-2013 y107-A-DP-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130712-33174/download"
@@ -21,7 +21,7 @@ huella: "ddb026f78503828c"
 | Tipo de acto | Acuerdo |
 | Número | 007-D-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33174 (2013-07-12)\|La Gaceta 33174]] del 2013-07-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33174 (2013-07-12) - Reglamento Reservas Naturales Privadas +3\|La Gaceta 33174]] del 2013-07-12 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 007-D-2013 y107-A-DP-2013. |
 

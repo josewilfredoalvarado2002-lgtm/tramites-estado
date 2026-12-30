@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 456-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33059
 gaceta_fecha: "2013-02-23"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33059 (2013-02-23)|La Gaceta 33059]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33059 (2013-02-23) - Regidor municipal de Trojes +3|La Gaceta 33059]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 449-2013, 450-2013, 456-2013 y 2805-A-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130223-33059/download"
@@ -21,7 +21,7 @@ huella: "3b776da10874dd3f"
 | Tipo de acto | Acuerdo |
 | Número | 456-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33059 (2013-02-23)\|La Gaceta 33059]] del 2013-02-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33059 (2013-02-23) - Regidor municipal de Trojes +3\|La Gaceta 33059]] del 2013-02-23 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 449-2013, 450-2013, 456-2013 y 2805-A-2012. |
 

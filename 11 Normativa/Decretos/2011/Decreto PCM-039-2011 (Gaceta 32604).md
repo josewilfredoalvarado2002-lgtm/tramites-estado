@@ -6,12 +6,12 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-039-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32604
 gaceta_fecha: "2011-08-26"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32604 (2011-08-26)|La Gaceta 32604]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32604 (2011-08-26) - Expropiaciones de asentamientos humanos (5)|La Gaceta 32604]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Nos.: PCM-039-2011, PCM-040-2011, PCM-041-2011, PCM-042-2011 y PCM-051-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110826-32604/download"
-extraido: "2026-11-15"
-huella: "da96316dc6598cb4"
+extraido: "2026-12-28"
+huella: "ff6f05925ca5862e"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO NÚMERO PCM-039-2011
@@ -21,11 +21,21 @@ huella: "da96316dc6598cb4"
 | Tipo de acto | Decreto |
 | Número | PCM-039-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32604 (2011-08-26)\|La Gaceta 32604]] del 2011-08-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32604 (2011-08-26) - Expropiaciones de asentamientos humanos (5)\|La Gaceta 32604]] del 2011-08-26 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos.: PCM-039-2011, PCM-040-2011, PCM-041-2011, PCM-042-2011 y PCM-051-2011. |
 
 ## Texto
+
+EL PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA, EN CONSEJO DE MINISTROS
+
+CONSIDERANDO: Que, conforme a lo dispuesto en el artículo 106 de la Constitución de la República, es procedente la expropiación de bienes inmuebles por motivo de necesidad pública calificada por la ley, previa indemnización justipreciada cuando corresponda.
+
+CONSIDERANDO: Que la Ley de Propiedad en su artículo 77 establece que es de necesidad pública la regularización de la propiedad inmueble en la que se encuentren asentamientos humanos establecidos hasta el año 2006, y en los que no pueda establecerse claramente la titularidad de los mismos o existan disputas con terceros no poseedores respecto a su dominio.
+
+CONSIDERANDO: Que el inmueble donde se encuentra ubicado el asentamiento humano denominado “COLONIA BARAHONA KILÓMETRO 86”, situado en el municipio de Pimienta, departamento de Cortés, reúne los requisitos para ser beneficiario del proceso de regularización por causa de necesidad pública.
+
+CONSIDERANDO: Que el inmueble donde se encuentra ubicado el asentamiento humano denominado “COLONIA BARAHONA KILÓMETRO 86” fue sometido por el Instituto de la Propiedad, a través del ente encargado, al Proceso de Regularización de Inmuebles por Causa de Necesidad Pública, en virtud de la solicitud de regularización por causa de necesidad pública presentada en fecha 24 de septiembre del año 2010, ante el Centro Regional para la Regularización Predial Zona Nor-Occidental, sito en San Pedro Sula, departamento de Cortés.
 
 CONSIDERANDO: Que, en cumplimiento del procedimiento establecido en la Ley de Propiedad, el Centro Regional para la Regularización Predial Zona Nor-Occidental realizó el 20 de enero de 2011 una audiencia de conciliación entre los presuntos propietarios y los representantes del asentamiento humano denominado “COLONIA BARAHONA KILÓMETRO 86”. Misma que fue declarada fracasada.
 

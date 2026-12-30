@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 009-2013-INJ"
 emisor: "Instituto Nacional de la Juventud"
 gaceta_numero: 33417
 gaceta_fecha: "2014-05-03"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33417 (2014-05-03)|La Gaceta 33417]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33417 (2014-05-03) - Reglamento de la Ley del Voluntariado +3|La Gaceta 33417]]"
 paginas: "A. 15 - 24"
 sumario: "INSTITUTO NACIONAL DE LA JUVENTUD009-2013-INJ Acuerda: Aprobar el REGLAMENTO DE LA LEY DEL VOLUNTARIADO."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140503-33417/download"
@@ -21,7 +21,7 @@ huella: "f6d644d054718a22"
 | Tipo de acto | Acuerdo |
 | Número | 009-2013-INJ |
 | Emisor | Instituto Nacional de la Juventud |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33417 (2014-05-03)\|La Gaceta 33417]] del 2014-05-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33417 (2014-05-03) - Reglamento de la Ley del Voluntariado +3\|La Gaceta 33417]] del 2014-05-03 |
 | Páginas | A. 15 - 24 |
 | Según el sumario de La Gaceta | INSTITUTO NACIONAL DE LA JUVENTUD009-2013-INJ Acuerda: Aprobar el REGLAMENTO DE LA LEY DEL VOLUNTARIADO. |
 

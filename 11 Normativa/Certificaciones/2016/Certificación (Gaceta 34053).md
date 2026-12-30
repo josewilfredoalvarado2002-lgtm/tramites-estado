@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34053
 gaceta_fecha: "2016-06-07"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34053 (2016-06-07)|La Gaceta 34053]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34053 (2016-06-07) - Suspensión de miembros de la Policía +52|La Gaceta 34053]]"
 paginas: "A. 54 - 59"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160607-34053/download"
@@ -21,7 +21,7 @@ huella: "7bcd56d8fe49b051"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34053 (2016-06-07)\|La Gaceta 34053]] del 2016-06-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34053 (2016-06-07) - Suspensión de miembros de la Policía +52\|La Gaceta 34053]] del 2016-06-07 |
 | Páginas | A. 54 - 59 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO SAG-023-2025"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36831
 gaceta_fecha: "2025-05-07"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36831 (2025-05-07)|La Gaceta 36831]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36831 (2025-05-07) - Requisitos de actividades pesqueras|La Gaceta 36831]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo SAG-023-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250507-36831/download"
@@ -21,7 +21,7 @@ huella: "fdbc7eea761009be"
 | Tipo de acto | Acuerdo |
 | Número | SAG-023-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36831 (2025-05-07)\|La Gaceta 36831]] del 2025-05-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36831 (2025-05-07) - Requisitos de actividades pesqueras\|La Gaceta 36831]] del 2025-05-07 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo SAG-023-2025 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 004-PROASOL-2023"
 emisor: "PROGRAMA DE ACCION SOLIDARIA (PROASOL)"
 gaceta_numero: 36320
 gaceta_fecha: "2023-08-29"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36320 (2023-08-29)|La Gaceta 36320]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36320 (2023-08-29) - Plan de Manejo de Pesquería de Caracol +1|La Gaceta 36320]]"
 paginas: "A. 13 - 48"
 sumario: "Acuerdos Nos. 004-PROASOL-2023, Convenio 008-SG-PROASOL-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230829-36320/download"
@@ -21,7 +21,7 @@ huella: "ad71f31a01862b3d"
 | Tipo de acto | Acuerdo |
 | Número | 004-PROASOL-2023 |
 | Emisor | PROGRAMA DE ACCION SOLIDARIA (PROASOL) |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36320 (2023-08-29)\|La Gaceta 36320]] del 2023-08-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36320 (2023-08-29) - Plan de Manejo de Pesquería de Caracol +1\|La Gaceta 36320]] del 2023-08-29 |
 | Páginas | A. 13 - 48 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 004-PROASOL-2023, Convenio 008-SG-PROASOL-2023 |
 

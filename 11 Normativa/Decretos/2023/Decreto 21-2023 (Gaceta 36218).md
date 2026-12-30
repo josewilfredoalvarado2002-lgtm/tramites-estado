@@ -6,7 +6,7 @@ titulo: "DECRETO No. 21-2023"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36218
 gaceta_fecha: "2023-05-03"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36218 (2023-05-03)|La Gaceta 36218]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36218 (2023-05-03) - Crédito, Instituto de Crédito Oficial +1|La Gaceta 36218]]"
 paginas: "A. 1 - 34"
 sumario: "Decretos Nos. 21-2023, 22-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230503-36218/download"
@@ -21,7 +21,7 @@ huella: "9fa8d53c865cb226"
 | Tipo de acto | Decreto |
 | Número | 21-2023 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36218 (2023-05-03)\|La Gaceta 36218]] del 2023-05-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36218 (2023-05-03) - Crédito, Instituto de Crédito Oficial +1\|La Gaceta 36218]] del 2023-05-03 |
 | Páginas | A. 1 - 34 |
 | Según el sumario de La Gaceta | Decretos Nos. 21-2023, 22-2023 |
 

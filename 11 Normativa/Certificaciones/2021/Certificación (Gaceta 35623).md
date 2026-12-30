@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 35623
 gaceta_fecha: "2021-06-09"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35623 (2021-06-09)|La Gaceta 35623]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35623 (2021-06-09) - Escritura pública del Estado +3|La Gaceta 35623]]"
 paginas: "A. 4 - 6"
 sumario: "Certificaciones de los Acuerdos Nos. CD-IP-010-2021, CD-IP-011-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210609-35623/download"
@@ -21,7 +21,7 @@ huella: "7029a882ac282a23"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35623 (2021-06-09)\|La Gaceta 35623]] del 2021-06-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35623 (2021-06-09) - Escritura pública del Estado +3\|La Gaceta 35623]] del 2021-06-09 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Certificaciones de los Acuerdos Nos. CD-IP-010-2021, CD-IP-011-2021 |
 

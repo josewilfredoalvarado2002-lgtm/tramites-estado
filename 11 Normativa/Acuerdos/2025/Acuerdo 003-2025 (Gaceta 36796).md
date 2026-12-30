@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO C.G. No. 003-2025"
 emisor: "Secretaría de Estado en el Despacho de Defensa Nacional"
 gaceta_numero: 36796
 gaceta_fecha: "2025-03-21"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36796 (2025-03-21)|La Gaceta 36796]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36796 (2025-03-21) - Ascenso a Alférez de Fragata|La Gaceta 36796]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo C.G. No. 003-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250321-36796/download"
@@ -21,7 +21,7 @@ huella: "5057b303a0950ff6"
 | Tipo de acto | Acuerdo |
 | Número | 003-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36796 (2025-03-21)\|La Gaceta 36796]] del 2025-03-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36796 (2025-03-21) - Ascenso a Alférez de Fragata\|La Gaceta 36796]] del 2025-03-21 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo C.G. No. 003-2025 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-019-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34937
 gaceta_fecha: "2019-05-07"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34937 (2019-05-07)|La Gaceta 34937]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34937 (2019-05-07) - Emergencia de energía, litoral Atlántico +6|La Gaceta 34937]]"
 paginas: "A. 36 - 40"
 sumario: "Decreto Ejecutivo número PCM-019-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190507-34937/download"
@@ -21,7 +21,7 @@ huella: "a4a377e9ab1d7951"
 | Tipo de acto | Decreto |
 | Número | PCM-019-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34937 (2019-05-07)\|La Gaceta 34937]] del 2019-05-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34937 (2019-05-07) - Emergencia de energía, litoral Atlántico +6\|La Gaceta 34937]] del 2019-05-07 |
 | Páginas | A. 36 - 40 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-019-2019 |
 

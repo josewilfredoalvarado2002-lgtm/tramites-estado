@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 004-A-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33142
 gaceta_fecha: "2013-06-05"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33142 (2013-06-05)|La Gaceta 33142]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33142 (2013-06-05) - Gastos de representación +2|La Gaceta 33142]]"
 paginas: "A. 2"
 sumario: "Acuerdo Ejecutivo Números.: 004-2013 y 004-A-2013; SECRETARÍA DE RECURSOSNATURALES Y AMBIENTE.Acuerdo No. 0637-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130605-33142/download"
@@ -21,7 +21,7 @@ huella: "84a39c93e54aea7d"
 | Tipo de acto | Acuerdo |
 | Número | 004-A-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33142 (2013-06-05)\|La Gaceta 33142]] del 2013-06-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33142 (2013-06-05) - Gastos de representación +2\|La Gaceta 33142]] del 2013-06-05 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Números.: 004-2013 y 004-A-2013; SECRETARÍA DE RECURSOSNATURALES Y AMBIENTE.Acuerdo No. 0637-2013. |
 

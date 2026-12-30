@@ -6,7 +6,7 @@ titulo: "DECRETO No. 154-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32637
 gaceta_fecha: "2011-10-06"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32637 (2011-10-06)|La Gaceta 32637]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32637 (2011-10-06) - Contrato mantenimiento vial Sector 37|La Gaceta 32637]]"
 paginas: "A. 1 - 4"
 sumario: "PODER LEGISLATIVO154-2011Decreta: Aprobar en todas y cada una de sus partes el ACUERDO No. 00000558, enviado por el Poder Ejecutivo a través de la Secretaría de Estado en los Despechos de Obras Públicas, Transporte y Vivienda (SOPTRAVI)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111006-32637/download"
@@ -21,7 +21,7 @@ huella: "f3c019d7de8a117b"
 | Tipo de acto | Decreto |
 | Número | 154-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32637 (2011-10-06)\|La Gaceta 32637]] del 2011-10-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32637 (2011-10-06) - Contrato mantenimiento vial Sector 37\|La Gaceta 32637]] del 2011-10-06 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO154-2011Decreta: Aprobar en todas y cada una de sus partes el ACUERDO No. 00000558, enviado por el Poder Ejecutivo a través de la Secretaría de Estado en los Despechos de Obras Públicas, Transporte y Vivienda (SOPTRAVI) |
 

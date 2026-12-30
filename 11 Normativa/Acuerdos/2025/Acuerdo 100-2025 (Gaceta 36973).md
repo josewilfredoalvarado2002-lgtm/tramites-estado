@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 100-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 36973
 gaceta_fecha: "2025-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36973 (2025-10-22)|La Gaceta 36973]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36973 (2025-10-22) - Contingente de maíz blanco +2|La Gaceta 36973]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo No. 100-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251022-36973/download"
@@ -21,7 +21,7 @@ huella: "db112170bf78d278"
 | Tipo de acto | Acuerdo |
 | Número | 100-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36973 (2025-10-22)\|La Gaceta 36973]] del 2025-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36973 (2025-10-22) - Contingente de maíz blanco +2\|La Gaceta 36973]] del 2025-10-22 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 100-2025 |
 

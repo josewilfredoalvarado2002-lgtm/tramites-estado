@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. FGR-001-2025"
 emisor: "MINISTERIO PÚBLICO"
 gaceta_numero: 36754
 gaceta_fecha: "2025-01-31"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36754 (2025-01-31)|La Gaceta 36754]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36754 (2025-01-31) - Reglamento Ley de Bases de Datos de ADN|La Gaceta 36754]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo No. FGR-001-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250131-36754/download"
@@ -21,7 +21,7 @@ huella: "cf0a4bb62b59f0b9"
 | Tipo de acto | Acuerdo |
 | Número | FGR-001-2025 |
 | Emisor | MINISTERIO PÚBLICO |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36754 (2025-01-31)\|La Gaceta 36754]] del 2025-01-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36754 (2025-01-31) - Reglamento Ley de Bases de Datos de ADN\|La Gaceta 36754]] del 2025-01-31 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. FGR-001-2025 |
 

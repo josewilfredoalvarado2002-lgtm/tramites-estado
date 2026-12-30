@@ -6,7 +6,7 @@ titulo: "DECRETO No. 21-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34003
 gaceta_fecha: "2016-04-08"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34003 (2016-04-08)|La Gaceta 34003]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34003 (2016-04-08) - Emergencia para depuración de la Policía +1|La Gaceta 34003]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 21-2016 (DEPURACIÓN DEPOLICIA NACIONAL)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160408-34003/download"
@@ -21,7 +21,7 @@ huella: "b875ae8905f83756"
 | Tipo de acto | Decreto |
 | Número | 21-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34003 (2016-04-08)\|La Gaceta 34003]] del 2016-04-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34003 (2016-04-08) - Emergencia para depuración de la Policía +1\|La Gaceta 34003]] del 2016-04-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 21-2016 (DEPURACIÓN DEPOLICIA NACIONAL) |
 

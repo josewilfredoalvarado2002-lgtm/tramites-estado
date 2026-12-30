@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 111-2023"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36338
 gaceta_fecha: "2023-09-20"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36338 (2023-09-20)|La Gaceta 36338]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36338 (2023-09-20) - Nombramiento de Gerente Administrativo +9|La Gaceta 36338]]"
 paginas: "A. 6"
 sumario: "Acuerdos Ejecutivos Nos. 103-2023, 111-2023, 113-2023, 132-2023, 460-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230920-36338/download"
@@ -21,7 +21,7 @@ huella: "88fc2fe8deb58400"
 | Tipo de acto | Acuerdo |
 | Número | 111-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36338 (2023-09-20)\|La Gaceta 36338]] del 2023-09-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36338 (2023-09-20) - Nombramiento de Gerente Administrativo +9\|La Gaceta 36338]] del 2023-09-20 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 103-2023, 111-2023, 113-2023, 132-2023, 460-2022 |
 

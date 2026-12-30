@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 127-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 36074
 gaceta_fecha: "2022-11-11"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36074 (2022-11-11)|La Gaceta 36074]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36074 (2022-11-11) - Reforma Reglamento Universidad de Defensa +1|La Gaceta 36074]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo Ministerial No. 127-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221111-36074/download"
@@ -21,7 +21,7 @@ huella: "b74ce356ad23e3ac"
 | Tipo de acto | Acuerdo |
 | Número | 127-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36074 (2022-11-11)\|La Gaceta 36074]] del 2022-11-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36074 (2022-11-11) - Reforma Reglamento Universidad de Defensa +1\|La Gaceta 36074]] del 2022-11-11 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 127-2022 |
 

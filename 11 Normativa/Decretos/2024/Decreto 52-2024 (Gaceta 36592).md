@@ -6,7 +6,7 @@ titulo: "DECRETO No. 52-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36592
 gaceta_fecha: "2024-07-22"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36592 (2024-07-22)|La Gaceta 36592]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36592 (2024-07-22) - Préstamo JICA HO-P7|La Gaceta 36592]]"
 paginas: "A. 1 - 20"
 sumario: "Decreto No. 52-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240722-36592/download"
@@ -21,7 +21,7 @@ huella: "8fadc818ef2b6256"
 | Tipo de acto | Decreto |
 | Número | 52-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36592 (2024-07-22)\|La Gaceta 36592]] del 2024-07-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36592 (2024-07-22) - Préstamo JICA HO-P7\|La Gaceta 36592]] del 2024-07-22 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Decreto No. 52-2024 |
 

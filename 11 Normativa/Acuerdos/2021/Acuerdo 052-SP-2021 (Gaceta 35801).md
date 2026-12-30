@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 052-SP-2021"
 emisor: "Presidencia"
 gaceta_numero: 35801
 gaceta_fecha: "2021-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35801 (2021-12-18)|La Gaceta 35801]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35801 (2021-12-18) - Reglamento Ley del Instituto del Diabético +5|La Gaceta 35801]]"
 paginas: "A. 14"
 sumario: "Acuerdo número 052-SP-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211218-35801/download"
@@ -21,7 +21,7 @@ huella: "d90691a923db321f"
 | Tipo de acto | Acuerdo |
 | Número | 052-SP-2021 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35801 (2021-12-18)\|La Gaceta 35801]] del 2021-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35801 (2021-12-18) - Reglamento Ley del Instituto del Diabético +5\|La Gaceta 35801]] del 2021-12-18 |
 | Páginas | A. 14 |
 | Según el sumario de La Gaceta | Acuerdo número 052-SP-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 201-2024"
 emisor: "Secretaría de Estado en el Despacho Finanzas"
 gaceta_numero: 36461
 gaceta_fecha: "2024-02-15"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36461 (2024-02-15)|La Gaceta 36461]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36461 (2024-02-15) - Reforma Acuerdo 222-2020, Instructivo +2|La Gaceta 36461]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdos Nos. 201-2024, 203-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240215-36461/download"
@@ -21,7 +21,7 @@ huella: "e1972f3d34f0f467"
 | Tipo de acto | Acuerdo |
 | Número | 201-2024 |
 | Emisor | Secretaría de Estado en el Despacho Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36461 (2024-02-15)\|La Gaceta 36461]] del 2024-02-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36461 (2024-02-15) - Reforma Acuerdo 222-2020, Instructivo +2\|La Gaceta 36461]] del 2024-02-15 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 201-2024, 203-2024 |
 

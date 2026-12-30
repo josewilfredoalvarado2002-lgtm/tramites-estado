@@ -6,7 +6,7 @@ titulo: "ACUERDOEJECUTIVO 0603-2011"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32525
 gaceta_fecha: "2011-05-26"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32525 (2011-05-26)|La Gaceta 32525]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32525 (2011-05-26) - Asignación presupuestaria Bono Diez Mil +1|La Gaceta 32525]]"
 paginas: "A. 4 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110526-32525/download"
@@ -21,7 +21,7 @@ huella: "3c21520e5604d9e2"
 | Tipo de acto | Acuerdo |
 | Número | EJECUTIVO-0603-2011 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32525 (2011-05-26)\|La Gaceta 32525]] del 2011-05-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32525 (2011-05-26) - Asignación presupuestaria Bono Diez Mil +1\|La Gaceta 32525]] del 2011-05-26 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

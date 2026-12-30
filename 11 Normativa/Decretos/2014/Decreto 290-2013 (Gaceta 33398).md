@@ -6,7 +6,7 @@ titulo: "DECRETO No. 290-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33398
 gaceta_fecha: "2014-04-05"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33398 (2014-04-05)|La Gaceta 33398]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33398 (2014-04-05) - Ley del INJUPEMP +1|La Gaceta 33398]]"
 paginas: "A. 36 - 40"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140405-33398/download"
@@ -21,7 +21,7 @@ huella: "fd2a8535dad19d65"
 | Tipo de acto | Decreto |
 | Número | 290-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33398 (2014-04-05)\|La Gaceta 33398]] del 2014-04-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33398 (2014-04-05) - Ley del INJUPEMP +1\|La Gaceta 33398]] del 2014-04-05 |
 | Páginas | A. 36 - 40 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

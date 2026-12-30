@@ -6,7 +6,7 @@ titulo: "DECRETO No. 83-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35315
 gaceta_fecha: "2020-07-16"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35315 (2020-07-16)|La Gaceta 35315]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35315 (2020-07-16) - Reforma Ley de Auxilio al Sector Productivo +6|La Gaceta 35315]]"
 paginas: "A. 12 - 14"
 sumario: "Decretos Legislativos Nos. 60-2020, 83-2020, 86-2020,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200716-35315/download"
@@ -21,7 +21,7 @@ huella: "e54898503c1d3965"
 | Tipo de acto | Decreto |
 | Número | 83-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35315 (2020-07-16)\|La Gaceta 35315]] del 2020-07-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35315 (2020-07-16) - Reforma Ley de Auxilio al Sector Productivo +6\|La Gaceta 35315]] del 2020-07-16 |
 | Páginas | A. 12 - 14 |
 | Según el sumario de La Gaceta | Decretos Legislativos Nos. 60-2020, 83-2020, 86-2020, |
 

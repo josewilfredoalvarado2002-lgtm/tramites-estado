@@ -6,12 +6,12 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 35102
 gaceta_fecha: "2019-11-19"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35102 (2019-11-19)|La Gaceta 35102]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35102 (2019-11-19) - Reglamento de Servicios de la Fuerza Naval +3|La Gaceta 35102]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191119-35102/download"
-extraido: "2026-11-15"
-huella: "8f8cafc9c6ba1b59"
+extraido: "2026-12-28"
+huella: "ed57060afa41a55e"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,11 +21,13 @@ huella: "8f8cafc9c6ba1b59"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35102 (2019-11-19)\|La Gaceta 35102]] del 2019-11-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35102 (2019-11-19) - Reglamento de Servicios de la Fuerza Naval +3\|La Gaceta 35102]] del 2019-11-19 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
+
+Secretaría de Finanzas
 
 ACUERDO NÚMERO: 503-2019
 

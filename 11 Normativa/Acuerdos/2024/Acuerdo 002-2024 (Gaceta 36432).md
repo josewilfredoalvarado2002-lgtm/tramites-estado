@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 002-2024"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO"
 gaceta_numero: 36432
 gaceta_fecha: "2024-01-12"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36432 (2024-01-12)|La Gaceta 36432]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36432 (2024-01-12) - Ampliación contingente de jugo de naranja|La Gaceta 36432]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial No. 002-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240112-36432/download"
@@ -21,7 +21,7 @@ huella: "23e405902830f90f"
 | Tipo de acto | Acuerdo |
 | Número | 002-2024 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36432 (2024-01-12)\|La Gaceta 36432]] del 2024-01-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36432 (2024-01-12) - Ampliación contingente de jugo de naranja\|La Gaceta 36432]] del 2024-01-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 002-2024 |
 

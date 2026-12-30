@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 2469-2017"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36394
 gaceta_fecha: "2023-11-27"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36394 (2023-11-27)|La Gaceta 36394]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36394 (2023-11-27) - Personalidad jurídica agua Quebrada Negra|La Gaceta 36394]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación, Resolución No. 2469-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231127-36394/download"
@@ -21,7 +21,7 @@ huella: "a828f5afdc84db70"
 | Tipo de acto | Resolución |
 | Número | 2469-2017 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36394 (2023-11-27)\|La Gaceta 36394]] del 2023-11-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36394 (2023-11-27) - Personalidad jurídica agua Quebrada Negra\|La Gaceta 36394]] del 2023-11-27 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 2469-2017 |
 

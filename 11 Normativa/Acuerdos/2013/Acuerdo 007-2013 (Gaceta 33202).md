@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 007-2013"
 emisor: "Secretaría de Estado en el Despacho de Turismo"
 gaceta_numero: 33202
 gaceta_fecha: "2013-08-14"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33202 (2013-08-14)|La Gaceta 33202]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33202 (2013-08-14) - Préstamo BCIE 2116 +3|La Gaceta 33202]]"
 paginas: "A. 50 - 52"
 sumario: "Acuerdos Ejecutivos Nos.: 005-2013 y 007-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130814-33202/download"
@@ -21,7 +21,7 @@ huella: "fdeb004e3d1db321"
 | Tipo de acto | Acuerdo |
 | Número | 007-2013 |
 | Emisor | Secretaría de Estado en el Despacho de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33202 (2013-08-14)\|La Gaceta 33202]] del 2013-08-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33202 (2013-08-14) - Préstamo BCIE 2116 +3\|La Gaceta 33202]] del 2013-08-14 |
 | Páginas | A. 50 - 52 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 005-2013 y 007-2013. |
 

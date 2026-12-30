@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 078-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35603
 gaceta_fecha: "2021-05-19"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35603 (2021-05-19)|La Gaceta 35603]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35603 (2021-05-19) - Reglamento de Ejecución del Presupuesto +2|La Gaceta 35603]]"
 paginas: "A. 22 - 24"
 sumario: "Acuerdo Ministerial No. 078-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210519-35603/download"
@@ -21,7 +21,7 @@ huella: "f33cb44678927857"
 | Tipo de acto | Acuerdo |
 | Número | 078-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35603 (2021-05-19)\|La Gaceta 35603]] del 2021-05-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35603 (2021-05-19) - Reglamento de Ejecución del Presupuesto +2\|La Gaceta 35603]] del 2021-05-19 |
 | Páginas | A. 22 - 24 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 078-2021 |
 

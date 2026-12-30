@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 620-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36361
 gaceta_fecha: "2023-10-18"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36361 (2023-10-18)|La Gaceta 36361]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36361 (2023-10-18) - Dirección General de Urbanismo Municipal +1|La Gaceta 36361]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Número 620-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231018-36361/download"
@@ -21,7 +21,7 @@ huella: "5206b01fa6a84ab6"
 | Tipo de acto | Acuerdo |
 | Número | 620-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36361 (2023-10-18)\|La Gaceta 36361]] del 2023-10-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36361 (2023-10-18) - Dirección General de Urbanismo Municipal +1\|La Gaceta 36361]] del 2023-10-18 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Número 620-2023 |
 

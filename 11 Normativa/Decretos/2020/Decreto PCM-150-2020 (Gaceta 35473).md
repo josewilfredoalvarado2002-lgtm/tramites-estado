@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-150-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35473
 gaceta_fecha: "2020-12-30"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35473 (2020-12-30)|La Gaceta 35473]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35473 (2020-12-30) - Unidad del Centro Cívico Gubernamental +6|La Gaceta 35473]]"
 paginas: "A. 6 - 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201230-35473/download"
@@ -21,7 +21,7 @@ huella: "01754245be000107"
 | Tipo de acto | Decreto |
 | Número | PCM-150-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35473 (2020-12-30)\|La Gaceta 35473]] del 2020-12-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35473 (2020-12-30) - Unidad del Centro Cívico Gubernamental +6\|La Gaceta 35473]] del 2020-12-30 |
 | Páginas | A. 6 - 9 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

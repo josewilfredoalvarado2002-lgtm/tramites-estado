@@ -6,12 +6,12 @@ titulo: "ACUERDO No. 062-A"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34001
 gaceta_fecha: "2016-04-06"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34001 (2016-04-06)|La Gaceta 34001]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34001 (2016-04-06) - Ampliación de plazos, ejercicio 2015 +1|La Gaceta 34001]]"
 paginas: "A. 2 - 6"
 sumario: "Acuerdos Ministeriales Nos. 035-A-2016062-A."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160406-34001/download"
-extraido: "2026-11-15"
-huella: "68f51270c5a22a41"
+extraido: "2026-12-28"
+huella: "d682a4162b23e310"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 062-A
@@ -21,7 +21,7 @@ huella: "68f51270c5a22a41"
 | Tipo de acto | Acuerdo |
 | Número | 062-A |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34001 (2016-04-06)\|La Gaceta 34001]] del 2016-04-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34001 (2016-04-06) - Ampliación de plazos, ejercicio 2015 +1\|La Gaceta 34001]] del 2016-04-06 |
 | Páginas | A. 2 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 035-A-2016062-A. |
 
@@ -89,7 +89,19 @@ SECRETARIA
 
 6 A. 2016.
 
-Sección A Acuerdos y Leyes Sección B Avisos Legales Marcas de Fábrica 6.2/ Reivindicaciones:
+Sección A Acuerdos y Leyes Sección B Avisos Legales Marcas de Fábrica 1/ Solicitud: 49027-15 2/ Fecha de presentación: 18-12-2015 3/ Solicitud de registro de: MARCA DE SERVICIO A.- TITULAR 4/ Solicitante: NORMAN VLADIMIR RODRIGUEZ PAZ 4.1/ Domicilio: RESIDENCIAL AEROPUERTO, BLOQUE I, CASA No. 3, AVENIDA INDEPENDENCIA, TEGUCIGALPA, M.D.C.
+
+4.2/ Organizada bajo las Leyes de: HONDURAS B.- REGISTRO EXTRANJERO 5/ Registro Básico:
+
+5.1 Fecha:
+
+5.2 País de Origen:
+
+5.3 Código País:
+
+C.- ESPECIFICACIONES DE LA DENOMINACIÓN
+
+6/ Denominación y 6.1/ Distintivo: M PAÍS Y DISEÑO 6.2/ Reivindicaciones:
 
 7/ Clase Internacional: 45 8/ Protege y distingue:
 
@@ -150,6 +162,12 @@ Lo que se pone en conocimiento público para efectos de ley correspondiente. Art
 Abogado Franklin Omar López Santos Registrador(a) de la Propiedad Industrial 18 M., 6 y 22 A. 2016.
 
 ________ [1] Solicitud: 2015-047241 [2] Fecha de presentación: 07/12/2015 [3] Solicitud de registro de: MARCA DE FÁBRICA A.- TITULAR [4] Solicitante: PHILIP MORRIS BRANDS SÁRL [4.1] Domicilio: QUAI JEANRENAUD 3, 2000 NEUCHATEL, SUIZA [4.2] Organizada bajo las Leyes de: SUIZA B.- REGISTRO EXTRANJERO [5] Registro básico: NO TIENE OTROS REGISTROS C.- ESPECIFICACIONES DE LA DENOMINACIÓN [6] Denominación y [6.1] Distintivo: SMART - SEAL Y DISEÑO [7] Clase Internacional: 34 [8] Protege y distingue:
+
+Tabaco, en bruto o manufacturado; productos del tabaco, incluyendo puros, cigarros, cigarrillos, tabaco para enrollar sus propios cigarros, tabaco para pipa, tabaco para masticar, tabaco para inhalar, cigarrillos aromatizados (kretek); tabaco en polvo (snus); sucedáneos del tabaco (para uso no médico); cigarrillos electrónicos; productos de tabaco calentado; aparatos electrónicos para calentar cigarrillos o tabaco con el fin de liberar un aerosol con nicotina para inhalar, y sus partes; artículos para fumadores, papel para cigarrillos, cilindros para cigarrillos, filtros para cigarrillos, recipientes para tabaco, cajas para cigarrillos, ceniceros, pipas, aparatos de bolsillo para enrollar cigarrillos, encendedores, fósforos o cerillas.
+
+D.- APODERADO LEGAL
+
+[9] Nombre: Arturo Zacapa
 
 USO EXCLUSIVO DE LA OFICINA
 
@@ -234,6 +252,12 @@ LA CEIBA SAN PEDRO SULA CHOLUTECA
 La Ceiba, Atlántida, Salida a Puerto Cortés, Centro Comercial Choluteca, Choluteca, barrio Solares Nuevos, Ave. Colón, “Los Castaños”. barrio La Esperanza, calle edificio Pina, 2a. planta, Aptos.
 
 Teléfono: 25519910. principal, costado Oeste A-8 y A-9 del Campo AGACH Tel.: 443-4484 Tel.: 782-0881 La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus clientes el servicio en versión digital a nivel nacional e internacional en su página web www.lagaceta.hn Para mayor información llamar al Tel.: 2230-1339 o al correo: gacetadigitalhn@gmail.com Contamos con:
+
+1. Suscripción por seis meses Lps. 1,000.00
+
+2. Suscripción por 1 año Lps. 2,000.00
+
+3. Servicio de consulta en línea.
 
 ## Fuente
 

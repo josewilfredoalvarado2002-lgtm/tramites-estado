@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-007-2012"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32797
 gaceta_fecha: "2012-04-17"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32797 (2012-04-17)|La Gaceta 32797]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32797 (2012-04-17) - Importación agrícola por desabastecimiento|La Gaceta 32797]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número PCM-007-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120417-32797/download"
@@ -21,7 +21,7 @@ huella: "6ef24ac07e7d0ae4"
 | Tipo de acto | Decreto |
 | Número | PCM-007-2012 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32797 (2012-04-17)\|La Gaceta 32797]] del 2012-04-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32797 (2012-04-17) - Importación agrícola por desabastecimiento\|La Gaceta 32797]] del 2012-04-17 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-007-2012. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DEI-SG-038-2015"
 emisor: "Dirección Ejecutiva de Ingresos DEI"
 gaceta_numero: 33876
 gaceta_fecha: "2015-11-06"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33876 (2015-11-06)|La Gaceta 33876]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33876 (2015-11-06) - Clausura de la Comisión Nacional de Energía +6|La Gaceta 33876]]"
 paginas: "A. 25 - 36"
 sumario: "Acuerdo No. DEI-SG-038-2015 A.25-35"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151106-33876/download"
@@ -21,7 +21,7 @@ huella: "920aede80b92a675"
 | Tipo de acto | Acuerdo |
 | Número | DEI-SG-038-2015 |
 | Emisor | Dirección Ejecutiva de Ingresos DEI |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33876 (2015-11-06)\|La Gaceta 33876]] del 2015-11-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33876 (2015-11-06) - Clausura de la Comisión Nacional de Energía +6\|La Gaceta 33876]] del 2015-11-06 |
 | Páginas | A. 25 - 36 |
 | Según el sumario de La Gaceta | Acuerdo No. DEI-SG-038-2015 A.25-35 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 742-2010"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 32413
 gaceta_fecha: "2011-01-11"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32413 (2011-01-11)|La Gaceta 32413]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32413 (2011-01-11) - Escuelas de enseñanza agrícola|La Gaceta 32413]]"
 paginas: "A. 1 - 12"
 sumario: "SECRETARÍA DE AGRICULTURA Y GANADERÍA742-2010 Reglamento del Programa de Becas de la Secretaría de Agricultura y Ganadería."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110111-32413/download"
@@ -21,7 +21,7 @@ huella: "c3c7d55d898c03a9"
 | Tipo de acto | Acuerdo |
 | Número | 742-2010 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32413 (2011-01-11)\|La Gaceta 32413]] del 2011-01-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32413 (2011-01-11) - Escuelas de enseñanza agrícola\|La Gaceta 32413]] del 2011-01-11 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | SECRETARÍA DE AGRICULTURA Y GANADERÍA742-2010 Reglamento del Programa de Becas de la Secretaría de Agricultura y Ganadería. |
 

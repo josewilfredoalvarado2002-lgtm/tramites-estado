@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 301-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34831
 gaceta_fecha: "2018-12-28"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34831 (2018-12-28)|La Gaceta 34831]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34831 (2018-12-28) - Reglamento Ley de Patronatos +11|La Gaceta 34831]]"
 paginas: "A. 29 - 32"
 sumario: "Decreto No. 186-2018; SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdo número 301-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181228-34831/download"
@@ -21,7 +21,7 @@ huella: "9f7ecbc810084b2a"
 | Tipo de acto | Acuerdo |
 | Número | 301-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34831 (2018-12-28)\|La Gaceta 34831]] del 2018-12-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34831 (2018-12-28) - Reglamento Ley de Patronatos +11\|La Gaceta 34831]] del 2018-12-28 |
 | Páginas | A. 29 - 32 |
 | Según el sumario de La Gaceta | Decreto No. 186-2018; SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdo número 301-2018 |
 

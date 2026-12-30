@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33219
 gaceta_fecha: "2013-09-03"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33219 (2013-09-03)|La Gaceta 33219]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33219 (2013-09-03) - Personalidad jurídica agua Tierra Hueca|La Gaceta 33219]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130903-33219/download"
@@ -21,7 +21,7 @@ huella: "ddf8164a875d5956"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33219 (2013-09-03)\|La Gaceta 33219]] del 2013-09-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33219 (2013-09-03) - Personalidad jurídica agua Tierra Hueca\|La Gaceta 33219]] del 2013-09-03 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

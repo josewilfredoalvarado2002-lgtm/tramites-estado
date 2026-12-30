@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 464-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 37000
 gaceta_fecha: "2025-11-22"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37000 (2025-11-22)|La Gaceta 37000]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37000 (2025-11-22) - Personalidad jurídica agua La Florida|La Gaceta 37000]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 464-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251122-37000/download"
@@ -21,7 +21,7 @@ huella: "42e902608a83e688"
 | Tipo de acto | Resolución |
 | Número | 464-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37000 (2025-11-22)\|La Gaceta 37000]] del 2025-11-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37000 (2025-11-22) - Personalidad jurídica agua La Florida\|La Gaceta 37000]] del 2025-11-22 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 464-2025 |
 

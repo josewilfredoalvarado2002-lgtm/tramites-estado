@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 14/2022"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 36027
 gaceta_fecha: "2022-09-13"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36027 (2022-09-13)|La Gaceta 36027]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36027 (2022-09-13) - Reforma normativa del Mercado de Divisas +2|La Gaceta 36027]]"
 paginas: "A. 3 - 12"
 sumario: "Acuerdo No. 14/2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220913-36027/download"
@@ -21,7 +21,7 @@ huella: "1bf10ac8cea52dc4"
 | Tipo de acto | Acuerdo |
 | Número | 14/2022 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36027 (2022-09-13)\|La Gaceta 36027]] del 2022-09-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36027 (2022-09-13) - Reforma normativa del Mercado de Divisas +2\|La Gaceta 36027]] del 2022-09-13 |
 | Páginas | A. 3 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 14/2022 |
 

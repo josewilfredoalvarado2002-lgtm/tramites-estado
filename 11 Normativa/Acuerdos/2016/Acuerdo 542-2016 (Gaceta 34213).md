@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 542-2016"
 emisor: "SECRETARÍA DE DERECHOS HUMANOSJUSTICIA, GOBERNACIÓN YDESCENTRALIZACIÓN"
 gaceta_numero: 34213
 gaceta_fecha: "2016-12-15"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34213 (2016-12-15)|La Gaceta 34213]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34213 (2016-12-15) - Soporte técnico ORACLE del SAR +13|La Gaceta 34213]]"
 paginas: "A. 7 - 9"
 sumario: "Acuerdos Ministeriales Nos. 538-2016, 539-2016,540-2016, 541-2016, 542-2016, 543-2016, 544-2016, 545-2016, 546-2016, 547-2016, 548-2016y Acuerdo 568-2016.COMISIONADA PRESIDENCIAL ADMINISTRACIÓN TRIBUTARIA: Acuerdo Ejecutivo No. CPAT-095-2016; TRIBUNAL SUPREMO ELECTORAL: Resolución No. 062-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161215-34213/download"
@@ -21,7 +21,7 @@ huella: "4f0bc8a7de969a55"
 | Tipo de acto | Acuerdo |
 | Número | 542-2016 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOSJUSTICIA, GOBERNACIÓN YDESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34213 (2016-12-15)\|La Gaceta 34213]] del 2016-12-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34213 (2016-12-15) - Soporte técnico ORACLE del SAR +13\|La Gaceta 34213]] del 2016-12-15 |
 | Páginas | A. 7 - 9 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 538-2016, 539-2016,540-2016, 541-2016, 542-2016, 543-2016, 544-2016, 545-2016, 546-2016, 547-2016, 548-2016y Acuerdo 568-2016.COMISIONADA PRESIDENCIAL ADMINISTRACIÓN TRIBUTARIA: Acuerdo Ejecutivo No. CPAT-095-2016; TRIBUNAL SUPREMO ELECTORAL: Resolución No. 062-2016 |
 

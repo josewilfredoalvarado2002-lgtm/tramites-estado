@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34982
 gaceta_fecha: "2019-06-28"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34982 (2019-06-28)|La Gaceta 34982]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34982 (2019-06-28) - Acuerdo Marco de la Cadena de Papa +2|La Gaceta 34982]]"
 paginas: "A. 15 - 20"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190628-34982/download"
@@ -21,7 +21,7 @@ huella: "a90c0c8bbabf21d8"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34982 (2019-06-28)\|La Gaceta 34982]] del 2019-06-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34982 (2019-06-28) - Acuerdo Marco de la Cadena de Papa +2\|La Gaceta 34982]] del 2019-06-28 |
 | Páginas | A. 15 - 20 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

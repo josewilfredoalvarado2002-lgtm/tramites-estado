@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 224-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36442
 gaceta_fecha: "2024-01-24"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36442 (2024-01-24)|La Gaceta 36442]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36442 (2024-01-24) - Ascensos en el Cuerpo de Bomberos +14|La Gaceta 36442]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos Nos. 224-2023, 226-2023, 247-2023, 01-2024, 10-2024, 12-2024, 13-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240124-36442/download"
@@ -21,7 +21,7 @@ huella: "58c94c665acf1740"
 | Tipo de acto | Acuerdo |
 | Número | 224-2023 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36442 (2024-01-24)\|La Gaceta 36442]] del 2024-01-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36442 (2024-01-24) - Ascensos en el Cuerpo de Bomberos +14\|La Gaceta 36442]] del 2024-01-24 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 224-2023, 226-2023, 247-2023, 01-2024, 10-2024, 12-2024, 13-2024 |
 

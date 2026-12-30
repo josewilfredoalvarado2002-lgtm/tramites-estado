@@ -6,7 +6,7 @@ titulo: "DECRETO No. 25-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 34951
 gaceta_fecha: "2019-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34951 (2019-05-23)|La Gaceta 34951]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34951 (2019-05-23) - Supervisión de Hidroeléctrica Patuca III +8|La Gaceta 34951]]"
 paginas: "A. 1 - 22"
 sumario: "Decreto No. 25-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190523-34951/download"
@@ -21,7 +21,7 @@ huella: "43e863c1b9788372"
 | Tipo de acto | Decreto |
 | Número | 25-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34951 (2019-05-23)\|La Gaceta 34951]] del 2019-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34951 (2019-05-23) - Supervisión de Hidroeléctrica Patuca III +8\|La Gaceta 34951]] del 2019-05-23 |
 | Páginas | A. 1 - 22 |
 | Según el sumario de La Gaceta | Decreto No. 25-2019 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 032-SP-2018"
 emisor: "Secretaría de Estado de la Presidencia"
 gaceta_numero: 34720
 gaceta_fecha: "2018-08-16"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34720 (2018-08-16)|La Gaceta 34720]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34720 (2018-08-16) - Ampliación presupuestaria de la Presidencia +6|La Gaceta 34720]]"
 paginas: "A. 9"
 sumario: "Acuerdos Nos. 1, 2, 3 y 4.PODER LEGISLATIVO: Decreto No. 131-2017.SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo Número 032-SP-2018; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo No. 050-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180816-34720/download"
@@ -21,7 +21,7 @@ huella: "012f43f5ed141ee9"
 | Tipo de acto | Acuerdo |
 | Número | 032-SP-2018 |
 | Emisor | Secretaría de Estado de la Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34720 (2018-08-16)\|La Gaceta 34720]] del 2018-08-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34720 (2018-08-16) - Ampliación presupuestaria de la Presidencia +6\|La Gaceta 34720]] del 2018-08-16 |
 | Páginas | A. 9 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 1, 2, 3 y 4.PODER LEGISLATIVO: Decreto No. 131-2017.SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo Número 032-SP-2018; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo No. 050-2018 |
 

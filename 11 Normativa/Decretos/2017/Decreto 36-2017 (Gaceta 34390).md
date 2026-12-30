@@ -6,7 +6,7 @@ titulo: "DECRETO No. 36-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34390
 gaceta_fecha: "2017-07-14"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34390 (2017-07-14)|La Gaceta 34390]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34390 (2017-07-14) - Préstamo BID 3723-BL-HO +2|La Gaceta 34390]]"
 paginas: "A. 1 - 32"
 sumario: "Decreto No. 36-2017; SECRETARÍA DE AGRICULTURA Y GANADERÍA: Acuerdo No. 189-2017, 214-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170714-34390/download"
@@ -21,7 +21,7 @@ huella: "26a6f950897522d2"
 | Tipo de acto | Decreto |
 | Número | 36-2017 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34390 (2017-07-14)\|La Gaceta 34390]] del 2017-07-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34390 (2017-07-14) - Préstamo BID 3723-BL-HO +2\|La Gaceta 34390]] del 2017-07-14 |
 | Páginas | A. 1 - 32 |
 | Según el sumario de La Gaceta | Decreto No. 36-2017; SECRETARÍA DE AGRICULTURA Y GANADERÍA: Acuerdo No. 189-2017, 214-2017 |
 

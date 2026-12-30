@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 277-SE-2020"
 emisor: "Secretaría de Educación"
 gaceta_numero: 35306
 gaceta_fecha: "2020-07-07"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35306 (2020-07-07)|La Gaceta 35306]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35306 (2020-07-07) - Lineamientos de evaluación de aprendizajes (2)|La Gaceta 35306]]"
 paginas: "A. 1 - 10"
 sumario: "Acuerdos Nos. 277-SE-2020, 0281-SE-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200707-35306-2/download"
@@ -21,7 +21,7 @@ huella: "5fcf38150853f7b2"
 | Tipo de acto | Acuerdo |
 | Número | 277-SE-2020 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35306 (2020-07-07)\|La Gaceta 35306]] del 2020-07-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35306 (2020-07-07) - Lineamientos de evaluación de aprendizajes (2)\|La Gaceta 35306]] del 2020-07-07 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 277-SE-2020, 0281-SE-2020 |
 

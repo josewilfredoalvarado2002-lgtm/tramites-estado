@@ -6,7 +6,7 @@ titulo: "DECRETO No. 6-2023"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36204
 gaceta_fecha: "2023-04-15"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36204 (2023-04-15)|La Gaceta 36204]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36204 (2023-04-15) - Rehabilitación Puente Río Jocomico|La Gaceta 36204]]"
 paginas: "A. 1 - 332"
 sumario: "Decreto No. 6-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230415-36204/download"
@@ -21,7 +21,7 @@ huella: "10478be1adec50e1"
 | Tipo de acto | Decreto |
 | Número | 6-2023 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36204 (2023-04-15)\|La Gaceta 36204]] del 2023-04-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36204 (2023-04-15) - Rehabilitación Puente Río Jocomico\|La Gaceta 36204]] del 2023-04-15 |
 | Páginas | A. 1 - 332 |
 | Según el sumario de La Gaceta | Decreto No. 6-2023 |
 

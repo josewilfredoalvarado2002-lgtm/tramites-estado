@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 05"
 emisor: "Corte Suprema de Justicia"
 gaceta_numero: 32436
 gaceta_fecha: "2011-02-07"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32436 (2011-02-07)|La Gaceta 32436]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32436 (2011-02-07) - Reglamento Programa Empleo por Horas +1|La Gaceta 32436]]"
 paginas: "A. 1 - 8"
 sumario: "CORTE SUPREMA DE JUSTICIA05 Acuerda: Crear la Unidad de Archivos judiciales del Poder Judicial adscrito al Centro Electrónico de Documentación e Información Judicial (CEDIJ)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110207-32436/download"
@@ -21,7 +21,7 @@ huella: "8bba9a588eae52b5"
 | Tipo de acto | Acuerdo |
 | Número | 05 |
 | Emisor | Corte Suprema de Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32436 (2011-02-07)\|La Gaceta 32436]] del 2011-02-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32436 (2011-02-07) - Reglamento Programa Empleo por Horas +1\|La Gaceta 32436]] del 2011-02-07 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | CORTE SUPREMA DE JUSTICIA05 Acuerda: Crear la Unidad de Archivos judiciales del Poder Judicial adscrito al Centro Electrónico de Documentación e Información Judicial (CEDIJ). |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 159-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35888
 gaceta_fecha: "2022-04-01"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35888 (2022-04-01)|La Gaceta 35888]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35888 (2022-04-01) - Nombramiento de Comandante de Bomberos +1|La Gaceta 35888]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 159-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220401-35888/download"
@@ -21,7 +21,7 @@ huella: "6ce2fe29314de83c"
 | Tipo de acto | Acuerdo |
 | Número | 159-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35888 (2022-04-01)\|La Gaceta 35888]] del 2022-04-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35888 (2022-04-01) - Nombramiento de Comandante de Bomberos +1\|La Gaceta 35888]] del 2022-04-01 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 159-2022 |
 

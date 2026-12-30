@@ -6,7 +6,7 @@ titulo: "DECRETO No. 72-2018"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34826
 gaceta_fecha: "2018-12-21"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34826 (2018-12-21)|La Gaceta 34826]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34826 (2018-12-21) - Interpretación Ley del IPM, artículo 71 +5|La Gaceta 34826]]"
 paginas: "A. 1 - 9"
 sumario: "Decreto No. 72-2018, 111-2018, 1122018, 113-2018, 115-2018, 173-2018.SECRETARÍA DE FINANZAS: Acuerdo número: 840-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181221-34826/download"
@@ -21,7 +21,7 @@ huella: "effb7ee894f6a1d2"
 | Tipo de acto | Decreto |
 | Número | 72-2018 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34826 (2018-12-21)\|La Gaceta 34826]] del 2018-12-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34826 (2018-12-21) - Interpretación Ley del IPM, artículo 71 +5\|La Gaceta 34826]] del 2018-12-21 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Decreto No. 72-2018, 111-2018, 1122018, 113-2018, 115-2018, 173-2018.SECRETARÍA DE FINANZAS: Acuerdo número: 840-2018 |
 

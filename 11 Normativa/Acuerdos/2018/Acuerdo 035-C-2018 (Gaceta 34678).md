@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 035-C-2018"
 emisor: "Presidencia"
 gaceta_numero: 34678
 gaceta_fecha: "2018-06-28"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34678 (2018-06-28)|La Gaceta 34678]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34678 (2018-06-28) - Gastos de representación 2018 +7|La Gaceta 34678]]"
 paginas: "A. 10 - 11"
 sumario: "Acuerdos Ejecutivos números 035-B-2018,035-C-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180628-34678/download"
@@ -21,7 +21,7 @@ huella: "81912bec36857594"
 | Tipo de acto | Acuerdo |
 | Número | 035-C-2018 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34678 (2018-06-28)\|La Gaceta 34678]] del 2018-06-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34678 (2018-06-28) - Gastos de representación 2018 +7\|La Gaceta 34678]] del 2018-06-28 |
 | Páginas | A. 10 - 11 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 035-B-2018,035-C-2018 |
 

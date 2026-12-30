@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 386-2015"
 emisor: "DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 33768
 gaceta_fecha: "2015-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33768 (2015-06-29)|La Gaceta 33768]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33768 (2015-06-29) - Reglamento Consejo de Ministros Electrónico +3|La Gaceta 33768]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdo No. 386-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150629-33768/download"
@@ -21,7 +21,7 @@ huella: "d785f65dfa0e80f5"
 | Tipo de acto | Acuerdo |
 | Número | 386-2015 |
 | Emisor | DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33768 (2015-06-29)\|La Gaceta 33768]] del 2015-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33768 (2015-06-29) - Reglamento Consejo de Ministros Electrónico +3\|La Gaceta 33768]] del 2015-06-29 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdo No. 386-2015. |
 
