@@ -7,11 +7,11 @@ emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 35355
 gaceta_fecha: "2020-08-27"
 gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35355 (2020-08-27) - Cancelación de Director de INVEST-H +5|La Gaceta 35355]]"
-paginas: "A. 5 - 8"
-sumario: "No consta en la fuente"
-url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200828-35356/download"
-extraido: "2026-12-28"
-huella: "46225b7c70087e75"
+paginas: "A. 5 - 7"
+sumario: "Acuerdo Ejecutivo No. CG-002-2020"
+url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200827-35355/viewdocument/1930"
+extraido: "2026-12-30"
+huella: "0d2d1a96c0015432"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO No. CG-002-2020
@@ -22,8 +22,8 @@ huella: "46225b7c70087e75"
 | Número | CG-002-2020 |
 | Emisor | Secretaría de Defensa Nacional |
 | Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35355 (2020-08-27) - Cancelación de Director de INVEST-H +5\|La Gaceta 35355]] del 2020-08-27 |
-| Páginas | A. 5 - 8 |
-| Según el sumario de La Gaceta | No consta en la fuente |
+| Páginas | A. 5 - 7 |
+| Según el sumario de La Gaceta | Acuerdo Ejecutivo No. CG-002-2020 |
 
 ## Texto
 
@@ -77,29 +77,9 @@ GENERAL (R) FREDY SANTIAGO DIAZ ZELAYA.
 
 SECRETARIO DE ESTADO EN EL DESPACHO DE DEFENSA NACIONAL
 
-Avance Próxima Edición
-
-\1) ACUERDA: PRIMERO: Habilitar la emisión de licencia automática, para la importación de cebolla bajo los incisos arancelarios 0703.10.11.00; 0703.10.12.00; y 0703.10.13.00 del Arancel Centroamericano de Importación (ACI) para el mes de Septiembre 2020, cuya vigencia será a partir de la fecha de emisión de la licencia hasta el 30 de septiembre del 2020.
-
-CENTROS DE DISTRIBUCIÓN:
-
-TEGUCIGALPA
-
-Col. Miraflores Sur, Centro Cívico Gubernamental, contiguo al Poder Judicial.
-
-SAN PEDRO SULA
-
-Salida a Puerto Cortés, Centro Comercial, “Los Castaños”, Teléfono:
-
-2552-2699.
-
-La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus clientes el servicio en versión digital a nivel nacional e internacional en su página web www.lagaceta.hn Para mayor información llamar al Tel.: 2230-1339 o al correo: gacetadigitalhn@gmail.com Contamos con:
-
-• Servicio de consulta en línea.
-
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 35355 del 2020-08-27, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20200828-35356/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 35355 del 2020-08-27, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20200827-35355/viewdocument/1930. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

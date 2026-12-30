@@ -7,10 +7,10 @@ paginas_seccion_b: 24
 actos: 1
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170515-34338/download"
 url_detalle: "https://enag.gob.hn/index.php/gaceta-digital/2017/mayo/20170515-34338"
-extraido: "2026-12-28"
-cotejo: "pendiente"
-cotejo_detalle: "Texto corregido según el PDF: 1 notas de acto, 1087 palabras recuperadas. Pendiente: 28 páginas del PDF son imagen y su texto viene de reconocimiento óptico."
-cotejo_fecha: "2026-12-28"
+extraido: "2026-12-30"
+cotejo: "corregida"
+cotejo_detalle: "28 páginas del PDF son imagen y su texto viene de reconocimiento óptico. Texto corregido según el PDF: 1 notas de acto, 129 palabras recuperadas."
+cotejo_fecha: "2026-12-30"
 ---
 <!-- portal:inicio -->
 # La Gaceta No. 34338 del 2017-05-15
@@ -23,7 +23,7 @@ cotejo_fecha: "2026-12-28"
 
 ## Actos de la Sección A
 
-- [[11 Normativa/Acuerdos/2017/Acuerdo 148-2017 (Gaceta 34338)|Otros actos]] (A. 1 - 4)
+- [[11 Normativa/Acuerdos/2017/Acuerdo 148-2017 (Gaceta 34338)|ACUERDO No. 148-2017]] (A. 1 - 3)
 
 La Sección B (Avisos Legales) no se copia.
 

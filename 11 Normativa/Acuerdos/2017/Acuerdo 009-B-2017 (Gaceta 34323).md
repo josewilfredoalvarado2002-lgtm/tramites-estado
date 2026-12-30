@@ -7,11 +7,11 @@ emisor: "Presidencia de la República"
 gaceta_numero: 34323
 gaceta_fecha: "2017-04-26"
 gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34323 (2017-04-26) - Préstamo BCIE 2098 +2|La Gaceta 34323]]"
-paginas: "A. 1 - 3"
+paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo número 009-B-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170426-34323/download"
-extraido: "2026-12-28"
-huella: "af7dd0b2fa9105dd"
+extraido: "2026-12-30"
+huella: "9a4cbcde458427b0"
 aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---
 <!-- portal:inicio -->
@@ -23,7 +23,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Número | 009-B-2017 |
 | Emisor | Presidencia de la República |
 | Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34323 (2017-04-26) - Préstamo BCIE 2098 +2\|La Gaceta 34323]] del 2017-04-26 |
-| Páginas | A. 1 - 3 |
+| Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 009-B-2017 |
 
 > [!warning] El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo.
@@ -38,13 +38,9 @@ CONSIDERANDO: Que para otros funcionarios del Poder Ejecutivo, la autorización 
 
 CONSIDERANDO: Que según Acuerdo Ejecutivo Número 031-2015 de fecha 01 de junio de 2015, el Presidente de la República, ciudadano JUAN ORLANDO HERNÁNDEZ ALVARADO, delegó la facultad de firmar los Acuerdos de Gastos de Representación de Funcionarios, en el Secretario de Estado Coordinador General de Gobierno, JORGE RAMÓN HERNÁNDEZ ALCERRO.
 
-No. 34,323 La Gaceta
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 26 DE ABRIL DEL 2017
-
 POR TANTO:
 
-En aplicación de loestablecido enlos Artículos 245 numeral
+En aplicación de lo establecido en los Artículos 245 numeral
 
 \11) de la Constitución de la República; 113 reformado mediante Decreto Legislativo Número 266-2013, 115 de la Ley General de la Administración Pública; 28 de las Disposiciones Generales del Presupuesto de Ingresos y Egresos de la República, para el ejercicio Fiscal del año 2017, contenida en el Decreto No. 171-2016; publicado en “La Gaceta”, Diario Oficial de la República de Honduras en fecha 27 de diciembre de 2016 y Acuerdo Ejecutivo No. 031-2015.
 
@@ -64,7 +60,7 @@ Dado en la ciudad de Tegucigalpa, municipio del Distrito Central, a los veintici
 
 COMUNÍQUESE Y PUBLÍQUESE.
 
-JORGE RAMÓN HERNÁNDEZ ALCERRO SECRETARIO DE ESTADO COORDINADOR GENERAL DE GOBIERNO por delegación del Presidente de la República Acuerdo Ejecutivo No. 031-2015, publicado en el Diario Oficial La Gaceta en fecha 25 de noviembre de 2015 REINALDO ANTONIO SÁNCHEZ RIVERA Secretario de Estado Secretaría de la Presidencia REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 26 DE ABRIL DEL 2017
+JORGE RAMÓN HERNÁNDEZ ALCERRO SECRETARIO DE ESTADO COORDINADOR GENERAL DE GOBIERNO por delegación del Presidente de la República Acuerdo Ejecutivo No. 031-2015, publicado en el Diario Oficial La Gaceta en fecha 25 de noviembre de 2015 REINALDO ANTONIO SÁNCHEZ RIVERA Secretario de Estado Secretaría de la Presidencia
 
 ## Fuente
 

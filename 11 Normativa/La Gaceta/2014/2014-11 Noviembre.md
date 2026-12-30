@@ -30,7 +30,7 @@ tipo: "normativa_mes"
 | 2014-11-07 | [[11 Normativa/La Gaceta/2014/La Gaceta 33575 (2014-11-07) - Recapitalización del Banco Central +1\|La Gaceta 33575]] | 2 |
 | 2014-11-06 | [[11 Normativa/La Gaceta/2014/La Gaceta 33574 (2014-11-06) - Prórroga de veda de portación de armas\|La Gaceta 33574]] | 1 |
 | 2014-11-05 | [[11 Normativa/La Gaceta/2014/La Gaceta 33573 (2014-11-05) - Reglamento de Multas Forestales +2\|La Gaceta 33573]] | 3 |
-| 2014-11-04 | [[11 Normativa/La Gaceta/2014/La Gaceta 33572 (2014-11-04) - Sin texto extraído\|La Gaceta 33572]] | 0 |
-| 2014-11-03 | [[11 Normativa/La Gaceta/2014/La Gaceta 33571 (2014-11-03) - Sin texto extraído\|La Gaceta 33571]] | 0 |
-| 2014-11-01 | [[11 Normativa/La Gaceta/2014/La Gaceta 33570 (2014-11-01) - Sin texto extraído\|La Gaceta 33570]] | 0 |
+| 2014-11-04 | [[11 Normativa/La Gaceta/2014/La Gaceta 33572 (2014-11-04) - Personalidad agua San José, El Negrito\|La Gaceta 33572]] | 1 |
+| 2014-11-03 | [[11 Normativa/La Gaceta/2014/La Gaceta 33571 (2014-11-03) - Personalidad agua El Limón, Yoro\|La Gaceta 33571]] | 1 |
+| 2014-11-01 | [[11 Normativa/La Gaceta/2014/La Gaceta 33570 (2014-11-01) - Personalidad jurídica de la CCICHCA\|La Gaceta 33570]] | 1 |
 <!-- portal:fin -->

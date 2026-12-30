@@ -26,13 +26,13 @@ tipo: "normativa_mes"
 | 2021-02-12 | [[11 Normativa/La Gaceta/2021/La Gaceta 35514 (2021-02-12) - Reforma Decreto PCM-142-2020 +1\|La Gaceta 35514]] | 2 |
 | 2021-02-11 | [[11 Normativa/La Gaceta/2021/La Gaceta 35513 (2021-02-11) - Delegación en asesora legal +1\|La Gaceta 35513]] | 2 |
 | 2021-02-10 | [[11 Normativa/La Gaceta/2021/La Gaceta 35512 (2021-02-10) - Reforma Régimen de Carrera del SAR\|La Gaceta 35512]] | 1 |
-| 2021-02-09 | [[11 Normativa/La Gaceta/2021/La Gaceta 35511 (2021-02-09) - Sin texto extraído\|La Gaceta 35511]] | 0 |
-| 2021-02-08 | [[11 Normativa/La Gaceta/2021/La Gaceta 35510 (2021-02-08) - Sin texto extraído\|La Gaceta 35510]] | 0 |
-| 2021-02-07 | [[11 Normativa/La Gaceta/2021/La Gaceta 35509 (2021-02-07) - Sin texto extraído\|La Gaceta 35509]] | 0 |
-| 2021-02-06 | [[11 Normativa/La Gaceta/2021/La Gaceta 35508 (2021-02-06) - Sin texto extraído\|La Gaceta 35508]] | 0 |
-| 2021-02-05 | [[11 Normativa/La Gaceta/2021/La Gaceta 35507 (2021-02-05) - Sin texto extraído\|La Gaceta 35507]] | 0 |
-| 2021-02-04 | [[11 Normativa/La Gaceta/2021/La Gaceta 35506 (2021-02-04) - Sin texto extraído\|La Gaceta 35506]] | 0 |
-| 2021-02-03 | [[11 Normativa/La Gaceta/2021/La Gaceta 35505 (2021-02-03) - Sin texto extraído\|La Gaceta 35505]] | 0 |
-| 2021-02-02 | [[11 Normativa/La Gaceta/2021/La Gaceta 35504 (2021-02-02) - Sin texto extraído\|La Gaceta 35504]] | 0 |
-| 2021-02-01 | [[11 Normativa/La Gaceta/2021/La Gaceta 35503 (2021-02-01) - Sin texto extraído\|La Gaceta 35503]] | 0 |
+| 2021-02-09 | [[11 Normativa/La Gaceta/2021/La Gaceta 35511 (2021-02-09) - Estrategia Nacional de Estufas Mejoradas +4\|La Gaceta 35511]] | 5 |
+| 2021-02-08 | [[11 Normativa/La Gaceta/2021/La Gaceta 35510 (2021-02-08) - Reglamento de Estudiantes del CETEP +1\|La Gaceta 35510]] | 2 |
+| 2021-02-07 | [[11 Normativa/La Gaceta/2021/La Gaceta 35509 (2021-02-07) - Prórroga de restricciones, COVID-19\|La Gaceta 35509]] | 1 |
+| 2021-02-06 | [[11 Normativa/La Gaceta/2021/La Gaceta 35508 (2021-02-06) - Personalidad agua El Naranjo, La Paz +1\|La Gaceta 35508]] | 2 |
+| 2021-02-05 | [[11 Normativa/La Gaceta/2021/La Gaceta 35507 (2021-02-05) - Prórroga Reglamento Transporte Terrestre +3\|La Gaceta 35507]] | 4 |
+| 2021-02-04 | [[11 Normativa/La Gaceta/2021/La Gaceta 35506 (2021-02-04) - Exoneración de multas de licencias 2020 +4\|La Gaceta 35506]] | 5 |
+| 2021-02-03 | [[11 Normativa/La Gaceta/2021/La Gaceta 35505 (2021-02-03) - Ley de eventos adversos, vacuna COVID-19 +3\|La Gaceta 35505]] | 4 |
+| 2021-02-02 | [[11 Normativa/La Gaceta/2021/La Gaceta 35504 (2021-02-02) - Reglamento Guardia de Honor Presidencial +1\|La Gaceta 35504]] | 2 |
+| 2021-02-01 | [[11 Normativa/La Gaceta/2021/La Gaceta 35503 (2021-02-01) - Emisión de Bonos y Letras GDH +4\|La Gaceta 35503]] | 5 |
 <!-- portal:fin -->

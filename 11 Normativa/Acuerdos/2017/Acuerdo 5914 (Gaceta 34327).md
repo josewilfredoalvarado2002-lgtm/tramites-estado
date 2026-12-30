@@ -7,11 +7,11 @@ emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 34327
 gaceta_fecha: "2017-05-02"
 gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34327 (2017-05-02) - Listado Nacional de Medicamentos|La Gaceta 34327]]"
-paginas: "A. 1 - 68"
+paginas: "A. 1 - 67"
 sumario: "Acuerdo No.5914"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170502-34327/download"
-extraido: "2026-12-28"
-huella: "1e0f9e8469d8ff13"
+extraido: "2026-12-30"
+huella: "96b27aafd572e944"
 aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---
 <!-- portal:inicio -->
@@ -23,7 +23,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Número | 5914 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
 | Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34327 (2017-05-02) - Listado Nacional de Medicamentos\|La Gaceta 34327]] del 2017-05-02 |
-| Páginas | A. 1 - 68 |
+| Páginas | A. 1 - 67 |
 | Según el sumario de La Gaceta | Acuerdo No.5914 |
 
 > [!warning] El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo.
@@ -32,7 +32,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 
 Tegucigalpa, M.D.C., 27 de diciembre de 2016 LA SECRETARIA DE ESTADO EN EL DESPACHO DE SALUD En uso de las facultades delegadas por el señor Presidente Constitucional de la República de Honduras, mediante Decreto Ejecutivo 09-2014 y de conformidad con los artículos 145, 146 de la Constitución de la República de Honduras; 145 y 151 del Código de Salud.
 
-CONSIDERANDO: Quees atribución de la Secretaría de Estado en el Despacho de Salud, la formulación, coordinación, ejecución y evaluación de las políticas relacionadas con la protección, promoción o fomento, prevención, preservación, restitución o recuperación y rehabilitación de la salud de la población.
+CONSIDERANDO: Que es atribución de la Secretaría de Estado en el Despacho de Salud, la formulación, coordinación, ejecución y evaluación de las políticas relacionadas con la protección, promoción o fomento, prevención, preservación, restitución o recuperación y rehabilitación de la salud de la población.
 
 CONSIDERANDO: Que siendo los medicamentos, insumos críticos en la prestación de servicios de salud porque ayudan a salvar vidas y mejoran o mantienen la salud de la población, además tienen un impacto económico importante en los recursos del sector salud.
 
@@ -40,13 +40,9 @@ CONSIDERANDO: Que mediante Acuerdo Ministerial No. 300 de fecha 03 de marzo del 
 
 CONSIDERANDO: Que el LISTADO NACIONAL DE MEDICAMENTOS ESENCIALES, constituye la lista oficial de medicamentos de la SECRETARÍA DE ESTADO EN EL DESPACHO DE SALUD, siendo un documento normativo que regula la prescripción, dispensación, adquisición y utilización de medicamentos en los diferentes Niveles de Atención de manera general y respondiendo a las necesidades del nivel local.
 
-No. 34,327 La Gaceta
+CONSIDERANDO: Que algunos medicamentos del LISTADO NACIONAL DE MEDICAMENTOS ESENCIALES, procede realizárseles una modificación, en virtud que su presentación o concentración, no es disponible o ya no está sujeta de comercialización en el país y siendo que mediante Acuerdo Ministerial No. 4006 de fecha 16 de noviembre de 2015 y Acuerdo Ministerial No 3224 de fecha 13 de septiembre de 2016, la SECRETARÍA DE SALUD, aprobó la nueva Categorización y Tipificación de Establecimientos de Salud de Segundo y Primer Nivel de Atención respectivamente en el marco del Modelo Nacional de Salud.
 
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017
-
-CONSIDERANDO: Que algunos medicamentos del LISTADO NACIONAL DE MEDICAMENTOS ESENCIALES, procede realizárseles una modificación, en virtud que su presentación o concentración, noes disponible o ya no está sujeta de comercialización en el país y siendo que mediante Acuerdo Ministerial No. 4006 de fecha 16 de noviembre de 2015 y Acuerdo Ministerial No 3224 de fecha 13 de septiembre de 2016, la SECRETARÍA DE SALUD, aprobó la nueva Categorización y Tipificación de Establecimientos de Salud de Segundo y Primer Nivel de Atención respectivamente en el marco del Modelo Nacional de Salud.
-
-CONSIDERANDO: Que el artículo 123 reformado de la Ley de Procedimiento Administrativo, faculta a la Secretaría de Estado a realizar la modificación de algunos medicamentosqueformanpartedel LISTADONACIONAL DE MEDICAMENTOS ESENCIALES, EN ARAS DEL MEJORAMIENTO O MANTENIMIENTO DE LA SALUD DE LA POBLACIÓN.
+CONSIDERANDO: Que el artículo 123 reformado de la Ley de Procedimiento Administrativo, faculta a la Secretaría de Estado a realizar la modificación de algunos medicamentos que forman parte del LISTADO NACIONAL DE MEDICAMENTOS ESENCIALES, EN ARAS DEL MEJORAMIENTO O MANTENIMIENTO DE LA SALUD DE LA POBLACIÓN.
 
 CONSIDERANDO: Que son funciones de los Secretarios de Estado, orientar, dirigir, coordinar, supervisar y controlar las actividades de sus respectivos Despachos, a través de actos administrativos que adoptarán la forma de Acuerdos, Resoluciones y Providencias.
 
@@ -62,1363 +58,805 @@ PRIMERO: DEJAR SIN VALOR NI EFECTO EL LISTADO NACIONAL DE MEDICAMENTOS ESENCIALE
 
 300, DEFECHA 03 DEMARZO DEL 2015, PUBLICADO MEDIANTE EL DIARIO OFICIAL DE LA REPÚBLICA DE HONDURAS “LA GACETA” DE FECHA 27 DE MAYO DEL 2015 NO. 33,740, NUMERAL CUARTO.
 
-SEGUNDO: MODIFICAR EN EL LISTADO NACIONAL DE MEDICAMENTOS ESENCIALES, EL CÓDIGO ATC, NOMBRE, UNIDAD DE PRESENTACIÓN, DESCRIPCIÓN Y NIVEL DE ATENCIÓN, ESTIPULADOS EN EL NUMERAL CUARTO DEL ACUERDO MINISTERIALNO. 300, DEFECHA03 DEMARZO DEL 2015, PUBLICADO MEDIANTE EL DIARIO OFICIAL DE LA REPÚBLICA DE HONDURAS “LA GACETA” DE FECHA 27 DE MAYO DEL 2015 NO.33,740; EL QUE SE SUSTITUIRÁ POR EL SIGUIENTE LISTADO DE MEDICAMENTOS:
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 LISTADO NACIONAL DE MEDICAMENTOS ESENCIALES (LNME). Revisión 2016 Unidad de No | Código ATC Nombre del medicamento Presentación A:TRACTO ALIMENTARIO Y METABOLISMO 1 | ADIAAO! FLUORURO de sodio 1 mg TAB 2 | ADIABO NISTATINA 100.000 Ul/ml FCO Nivel de Descripción 0 Observaciones Atención CISP HB Tableta de Img de Fluoruro de sodio, en blister o firas.
-
-Administración: oral Suspensión oral de Nistatina 100,000 Ulíml. Frasco gotero dosificador protegido de la VAPS CISP HB HG HESP | Luz de 30ml. Administración: oral y fOpica.
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de Presentación No | Código ATC Nombre del medicamento No. 34,327 Nivel de Atención Descripción Observaciones 3 A02AB10 | HIDROXIDO DE ALUMINIO FCO Suspensión oral .Cada 5 ml UAPS 185-200mg + HIDROXIDO DE de suspensión contienen CIS P HB MAGNESIO 200 mg/5ml 185 hasta 200mg de HG Hidróxido de aluminio + 200 | RESP | mg de Hidróxido de HSPIQ magnesio. Frasco resistente a la luz de 120-240ml.
-
-Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: oral.
-
-4 | A02BA0202 | RANITIDINA (clorhidrato) 150 TAB Tableta recubierta de 150mg | UAPS mg de Ranitidina (clorhidrato). | CIS P HB En blíster o tiras resistente a | HG la luz. Administración: oral. | HESP | 5 | A02BA0200 | RANITIDINA (clorhidato) AMP Solución inyectable de PHB HG 25mg/ml 25mg/ml de Ranitidina HESP | (clorhidrato) .Ampolla HPSIQ resistente a la luz de 2ml.
-
-Administración: IV,IM 6 | A02BA0201 | RANITIDINA (clorhidrato) 75 FCO Suspensión oral. Cada 5ml | CIS P HB mg/5ml de suspensión contienen HG 75mg de Ranitidina HESP | (clorhidrato) (75mg/ 5ml. En frasco de 120 ml.
-
-Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: oral 7 | A02BC0101 | OMEPRAZOL 40mg VIAL Polvo estéril para reconstituir | P HB HG a solución inyectable de HESP | Omeprazol 40mg. En vial.
-
-Administración: IV 8 | A02BC0100 | OMEPRAZOL 20mg CAP Capsula de 20mg de P HB HG Omeprazol. En blíster o tira. | HESP | Administración: oral.
-
-9 A02BC05 | ESOMEPRAZOL 10mg SOB Gránulos para reconstituira | HG Medicamento de lista suspensión oral con 10 mg | HESP complementaria: para uso de Esomeprazol. En sobre laminado y herméticamente sellado. Administración:Oral. exclusivo del servicio de gastroenterología pediátrica o pediatría para Helycobacter pylori.
-
-10 AO3BA01 | ATROPINA (sulfato) 1mg/1ml. AMP Solución inyectable de UAPS En el caso de UVAPS, CIS y 1mg/ml de atropina (sulfato). | CIS P HB | HPISQ, es de uso exclusivo En ampolla resistente a la HG para equipo de emergencia. luz de 1ml. Administración: | HESP | IM, IV, SC. HPSIQ 11 | A03BA0300 | HIOSCINA (butilbromuro) 10mg TAB Tableta de 10mg de UAPS Hioscina (butilbromuro). En | CISP HB blíster o tira resistente a la HG luz. Administración: oral. HESP | A REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de No. 34,327 Nivel de No | Código ATC Nombre del medicamento o Descripción => Observaciones Presentación Atención HPSIQ 12 | A03BA0301 | HIOSCINA (butilbromuro) AMP/VIAL | Solución inyectable de P HB HG 20mg/ml 20mg/ml de Hioscina HESP | (butilbromuro). En ampolla o | HSIPQ vial resistente a la luz de 1ml Administración: IV IM 13 | AO03FA0101 | METOCLOPRAMIDA 10 mg TAB Tableta de 10mg de CIS P HB | Uso con precaución en Metoclopramida. En blister o | HG menores de 18 años. tira. Administración: oral HESPI | Contraindicado en menores HSIPQ | de 2 años.
-
-14 | A03FA0100 | METOCLOPRAMIDA 5 mg/ml AMP/VIAL — | Solución inyectable de CIS P HB | Uso con precaución en ONDANSETRON (clorhidrato) 2mg/ml AMP/VIAL AD4AAO1 16 | A04AD12 CAP APREPITANT 125mg A06AD11 LACTULOSA 10 g/15 ml 5mg/ml de Metoclopramida. | HG menores de 18 años.
-
-Ampolla o vial resistente ala | HESP | | Contraindicado en menores luz de 2ml. Administración: | HPSIQ | de 2 años.
-
-IM, IV.
-
-Solución inyectable 2 mg/ml de Ondansetron (clorhidrato) en ampolla o vial resistente a la luz de 4 ml.
-
-Administración: IV,IM Cápsulas de Aprepitant en set de tres cápsulas: una de 125mg + 2 cápsulas de 80mg. En blister.
-
-Administración: oral
-
-HESP
-
-Medicamento de lista complementaria.
-
-Suspensión oral de 109/15ml de Lactulosa. Frasco resistente a la luz de 200-240ml. Administración: oral.
-
-HESP |
-
-18 | A06AG0101 | FOSFATO (Sódico Monobásica) FCO Solución con 19g de fosfato | P HB HG 19y + FOSFATO (sódico (sódico monobásico) + 7g de | HESP | dibásico) 7g fosfato (sódico dibásico) (Enema evacuante) en frasco con aplicador, de 120-240ml. Administración: rectal 19 | A06AGO100 | FOSFATO (Sódico Monobásica) FCO Solución con 16g de fosfato | P HB HG 16g + FOSFATO — (sódico (sódico monobásico) + 6g de | HESP | dibásico) 6g fosfato (sódico dibásico) (Enema evacuante) en frasco con aplicador de 66ml. Administración: rectal HAM REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de No. 34,327 Nivel de:
-
-Observaciones Nombre del medicamento Descripción Código ATC Presentación Atención AO7AA06 | PAROMOMICINA 750mg Solución inyectable de P HB HG | Medicamento de lista complementaria 750mg de Paromomicina (sulfato). En vial.
-
-Administración: IM AO7BA01 | CARBON ACTIVADO 50y Polvo para reconstituir a A0O/CAOO | SALES DE REHIDRATACION ORAL, 20.5 g/ L, POLVO (Formula OMS) 23 | AT0ABO1 | INSULINA CRISTALINA 100 VIAL Ul/ml A10ACO01 INSULINA ISOFANICA HUMANA NPH 100 Ul/ml A10BA02 | METFORMINA (clorhidrato) 850 UAPS CISP HB HG HESP | HPSIQ solución oral de carbón activado. Envase protegido de la luz con 50 gramos.
-
-Administración: oral.
-
-UAPS CISP HB
-
-HG
-
-HESP | HPSIQ
-
-Polvo para reconstituir a solución oral en 1 litro de agua. Sobre laminado, herméticamente sellado.
-
-(Fórmula OMS) Glucosa: 75 mEq/L Sodio: 75 mEq o mmol/L Cloro: 65 mEq o mmol/L Potasio: 20 mEq o mmol/L Citrato: 10 mmol/L Osmolaridad: 245 mOsm/L Glucosa: 13,59/L Cloruro sodico:2,6 g/L Cloruro potasico:1,5g/L Citrato trisodicodihidratado:
-
-2,9 g/L Administración: oral.
-
-Solución Inyectable estéril de insulina cristalina P HB HG HESP | 100Ul/ml en vial de 10 ml.
-
-Administración: IM,IV, SC CIS P HB | En el caso del CIS, Suspensión inyectable de Insulina Isofánica Humana HG exclusivo para seguimiento HESP | | de pacientes diabéticos compensados.
-
-NPH 100Ul/ml en vial de 10ml. Administración: SC Tableta recubierta de 850mg | UAPS En el caso de AUPS y CIS, CIS P HB | solamente para seguimiento HG y control, no para pacientes HESP nuevos o no controlados. mg de Metformina (clorhidrato) en blíster o tiras.
-
-Administración: oral.
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de Presentación No | Código ATC Nombre del medicamento A10BB01 GLIBENCLAMIDA 5 mg A11AA0300 MULTIVITAMINAS PRENATALES TAB/CAP 28 A11AA0301 MULTIVITAMINAS ADULTOS TAB/CAP 29 A11AA0302 MULTIVITAMINAS PEDIATRICAS FCO No. 34,327 Nivel de Atención Descripción Observaciones En el caso de AUPS y CIS, solamente para seguimiento y control, no para pacientes nuevos o no controlados.
-
-UAPS CIS P HB
-
-HG Tableta de 5 mg de Glibenclamida, en blíster o tira. Administración: oral HESP Tableta o cápsula en blister o tira resistente a la luz.
-
-Administración: oral.
-
-UAPS CIS P HB
-
-HG
-
-HESP
-
-Cada tableta o cápsula debe contener al menos:
-
-Hierro (como sulfato o fumarato): 60 mg Ácido fólico 400ug hasta 500ug Puede contener: calcio, flúor y otras vitaminas y minerales.
-
-Tableta de multivitaminas, en blíster o tira resistente a la luz, administración: oral.
-
-Cada tableta o cápsula debe contener al menos:
-
-UAPS CISP HB
-
-HG Tiamina (clorhidrato): 1.0 a
-
-10.0 mg Riboflavina (vit. B2): 1.0 a
-
-10.0 mg Piridoxina (vit. B6): 2.0 a 5.0 mg Cianocobalamina (vit. B12):
-
-3.0 a 5.0 ug Retinol (vit. A): 2,000 a 10,000 Ul Vitamina C (ácido ascórbico): 30 a 90 mg Vitamina D Solución Oral en frasco gotero de 120ml protegido de la luz. Cada frasco debe contener al menos la siguiente composición:
-
-Vitamina A: 1250 a 3750 Ul Vitamina D: 200 a 600 Ul UAPS CIS P HB HG ES REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de Presentación No Código ATC Nombre del medicamento MULTIVITAMINAS para infusión parenteral en pediatría.
-
-30
-
-A11AA0303 VIAL
-
-31
-
-A11AA0304
-
-MULTIVITAMINAS para infusión parenteral en adultos.
-
-VIAL
-
-No. 34,327 Nivel de Atención Descripción Observaciones Vitamina E: 5a 15 Ul Vitamina C: 20 a 60 mg Tiamina: 1 a 33 mg Riboflavina: 0.4 a 1.2 mg Piridoxina: 0.35 a 3.3 mg Cianocobalamina: 4.5 ug Nicotinamida: 4.5 a 13.5 mg y puede contener:
-
-Hierro elemental: 5.0 a 15.0 mg Flúor: 0.25 a 1mg Polvo liofilizado para reconstituir a solución inyectable en vial resistente a la luz. Composición del liofilizado: Ácido ascórbico 80 mg HESP Vitamina A (retinol) 2000 a 2300 unidades (0,6 a 0,7 mg) Vitamina D 200 a 400 unidades F.E.U. (5a 10 mg) Clorhidrato de tiamina 1,2 mg 5-fosfato sódico de riboflavina 1,4 mg Clorhidrato de piridoxina 1 mg Niacinamida 17 mg Dexpantenol 5 mg Vitamina E (dl-alfa tocoferil acetato) 7 unidades F.E.U.
-
-(7 mg) Biotina 20 mg Ácido fólico 140 mg Vitamina B12 1 mg Fitonadiona (Vitamina K) 200 M9 Polvo liofilizado para reconstituir a solución inyectable en vial resistente a la luz. Composición del liofilizado:
-
-HESP
-
-Ácido ascórbico 100 mg Vitamina A (retinol) 3300 unidades (1 mg) Vitamina D 200 unidades F.E.U. (5 ug) Clorhidrato de tiamina 3 a 4 mg 5-fosfato sódico de riboflavina 3,6 mg Clorhidrato de Piridoxina 4 a 5 mg Niacinamida 40 mg Dexpantenol 15 mg Vitamina E (dl-alfa tocoferil acetato) 10 unidades F.E.U.
-
-(10 mg) Biotina 60 ug Ácido fólico 400 ug A REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 Nombre del medicamento Unidad de Descripción Nivel de Observaciones Presentación Atención MO a MA Código ATC No 32 | A11CA01 | RETINOL (Vitamina A) CAP/PER — | Capsulas o Perlas de UAPS En el caso de Hospitales, (palmitato) 200,000 U.!. 200,000 UI de Retinol CIS P HB | exclusivo para el manejo de (Vitamina A) en forma de HG niños desnutridos palmitato. En blister, tiras o | HESP hospitalizados graves. frasco. Administración: oral.
-
-33 | A11CCO5 |Vitamina D3 0.25 mcg CAP Capsula de 0.25mcg de HESP Uso exclusivo para Vitamina D3. En blíster o tratamiento en pacientes tira. Administración: oral. renales.
-
-34 | A11DA0100 | TIAMINA (Vitamina B1) VIAL Solución Inyectable de CISP HB (clorhidrato) 100 mg/ml 100mg/ml de Tiamina HG (Vitamina B1) en forma de | HESP clorhidrato. En vial resistente | HPSIQ a la luz de 10 ml.
-
-Administración: IM, IV 35 | A11DA0101 | TIAMINA (Vitamina B1) TAB Tableta de 100mg de CISP HB (clorhidrato) 100mg Tiamina (vitamina B1) en HG PIRIDOXINA (Vitamina B6) (clorhidrato) 50 mg TAB/CAP 36 A11HA02 forma de clorhidrato. En HESP blíster o tira resistente a la | HPSIQ luz. Las tabletas deben de estar libre de contacto con metal. Administración: oral.
-
-UAPS CISP HB
-
-HG
-
-HESP |
-
-Tableta o cápsula de 50mg de Piridoxina (Vitamina B6) en forma de clorhidrato. En blíster o tira resistente a la luz. Administración: oral.
-
-A12AA0300 | CALCIO (gluconato) 10% Solución inyectable al 10% En el caso de UAPS, CIS y de Calcio (gluconato) CISP HPISQ, es de uso exclusivo (equivalente a 100mg/ml) en | HG para equipo de emergencia. ampolla de 10ml. HESP | Administración: IV 38 | A12AA0401 | CALCIO(carbonato) 600mg TAB Tableta recubierta de 600mg | HB HG | Uso exclusivo para (elemental) de Calcio elemental como HESP tratamiento de pacientes carbonato de calcio. En blíster o tira. Administración: renales y para pacientes con riesgo de o con Síndrome Hipertensivo Gestacional.
-
-Oral
-
-HAM REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de Presentación No. 34,327 Nivel de Atención Nombre del medicamento Descripción Observaciones Código ATC No CALCIO (carbonato) 600mg (elemental) + VITAMINA D 200 ul 39 A12AX00 Tableta de 600mg de calcio elemental como carbonato de calcio más 200Ul de Vitamina D. En blíster o tira.
-
-Administración: Oral ZINC (sulfato) 2mg/ml Solución oral. Cada ml de UAPS A12CB01 B: SANGRE Y ÓRGANOS FORMADORES DE SANGRE WARFARINA (sódica) 5 mg BO1AAO3 solución contiene 2mg/ml de | CIS P HB Zinc (sulfato). En frasco HG resistente a la luz de 100- HESP 120m. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc.
-
-Administración: Oral Tableta ranurada de 5 mg de Warfarina (sódica). En blister | HESP | o tira resistente a la luz.
-
-Administración: Oral 42 | BO1ABO01 | HEPARINA (sódica) 5,000Ul/ml VIAL Solución inyectable de 5000 | HB HG Ul/ml de Heparina (sódica) | HESP | en vial de 5ml.
-
-Administración: IV,SC 43 | BO1AB0500 | ENOXAPARINA (sódica) JE/prellenada | Solución inyectable con P HB HG | En el caso de P, solo uso de 40mg/0.4ml (4000 UI) (libre de 40mg/0.4ml de Enoxaparina | HESPI | Trombosis periférica y preservantes) (sódica) equivalentes a Tromboflebitis.
-
-4,000 UI, en jeringa prellenada. Administración:
-
-SC.
-
-44 | BO1AB0501 | ENOXAPARINA (sódica) JE/prellenada | Solución inyectable con P HB HG | En el caso de P, solo uso de 60mg/0.6ml (libre de 60mg/0.6ml de enoxaparina | HESPI | Trombosis periférica y preservantes) (sódica) equivalentes a Tromboflebitis.
-
-6,000 UI, en jeringa prellenada. Administración:
-
-SC.
-
-45 | B01ACO4 | CLOPIDOGREL (bisulfato) 75mg TAB Tableta recubierta de 75mg | P HB HG de Clopidogrel (bisulfato). HESP | En blister o tira.
-
-Administración: Oral.
-
-46 | BO1ACO6 | ACIDO ACETIL SALICILICO TAB Tableta de 100mg de ácido | UAPS 100mg acetil salicílico. En blístero | CIS P HB tira. Administración: Oral HG HESP | REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de Presentación No Código ATC Nombre del medicamento B01AD01 ESTREPTOQUINASA 1.5millones de Ul 47 B02BA0100 VITAMINA K1 (Fitomenadiona) 1 mg/1ml No. 34,327 Nivel de Atención Descripción Observaciones Polvo estéril para reconstituir | P HB HG a solución inyectable de 1.5millones Ul de estreptoquinasa, en vial.
-
-Administración: IV Solución inyectable con 1mg/ml de Vitamina K1.
-
-Ampolla resistente a la luz de 1ml. Administración:
-
-IV,IM,SC
-
-Para uso en recién nacido, en sitios con baja frecuencia de atención del parto.
-
-HESP
-
-AMP Solución inyectable con 49
-
-B02BA0102
-
-VITAMINA K? (Fitomenadiona) 10mg/1ml
-
-P HB HG HESP
-
-10mg/ml de vitamina K1.
-
-Ampolla resistente a la luz de 1ml. Administración:
-
-IV,IM,SC
-
-VIAL Polvo liofilizado para
-
-FACTOR ANTIHEMOFILICO
-
-HUMANO (Factor VIII) 250-500Ul 50
-
-B02BD02
-
-HG
-
-HESP reconstituir a solución inyectable de 250-500Ul de factor anti hemofílico humano (Factor VIII). En vial. Vía de Administración:
-
-IV 51 | BO3AA0701 | HIERRO (sulfato) 300mg TB/GG Tableta con capa entérica o | UAPS (equivalente a 60mg de hierro Grageas de Hierro (sulfato) | CIS P HB elemental) 300mg (equivalente a 60mg | HG de hierro elemental). En tira O blíster resistente a la luz.
-
-Administración: oral 52 | BO3AA0702 | HIERRO — (sulfato) 125mg/ml FCO Solución oral. Cada ml de UAPS (equivalente a 25mg de hierro solución oral contiene hierro | CIS P HB elemental) sulfato 125mg (125mg/mh), | HG equivalentes a 25mg de hierro elemental. Frasco gotero resistente a la luz de 30ml 53 | BO3BB0100 | ACIDO FOLICO 1 mg TAB Tableta de 1mg de ácido UAPS fólico. En blister o tira. Vía CISP HB de Administración: Oral HG HESP 54 | BO3BB0101 | ACIDO FOLICO 5 mg TAB Tableta de 5mg de ácido UAPS fólico. En blister o tira. Vía CISP HB de Administración: Oral HG HESP REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de Presentación No | Código ATC Nombre del medicamento 55 | BO3XA0100 ERITROPOYETINA recombinante humana 2,000Ul beta VIAL o JE/prellenada 56 | BO3XA0101 ERITROPOYETINA recombinante humana 2,000Ul alfa VIAL o JE/prellenada 57 BOSAA01 ALBUMINA (250mg/ml) HUMANA 25% FCO 2 No. 34,327 Nivel de Atención Descripción Observaciones Polvo liofilizado para reconstituir a solución inyectable o solución Inyectable con 2,000 Ul de Eritropoyetina beta recombinante. En vial o jeringa prellenada. No contiene preservantes.
-
-Administración: IV, SC.
-
-HG
-
-HESP
-
-Exclusivo para el manejo de pacientes con Insuficiencia Renal.
-
-Polvo liofilizado para reconstituir a solución inyectable o solución Inyectable con 2,000 Ul de Eritropoyetina alfa recombinante. En vial o jeringa prellenada. No contiene preservantes.
-
-Administración: IV, SC.
-
-HG
-
-HESP
-
-Exclusivo para el manejo de pacientes con Insuficiencia Renal.
-
-Solución inyectable no pirogénica de albúmina sérica obtenida por fraccionamiento de sangre, plasma, suero o placentas de donadores humanos sanos al 25% (250mg/ml).
-
-En Frasco. El producto debe haber tenido durante su manufactura, más de un proceso de inactivación viral (por ej. Por virus de hepatitis B, C, VIH).
-
-Cada unidad de plasma usada en la preparación de la albúmina no es reactiva para el antígeno de superficie de la hepatitis B (HBsAg), ni ningún otro HB HG HESP | REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de Presentación No Código ATC Nombre del medicamento No. 34,327 Nivel de Descripción Observaciones Atención virus. Esta es pasteurizada a 60*C por 10 horas.
-
-58 BO5BA01 | AMINOACIDOS esenciales y no VIAL/BOL Solución de aminoácidos HESP esenciales + DEXTROSA al 50% esenciales y no esenciales más solución de dextrosa al 50% en frasco de 500ml, protegido de la luz.
-
-Administración: intraperitoneal.
-
-59 BO5BA02 [LÍPIDOS 10% VIAL Emulsión para infusión de HESP lípidos al 10% en vial de 500ml. Administración: parenteral.
-
-60 | BO5BA0300 | DEXTROSA EN AGUA 10% en BOL Solución inyectable de PHB HG 250 ml Dextrosa al 10% en bolsa HESP conteniendo 250 ml.
-
-Administración: IV 61 | BO5BA0301 | DEXTROSA EN AGUA 10% en BOL Solución inyectable de PHB HG 500 ml Dextrosa al 10% en bolsa HESP conteniendo 500 ml.
-
-Administración: IV 62 | BO5BA0302 | DEXTROSA EN AGUA 5% en BOL Solución inyectable de P HB HG 1000 ml Dextrosa al 5% en bolsa HESP | conteniendo 1000 ml.
-
-Administración: IV 63 | BO5BA0303 | DEXTROSA EN AGUA 5% en BOL Solución inyectable de P HB HG 250 ml Dextrosa al 5% en bolsa HESP | conteniendo 250 ml.
-
-Administración: IV 64 | BO5BA0304 | DEXTROSA EN AGUA 5% en BOL Solución inyectable de PHB HG 500 ml Dextrosa al 5% en bolsa HESP | conteniendo 500 ml.
-
-Administración: IV 65 | BO5BA0305 | DEXTROSA EN AGUA 50% en VIAL/BOL | Solución inyectable de UAPS En el caso de UAPS, CIS y 50 mil Dextrosa al 50% en bolsa o | CIS P HB | HPISQ, es de uso exclusivo vial conteniendo 50 ml. HG para equipo de emergencia.
-
-Administración: IV HESP |
-
-HPSIQ
-
-SN
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de Presentación No | Código ATC Nombre del medicamento No. 34,327 Nivel de Atención Descripción Observaciones 66 | BO5BB0200 | DEXTROSA 5% + CLORURO BOL Solución inyectable de P HB HG DE SODIO 0.3% en 250 ml Dextrosa al 5% más Cloruro | HESP | de sodio al 0.3% en bolsa conteniendo 250 ml.
-
-Administración: IV 67 | BO5BB0201 | DEXTROSA 5% + CLORURO BOL Solución inyectable de PHBHG DE SODIO 0.3% en 500 ml Dextrosa al 5% más Cloruro | HESP | de sodio al 0.3% en bolsa conteniendo 500 ml.
-
-Administración: IV 68 | BO5BB0202 | DEXTROSA 5% + CLORURO BOL Solución inyectable de PHB HG DE SODIO 0.45% en 500 ml Dextrosa al 5% más Cloruro | HESP | de sodio al 0.45% en bolsa conteniendo 500 ml.
-
-Administración: IV 69 | BO5BB0203 | DEXTROSA 5% + CLORURO BOL Solución inyectable de PHB HG DE SODIO 0.45% en 1000 ml Dextrosa al 5% más Cloruro | HESP | de sodio al 0.45% en bolsa conteniendo 1000 ml.
-
-Administración: IV 70 | B05BB0204 | DEXTROSA 5% + CLORURO BOL Solución inyectable de PHB HG DE SODIO 0.9% en 250 ml Dextrosa al 5% más Cloruro | HESP | de sodio al 0.9% en bolsa conteniendo 250 ml.
-
-Administración: IV 71 | BO5BB0205 | DEXTROSA 5% + CLORURO BOL Solución inyectable de PHB HG DE SODIO 0.9% en 500 ml Dextrosa al 5% más Cloruro | HESP | de sodio al 0.9% en bolsa conteniendo 500 ml.
-
-Administración: IV 72 | BO5BB0206 | LACTATO de sodio + electrolitos BOL Solución inyectable de UPAS En el caso de UAPS, CIS y mixtos (solución Hartman) 1000 lactato de sodio + CIS P HB | HPISQ, es de uso exclusivo ml electrolitos. Bolsa con HG para equipo de emergencia.
-
-73 | BO05BCO01 MANITOL 20% VIAL/BOL
-
-1 1000ml. Administración: IV. | HESP | Cada 100ml contienen: HPSIQ Cloruro de Sodio: 0.6g Cloruro de Potasio: 0.03 - 0.04y Cloruro de Calcio: 0.02 - 0.0279 Lactato de Sodio: 0.31-0.312g Composición iónica en mEeq/L:
-
-Sodio: 130 -131 Potasio: 4 - 5.4 Calcio: 1.8 -2.7 Cloruro: 109 -112 Lactato: 27.7 -28 Solución inyectable de Manitol al 20% (200mg/ml!) en bolsa o vial de 250 ml.
-
-Administración: IV
-
-HB HG HESP | REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 No | Código ATC Nombre del medicamento a de Descripción Nivel de Observaciones resentación Atención 74 | BO5DB0000 | SOLUCIÓN PARA DIÁLISIS BOL Solución para diálisis HESP PERITONEAL 1.5% en 2000ml peritoneal al 1.5% en bolsa o envase en volumen de 2000ml. Administración: intraperitoneal 75 | BO5DB0001 | SOLUCIÓN PARA DIÁLISIS BOL Solución para diálisis HESP PERITONEAL 1.5% en 5000 ml peritoneal al 1.5% en bolsa o envase en volumen de 5000ml. Administración: intraperitoneal 76 | BO5DB0002 | SOLUCIÓN PARA DIÁLISIS BOL Solución para diálisis HESP PERITONEAL 4.25% en 2000 ml peritoneal al 4.25% en bolsa o envase en volumen de 2000ml. Administración: intraperitoneal.
-
-77 | BO5DB0003 | SOLUCIÓN PARA DIÁLISIS BOL Solución para diálisis HESP PERITONEAL 4.25% en 5000 ml peritoneal al 4.25% en bolsa o envase en volumen de 5000ml. Administración: intraperitoneal.
-
-78 BO5XA01 | POTASIO (cloruro) 20 mEq/10 ml AMP/VIAL — | Solución inyectable de UAPS En el caso de UAPS, CIS y 20mEq/10ml de potasio CIS P HB | HPISQ, es de uso exclusivo (cloruro) en ampolla o vial de | HG para equipo de emergencia.
-
-10 ml. Administración: IV HESP |
-
-HPSIQ
-
-79 BO5XA02 | SODIO (bicarbonato) 7.5% VIAL/BOL | Solución inyectable de sodio | CIS P HB | En el caso de CIS y HPISQ, (equivalente a 0.892meq/ml) (bicarbonato) al 7.5 % HG es de uso exclusivo para (equivalente a 0.892meq/ml), | HESP | | equipo de emergencia. en vial o bolsa de 50ml. HPSIQ Administración: IV 80 | BO5XA0300 | SODIO (cloruro) 0.45% en 500 BOL Solución inyectable de sodio | P HB HG ml (cloruro) al 0.45%. En bolsa | HESP | conteniendo 500ml.
-
-Administración: IV 81 | BO5XA0301 | SODIO (cloruro) 0.9% en 1000 BOL Solución inyectable de sodio | HB HG ml (cloruro) al 0.9%. En bolsa | HESP 1 conteniendo 1000 ml.
-
-Administración: IV 82 | BO5XA0302 | SODIO (cloruro) 0.9% en 250 ml BOL Solución inyectable de sodio | UAPS (cloruro al 0.9%. En bolsa CIS P HB conteniendo 250 ml. HG Administración: IV HESP | 83 | BO05XA0303 | SODIO (cloruro) 0.9% en 500 ml BOL Solución inyectable de sodio | P HB HG (cloruro al 0.9%. En bolsa HESP | conteniendo 500 ml.
-
-Administración: IV 84 | BO5XA0504 | MAGNESIO (sulfato AMP Solución estréril inyectable al | UAPS En el caso de UAPS, CIS es heptahidrato) 10% (100mg/ml) 10% (100mg/ml) de CIS P HB | de uso exclusivo para C: SISTEMA CARDIOVASCULAR Magnesio (sulfato HG equipo de emergencia. heptahidratado). Ampolla de | HESP | 10ml. Vía de Administración:
-
-IV
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de Presentación Código ATC No Nombre del medicamento No. 34,327 Nivel de Atención Descripción Observaciones 85 | CO1AA0501 | DIGOXINA 0.25 mg TAB Tableta ranurada de 0.25mg | P HB HG de Digoxina. En blister o tira. | HESP | Administración: Oral.
-
-86 | CO1AA0502 | DIGOXINA 0.25 mg/ml AMP Solución inyectable de PHB HG 0.25mg/ml de Digoxina, en | HESP | ampolla resistente a la luz, de 2ml. Administración: IV.
-
-87 | CO1AAO500 | DIGOXINA 0.05 mg/ml FCO Elixir o solución de P HB HG C01BD0101 AMIODARONA (clorhidrato) 200 0.05mg/ml de Digoxina. En | HESP | frasco de 60ml con gotero o dosificador calibrado.
-
-Administración: oral Tableta de 200Ómg de mg Amiodarona. En blister o HESP | tiras. Administración: oral 89 | CO1BDO100 | AMIODARONA (clorhidrato) AMP Solución inyectable de PHB HG 50mg/ml 50mg/ml de Amiodarona HESP | (clorhidrato) en ampolla de 3ml. Administración: IV 90 | CO1CAO3 | NORADRENALINA Solución inyectable con PHB HG (Norepinefrina) 1mg/ml 1mg/ml de noradrenalina HESP | (norepinefrina). En ampolla resistente a la luz de 4ml.
-
-Administración IV.
-
-91 CO1CA04 | DOPAMINA (clorhidrato) VIAL Solución inyectable de PHB HG 40mg/ml 40mg/ml de dopamina HESP | (clorhidrato), en ampolla resistente a la luz de 5ml.
-
-Administración: IV.
-
-92 | CO1CAO7 | DOBUTAMINA (clorhidrato) VIAL Solución inyectable de P HB HG 12.5mg/ml 12.5mg/ml de Dobutamina | HESP | (clorhidrato). Vial o ampolla resistente a la luz con 10 - 20 ml. Administración: IV 93 | CO01CA24 | ADRENALINA (clorhidrato) AMP Solución inyectable con UAPS En el caso de UAPS, CIS y 1:1000/1ml (1mg/ml) 1mg/ml (1:1000) de CIS P HB | HPISQ, es de uso exclusivo adrenalina, en ampolla HG para equipo de emergencia. resistente a la luz. HESP | Administración: IM, IV, SC. | HPSIQ 94 | CO1CA26 | EFEDRINA (sulfato) 25mg/ml AMP Solución inyectable de PHB HG 25mg/ml de efedrina HESP | (sulfato). En vial o ampolla resistente a la luz de 1 6 2 ml. Administración: IM, IV, SC.
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 No | Código ATC Nombre del medicamento MN 09 Descripción Mv ue Observaciones resentación Atención 95 | CO1DA02 |NITROGLICERINA 5mg/ml VIAL Solución inyectable con HB HG 5mg/ml de Nitroglicerina HESP | (Trinitrato de glicerilo). En vial de resistente a la luz, de 10ml. Administración: IV 96 | CO1DA08 | ISOSORBIDE (dinitrato) 5 mg TAB Tableta de 5mg de PHB HG Isosorbide (dinitrato). En HESP | blíster. Administración:
-
-Sublingual 97 | CO1DA14 | ISOSORBIDE (mononitrato) 20 TAB Tableta ranurada de 20mg |P HB HG mg de Isosorbide (mononitrato). | HESP | C01EB10 ADENOSINA 3mg/ml C02AB01 ALFAMETILDOPA 500 mg C02DB0201 HIDRALAZINA (clorhidrato) 50 En blíster. Administración: oral.
-
-Solución inyectable con 3mg/ml de Adenosina. En vial de 2ml. Administración:
-
-IV Tableta de 500mg de Alfametildopa. En blíster o tiras. Administración: oral.
-
-UAPS CIS P HB
-
-HG
-
-HESP
-
-Para el manejo del Síndrome Hipertensivo Gestacional y embarazada Hipertensa Tableta de 50mg de PHB HG Para el manejo del mg Hidralazina (clorhidrato). En | HESP Síndrome Hipertensivo blíster. Administración: oral. Gestacional y embarazada Hipertensa 101 | CO2DB0200 | HIDRALAZINA (clorhidrato) 20 AMP Solución inyectable de CIS P HB | Uso exclusivo para mg/ml 20mg/ml de Hidralazina HG tratamiento a corto plazo de C02DD01 NITROPRUSIATO de sodio 50mg/ml 103 CO3AA03 HIDROCLOROTIAZIDA 25 mg (clorhidrato) en ampollas de | HESP la hipertensión inducida por 1ml. Administración: IV,IM el embarazo. En el Caso de CIS para el equipo de emergencia Polvo estéril para reconstituir a solución inyectable de Nitroprusiato (sódico) 50mg/ml. En vial resistente a la luz. Administración: IV HESP | Tableta ranurada de 25mg de Hidroclorotiazida. En UAPS CIS P HB HG HESP | blister o tira. Administración: oral REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de Presentación No | Código ATC Nombre del medicamento No. 34,327 Nivel de Atención Descripción Observaciones C03CA0100 | FUROSEMIDA 10mg/ml AMP/VIAL | Solución inyectable de UAPS En el caso de UAPS, CIS y 10mg/ml de furosemida. En | CIS P HB | HPISQ, es de uso exclusivo ampolla o vial resistente a la | HG para equipo de emergencia. luz con 2ml. Vía de HESP | administración: IM, IV HPSIQ 105 | CO3CA0101 | FUROSEMIDA 40 mg TAB Tableta ranurada de 40mg | UAPS CO3DA01 ESPIRONOLACTONA 100 mg CO5AX03 ANTIHEMORROIDAL 108 | CO5BX01 DOBESILATO DE 500mg CALCIO de furosemida. En blístero | CIS P HB tira. Administración: Oral HG HESP | Tableta biranurada de 100mg de Espironolactona.
-
-En blíster o tira.
-
-Administración: Oral Crema para uso rectal con Betametasona 0 Dexametasona 0.025g+ UAPS CISP HB HG HESP Dobesilato Calcio 4g + Lidocaina 2g. En tubo colapsible con dispositivo que facilite su administración.
-
-Administración: rectal.
-
-Cápsula de 500mg de Dobesilato de calcio. En blíster o tira. Administración:
-
-Uso exclusivo por el servicio de oftalmología, para el tratamiento de retinopatía diabética oral 109| CO7AA05 |PROPRANOLOL 40 mg TAB Tabletas de 40mg de UAPS Propranolol. En blíster o CISP HB tiras. Administración: oral HG HESP | 110 | CO7ABO700 | BISOPROLOL (fumarato o TAB Tableta de 2.5mg de P HB HG hemifumarato) 2.5mg Bisoprolol (fumarato o HESP | hemifumarato). En blister o tira. Administración: oral 111 | CO7ABO701 | BISOPROLOL (fumarato o TAB Tableta de 10mg de P HB HG hemifumarato) 10mg Bisoprolol (fumarato o HESP | 0 hemifumarato). En blister o tira. Administración: oral La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 Unidad de Nivel de No | Código ATC Nombre del medicamento == Descripción > Observaciones Presentación Atención 112| CO8CA01 | AMLODIPINO (besilato) 10mg TAB Tableta de 10mg de PHB HG Amlodipino (besilato). En HESP | blíster o tira. Administración: oral.
-
-113 | CO8CAO501 | NIFEDIPINA 20 mg TAB/CAP Tableta o cápsula de UAPS En el caso de UAPS y CIS, liberación prolongada de CIS P HB | solo para continuar 20mg de Nifedipina. En HG tratamiento en pacientes blíster o tira. Administración: | HESP | | hipertensos controlados. oral.
-
-114 | CO8CA0O500 | NIFEDIPINA 10 mg TAB/CAP Tableta o cápsula de acción | UAPS En el caso de UAPS y CIS, rápida de 10mg de CIS P HB | solo para inicio del Nifedipina, en blister o tira. | HG tratamiento de Amenaza de Administración: oral HESP | | Parto Pro-término. Uso exclusivo para Amenaza de Parto Pre-término (APP).
-
-115| CO8DA01 |VERAPAMILO (clorhidrato) Tableta recubierta de 120mg liberación prolongada de 120mg de Verapamilo (clorhidrato). En blister.
-
-Administración: oral.
-
-CO9AA0201 | ENALAPRIL (maleato) 20mg Tableta de 20mg de UAPS Enalapril (maleato), en CIS P HB blíster o tira. Administración: | HG oral. HESP | 117 | CO9AA0200 | ENALAPRIL (maleato) 5 mg TAB Tableta de 5mg de Enalapril | UAPS (maleato). En blister o tiras. | CISP HB Administración: oral. HG HESP | 118 | CO9AA0202 | ENALAPRIL (maleato) 1.25mg/ml | AMP/VIAL | Solución inyectable de P HB HG 1.25mg/ml de Enalapril HESP | (maleato). En ampolla o vial de 1 - 2ml. Vía de administración: IV 119| CO9CAO4 | IRBESARTAN 300mg Tableta ranurada de 300mg En el caso de UAPS y CIS, de Irbesartan. En blister o CIS P HB | solo para continuar tira. Administración: oral tratamiento en pacientes hipertensos controlados.
-
-C10AA0500 | ATORVASTATINA 10mg Tableta de 10mg de PHBHG Atorvastatina. En blister o HESPS | tira. Administración: oral 121 | C10AA0501 | ATORVASTATINA 40mg TAB Tableta de 40mg de PHBHG Atorvastatina. En blíster o HESPS | tira. Administración: oral REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de Presentación No Código ATC Nombre del medicamento D: DERMATOLÓGICOS 122 DO01AC08 KETOCONAZOL 2% 123 DO2AC00 PETROLATO SOLIDO (parafina blanda) TA ÁCIDO SALICILICO 3%-5% 124 DO2AF00 TA CALAMINA + ÓXIDO DE ZINC al 8% (equivalente a 8g/100ml) 125 DO4AX00 No. 34,327 Nivel de Atención Descripción Observaciones Crema tópica de Ketoconazol 2%. En tubo de aluminio colapsable.
-
-Administración: tópica.
-
-UAPS CIS P HB
-
-HG Ungúento tópico de Petrolato Sódico (parafina blanda), en UAPS CIS P HB HG HESP tarro de 509. Administración:
-
-Tópica Ungúento 3-5% (30mg/ml ó 50mg/g) Tarro 509. Vía de HG HESP administración: tópico Loción al 8% equivalente a 89/100ml de Calamina + 89/100m! de Óxido de Zinc.
-
-En frasco de 100-120 ml.
-
-Administración: tópica.
-
-UAPS CIS P HB
-
-HG
-
-HESP |
-
-DO5AX5200 | CALCIPOTRIOL (monohidrato) + Gel tópico con 50 mcg de Betametasona (dipropionato) Calcipotriol (monohidrato) + | HESP 50mcg+0.5mg Betametasona (dipropionato)
-
-0.5 mg. En frasco de Administración: tópica 127 | DO5AX5201 | CALCIPOTRIOL (monohidrato) + TUB Ungúento con 50 mcg de HG Betametasona (dipropionato) Calcipotriol (monohidrato) + | HESP 50mcg+0.5mg Betametasona (dipropionato)
-
-0.5 mg. En tubo.
-
-Administración: tópica No | Código ATC Nombre del medicamento Unidad de Descripción live! ae Observaciones Presentación Atención 128 | DOGAX04 [POLIMIXINA B 5000 Ul. + TUB Ungúento Tópico de | UAPS NEOMICINA 3.59 + Polimixina B 5000 Ul. +|CISP HB BACITRACINA 400 Ul Neomicina 3.59 + | HG Bacitracina 400 Ul. En tubo | HESP | de aluminio colapsable de 40-50 g. Administración: tópica.
-
-129 | DO6BA01 | SULFADIAZINA DE PLATA 10 Crema tópica con 10mg/g mg/g (1%) (equivalente a 1% p/p) de Sulfadiazina de Plata. En tubo de aluminio colapsable de 40-50 g. Administración:
-
-Tópica 130 | DO7AA02 | HIDROCORTISONA (acetato) al TUB Crema tópica 1% de UAPS 1% (equivalente a 10mg/g) hidrocortisona (acetato), CIS P HB equivalente a 10mg/g. En HG tubo de aluminio colapsable | HESP de 15 g. Administración:
-
-Tópico DO7ACO1 | BETAMETASONA (valerato) Crema Tópica al 0.1% de CIS P HB 0.1% Betametasona (valerato) en | HG tubo de aluminio colapsable. | HESP Administración: Tópica DO7ADO1 | CLOBETASOL 0.05% Ungúento tópico de Clobetasol al 0.05%. En tubo | HESP colapsable de 10 a 309.
-
-Administración: tópica.
-
-133 | D08ACO2 | CLORHEXIDINA (gluconato) GAL Solución jabonosa UAPS 20% VIV antiséptica de Clorhexidina | CIS P HB (gluconato) al 20% P/V (4% | HG P/V). Galón. Administración: | HESP | tópica HPSIQ 134 | DO8AC52 | CLORHEXIDINA (gluconato) GAL Solucion jabonosa UAPS 1.5% +CETRIMIDA 15% desinfectante de CIS P HB Clorhexidina (gluconato) HG 1.5% más Cetrimida 15% en | HESP | galón de polietileno HPSIQ resistente a la luz.
-
-Administración: tópica.
-
-135 | D08AG02 | YODO 10% + polivinil pirrolidona FCO Solución de Yodo al 10% + |UAPS (yodo povidona) polivinil pirrolidona. Frasco | CIS P HB resistente a la luz de 500 ml. | HG Administración: tópica HESP | SN REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de No. 34,327 Nivel de No | Código ATC Nombre del medicamento e Descripción 0 Observaciones Presentación Atención HPSIQ 136 | DO8AX00 | GLUTARALDEHIDO 2% GAL Solución desinfectante de HB HG G: SISTEMA GENITO-URINARIO Y HORMONAS SEXUALES Glutaraldehído al 2% con HESP | activador (Bicarbonato de Sodio al 0.3%). En galón resistente a la luz.
-
-GO01AFO01 | METRONIDAZOL 0.75% Gel vaginal de Metronidazol | UAPS a 0.75%. En Tubo de 40g CISP HB incluyendo aplicador/es. HG Administración: Vaginal. HESP 138 | G01AFO02 | CLOTRIMAZOL 500 mg ov Ovulo (tableta vaginal) de UAPS Clotrimazol 500mg, en CISP HB blíster o tiras. HG Administración: vaginal. HESP 139| G01AF04 | MICONAZOL 2% TUB Gel oral de Miconazol al 2%. | HG Uso exclusivo G02AB01 ERGONOVINA (maleato) (metilergometrina) 0.2 mg/1ml G02ADO06 MISOPROSTOL 200 mcg 141 TAB 142 G02BA02 T de COBRE, (T Cu 380 A) Unidad 2 HESP | En tubo de 789.
-
-Administración: cavidad buco faríngeo. intrahospitalario para tratamiento en paciente inmuno deprimido, cáncer, quimioterapia, VIH/Sida y Pediatría.
-
-Solución Inyectable al 0.2mg/mlde Ergonovina (maleato) en ampolla protegida de la luz de 1ml.
-
-Administración: 1.M. IV.
-
-HESP HB HG HESP
-
-Uso exclusivo por médico entrenado para manejo y prevención de la hemorragia post parto y aborto espontaneo incompleto, en cumplimiento a la norma de atención materno neonatal Tableta ranurada de Misoprostol 200mcg en blister. Administración: oral Sistema Anticonceptivo Intrauterino (D. 1.U.). Unidad de Cobre 380 en forma de T, sin progestágeno u otro metal agregado. En paquete individual con esterilidad no menor a 5 años.
-
-Administración: intrauterina
-
-UAPS CISP HB
-
-HG
-
-HESP
-
-La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 Unidad de Presentación Nivel de Código ATC Nombre del medicamento Descripción Observaciones No Atención 143 | G02BB0000 | CONDON masculino Unidad Preservativos masculinos de | UAPS látex natural. En sobre CISP HB individual de aluminio, HG herméticamente sellado. HESP 144 | G02BB0001 | CONDON FEMENINO Unidad Preservativo femenino (FC2) | UAPS 145 G02CB03 CABERGOLINA 0.5 mg de nitrilo prelubricado en CISP HB empaque individual. HG HESP Tableta de 0.5mg de Cabergolina. En blister o frasco resistente a la luz.
-
-Administración: oral.
-
-Uso exclusivo para tratamiento de hiperprolactinemia.
-
-GO3AA05 | NORETISTERONA (enantato) Solución inyectable con UAPS 50mg + ESTRADIOL (valerato) 50mg de Noretisterona CISP HB 5mg (enantato)+ 5mg de Estradiol | HG (valerato). En ampolla de HESP 1ml o jeringa prellenada de 1ml. Administración: IM.
-
-147 | GO3AA07 | ETINILESTRADIOL 0.03mg + L- GG Grageas de Etinilestradiol UAPS NORGESTREL 0.15mg 0.03mg + L-Norgestrel CISP HB 0.15mg en envase con 28 HG grageas. (21 grageas activas | HESP y 7 placebos o 21 grageas activas y 7 con Hierro) en envase calendario.
-
-Administración: oral 148 | G03AC0300 | L- NORGESTREL 35 mcg TAB Tableta de 35 mcg de L- UAPS norgestrel. En blister CIS P HB calendario con 35 tabletas. | HG Administración: oral HESP 149 | G03AC0301 | LEVONORGESTREL 52mg IMPLANTE | Implante y sistema UAPS intrauterino con CISP HB Levonorgestrel 52mg de HG liberación sostenida. HESP 150 | G03AC0600 | MEDROXIPROGESTERONA TAB Tableta de 10mg de UAPS (acetato) 10 mg Medroxiprogesterona CISP HB (acetato), en blíster o tiras. | HG Administración: oral. HESP 151 | G03AC0601 | MEDROXIPROGESTERONA VIAL o Suspensión inyectable de UAPS (acetato) 150mg/ml JE/prellenada | Medroxiprogesterona CISP HB (acetato) 150mg/ml en HG jeringa prellenada de HESP depósito de 1 ml o en vial resistente a la luz Administración: IM 152 | (G03AC0O8 |ETONORGESTREL 68 mg Implante de Etonorgestrel UAPS 68mg. Uso por vía CISP HB subcutánea. HG HESP o AM REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de No | Código ATC Presentación Nombre del medicamento 153 | G03CA57 | ESTROGENOS CONJUGADOS
-
-0.625 mg G03XA01 | DANAZOL 200mg G04BD04 | OXIBUTININA 5 mg G04CA01 | ALFUZOCINA (clorhidrato) 10 mg No. 34,327 Nivel de Descripción Sz Observaciones Atención UAPS CIS P HB HG HESP Tableta recubierta de Estrógenos conjugados 0.625mg en blister.
-
-Administración: oral.
-
-P HB HG HESP
-
-_ MS Cápsulas de 200mg de Danazol. En blíster.
-
-Administración: oral.
-
-Tableta de 5mg de Oxibutinina. En blister o tira.
-
-Administración: oral Tableta de liberación prolongada de 10mg de Alfuzocina (clorhidrato). En blíster o Tira. Administración: oral H: PREPARADOS HORMONALES SISTÉMICOS, EXCLUYE HORMONAS SEXUALES E INSULINAS HO1BB02 | OXITOCINA 10 UI HO1CB02 | OCTREOTIDO 0.05mg/ml En el caso de UAPS y CIS, CIS P HB | es de uso exclusivo para equipo de emergencia.
-
-Solución Inyectable de 10 Ul de Oxitocina en ampolla de 1 o 2ml. Administración: IM, IV Solución inyecta de 0.05mg/ml de Octréotida. En ampolla resistente a la luz de 2ml. Administración: IV, SC 159 | HO2AB0200 | DEXAMETASONA (fosfato) 4mg TAB Tableta de 4mg de HESP Uso exclusivo para el Dexametasona (fosfato) en servicio de oncología. blíster o tira. Administración: oral.
-
-160 | HO2AB0201 | DEXAMETASONA (fosfato) VIAL Solución inyectable de UAPS En el caso de UAPS y CIS, 4mg/ml 4mg/ml de Dexametasona | CIS P HB | solo para emergencia en (fosfato) en vial resistente a | HG caso de amenaza de Parto la luz, de 2ml. HESP | | Pre-término para iniciar Administración: IM, IV. tratamiento y manejo de REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 No | Código ATC Nombre del medicamento a de Descripción Nivel de Observaciones resentación Atención CRUP (Laringotraqueitis) 161 | H0O2AB0402 | METILPREDNISOLONA VIAL Polvo estéril para reconstituir | HESP 1 (succinato sódico) 1 y a solución inyectable con 1g de Metilprednisolona (succinato sódico) en vial.
-
-Administración: IM,IV 162 | HO2AB0400 | METILPREDNISOLONA VIAL Polvo estéril para reconstituir | P HB HG (succinato sódico) 40mg a solución inyectable con HESP | 40mg de Metilprednisolona (succinato sódico) en vial.
-
-Administración: IM,IV 163 | HO2AB0401 | METILPREDNISOLONA VIAL Polvo estéril para reconstituir | HB HG (succinato sódico) 500mg a solución inyectable, 500mg | HESP | en vial. Administración:
-
-IM, IV
-
-164 | HO2ABO06 |PREDNISOLONA BASE (como FCO Solución oral. Cada 5 ml de | HB HG fosfato sódico) 15mg/5ml solución contiene 15mg de | HESP Prednisolona en forma de fosfato sódico (15mg/5m)).
-
-En frasco de 60 ml.
-
-Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: oral.
-
-165 | HO2AB0700 | PREDNISONA 5 mg TAB Tableta de 5mg de UAPS Prednisona 5mo. En blister o | CIS P HB tira. Administración: oral. HG HESP | 166 | H02AB0701 | PREDNISONA 50 mg TAB Tableta ranurada de P HB HG Prednisona 50mg en blister | HESP | o tira. Administración: oral.
-
-167 | HO2AB0900 | HIDROCORTISONA (succinato VIAL Polvo estéril para reconstituir | UAPS En el caso de UAPS, CIS y sódico) 100 mg a solución inyectable con CIS P HB | HPISQ, es de uso exclusivo 100mg de hidrocortisona HG para equipo de emergencia.
-
-(succinato sódico) en vial de | HESP | vidrio, con o sin diluyente. HPSIQ Administración: IM, IV 168 | HO2AB0901 | HIDROCORTISONA (succinato VIAL Polvo estéril para reconstituir | CIS P HB | En el caso de CIS y HPISQ, sódico) 500 mg a solución inyectable con HG es de uso exclusivo para 169 HO3AAO1 LEVOTIROXINA (sódica) 100 mcg 500mg de hidrocortisona HESPI | equipo de emergencia.
-
-(succionato sódico) en vial | HPSIQ de vidrio, con o sin diluyente.
-
-Administración: IM, IV Tableta de 100mcg de Levotiroxina (sódica). En blíster o tiras.
-
-En el caso de P, solo para dar continuidad al tratamiento Administración: oral.
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 Unidad de Nivel de No | Código ATC Nombre del medicamento Descripción ss Observaciones Presentación Atención 170| HO3BA02 | PROPILTIOURACILO 50 mg TAB Tabletas de 50mg de HB HG J: ANTIINFECCIOSOS PARA USO SISTÉMICO Propiltiouracilo, en blístero | HESP | tiras. Administración: oral.
-
-171 JO1AA02 | DOXICICLINA (clorhidrato o Cápsula de Doxiciclina UAPS hiclato) 100mg (clorhidrato o hiclato) 100mg, | CIS P HB en blister o tira. HG Administración: Oral HESP J01CA01 | AMPICILINA (anhidra o sódica) Polvo estéril para reconstituir 19 a solución inyectable de HESP | Ampicilina (sódica o anhidra) 1g, en vial de vidrio.
-
-Administración: IM,IV 173 | J01CA0400 | AMOXICILINA (trihidrato) 250 FCO Polvo para reconstituir a UAPS mg/ 5ml suspensión oral. Cada 5 ml | CISP HB de suspensión contienen HG 250mg de amoxicilina HESP | (250mg/5ml). Frasco resistente a la luz de 100-120ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc.
-
-Administración: oral.
-
-174 | J01CA0401 | AMOXICILINA (trihidrato) 500 mg CAP Cápsula de 500mg en blister | UAPS o tira. Administración: oral. | CISP HB HG HESP | 175 | JO1CE0100 | PENICILINA CRISTALINA VIAL Polvo estéril para reconstituir | P HB HG 1,000,000 Ul a solución inyectable de HESP | penicilina cristalina 1, 000,000 UI en vial de vidrio.
-
-Administración: IV, IM.
-
-176 | JO1CE0101 | PENICILINA G CRISTALINA VIAL Polvo estéril para reconstituir | P HB HG 10,000.000 UI a solución inyectable de HESP | Penicilina G cristalina 10, 000,000 UI en vial.
-
-Administración: IV, IM.
-
-177 | JO1CE08 | PENICILINA G BENZATÍNICA VIAL Polvo estéril para reconstituir | UAPS 1,200.000 UI a suspensión inyectable de | CIS P HB Penicilina G Benzatínica 1, | HG 200,000 UI en vial. HESP | Administración: IM.
-
-178 | JO1CE09 | PENICILINA G PROCAINICA VIAL Polvo estéril para reconstituir | UAPS 4,000.000 UI a suspensión inyectable de | CISP HB Penicilina G Procaínica 4, HG 000,000 Ul en vial. HESP | Administración: IM.
-
-A AAA
+SEGUNDO: MODIFICAR EN EL LISTADO NACIONAL DE MEDICAMENTOS ESENCIALES, EL CÓDIGO ATC, NOMBRE, UNIDAD DE PRESENTACIÓN, DESCRIPCIÓN Y NIVEL DE ATENCIÓN, ESTIPULADOS EN EL NUMERAL CUARTO DEL ACUERDO MINISTERIAL NO. 300, DEFECHA03 DEMARZO DEL 2015, PUBLICADO MEDIANTE EL DIARIO OFICIAL DE LA REPÚBLICA DE HONDURAS “LA GACETA” DE FECHA 27 DE MAYO DEL 2015 NO.33,740; EL QUE SE SUSTITUIRÁ POR EL SIGUIENTE LISTADO DE MEDICAMENTOS:
+
+|  |  | LISTADO NACIONAL DE MEDICAMENTOS ESENCIALES (LNME). Revisión 2016 |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| No | Código ATC | Nombre del medicamento | Unidad de Presentación | Descripción | Nivel de Atención | Observaciones |
+|  |  | A:TRACTO ALIMENTARIO Y METABOLISMO A01: PREPARADOS ESTOMATOLÓGICOS A01A: PREPARADOS ESTOMATOLÓGICOS A01AA: Preparados para profilaxis de caries |  |  |  |  |
+| 1 | A01AA01 | FLUORURO de sodio 1 mg | TAB | Tableta de 1mg de Fluoruro de sodio, en blister o tiras. Administración: oral | CIS P HB |  |
+|  |  | A01AB: Antiinfecciosos y antisépticos para tratamiento oral local |  |  |  |  |
+| 2 | A01AB91 | NISTATINA 100.000 UI/ml | FCO | Suspensión oral de Nistatina 100,000 UI/ml. Frasco gotero dosificador protegido de la Luz de 30ml. Administración: oral y tópica. | UAPS CIS P HB HG HESP I |  |
+|  |  | A02: FÁRMACOS PARA ALTERACIONES RELACIONADAS CON LA ACIDEZ. A02A: ANTIÁCIDOS A02AB: Antiácidos derivados de aluminio |  |  |  |  |
+| 3 | A02AB10 | HIDROXIDO DE ALUMINIO 185-200mg + HIDROXIDO DE MAGNESIO 200 mg/5ml | FCO | Suspensión oral .Cada 5 ml de suspensión contienen 185 hasta 200mg de Hidróxido de aluminio + 200 mg de Hidróxido de magnesio. Frasco resistente a la luz de 120-240ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: oral. | UAPS CIS P HB HG HESP I HSPIQ |  |
+|  |  | A02B: DROGAS PARA EL TRATAMIENTO DE LA ÚLCERA PÉPTICA A02BA: Antagonistas del receptor H2 |  |  |  |  |
+| 4 | A02BA0202 | RANITIDINA (clorhidrato) 150 mg | TAB | Tableta recubierta de 150mg de Ranitidina (clorhidrato). En blister o tiras resistente a la luz. Administración: oral. | UAPS CIS P HB HG HESP I |  |
+| 5 | A02BA0200 | RANITIDINA (clorhidato) 25mg/ml | AMP | Solución inyectable de 25mg/ml de Ranitidina (clorhidrato) .Ampolla resistente a la luz de 2ml. Administración: IV,IM | P HB HG HESP I HPSIQ |  |
+| 6 | A02BA0201 | RANITIDINA (clorhidrato) 75 mg/5ml | FCO | Suspensión oral. Cada 5ml de suspensión contienen 75mg de Ranitidina (clorhidrato) (75mg/ 5ml. En frasco de 120 ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: oral | CIS P HB HG HESP I |  |
+|  |  | A02BC: Inhibidores de la bomba de protones |  |  |  |  |
+| 7 | A02BC0101 | OMEPRAZOL 40mg | VIAL | Polvo estéril para reconstituir a solución inyectable de Omeprazol 40mg. En vial. Administración: IV | P HB HG HESP I |  |
+| 8 | A02BC0100 | OMEPRAZOL 20mg | CAP | Capsula de 20mg de Omeprazol. En blister o tira. Administración: oral. | P HB HG HESP I |  |
+| 9 | A02BC05 | ESOMEPRAZOL 10mg | SOB | Gránulos para reconstituir a suspensión oral con 10 mg de Esomeprazol. En sobre laminado y herméticamente sellado. Administración :Oral. | HG HESP | Medicamento de lista complementaria: para uso exclusivo del servicio de gastroenterología pediátrica o pediatría para Helycobacter pylori. |
+|  |  | A03: FÁRMACOS PARA ALTERACIONES FUNCIONALES GRASTROINTESTINALES. A03B: BELLADONA Y DERIVADOS, MONODROGAS A03BA: Alcaloides de la belladona, derivados con amina terciaria |  |  |  |  |
+| 10 | A03BA01 | ATROPINA (sulfato) 1mg/1ml. | AMP | Solución inyectable de 1mg/ml de atropina (sulfato). En ampolla resistente a la luz de 1ml. Administración: IM, IV, SC. | UAPS CIS P HB HG HESP I HPSIQ | En el caso de UAPS, CIS y HPISQ, es de uso exclusivo para equipo de emergencia. |
+| 11 | A03BA0300 | HIOSCINA (butilbromuro) 10mg | TAB | Tableta de 10mg de Hioscina (butilbromuro). En blíster o tira resistente a la luz. Administración: oral. | UAPS CIS P HB HG HESP I HPSIQ |  |
+
+A
+
+| 12 | A03BA0301 | HIOSCINA (butilbromuro) 20mg/ml | AMP/VIAL | Solución inyectable de 20mg/ml de Hioscina (butilbromuro). En ampolla o vial resistente a la luz de 1ml Administración: IV,IM | P HB HG HESP I HSIPQ |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | A03F: PROPULSIVOS A03FA: Propulsivos |  |  |  |  |
+| 13 | A03FA0101 | METOCLOPRAMIDA 10 mg | TAB | Tableta de 10mg de Metoclopramida. En blister o tira. Administración: oral | CIS P HB HG HESP I HSIPQ | Uso con precaución en menores de 18 años. Contraindicado en menores de 2 años. |
+| 14 | A03FA0100 | METOCLOPRAMIDA 5 mg/ml | AMP/VIAL | Solución inyectable de 5mg/ml de Metoclopramida. Ampolla o vial resistente a la luz de 2ml. Administración: IM, IV, | CIS P HB HG HESP I HPSIQ | Uso con precaución en menores de 18 años. Contraindicado en menores de 2 años. |
+|  |  | A04: ANTIEMÉTICOS Y ANTINAUSEOSOS. A04A: ANTIEMÉTICOS Y ANTINAUSEOSOS. A04AA: Antieméticos antagonistas de los receptores de serotonina (5HT3) |  |  |  |  |
+| 15 | A04AA01 | ONDANSETRON (clorhidrato) 2mg/ml | AMP/VIAL | Solución inyectable 2 mg/ml de Ondansetron (clorhidrato) en ampolla o vial resistente a la luz de 4 ml. Administración: IV,IM | HESP I |  |
+|  |  | A04AD Otros antieméticos |  |  |  |  |
+| 16 | A04AD12 | APREPITANT 125mg | CAP | Cápsulas de Aprepitant en set de tres cápsulas: una de 125mg + 2 cápsulas de 80mg. En blister. Administración: oral | HESP | Medicamento de lista complementaria. |
+|  |  | A06:Laxantes A06A: LAXANTES A06AD: Laxantes osmóticos |  |  |  |  |
+| 17 | A06AD11 | LACTULOSA 10 g/15 ml | FCO | Suspensión oral de 10g/15ml de Lactulosa. Frasco resistente a la luz de 200-240ml. Administración: oral. | HB HG HESP I |  |
+|  |  | A06AG : Enemas |  |  |  |  |
+| 18 | A06AG0101 | FOSFATO (Sódico Monobásica) 19g + FOSFATO (sódico dibásico) 7g | FCO | Solución con 19g de fosfato (sódico monobásico) + 7g de fosfato (sódico dibásico) (Enema evacuante) en frasco con aplicador, de 120-240ml. Administración: rectal | P HB HG HESP I |  |
+| 19 | A06AG0100 | FOSFATO (Sódico Monobásica) 16g + FOSFATO (sódico dibásico) 6g | FCO | Solución con 16g de fosfato (sódico monobásico) + 6g de fosfato (sódico dibásico) (Enema evacuante) en frasco con aplicador de 66ml. Administración: rectal | P HB HG HESP I |  |
+|  |  | A07:ANTIDIARRÉICOS, AGENTES ANTIINFLAMATORIOS/ANTIINFECCIOSOS INTESTINALES A07A: ANTIINFECCIOSOS INTESTINALES A07AA: Antibióticos |  |  |  |  |
+| 20 | A07AA06 | PAROMOMICINA 750mg | VIAL | Solución inyectable de 750mg de Paromomicina (sulfato). En vial. Administración: IM | P HB HG HESP I | Medicamento de lista complementaria |
+|  |  | A07B: ABSORBENTES INTESTINALES A07BA: Preparaciones con carbón adsorbente |  |  |  |  |
+| 21 | A07BA01 | CARBON ACTIVADO 50g | FCO | Polvo para reconstituir a solución oral de carbón activado. Envase protegido de la luz con 50 gramos. Administración: oral. | UAPS CIS P HB HG HESP I HPSIQ |  |
+|  |  | A07C: ELECTROLITOS CON CARBOHIDRATOS A07CA: Formulaciones de sales de rehidratación oral |  |  |  |  |
+| 22 | A07CA00 | SALES DE REHIDRATACION ORAL, 20.5 g/ L, POLVO (Formula OMS) | SOB | Polvo para reconstituir a solución oral en 1 litro de agua. Sobre laminado, herméticamente sellado. (Fórmula OMS) Glucosa: 75 mEq/L Sodio: 75 mEq o mmol/L Cloro: 65 mEq o mmol/L Potasio: 20 mEq o mmol/L Citrato: 10 mmol/L Osmolaridad: 245 mOsm/L Glucosa: 13,5g/L Cloruro sodico:2,6 g/L Cloruro potasico:1,5g/L Citrato trisodicodihidratado: 2,9 g/L Administración: oral. | UAPS CIS P HB HG HESP I HPSIQ |  |
+|  |  | A10:Fármacos usados en diabetes A10A: INSULINA Y ANÁLOGOS A10AB: Insulinas y análogos de acción rápida para inyección |  |  |  |  |
+| 23 | A10AB01 | INSULINA CRISTALINA 100 UI/ml | VIAL | Solución Inyectable estéril de insulina cristalina 100UI/ml en vial de 10 ml. Administración: IM,IV, SC | P HB HG HESP I |  |
+|  |  | A10AC: Insulinas y análogos de acción intermedia para inyección |  |  |  |  |
+| 24 | A10AC01 | INSULINA ISOFANICA HUMANA NPH 100 UI/ml | VIAL | Suspensión inyectable de Insulina Isofánica Humana NPH 100UI/ml en vial de 10ml. Administración: SC | CIS P HB HG HESP I | En el caso del CIS, exclusivo para seguimiento de pacientes diabéticos compensados. |
+|  |  | A10B: DROGAS HIPOGLUCEMIANTES, EXCLUYENDO INSULINAS A10BA: Biguanidas |  |  |  |  |
+| 25 | A10BA02 | METFORMINA (clorhidrato) 850 mg | TAB | Tableta recubierta de 850mg de Metformina (clorhidrato) en blíster o tiras. Administración: oral. | UAPS CIS P HB HG HESP | En el caso de AUPS y CIS, solamente para seguimiento y control, no para pacientes nuevos o no controlados. |
+|  |  | A10BB: Derivados de las sulfonilureas |  |  |  |  |
+| 26 | A10BB01 | GLIBENCLAMIDA 5 mg | TAB | Tableta de 5 mg de Glibenclamida, en blister o tira. Administración: oral | UAPS CIS P HB HG HESP | En el caso de AUPS y CIS, solamente para seguimiento y control, no para pacientes nuevos o no controlados. |
+|  |  | A11: VITAMINAS A11A: MULTIVITAMÍNICOS, COMBINACIONES A11AA: Multivitamínicos con minerales |  |  |  |  |
+| 27 | A11AA0300 | MULTIVITAMINAS PRENATALES | TAB/CAP | Tableta o cápsula en blíster o tira resistente a la luz. Administración: oral. Cada tableta o cápsula debe contener al menos: Hierro (como sulfato o fumarato): 60 mg Ácido fólico 400µg hasta 500µg Puede contener: calcio, flúor y otras vitaminas y minerales. | UAPS CIS P HB HG HESP |  |
+| 28 | A11AA0301 | MULTIVITAMINAS ADULTOS | TAB/CAP | Tableta de multivitaminas, en blíster o tira resistente a la luz, administración: oral. Cada tableta o cápsula debe contener al menos: Tiamina (clorhidrato): 1.0 a 10.0 mg Riboflavina (vit. B2): 1.0 a 10.0 mg Piridoxina (vit. B6): 2.0 a 5.0 mg Cianocobalamina (vit. B12): 3.0 a 5.0 µg Retinol (vit. A): 2,000 a 10,000 UI Vitamina C (ácido ascórbico): 30 a 90 mg Vitamina D | UAPS CIS P HB HG |  |
+| 29 | A11AA0302 | MULTIVITAMINAS PEDIATRICAS | FCO | Solución Oral en frasco gotero de 120ml protegido de la luz. Cada frasco debe contener al menos la siguiente composición: Vitamina A: 1250 a 3750 UI Vitamina D: 200 a 600 UI Vitamina E: 5 a 15 UI Vitamina C: 20 a 60 mg Tiamina: 1 a 33 mg Riboflavina: 0.4 a 1.2 mg Piridoxina: 0.35 a 3.3 mg Cianocobalamina: 4.5 µg Nicotinamida: 4.5 a 13.5 mg y puede contener: Hierro elemental: 5.0 a 15.0 mg Flúor: 0.25 a 1mg | UAPS CIS P HB HG |  |
+| 30 | A11AA0303 | MULTIVITAMINAS para infusión parenteral en pediatría. | VIAL | Polvo liofilizado para reconstituir a solución inyectable en vial resistente a la luz. Composición del liofilizado: Ácido ascórbico 80 mg Vitamina A (retinol) 2000 a 2300 unidades (0,6 a 0,7 mg) Vitamina D 200 a 400 unidades F.E.U. (5 a 10 mg) Clorhidrato de tiamina 1,2 mg 5-fosfato sódico de riboflavina 1,4 mg Clorhidrato de piridoxina 1 mg Niacinamida 17 mg Dexpantenol 5 mg Vitamina E (dl-alfa tocoferil acetato) 7 unidades F.E.U. (7 mg) Biotina 20 mg Ácido fólico 140 mg Vitamina B12 1 mg Fitonadiona (Vitamina K) 200 µg | HESP |  |
+| 31 | A11AA0304 | MULTIVITAMINAS para infusión parenteral en adultos. | VIAL | Polvo liofilizado para reconstituir a solución inyectable en vial resistente a la luz. Composición del liofilizado: Ácido ascórbico 100 mg Vitamina A (retinol) 3300 unidades (1 mg) Vitamina D 200 unidades F.E.U. (5 µg) Clorhidrato de tiamina 3 a 4 mg 5-fosfato sódico de riboflavina 3,6 mg Clorhidrato de Piridoxina 4 a 5 mg Niacinamida 40 mg Dexpantenol 15 mg Vitamina E (dl-alfa tocoferil acetato) 10 unidades F.E.U. (10 mg) Biotina 60 µg Ácido fólico 400 µg Vitamina B12: 5 µg | HESP |  |
+
+A
+
+|  |  | A11C: VITAMINA A Y D, INCLUYENDO COMBINACIONES DE LAS DOS A11CA: Vitamina A sola |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 32 | A11CA01 | RETINOL (Vitamina A) (palmitato) 200,000 U.I. | CAP/PER | Capsulas o Perlas de 200,000 UI de Retinol (Vitamina A) en forma de palmitato. En blister, tiras o frasco. Administración: oral. | UAPS CIS P HB HG HESP | En el caso de Hospitales, exclusivo para el manejo de niños desnutridos hospitalizados graves. |
+|  |  | A11CC: Vitamina D y análogos |  |  |  |  |
+| 33 | A11CC05 | Vitamina D3 0.25 mcg | CAP | Capsula de 0.25mcg de Vitamina D3. En blíster o tira. Administración: oral. | HESP | Uso exclusivo para tratamiento en pacientes renales. |
+|  |  | A11D: VITAMINA B1, SOLA Y EN COMBINACIÓN CON VITAMINAS B6 Y B12 A11DA: Vitamina B1 sola |  |  |  |  |
+| 34 | A11DA0100 | TIAMINA (Vitamina B1) (clorhidrato) 100 mg/ml | VIAL | Solución Inyectable de 100mg/ml de Tiamina (Vitamina B1) en forma de clorhidrato. En vial resistente a la luz de 10 ml. Administración: IM, IV | CIS P HB HG HESP HPSIQ |  |
+| 35 | A11DA0101 | TIAMINA (Vitamina B1) (clorhidrato) 100mg | TAB | Tableta de 100mg de Tiamina (vitamina B1) en forma de clorhidrato. En blíster o tira resistente a la luz. Las tabletas deben de estar libre de contacto con metal. Administración: oral. | CIS P HB HG HESP HPSIQ |  |
+|  |  | A11H:OTROS PREPARADOS DE VITAMINAS, MONODROGAS A11HA: Otros preparados de vitaminas, monodrogas |  |  |  |  |
+| 36 | A11HA02 | PIRIDOXINA (Vitamina B6) (clorhidrato) 50 mg | TAB/CAP | Tableta o cápsula de 50mg de Piridoxina (Vitamina B6) en forma de clorhidrato. En blíster o tira resistente a la luz. Administración: oral. | UAPS CIS P HB HG HESP I |  |
+|  |  | A12:Suplementos minerales A12A: CALCIO A12AA: Calcio |  |  |  |  |
+| 37 | A12AA0300 | CALCIO (gluconato) 10% | AMP | Solución inyectable al 10% de Calcio (gluconato) (equivalente a 100mg/ml) en ampolla de 10ml. Administración: IV | UAPS CIS P HG HESP I | En el caso de UAPS, CIS y HPISQ, es de uso exclusivo para equipo de emergencia. |
+| 38 | A12AA0401 | CALCIO(carbonato) 600mg (elemental) | TAB | Tableta recubierta de 600mg de Calcio elemental como carbonato de calcio. En blíster o tira. Administración: Oral | HB HG HESP | Uso exclusivo para tratamiento de pacientes renales y para pacientes con riesgo de o con Síndrome Hipertensivo Gestacional. |
+|  |  | A12AX: Combinaciones de calcio con otros fármacos |  |  |  |  |
+| 39 | A12AX00 | CALCIO (carbonato) 600mg (elemental) + VITAMINA D 200 UI | TAB | Tableta de 600mg de calcio elemental como carbonato de calcio más 200UI de Vitamina D. En blíster o tira. Administración: Oral | P HB HG HESP |  |
+|  |  | A12C: OTROS SUPLEMENTOS MINERALES A12CB: Zinc |  |  |  |  |
+| 40 | A12CB01 | ZINC (sulfato) 2mg/ml | FCO | Solución oral. Cada ml de solución contiene 2mg/ml de Zinc (sulfato). En frasco resistente a la luz de 100-120ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: Oral | UAPS CIS P HB HG HESP |  |
+|  |  | B: SANGRE Y ÓRGANOS FORMADORES DE SANGRE B01: AGENTES ANTITROMBÓTICOS B01A: AGENTES ANTITROMBÓTICOS B01AA: Antagonistas de la vitamina K |  |  |  |  |
+| 41 | B01AA03 | WARFARINA (sódica) 5 mg | TAB | Tableta ranurada de 5 mg de Warfarina (sódica). En blister o tira resistente a la luz. Administración: Oral | P HB HG HESP I |  |
+|  |  | B01AB: Grupo de la Heparina |  |  |  |  |
+| 42 | B01AB01 | HEPARINA (sódica) 5,000UI/ml | VIAL | Solución inyectable de 5000 UI/ml de Heparina (sódica) en vial de 5ml. Administración: IV,SC | HB HG HESP I |  |
+| 43 | B01AB0500 | ENOXAPARINA (sódica) 40mg/0.4ml (4000 UI) (libre de preservantes) | JE/prellenada | Solución inyectable con 40mg/0.4ml de Enoxaparina (sódica) equivalentes a 4,000 UI, en jeringa prellenada. Administración: sc. | P HB HG HESP I | En el caso de P, solo uso de Trombosis periférica y Tromboflebitis. |
+| 44 | B01AB0501 | ENOXAPARINA (sódica) 60mg/0.6ml (libre de preservantes) | JE/prellenada | Solución inyectable con 60mg/0.6ml de enoxaparina (sódica) equivalentes a 6,000 UI, en jeringa prellenada. Administración: SC. | P HB HG HESP I | En el caso de P, solo uso de Trombosis periférica y Tromboflebitis. |
+|  |  | B01AC: Inhibidores de la agregación plaquetaria, excluyendo Heparina |  |  |  |  |
+| 45 | B01AC04 | CLOPIDOGREL (bisulfato) 75mg | TAB | Tableta recubierta de 75mg de Clopidogrel (bisulfato). En blíster o tira. Administración: Oral. | P HB HG HESP I |  |
+| 46 | B01AC06 | ACIDO ACETIL SALICILICO 100mg | TAB | Tableta de 100mg de ácido acetil salicílico. En blíster o tira. Administración: Oral | UAPS CIS P HB HG HESP I |  |
+|  |  | B01AD: Enzimas |  |  |  |  |
+| 47 | B01AD01 | ESTREPTOQUINASA 1.5millones de UI | VIAL | Polvo estéril para reconstituir a solución inyectable de 1.5millones UI de estreptoquinasa, en vial. Administración: IV | P HB HG HESP I |  |
+|  |  | B02: ANTIHEMORRÁGICOS B02B: VITAMINA K Y OTROS HEMOSTÁTICOS B02BA: Vitamina K |  |  |  |  |
+| 48 | B02BA0100 | VITAMINA K1 (Fitomenadiona) 1 mg/1ml | AMP | Solución inyectable con 1mg/ml de Vitamina K1. Ampolla resistente a la luz de 1ml. Administración: IV,IM,SC | P HB HG HESP | Para uso en recién nacido, en sitios con baja frecuencia de atención del parto. |
+| 49 | B02BA0102 | VITAMINA K1 (Fitomenadiona) 10mg/1ml | AMP | Solución inyectable con 10mg/ml de vitamina K1. Ampolla resistente a la luz de 1ml. Administración: IV,IM,SC | P HB HG HESP |  |
+|  |  | B02BD: Factores de la coagulación sanguínea |  |  |  |  |
+| 50 | B02BD02 | FACTOR ANTIHEMOFILICO HUMANO (Factor VIII) 250-500UI | VIAL | Polvo liofilizado para reconstituir a solución inyectable de 250-500UI de factor anti hemofílico humano (Factor VIII). En vial. Vía de Administración: IV | HG HESP |  |
+|  |  | B03: PREPARADOS ANTIANÉMICOS B03A: PREPARADOS CON HIERRO B03AA: Hierro bivalente, preparados orales |  |  |  |  |
+| 51 | B03AA0701 | HIERRO (sulfato) 300mg (equivalente a 60mg de hierro elemental) | TB /GG | Tableta con capa entérica o Grageas de Hierro (sulfato) 300mg (equivalente a 60mg de hierro elemental). En tira o blister resistente a la luz. Administración: oral | UAPS CIS P HB HG |  |
+| 52 | B03AA0702 | HIERRO — (sulfato) 125mg/ml (equivalente a 25mg de hierro elemental) | FCO | Solución oral. Cada ml de solución oral contiene hierro sulfato 125mg (125mg/ml), equivalentes a 25mg de hierro elemental. Frasco gotero resistente a la luz de 30ml | UAPS CIS P HB HG |  |
+|  |  | B03B: VITAMINA B12 Y ÁCIDO FÓLICO B03BB: Ácido fólico y derivados |  |  |  |  |
+| 53 | B03BB0100 | ACIDO FOLICO 1 mg | TAB | Tableta de 1mg de ácido fólico. En blíster o tira. Vía de Administración: Oral | UAPS CIS P HB HG HESP |  |
+| 54 | B03BB0101 | ACIDO FOLICO 5 mg | TAB | Tableta de 5mg de ácido fólico. En blister o tira. Vía de Administración: Oral | UAPS CIS P HB HG HESP |  |
+|  |  | B03X: OTROS PREPARADOS ANTIANÉMICOS B03XA: Otros preparados antianémicos |  |  |  |  |
+| 55 | B03XA0100 | ERITROPOYETINA beta recombinante humana 2,000UI | VIAL o JE/prellenada | Polvo liofilizado para reconstituir a solución inyectable o solución Inyectable con 2,000 UI de Eritropoyetina beta recombinante. En vial o jeringa prellenada. No contiene preservantes. Administración: IV, SC. | HG HESP | Exclusivo para el manejo de pacientes con Insuficiencia Renal. |
+| 56 | B03XA0101 | ERITROPOYETINA alfa recombinante humana 2,000UI | VIAL o JE/prellenada | Polvo liofilizado para reconstituir a solución inyectable o solución Inyectable con 2,000 UI de Eritropoyetina alfa recombinante. En vial o jeringa prellenada. No contiene preservantes. Administración: IV, SC. | HG HESP | Exclusivo para el manejo de pacientes con Insuficiencia Renal. |
+|  |  | B05: SUSTITUTOS DE LA SANGRE Y SOLUCIONES PARA PERFUSIÓN B05A: Soluciones para nutrición parenteral B05AA: Sustitutos de la sangre y fracciones proteicas del plasma |  |  |  |  |
+| 57 | B05AA01 | ALBÚMINA HUMANA 25% (250mg/ml) | FCO | Solución inyectable no pirogénica de albúmina sérica obtenida por fraccionamiento de sangre, plasma, suero o placentas de donadores humanos sanos al 25% (250mg/ml). En Frasco. El producto debe haber tenido durante su manufactura, más de un proceso de inactivación viral (por ej. Por virus de hepatitis B, C, VIH). Cada unidad de plasma usada en la preparación de la albúmina no es reactiva para el antígeno de superficie de la hepatitis B (HBsAg), ni ningún otro virus. Esta es pasteurizada a 60*C por 10 horas. | HB HG HESP I |  |
 
 2
 
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de Presentación Código ATC No Nombre del medicamento J01CF0100 DICLOXACILINA (sódica) 125 mg/5ml FCO 179 180 J01CF0101 DICLOXACILINA (sódica) 500 mg CAP 181 JO1CF04 OXACILINA (sódica) 19 VIAL 182 JO1CRO1 AMPICILINA 1g + SULBACTAM 500mg VIAL J01CRO0201 AMOXICILINA (trihidrato) 875 mg + Acido Clavulánico (como clavulanato de potasio) 125 mg.
-
-TAB/CAP
-
-183 184
-
-JO1CRO200
-
-AMOXICILINA (trihidrato) 250mg + Acido Clavulánico (como FCO clavulanato de potasio) 62.5mg/5ml JO1CROS PIPERACILINA (sódica) 4g + TAZOBACTAM (sódico) 500mg 185 VIAL No. 34,327 Nivel de Atención Descripción Observaciones UAPS CISP HB HG HESP | Polvo para reconstituir a suspensión oral. Cada 5 ml de suspensión contienen 125mg de Dicloxacilina (125mg/5ml). Frasco resistente a la luz, de 100-120ml.Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc.
-
-Administración: oral Cápsula de 500mg de Dicloxacicilina (sódica) en blíster o tira. Administración:
-
-Oral.
-
-UAPS CISP HB
-
-HG
-
-HESP |
-
-Polvo estéril para reconstituir a solución inyectable de Oxacilina (sódica) 1g en vial.
-
-Administración: IV, IM.
-
-HB HG HESP |
-
-Polvo estéril para reconstituir a solución inyectable de Ampicilina 1gramo + Sulbactam 500mg, en vial.
-
-Administración: IV.
-
-HB HG HESP |
-
-Medicamento de lista complementaria. Debe considerarse para HB y HG, siempre y cuando presente el resultado de la sensibilidad exclusiva en el antibiograma y demuestre la resistencia al haber utilizado la primera y segunda linea antimicrobiana.
-
-HB HG HESP |
-
-Tableta o cápsula de Amoxicilina (trihidrato) 875mg + ácido Clavulánico (como clavulanato de potasio) 125mg. En blister o tiras. Administración: Oral Polvo para reconstituir a suspensión oral. Cada 5ml contienen Amoxicilina 250mgc + Ácido Clavulánico (como clavulanato de potasio) 62.5mg. Frasco resistente a luz, de 100-120ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc.
-
-Administración: oral.
-
-HB HG HESP |
-
-Polvo estéril para reconstituir a solución inyectable de Piperacilina (sódica) 4 gramos + Tazobactam (sódico) 500mg, en vial.
-
-Administración: IV
-
-HB HG HESP |
-
-Uso exclusivo como segunda línea de tratamiento cuando se demuestra resistencia a tratamiento de primera línea.
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de No. 34,327 Nivel de No | Código ATC Nombre del medicamento E Descripción 2 Observaciones Presentación Atención 186 | JO1DBO1 | CEFALEXINA (monohidrato) 500 CAP Cápsula de 500mg, en PHB HG mg blíster o tira. Administración: | HESP | oral 187 | JO1DB04 | CEFAZOLINA (sódica) 1g FCO Polvo estéril para reconstituir | HB HG J01DC01 CEFOXITINA (sódica) 1g a solución inyectable de HESP | Cefazolina (sódica) 1g. En vial. Administración: IV, IM Polvo estéril para reconstituir a solución inyectable de Cefoxitina (sódica) 19, en vial. Administración: IM, IV.
-
-HESP |
-
-189 | JO01DDO01 |CEFOTAXIMA (sódica) 1g VIAL Polvo estéril para reconstituir | KB HG a solución inyectable de 1g | HESP | de Cefotaxima (sódica).
-
-Administración: IV 190 | JO1DDO2 | CEFTAZIDIMA ( pentahidrato) 1g VIAL Polvo estéril para reconstituir | KB HG a solución inyectable de HESP | Ceftazidima (pentahidrato) 1g, en vial. Administración:
-
-IM, IV.
-
-191 | JO1DD0401 | CEFTRIAXONA (sódica) 1g VIAL Polvo estéril para reconstituir | P HB HG | En el caso de P, su uso a solución inyectable de HESP | | quedará condicionado a Ceftriaxona (sódica) 1g, en contra cultivo de muestras vial. Administración: IM, IV. de sensibilidad.
-
-192 | JO1DD0400 | CEFTRIAXONA (sódica) 250 mg VIAL Polvo estéril para reconstituir | UAPS En el caso de UAPS, CIS y a solución inyectable de CIS P HB [ P, uso exclusivo para Ceftriaxona (sódica) 250mg, | HG tratamiento de Gonorrea. en vial .Administración: IM, | HESP IV, 193 | JO1DDO8 | CEFIXIMA (trinidrato)100mg/5ml FCO Polvo para reconstituir a HBHG | Medicamento de lista MEROPENEM 500mg FCO 194 J01DH02 2 suspensión oral. Cada 5 ml |HESPI | complementaria: Uso de suspensión contienen 100mg de Cefixima (trihidrato) (100mg/5m)).
-
-Frasco resistente a la luz con capacidad para reconstituir de 50-60ml.
-
-Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: oral. exclusivo para Pediatría HB HG HESP | Polvo estéril para reconstituir a solución inyectable de Meropenem 500mg en vial.
-
-Administración: IV Debe considerarse para HB y HG, siempre y cuando presente el resultado de la sensibilidad exclusiva en el antibiograma y demuestre la resistencia al haber utilizado la primera y segunda linea antimicrobiana.
-
-La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 No | Código ATC Nombre del medicamento a Descripción PND Observaciones 195| JO1DH51 | IMIPENEM (monohidrato) 500mg Polvo estéril para reconstituir | HB HG | Debe considerarse para HB + CILASTATINA (sódica) 500mg. a solución inyectable de HESPI | y HG, siempre y cuando Imipenem (monohidrato) 500 presente el resultado de la mg + Cilastatina (sódica) sensibilidad exclusiva en el 500mg, en vial. antibiograma y demuestre la Administración: IV resistencia al haber utilizado la primera y segunda linea VIAL antimicrobiana.
-
-J01EC02 | SULFADIAZINA 500mg Tableta de Sulfadiazina 500mg en blíster o tira. HESP | Administración: oral, J01EE0101 | TRIMETOPRIM 160 mg + Tableta ranurada de UAPS SULFAMETOXAZOL 800mg Trimetoprim 160mg+ CIS P HB Sulfametoxazol 800mg, en |HG blíster o tira. Administración: | HESP | oral 198 | JO1EE0100 | TRIMETOPRIM 40 mg + FCO Suspensión oral. Cada 5ml | UAPS SULFAMETOXAZOL 200mg/5ml contienen Trimetoprim 40mg | CIS P HB + Sulfametoxazol 200mg. HG Frasco resistente a la luz de | HESP | 100-120ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc.
-
-Administración: oral J01FAO101 | ERITROMICINA (estearato o TAB Tableta de 500mg de UAPS etilsuccinato) 500 mg (no eritromicina (estearato o CISP HB estolato) etilsuccinato) (no estolato). | HG En blister o tira. HESP | Administración: oral 200 | JO1FAO100 | ERITROMICINA (etilsuccinato) FCO Polvo para reconstituir a UAPS 250mg/5ml (no estolato) suspensión oral. Cada 5ml |CISP HB de suspensión contienen HG 250mg de Eritromicina HESP | (etilsuccinato) (250mg/5ml) (no estolato). Frasco resistente a la luz de 60ml.
-
-Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: oral, 201 | JO1FAO900 | CLARITROMICINA 250mg/5ml FCO Polvo para reconstituir a P HB HG | Medicamento de lista suspensión oral. Cada 5ml |HESPI | complementaria: Uso de suspensión contienen exclusivo para tratamiento 250mg de Claritromicina de Helycobacter pilory en (250mg/5ml). En frasco pediatría; y para tratamiento resistente a la luz con de neumonía atípica cuando capacidad para reconstituir a no hay otra opción 60ml. Acompañado de terapéutica. medida dosificadora calibrada en escala fraccionada por ml o cc.
-
-Administración: oral.
-
-HAM REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de No. 34,327 Nivel de No | Código ATC Nombre del medicamento p mo Descripción 0 Observaciones resentación Atención 202 | JO1FAO901 | CLARITROMICINA 500mg TAB/CAP Tableta o cápsula de 500mg | P HB HG | Medicamento de lista de Claritromicina. En blister [| HESP | | complementaria: Uso o tiras. Administración: oral exclusivo para tratamiento de Helycobacter pilory.
-
-203 | JO1FA1002 | AZITROMICINA 500mg VIAL Polvo estéril para reconstituir | HG Debe considerarse para HB a solución inyectable de HESPI | y HG, siempre y cuando Azitromicina 500mg en vial. presente el resultado de la Administración: IV. sensibilidad exclusiva en el antibiograma y demuestre la resistencia al haber utilizado la primera y segunda línea antimicrobiana.
-
-204 | JO1FA1001 | AZITROMICINA (anhidra o TAB/CAP Tableta recubierta o cápsula | UAPS En el caso de UAPS y CIS, dihidrato) 500mg de 500mg de Azitromicina CIS P HB | uso exclusivo en el manejo (anhidra o dihidrato). En HG sindrómico de ITS. blíster o tira. Administración: | HESP | oral.
-
-205 | JO1FA1000 | AZITROMICINA (dihidrato) FCO Polvo para reconstituir a P HB HG 200mg/5ml suspensión oral. Cada 5ml | HESP | contienen Azitromicina 200mg (200mg/5ml). Frasco resistente a la luz de 15-25ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc.
-
-Administración: oral 206 | JO01FFO102 | CLINDAMICINA (clorhidrato) 300 CAP Cápsula de Clindamicina PHB HG mg (clorhidrato) 300mg, en HESP | blíster o tira. Administración: oral.
-
-207 | JO1FFO101 | CLINDAMICINA (fosfato) AMP Solución inyectable de HB HG 150mg/ml Clindamicina (fosfato) HESP | 150mg/ml. Ampolla de 2ml.
-
-Administración: IM, IV 208 | J01FFO100 | CLINDAMICINA (palmitato) FCO Solución oral. Cada 5ml P HB HG 75mg/5ml contiene 75mg de HESP | JO1GA01 ESTREPTOMICINA 1g J01GB03 GENTAMICINA (sulfato) 40mg/ml 210 VIAL ET Clindamicina (palmitato).
-
-Frasco resistente a la luz, de 100-120ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc.
-
-Administración: oral Polvo estéril para reconstituir a solución inyectable de estreptomicina 1g, en vial.
-
-Administración: IV.
-
-Medicamento de lista complementaria Solución inyectable de Gentamicina (sulfato) 40mg/ml, en vial o ampolla protegido de la luz, de 2ml.
-
-Administración: IM, IV.
-
-P HB HG HESP | REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 Las . Unidad de ias Nivel de ] No | Código ATC Nombre del medicamento Presentación Descripción Atención Observaciones 211 | JO1GBO4 | KANAMICINA (sulfato) 1 g VIAL Solución inyectable de | Medicamento de lista Kanamicina (sulfato) 1 g en complementaria. vial. Administración: IV Tratamiento TB MDR.
-
-212 | JO1GBO601 | AMIKACINA (sulfato) 250mg/ml VIAL Solución inyectable de P HB HG | En el caso de P, su uso Amikacina (sulfato) HESP | | quedará condicionado a 250mg/ml, en vial de 2ml. contra cultivo de muestras Administración: IM, IV. de sensibilidad.
-
-213 | JO1GBO600 | AMIKACINA (sulfato) 50mg/ml VIAL Solución inyectable de P HB HG | En el caso de P, su uso J01MA0201 CIPROFLOXACINA (clorhidrato) Amikacina (sulfato) 50mg/ml, | HESP | | quedará condicionado a en vial o ampolla de 2ml. contra cultivo de muestras Administración: IM, IV. de sensibilidad.
-
-Tableta de 500mg de
-
-PHB HG
-
-500 mg Ciprofloxacina (clorhidrato). | HESP | En blíster o tira.
-
-Administración: oral 215 | JO1MAO200 | CIPROFLOXACINA (lactato) VIAL Solución inyectable de HB HG 200mg Ciprofloxacina (lactato) HESP | 200mg en vial de vidrio protegido de la luz, de 100ml. Administración: IV.
-
-216 | JO1MA1200 | LEVOFLOXACINA TAB Tableta de 750mg de HBHG | Debe considerarse para HB (hemihidrato)750 mg Levofloxacina (hemihidrato) | HESP | | y HG, siempre y cuando en blister o tira. presente el resultado de la Administración: oral. sensibilidad exclusiva en el antibiograma y demuestre la resistencia al haber utilizado la primera y segunda línea antimicrobiana.
-
-217 | JO1MA1201 | LEVOFLOXACINA 750 mg VIAL/BOL | Solución inyectable de HBHG | Debe considerarse para HB Levofloxacina (hemihidrato) | HESP | | y HG, siempre y cuando 750 mg en vial o bolsa. presente el resultado de la Administración: IV sensibilidad exclusiva en el antibiograma y demuestre la resistencia al haber utilizado la primera y segunda línea antimicrobiana.
-
-218 | JO1MA1202 | LEVOFLOXACINA 500 mg VIAL/BOL | Solución inyectable de HBHG | Debe considerarse para HB Levofloxacina (hemihidrato) | HESP | | y HG, siempre y cuando 500 mg en vial o bolsa.
-
-Administración: IV presente el resultado de la sensibilidad exclusiva en el antibiograma y demuestre la resistencia al haber utilizado la primera y segunda línea antimicrobiana.
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de Presentación Código ATC No Nombre del medicamento VANCOMICINA (clorhidrato) 500 mg 219 JO1XA01 VIAL J01XE01 NITROFURANTOINA 100mg TAB ANFOTERICINA B (desoxicolato sodico o complejo liposomal) 50 mg JO2AA0100 222 JO2AA0101 ANFOTERICINA B 50mg VIAL No. 34,327 Nivel de Atención Descripción Observaciones Polvo estéril para reconstituir a Solución inyectable de Vancomicina (clorhidrato) 500mg en Vial.
-
-Administración: IV Debe considerarse para HB y HG, siempre y cuando presente el resultado de la sensibilidad exclusiva en el antibiograma y demuestre la resistencia al haber utilizado la primera y segunda línea antimicrobiana.
-
-HESP |
-
-Tableta de 100mg de Nitrofurantoína. En blíster o tira. Administración: oral.
-
-UAPS CIS P HB
-
-HG
-
-HESP |
-
-Polvo liofilizado estéril para reconstituir a solución inyectable de Anfotericina B (desoxicolato sódico o complejo liposomal) 50mg en Vial. Incluye: 1 filtro de 5 micras. Administración: IV Uso exclusivo en el manejo de la Leishmaniasis visceral.
-
-Polvo liofilizado estéril para reconstituir a solución inyectable de Anfotericina B 50mg en Vial.
-
-Administración: IV
-
-HESP |
-
-223 | J02AC0101 | FLUCONAZOL 10mg/ml FCO Polvo para reconstituir a P HB HG suspensión oral. Cada ml de | HESP | suspensión contiene 10mg de Fluconazol (10mg/ml) en frasco de 35-40ml.
-
-Administración: oral.
-
-224 | JO2AC0102 | FLUCONAZOL 150mg CAP Cápsula de 150mg de UAPS En el caso de UAPS y CIS, Fluconazol. En blister o tira. | CIS P HB | solo para uso en pacientes Administración: Oral HG VIH con infecciones HESP | | Oportunistas.
-
-225 | J02AC0100 | FLUCONAZOL 2mg/ml VIAL Solución Inyectable de HESP | 226 JO2AX06 ANIDULAFUNGINA 100mg FCO 2mg/ml de Fluconazol. En vial de 100ml.
-
-Administración: IV Polvo estéril para reconstituir a solución inyectable de Anidulafungina 100mg. En vial. Administración: IV HESP | Uso exclusivo para el servicio de Infectología REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 No | Código ATC Nombre del medicamento E eS Descripción Miel bed Observaciones resentación Atención 227 | JO4AA01 | ACIDO P-AMINOSALICILICO SOB Polvo para reconstituir a | Medicamento de lista solución oral de ácido p- complementaria. amino salicílico (sódico)
-
-5.529 equivalente a 4g de ácido p-amino salicílico, en sobre. Administración: oral 228 | JO4AB01 | CICLOSERINA 250mg CAP Cápsula de Cicloserina | Medicamento de lista 250mg en blíster. complementaria Administración: oral 229 | J04AB0200 | RIFAMPICINA 100mg/5ml FCO Solución oral. Cada 5ml de | UAPS En el caso de segundo nivel solución contienen 100mg | CIS P HB | de atención, exclusivo para de Rifampicina. Frasco HG iniciar esquema de resistente a la luz de 100ml. | HESPI | tratamiento y referir a primer Acompañado de medida nivel de atención para dosificadora calibrada en continuar su tratamiento. escala fraccionada por ml o cc. Administración: oral.
-
-230 | JO4AB0201 | RIFAMPICINA 300mg TAB Tableta de Rifampicina 300mg en blister, Administración: oral 231 | JO4AB30 | CAPREOMICINA 1g VIAL Solución inyectable de Medicamento de lista Capreomicina 1g en vial.
-
-Administración: IV. complementaria 232 | JO4AC0100 | ISONIAZIDA 100 mg TAB Tableta de Isoniazida 100mg | UAPS en blister. Administración: CISP HB oral HG HESP | 233 | J04AC0101 | ISONIAZIDA 300 mg TAB Tableta de Isoniazida 300mg | UAPS 234 JO04AD03 ETIONAMIDA 250mg TAB en blister. Administración: CISP HB oral HG HESP | Tableta de Etionamida 250mg en blister.
-
-Administración: oral.
-
-Medicamento de lista complementaria 235 | JO4AK01 | PIRAZINAMIDA 500mg TAB Tableta de Pirazinamida UAPS En el caso de segundo nivel 500mg en blíster. CIS P HB | de atención, exclusivo para Administración: oral HG iniciar esquema de HESP | | tratamiento y referir a primer nivel de atención para continuar su tratamiento.
-
-236 | JO4AK02 | ETAMBUTOL (clorhidrato) TAB Tableta de Etambutol UAPS En el caso de segundo nivel 400mg (clorhidrato) 400mg en CIS P HB | de atención, exclusivo para 237 RIFAMPICINA 150mg + ISONIAZIDA 150 mg TAB J04AM0200 blister. Administración: oral | HG iniciar esquema de HESP 1] | tratamiento y referir a primer nivel de atención para continuar su tratamiento.
-
-Tableta de combinación a dosis fija de Rifampicina 150mg* Isoniazida 150mg, en blíster. Administración:
-
-UAPS CISP HB
-
-HG
-
-HESP |
-
-En el caso de segundo nivel de atención, exclusivo para iniciar esquema de tratamiento y referir a primer nivel de atención para continuar su tratamiento. oral SN REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de Presentación No | Código ATC Nombre del medicamento 238 | JO4AM0601 RIFAMPICINA 150mg + ISONIAZIDA 75mg + PIRAZINAMIDA 400mg + Etambutol 275 mg No. 34,327 Nivel de Atención Descripción Observaciones UAPS CIS P HB HG Tableta de combinación a dosis fija de Rifampicina 150mg+ Isoniazida 75mg + Pirazinamida 400mg + Etambutol 275 mg, en blíster. Administración: oral En el caso de segundo nivel de atención, exclusivo para iniciar esquema de tratamiento y referir a primer nivel de atención para continuar su tratamiento.
-
-HESP |
-
-J04BA0101 CLOFAZIMINA 100mg Cápsula de Clofazimina Medicamento de lista 100mg, en blister. HESP complementaria Administración: oral 240 | JO4BAO100 CLOFAZIMINA 50mg CAP Cápsula de Clofazimina HG Medicamento de lista 50mg, en blíster. HESP complementaria Administración: oral 241 | JO04BAO2 |DAPSONA 100 mg TAB Tableta de 100mg de HG 242 | JO5AB0103 ACICLOVIR 400 mg TAB 243 | JO5AB0101 ACICLOVIR (sal sódica) 250 mg VIAL 244 | JO5ABO100 ACICLOVIR 200mg/5ml FCO Dapsona. En blister. HESP Administración: oral.
-
-P HB HG HESP |
-
-Tableta ranurada de 400mg de Aciclovir. En blíster o tira.
-
-Administración: oral
-
-HESP |
-
-Polvo liofilizado estéril para reconstituir a solución inyectable, 250mg de Aciclovir (sódica) en vial.
-
-Administración: IV Suspensión oral. Cada 5 ml de suspensión contiene 200mg de Aciclovir. Frasco de 100-125ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc.
-
-Administración: oral
-
-HB HG HESP |
-
-245 | JO5AE03 |RITONAVIR 100 mg TAB Tableta de 100mg de HG Ritonavir. En frasco de 30 HESP 1 tabletas. Administración: oral 246 | JO5AE1O | DARUNAVIR 600 mg TAB Tableta de 600mg de HG Medicamento de lista Darunavir. En frasco de 60 |HESPI | complementaria tabletas. Administración: oral.
-
-247 | JO5AFO101 | ZIDOVUDINA 100mg CAP Cápsula de Zidovudina CIS P HB 100mg, en frasco de 100 HG cápsulas. Administración: HESP | oral 248 | JO5AFO100 | ZIDOVUDINA 10mg/ml FCO Solución oral. Cada ml CIS P HB ER contiene 10 mg de HG Zidovudina (10mg/ml). HESP 1 Frasco resistente a la luz en volumen de 240ml.
-
-Acompañado de medida dosificadora calibrada en escala fraccionada por ml o La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 Unidad de Presentación No | Código ATC Nombre del medicamento Nivel de 0 Observaciones Atención Descripción cc. Administración: Oral.
-
-249 | JO5AFO102 | ZIDOVUDINA 300mg TAB Tableta de 300mg de CIS P HB Zidovudina. En frasco de 30 | HG tabletas. Administración: oral | HESP | 250 | JO5AFO500 |LAMIVUDINA 10mg/ml FCO Solución oral. Cada ml CISP HB contiene 10 mg de HG Lamivudina (10mg/m)). HESP | Frasco resistente a la luz en volumen de 240ml.
-
-Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: Oral.
-
-251 | JO5AFO501 | LAMIVUDINA 150mg TAB Tableta de 150mg de CIS P HB Lamivudina. En frasco de 60 | HG tabletas. Administración: oral | HESP | 252 | JO5AFO0600 | ABACAVIR 20 mg/ml FCO Suspensión oral. Cada ml CIS P HB contiene 20mg de Abacavir | HG (20mg/ml). Frasco resistente | HESP | a la luz en volumen de 240ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc.
-
-Administración: Oral 253 | JO5AF0601 | ABACAVIR 300mg TAB Tableta de 300mg de CISP HB Abacavir. En frasco de 60 HG tabletas. Administración: oral | HESP | 254 | JO5AFO7 | TENOFOVIR (disoproxil TAB Tableta de 300mg de CIS P HB fumarato) 300mg Tenofovir (disoproxil HG fumarato, equivalente a 245 | HESP | mg de Tenofovir disoproxil).
-
-En frasco de 30 tabletas.
-
-Administración: oral 255 | JO5AGO100 | NEVIRAPINA 10mg/ml Suspensión oral. Cada ml CIS P HB contiene 10mg de HG Nevirapina (10mg/ml). HESP | Frasco resistente a la luz en FCO volumen de 240ml.
-
-Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: Oral 256 TAB Tableta de 200Ómg de CIS P HB Nevirapina. En frasco de 60 | HG J05AG0101 | NEVIRAPINA 200 mg tabletas. Administración: oral | HESP | 257 CAP Cápsula de Efavirenz CIS P HB J05AG0301 | EFAVIRENZ 200mg oral 200mg, en frasco de HG 9Ocápsulas. Administración: | HESP | HAN REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 No | Código ATC Nombre del medicamento a de Descripción Nivel de Observaciones resentación Atención 258 CAP Cápsula de Efavirenz 50mg, | CIS P HB en frasco de 30 cápsulas. HG JO5AGO0300 | EFAVIRENZ 50mg Administración: oral HESP | 259 TAB Tableta de 600mg de CIS P HB Efavirenz 600mg. En frasco | HG de 30 tabletas. HESP | JO5AG0302 | EFAVIRENZ 600mg Administración: oral 260 | JO5AGO400 | ETRAVIRINA 100 mg TAB Tableta de 100mg de HESPI | Medicamento de lista Etravirina. En frasco de 120 complementaria tabletas. Administración: oral 261 | JO5AG0401 | ETRAVIRINA 200 mg TAB Tableta de 200mg de HESPI | Medicamento de lista Etravirina. En frasco de 120 complementaria tabletas. Administración: oral 262 | JO5ARO1 | ZIDOVUDINA 300mg + TAB Tableta de combinación a CIS P HB LAMIVUDINA 150mg dosis fija de Zidovudina HG 300mg + Lamivudina 150mg, | HESP | en frasco de 60 tabletas.
-
-Administración: oral 263 | JO5ARO3 | TENOFOVIR (disoproxil TAB Tableta de combinación a CISP HB fumarato) 300mg + dosis fija de Tenofovir HG EMTRICITABINA 200mg (disoproxil fumarato) 300mg | HESP | + Emitricitabina 200mg, en frasco de 30 tabletas.
-
-Administración: oral 264 | JO5AROG | TENOFOVIR (disoproxil TAB Tableta de combinación a CISP HB fumarato) 300mg+ dosis fija de Tenofovir HG EMTRICITABINA 200 mg + (disoproxil fumarato) 300mg | HESP | EFAVIRENZ 600mg + Emtricitabina 200mg + Efavirenz 600mg, en frasco de 30 tabletas.
-
-Administración: oral 265 | JO5AR1001 | LOPINAVIR 200mg + TAB Tableta de combinación a CIS P HB RITONAVIR 50mg dosis fija de Lopinavir 200mg | HG + Ritonavir 50mg, en frasco | HESP | de 120 tabletas.
-
-Administración: oral 266 | JO5AR1000 | LOPINAVIR 80mg + RITONAVIR FCO Solución oral. Cada ml de CIS P HB 20mg por ml solución oral contiene HG Lopinavir 80mg + Ritonavir | HESP | 20mg (80+20mg/ml). Frasco resistente a la luz, acompañado de jeringa graduada en escala fraccionada de ml y mg de 40ml. Administración: Oral 267 | JO5AX08 | RALTEGRAVIR (potásico) 400 TAB Tableta recubierta de HESPI | Medicamento de lista mg Raltegravir (potásico) complementaria 400mg, en frasco de 60 tabletas. Administración: oral.
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de Presentación No | Código ATC | Nombre del medicamento 268 | JOGAAO300 SUERO ANTIOFÍDICO polivalente anticoral VIAL No. 34,327 Nivel de Atención Descripción Observaciones Solución inyectable de suero antiofídico polivalente anticoral en vial o polvo liofilizado para reconstituir a solución inyectable de Suero antiofídico polivalente anticoral en vial.
-
-UAPS CISP HB
-
-HG
-
-HESP
-
-Se debe garantizar la medida adecuada para su buena conservación.
-
-La antivenina (Micrurus nigrocinctus) es un suero antitóxico. La antivenina es una preparación estéril, no pirogénica derivada por secado de una solución congelada de globulinas neutralizadoras específicas del veneno del suero de caballos sanos inmunizados contra el veneno de la serpiente coral.
-
-El suero anti-coral es eficaz en los accidentes causados por las serpientes Micrurus nigrocinctus, Micrurus fulvius y Micrurus d. carinicaudus Administración: IM IV REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de Presentación No | Código ATC 269 | JOGAAO301 270 | JO6BAO2 Nombre del medicamento SUERO ANTIOFÍDICO polivalente anticrotálido VIAL INMUNOGLOBULINA humana hiperinmune 5g/100ml VIAL 271 JO6BB01 INMUNOGLOBULINA ANTI D(RH+) 0.3 mg/ml 6 1500Ul VIAL o JE/prellenada E oo —— No. 34,327 Nivel de Atención Descripción Observaciones Solución inyectable de suero antiofídico polivalente anticrotálido en vial o polvo liofilizado para reconstituir a solución inyectable de Suero antiofídico polivalente anticrótalido en vial UAPS CIS P HB HG HESP Se debe garantizar la medida adecuada para su buena conservación.
-
-La antivenina (Crotalidae) polivalente es un suero antitóxico. La antivenina es una preparación estéril, no pirogénica derivada por secado de una solución congelada de globulinas neutralizadoras específicas del veneno del suero de caballos sanos inmunizados contra el veneno de Crotalus durissus (cascabel), Bothrops asper; éste contiene el antígeno básico en los venenos de todos los miembros de la familia Crotalidae. El suero es efectivo en los accidentes causados por todas las serpientes centroamericanas excepto las corales y la serpiente de mar.
-
-Administración: IM,IV Polvo liofilizado para reconstituir a solución inyectable de Inmunoglobulina humana hiperinmune 50mg/ml + ampolla con disolvente (agua estéril para inyección o solución de cloruro de sodio al 0.9% estéril para inyección) o solución inyectable de inmunoglobulina humana hiperinmune 50mg/ml.
-
-Administración: IV
-
-HB HG HESP |
-
-Vial con polvo liofilizado conteniendo Inmunoglobulina Anti D (RH+) 0.3mg/ml equivalente a 1500Ul + ampolla con diluyente (agua estéril para inyección o solución de cloruro de sodio al 0.9% estéril para inyección) o Jeringa prellenada con solución inyectable de inmunoglobulina Anti D HB HG HESP REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de Presentación No Código ATC Nombre del medicamento 272 JO6BB02 INMUNOGLOBULINA humana antitetánica 250 U.1.
-
-VIAL o JE/prellenada 273
-
-JOGBB04
-
-INMUNOGLOBULINA humana antihepatitis B
-
-VIAL
-
-274
-
-JO6BBO5
-
-INMUNOGLOBULINA humana antirrábica 150U.1.
-
-VIAL JO7AJ52
-
-VACUNA DPT (difteria, pertusis y tétano) No. 34,327 Nivel de Atención Descripción Observaciones (RH+) 0.3mg (1500U1).
-
-Administración: IM.
-
-Vial con polvo liofilizado conteniendo Inmunoglobulina Humana antitetánica 250 U.l. + ampolla con disolvente contiene: Agua para Inyección 2 ml. O P HB HG HESP En el caso de P, solo para iniciar tratamiento y referir al segundo nivel de atención.
-
-Jeringa prellenada que contiene una solución estéril de proteínas humanas conjuntamente con el anticuerpo de la toxina tetánica en concentración de 250 Ul en solución.
-
-Administración intramuscular.
-
-Solución inyectable de Inmunoglobulina humana antihepatitis B o Vial con polvo liofilizado conteniendo Inmunoglobulina humana antihepatitis B + ampolla con diluyente (agua estéril para inyección). Administración:
-
-IM.
-
-HB HG HESP
-
-Vial con polvo liofilizado conteniendo Inmunoglobulina humana antirábica150Ul/ml + ampolla con diluyente (agua estéril para inyección) o Solución inyectable de inmunoglobulina humana antirrábica 150 Ul Administración: IM. NO administrar vía IV.
-
-P HB HG HESP
-
-En el caso de P, solo para iniciar tratamiento y referir al segundo nivel de atención.
-
-Solución inyectable de Vacuna DPT (difteria, pertusis y tétano). En vial.
-
-Dosis por vial: 10.
-
-Administración: IM.
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 No | Código ATC Nombre del medicamento E de Descripción Nivel de Observaciones resentación Atención 276 | JO7ALO2 |VACUNA ANTINEUMOCOCO FCO Suspensión inyectable que | UAPS POLISÁCARIDO, CONJUGADA contiene partes de 13 tipos | CIS P 13 VALENTE. PEDIÁTRICA. distintos de la bacteria Streptococcus pneumonie.
-
-En vial. Dosis por vial: 1.
-
-Administración: IM.
-
-277 | JO7AM5100 | VACUNA TOXOIDE (DT+) VIAL Solución inyectable de UAPS TETANICO DIFTERICO pediatría Vacuna Toxoide diftérico + | CIS P Toxoide tetánico. En vial.
-
-Dosis por vial: 10.
-
-Administración: IM 278 | JO7AM5101 | VACUNA TOXOIDE (Td) VIAL Solución inyectable de UAPS TETANICO DIFTERICO adultos Vacuna Toxoide diftérico + |CISP Toxoide tetánico. En vial.
-
-Dosis por vial: 10.
-
-Administración: IM 279 | JO7ANO1 | VACUNA BCG VIAL Polvo estéril para reconstituir | UAPS VACUNA INFLUENZA adultos JO7BB0100 VACUNA INFLUENZA pediátrica 281 J07BB0101 VIAL a solución inyectable de CISP HB Vacuna BCG más diluyente. | HG En vial. Dosis por vial: 10. HESP Administración: IM.
-
-Solución inyectable de Vacuna para Influenza estacional para adulto. Dosis por vial: 10. Administración:
-
-CISP
-
-IM.
-
-Solución inyectable de Vacuna para Influenza estacional pediátrica. Dosis por vial: 10. Administración:
-
-UAPS CISP
-
-IM.
-
-282 | JO7BCO0100 | VACUNA HEPATITIS B VIAL Suspensión inyectable de UAPS Solamente para población recombinante adultos Vacuna Hepatitis B CISP de riesgo. recombinante. Presentación adulto, en vial, dosis por vial:
-
-1. Administración: IM.
-
-283 | J07BC0101 | VACUNA HEPATITIS B VIAL Suspensión inyectable de UAPS recombinante pediátrica Vacuna Hepatitis B CISP HB 284 J07BD52 VACUNA SRP (sarampión, rubéola y paperas) VIAL E recombinante. Presentación | HG pediátrica, en vial, dosis por | HESP vial: 1. Administración: IM.
-
-Polvo para reconstituir a solución inyectable de Vacuna SRP (contiene virus vivos atenuados de sarampión, rubeola y paperas), más diluyente. En vial protegido de la luz.
-
-Dosis por vial: 1.
-
-Administración: SC.
-
-UAPS CISP
-
-Unidad de Diz Nivel de No | Código ATC Nombre del medicamento Presentación Descripción Atención Observaciones 285 | JO7BD53 | VACUNA SR (sarampión y VIAL Polvo para reconstituir a UAPS rubéola) solución inyectable de CISP Vacuna SR (Contiene virus vivos atenuados de sarampión y rubéola) más diluyente. En vial protegido de la luz. Dosis por vial: 10.
-
-Administración: SC.
-
-286 JO7BFO200 | VACUNA ANTIPOLIOMIELITICA VIAL Solución oral del Vacuna UAPS (SALK) Antipoliomielitica (SALK). En | CIS P vial. Dosis por vial: 20.
-
-Administración: oral.
-
-287 JO7BFO201 | VACUNA ANTIPOLIOMIELITICA VIAL Solución oral de Vacuna UAPS TRIVALENTE (SABIN ORAL) Antipoliomielitica trivalente | CIS P (SABIN). En vial.
-
-Administración: oral.
-
-288 JO7BHO1 [|VACUNA CONTRA ROTAVIRUS FCO Solución oral de vacuna UAPS contra rotavirus. En un CISP aplicador oral. Dosis por vial:
-
-1. Administración: oral 289 JO7BLO1 VACUNA FIEBRE AMARILLA VIAL Polvo estéril para reconstituir Definido por el Depto. De 290 JO07CA11 | VACUNA PENTAVALENTE (DPT, Hepatitis B y HIB) L: AGENTES ANTINEOPLÁSICOS E INMUNOMODULADORES a solución inyectable de Vigilancia Epidemiológica de Vacuna Fiebre Amarilla más cada Región diluyente. En vial. Dosis por vial: 10. Administración: IM Solución inyectable de Vacuna Pentavalente (DPT, Hepatitis B y HIB). En vial.
-
-Dosis por vial: 1.
-
-Administración: IM.
-
-291 | LO1AAO101 | CICLOFOSFAMIDA VIAL Polvo estéril para reconstituir | HESP (monohidrato) 200mg a solución inyectable de Ciclofosfamida (monohidrato) 200mg, en vial. Adminsitración: IV 292 | LO1AAO102 | CICLOFOSFAMIDA VIAL Polvo estéril para reconstituir | HESP (monohidrato) 500mg a solución inyectable de Ciclofosfamida (monohidrato) 500mg, en vial. Adminsitración: IV 293 | LO1AAO100 | CICLOFOSFAMIDA 50mg TAB Tableta de 50mg de HESP Ciclofosfamida. En blíster, tira o frasco. Administración: oral HAM REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 No | Código ATC Nombre del medicamento ao de Descripción Nivel de Observaciones resentación Atención 294 | LO1AA02 | CLORAMBUCILO (cloruro) 2mg TAB Tableta recubierta de 2mg HESP de Clorambucilo (cloruro).
-
-En blíster, tira o frasco.
-
-Administración: oral.
-
-295 | LO1AA03 | MELFALAN 2mg TAB Tableta recubierta de 2mg HESP de Melfalano. En blíster, tira o frasco. Administración: oral 29 | LOAA06 [| IFOSFAMIDA 1g VIAL Polvo estéril para reconstituir | HESP L01AX0301 TEMOZOLAMIDA 100mg a solución inyectable de Ifosfamida 19. En vial Administración: IV Cápsula de 100mg de Temozolamida. En frasco resistente a la luz.
-
-Administración: oral Medicamento de lista complementaria 298 | LO1AX0302 | TEMOZOLAMIDA 250mg CAP Cápsula de 250mg de HESP Medicamento de lista Temozolamida. En frasco complementaria resistente a la luz.
-
-Administración: oral 299 | LO1AX04 |DACARBAZINA 200mg VIAL Polvo estéril para reconstituir | HESP METOTREXATO 2.5mg LO1BA0100 METOTREXATO 500 mg 301 L01BA0102 VIAL 302 L01BA0101 METOTREXATO 50mg VIAL a solución inyectable de Dacarbazina 200mg. En vial protegido de la luz.
-
-Administración: IV Tableta de 2.5mg de Metotrexato. En blíster.
-
-Administración: oral
-
-HESP
-
-Polvo estéril para reconstituir a solución inyectable o Solución inyectable de 500mg de Metotrexato. En vial resistente a la luz.
-
-Administración: IM,IV,IT Polvo estéril para reconstituir a solución inyectable o Solución inyectable de 50mg de Metotrexato. En vial resistente a la luz.
-
-Administración: IM,IV,IT
-
-HESP
-
-303 | LO1BBO02 |6-MERCAPTOPURINA (6-MP) TAB Tableta de 50mg de 6- HESP 50mg mercaptopurina. En blíster o frasco. Administración: oral 304 | L01BBO5 | FLUDARABINA (fosfato) VIAL Polvo liofilizado para HESP 305 L01BC0100 CITARABINA 100 mg VIAL 2 reconstituir a solución inyectable con 50mg de Fludarabina (fosfato). En vial. Administración IV.
-
-Polvo estéril para reconstituir a solución inyectable o Solución Inyectable de Citarabina 100mg, en vial.
-
-Administración: IV
-
-HESP
-
-La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 Unidad de Nivel de No | Código ATC Nombre del medicamento Descripción Atención Observaciones Presentación 306 LO01BCO101 | CITARABINA 500 mg VIAL Polvo estéril para reconstituir | HESP Solución inyectable o Solución Inyectable de Citarabina de 500mg en Vial.
-
-Administración: IV 307 LO01BCO2 |5-FLUOROURACILO (5-FU) 50 VIAL Solución Inyectable con HESP mg/ml 50mg/ml de 5-Fluoracilo. En vial de 10ml. Administración:
-
-IV 308 L01BC0500 | GEMCITABINA (clorhidrato) 200 VIAL Polvo liofilizado para HESP mg reconstituir a solución inyectable de Gemcitabina (clorhidrato) 200mg. En Vial.
-
-Administración: IV 309 LO01BCO501 | GEMCITABINA 1 g VIAL Polvo liofilizado para HESP reconstituir a solución inyectable de Gemcitabina (clorhidrato) 1g. En Vial.
-
-Administración: IV 310 L01BCO6 |CAPECITABINE 500 mg TAB Tableta recubierta de 500mg | HESP de Capecitabine. En blister resistente a la luz.
-
-Administración: oral 311 LO1CA01 | VINBLASTINA (sulfato) 10 mg Polvo estéril para reconstituir a solución inyectable o Solución inyectable de Vinblastina (sulfato) de 10mg. En vial resistente a la luz. Administración: IV 312 LO1CA02 |VINCRISTINA (sulfato) 1 mg VIAL Polvo estéril para reconstituir | HESP a solución inyectable o Solución inyectable de Vincristina (sulfato) de 1mg.
-
-En vial resistente a la luz.
-
-Administración: IV 313 LO1CA04 | VINORELBINA (bitartrato) VIAL Solución inyectable de HESP 10mg/ml 10mg/ml de Vinorelbina (bitartrato). En vial resistente a la luz, de 10ml.
-
-Administración: IV 314 LO01CBO01 |ETOPOSIDO (VP-16) 20 mg/ml Solución inyectable de 20mg/ml de Etoposido. En vial protegido de la luz con 5ml de solución.
-
-Administración: IV L01CD0101 | PACLITAXEL 6mg/ml Solución inyectable con (150mg/25ml) 6mg/ml de Paclitaxel en vial de 25 ml (equivalente a 150mg/25ml).
-
-Administración: IV 316 | LO01CD0100 | PACLITAXEL 6mg/ml (30mg/5ml) VIAL Solución inyectable con HESP 6mg/ml de Paclitaxel en vial de 5 ml (equivalente a 30mg/5ml). . Administración:
-
-AA
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 Unidad de Descripción Nimelilo Observaciones No | Código ATC Nombre del medicamento Atenció Presentación ención 317 | LO1CDO0200 | DOCETAXEL 20mg VIAL Solución concentrada para | HESP infusión con 20mg de Docetaxel en vial más disolvente en ampolla.
-
-Administración: IV 318 | LO1CD0201 | DOCETAXEL 80mg VIAL Solución concentrada para | HESP infusión con 80mg de Docetaxel. En vial más disolvente en ampolla.
-
-Administración: IV.
-
-LO1DA01 | DACTINOMICINA (actinomicina Polvo estéril para reconstituir D) 0.5 mg a solución inyectable de 0.5mg de Dactinomicina. En vial protegido de la luz.
-
-Administración: IV 320 L01DB0100 | DOXORRUBICINA (clorhidrato) VIAL Polvo estéril para reconstituir | HESP 10mg a solución Inyectable o Solución inyectable de Doxorubicina (clorhidrato) 10mg. En vial resistente a la luz. Administración: IV 321 | LO1DB0101 | DOXORUBICINA (clorhidrato) VIAL Polvo estéril para reconstituir | HESP 50mg a solución Inyectable o Solución inyectable de Doxorubicina (clorhidrato) 50mg. En vial resistente a la luz. Administración: IV 322 | LO1DCO1 | BLEOMICINA (sulfato) 15 Ul VIAL Polvo liofilizado para HESP reconstituir a solución Inyectable de Bleomicina (sulfato) 15 Ul. En vial protegido de la luz.
-
-Administración: IV,IM, SC, IP (itrapleural) 323 | LO1XA01 |CISPLATINO 50mg VIAL Solución inyectable o Polvo | HESP estéril para reconstituir a solución Inyectable de Cisplatino 50mg. En vial protegido de la luz.
-
-Administración: IV
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 No | Código ATC Nombre del medicamento a dle Descripción Nivel bid Observaciones resentación Atención 324 | LO1XA02 | CARBOPLATINO 10mg/ml VIAL Solución inyectable o Polvo | HESP estéril para reconstituir a solución Inyectable de Carboplatino 10mg/ml. En vial resistente a la luz.
-
-Administración: IV 325 | LO1XA0301 | OXALIPLATINO 100mg VIAL Polvo estéril para reconstituir | HESP a solución inyectable o solución inyectable de Oxaliplatino 100mg, en vial.
-
-Administración: IV.
-
-326 | LO1XA0300 | OXALIPLATINO 50mg VIAL Polvo estéril para reconstituir | HESP a solución inyectable o solución inyectable de Oxaliplatino 50mg, en vial.
-
-Administración: IV.
-
-327 | LO1XC0200 | RITUXIMAB 100mg/10ml VIAL Solución concentrada para | HESP Medicamento de lista infusión con 10mg/ml de complementaria: Uso Rituximab (equivalente a exclusivo para los servicios 100mg/10ml). En vial de de oncología, reumatología, 10ml. Administración: IV. hemato-oncología e inmunología pediátrica.
-
-328 | LO1XC0201 | RITUXIMAB 500mg/50ml. VIAL Solución concentrada para | HESP Medicamento de lista infusión con 10mg/ml de complementaria: Uso Rituximab (equivalente a exclusivo para los servicios 500mg/50m)). En vial de de oncología, reumatología, 50ml. Administración: IV. hemato-oncología e inmunología pediátrica.
-
-329 | L01XC03 | TRASTUZUMAB 440 mg VIAL Polvo liofilizado para HESP Medicamento de lista reconstituir a solución complementaria: Uso inyectable con 440mg de exclusivo en servicio de Trastruzumab en vial + oncología, para el solvente en ampolla. tratamiento de Cáncer de Administración: IV. mama, con tumor mayor de 1cm, estadio 2A en adelante con HER2+; Cáncer Gástrico HER2+.
-
-330 | LO1XC0700 | BEVACIZUMAB 100mg/4ml VIAL Solución concentrada para | HESP Medicamento de lista infusión con 29mg/ml de complementaria: Uso Bevacizumab (equivalente a exclusivo en servicio de 100mg/4ml). En vial de 4ml. oncología; únicamente para Administración: IV tratamiento de Cáncer de Colón Metastásico.
-
-331 | LO1XC0701 | BEVACIZUMAB 400mg/16ml VIAL Solución concentrada para | HESP Medicamento de lista infusión con 29mg/ml de complementaria: Uso Bevacizumab (equivalente a exclusivo en servicio de 400mg/16ml). En vial de oncología; únicamente para 16ml. Administración: IV tratamiento de Cáncer de Colón Metastásico.
-
-332 | L01XE03 |ERLOTINIB (clorhidrato) 150 mg TAB Tableta recubierta con HESP Medicamento de lista 150mg de Erlotinib complementaria: Uso (clorhidrato). En blíster. exclusivo para tratamiento Administración: oral de cáncer de pulmón con factor de crecimiento epidérmico positivo.
-
-AAA —o — HooooccocccccbbO E
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 No | Código ATC Nombre del medicamento Mo 06 Descripción MENE 8 Observaciones resentación Atención 333 | L01XX02 |L-ASPARAGINASA 10,000 Ul VIAL Polvo estéril para reconstituir | HESP a solución inyectable de LAsparaginasa 10,000Ul. En vial. Administración: IV 334 | LO1XX05 | HIDROXIUREA 500mg CAP Cápsula de 500mg de HESP (hidroxicarbamida) Hidroxiurea. En blister o frasco. Administración: oral 335 | L01XxX19 | IRINOTECANO (clorhidrato) 20 VIAL Solución inyectable de HESP mg/ml 20mg/ml de Irinotecano GOSERELINA (acetato) 10.8 mg JE/prellenada 336 LO2AE03 337 LO2BA01 TAMOXIFENO (citrato) 20 mg TAB BICALUTAMIDA 50mg LO2BB03 339 LO2BG06 EXEMESTANO 25 mg (clorhidrato). En vial resistente a la la luz con 5ml de solución. Administración:
-
-IV Solución inyectable con 10.8mg de Goserelina (acetato). En jeringa prellenada con sistema de seguridad. Administración:
-
-Subcutánea.
-
-Medicamento de lista complementaria:
-
-Tableta recubierta de 20mg de Tamoxifeno (citrato). En blister. Administración: oral HESP Tableta recubierta con 50mg de Bicalutamida. En blíster.
-
-Administración: oral.
-
-Gragea de 25mg de Exemestano, en blister.
-
-Administración: oral Medicamento de lista complementaria: Uso exclusivo en oncología, para tratamiento en paciente post menopáusica hormono positiva, en cáncer de mama (receptores hormonales positivos) también en terapia switch o terapia extendida.
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de Presentación No Código ATC Nombre del medicamento FILGRASTIM (factor estimulador de colonias de granulocitos) 300 mcg/ml (30 millones Ul) 340 LO3AAO2 VIAL o JE/prellenada No. 34,327 Nivel de Atención Descripción Observaciones Solución inyectable con 300mcg/ml de Filgrastim (equivalente a 30millones de Ul). En vial o jeringa prellenada. Libre de preservantes.
-
-Administración: Subcutánea.
-
-HESP
-
-341 | LO4AA06 | MICOFENOLATO (mofetilo) TAB Tableta recubierta de HESP 500mg Micofenolato (mofetilo) 500mg en blister.
-
-Administración: oral 342 | LO04AA13 |LEFLUNAMIDA 20mg TAB Tableta recubierta de 20mg | HESP Medicamento de lista de Leflunomida. En blister o complementaria: Uso tira. Administración: oral exclusivo para reumatología 343 | LO4AC0700 | TOCILIZUMAB 80mg FCO Solución concentrada para | HESP Medicamento de lista infusión con 20mg/ml de complementaria: Uso Tocilizumab (equivalente a exclusivo en reumatología y 80mg/4ml). En vial de 4ml. pediatría inmunológica. Para Administración: IV el manejo de artritis reumatoide en adulto y jóvenes, que no responden al tratamiento de primera línea.
-
-344 | LO4ACO701 | TOCILIZUMAB 200mg FCO Solución concentrada para | HESP Medicamento de lista 345 L04AD0102 CICLOSPORINA 100mg CAP CICLOSPORINA 100mg/ml FCO 346 L04AD0101 347 L04AD0100 CICLOSPORINA 25mg CAP infusión con 20mg/ml de Tocilizumab (equivalente a complementaria: Uso exclusivo en reumatología y pediatría inmunológica. Para el manejo de artritis reumatoide en adulto y jóvenes, que no responden al tratamiento de primera línea.
-
-200mg/10m!). En vial de 10ml. Administración: IV Cápsula de gelatina blanda con 100mg de Ciclosporina.
-
-En blister aluminio/aluminio.
-
-Administración: oral.
-
-HESP
-
-Solución oral para microemulsión de Ciclosporina 100mg/ml, en frasco de 50ml resistente a la luz, acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc.
-
-Administración: oral.
-
-HESP
-
-Cápsula de gelatina blanda con 25mg de Ciclosporina en blister aluminio/aluminio.
-
-Administración: oral.
-
-HESP REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 Unidad de Nivel de No | Código ATC Nombre del medicamento Descripción Observaciones Presentación Atención 348 LO04AX01 | AZATIOPRINA 50mg TAB Tableta de 50mg de HESP M: SISTEMA MÚSCULO-ESQUELÉTICO Azatioprina. En blister Administración: oral.
-
-MO1AB05 | DICLOFENACO (sódico) Solución inyectable de UAPS En el caso de UAPS, CIS y 25mg/ml 25mg/ml de Diclofenac CIS P HB | HPISQ, es de uso exclusivo (sódico) en ampolla de 3ml | HG para equipo de emergencia.
-
-(75mg/3ml). Administración | HESP |
-
-IM,IV HPSIQ
-
-350 | MO1AE0100 | IBUPROFENO 100 mg/5 ml Solución oral. Cada 5 ml de |UAPS solución contienen 100mg CIS P HB de ibuprofeno (100mg/5ml). | HG Frasco resistente a la luz de | HESP | 100-120ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc.
-
-Administración: oral 351 | MO1AE0101 | IBUPROFENO 600 mg TAB Tableta ranurada de 600mg | UAPS de ibuprofeno. En blístero | CISP HB tira. Administración oral HG HESP | 352 | MO1AE17 | DEXKETOPROFENO AMP Solución inyectable de HB HG (trometanol) 25mg/ml 25mg/ml de Dexketoprofeno | HESP | (trometanol) en ampolla resistente a la luz de 2ml.
-
-Administración: IV, IM.
-
-353 | M0O2AX10 | SALICILATO DE METILO 5% Ungúento de Salicilato de UAPS Metilo al 5%. Tarro 5 libras. | CIS P HB Administración: Tópica HG HESP 354 MO3AB01 | SUCCINILCOLINA (cloruro) 50 Solución inyectable o Polvo mg/ml liofilizado para reconstituira | HESP | solución inyectable con 50mg/ml de Succinilcolina (cloruro) en ampolla o vial de 10ml resistente a la luz.
-
-Administración: IV 355 | MO3ACO1 | PANCURONIO (bromuro) AMP Solución inyectable con HB HG 2mg/ml 2mg/ml de Pancuronio HESP | (bromuro) en ampolla 2ml.
-
-Administración: IV La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 Unidad de Presentación Nivel de Atención No | Código ATC Nombre del medicamento Descripción Observaciones 356 | MO3AC04 | ATRACURIO (besilato) 10mg/ml Solución inyectable con METOCARBAMOL 500 mg 357 MO3BA03 P HB HG | En el caso de P, que cuente con la habilitación para (besilato) en ampolla de realizar cirugía ambulatoria 2.5ml. Administración: IV simplificada.
-
-10mg/ml de Atracurio Tableta de 500mg de UAPS Metocarbamol, en blístero |CISP HB tira. Administración: Oral HG HESP 358 | MO04AA0100 | ALOPURINOL 100 mg TAB Tableta ranurada de 100mg | P HB HG de Alopurinol. En blister o HESP tira. Administración: oral 359 | M04AA0101 | ALOPURINOL 300 mg TAB Tableta ranurada de 300mg | P HB HG de Alopurinol. En blíster o HESP tira. Administración: oral 360 M04AC01 |COLCHICINA 0.5 mg TAB Tableta de 0.5mg de PHB HG N: SISTEMA NERVIOSO Colchicina. En Blister o tira. | HESP Vía de Administración: oral.
-
-361 | NO01AB08 | SEVOFLUORANE 100% v/v VIAL Liquido volátil para HB HG inhalación en frasco de HESP | Naftalato de polietileno
-
-(PEN) color ámbar en su caja individual ó frasco de vidrio color ámbar en su caja individual de 250ml.
-
-Acompañado de su respectivo vaporizador.
-
-Contiene además hasta 1000 ppm de agua. No contiene otro tipo de excipientes ni preservantes.
-
-Administración: Inhalación para sistema cerrado o abierto ne — 5224242424 o AMOS REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 No | Código ATC Nombre del medicamento E de Descripción drid de Observaciones resentación Atención 362 | NO1AFO03 | TIOPENTAL (sódico) 1 g VIAL Polvo estéril reconstituir a HB HG solución inyectable de HESP | Tiopental (sódico) 1g, en Vial protegido de la luz.
-
-Administración: IV.
-
-363 NO1AHO1 | FENTANILO (citrato) 0.05mg/ml Solución inyectable de En el caso de P, que cuente 0.05mg/ml de Fentanil HESP | | con la habilitación para (citrato) en vial de 10 ml, realizar cirugía ambulatoria protegido de la luz. simplificada.
-
-Administración: IM,IV 364 | NO1AX03 | KETAMINA (clorhidrato) 50mg/ml Solución inyectable de Ketamina (clorhidrato) HESP | 50mg/ml en vial de 10ml.
-
-Administración: IM, IV.
-
-365 | NO1AX10 [| PROPOFOL+E.D.T.A. 1% AMP/JE Emulsión inyectable de P HB HG | En el caso de P, que cuente (equivalente a 10mg/m!). prellenada Propofol al 1% (equivalente | HESP | | con la habilitación para a 10mg/ml). Es una emulsión acuosa, isotónica, blanca que contiene entre los excipientes el Aceite de soya, glicerol y lecitina de huevo (fosfolípido de la yema de huevo). Además contiene Edetato Disódico (EDTA). La emulsión no contiene preservantes.
-
-Ampolla de 20ml o jeringa prellenada con 50ml.
-
-Administración: IV realizar cirugía ambulatoria simplificada.
-
-366 NO01BB01 |BUPIVACAINA 5mg/ml (0.5%) Solución inyectable de (sin preservantes derivados del 5mg/ml (equivalente a 0.5 HESP | parabeno) %) de Bupivacaina sin preservantes derivados del parabeno, en vial de 10-20ml. Administración: epidural.
-
-367 N0O1BB0200 | LIDOCAINA (clorhidrato) 2%, CART Solución inyectable al 2% de | CIS P HB sin vasoconstrictor Lidocaína (clorhidrato) HG (20mg/m)), sin HESP vasoconstrictor. En cartucho de vidrio de 1.8ml.
-
-Administración: bloqueo nervioso dental.
-
-368 NO1BB0203 | LIDOCAINA 10% (equivalente a FCO Solución tópica en aerosol al | CIS P HB 100mg/ml) 10% de Lidocaína HG (equivalente a 100mg/ml). HESP Frasco de 50 a 115 ml. Libre de CFC. Administración:
-
-Tópica 369 NO01BB0201 | LIDOCAINA 2% (equivalente a VIAL Solución inyectable, al 2% UAPS 20mg/m!); con preservantes (equivalente a 20mg/ml) de | CISP HB ER Lidocaína con HG preservantes, en vial de HESP 50ml. Administración: SC, IM, IV, NO vía IT.
-
-La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 No | Código ATC Nombre del medicamento Unidad de Descripción Nivel de Observaciones Presentación Atención 370 NO01BB0202 | LIDOCAINA 2% (equivalente a VIAL Solución inyectable, al 2% UAPS 20mg/ml); sin preservantes (equivalente a 20mg/ml) de | CISP HB derivados del parabeno) Lidocaína sin preservantes | HG derivados del parabeno, en | HESP vial de 50ml. Administración:
-
-SC,IM, IV.
-
-371 NO1BB51 [BUPIVACAINA 5mg/ml (0.5%)+ AMP/VIAL | Solución inyectable, de HB HG GLUCOSA 7.5-8%/ml; (sin 5mg/ml (equivalentea a HESP | preservantes derivados del 0.5%) de Bupivacaina + parabeno) Glucosa 7.5-8% por ml; sin preservantes derivados del parabeno, en vial o ampolla de 3ml. Administración: raquídeo o subaracnoideo.
-
-372 NO01BB5204 | LIDOCAINA 2% + EPINEFRINA VIAL Solución inyectable con UAPS 1:200,000 (con preservantes) Lidocaina al 2% + epinefrina | CIS P HB al 1:200,000 con HG preservantes, en vial de HESP 50ml. Administración: SC, IM.
-
-373 NO1BB5205 | LIDOCAINA 2% + EPINEFRINA VIAL Solución inyectable con UAPS 1:200,000 (sin preservantes Lidocaina al 2% + epinefrina | CIS P HB derivados del parabeno) al 1:200,000, sin HG preservantes derivados del | HESP parabeno, en vial de 50ml.
-
-Administración: SC, IM e IT, No vía IV.
-
-374 N01BB5206 | LIDOCAINA (clorhidrato) 2% + CART Solución inyectable al 2% de | CISP HB epinefrina 1:80000 Lidocaína (clorhirato) HG (20mg/ml) + Epinefrina HESP 1:80000 con o sin preservante. En cartucho de vidrio de 1.8ml.
-
-Administración: bloqueo nervioso dental.
-
-375 NO02AA0101 | MORFINA (sulfato o clorhidrato) Solución inyectable de En HB y HG, para el manejo 10mg/ml Morfina (sulfato o HESP | | del dolor posquirúrgico como clorhidrato) 10mg/ml en última alternativa, manejo de ampolla de 1ml. paciente politraumatizado Administración: IM, IV. con múltiples fracturas, manejo de pacientes con Cáncer.
-
-376 NO2AA0100 | MORFINA (sulfato) 30 mg TAB Tableta con 30 de Morfina HESP | (sulfato). En blíster o tira.
-
-Administración: oral.
-
-377 NO2AA05 |OXICODONA (clorhidrato) 20mg TAB Tableta recubierta de HESPI | Medicamento de lista liberación prolongada con complementaria 20mg de Oxicodona (clorhidrato). En blister, tira o frasco. Administración: oral.
-
-378 N02AB02 | MEPERIDINA (clorhidrato) 50 AMP Solución inyectable de HB HG mg/ml 50mg/ml de Meperidina HESP | (clorhidrato) en ampolla de 2ml. Administración: a +1 | REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de Presentación No | Código ATC Nombre del medicamento NO2AX02 TRAMADOL (clorhidrato) 50mg/ml No. 34,327 Nivel de Atención Descripción Observaciones IM,IV,SC Solución inyectable de Tramadol (clorhidrato) 50mg/ml en ampolla de 2ml.
-
-Administración: IM, IV.
-
-NO2BE0100 | ACETAMINOFEN 100mg/ml Solución oral. Cada ml de UAPS solución contiene 100mg de | CIS P HB acetaminofén (100mg/m)). HG Frasco gotero de 30 ml. HESP | Administración: oral 381 | NO2BE0101 | ACETAMINOFEN 120mg/5ml FCO Solución oral, no elixir. Cada | UAPS 5 ml de solución contienen | CIS P HB 120 mg de Acetaminofén HG (120mg/5ml). Frasco opaco | HESP | de 100-120ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc.
-
-Administración: oral 382 | NO2BE0102 | ACETAMINOFEN 500 mg TAB Tableta de 500mg de UAPS Acetaminofén. En blister o CISP HB tira. Administración: oral HG HESP | NO3AA0200 | FENOBARBITAL (sódico) 32 mg Tableta de 32mg de UAPS En el caso de UAPS y CIS, fenobarbital (sódico) en CIS P HB | para continuar tratamiento blíster o tira. Administración: | HG en pacientes epilépticos oral HESP controlados.
-
-HPSIQ
-
-384 | NO3AA0201 | FENOBARBITAL (sódico) 100 TAB Tableta de 100mg de UAPS En el caso de UAPS y CIS, mg fenobarbital (sódico) en CIS P HB | para continuar tratamiento blíster o tira. Administración: | HG en pacientes epilépticos oral HESP controlados.
-
-HPSIQ
-
-385 | NO3AA0203 | FENOBARBITAL (sódico) 130 AMP Solución inyectable de 130 | UAPS En el caso de UAPS y CIS, mg/2ml mg/2ml de fenobarbital CIS P HB | es de uso exclusivo para (sódico). En ampolla HG equipo de emergencia. resistente a la luz. HESP Administración: IV, IM. HPSIQ 386 NO3AB0200 | FENITOINA (sódica) 25 mg/ml Suspensión oral. Cada ml UAPS En el caso de UAPS y CIS, 2 contiene 25mg de Fenitoína | CIS P HB | para continuar tratamiento (sódica) (25mg/ml), en HG en pacientes epilépticos frasco resistente a la luz de | HESP controlados.
-
-120ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc.
-
-Administración: Oral
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de Presentación No | Código ATC Nombre del medicamento No. 34,327 Nivel de Atención Descripción Observaciones 387 NO3AB0201 | FENITOINA (sódica) 50 mg/ml AMP/VIAL | Solución inyectable con UAPS En el caso de UAPS y CIS, 50mg/ml de Fenitoína CIS P HB | es de uso exclusivo para (sódica) en ampolla o vial HG equipo de emergencia. resistente a la luz de 5ml. HESP Administración: IM, IV HPSIQ 388 NO3AB0203 | FENITOINA (sódica)100 mg CAP Cápsula de liberación UAPS En el caso de UAPS y CIS, 389 NO3AE01 CLONAZEPAM 2 mg NO3AF01 CARBAMACEPINA 200 mg prolongada con 100mg de CIS P HB | para continuar tratamiento Fenitoína (sódica), en blister | HG en pacientes epilépticos tira o frasco resistentes a la | HESP controlados. luz. Administración: oral. HPSIQ Tableta biranurada de 2mg de cConazepam. En blister, tira o frasco. Administración: oral HESP HPSIQ En el caso de UAPS y CIS, para continuar tratamiento en pacientes epilépticos controlados.
-
-Tableta de 200mg de Carbamacepina en blister o tira. Administración: oral UAPS CISP HB HG HESP HPSIQ 391 | NO3AG0100 | VALPROATO (sódico) 100mg/ml AMP Solución inyectable de|HBHG | Medicamento de lista 100mg/ml de Valproato | HESP complementaria: Uso (sódico), en ampolla de 5 ml. | HPSIQ | exclusivo para tratamiento Administración: IV de estatus epiléptico como segunda alternativa, después de administración de Fenitoína inyectable 392 | NO3AG0101 | VALPROATO (sódico) 200 mg/ml FCO Solución oral. Cada ml de UAPS En el caso de UAPS y CIS, solución contiene 200mg de | CIS P HB | para continuar tratamiento Valproato (sódico) HG en pacientes epilépticos (200mg/ml). Frasco de 40ml, | HESP controlados. resistente a la luz, HPSIQ acompañado de medida dosificadora calibrada en escala fraccionada por ml y mg. Administración: oral.
-
-393 | NO3AG0102 | VALPROATO (sódico) 500 mg TAB Tableta recubierta de 500mg | UAPS En el caso de UAPS y CIS, de Valproato (sódico). En CIS P HB | para continuar tratamiento blíster aluminio/aluminio o HG en pacientes epilépticos tira de aluminio ambos HESP controlados. lados. Administración: Oral | HPSIQ 394 | NO3AX1100 | TOPIRAMATO 100mg TAB Tableta recubierta de 100mg | HESP Uso exclusivo para de Topiramato. En blíster, | HPSIQ | neurología y psiquiatría tira o frasco. Administración: oral 395 | NO3AX1101 | TOPIRAMATO 25mg TAB Tableta recubierta de 25mg | HESP Uso exclusivo para de Topiramato. En blíster, | HPSIQ | neurología y psiquiatría tira o frasco. Administración: oral REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 No | Código ATC Nombre del medicamento a ue Descripción Nivel de Observaciones resentación Atención 396 | NO4AA0200 | BIPERIDENO (clorhidrato) 2 mg TAB Tableta de 2mg HB HG deBbiperideno (clorhidrato). | HESP En blíster o tira. HPSIQ Administración: Oral 397 | NO4AA0201 | BIPERIDENO (lactato) 5mg/ml AMP/VIAL | Solución inyectable de HB HG LEVODOPA 250mg + carbidopa 25 mg 398 NO04BA02 SELEGILINA (clorhidrato) 5 mg NO04BDO01 5mg/ml. Ampolla o Vial de HESP 1ml. Vía de Administración: | HPSIQ IM,IV Tableta ranurada de 250mg de Levodopa + 25mg de Carbidopa. En blister o tira.
-
-Administración: Oral.
-
-HESP
-
-Tableta de 5mg de Selegilina. En blister o tira.
-
-Administración: oral.
-
-HESP HPSIQ
-
-AMP Solución inyectable de 400
-
-NO5ABO2
-
-FLUFENAZINA (decanoato o enantato) 25mg/1ml HESP En el caso de HESP, para HPSIQ | uso exclusivo de psiquiatría. depósito con 25mg/ml de Flufenazina (decanoato o enantato) en ampolla de 1 ml. Administración: IM 401 NO5ADO100 | HALOPERIDOL 5 mg/ml AMP Solución inyectable de HB HG 5mg/ml de haloperidol. HESP Ampolla resistente a la luz | HPSIQ de 1ml. Administración:
-
-IM,IV
-
-402 NO5ADO0101 | HALOPERIDOL 5mg TAB Tableta ranurada de 5mg de | HESP En el caso de HESP, para CLOZAPINA 100 mg NO5AHO201 HPSIQ | uso exclusivo de psiquiatría. haloperidol. En blíster o tira.
-
-Administración: Oral Tableta ranurada de 100mg de Clozapina. En blister.
-
-Administración: oral 404 | NO5AHO200 | CLOZAPINA 25 mg TAB Tableta ranurada de 25mg | HPSIQ de Clozapina, en blister.
-
-Administración: oral 405 | NO5AHO4 | QUETIAPINA (fumarato) 300mg TAB Tableta recubierta de 300mg | HESP Uso exclusivo para HPSIQ | neurología y psiquiatría de Quetiapina (fumarato). En blíster. Administración: oral REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 No | Código ATC Nombre del medicamento a de Descripción Nivel eS Observaciones resentación Atención 406 | NO5ANO1 |LITIO (carbonato) 300 mg TAB/CAP Tableta o cápsula de 300mg | HPSIQ de litio (carbonato). En blíster o tira. Administración: oral 407 NO5AX0800 | RISPERIDONA 1 mg TAB Tableta recubierta de Img | HPSIQ de Risperidona. En blíster o tira. Administración: oral 408 NO5AX0801 | RISPERIDONA 3 mg TAB Tableta recubierta de 3mg | HPSIQ de Risperidona. En blíster o tira. Administración: oral 409 | NO5BA01 | DIAZEPAN 5mg/ml AMP Solución inyectable de UAPS En el caso de UAPS, CIS y 5mg/ml de Diazepam en CIS P HB | HPISQ, es de uso exclusivo ampolla protegida de la luz | HG para equipo de emergencia. de 2ml. Vía de HESP | administración: IM,IV HPSIQ 410 | NO5BA06 |LORAZEPAM 2mg TAB Tableta ranurada de 2mg de | P HB HG | En el caso de P, HB, HR y Lorazepam. En blíster o tira. | HESP HG uso para Medicina Administración: oral HPSIQ | Interna y Psiquiatría.
-
-NO5CD0800 | MIDAZOLAN (clorhidrato) Solución inyectable de 1mg/ml Midazolan (clorhidrato) HESP | 1mg/ml en ampolla protegida de la luz de 5ml Administración: IV, IM.
-
-412 | NO5CDO0801 | MIDAZOLAN (clorhidrato) VIAL Solución inyectable de HG Uso exclusivo para 5mg/ml Midazolam (clorhidrato) HESP | | pacientes en UCI.
-
-5mg/ml, en vial protegido de la luz de 10ml.
-
-Administración: IV, IM.
-
-413 NOGAA02 | IMIPRAMINA (clorhidrato) 25 mg Tableta recubierta de 25mg | P HB HG de Imipramina (clorhidrato). | HESP En blíster o tira. HPSIQ Administración: Oral.
-
-414 — NOGAA09 | AMITRIPTILINA (clorhidrato) 25 TAB Tableta ranurada de 25 mg | P HB HG mg de Amitriptilina (clorhidrato). | HESP En blister o tira. HPSIQ Administración: Oral.
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de No | Código ATC Nombre del medicamento Presentación No. 34,327 Nivel de Atención .£ Observaciones Descripción 415 | NOGABO3 | FLUOXETINA (clorhidrato) 20mg TAB/CAP Tableta o cápsula de 20mg | HESP Para uso de reumatología, de Fluoxetina (clorhidrato). | HPSIQ | neurología y Psiquiatría En blíster o tira.
-
-Administración: Oral.
-
-416 | NOGABO6 | SERTRALINA (clorhidrato) 50 mg TAB Tableta recubierta de 50mg | HESP de Sertralina (clorhidrato). | HPSIQ En blíster, tira o frasco.
-
-Administración: oral NO7AA01 | NEOSTIGMINA (metil sulfato) Solución inyectable de HB HG 0.5mg/ml 0.5mg/ml de Neostigmina HESP | (metil sulfato). En ampolla protegida de la luz de 1ml.
-
-Administración: IM, IV, SC.
-
-418 | NO7AAO2 | PIRIDOSTIGMINA TAB Tabletas de 60mg de HESP (metilbromuro) 60 mg Piridostigmina (metilbromuro). En blíster, tira, o frasco. Vía de Administración: Oral.
-
-419 | NO7CAO000 | DIMENHIDRINATO 25mg suP Supositorio con 25 mg de UAPS Dimenhidrinato. En alveolos. | CIS P HB Administración: rectal HG HESP | 420 | NO7CA0001 | DIMENHIDRINATO 50mg/ml AMP/VIAL Solución inyectable con PHB HG P: PRODUCTOS ANTIPARASITARIOS, INSECTICIDAS Y REPELENTES 50mg/ml de Dimenhidrinato. | HESP | En ampolla o vial de 1ml, protegido de la luz.
-
-Administración: IM, IV.
-
-PO1AB0100 | METRONIDAZOL (benzoato) Suspensión oral de UAPS 125mg/5ml Metronidazol (benzoato) CIS P HB 5 125mg/5ml en frasco HG resistente a la luz de 100- HESP 120ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc.
-
-Administración: oral.
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 No | Código ATC Nombre del medicamento a de Descripción Nivel de Observaciones resentación Atención 422 | PO1AB0101 | METRONIDAZOL 500 mg VIAL/BOL Solución inyectable de HB HG Metronidazol 5mg/ml en Vial | HESP | o Bolsa de 100ml.
-
-Administración: IV 423| PO1ABO2 | TINIDAZOL 500 mg TAB Tableta de 500mg de UAPS 424 PO1BA01 CLOROQUINA (base) 150mg TAB 425 P01BA02 HIDROXICLOROQUINA (base) 310mg TAB 426 P01BA0301 PRIMAQUINA (fosfato) 15 mg TAB 427 PO1BA0300 PRIMAQUINA (fosfato) 5 mg TAB Tinidazol. En blíster o tira. CIS P HB Administración: oral. HG HESP | Tableta de Cloroquina (sulfato o fosfato) equivalente a 150mg de Cloroquina base. En blister.
-
-Administración: oral.
-
-UAPS CIS P
-
-Tableta recubierta de 400mg de Hidroxicloroquina sulfato equivalentes a 310mg de Hidroxicloroquina base. En blíster o tira. Administración:
-
-Oral.
-
-HESP
-
-Exclusivo para reumatología.
-
-Tableta de Primaquina (fosfato) equivalente a 15mg de Primaquina base. En blíster. Administración: oral UAPS CIS P Tableta de Primaquina (fosfato) equivalente a 5mg de Primaquina base. En blíster. Administración: oral UAPS CIS P 428 | PO1BCO100 | QUININA (clorhidrato) 300mg TAB Tableta de quinina P HB HG | Medicamento de lista (clorhidrato) 300mg. En HESP complementaria blíster. Administración: oral 429 | PO1BCO101 | QUININA (clorhidrato) 300mg/ml AMP Solución inyectable de HBHG | Medicamento de lista Quinina (clorhidrato) HESP complementaria 300mg/ml, en ampolla de 2ml, resistente a la luz.
-
-Administración: IV 430 | PO1BDO1 | PIRIMETAMINA 25 mg TAB Tableta de 25 mg de HB HG Pirimetamina. En blister. HESP Administración: oral 431 | PO1BD51 |SULFADOXINA 500 mg + TAB Tableta en combinación a HBHG | Medicamento de lista PIRIMETAMINA 25 mg dosis fija de Sulfadoxina HESP complementaria 432 P01BE03 ARTESUNATO (anhidro) 60 mg VIAL 500mg + Pirimetamina 25mg. En blíster.
-
-Administración: oral Polvo estéril para reconstituir a solución inyectable de Artesunato (anhidro) 60mg.
-
-Incluye una ampolla de 1ml con bicarbonato de sodio 5% (50mg/ml) y una ampolla de 5ml de cloruro de sodio (9mg/ml). Administración: IV.
-
-HB HG HESP
-
-Medicamento de lista complementaria
-
-O AMA REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de Presentación No | Código ATC Nombre del medicamento No. 34,327 Nivel de Descripción
-
-0. Observaciones Atención PO01CA0201 | BENZNIDAZOL 100 mg Tableta de 100mg de Benznidazol. En blíster o HESP frasco. Administración: oral 434 | PO1CA0200 | BENZNIDAZOL 12.5 mg TAB Tableta de 12.5mg de PHB HG P01CB01 ANTIMONIATO DE MEGLUMINA
-
-1.5 g/5ml
-
-P01CC01
-
-NIFURTIMOX 120 mg Benznidazol 12.5mg. En HESP blíster o frasco.
-
-Administración: oral Solución inyectable de 1.59/5ml de Antimoniato de Meglumina en ampollas de 5ml. Administración: IM HESP Tableta de Nifurtimox 120mg, en frasco resistente a la luz con 100 tabletas.
-
-HESP
-
-Administración: oral 437 | PO1CX01 | PENTAMIDINA (isetionato) TAB Tableta de Pentamidina HBHG | Medicamento de lista 200mg (isetionato) 200 o 300mg, en | HESP complementaria blíster. Administración: oral 438 | LO1XX09 |MILTEFOSINA 10mg CAP Cápsula de 10mg de HBHG | Medicamento de lista Miltefosina. En blister. HESP complementaria: Uso en Administración: oral tratamiento de Leishmaniasis visceral 439 | LO1XX10 |MILTEFOSINA 50mg CAP Cápsula de50mg de HBHG | Medicamento de lista Miltefosina. En blister. HESP complementaria: Uso en Administración: oral tratamiento de Leishmaniasis visceral 440 | PO2CA0300 | ALBENDAZOL 200 mg Tableta masticable de UAPS 200mg de Albendazol. En CISP HB blíster o tira. Vía de HG administración: oral. HESP 441 | PO2CA0301 | ALBENDAZOL 200 mg/5ml FCO Suspensión oral, cada 5ml UAPS P02DA01 | NICLOSAMIDA 500 mg contiene 200mg de CIS P HB Albendazol, en frasco HG resistente a la luz de 10ml. | HESP Administración: oral.
-
-UAPS CIS P
-
-Tableta de Niclosamida 500mg en blister o tira.
-
-Administración: oral No | Código ATC Nombre del medicamento Unidad de Descripción Nivel de Observaciones Presentación Atención PO3ACO400 | PERMETRINA 1 % Shampoo de Permetrina al | UAPS 1% en frasco resistente ala | CIS P HB luz, de 100 ml. HG Administración: Tópica 444 | PO3ACO401 | PERMETRINA 5% TUB Crema tópica de Permetrina | UAPS R: SISTEMA RESPIRATORIO al 5% en tubo de aluminio CIS P HB colapsable de 609. HG Administración: Tópica HESP | RO1AD01 Suspensión para P HB HG BECLOMETASONA pulverización nasal con HESP | (dipropionato) 50Ómcg/disparo 50Omcg/disparo de Beclometasona (dipropionato) en frasco de polipropileno con válvula dosificadora y un adaptador/aplicador nasal con tapa protectora.
-
-Administración: nasal RO3ACO200 | SALBUTAMOL (sulfato) 100 mcg Suspensión para inhalación | UAPS Idisparo de Salbutamol (sulfato) CIS P HB estr eN de |HG alumino presurizado cerrado | HESP | con válvula dosificadora con 200 dosis, libre de CFC.
-
-Administración: Inhalación Oral.
-
-447 | RO3ACO0202 | SALBUTAMOL (sulfato) 5 mg/ml FCO Solución para nebulización | UAPS (0.5%) de Salbutamol (sulfato) CIS P HB 5mg/ml equivalente a 0.5%. | HG Frasco gotero resistente a la | HESP | luz de 20 ml. Administración:
-
-Inhalación por nebulización.
-
-448 | RO3ACO201 | SALBUTAMOL 2 mg/5ml FCO Solución oral. Cada 5ml de | UAPS solución contienen 2mg de | CISP HB salbutamol (sulfato) HG (2mg/5ml). Frasco HESP | resistente a la luz de 100m!- 120 ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc.
-
-Administración: oral.
-
-\|. ROSB:OTROS AGENTES CONTRA PADECIMIENTOS OBSTRUCTIVOS DELAS VÍAS RESPIRATORIAS, INHALATORIOS SN REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 Unidad de Nivel de No | Código ATC Nombre del medicamento Ez Descripción dy. Observaciones Presentación Atención 449 | RO3BA0100 | BECLOMETASONA FCO Suspensión para inhalación | P HB (dipropionato 50) mcg/disparo oral de 50mcg/disparo de HG Beclometasona HESP | (dipropionato) con HFA (hidrofluoroalcanos). En envase de aluminio presurizado cerrado con una válvula dosificadora conteniendo 250 dosis.
-
-Administración: Inhalación Oral.
-
-450 | RO3BA0101 | BECLOMETASONA FCO Suspensión para inhalación |UAPS En el caso de UAPS y CIS, (dipropionato) 250 mcg/disparo oral de 250mcg/dosis de CIS P HB | para continuar tratamiento Beclometasona HG en pacientes con asma (dipropionato) con HFA HESPI | crónica persistente (hidrofluoroalcanos). En controlada. envase de aluminio presurizado cerrado con una válvula dosificadora conteniendo 250 dosis.
-
-Administración: Inhalación Oral.
-
-451 | RO3BB0101 | IPRATROPIO (bromuro) 250 FCO Solución para nebulización |P HB HG | Dosis: Neonato: mcg/ml con 250mcg/ml de Ipratropio | HESP | | 0.25mcg/kg/dosis; Pre- (bromuro). En frasco gotero escolar: 0.125mg-0.25 resistente a la luz de 20ml. mcg/kg/dosis; Niños:0.25- Administración: Inhalación 0.5mcg/kg/dosis; 500mcg en por nebulización. personas mayores de 12 años.
-
-452 | RO3BB0100 | |IPRATROPIO (bromuro) 20 FCO Solución o suspensión para | P HB HG mcg/disparo inhalación de 20mcg/disparo | HESP | de Ipratropio (bromuro).
-
-Envase de aluminio presurizado cerrado con 10 ml de solución o suspensión más válvula dosificadora.
-
-Administración: Inhalación Oral.
-
-453 | RO3DA0400 | TEOFILINA (anhidra) 80mg/15 ml FCO Jarabe. Cada 15 ml de HBHG | Medicamento de lista E jarabe contienen 80mg de HESP complementaria: Uso teofilina anhidra (80 mg/15 exclusivo para los servicios ml). En frasco de 120 mi, de neonatología y protegido de la luz. maternidad a nivel Acompañado de medida hospitalario. Para el dosificadora calibrada en tratamiento de apnea en escala fraccionada por ml o recién nacido. cc. Administración: oral.
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 No | Código ATC Nombre del medicamento As de Descripción Nivel de Observaciones resentación Atención 454 | RO3DA0401 | TEOFILINA 250 mg TAB Tableta de liberación HESP | | Medicamento de lista prolongada de 250mg de complementaria: Uso teofilina. En blister o Tira. exclusivo para tratamiento Administración: oral de tercera línea en manejo de asma bronquial.
-
-455 | RO3DAO5 | AMINOFILINA 250 mg AMP Solución inyectable de HESP | DIFENHIDRAMINA (clorhidrato) ROGAAO201 250mg de Aminofilina.
-
-Ampolla protegida de la luz de 10ml. Administración: IV Solución inyectable de UAPS En el caso de UAPS, CIS y 10mg/ml 10mg/ml de Difenhidramina | CIS P HB | HPISQ, es de uso exclusivo (clorhidrato). En vial HG para equipo de emergencia. resistente a la luz de 10mI. | HESP | Administración: IV, IM. HPSIQ 457 | ROGAA0200 | DIFENHIDRAMINA 2.5mg/ml FCO Solución oral. Cada ml de UAPS solución contiene 2.5mg de | CIS P HB Difenhidramina (clorhidrato). | HG En frasco resistente a la luz | HESP | de 100-120ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc.
-
-Administración: oral 458 | ROGAA0203 | DIFENHIDRAMINA 50 mg TAB/CAP Tableta o cápsula de 50mg |UAPS de Difenhidramina CISP HB (clorhidrato). En blister o tira. | HG Administración: oral HESP | 459 | ROGAX1300 | LORATADINA 1 mg/ml FCO Solución oral. Cada ml UAPS contiene 1 mg de Loratadina | CIS P HB (1mg/ml). Frasco resistente | HG a la luz en volumen de 100- | HESP | 120ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc.
-
-Administración: Oral.
-
-460 | ROGAX1301 | LORATADINA 10 mg TAB Tableta ranurada de 10mg UAPS RO7AA30 SURFACTANTE EXOGENO PULMONAR NATURAL 25mg/ml de Loratadina. En blíster o CIS P HB tira. Administración: Oral HG HESP | Suspensión intratraqueal con 25 mg de fosfolípidos (derivados de lípidos de pulmón bovino, extracto estandarizado por la adición de dipalmitoil-fosfatidil-colina (colfosceril palmitato), ácido palmitico y tripalmitina); suspendidos en una solución En el caso de HB y HG, que cuente con la capacidad instalada y el recurso capacitado.
-
-HESP A AM REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 Unidad de Nivel de No | Código ATC Nombre del medicamento:E Presentación S: ÓRGANOS DE LOS SENTIDOS Descripción le Observaciones Atención de cloruro de sodio 0.9%.Vial con 8ml de suspensión de surfactante exógeno pulmonar acompañado de adaptador para administración endotraqueal.
-
-Administración:
-
-Endotraqueal.
-
-462 | SO1AA01 | CLORANFENICOL 0.5% Solución oftálmica al 0.5% |P HB HG (equivalente a 5mg/ml) de HESP Cloranfenicol. En frasco gotero de 10-15ml resistente a la luz. Administración:
-
-FCO Oftálmica 463 | SO1AA10 | NATAMICINA 5% Solución oftálmica al 5% HG Uso exclusivo del servicio de (equivalente a 50mg/ml) de | HESP oftalmología Natamicina. En frasco gotero de 10-15ml resistente a la luz. Administración:
-
-FCO Oftálmica 464 | SO1AA11 | GENTAMICINA (sulfato) 0.3% FCO Solución oftálmica al 0.3% |UAPS (equivalente a 3mg/ml) de CIS P HB Gentamicina (sulfato). En HG frasco gotero de 10-15ml HESP resistente a la luz.
-
-Administración: Oftálmica 465 | SO1AA12 | TOBRAMICINA 0.3% FCO Solución oftálmica al 0.3% HG Uso exclusivo del servicio de (equivalente a 3mg/ml) de HESP oftalmología Tobramicina. En frasco gotero de 10-15ml resistente a la luz. Administración:
-
-Oftálmica 466 | SO1AA30 | OXITETRACICLINA (clorhidrato) TUB Ungúento oftálmico de UAPS 5mg/g + POLIMIXINA B (sulfato) Oxitetraciclina (clorhidrato) | CIS P HB 10,000Ul/g equivalente a 5mg/g de HG Oxitetraciclina base + HESP Polimixina B (sulfato) 10,000Ul/g. En tubo de 5g con un adaptador/aplicador.
-
-Administración: Oftálmica 467 | SO0O1ADO3 | ACICLOVIR 3% TUB Ungúento oftálmico al 3% UAPS Uso exclusivo cuando se (equivalente a 30mg/ml) de | CIS P HB | sospecha conjuntivitis por Aciclovir. En tubo de 5g con | HG Herpes. un adaptador/aplicador. HESP | Administración: Oftálmica AAzzzzzzzzzzzzznz 2 REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 Unidad de Presentación No Código ATC Nombre del medicamento SO1AE07 MOXIFLOXACINA 0.5% FCO 468 469 S01BAO7 FLUOROMETOLONA 0.1% FCO S01CA08 METILPREDNISOLONA (acetato) 0.5% S01EC01 ACETAZOLAMIDA 250mg 471 TAB S01ED01 TIMOLOL (maleato) 0.5% 472 FCO 473 S01EE01 LATANOPROST 0.005% FCO SO1FA01 ATROPINA 1% FCO 474 No. 34,327 Nivel de Atención Descripción Observaciones Solución oftálmica al 0.5% (equivalente a 5mg/ml) de Moxifloxacina. En frasco gotero de 10-15ml resistente ala luz. Administración:
-
-Oftálmica Uso exclusivo del servicio de oftalmología HESP Solución oftálmica al 0.1% (equivalente a 1mg/ml) de Fluorometolona. En frasco gotero de 10-15ml resistente a la luz. Administración:
-
-Oftálmica HG
-
-HESP
-
-Uso exclusivo del servicio de oftalmología Solución oftálmica al 0.5% (equivalente a 5mg/ml) de Metilprednisolona (acetato).
-
-En frasco gotero de 10-15ml Uso exclusivo del servicio de oftalmología HESP resistente a la luz.
-
-Administración: Oftálmica HG
-
-HESP
-
-Tableta ranurada de 250mg de Acetazolamida. En blister o tira. Administración: oral.
-
-Uso exclusivo del servicio de oftalmología Solución oftálmica al 0.5% (equivalente a 5mg/ml) de Timolol (maleato). En frasco gotero resistente a la luz.
-
-Administración: Oftálmica HG
-
-HESP
-
-Uso exclusivo del servicio de oftalmología Solución oftálmica al 0.005% (equivalente a 50mcg/ml) de Latanoprost. En frasco gotero de 10-15ml resistente ala luz. Administración:
-
-Oftálmica.
-
-HG
-
-HESP
-
-Uso exclusivo del servicio de oftalmología Solución oftálmica al 1% (equivalente a 10mg/ml) de | HESP atropina. En frasco gotero de 10-15ml resistente a la luz.
-
-Administración: Oftálmica HG Uso exclusivo del servicio de oftalmología REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 No | Código ATC Nombre del medicamento a de Descripción Nlvel ds Observaciones resentación Atención 475 | SO1FAD6 | TROPICAMIDA 1% FCO Solución oftálmica al 1% Uso exclusivo del servicio de (equivalente a 10mg/ml) de | HESP oftalmología Tropicamida. En frasco gotero de 10-15ml resistente a la luz. Administración:
-
-Oftálmica 476 | SO01GA01 NAFAZOLINA 0.1% FCO Solución oftálmica al 0.1% | HG Uso exclusivo del servicio de (equivalente a 1mg/ml) de | HESP oftalmología Nafazolina. En frasco gotero de 10-15ml resistente a la luz. Administración:
-
-Oftálmica 477 | SO01GX07 | AZELASTINA (clorhidrato) 0.05% FCO Solución oftálmica al 0.05% | HG Medicamento de lista S01HA03 TETRACAINA 0.5% S01XA18 CICLOSPORINA 0.1% 480 | S01XA20 METILCELULOSA 0.5% FCO V: VARIOS PROTAMINA (sulfato) 10 mg/ml (1000 U.!./ml) VO3AB14 (equivalente a 0.5 mg/ml) de | HESP complementaria: Uso azelastina (clorhidrato). En exclusivo del servicio de frasco gotero de 10-15ml oftalmología resistente a la luz.
-
-Administración: Oftálmica Solución oftálmica al 0.5% (equivalente a 5mg/ml) de Tetracaína. En frasco gotero de 10-15ml resistente a la luz. Administración:
-
-Oftálmica Uso exclusivo del servicio de oftalmología Solución oftálmica al 0.1% (equivalente a mg/ml) de ciclosporina. En frasco gotero de 10-15ml resistente a la luz. Administración:
-
-Oftálmica Uso exclusivo del servicio de oftalmología HESP Solución oftálmica al 0.5% (equivalente a B5mg/ml) de metilcelulosa. En frasco gotero de 10-15ml resistente a la luz. Administración:
-
-Oftálmica HG
-
-HESP
-
-Uso exclusivo del servicio de oftalmología Solución inyectable de 10mg/ml (equivalente a 1,000Ul/mI) de Protamina (sulfato). Ampolla de 5ml.
-
-Administración: IV
-
-HESP |
-
-La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 No | Código ATC Nombre del medicamento Bnitlad de Descripción Nivel de Observaciones Presentación Atención 482 | VO3AB15 | NALOXONA (clorhidrato) 0.4 AMP Solución inyectable de HBHG |En el caso de HPISQ, es de mg/ml Naloxona (clorhidrato) HESP | | uso exclusivo para equipo 0.4mg/ml en ampolla HPSIQ | de emergencia. protegida de la luz, de 1ml.
-
-Administración: IM, IV, SC 483 | V03AB23 |ACETILCISTEÍNA 100mg/ml AMP Solución inyectable de P HB HG 100mg/ml de acetil cisteína | HESP | en ampolla de 3ml.
-
-Administración: parenteral 484 | VO3AB25 |FLUMAZENIL 0.1mg/ml AMP Solución inyectable de P HB HG | En el caso de HPISQ, es de 0.1mg/ml de Flumazenil, en |HESPI | uso exclusivo para equipo ampolla de 5ml. HPSIQ | de emergencia.
-
-Administración: IV VO3AF01 | MESNA (mercapto sulfonato de Solución inyectable con sodio) 100 mg/ml 100mg/ml de Mesna (equivalente a 400mg/4m!).
-
-Ampolla de 4ml.
-
-Administración: IV.
-
-486 | VO3AFO0300 | FOLINATO DE CALCIO 15 mg TAB Tableta de15mg de Folinato | HESP (Leucovorina cálcica) de calcio. En blister.
-
-Administración: oral 487 | VO3AFO301 | FOLINATO DE CALCIO 50mg VIAL Polvo estéril para reconstituir | HESP (Leucovorina cálcica) a solución inyectable o Solución inyectable de Folinato de calcio 50mg. En vial protegido de la luz.
-
-Administración: IV, IM 488 | VO4CFO01 | TUBERCULINA PPD (Derivado Solución inyectable de Proteico purificado) Tuberculina PPD (Derivado Proteico Purificado) 2 Unidades de Tuberculina VO7AB0000 | AGUA DESTILADA 10 ml Solución inyectable de agua | UAPS destilada en vial de 10ml. CIS P HB Vía de administración: HG parenteral HESP | HPSIQ 490 | VO7ABO001 | AGUA DESTILADA 500 ml VIAL/BOL Solución inyectable de agua | P HB HG destilada, en bolsa de HESP | 500ml. Administración parenteral REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 No | Código ATC Nombre del medicamento Mo ue Descripción nivel de Observaciones resentación Atención 491 | VO7AVO000 [ACIDO TRICLOROACEÉTICO 80 FCO Solución para uso externo |P HB HG al 90% de ácido tricloroacético al 80 | HESP
-
-- 90% en frasco.
-
-Administración:
-
-492 | VO7AVO001 | GEL LUBRICANTE ESTERIL TUB Gel lubricante estéril en tubo | UAPS de 100 g. Administración: CISP HB tópica. HG HESP | HPSIQ 493 | VO8AB02 | IOHEXOL VIAL Solución inyectable. Cada ml | HESP | de solución inyectable contiene 647-755 mg de lohexol, equivalentes a 300mg/ml-350mg/ml de yodo. En vial de 50-200ml.
-
-Administración: parenteral.
-
-494 | VO8AB04 |IOPAMIDOL VIAL Solución inyectable. Cada ml | HESP | de solución inyectable contiene 612mg de lopamidol, equivalentes a 300mg/ml de yodo. En vial con 20-50ml. Administración: parenteral.
-
-VO8BA01 | BARIO (sulfato) + Polvo para suspensión de EFERVESCENTE 3409 equivalentes a 337.18 g de Bario (sulfato) + sobre de 4g de granulado efervescente compuesto por Bicarbonato de Sodio 2.21g, Ácido Cítrico 1.539 y Simeticona 0.04g. Uso: para series gastroduodenales.
-
-496 | VO8BAO200 | BARIO (sulfato) BD Polvo micronizado para HESP | suspensión. Balde de 25 libras. Uso: para fluoroscopia.
-
-497 | VO8BAO201 | BARIO (sulfato) VIAL Polvo para suspensión rectal | HESP | ER de 400 hasta 570 g de Bario (sulfato). En Set para colon por enema, con cánula de balón.
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017
+|  |  | B05B: SOLUCIONES I.V. B05BA: Soluciones para nutrición parenteral |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 58 | B05BA01 | AMINOÁCIDOS esenciales y no esenciales + DEXTROSA al 50% | VIAL/BOL | Solución de aminoácidos esenciales y no esenciales más solución de dextrosa al 50% en frasco de 500ml, protegido de la luz. Administración: intraperitoneal. | HESP |  |
+| 59 | B05BA02 | LÍPIDOS 10% | VIAL | Emulsión para infusión de lípidos al 10% en vial de 500ml. Administración: parenteral. | HESP |  |
+| 60 | B05BA0300 | DEXTROSA EN AGUA 10% en 250 ml | BOL | Solución inyectable de Dextrosa al 10% en bolsa conteniendo 250 ml. Administración: IV | P HB HG HESP |  |
+| 61 | B05BA0301 | DEXTROSA EN AGUA 10% en 500 ml | BOL | Solución inyectable de Dextrosa al 10% en bolsa conteniendo 500 ml. Administración: IV | P HB HG HESP |  |
+| 62 | B05BA0302 | DEXTROSA EN AGUA 5% en 1000 ml | BOL | Solución inyectable de Dextrosa al 5% en bolsa conteniendo 1000 ml. Administración: IV | P HB HG HESP I |  |
+| 63 | B05BA0303 | DEXTROSA EN AGUA 5% en 250 ml | BOL | Solución inyectable de Dextrosa al 5% en bolsa conteniendo 250 ml. Administración: IV | P HB HG HESP I |  |
+| 64 | B05BA0304 | DEXTROSA EN AGUA 5% en 500 ml | BOL | Solución inyectable de Dextrosa al 5% en bolsa conteniendo 500 ml. Administración: IV | P HB HG HESP I |  |
+| 65 | B05BA0305 | DEXTROSA EN AGUA 50% en 50 ml | VIAL/BOL | Solución inyectable de Dextrosa al 50% en bolsa o vial conteniendo 50 ml. Administración: IV | UAPS CIS P HB HG HESP I HPSIQ | En el caso de UAPS, CIS y HPISQ, es de uso exclusivo para equipo de emergencia. |
+|  |  | B05BB: Soluciones que afectan el balance electrolítico |  |  |  |  |
+| 66 | B05BB0200 | DEXTROSA 5% + CLORURO DE SODIO 0.3% en 250 ml | BOL | Solución inyectable de Dextrosa al 5% más Cloruro de sodio al 0.3% en bolsa conteniendo 250 ml. Administración: IV | P HB HG HESP I |  |
+| 67 | B05BB0201 | DEXTROSA 5% + CLORURO DE SODIO 0.3% en 500 ml | BOL | Solución inyectable de Dextrosa al 5% más Cloruro de sodio al 0.3% en bolsa conteniendo 500 ml. Administración: IV | P HB HG HESP I |  |
+| 68 | B05BB0202 | DEXTROSA 5% + CLORURO DE SODIO 0.45% en 500 ml | BOL | Solución inyectable de Dextrosa al 5% más Cloruro de sodio al 0.45% en bolsa conteniendo 500 ml. Administración: IV | P HB HG HESP I |  |
+| 69 | B05BB0203 | DEXTROSA 5% + CLORURO DE SODIO 0.45% en 1000 ml | BOL | Solución inyectable de Dextrosa al 5% más Cloruro de sodio al 0.45% en bolsa conteniendo 1000 ml. Administración: IV | P HB HG HESP I |  |
+| 70 | B05BB0204 | DEXTROSA 5% + CLORURO DE SODIO 0.9% en 250 ml | BOL | Solución inyectable de Dextrosa al 5% más Cloruro de sodio al 0.9% en bolsa conteniendo 250 ml. Administración: IV | P HB HG HESP I |  |
+| 71 | B05BB0205 | DEXTROSA 5% + CLORURO DE SODIO 0.9% en 500 ml | BOL | Solución inyectable de Dextrosa al 5% más Cloruro de sodio al 0.9% en bolsa conteniendo 500 ml. Administración: IV | P HB HG HESP I |  |
+| 72 | B05BB0206 | LACTATO de sodio + electrolitos mixtos (solución Hartman) 1000 ml | BOL | Solución inyectable de lactato de sodio + electrolitos. Bolsa con 1000ml. Administración: IV. Cada 100ml contienen: Cloruro de Sodio: 0.6g Cloruro de Potasio: 0.03 - 0.04g Cloruro de Calcio: 0.02 - 0.027g Lactato de Sodio: 0.31-0.312g Composición iónica en mEeq/L: Sodio: 130 -131 Potasio: 4 - 5.4 Calcio: 1.8 -2.7 Cloruro: 109 -112 Lactato: 27.7 -28 | UPAS CIS P HB HG HESP I HPSIQ | En el caso de UAPS, CIS y HPISQ, es de uso exclusivo para equipo de emergencia. |
+|  |  | B05BC: Soluciones que producen diuresis osmótica |  |  |  |  |
+| 73 | B05BC01 | MANITOL 20% | VIAL/BOL | Solución inyectable de Manitol al 20% (200mg/ml) en bolsa o vial de 250 ml. Administración: IV | HB HG HESP I |  |
+|  |  | B05D: SOLUCIONES PARA DIÁLISIS PERITONEAL B05DB: SOLUCIONES HIPERTÓNICAS |  |  |  |  |
+
+1
+
+| 74 | B05DB0000 | SOLUCIÓN PARA DIÁLISIS PERITONEAL 1.5% en 2000ml | BOL | Solución para diálisis peritoneal al 1.5% en bolsa o envase en volumen de 2000ml. Administración: intraperitoneal | HESP |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 75 | B05DB0001 | SOLUCIÓN PARA DIÁLISIS PERITONEAL 1.5% en 5000 ml | BOL | Solución para diálisis peritoneal al 1.5% en bolsa o envase en volumen de 5000ml. Administración: intraperitoneal | HESP |  |
+| 76 | B05DB0002 | SOLUCIÓN PARA DIÁLISIS PERITONEAL 4.25% en 2000 ml | BOL | Solución para diálisis peritoneal al 4.25% en bolsa o envase en volumen de 2000ml. Administración: intraperitoneal. | HESP |  |
+| 77 | B05DB0003 | SOLUCIÓN PARA DIÁLISIS PERITONEAL 4.25% en 5000 ml | BOL | Solución para diálisis peritoneal al 4.25% en bolsa o envase en volumen de 5000ml. Administración: intraperitoneal. | HESP |  |
+|  |  | B05X: ADITIVOS PARA SOLUCIONES I.V. B05XA: Soluciones electrolíticas |  |  |  |  |
+| 78 | B05XA01 | POTASIO (cloruro) 20 mEq/10 ml | AMP/VIAL | Solución inyectable de 20mEq/10ml de potasio (cloruro) en ampolla o vial de 10 ml. Administración: IV | UAPS CIS P HB HG HESP I HPSIQ | En el caso de UAPS, CIS y HPISQ, es de uso exclusivo para equipo de emergencia. |
+| 79 | B05XA02 | SODIO (bicarbonato) 7.5% (equivalente a 0.892meq/ml) | VIAL/BOL | Solución inyectable de sodio (bicarbonato) al 7.5 % (equivalente a 0.892meq/ml), en vial o bolsa de 50ml. Administración: IV | CIS P HB HG HESP I HPSIQ | En el caso de CIS y HPISQ, es de uso exclusivo para equipo de emergencia. |
+| 80 | B05XA0300 | SODIO (cloruro) 0.45% en 500 ml | BOL | Solución inyectable de sodio (cloruro) al 0.45%. En bolsa conteniendo 500ml. Administración: IV | P HB HG HESP I |  |
+| 81 | B05XA0301 | SODIO (cloruro) 0.9% en 1000 ml | BOL | Solución inyectable de sodio (cloruro) al 0.9%. En bolsa conteniendo 1000 ml. Administración: IV | HB HG HESP I |  |
+| 82 | B05XA0302 | SODIO (cloruro) 0.9% en 250 ml | BOL | Solución inyectable de sodio (cloruro al 0.9%. En bolsa conteniendo 250 ml. Administración: IV | UAPS CIS P HB HG HESP I |  |
+| 83 | B05XA0303 | SODIO (cloruro) 0.9% en 500 ml | BOL | Solución inyectable de sodio (cloruro al 0.9%. En bolsa conteniendo 500 ml. Administración: IV | P HB HG HESP I |  |
+| 84 | B05XA0504 | MAGNESIO (sulfato heptahidrato) 10% (100mg/ml) | AMP | Solución estréril inyectable al 10% (100mg/ml) de Magnesio (sulfato heptahidratado). Ampolla de 10ml. Vía de Administración: IV | UAPS CIS P HB HG HESP I | En el caso de UAPS, CIS es de uso exclusivo para equipo de emergencia. |
+|  |  | C: SISTEMA CARDIOVASCULAR C01: TERAPIA CARDÍACA C01A: GLUCÓSIDOS CARDÍACOS |  |  |  |  |
+|  |  | C01AA: Glucósidos digitálicos |  |  |  |  |
+| 85 | C01AA0501 | DIGOXINA 0.25 mg | TAB | Tableta ranurada de 0.25mg de Digoxina. En blíster o tira. Administración: Oral. | P HB HG HESP I |  |
+| 86 | C01AA0502 | DIGOXINA 0.25 mg/ml | AMP | Solución inyectable de 0.25mg/ml de Digoxina, en ampolla resistente a la luz, de 2ml. Administración: IV. | P HB HG HESP I |  |
+| 87 | C01AA0500 | DIGOXINA 0.05 mg/ml | FCO | Elixir o solución de 0.05mg/ml de Digoxina. En frasco de 60ml con gotero o dosificador calibrado. Administración: oral | P HB HG HESP I |  |
+|  |  | C01B: ANTIARRÍTMICOS DE CLASE I Y III C01BD: Antiarrítmicos de clase III |  |  |  |  |
+| 88 | C01BD0101 | AMIODARONA (clorhidrato) 200 mg | TAB | Tableta de 200mg de Amiodarona. En blister o tiras. Administración: oral | P HB HG HESP I |  |
+| 89 | C01BD0100 | AMIODARONA (clorhidrato) 50mg/ml | AMP | Solución inyectable de 50mg/ml de Amiodarona (clorhidrato) en ampolla de 3ml. Administración: IV | P HB HG HESP I |  |
+|  |  | C01C: ESTIMULANTES CARDÍACOS EXCLUYENDO GLUCÓSIDOS CARDÍACOS C01CA: Agentes adrenérgicos y dopaminérgicos |  |  |  |  |
+| 90 | C01CA03 | NORADRENALINA (Norepinefrina) 1mg/ml | AMP | Solución inyectable con 1mg/ml de noradrenalina (norepinefrina). En ampolla resistente a la luz de 4ml. Administración IV. | P HB HG HESP I |  |
+| 91 | C01CA04 | DOPAMINA (clorhidrato) 40mg/ml | VIAL | Solución inyectable de 40mg/ml de dopamina (clorhidrato), en ampolla resistente a la luz de 5ml. Administración: IV. | P HB HG HESP I |  |
+| 92 | C01CA07 | DOBUTAMINA (clorhidrato) 12.5mg/ml | VIAL | Solución inyectable de 12.5mg/ml de Dobutamina (clorhidrato). Vial o ampolla resistente a la luz con 10 - 20 ml. Administración: IV | P HB HG HESP I |  |
+| 93 | C01CA24 | ADRENALINA (clorhidrato) 1:1000/1ml (1mg/ml) | AMP | Solución inyectable con 1mg/ml (1:1000) de adrenalina, en ampolla resistente a la luz. Administración: IM, IV, SC. | UAPS CIS P HB HG HESP I HPSIQ | En el caso de UAPS, CIS y HPISQ, es de uso exclusivo para equipo de emergencia. |
+| 94 | C01CA26 | EFEDRINA (sulfato) 25mg/ml | AMP | Solución inyectable de 25mg/ml de efedrina (sulfato). En vial o ampolla resistente a la luz de 1 ó 2 ml. Administración: IM, IV, SC. | P HB HG HESP I |  |
+|  |  | C01D: VASODILATADORES USADOS EN ENFERMEDADES CARDÍACAS C01DA: Nitratos orgánicos |  |  |  |  |
+| 95 | C01DA02 | NITROGLICERINA 5mg/ml | VIAL | Solución inyectable con 5mg/ml de Nitroglicerina (Trinitrato de glicerilo). En vial de resistente a la luz, de 10ml. Administración: IV | HB HG HESP I |  |
+| 96 | C01DA08 | ISOSORBIDE (dinitrato) 5 mg | TAB | Tableta de 5mg de Isosorbide (dinitrato). En blíster. Administración: Sublingual | P HB HG HESP I |  |
+| 97 | C01DA14 | ISOSORBIDE (mononitrato) 20 mg | TAB | Tableta ranurada de 20mg de Isosorbide (mononitrato). En blíster. Administración: oral. | P HB HG HESP I |  |
+|  |  | C01E: OTROS PREPARADOS PARA EL CORAZÓN C01EB: Otros preparados para el corazón |  |  |  |  |
+| 98 | C01EB10 | ADENOSINA 3mg/ml | VIAL | Solución inyectable con 3mg/ml de Adenosina. En vial de 2ml. Administración: IV | HB HG HESP I |  |
+|  |  | C02: ANTIHIPERTENSIVOS C02A: AGENTES ANTIADRENÉRGICOS DE ACCIÓN CENTRAL C02AB: Metildopa |  |  |  |  |
+| 99 | C02AB01 | ALFAMETILDOPA 500 mg | TAB | Tableta de 500mg de Alfametildopa. En blíster o tiras. Administración: oral. | UAPS CIS P HB HG HESP | Para el manejo del Síndrome Hipertensivo Gestacional y embarazada Hipertensa |
+|  |  | C02D: AGENTES QUE ACTÚAN SOBRE EL MÚSCULO LISO ARTERIOLAR C02DB: Derivados de la hidrazinoftalacina |  |  |  |  |
+| 100 | C02DB0201 | HIDRALAZINA (clorhidrato) 50 mg | TAB | Tableta de 50mg de Hidralazina (clorhidrato). En blíster. Administración: oral. | P HB HG HESP | Para el manejo del Síndrome Hipertensivo Gestacional y embarazada Hipertensa |
+| 101 | C02DB0200 | HIDRALAZINA (clorhidrato) 20 mg/ml | AMP | Solución inyectable de 20mg/ml de Hidralazina (clorhidrato) en ampollas de 1ml. Administración: IV IM | CIS P HB HG HESP | Uso exclusivo para tratamiento a corto plazo de la hipertensión inducida por el embarazo. En el Caso de CIS para el equipo de emergencia |
+|  |  | C02DD: Derivados del nitroferricianuro |  |  |  |  |
+| 102 | C02DD01 | NITROPRUSIATO de sodio 50mg/ml | VIAL | Polvo estéril para reconstituir a solución inyectable de Nitroprusiato (sódico) 50mg/ml. En vial resistente a la luz. Administración: IV | P HB HG HESP I |  |
+|  |  | C03: DIURÉTICOS C03A: DIURÉTICOS DE TECHO BAJO, TIAZIDAS. C03AA: Tiazidas, monofármacos |  |  |  |  |
+| 103 | C03AA03 | HIDROCLOROTIAZIDA 25 mg | TAB | Tableta ranurada de 25mg de Hidroclorotiazida. En blíster o tira. Administración: oral | UAPS CIS P HB HG HESP I |  |
+|  |  | C03C: DIURÉTICOS DE TECHO ALTO |  |  |  |  |
+|  |  | C03CA: Sulfonamidas, monodrogas |  |  |  |  |
+| 104 | C03CA0100 | FUROSEMIDA 10mg/ml | AMP/VIAL | Solución inyectable de 10mg/ml de furosemida. En ampolla o vial resistente a la luz con 2ml. Vía de administración: IM, IV | UAPS CIS P HB HG HESP I HPSIQ | En el caso de UAPS, CIS y HPISQ, es de uso exclusivo para equipo de emergencia. |
+| 105 | C03CA0101 | FUROSEMIDA 40 mg | TAB | Tableta ranurada de 40mg de furosemida. En blister o tira. Administración: Oral | UAPS CIS P HB HG HESP I |  |
+|  |  | C03D: AGENTES AHORRADORES DE POTASIO C03DA: Antagonistas de la aldosterona |  |  |  |  |
+| 106 | C03DA01 | ESPIRONOLACTONA 100 mg | TAB | Tableta biranurada de 100mg de Espironolactona. En blíster o tira. Administración: Oral | P HB HG HESP I |  |
+|  |  | C05: VASOPROTECTORES C05A: AGENTES DE USO TÓPICO PARA EL TRATAMIENTO DE HEMORROIDES Y FISURAS ANALES C05AX: Otros agentes de uso tópico para el tratamiento de hemorroides y fisuras anales |  |  |  |  |
+| 107 | C05AX03 | ANTIHEMORROIDAL | TUB | Crema para uso rectal con Betametasona o Dexametasona 0.025g+ Dobesilato Calcio 4g + Lidocaina 2g. En tubo colapsible con dispositivo que facilite su administración. Administración: rectal. | UAPS CIS P HB HG HESP |  |
+|  |  | C05B: TERAPIA ANTIVARICOSA C05BX: Otros agentes esclerosantes |  |  |  |  |
+| 108 | C05BX01 | DOBESILATO DE CALCIO 500mg | CAP | Cápsula de 500mg de Dobesilato de calcio. En blíster o tira. Administración: oral | HG HESP | Uso exclusivo por el servicio de oftalmología, para el tratamiento de retinopatía diabética |
+|  |  | C07: AGENTES BETABLOQUEANTES C07A: AGENTES BETABLOQUEANTES C07AA: Agentes beta-bloqueantes no selectivos |  |  |  |  |
+| 109 | C07AA05 | PROPRANOLOL 40 mg | TAB | Tabletas de 40mg de Propranolol. En blíster o tiras. Administración: oral | UAPS CIS P HB HG HESP I |  |
+|  |  | C07AB: Agentes beta- bloqueantes selectivos |  |  |  |  |
+| 110 | C07AB0700 | BISOPROLOL (fumarato o hemifumarato) 2.5mg | TAB | Tableta de 2.5mg de Bisoprolol (fumarato o hemifumarato). En blister o tira. Administración: oral | P HB HG HESP I |  |
+| 111 | C07AB0701 | BISOPROLOL (fumarato o hemifumarato) 10mg | TAB | Tableta de 10mg de Bisoprolol (fumarato o hemifumarato). En blíster o tira. Administración: oral | P HB HG HESP I |  |
+|  |  | C08: BLOQUEANTES DE CANALES DE CALCIO C08C: BLOQUEANTES SELECTIVOS DE CANALES DE CALCIO CON EFECTO VASCULAR |  |  |  |  |
+
+0
+
+|  |  | C08CA: Derivados de la dihidropiridina |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 112 | C08CA01 | AMLODIPINO (besilato) 10mg | TAB | Tableta de 10mg de Amlodipino (besilato). En blíster o tira. Administración: oral. | P HB HG HESP I |  |
+| 113 | C08CA0501 | NIFEDIPINA 20 mg | TAB/CAP | Tableta o cápsula de liberación prolongada de 20mg de Nifedipina. En blíster o tira. Administración: oral. | UAPS CIS P HB HG HESP I | En el caso de UAPS y CIS, solo para continuar tratamiento en pacientes hipertensos controlados. |
+| 114 | C08CA0500 | NIFEDIPINA 10 mg | TAB/CAP | Tableta o cápsula de acción rápida de 10mg de Nifedipina, en blíster o tira. Administración: oral | UAPS CIS P HB HG HESP I | En el caso de UAPS y CIS, solo para inicio del tratamiento de Amenaza de Parto Pro-término. Uso exclusivo para Amenaza de Parto Pre-término (APP). |
+|  |  | C08D: BLOQUEANTES SELECTIVOS DE CANALES DE CALCIO C08DA: Derivados de fenilalquilamina |  |  |  |  |
+| 115 | C08DA01 | VERAPAMILO (clorhidrato) 120mg | TAB | Tableta recubierta de liberación prolongada de 120mg de Verapamilo (clorhidrato). En blister, Administración: oral. | P HB HG HESP I |  |
+|  |  | C09: AGENTES QUE ACTÚAN SOBRE EL SISTEMA RENINA-ANGIOTENSINA C09A: INHIBIDORES DE LA ECA, MONODROGAS C09AA: Inhibidores de la ECA, monodrogas |  |  |  |  |
+| 116 | C09AA0201 | ENALAPRIL (maleato) 20mg | TAB | Tableta de 20mg de Enalapril (maleato), en blister o tira. Administración: oral. | UAPS CIS P HB HG HESP I |  |
+| 117 | C09AA0200 | ENALAPRIL (maleato) 5 mg | TAB | Tableta de 5mg de Enalapril (maleato). En blister o tiras. Administración: oral. | UAPS CIS P HB HG HESP I |  |
+| 118 | C09AA0202 | ENALAPRIL (maleato) 1.25mg/ml | AMP/VIAL | Solución inyectable de 1.25mg/ml de Enalapril (maleato). En ampolla o vial de 1 - 2ml. Vía de administración: IV | P HB HG HESP I |  |
+|  |  | C09C: ANTAGONISTAS DE ANGIOTENSINA II, MONODROGAS C09CA: Antagonistas de angiotensina II, monodrogas |  |  |  |  |
+| 119 | C09CA04 | IRBESARTAN 300mg | TAB | Tableta ranurada de 300mg de Irbesartan. En blister o tira. Administración: oral | UAPS CIS P HB HG HESP I | En el caso de UAPS y CIS, solo para continuar tratamiento en pacientes hipertensos controlados. |
+|  |  | C10: AGENTES QUE REDUCEN LOS LÍPIDOS SÉRICOS C10A: REDUCTORES DEL COLESTEROL Y LOS TRIGLICÉRIDOS C10AA: Inhibidores de la HMG CoA reductasa |  |  |  |  |
+| 120 | C10AA0500 | ATORVASTATINA 10mg | TAB | Tableta de 10mg de Atorvastatina. En blister o tira. Administración: oral | P HB HG HESP S I |  |
+| 121 | C10AA0501 | ATORVASTATINA 40mg | TAB | Tableta de 40mg de Atorvastatina. En blister o tira. Administración: oral | P HB HG HESP S I |  |
+|  |  | D: DERMATOLÓGICOS D01: ANTIFÚNGICOS PARA USO DERMATOLÓGICO D01A: ANTIFÚNGICOS PARA USO TÓPICO D01AC: Derivados imidazólicos y triazólicos |  |  |  |  |
+| 122 | D01AC08 | KETOCONAZOL 2% | TUB | Crema tópica de Ketoconazol 2%. En tubo de aluminio colapsable. Administración: tópica. | UAPS CIS P HB HG HESP I |  |
+|  |  | D02: EMOLIENTES Y PROTECTORES D02A: Emolientes y protectores D02AC: Preparados de vaselina y productos grasos |  |  |  |  |
+| 123 | D02AC00 | PETROLATO SÓLIDO (parafina blanda) | TA | Ungüento tópico de Petrolato Sódico (parafina blanda), en tarro de 50g. Administración: Tópica | UAPS CIS P HB HG HESP |  |
+|  |  | D02AF: Preparados con Ácido Salicilico. |  |  |  |  |
+| 124 | D02AF00 | ÁCIDO SALICILICO 3%-5% | TA | Ungüento 3- 5% (30mg/ml ó 50mg/g) Tarro 50g. Vía de administración: tópico | HG HESP |  |
+|  |  | D04: ANTIPRURIGINOSOS, INCLUYENDO ANTIHISTAMÍNICOS, ANESTÉSICOS D04A: ANTIPRURIGINOSOS, INCLUYENDO ANTIHISTAMÍNICOS, ANESTÉSICOS D04AX: Otros antipruriginosos |  |  |  |  |
+| 125 | D04AX00 | CALAMINA + ÓXIDO DE ZINC al 8% (equivalente a 8g/100ml) | FCO | Loción al 8% equivalente a 8g/100ml de Calamina + 8g/100ml de Óxido de Zinc. En frasco de 100-120 ml. Administración: tópica. | UAPS CIS P HB HG HESP I |  |
+|  |  | D05: ANTIPSORIÁSICOS D05A: ANTIPSORIÁSICOS PARA USO TÓPICO D05AX: Otros antipsoriásicos para uso tópico |  |  |  |  |
+| 126 | D05AX5200 | CALCIPOTRIOL (monohidrato) + Betametasona (dipropionato) 50mcg+0.5mg | FCO | Gel tópico con 50 mcg de Calcipotriol (monohidrato) + Betametasona (dipropionato) 0.5 mg. En frasco de Administración: tópica | HG HESP |  |
+| 127 | D05AX5201 | CALCIPOTRIOL (monohidrato) + Betametasona (dipropionato) 50mcg+0.5mg | TUB | Ungüento con 50 mcg de Calcipotriol (monohidrato) + Betametasona (dipropionato) 0.5 mg. En tubo. Administración: tópica | HG HESP |  |
+|  |  | D06: ANTIBIÓTICOS Y QUIMIOTERÁPICOS PARA USO DERMATOLÓGICO D06A: ANTIBIÓTICOS PARA USO TÓPICO D06AX: Otros antibióticos para uso tópico |  |  |  |  |
+| 128 | D06AX04 | POLIMIXINA B 5000 UI. + NEOMICINA 3.5g + BACITRACINA 400 UI | TUB | Ungüento Tópico de Polimixina B 5000 UI. + Neomicina 3.5g + Bacitracina 400 UI. En tubo de aluminio colapsable de 40-50 g. Administración: tópica. | UAPS CIS P HB HG HESP I |  |
+|  |  | D06B: QUIMIOTERÁPICOS PARA USO TÓPICO D06BA: Sulfonamidas |  |  |  |  |
+| 129 | D06BA01 | SULFADIAZINA DE PLATA 10 mg/g (1%) | TUB | Crema tópica con 10mg/g (equivalente a 1% p/p) de Sulfadiazina de Plata. En tubo de aluminio colapsable de 40-50 g. Administración: Tópica | UAPS CIS P HG HESP |  |
+|  |  | D07: PREPARADOS DERMATOLÓGICOS CON CORTICOSTEROIDES D07A: CORTICOSTEROIDES, MONODROGAS D07AA: Corticoesteroides de baja potencia (Grupo I) |  |  |  |  |
+| 130 | D07AA02 | HIDROCORTISONA (acetato) al 1% (equivalente a 10mg/g) | TUB | Crema tópica 1% de hidrocortisona (acetato), equivalente a 10mg/g. En tubo de aluminio colapsable de 15 g. Administración: Tópico | UAPS CIS P HB HG HESP |  |
+|  |  | D07AC: Corticosteroides potentes (Grupo III) |  |  |  |  |
+| 131 | D07AC01 | BETAMETASONA (valerato) 0.1% | TUB | Crema Tópica al 0.1% de Betametasona (valerato) en tubo de aluminio colapsable. Administración: Tópica | CIS P HB HG HESP |  |
+|  |  | D07AD: Corticosteroides muy potentes (grupo IV) |  |  |  |  |
+| 132 | D07AD01 | CLOBETASOL 0.05% | TUB | Ungüento tópico de Clobetasol al 0.05%. En tubo colapsable de 10 a 30g. Administración: tópica. | HG HESP |  |
+|  |  | D08: ANTISÉPTICOS Y DESINFECTANTES. D08A: ANTISÉPTICOS Y DESINFECTANTES. D08AC: Derivados de biguanidas y amidinas |  |  |  |  |
+| 133 | D08AC02 | CLORHEXIDINA (gluconato) 20% V/V | GAL | Solución jabonosa antiséptica de Clorhexidina (gluconato) al 20% P/V (4% P/V). Galón. Administración: tópica | UAPS CIS P HB HG HESP I HPSIQ |  |
+| 134 | D08AC52 | CLORHEXIDINA (gluconato) 1.5%+CETRIMIDA 15% | GAL | Solucion jabonosa desinfectante de Clorhexidina (gluconato) 1.5% más Cetrimida 15% en galón de polietileno resistente a la luz. Administración: tópica. | UAPS CIS P HB HG HESP I HPSIQ |  |
+|  |  | D08AG: Derivados de yodo |  |  |  |  |
+| 135 | D08AG02 | YODO 10% + polivinil pirrolidona (yodo povidona) | FCO | Solución de Yodo al 10 % + polivinil pirrolidona. Frasco resistente a la luz de 500 ml. Administración: tópica | UAPS CIS P HB HG HESP I HPSIQ |  |
+|  |  | D08AX: Otros antisépticos y desinfectantes |  |  |  |  |
+| 136 | D08AX00 | GLUTARALDEHIDO 2% | GAL | Solución desinfectante de Glutaraldehído al 2% con activador (Bicarbonato de Sodio al 0.3%). En galón resistente a la luz. | HB HG HESP I |  |
+|  |  | G: SISTEMA GENITO-URINARIO Y HORMONAS SEXUALES G01: ANTIINNFECCIOSOS Y ANTISÉPTICOS GINECOLÓGICOS G01A: ANTIINFECCIOSOS Y ANTISÉPTICOS EXCLUYENDO COMBINACIONES CON CORTICOSTEROIDES G01AF: Derivados imidazólicos |  |  |  |  |
+| 137 | G01AF01 | METRONIDAZOL 0.75% | TUB | Gel vaginal de Metronidazol a 0.75%. En Tubo de 40g incluyendo aplicador/es. Administración: Vaginal. | UAPS CIS P HB HG HESP |  |
+| 138 | G01AF02 | CLOTRIMAZOL 500 mg | OV | Ovulo (tableta vaginal) de Clotrimazol 500mg, en blíster o tiras. Administración: vaginal. | UAPS CIS P HB HG HESP |  |
+| 139 | G01AF04 | MICONAZOL 2% | TUB | Gel oral de Miconazol al 2%. En tubo de 78g. Administración: cavidad buco faríngeo. | HG HESP I | Uso exclusivo intrahospitalario para tratamiento en paciente inmuno deprimido, cáncer, quimioterapia, VIH/Sida y Pediatría. |
+|  |  | G02: OTROS GINECOLÓGICOS G02A: OXITÓCICOS G02AB: Alcaloides del ergot |  |  |  |  |
+| 140 | G02AB01 | ERGONOVINA (maleato) (metilergometrina) 0.2 mg/1ml | AMP | Solución Inyectable al 0.2mg/mlde Ergonovina (maleato) en ampolla protegida de la luz de 1ml. Administración: I.M. IV. | P HB HG HESP |  |
+|  |  | G02AD: Prostaglandinas |  |  |  |  |
+| 141 | G02AD06 | MISOPROSTOL 200 mcg | TAB | Tableta ranurada de Misoprostol 200mcg en blíster. Administración: oral | HB HG HESP | Uso exclusivo por médico entrenado para manejo y prevención de la hemorragia post parto y aborto espontaneo incompleto, en cumplimiento a la norma de atención materno neonatal |
+|  |  | G02B: ANTICONCEPTIVOS PARA USO TÓPICO G02BA: Anticonceptivos intrauterinos |  |  |  |  |
+| 142 | G02BA02 | T de COBRE, (T Cu 380 A) | Unidad | Sistema Anticonceptivo Intrauterino (D. I.U.). Unidad de Cobre 380 en forma de T, sin progestágeno u otro metal agregado. En paquete individual con esterilidad no menor a 5 años. Administración: intrauterina | UAPS CIS P HB HG HESP |  |
+
+2
+
+|  |  | G02BB: anticonceptivos intravaginales |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 143 | G02BB0000 | CONDON masculino | Unidad | Preservativos masculinos de látex natural. En sobre individual de aluminio, herméticamente sellado. | UAPS CIS P HB HG HESP |  |
+| 144 | G02BB0001 | CONDON FEMENINO | Unidad | Preservativo femenino (FC2) de nitrilo prelubricado en empaque individual. | UAPS CIS P HB HG HESP |  |
+|  |  | G02C: OTROS PRODUCTOS GINECOLÓGICOS G02CB: Inhibidores de prolactina |  |  |  |  |
+| 145 | G02CB03 | CABERGOLINA 0.5 mg | TAB | Tableta de 0.5mg de Cabergolina. En blister o frasco resistente a la luz. Administración: oral. | HESP | Uso exclusivo para tratamiento de hiperprolactinemia. |
+|  |  | G03: HORMONAS SEXUALES Y MODULADORES DEL SISTEMA GENITAL G03A: ANTICONCEPTIVOS HORMONALES PARA USO SISTÉMICO G03AA: Progestágenos y estrógenos, preparados de dosis fijas |  |  |  |  |
+| 146 | G03AA05 | NORETISTERONA (enantato) 50mg + ESTRADIOL (valerato) 5mg | AMP | Solución inyectable con 50mg de Noretisterona (enantato)+ 5mg de Estradiol (valerato). En ampolla de 1ml o jeringa prellenada de 1ml. Administración: IM. | UAPS CIS P HB HG HESP |  |
+| 147 | G03AA07 | ETINILESTRADIOL 0.03mg + L-NORGESTREL 0.15mg | GG | Grageas de Etinilestradiol 0.03mg + L-Norgestrel 0.15mg en envase con 28 grageas. (21 grageas activas y 7 placebos o 21 grageas activas y 7 con Hierro) en envase calendario. Administración: oral | UAPS CIS P HB HG HESP |  |
+|  |  | G03AC: Progestágenos |  |  |  |  |
+| 148 | G03AC0300 | L- NORGESTREL 35 mcg | TAB | Tableta de 35 mcg de L-norgestrel. En blister calendario con 35 tabletas. Administración: oral | UAPS CIS P HB HG HESP |  |
+| 149 | G03AC0301 | LEVONORGESTREL 52mg | IMPLANTE | Implante y sistema intrauterino con Levonorgestrel 52mg de liberación sostenida. | UAPS CIS P HB HG HESP |  |
+| 150 | G03AC0600 | MEDROXIPROGESTERONA (acetato) 10 mg | TAB | Tableta de 10mg de Medroxiprogesterona (acetato), en blíster o tiras. Administración: oral. | UAPS CIS P HB HG HESP |  |
+| 151 | G03AC0601 | MEDROXIPROGESTERONA (acetato) 150mg/ml | VIAL o JE/prellenada | Suspensión inyectable de Medroxiprogesterona (acetato) 150mg/ml en jeringa prellenada de depósito de 1 ml o en vial resistente a la luz Administración: IM | UAPS CIS P HB HG HESP |  |
+| 152 | G03AC08 | ETONORGESTREL 68 mg |  | Implante de Etonorgestrel 68mg. Uso por vía subcutánea. | UAPS CIS P HB HG HESP |  |
+|  |  | G03C: ESTRÓGENOS G03CA: Estrógenos naturales y semisintéticos, monodrogas |  |  |  |  |
+| 153 | G03CA57 | ESTROGENOS CONJUGADOS 0.625 mg | TAB | Tableta recubierta de Estrógenos conjugados 0.625mg en blíster. Administración: oral. | UAPS CIS P HB HG HESP |  |
+|  |  | G03X: OTRAS HORMONAS SEXUALES Y MODULADORES DEL SISTEMA GENITAL G03XA: Antigonadotrofinas y fármacos similares |  |  |  |  |
+| 154 | G03XA01 | DANAZOL 200mg | CAP | Cápsulas de 200mg de Danazol. En blister. Administración: oral. | P HB HG HESP |  |
+|  |  | G04: PRODUCTOS DE USO UROLÓGICO G04B: PRODUCTOS DE USO UROLÓGICO G04BD: Antiespasmódicos urinarios |  |  |  |  |
+| 155 | G04BD04 | OXIBUTININA 5 mg | TAB | Tableta de 5mg de Oxibutinina. En blíster o tira. Administración: oral | HESP I |  |
+|  |  | G04C: DROGAS USADAS EN LA HIPERTROFIA PROSTÁTICA BENIGNA G04CA: Antagonistas de los receptores alfa adrenérgicos |  |  |  |  |
+| 156 | G04CA01 | ALFUZOCINA (clorhidrato) 10 mg | TAB | Tableta de liberación prolongada de 10mg de Alfuzocina (clorhidrato). En blíster o Tira. Administración: oral | HESP I |  |
+|  |  | H: PREPARADOS HORMONALES SISTÉMICOS, EXCLUYE HORMONAS SEXUALES E INSULINAS H01:HORMONAS HIPOFISARIAS E HIPOTALÁMICAS Y SUS ANÁLOGOS H01B: HORMONAS DEL LÓBULO POSTERIOR DE LA HIPÓFISIS H01BB: Oxitocina y análogos |  |  |  |  |
+| 157 | H01BB02 | OXITOCINA 10 UI | AMP | Solución Inyectable de 10 UI de Oxitocina en ampolla de 1 o 2ml. Administración: IM, IV | UAPS CIS P HB HG HESP | En el caso de UAPS y CIS, es de uso exclusivo para equipo de emergencia. |
+|  |  | H01C: HORMONAS HIPOTALAMICAS H01CB: Somatostatina y análogos. |  |  |  |  |
+| 158 | H01CB02 | OCTREOTIDO 0.05mg/ml | AMP | Solución inyecta de 0.05mg/ml de Octréotida. En ampolla resistente a la luz de 2ml. Administración: IV, SC | HG HESP |  |
+|  |  | H02: CORTICOSTEROIDES PARA USO SISTÉMICO H02A: CORTICOSTEROIDES PARA USO SISTÉMICO, MONODROGAS H02AB: Glucocorticoides |  |  |  |  |
+| 159 | H02AB0200 | DEXAMETASONA (fosfato) 4mg | TAB | Tableta de 4mg de Dexametasona (fosfato) en blíster o tira. Administración: oral. | HESP | Uso exclusivo para el servicio de oncología. |
+| 160 | H02AB0201 | DEXAMETASONA (fosfato) 4mg/ml | VIAL | Solución inyectable de 4mg/ml de Dexametasona (fosfato) en vial resistente a la luz, de 2ml. Administración: IM, IV. | UAPS CIS P HB HG HESP I | En el caso de UAPS y CIS, solo para emergencia en caso de amenaza de Parto Pre-término para iniciar tratamiento y manejo de CRUP (Laringotraqueitis) |
+| 161 | H02AB0402 | METILPREDNISOLONA (succinato sódico) 1 g | VIAL | Polvo estéril para reconstituir a solución inyectable con 1g de Metilprednisolona (succinato sódico) en vial. Administración: IM,IV | HESP I |  |
+| 162 | H02AB0400 | METILPREDNISOLONA (succinato sódico) 40mg | VIAL | Polvo estéril para reconstituir a solución inyectable con 40mg de Metilprednisolona (succinato sódico) en vial. Administración: IM,IV | P HB HG HESP I |  |
+| 163 | H02AB0401 | METILPREDNISOLONA (succinato sódico) 500mg | VIAL | Polvo estéril para reconstituir a solución inyectable, 500mg en vial. Administración: IM,IV | HB HG HESP I |  |
+| 164 | H02AB06 | PREDNISOLONA BASE (como fosfato sódico) 15mg/5ml | FCO | Solución oral. Cada 5 ml de solución contiene 15mg de Prednisolona en forma de fosfato sódico (15mg/5ml). En frasco de 60 ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: oral. | HB HG HESP |  |
+| 165 | H02AB0700 | PREDNISONA 5 mg | TAB | Tableta de 5mg de Prednisona 5mg. En blíster o tira. Administración: oral. | UAPS CIS P HB HG HESP I |  |
+| 166 | H02AB0701 | PREDNISONA 50 mg | TAB | Tableta ranurada de Prednisona 50mg en blister o tira. Administración: oral. | P HB HG HESP I |  |
+| 167 | H02AB0900 | HIDROCORTISONA (succinato sódico) 100 mg | VIAL | Polvo estéril para reconstituir a solución inyectable con 100mg de hidrocortisona (succinato sódico) en vial de vidrio, con o sin diluyente. Administración: IM, IV | UAPS CIS P HB HG HESP I HPSIQ | En el caso de UAPS, CIS y HPISQ, es de uso exclusivo para equipo de emergencia. |
+| 168 | H02AB0901 | HIDROCORTISONA (succinato sódico) 500 mg | VIAL | Polvo estéril para reconstituir a solución inyectable con 500mg de hidrocortisona (succionato sódico) en vial de vidrio, con o sin diluyente. Administración: IM, IV | CIS P HB HG HESP I HPSIQ | En el caso de CIS y HPISQ, es de uso exclusivo para equipo de emergencia. |
+|  |  | H03: TERAPIA TIROIDEA H03A: PREPARADOS DE HORMONA TIROIDEA H03AA: Hormonas tiroideas |  |  |  |  |
+| 169 | H03AA01 | LEVOTIROXINA (sódica) 100 mcg | TAB | Tableta de 100mcg de Levotiroxina (sódica). En blíster o tiras. Administración: oral. | P HB HG HESP I | En el caso de P, solo para dar continuidad al tratamiento |
+|  |  | H03B: PREPARADOS ANTITIROIDEOS H03BA: Tiouracilos |  |  |  |  |
+| 170 | H03BA02 | PROPILTIOURACILO 50 mg | TAB | Tabletas de 50mg de Propiltiouracilo, en blister o tiras. Administración: oral. | HB HG HESP I |  |
+|  |  | J: ANTINFECCIOSOS PARA USO SISTÉMICO J01: ANTIBACTERIANOS PARA USO SISTÉMICO J01A: TETRACICLINAS J01AA: Tetraciclinas |  |  |  |  |
+| 171 | J01AA02 | DOXICICLINA (clorhidrato o hiclato) 100mg | CAP | Cápsula de Doxiciclina (clorhidrato o hiclato) 100mg, en blister o tira. Administración: Oral | UAPS CIS P HB HG HESP |  |
+|  |  | J01C: ANTIBACTERIANOS BETALACTÁMICOS, PENICILINAS J01CA: Penicilinas de amplio espectro. |  |  |  |  |
+| 172 | J01CA01 | AMPICILINA (anhidra o sódica) 1g | VIAL | Polvo estéril para reconstituir a solución inyectable de Ampicilina (sódica o anhidra) 1g, en vial de vidrio. Administración: IM,IV | P HB HG HESP I |  |
+| 173 | J01CA0400 | AMOXICILINA (trihidrato) 250 mg/ 5ml | FCO | Polvo para reconstituir a suspensión oral. Cada 5 ml de suspensión contienen 250mg de amoxicilina (250mg/5ml). Frasco resistente a la luz de 100-120ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: oral. | UAPS CIS P HB HG HESP I |  |
+| 174 | J01CA0401 | AMOXICILINA (trihidrato) 500 mg | CAP | Cápsula de 500mg en blíster o tira. Administración: oral. | UAPS CIS P HB HG HESP I |  |
+|  |  | J01CE: Penicilinas sensibles a la betalactamasa |  |  |  |  |
+| 175 | J01CE0100 | PENICILINA CRISTALINA 1,000,000 UI | VIAL | Polvo estéril para reconstituir a solución inyectable de penicilina cristalina 1, 000,000 UI en vial de vidrio. Administración: IV, IM. | P HB HG HESP I |  |
+| 176 | J01CE0101 | PENICILINA G CRISTALINA 10,000.000 UI | VIAL | Polvo estéril para reconstituir a solución inyectable de Penicilina G cristalina 10, 000,000 UI en vial. Administración: IV, IM. | P HB HG HESP I |  |
+| 177 | J01CE08 | PENICILINA G BENZATÍNICA 1,200.000 UI | VIAL | Polvo estéril para reconstituir a suspensión inyectable de Penicilina G Benzatínica 1, 200,000 UI en vial. Administración: IM. | UAPS CIS P HB HG HESP I |  |
+| 178 | J01CE09 | PENICILINA G PROCAINICA 4,000.000 UI | VIAL | Polvo estéril para reconstituir a suspensión inyectable de Penicilina G Procaínica 4, 000,000 UI en vial. Administración: IM. | UAPS CIS P HB HG HESP I |  |
+|  |  | J01CF: Penicilinas resistentes a la betalactamasa |  |  |  |  |
+
+2
+
+| 179 | J01CF0100 | DICLOXACILINA (sódica) 125 mg/5ml | FCO | Polvo para reconstituir a suspensión oral. Cada 5 ml de suspensión contienen 125mg de Dicloxacilina (125mg/5ml). Frasco resistente a la luz, de 100-120ml.Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: oral | UAPS CIS P HB HG HESP I |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 180 | J01CF0101 | DICLOXACILINA (sódica) 500 mg | CAP | Cápsula de 500mg de Dicloxacicilina (sódica) en blíster o tira. Administración: Oral. | UAPS CIS P HB HG HESP I |  |
+| 181 | J01CF04 | OXACILINA (sódica) 1g | VIAL | Polvo estéril para reconstituir a solución inyectable de Oxacilina (sódica) 1g en vial. Administración: IV, IM. | HB HG HESP I |  |
+|  |  | J01CR: Combinaciones de penicilinas, incluyendo inhibidores de la betalactamasa |  |  |  |  |
+| 182 | J01CR01 | AMPICILINA 1g + SULBACTAM 500mg | VIAL | Polvo estéril para reconstituir a solución inyectable de Ampicilina 1gramo + Sulbactam 500mg, en vial. Administración: IV. | HB HG HESP I | Medicamento de lista complementaria. Debe considerarse para HB y HG, siempre y cuando presente el resultado de la sensibilidad exclusiva en el antibiograma y demuestre la resistencia al haber utilizado la primera y segunda linea antimicrobiana. |
+| 183 | J01CR0201 | AMOXICILINA (trihidrato) 875 mg + Acido Clavulánico (como clavulanato de potasio) 125 mg. | TAB/CAP | Tableta o cápsula de Amoxicilina (trihidrato) 875mg + ácido Clavulánico (como clavulanato de potasio) 125mg. En blister o tiras. Administración: Oral | HB HG HESP I |  |
+| 184 | J01CR0200 | AMOXICILINA (trihidrato) 250mg + Acido Clavulánico (como clavulanato de potasio) 62.5mg/5ml | FCO | Polvo para reconstituir a suspensión oral. Cada 5ml contienen Amoxicilina 250mgc + Ácido Clavulánico (como clavulanato de potasio) 62.5mg. Frasco resistente a luz, de 100-120ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: oral. | HB HG HESP I |  |
+| 185 | J01CR05 | PIPERACILINA (sódica) 4g + TAZOBACTAM (sódico) 500mg | VIAL | Polvo estéril para reconstituir a solución inyectable de Piperacilina (sódica) 4 gramos + Tazobactam (sódico) 500mg, en vial. Administración: IV | HB HG HESP I | Uso exclusivo como segunda línea de tratamiento cuando se demuestra resistencia a tratamiento de primera línea. |
+|  |  | J01D: OTROS ANTIBACTERIANOS BETALACTÁMICOS J01DB: Cefalosporinas de primera generación |  |  |  |  |
+| 186 | J01DB01 | CEFALEXINA (monohidrato) 500 mg | CAP | Cápsula de 500mg, en blíster o tira. Administración: oral | P HB HG HESP I |  |
+| 187 | J01DB04 | CEFAZOLINA (sódica) 1g | FCO | Polvo estéril para reconstituir a solución inyectable de Cefazolina (sódica) 1g. En vial. Administración: IV, IM | HB HG HESP I |  |
+|  |  | J01DC: Cefalosporina de segunda generación |  |  |  |  |
+| 188 | J01DC01 | CEFOXITINA (sódica) 1g | VIAL | Polvo estéril para reconstituir a solución inyectable de Cefoxitina (sódica) 1g, en vial. Administración: IM, IV. | HB HG HESP I |  |
+|  |  | J01DD: Cefalosporinas de tercera generación |  |  |  |  |
+| 189 | J01DD01 | CEFOTAXIMA (sódica) 1g | VIAL | Polvo estéril para reconstituir a solución inyectable de 1g de Cefotaxima (sódica). Administración: IV | HB HG HESP I |  |
+| 190 | J01DD02 | CEFTAZIDIMA ( pentahidrato) 1g | VIAL | Polvo estéril para reconstituir a solución inyectable de Ceftazidima (pentahidrato) 1g, en vial. Administración: IM, IV. | HB HG HESP I |  |
+| 191 | J01DD0401 | CEFTRIAXONA (sódica) 1g | VIAL | Polvo estéril para reconstituir a solución inyectable de Ceftriaxona (sódica) 1g, en vial. Administración: IM, IV. | P HB HG HESP I | En el caso de P, su uso quedará condicionado a contra cultivo de muestras de sensibilidad. |
+| 192 | J01DD0400 | CEFTRIAXONA (sódica) 250 mg | VIAL | Polvo estéril para reconstituir a solución inyectable de Ceftriaxona (sódica) 250mg, en vial Administración: IM, IV. | UAPS CIS P HB HG HESP | En el caso de UAPS, CIS y P, uso exclusivo para tratamiento de Gonorrea. |
+| 193 | J01DD08 | CEFIXIMA (trihidrato)100mg/5ml | FCO | Polvo para reconstituir a suspensión oral. Cada 5 ml de suspensión contienen 100mg de Cefixima (trihidrato) (100mg/5ml). Frasco resistente a la luz con capacidad para reconstituir de 50-60ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: oral. | HB HG HESP I | Medicamento de lista complementaria: Uso exclusivo para Pediatría |
+|  |  | J01DH: Derivados del carbapenem |  |  |  |  |
+| 194 | J01DH02 | MEROPENEM 500mg | FCO | Polvo estéril para reconstituir a solución inyectable de Meropenem 500mg en vial. Administración: IV | HB HG HESP I | Debe considerarse para HB y HG, siempre y cuando presente el resultado de la sensibilidad exclusiva en el antibiograma y demuestre la resistencia al haber utilizado la primera y segunda linea antimicrobiana. |
+
+2
+
+| 195 | J01DH51 | IMIPENEM (monohidrato) 500mg + CILASTATINA (sódica) 500mg. | VIAL | Polvo estéril para reconstituir a solución inyectable de Imipenem (monohidrato) 500 mg + Cilastatina (sódica) 500mg, en vial. Administración: IV | HB HG HESP I | Debe considerarse para HB y HG, siempre y cuando presente el resultado de la sensibilidad exclusiva en el antibiograma y demuestre la resistencia al haber utilizado la primera y segunda linea antimicrobiana. |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | J01E: SULFONAMIDAS Y TRIMETOPRIM J01EC: Sulfonamidas de acción intermedia |  |  |  |  |
+| 196 | J01EC02 | SULFADIAZINA 500mg | TAB | Tableta de Sulfadiazina 500mg en blíster o tira. Administración: oral. | HB HG HESP I |  |
+|  |  | J01EE: Combinaciones de sulfonamidas y trimetoprima, incluido derivados |  |  |  |  |
+| 197 | J01EE0101 | TRIMETOPRIM 160 mg + SULFAMETOXAZOL 800mg | TAB | Tableta ranurada de Trimetoprim 160mg+ Sulfametoxazol 800mg, en blíster o tira. Administración: oral | UAPS CIS P HB HG HESP I |  |
+| 198 | J01EE0100 | TRIMETOPRIM 40 mg + SULFAMETOXAZOL 200mg/5ml | FCO | Suspensión oral. Cada 5ml contienen Trimetoprim 40mg + Sulfametoxazol 200mg. Frasco resistente a la luz de 100-120ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: oral | UAPS CIS P HB HG HESP I |  |
+|  |  | J01F: MACRÓLIDOS, LINCOSAMIDAS Y ESTREPTOGRAMINAS J01FA: Macrólidos |  |  |  |  |
+| 199 | J01FA0101 | ERITROMICINA (estearato o etilsuccinato) 500 mg (no estolato) | TAB | Tableta de 500mg de eritromicina (estearato o etilsuccinato) (no estolato). En blister o tira. Administración: oral | UAPS CIS P HB HG HESP I |  |
+| 200 | J01FA0100 | ERITROMICINA (etilsuccinato) 250mg/5ml (no estolato) | FCO | Polvo para reconstituir a suspensión oral. Cada 5ml de suspensión contienen 250mg de Eritromicina (etilsuccinato) (250mg/5ml) (no estolato). Frasco resistente a la luz de 60ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: oral. | UAPS CIS P HB HG HESP I |  |
+| 201 | J01FA0900 | CLARITROMICINA 250mg/5ml | FCO | Polvo para reconstituir a suspensión oral. Cada 5ml de suspensión contienen 250mg de Claritromicina (250mg/5ml). En frasco resistente a la luz con capacidad para reconstituir a 60ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: oral. | P HB HG HESP I | Medicamento de lista complementaria: Uso exclusivo para tratamiento de Helycobacter pilory en pediatria; y para tratamiento de neumonía atípica cuando no hay otra opción terapéutica. |
+| 202 | J01FA0901 | CLARITROMICINA 500mg | TAB/CAP | Tableta o cápsula de 500mg de Claritromicina. En blister o tiras. Administración: oral | P HB HG HESP I | Medicamento de lista complementaria: Uso exclusivo para tratamiento de Helycobacter pilory. |
+| 203 | J01FA1002 | AZITROMICINA 500mg | VIAL | Polvo estéril para reconstituir a solución inyectable de Azitromicina 500mg en vial. Administración: IV. | HG HESP I | Debe considerarse para HB y HG, siempre y cuando presente el resultado de la sensibilidad exclusiva en el antibiograma y demuestre la resistencia al haber utilizado la primera y segunda línea antimicrobiana. |
+| 204 | J01FA1001 | AZITROMICINA (anhidra o dihidrato) 500mg | TAB/CAP | Tableta recubierta o cápsula de 500mg de Azitromicina (anhidra o dihidrato). En blíster o tira. Administración: oral. | UAPS CIS P HB HG HESP I | En el caso de UAPS y CIS, uso exclusivo en el manejo sindrómico de ITS. |
+| 205 | J01FA1000 | AZITROMICINA (dihidrato) 200mg/5ml | FCO | Polvo para reconstituir a suspensión oral. Cada 5ml contienen Azitromicina 200mg (200mg/5ml). Frasco resistente a la luz de 15-25ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: oral | P HB HG HESP I |  |
+|  |  | J01FF: Lincosamidas |  |  |  |  |
+| 206 | J01FF0102 | CLINDAMICINA (clorhidrato) 300 mg | CAP | Cápsula de Clindamicina (clorhidrato) 300mg, en blíster o tira. Administración: oral. | P HB HG HESP I |  |
+| 207 | J01FF0101 | CLINDAMICINA (fosfato) 150mg/ml | AMP | Solución inyectable de Clindamicina (fosfato) 150mg/ml. Ampolla de 2ml. Administración: IM,IV | HB HG HESP I |  |
+| 208 | J01FF0100 | CLINDAMICINA (palmitato) 75mg/5ml | FCO | Solución oral. Cada 5ml contiene 75mg de Clindamicina (palmitato). Frasco resistente a la luz, de 100-120ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: oral | P HB HG HESP I |  |
+|  |  | J01G: AMINOGLUCÓSIDOS ANTIBACTERIANOS J01GA: Estreptomicinas |  |  |  |  |
+| 209 | J01GA01 | ESTREPTOMICINA 1g | VIAL | Polvo estéril para reconstituir a solución inyectable de estreptomicina 1g, en vial. Administración: IV. | I | Medicamento de lista complementaria |
+|  |  | J01GB: Otros aminoglucósidos |  |  |  |  |
+| 210 | J01GB03 | GENTAMICINA (sulfato) 40mg/ml | VIAL | Solución inyectable de Gentamicina (sulfato) 40mg/ml, en vial o ampolla protegido de la luz, de 2ml. Administración: IM, IV, | P HB HG HESP I |  |
+
+ET
+
+| 211 | J01GB04 | KANAMICINA (sulfato) 1 g | VIAL | Solución inyectable de Kanamicina (sulfato) 1 g en vial. Administración: IV | I | Medicamento de lista complementaria. Tratamiento TB MDR. |
+| --- | --- | --- | --- | --- | --- | --- |
+| 212 | J01GB0601 | AMIKACINA (sulfato) 250mg/ml | VIAL | Solución inyectable de Amikacina (sulfato) 250mg/ml, en vial de 2ml. Administración: IM, IV. | P HB HG HESP I | En el caso de P, su uso quedará condicionado a contra cultivo de muestras de sensibilidad. |
+| 213 | J01GB0600 | AMIKACINA (sulfato) 50mg/ml | VIAL | Solución inyectable de Amikacina (sulfato) 50mg/ml, en vial o ampolla de 2ml. Administración: IM, IV. | P HB HG HESP I | En el caso de P, su uso quedará condicionado a contra cultivo de muestras de sensibilidad. |
+|  |  | J01M: QUINOLONAS ANTIBACTERIANAS J01MA: Fluoroquinolonas |  |  |  |  |
+| 214 | J01MA0201 | CIPROFLOXACINA (clorhidrato) 500 mg | TAB | Tableta de 500mg de Ciprofloxacina (clorhidrato). En blíster o tira. Administración: oral | P HB HG HESP I |  |
+| 215 | J01MA0200 | CIPROFLOXACINA (lactato) 200mg | VIAL | Solución inyectable de Ciprofloxacina (lactato) 200mg en vial de vidrio protegido de la luz, de 100ml. Administración: IV. | HB HG HESP I |  |
+| 216 | J01MA1200 | LEVOFLOXACINA (hemihidrato)750 mg | TAB | Tableta de 750mg de Levofloxacina (hemihidrato) en blíster o tira. Administración: oral. | HB HG HESP I | Debe considerarse para HB y HG, siempre y cuando presente el resultado de la sensibilidad exclusiva en el antibiograma y demuestre la resistencia al haber utilizado la primera y segunda línea antimicrobiana. |
+| 217 | J01MA1201 | LEVOFLOXACINA 750 mg | VIAL/BOL | Solución inyectable de Levofloxacina (hemihidrato) 750 mg en vial o bolsa. Administración: IV | HB HG HESP I | Debe considerarse para HB y HG, siempre y cuando presente el resultado de la sensibilidad exclusiva en el antibiograma y demuestre la resistencia al haber utilizado la primera y segunda línea antimicrobiana. |
+| 218 | J01MA1202 | LEVOFLOXACINA 500 mg | VIAL/BOL | Solución inyectable de Levofloxacina (hemihidrato) 500 mg en vial o bolsa. Administración: IV | HB HG HESP I | Debe considerarse para HB y HG, siempre y cuando presente el resultado de la sensibilidad exclusiva en el antibiograma y demuestre la resistencia al haber utilizado la primera y segunda línea antimicrobiana. |
+|  |  | J01X: OTROS ANTIBACTERIANOS J01XA: Glicopéptidos antibacterianos |  |  |  |  |
+| 219 | J01XA01 | VANCOMICINA (clorhidrato) 500 mg | VIAL | Polvo estéril para reconstituir a Solución inyectable de Vancomicina (clorhidrato) 500mg en Vial. Administración: IV | HG HESP I | Debe considerarse para HB y HG, siempre y cuando presente el resultado de la sensibilidad exclusiva en el antibiograma y demuestre la resistencia al haber utilizado la primera y segunda línea antimicrobiana. |
+|  |  | J01XE: Derivados del nitrofurano |  |  |  |  |
+| 220 | J01XE01 | NITROFURANTO(NA 100mg | TAB | Tableta de 100mg de Nitrofurantoína. En blister o tira. Administración: oral. | UAPS CIS P HB HG HESP I |  |
+|  |  | J02: ANTIMICÓTICOS PARA USO SISTÉMICO J02A: ANTIMICÓTICOS PARA USO SISTÉMICO J02AA: Antibióticos |  |  |  |  |
+| 221 | J02AA0100 | ANFOTERICINA B (desoxicolato sodico o complejo liposomal) 50 mg | VIAL | Polvo liofilizado estéril para reconstituir a solución inyectable de Anfotericina B (desoxicolato sódico o complejo liposomal) 50mg en Vial. Incluye: 1 filtro de 5 micras. Administración: IV | HESP | Uso exclusivo en el manejo de la Leishmaniasis visceral. |
+| 222 | J02AA0101 | ANFOTERICINA B 50mg | VIAL | Polvo liofilizado estéril para reconstituir a solución inyectable de Anfotericina B 50mg en Vial. Administración: IV | HESP I |  |
+|  |  | J02AC: Derivados triazólicos |  |  |  |  |
+| 223 | J02AC0101 | FLUCONAZOL 10mg/ml | FCO | Polvo para reconstituir a suspensión oral. Cada ml de suspensión contiene 10mg de Fluconazol (10mg/ml) en frasco de 35-40ml. Administración: oral. | P HB HG HESP I |  |
+| 224 | J02AC0102 | FLUCONAZOL 150mg | CAP | Cápsula de 150mg de Fluconazol. En blister o tira. Administración: Oral | UAPS CIS P HB HG HESP I | En el caso de UAPS y CIS, solo para uso en pacientes VIH con infecciones Oportunistas. |
+| 225 | J02AC0100 | FLUCONAZOL 2mg/ml | VIAL | Solución Inyectable de 2mg/ml de Fluconazol. En vial de 100ml. Administración: IV | HESP I |  |
+|  |  | J02AX: Otros antimicóticos para uso sistémico |  |  |  |  |
+| 226 | J02AX06 | ANIDULAFUNGINA 100mg | FCO | Polvo estéril para reconstituir a solución inyectable de Anidulafungina 100mg. En vial. Administración: IV | HESP I | Uso exclusivo para el servicio de Infectología |
+|  |  | J04: ANTIMICOBACTERIAS J04A: DROGAS PARA EL TRATAMIENTO DE LA TUBERCULOSIS J04AA: Ácido aminosalicílico y derivados |  |  |  |  |
+| 227 | J04AA01 | ACIDO P-AMINOSALICILICO | SOB | Polvo para reconstituir a solución oral de ácido p-amino salicílico (sódico) 5.52g equivalente a 4g de ácido p-amino salicílico, en sobre. Administración: oral | I | Medicamento de lista complementaria. |
+|  |  | J04AB: Antibióticos |  |  |  |  |
+| 228 | J04AB01 | CICLOSERINA 250mg | CAP | Cápsula de Cicloserina 250mg en blíster. Administración: oral | I | Medicamento de lista complementaria |
+| 229 | J04AB0200 | RIFAMPICINA 100mg/5ml | FCO | Solución oral. Cada 5ml de solución contienen 100mg de Rifampicina. Frasco resistente a la luz de 100ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: oral. | UAPS CIS P HB HG HESP I | En el caso de segundo nivel de atención, exclusivo para iniciar esquema de tratamiento y referir a primer nivel de atención para continuar su tratamiento. |
+| 230 | J04AB0201 | RIFAMPICINA 300mg | TAB | Tableta de Rifampicina 300mg en blíster. Administración: oral | I |  |
+| 231 | J04AB30 | CAPREOMICINA 1g | VIAL | Solución inyectable de Capreomicina 1g en vial. Administración: IV. | I | Medicamento de lista complementaria |
+|  |  | J04AC: Hidrazidas |  |  |  |  |
+| 232 | J04AC0100 | ISONIAZIDA 100 mg | TAB | Tableta de Isoniazida 100mg en blister. Administración: oral | UAPS CIS P HB HG HESP I |  |
+| 233 | J04AC0101 | ISONIAZIDA 300 mg | TAB | Tableta de Isoniazida 300mg en blister. Administración: oral | UAPS CIS P HB HG HESP I |  |
+|  |  | J04AD: Derivados de la tiocarbamida |  |  |  |  |
+| 234 | J04AD03 | ETIONAMIDA 250mg | TAB | Tableta de Etionamida 250mg en blister. Administración: oral. | I | Medicamento de lista complementaria |
+|  |  | J04AK: Otras drogas para el tratamiento de la tuberculosis |  |  |  |  |
+| 235 | J04AK01 | PIRAZINAMIDA 500mg | TAB | Tableta de Pirazinamida 500mg en blíster. Administración: oral | UAPS CIS P HB HG HESP I | En el caso de segundo nivel de atención, exclusivo para iniciar esquema de tratamiento y referir a primer nivel de atención para continuar su tratamiento. |
+| 236 | J04AK02 | ETAMBUTOL (clorhidrato) 400mg | TAB | Tableta de Etambutol (clorhidrato) 400mg en blíster. Administración: oral | UAPS CIS P HB HG HESP I | En el caso de segundo nivel de atención, exclusivo para iniciar esquema de tratamiento y referir a primer nivel de atención para continuar su tratamiento. |
+|  |  | J04AM: Combinación de drogas para tratamiento de la tuberculosis |  |  |  |  |
+| 237 | J04AM0200 | RIFAMPICINA 150mg + ISONIAZIDA 150 mg | TAB | Tableta de combinación a dosis fija de Rifampicina 150mg+ Isoniazida 150mg, en blister. Administración: oral | UAPS CIS P HB HG HESP I | En el caso de segundo nivel de atención, exclusivo para iniciar esquema de tratamiento y referir a primer nivel de atención para continuar su tratamiento. |
+| 238 | J04AM0601 | RIFAMPICINA 150mg + ISONIAZIDA 75mg + PIRAZINAMIDA 400mg + Etambutol 275 mg | TAB | Tableta de combinación a dosis fija de Rifampicina 150mg+ Isoniazida 75mg + Pirazinamida 400mg + Etambutol 275 mg, en blíster. Administración: oral | UAPS CIS P HB HG HESP I | En el caso de segundo nivel de atención, exclusivo para iniciar esquema de tratamiento y referir a primer nivel de atención para continuar su tratamiento. |
+|  |  | J04B: DROGAS PARA EL TRATAMIENTO DE LA LEPRA J04BA: Drogas para el tratamiento de la lepra |  |  |  |  |
+| 239 | J04BA0101 | CLOFAZIMINA 100mg | CAP | Cápsula de Clofazimina 100mg, en blister. Administración: oral | HG HESP | Medicamento de lista complementaria |
+| 240 | J04BA0100 | CLOFAZIMINA 50mg | CAP | Cápsula de Clofazimina 50mg, en blíster. Administración: oral | HG HESP | Medicamento de lista complementaria |
+| 241 | J04BA02 | DAPSONA 100 mg | TAB | Tableta de 100mg de Dapsona. En blíster. Administración: oral. | HG HESP |  |
+|  |  | J05: ANTIVIRALES PARA USO SISTÉMICO J05A: ANTIVIRALES DE ACCIÓN DIRECTA J05AB: Nucleósidos y nucleótidos, excluye inhibidores de la transcriptasa reversa |  |  |  |  |
+| 242 | J05AB0103 | ACICLOVIR 400 mg | TAB | Tableta ranurada de 400mg de Aciclovir. En blíster o tira. Administración: oral | P HB HG HESP I |  |
+| 243 | J05AB0101 | ACICLOVIR (sal sódica) 250 mg | VIAL | Polvo liofilizado estéril para reconstituir a solución inyectable, 250mg de Aciclovir (sódica) en vial. Administración: IV | HESP I |  |
+| 244 | J05AB0100 | ACICLOVIR 200mg/5ml | FCO | Suspensión oral. Cada 5 ml de suspensión contiene 200mg de Aciclovir. Frasco de 100-125ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: oral | HB HG HESP I |  |
+|  |  | J05AE: Inhibidores de proteasa |  |  |  |  |
+| 245 | J05AE03 | RITONAVIR 100 mg | TAB | Tableta de 100mg de Ritonavir. En frasco de 30 tabletas. Administración: oral | HG HESP I |  |
+| 246 | J05AE10 | DARUNAVIR 600 mg | TAB | Tableta de 600mg de Darunavir. En frasco de 60 tabletas. Administración: oral. | HG HESP I | Medicamento de lista complementaria |
+|  |  | J05AF: Nucleosídicos y nucleótidos inhibidores de la transcriptasa reversa |  |  |  |  |
+| 247 | J05AF0101 | ZIDOVUDINA 100mg | CAP | Cápsula de Zidovudina 100mg, en frasco de 100 cápsulas. Administración: oral | CIS P HB HG HESP I |  |
+| 248 | J05AF0100 | ZIDOVUDINA 10mg/ml | FCO | Solución oral. Cada ml contiene 10 mg de Zidovudina (10mg/ml). Frasco resistente a la luz en volumen de 240ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: Oral. | CIS P HB HG HESP I |  |
+| 249 | J05AF0102 | ZIDOVUDINA 300mg | TAB | Tableta de 300mg de Zidovudina. En frasco de 30 tabletas. Administración: oral | CIS P HB HG HESP I |  |
+| 250 | J05AF0500 | LAMIVUDINA 10mg/ml | FCO | Solución oral. Cada ml contiene 10 mg de Lamivudina (10mg/ml). Frasco resistente a la luz en volumen de 240ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: Oral. | CIS P HB HG HESP I |  |
+| 251 | J05AF0501 | LAMIVUDINA 150mg | TAB | Tableta de 150mg de Lamivudina. En frasco de 60 tabletas. Administración: oral | CIS P HB HG HESP I |  |
+| 252 | J05AF0600 | ABACAVIR 20 mg/ml | FCO | Suspensión oral. Cada ml contiene 20mg de Abacavir (20mg/ml). Frasco resistente a la luz en volumen de 240ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: Oral | CIS P HB HG HESP I |  |
+| 253 | J05AF0601 | ABACAVIR 300mg | TAB | Tableta de 300mg de Abacavir. En frasco de 60 tabletas. Administración: oral | CIS P HB HG HESP I |  |
+| 254 | J05AF07 | TENOFOVIR (disoproxil fumarato) 300mg | TAB | Tableta de 300mg de Tenofovir (disoproxil fumarato, equivalente a 245 mg de Tenofovir disoproxil). En frasco de 30 tabletas. Administración: oral | CIS P HB HG HESP I |  |
+|  |  | J05AG: Inhibidores no nucleosídicos de la transcriptasa reversa |  |  |  |  |
+| 255 | J05AG0100 | NEVIRAPINA 10mg/ml | FCO | Suspensión oral. Cada ml contiene 10mg de Nevirapina (10mg/ml). Frasco resistente a la luz en volumen de 240ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: Oral | CIS P HB HG HESP I |  |
+| 256 | J05AG0101 | NEVIRAPINA 200 mg | TAB | Tableta de 200mg de Nevirapina. En frasco de 60 tabletas. Administración: oral | CIS P HB HG HESP I |  |
+| 257 | J05AG0301 | EFAVIRENZ 200mg | CAP | Cápsula de Efavirenz 200mg, en frasco de 90cápsulas. Administración: oral | CIS P HB HG HESP I |  |
+| 258 | J05AG0300 | EFAVIRENZ 50mg | CAP | Cápsula de Efavirenz 50mg, en frasco de 30 cápsulas. Administración: oral | CIS P HB HG HESP I |  |
+| 259 | J05AG0302 | EFAVIRENZ 600mg | TAB | Tableta de 600mg de Efavirenz 600mg. En frasco de 30 tabletas. Administración: oral | CIS P HB HG HESP I |  |
+| 260 | J05AG0400 | ETRAVIRINA 100 mg | TAB | Tableta de 100mg de Etravirina. En frasco de 120 tabletas. Administración: oral | HESP I | Medicamento de lista complementaria |
+| 261 | J05AG0401 | ETRAVIRINA 200 mg | TAB | Tableta de 200mg de Etravirina. En frasco de 120 tabletas. Administración: oral | HESP I | Medicamento de lista complementaria |
+|  |  | J05AR: Antivirales para el tratamiento de infecciones por HIV, combinaciones |  |  |  |  |
+| 262 | J05AR01 | ZIDOVUDINA 300mg + LAMIVUDINA 150mg | TAB | Tableta de combinación a dosis fija de Zidovudina 300mg + Lamivudina 150mg, en frasco de 60 tabletas. Administración: oral | CIS P HB HG HESP I |  |
+| 263 | J05AR03 | TENOFOVIR (disoproxil fumarato) 300mg + EMTRICITABINA 200mg | TAB | Tableta de combinación a dosis fija de Tenofovir (disoproxil fumarato) 300mg + Emitricitabina 200mg, en frasco de 30 tabletas. Administración: oral | CIS P HB HG HESP I |  |
+| 264 | J05AR06 | TENOFOVIR (disoproxil fumarato) 300mg+ EMTRICITABINA 200 mg + EFAVIRENZ 600mg | TAB | Tableta de combinación a dosis fija de Tenofovir (disoproxil fumarato) 300mg + Emtricitabina 200mg + Efavirenz 600mg, en frasco de 30 tabletas. Administración: oral | CIS P HB HG HESP I |  |
+| 265 | J05AR1001 | LOPINAVIR 200mg + RITONAVIR 50mg | TAB | Tableta de combinación a dosis fija de Lopinavir 200mg + Ritonavir 50mg, en frasco de 120 tabletas. Administración: oral | CIS P HB HG HESP I |  |
+| 266 | J05AR1000 | LOPINAVIR 80mg + RITONAVIR 20mg por ml | FCO | Solución oral. Cada ml de solución oral contiene Lopinavir 80mg + Ritonavir 20mg (80+20mg/ml). Frasco resistente a la luz, acompañado de jeringa graduada en escala fraccionada de ml y mg de 40ml. Administración: Oral | CIS P HB HG HESP I |  |
+|  |  | J05AX: Otros antivirales |  |  |  |  |
+| 267 | J05AX08 | RALTEGRAVIR (potásico) 400 mg | TAB | Tableta recubierta de Raltegravir (potásico) 400mg, en frasco de 60 tabletas. Administración: oral. | HESP I | Medicamento de lista complementaria |
+|  |  | J06: SUEROS INMUNES E INMUNOGLOBULINAS J06A: SUEROS INMUNES J06AA: Sueros inmunes |  |  |  |  |
+| 268 | J06AA0300 | SUERO ANTIOFÍDICO polivalente anticoral | VIAL | Solución inyectable de suero antiofidico polivalente anti-coral en vial o polvo liofilizado para reconstituir a solución inyectable de Suero antiofídico polivalente anticoral en vial. La antivenina (Micrurus nigrocinctus) es un suero antitóxico. La antivenina es una preparación estéril, no pirogénica derivada por secado de una solución congelada de globulinas neutralizadoras específicas del veneno del suero de caballos sanos inmunizados contra el veneno de la serpiente coral. El suero anti-coral es eficaz en los accidentes causados por las serpientes Micrurus nigrocinctus, Micrurus fulvius y Micrurus d. carinicaudus Administración: IM,IV | UAPS CIS P HB HG HESP | Se debe garantizar la medida adecuada para su buena conservación. |
+| 269 | J06AA0301 | SUERO ANTIOFIDICO polivalente anticrotálido | VIAL | Solución inyectable de suero antiofídico polivalente anti-crotálido en vial o polvo liofilizado para reconstituir a solución inyectable de Suero antiofídico polivalente anticrótalido en vial La antivenina (Crotalidae) polivalente es un suero antitóxico. La antivenina es una preparación estéril, no pirogénica derivada por secado de una solución congelada de globulinas neutralizadoras específicas del veneno del suero de caballos sanos inmunizados contra el veneno de Crotalus durissus (cascabel), Bothrops asper; éste contiene el antígeno básico en los venenos de todos los miembros de la familia Crotalidae. El suero es efectivo en los accidentes causados por todas las serpientes centroamericanas excepto las corales y la serpiente de mar. Administración: IM,IV | UAPS CIS P HB HG HESP | Se debe garantizar la medida adecuada para su buena conservación. |
+|  |  | J06B: INMUNOGLOBULINAS J06BA: Inmunoglobulinas humanas normales |  |  |  |  |
+| 270 | J06BA02 | INMUNOGLOBULINA humana hiperinmune 5g/100ml | VIAL | Polvo liofilizado para reconstituir a solución inyectable de Inmunoglobulina humana hiperinmune 50mg/ml + ampolla con disolvente (agua estéril para inyección o solución de cloruro de sodio al 0.9% estéril para inyección) o solución inyectable de inmunoglobulina humana hiperinmune 50mg/ml. Administración: IV | HB HG HESP I |  |
+|  |  | J06BB: Inmunoglobulinas específicas |  |  |  |  |
+| 271 | J06BB01 | INMUNOGLOBULINA ANTI D(RH+) 0.3 mg/ml ó 1500UI | VIAL o JE/prellenada | Vial con polvo liofilizado conteniendo Inmunoglobulina Anti D (RH+) 0.3mg/ml equivalente a 1500UI + ampolla con diluyente (agua estéril para inyección o solución de cloruro de sodio al 0.9% estéril para inyección) o Jeringa prellenada con solución inyectable de inmunoglobulina Anti D (RH+) 0.3mg (1500UI). Administración: IM. | HB HG HESP |  |
+| 272 | J06BB02 | INMUNOGLOBULINA humana antitetánica 250 U.1. | VIAL o JE/prellenada | Vial con polvo liofilizado conteniendo Inmunoglobulina Humana antitetánica 250 U.I. + ampolla con disolvente contiene: Agua para Inyección 2 ml. O Jeringa prellenada que contiene una solución estéril de proteínas humanas conjuntamente con el anticuerpo de la toxina tetánica en concentración de 250 UI en solución. Administración intramuscular. | P HB HG HESP | En el caso de P, solo para iniciar tratamiento y referir al segundo nivel de atención. |
+| 273 | J06BB04 | INMUNOGLOBULINA humana antihepatitis B | VIAL | Solución inyectable de Inmunoglobulina humana antihepatitis B o Vial con polvo liofilizado conteniendo Inmunoglobulina humana antihepatitis B + ampolla con diluyente (agua estéril para inyección). Administración: IM. | HB HG HESP |  |
+| 274 | J06BB05 | INMUNOGLOBULINA humana antirrábica 150U.I. | VIAL | Vial con polvo liofilizado conteniendo Inmunoglobulina humana antirábica150UI/ml + ampolla con diluyente (agua estéril para inyección) o Solución inyectable de inmunoglobulina humana antirrábica 150 UI Administración: IM. NO administrar vía IV. | P HB HG HESP | En el caso de P, solo para iniciar tratamiento y referir al segundo nivel de atención. |
+|  |  | J07: VACUNAS J07A: VACUNAS ANTIBACTERIANAS J07AJ: Vacunas antipertussis |  |  |  |  |
+| 275 | J07AJ52 | VACUNA DPT (difteria, pertusis y tétano) | VIAL | Solución inyectable de Vacuna DPT (difteria, pertusis y tétano). En vial. Dosis por vial: 10. Administración: IM. | UAPS CIS P |  |
+|  |  | J07AL: Vacunas antineumococo |  |  |  |  |
+| 276 | J07AL02 | VACUNA ANTINEUMOCOCO POLISACARIDO, CONJUGADA 13 VALENTE, PEDIÁTRICA. | FCO | Suspensión inyectable que contiene partes de 13 tipos distintos de la bacteria Streptococcus pneumonie. En vial. Dosis por vial: 1. Administración: IM. | UAPS CIS P |  |
+|  |  | J07AM: Vacunas antitetánicas |  |  |  |  |
+| 277 | J07AM5100 | VACUNA TOXOIDE (DT+) TETANICO DIFTERICO pediatría | VIAL | Solución inyectable de Vacuna Toxoide diftérico + Toxoide tetánico. En vial. Dosis por vial: 10. Administración: IM | UAPS CIS P |  |
+| 278 | J07AM5101 | VACUNA TOXOIDE (Td) TETANICO DIFTERICO adultos | VIAL | Solución inyectable de Vacuna Toxoide diftérico + Toxoide tetánico. En vial. Dosis por vial: 10. Administración: IM | UAPS CIS P |  |
+|  |  | J07AN: Vacuna antituberculosa |  |  |  |  |
+| 279 | J07AN01 | VACUNA BCG | VIAL | Polvo estéril para reconstituir a solución inyectable de Vacuna BCG más diluyente. En vial. Dosis por vial: 10. Administración: IM. | UAPS CIS P HB HG HESP |  |
+|  |  | J07B: VACUNAS ANTIVIRALES J07BB: Vacunas contra la gripe |  |  |  |  |
+| 280 | J07BB0100 | VACUNA INFLUENZA adultos | VIAL | Solución inyectable de Vacuna para Influenza estacional para adulto. Dosis por vial: 10. Administración: IM. | UAPS CIS P |  |
+| 281 | J07BB0101 | VACUNA INFLUENZA pediátrica | VIAL | Solución inyectable de Vacuna para Influenza estacional pediátrica. Dosis por vial: 10. Administración: IM. | UAPS CIS P |  |
+|  |  | J07BC: Vacunas contra la Hepatitis |  |  |  |  |
+| 282 | J07BC0100 | VACUNA HEPATITIS B recombinante adultos | VIAL | Suspensión inyectable de Vacuna Hepatitis B recombinante. Presentación adulto, en vial, dosis por vial: 1. Administración: IM. | UAPS CIS P | Solamente para población de riesgo. |
+| 283 | J07BC0101 | VACUNA HEPATITIS B recombinante pediátrica | VIAL | Suspensión inyectable de Vacuna Hepatitis B recombinante. Presentación pediátrica, en vial, dosis por vial: 1. Administración: IM. | UAPS CIS P HB HG HESP |  |
+|  |  | J07BD: Vacunas contra el sarampión |  |  |  |  |
+| 284 | J07BD52 | VACUNA SRP (sarampión, rubéola y paperas) | VIAL | Polvo para reconstituir a solución inyectable de Vacuna SRP (contiene virus vivos atenuados de sarampión, rubeola y paperas), más diluyente. En vial protegido de la luz. Dosis por vial: 1. Administración: SC. | UAPS CIS P |  |
+| 285 | J07BD53 | VACUNA SR (sarampión y rubéola) | VIAL | Polvo para reconstituir a solución inyectable de Vacuna SR (Contiene virus vivos atenuados de sarampión y rubéola) más diluyente. En vial protegido de la luz. Dosis por vial: 10. Administración: SC. | UAPS CIS P |  |
+|  |  | J07BF: Vacunas contra la poliomielitis |  |  |  |  |
+| 286 | J07BF0200 | VACUNA ANTIPOLIOMIELITICA (SALK) | VIAL | Solución oral del Vacuna Antipoliomielitica (SALK). En vial. Dosis por vial: 20. Administración: oral. | UAPS CIS P |  |
+| 287 | J07BF0201 | VACUNA ANTIPOLIOMIELITICA TRIVALENTE (SABIN ORAL) | VIAL | Solución oral de Vacuna Antipoliomielitica trivalente (SABIN). En vial. Administración: oral. | UAPS CIS P |  |
+|  |  | J07BH: Vacunas contra la diarrea por rotavirus |  |  |  |  |
+| 288 | J07BH01 | VACUNA CONTRA ROTAVIRUS | FCO | Solución oral de vacuna contra rotavirus. En un aplicador oral. Dosis por vial: 1. Administración: oral | UAPS CIS P |  |
+|  |  | J07BL: Vacunas contra la fiebre amarilla |  |  |  |  |
+| 289 | J07BL01 | VACUNA FIEBRE AMARILLA | VIAL | Polvo estéril para reconstituir a solución inyectable de Vacuna Fiebre Amarilla más diluyente. En vial. Dosis por vial: 10. Administración: IM |  | Definido por el Depto. De Vigilancia Epidemiológica de cada Región |
+|  |  | J07C: VACUNAS ANTIBACTERIANAS Y ANTIVIRALES COMBINADAS J07CA: Vacunas antibacterianas y antivirales combinadas |  |  |  |  |
+| 290 | J07CA11 | VACUNA PENTAVALENTE (DPT, Hepatitis B y HIB) | VIAL | Solución inyectable de Vacuna Pentavalente (DPT, Hepatitis B y HIB). En vial. Dosis por vial: 1. Administración: IM. | UAPS CIS P |  |
+|  |  | L: AGENTES ANTINEOPLÁSICOS E INMUNOMODULADORES L01: AGENTES ANTINEOPLÁSICOS L01A: AGENTES ALQUILANTES L01AA: Análogos de las mostazas nitrogenadas |  |  |  |  |
+| 291 | L01AA0101 | CICLOFOSFAMIDA (monohidrato) 200mg | VIAL | Polvo estéril para reconstituir a solución inyectable de Ciclofosfamida (monohidrato) 200mg, en vial. Adminsitración: IV | HESP |  |
+| 292 | L01AA0102 | CICLOFOSFAMIDA (monohidrato) 500mg | VIAL | Polvo estéril para reconstituir a solución inyectable de Ciclofosfamida (monohidrato) 500mg, en vial. Adminsitración: IV | HESP |  |
+| 293 | L01AA0100 | CICLOFOSFAMIDA 50mg | TAB | Tableta de 50mg de Ciclofosfamida. En blíster, tira o frasco. Administración: oral | HESP |  |
+| 294 | L01AA02 | CLORAMBUCILO (cloruro) 2mg | TAB | Tableta recubierta de 2mg de Clorambucilo (cloruro). En blíster, tira o frasco. Administración: oral. | HESP |  |
+| 295 | L01AA03 | MELFALAN 2mg | TAB | Tableta recubierta de 2mg de Melfalano. En blíster, tira o frasco. Administración: oral | HESP |  |
+| 296 | L01AA06 | IFOSFAMIDA 1g | VIAL | Polvo estéril para reconstituir a solución inyectable de Ifosfamida 1g. En vial Administración: IV | HESP |  |
+|  |  | L01AX: Otros agentes alquilantes |  |  |  |  |
+| 297 | L01AX0301 | TEMOZOLAMIDA 100mg | CAP | Cápsula de 100mg de Temozolamida. En frasco resistente a la luz. Administración: oral | HESP | Medicamento de lista complementaria |
+| 298 | L01AX0302 | TEMOZOLAMIDA 250mg | CAP | Cápsula de 250mg de Temozolamida. En frasco resistente a la luz. Administración: oral | HESP | Medicamento de lista complementaria |
+| 299 | L01AX04 | DACARBAZINA 200mg | VIAL | Polvo estéril para reconstituir a solución inyectable de Dacarbazina 200mg. En vial protegido de la luz. Administración: IV | HESP |  |
+|  |  | L01B: ANTIMETABOLITOS L01BA: Análogos del ácido fólico |  |  |  |  |
+| 300 | L01BA0100 | METOTREXATO 2.5mg | TAB | Tableta de 2.5mg de Metotrexato. En blister. Administración: oral | HESP |  |
+| 301 | L01BA0102 | METOTREXATO 500 mg | VIAL | Polvo estéril para reconstituir a solución inyectable o Solución inyectable de 500mg de Metotrexato. En vial resistente a la luz. Administración: IM,IV,IT | HESP |  |
+| 302 | L01BA0101 | METOTREXATO 50mg | VIAL | Polvo estéril para reconstituir a solución inyectable o Solución inyectable de 50mg de Metotrexato. En vial resistente a la luz. Administración: IM,IV,I'T | HESP |  |
+|  |  | L01BB: Análogos de la purina |  |  |  |  |
+| 303 | L01BB02 | 6-MERCAPTOPURINA (6-MP) 50mg | TAB | Tableta de 50mg de 6-mercaptopurina. En blíster o frasco. Administración: oral | HESP |  |
+| 304 | L01BB05 | FLUDARABINA (fosfato) | VIAL | Polvo liofilizado para reconstituir a solución inyectable con 50mg de Fludarabina (fosfato). En vial. Administración IV. | HESP |  |
+|  |  | L01BC: Análogos de la pirimidina |  |  |  |  |
+| 305 | L01BC0100 | CITARABINA 100 mg | VIAL | Polvo estéril para reconstituir a solución inyectable o Solución Inyectable de Citarabina 100mg, en vial. Administración: IV | HESP |  |
+
+2
+
+| 306 | L01BC0101 | CITARABINA 500 mg | VIAL | Polvo estéril para reconstituir Solución inyectable o Solución Inyectable de Citarabina de 500mg en Vial. Administración: IV | HESP |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 307 | L01BC02 | 5-FLUOROURACILO (5-FU) 50 mg/ml | VIAL | Solución Inyectable con 50mg/ml de 5-Fluoracilo. En vial de 10ml. Administración: IV | HESP |  |
+| 308 | L01BC0500 | GEMCITABINA (clorhidrato) 200 mg | VIAL | Polvo liofilizado para reconstituir a solución inyectable de Gemcitabina (clorhidrato) 200mg. En Vial. Administración: IV | HESP |  |
+| 309 | L01BC0501 | GEMCITABINA 1 g | VIAL | Polvo liofilizado para reconstituir a solución inyectable de Gemcitabina (clorhidrato) 1g. En Vial. Administración: IV | HESP |  |
+| 310 | L01BC06 | CAPECITABINE 500 mg | TAB | Tableta recubierta de 500mg de Capecitabine. En blister resistente a la luz. Administración: oral | HESP |  |
+|  |  | L01C: ALCALOIDES VEGETALES Y OTROS PRODUCTOS NATURALES L01CA: Alcaloides de la vinca y análogos |  |  |  |  |
+| 311 | L01CA01 | VINBLASTINA (sulfato) 10 mg | VIAL | Polvo estéril para reconstituir a solución inyectable o Solución inyectable de Vinblastina (sulfato) de 10mg. En vial resistente a la luz. Administración: IV | HESP |  |
+| 312 | L01CA02 | VINCRISTINA (sulfato) 1 mg | VIAL | Polvo estéril para reconstituir a solución inyectable o Solución inyectable de Vincristina (sulfato) de 1mg. En vial resistente a la luz. Administración: IV | HESP |  |
+| 313 | L01CA04 | VINORELBINA (bitartrato) 10mg/ml | VIAL | Solución inyectable de 10mg/ml de Vinorelbina (bitartrato). En vial resistente a la luz, de 10ml. Administración: IV | HESP |  |
+|  |  | L01CB: Derivados de podofilotoxina |  |  |  |  |
+| 314 | L01CB01 | ETOPOSIDO (VP-16) 20 mg/ml | VIAL | Solución inyectable de 20mg/ml de Etoposido. En vial protegido de la luz con 5ml de solución. Administración: IV | HESP |  |
+|  |  | L01CD: Taxanos |  |  |  |  |
+| 315 | L01CD0101 | PACLITAXEL 6mg/ml (150mg/25ml) | VIAL | Solución inyectable con 6mg/ml de Paclitaxel en vial de 25 ml (equivalente a 150mg/25ml). Administración: IV | HESP |  |
+| 316 | L01CD0100 | PACLITAXEL 6mg/ml (30mg/5ml) | VIAL | Solución inyectable con 6mg/ml de Paclitaxel en vial de 5 ml (equivalente a 30mg/5ml). . Administración: IV | HESP |  |
+| 317 | L01CD0200 | DOCETAXEL 20mg | VIAL | Solución concentrada para infusión con 20mg de Docetaxel en vial más disolvente en ampolla. Administración: IV | HESP |  |
+| 318 | L01CD0201 | DOCETAXEL 80mg | VIAL | Solución concentrada para infusión con 80mg de Docetaxel. En vial más disolvente en ampolla. Administración: IV. | HESP |  |
+|  |  | L01D: ANTIBIÓTICOS CITOTÓXICOS Y SUSTANCIAS RELACIONADAS L01DA: Actinomicinas. |  |  |  |  |
+| 319 | L01DA01 | DACTINOMICINA (actinomicina D) 0.5 mg | VIAL | Polvo estéril para reconstituir a solución inyectable de 0.5mg de Dactinomicina. En vial protegido de la luz. Administración: IV | HESP |  |
+|  |  | L01DB: Antraciclinas y productos relacionados |  |  |  |  |
+| 320 | L01DB0100 | DOXORRUBICINA (clorhidrato) 10mg | VIAL | Polvo estéril para reconstituir a solución Inyectable o Solución inyectable de Doxorubicina (clorhidrato) 10mg. En vial resistente a la luz. Administración: IV | HESP |  |
+| 321 | L01DB0101 | DOXORUBICINA (clorhidrato) 50mg | VIAL | Polvo estéril para reconstituir a solución Inyectable o Solución inyectable de Doxorubicina (clorhidrato) 50mg. En vial resistente a la luz. Administración: IV | HESP |  |
+|  |  | L01DC: Otros antibióticos citotóxicos |  |  |  |  |
+| 322 | L01DC01 | BLEOMICINA (sulfato) 15 UI | VIAL | Polvo liofilizado para reconstituir a solución Inyectable de Bleomicina (sulfato) 15 UI. En vial protegido de la luz. Administración: IV,IM, SC, IP (itrapleural) | HESP |  |
+|  |  | L01X: OTROS AGENTES ANTINEOPLÁSICOS L01XA: Derivados de platino |  |  |  |  |
+| 323 | L01XA01 | CISPLATINO 50mg | VIAL | Solución inyectable o Polvo estéril para reconstituir a solución Inyectable de Cisplatino 50mg. En vial protegido de la luz. Administración: IV | HESP |  |
+| 324 | L01XA02 | CARBOPLATINO 10mg/ml | VIAL | Solución inyectable o Polvo estéril para reconstituir a solución Inyectable de Carboplatino 10mg/ml. En vial resistente a la luz. Administración: IV | HESP |  |
+| 325 | L01XA0301 | OXALIPLATINO 100mg | VIAL | Polvo estéril para reconstituir a solución inyectable o solución inyectable de Oxaliplatino 100mg, en vial. Administración: IV. | HESP |  |
+| 326 | L01XA0300 | OXALIPLATINO 50mg | VIAL | Polvo estéril para reconstituir a solución inyectable o solución inyectable de Oxaliplatino 50mg, en vial. Administración: IV. | HESP |  |
+|  |  | L01XC: Anticuerpos monoclonales |  |  |  |  |
+| 327 | L01XC0200 | RITUXIMAB 100mg/10ml | VIAL | Solución concentrada para infusión con 10mg/ml de Rituximab (equivalente a 100mg/10ml). En vial de 10ml. Administración: IV. | HESP | Medicamento de lista complementaria: Uso exclusivo para los servicios de oncología, reumatología, hemato-oncología e inmunología pediátrica. |
+| 328 | L01XC0201 | RITUXIMAB 500mg/50ml. | VIAL | Solución concentrada para infusión con 10mg/ml de Rituximab (equivalente a 500mg/50ml). En vial de 50ml. Administración: IV. | HESP | Medicamento de lista complementaria: Uso exclusivo para los servicios de oncología, reumatología, hemato-oncología e inmunología pediátrica. |
+| 329 | L01XC03 | TRASTUZUMAB 440 mg | VIAL | Polvo liofilizado para reconstituir a solución inyectable con 440mg de Trastruzumab en vial + solvente en ampolla. Administración: IV. | HESP | Medicamento de lista complementaria: Uso exclusivo en servicio de oncología, para el tratamiento de Cáncer de mama, con tumor mayor de 1cm, estadio 2A en adelante con HER2+; Cáncer Gástrico HER2+. |
+| 330 | L01XC0700 | BEVACIZUMAB 100mg/4ml | VIAL | Solución concentrada para infusión con 25mg/ml de Bevacizumab (equivalente a 100mg/4ml). En vial de 4ml. Administración: IV | HESP | Medicamento de lista complementaria: Uso exclusivo en servicio de oncología; únicamente para tratamiento de Cáncer de Colón Metastásico. |
+| 331 | L01XC0701 | BEVACIZUMAB 400mg/16ml | VIAL | Solución concentrada para infusión con 25mg/ml de Bevacizumab (equivalente a 400mg/16ml). En vial de 16ml. Administración: IV | HESP | Medicamento de lista complementaria: Uso exclusivo en servicio de oncología; únicamente para tratamiento de Cáncer de Colón Metastásico. |
+|  |  | L01XE: Inhibidores directos de la protein-quinasa |  |  |  |  |
+| 332 | L01XE03 | ERLOTINIB (clorhidrato) 150 mg | TAB | Tableta recubierta con 150mg de Erlotinib (clorhidrato). En blíster. Administración: oral | HESP | Medicamento de lista complementaria: Uso exclusivo para tratamiento de cáncer de pulmón con factor de crecimiento epidérmico positivo. |
+|  |  | L01XX: Otros agentes antineoplásicos |  |  |  |  |
+| 333 | L01XX02 | L-ASPARAGINASA 10,000 UI | VIAL | Polvo estéril para reconstituir a solución inyectable de L-Asparaginasa 10,000UI. En vial. Administración: IV | HESP |  |
+| 334 | L01XX05 | HIDROXIUREA 500mg (hidroxicarbamida) | CAP | Cápsula de 500mg de Hidroxiurea. En blister o frasco. Administración: oral | HESP |  |
+| 335 | L01XX19 | IRINOTECANO (clorhidrato) 20 mg/ml | VIAL | Solución inyectable de 20mg/ml de Irinotecano (clorhidrato). En vial resistente a la la luz con 5ml de solución. Administración: IV | HESP |  |
+|  |  | L02: TERAPIA ENDOCRINA L02A: HORMONAS Y AGENTES RELACIONADOS L02AE: Análogos de hormonas liberadoras de gonadotrofinas |  |  |  |  |
+| 336 | L02AE03 | GOSERELINA (acetato) 10.8 mg | JE/prellenada | Solución inyectable con 10.8mg de Goserelina (acetato). En jeringa prellenada con sistema de seguridad. Administración: Subcutánea. | HESP | Medicamento de lista complementaria: |
+|  |  | L02B: ANTAGONISTAS HORMONALES Y AGENTES RELACIONADOS L02BA: Antiestrógenos. |  |  |  |  |
+| 337 | L02BA01 | TAMOXIFENO (citrato) 20 mg | TAB | Tableta recubierta de 20mg de Tamoxifeno (citrato). En blíster. Administración: oral | HESP |  |
+|  |  | L02BB: Antiandrógenos. |  |  |  |  |
+| 338 | L02BB03 | BICALUTAMIDA 50mg | TAB | Tableta recubierta con 50mg de Bicalutamida. En blíster. Administración: oral. | HESP |  |
+|  |  | L02BG: Antagonistas hormonales: inhibidores enzimáticos. |  |  |  |  |
+| 339 | L02BG06 | EXEMESTANO 25 mg | GG | Gragea de 25mg de Exemestano, en blíster. Administración: oral | HESP | Medicamento de lista complementaria: Uso exclusivo en oncología, para tratamiento en paciente post menopáusica hormono positiva, en cáncer de mama (receptores hormonales positivos) también en terapia switch o terapia extendida. |
+|  |  | L03: INMUNOESTIMULANTES L03A: INMUNOESTIMULANTES L03AA: Estimulantes de colonias |  |  |  |  |
+| 340 | L03AA02 | FILGRASTIM (factor estimulador de colonias de granulocitos) 300 mcg/ml (30 millones UI) | VIAL o JE/prellenada | Solución inyectable con 300mcg/ml de Filgrastim (equivalente a 30millones de UI). En vial o jeringa prellenada. Libre de preservantes. Administración: Subcutánea. | HESP |  |
+|  |  | L04: AGENTES INMUNOSUPRESORES L04A: AGENTES INMUNOSUPRESORES L04AA: Inmunosupresores selectivos |  |  |  |  |
+| 341 | L04AA06 | MICOFENOLATO (mofetilo) 500mg | TAB | Tableta recubierta de Micofenolato (mofetilo) 500mg en blister. Administración: oral | HESP |  |
+| 342 | L04AA13 | LEFLUNAMIDA 20mg | TAB | Tableta recubierta de 20mg de Leflunomida. En blíster o tira. Administración: oral | HESP | Medicamento de lista complementaria: Uso exclusivo para reumatología |
+|  |  | L04AC: Inhibidores de la Interleucina |  |  |  |  |
+| 343 | L04AC0700 | TOCILIZUMAB 80mg | FCO | Solución concentrada para infusión con 20mg/ml de Tocilizumab (equivalente a 80mg/4ml). En vial de 4ml. Administración: IV | HESP | Medicamento de lista complementaria: Uso exclusivo en reumatología y pediatría inmunológica. Para el manejo de artritis reumatoide en adulto y jóvenes, que no responden al tratamiento de primera línea. |
+| 344 | L04AC0701 | TOCILIZUMAB 200mg | FCO | Solución concentrada para infusión con 20mg/ml de Tocilizumab (equivalente a 200mg/10ml). En vial de 10ml. Administración: IV | HESP | Medicamento de lista complementaria: Uso exclusivo en reumatología y pediatría inmunológica. Para el manejo de artritis reumatoide en adulto y jóvenes, que no responden al tratamiento de primera línea. |
+|  |  | L04AD: Inhibidores de la Calcineurina |  |  |  |  |
+| 345 | L04AD0102 | CICLOSPORINA 100mg | CAP | Cápsula de gelatina blanda con 100mg de Ciclosporina. En blister aluminio/aluminio. Administración: oral. | HESP |  |
+| 346 | L04AD0101 | CICLOSPORINA 100mg/ml | FCO | Solución oral para microemulsión de Ciclosporina 100mg/ml, en frasco de 50ml resistente a la luz, acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: oral. | HESP |  |
+| 347 | L04AD0100 | CICLOSPORINA 25mg | CAP | Cápsula de gelatina blanda con 25mg de Ciclosporina en blíster aluminio/aluminio. Administración: oral. | HESP |  |
+|  |  | L04AX: Otros inmunosupresores |  |  |  |  |
+| 348 | L04AX01 | AZATIOPRINA 50mg | TAB | Tableta de 50mg de Azatioprina. En blister Administración: oral. | HESP |  |
+|  |  | M: SISTEMA MÚSCULO-ESQUELÉTICO M01: PRODUCTOS ANTIINFLAMATORIOS Y ANTIRREUMÁTICOS M01A: PRODUCTOS ANTIINFLAMATORIOS Y ANTIRREUMÁTICOS NO ESTEROIDEOS M01AB: Derivados del ácido acético y sustancias relacionadas |  |  |  |  |
+| 349 | M01AB05 | DICLOFENACO (sódico) 25mg/ml | AMP | Solución inyectable de 25mg/ml de Diclofenac (sódico) en ampolla de 3ml (75mg/3ml). Administración IM,IV | UAPS CIS P HB HG HESP I HPSIQ | En el caso de UAPS, CIS y HPISQ, es de uso exclusivo para equipo de emergencia. |
+|  |  | M01AE: Derivados del ácido propiónico |  |  |  |  |
+| 350 | M01AE0100 | IBUPROFENO 100 mg/5 ml | FCO | Solución oral. Cada 5 ml de solución contienen 100mg de ibuprofeno (100mg/5ml). Frasco resistente a la luz de 100-120ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: oral | UAPS CIS P HB HG HESP I |  |
+| 351 | M01AE0101 | IBUPROFENO 600 mg | TAB | Tableta ranurada de 600mg de ibuprofeno. En blister o tira. Administración oral | UAPS CIS P HB HG HESP I |  |
+| 352 | M01AE17 | DEXKETOPROFENO (trometanol) 25mg/ml | AMP | Solución inyectable de 25mg/ml de Dexketoprofeno (trometanol) en ampolla resistente a la luz de 2ml. Administración: IV, IM. | HB HG HESP I |  |
+|  |  | M02: PRODUCTOS TÓPICOS PARA EL DOLOR ARTICULAR Y MUSCULAR M02A: PRODUCTOS TÓPICOS PARA EL DOLOR ARTICULAR Y MUSCULAR M02AX: Otros productos tópicos para el dolor articular y muscular. |  |  |  |  |
+| 353 | M02AX10 | SALICILATO DE METILO 5% | TA | Ungüento de Salicilato de Metilo al 5%. Tarro 5 libras. Administración: Tópica | UAPS CIS P HB HG HESP |  |
+|  |  | M03: RELAJANTES MUSCULARES M03A: AGENTES RELAJANTES MUSCULARES DE ACCIÓN PERIFÉRICA M03AB: Derivados de la colina |  |  |  |  |
+| 354 | M03AB01 | SUCCINILCOLINA (cloruro) 50 mg/ml | VIAL | Solución inyectable o Polvo liofilizado para reconstituir a solución inyectable con 50mg/ml de Succinilcolina (cloruro) en ampolla o vial de 10ml resistente a la luz. Administración: IV | HB HG HESP I |  |
+|  |  | M03AC: Otros compuestos de amonio cuaternario |  |  |  |  |
+| 355 | M03AC01 | PANCURONIO (bromuro) 2mg/ml | AMP | Solución inyectable con 2mg/ml de Pancuronio (bromuro) en ampolla 2ml. Administración: IV | HB HG HESP I |  |
+| 356 | M03AC04 | ATRACURIO (besilato) 10mg/ml | AMP | Solución inyectable con 10mg/ml de Atracurio (besilato) en ampolla de 2.5ml. Administración: IV | P HB HG HESP I | En el caso de P, que cuente con la habilitación para realizar cirugía ambulatoria simplificada. |
+|  |  | M03B: AGENTES RELAJANTES MUSCULARES DE ACCIÓN CENTRAL M03BA: Ésteres del ácido carbámico |  |  |  |  |
+| 357 | M03BA03 | METOCARBAMOL 500 mg | TAB | Tableta de 500mg de Metocarbamol, en blíster o tira. Administración: Oral | UAPS CIS P HB HG HESP |  |
+|  |  | M04: PREPARADOS ANTIGOTOSOS M04A: PREPARADOS ANTIGOTOSOS M04AA: Preparados que inhiben la producción de ácido úrico |  |  |  |  |
+| 358 | M04AA0100 | ALOPURINOL 100 mg | TAB | Tableta ranurada de 100mg de Alopurinol. En blíster o tira. Administración: oral | P HB HG HESP |  |
+| 359 | M04AA0101 | ALOPURINOL 300 mg | TAB | Tableta ranurada de 300mg de Alopurinol. En blister o tira. Administración: oral | P HB HG HESP |  |
+|  |  | M04AC: Preparados sin efecto sobre el metabolismo del ácido úrico |  |  |  |  |
+| 360 | M04AC01 | COLCHICINA 0.5 mg | TAB | Tableta de 0.5mg de Colchicina. En Blister o tira. Vía de Administración: oral. | P HB HG HESP |  |
+|  |  | N: SISTEMA NERVIOSO N01: ANESTÉSICOS N01A: ANESTÉSICOS GENERALES N01AB: Hidrocarburos halogenados |  |  |  |  |
+| 361 | N01AB08 | SEVOFLUORANE 100% v/v | VIAL | Liquido volátil para inhalación en frasco de Naftalato de polietileno (PEN) color ámbar en su caja individual ó frasco de vidrio color ámbar en su caja individual de 250ml. Acompañado de su respectivo vaporizador. Contiene además hasta 1000 ppm de agua. No contiene otro tipo de excipientes ni preservantes. Administración: Inhalación para sistema cerrado o abierto | HB HG HESP I |  |
+|  |  | N01AF: Barbitúricos, monodrogas |  |  |  |  |
+| 362 | N01AF03 | TIOPENTAL (sódico) 1 g | VIAL | Polvo estéril reconstituir a solución inyectable de Tiopental (sódico) 1g, en Vial protegido de la luz. Administración: IV. | HB HG HESP I |  |
+|  |  | N01AH: Anéstesicos opiodes |  |  |  |  |
+| 363 | N01AH01 | FENTANILO (citrato) 0.05mg/ml | VIAL | Solución inyectable de 0.05mg/ml de Fentanil (citrato) en vial de 10 ml, protegido de la luz. Administración: IM,IV | P HB HG HESP I | En el caso de P, que cuente con la habilitación para realizar cirugía ambulatoria simplificada. |
+|  |  | N01AX: Otros anestésicos generales |  |  |  |  |
+| 364 | N01AX03 | KETAMINA (clorhidrato) 50mg/ml | VIAL | Solución inyectable de Ketamina (clorhidrato) 50mg/ml en vial de 10ml. Administración: IM, IV. | HB HG HESP I |  |
+| 365 | N01AX10 | PROPOFOL+E.D.T.A. 1% (equivalente a 10mg/ml). | AMP/JE prellenada | Emulsión inyectable de Propofol al 1% (equivalente a 10mg/ml). Es una emulsión acuosa, isotónica, blanca que contiene entre los excipientes el Aceite de soya, glicerol y lecitina de huevo (fosfolípido de la yema de huevo). Además contiene Edetato Disódico (EDTA). La emulsión no contiene preservantes. Ampolla de 20ml o jeringa prellenada con 50ml. Administración: IV | P HB HG HESP I | En el caso de P, que cuente con la habilitación para realizar cirugía ambulatoria simplificada. |
+|  |  | N01B: ANESTÉSICOS LOCALES N01BB: Amidas |  |  |  |  |
+| 366 | N01BB01 | BUPIVACAINA 5mg/ml (0.5%) (sin preservantes derivados del parabeno) | VIAL | Solución inyectable de 5mg/ml (equivalente a 0.5 %) de Bupivacaina sin preservantes derivados del parabeno, en vial de 10-20ml. Administración: epidural. | HB HG HESP I |  |
+| 367 | N01BB0200 | LIDOCAINA (clorhidrato) 2%, sin vasoconstrictor | CART | Solución inyectable al 2% de Lidocaína (clorhidrato) (20mg/ml), sin vasoconstrictor. En cartucho de vidrio de 1.8ml. Administración: bloqueo nervioso dental. | CIS P HB HG HESP |  |
+| 368 | N01BB0203 | LIDOCAINA 10% (equivalente a 100mg/ml) | FCO | Solución tópica en aerosol al 10% de Lidocaína (equivalente a 100mg/ml). Frasco de 50 a 115 ml. Libre de CFC. Administración: Tópica | CIS P HB HG HESP |  |
+| 369 | N01BB0201 | LIDOCAINA 2% (equivalente a 20mg/ml); con preservantes | VIAL | Solución inyectable, al 2% (equivalente a 20mg/ml) de Lidocaína con preservantes, en vial de 50ml. Administración: SC, IM, IV, NO vía IT. | UAPS CIS P HB HG HESP |  |
+| 370 | N01BB0202 | LIDOCAINA 2% (equivalente a 20mg/ml); sin preservantes derivados del parabeno) | VIAL | Solución inyectable, al 2% (equivalente a 20mg/ml) de Lidocaína sin preservantes derivados del parabeno, en vial de 50ml. Administración: SC, IM, IV. | UAPS CIS P HB HG HESP |  |
+| 371 | N01BB51 | BUPIVACAINA 5mg/ml (0.5%)+ GLUCOSA 7.5-8%/ml; (sin preservantes derivados del parabeno) | AMP/VIAL | Solución inyectable, de 5mg/ml (equivalentea a 0.5%) de Bupivacaina + Glucosa 7.5-8% por ml; sin preservantes derivados del parabeno, en vial o ampolla de 3ml. Administración: raquídeo o subaracnoideo. | HB HG HESP I |  |
+| 372 | N01BB5204 | LIDOCAINA 2% + EPINEFRINA 1:200,000 (con preservantes) | VIAL | Solución inyectable con Lidocaina al 2% + epinefrina al 1:200,000 con preservantes, en vial de 50ml. Administración: SC, IM. | UAPS CIS P HB HG HESP |  |
+| 373 | N01BB5205 | LIDOCAINA 2% + EPINEFRINA 1:200,000 (sin preservantes derivados del parabeno) | VIAL | Solución inyectable con Lidocaina al 2% + epinefrina al 1:200,000, sin preservantes derivados del parabeno, en vial de 50ml. Administración: SC, IM e IT, No vía IV. | UAPS CIS P HB HG HESP |  |
+| 374 | N01BB5206 | LIDOCAINA (clorhidrato) 2% + epinefrina 1:80000 | CART | Solución inyectable al 2% de Lidocaína (clorhirato) (20mg/ml) + Epinefrina 1:80000 con o sin preservante. En cartucho de vidrio de 1.8ml. Administración: bloqueo nervioso dental. | CIS P HB HG HESP |  |
+|  |  | N02: ANALGÉSICOS N02A: OPIOIDES N02AA: Alcaloides naturales del opio |  |  |  |  |
+| 375 | N02AA0101 | MORFINA (sulfato o clorhidrato) 10mg/ml | AMP | Solución inyectable de Morfina (sulfato o clorhidrato) 10mg/ml en ampolla de 1ml. Administración: IM, IV. | HB HG HESP I | En HB y HG, para el manejo del dolor posquirúrgico como última alternativa, manejo de paciente politraumatizado con múltiples fracturas, manejo de pacientes con Cáncer. |
+| 376 | N02AA0100 | MORFINA (sulfato) 30 mg | TAB | Tableta con 30 de Morfina (sulfato). En blíster o tira. Administración: oral. | HESP I |  |
+| 377 | N02AA05 | OXICODONA (clorhidrato) 20mg | TAB | Tableta recubierta de liberación prolongada con 20mg de Oxicodona (clorhidrato). En blíster, tira o frasco. Administración: oral. | HESP I | Medicamento de lista complementaria |
+|  |  | N02AB: Derivados de fenilpiperidina |  |  |  |  |
+| 378 | N02AB02 | MEPERIDINA (clorhidrato) 50 mg/ml | AMP | Solución inyectable de 50mg/ml de Meperidina (clorhidrato) en ampolla de 2ml. Administración: IM,IV,SC | HB HG HESP I |  |
+|  |  | N02AX: Otros opioides |  |  |  |  |
+| 379 | N02AX02 | TRAMADOL (clorhidrato) 50mg/ml | AMP | Solución inyectable de Tramadol (clorhidrato) 50mg/ml en ampolla de 2ml. Administración: IM, IV. | P HB HG HESP I |  |
+|  |  | N02B: OTROS ANALGÉSICOS Y ANTIPIRÉTICOS N02BE: Anilidas |  |  |  |  |
+| 380 | N02BE0100 | ACETAMINOFEN 100mg/ml | FCO | Solución oral. Cada ml de solución contiene 100mg de acetaminofén (100mg/m)). Frasco gotero de 30 ml. Administración: oral | UAPS CIS P HB HG HESP I |  |
+| 381 | N02BE0101 | ACETAMINOFEN 120mg/5ml | FCO | Solución oral, no elixir. Cada 5 ml de solución contienen 120 mg de Acetaminofén (120mg/5ml). Frasco opaco de 100-120ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: oral | UAPS CIS P HB HG HESP I |  |
+| 382 | N02BE0102 | ACETAMINOFEN 500 mg | TAB | Tableta de 500mg de Acetaminofén. En blíster o tira. Administración: oral | UAPS CIS P HB HG HESP I |  |
+|  |  | N03: ANTIEPILÉPTICOS N03A: ANTIEPILÉPTICOS N03AA: Barbitúricos y derivados |  |  |  |  |
+| 383 | N03AA0200 | FENOBARBITAL (sódico) 32 mg | TAB | Tableta de 32mg de fenobarbital (sódico) en blíster o tira. Administración: oral | UAPS CIS P HB HG HESP HPSIQ | En el caso de UAPS y CIS, para continuar tratamiento en pacientes epilépticos controlados. |
+| 384 | N03AA0201 | FENOBARBITAL (sódico) 100 mg | TAB | Tableta de 100mg de fenobarbital (sódico) en blíster o tira. Administración: oral | UAPS CIS P HB HG HESP HPSIQ | En el caso de UAPS y CIS, para continuar tratamiento en pacientes epilépticos controlados. |
+| 385 | N03AA0203 | FENOBARBITAL (sódico) 130 mg/2ml | AMP | Solución inyectable de 130 mg/2ml de fenobarbital (sódico). En ampolla resistente a la luz. Administración: IV, IM. | UAPS CIS P HB HG HESP HPSIQ | En el caso de UAPS y CIS, es de uso exclusivo para equipo de emergencia. |
+|  |  | N03AB: Derivados de la hidantoína |  |  |  |  |
+| 386 | N03AB0200 | FENITOINA (sódica) 25 mg/ml | FCO | Suspensión oral. Cada ml contiene 25mg de Fenitoína (sódica) (25mg/ml), en frasco resistente a la luz de 120ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: Oral | UAPS CIS P HB HG HESP | En el caso de UAPS y CIS, para continuar tratamiento en pacientes epilépticos controlados. |
+
+2
+
+| 387 | N03AB0201 | FENITOINA (sódica) 50 mg/ml | AMP/VIAL | Solución inyectable con 50mg/ml de Fenitoína (sódica) en ampolla o vial resistente a la luz de 5ml. Administración: IM, IV | UAPS CIS P HB HG HESP HPSIQ | En el caso de UAPS y CIS, es de uso exclusivo para equipo de emergencia. |
+| --- | --- | --- | --- | --- | --- | --- |
+| 388 | N03AB0203 | FENITOINA (sódica)100 mg | CAP | Cápsula de liberación prolongada con 100mg de Fenitoína (sódica), en blister tira o frasco resistentes a la luz. Administración: oral. | UAPS CIS P HB HG HESP HPSIQ | En el caso de UAPS y CIS, para continuar tratamiento en pacientes epilépticos controlados. |
+|  |  | N03AE: Derivados de la benzodiazepina |  |  |  |  |
+| 389 | N03AE01 | CLONAZEPAM 2 mg | TAB | Tableta biranurada de 2mg de cConazepam. En blister, tira o frasco. Administración: oral | P HB HG HESP HPSIQ |  |
+|  |  | N03AF: Derivados de la carboxamida |  |  |  |  |
+| 390 | N03AF01 | CARBAMACEPINA 200 mg | TAB | Tableta de 200mg de Carbamacepina en blister o tira. Administración: oral | UAPS CIS P HB HG HESP HPSIQ | En el caso de UAPS y CIS, para continuar tratamiento en pacientes epilépticos controlados. |
+|  |  | N03AG: Derivados de los ácidos grasos |  |  |  |  |
+| 391 | N03AG0100 | VALPROATO (sódico) 100mg/ml | AMP | Solución inyectable de 100mg/ml de Valproato (sódico), en ampolla de 5 ml. Administración: IV | HB HG HESP HPSIQ | Medicamento de lista complementaria: Uso exclusivo para tratamiento de estatus epiléptico como segunda alternativa, después de administración de Fenitoína inyectable |
+| 392 | N03AG0101 | VALPROATO (sódico) 200 mg/ml | FCO | Solución oral. Cada ml de solución contiene 200mg de Valproato (sódico) (200mg/ml). Frasco de 40ml, resistente a la luz, acompañado de medida dosificadora calibrada en escala fraccionada por ml y mg. Administración: oral. | UAPS CIS P HB HG HESP HPSIQ | En el caso de UAPS y CIS, para continuar tratamiento en pacientes epilépticos controlados. |
+| 393 | N03AG0102 | VALPROATO (sódico) 500 mg | TAB | Tableta recubierta de 500mg de Valproato (sódico). En blister aluminio/aluminio o tira de aluminio ambos lados. Administración: Oral | UAPS CIS P HB HG HESP HPSIQ | En el caso de UAPS y CIS, para continuar tratamiento en pacientes epilépticos controlados. |
+|  |  | N03AX: Otros antiepilépticos |  |  |  |  |
+| 394 | N03AX1100 | TOPIRAMATO 100mg | TAB | Tableta recubierta de 100mg de Topiramato. En blíster, tira o frasco. Administración: oral | HESP HPSIQ | Uso exclusivo para neurología y psiquiatría |
+| 395 | N03AX1101 | TOPIRAMATO 25mg | TAB | Tableta recubierta de 25mg de Topiramato. En blister, tira o frasco. Administración: oral | HESP HPSIQ | Uso exclusivo para neurología y psiquiatría |
+|  |  | N04: ANTIPARKINSONIANOS N04A: AGENTES ANTICOLINÉRGICOS N04AA: Aminas terciarias |  |  |  |  |
+| 396 | N04AA0200 | BIPERIDENO (clorhidrato) 2 mg | TAB | Tableta de 2mg deBbiperideno (clorhidrato). En blister o tira. Administración: Oral | HB HG HESP HPSIQ |  |
+| 397 | N04AA0201 | BIPERIDENO (lactato) 5mg/ml | AMP/VIAL | Solución inyectable de 5mg/ml. Ampolla o Vial de 1ml. Vía de Administración: IM, IV | HB HG HESP HPSIQ |  |
+|  |  | N04B: AGENTES DOPAMINÉRGICOS N04BA: Dopa y derivados de la dopa |  |  |  |  |
+| 398 | N04BA02 | LEVODOPA 250mg + carbidopa 25 mg | TAB | Tableta ranurada de 250mg de Levodopa + 25mg de Carbidopa. En blister o tira. Administración: Oral. | P HB HG HESP |  |
+|  |  | N04BD: Inhibidores de la monoaminoxidasa B |  |  |  |  |
+| 399 | N04BD01 | SELEGILINA (clorhidrato) 5 mg | TAB | Tableta de 5mg de Selegilina. En blíster o tira. Administración: oral. | P HB HG HESP HPSIQ |  |
+|  |  | N05: PSICOLÉPTICOS N05A: ANTIPSICÓTICOS N05AB: Fenotiazinas con estructura de piperazina |  |  |  |  |
+| 400 | N05AB02 | FLUFENAZINA (decanoato o enantato) 25mg/1ml | AMP | Solución inyectable de depósito con 25mg/ml de Flufenazina (decanoato o enantato) en ampolla de 1 ml. Administración: IM | HESP HPSIQ | En el caso de HESP, para uso exclusivo de psiquiatría. |
+|  |  | N05AD: Derivados de la butirofenona |  |  |  |  |
+| 401 | N05AD0100 | HALOPERIDOL 5 mg/ml | AMP | Solución inyectable de 5mg/ml de haloperidol. Ampolla resistente a la luz de 1ml. Administración: IM, IV | HB HG HESP HPSIQ |  |
+| 402 | N05AD0101 | HALOPERIDOL 5mg | TAB | Tableta ranurada de 5mg de haloperidol. En blíster o tira. Administración: Oral | HESP HPSIQ | En el caso de HESP, para uso exclusivo de psiquiatría. |
+|  |  | N05AH: Diazepinas, oxazepinas y tiazepinas |  |  |  |  |
+| 403 | N05AH0201 | CLOZAPINA 100 mg | TAB | Tableta ranurada de 100mg de Clozapina. En blister. Administración: oral | HPSIQ |  |
+| 404 | N05AH0200 | CLOZAPINA 25 mg | TAB | Tableta ranurada de 25mg de Clozapina, en blister. Administración: oral | HPSIQ |  |
+| 405 | N05AH04 | QUETIAPINA (fumarato) 300mg | TAB | Tableta recubierta de 300mg de Quetiapina (fumarato). En blíster. Administración: oral | HESP HPSIQ | Uso exclusivo para neurología y psiquiatria |
+|  |  | N05AN: Litio |  |  |  |  |
+| 406 | N05AN01 | LITIO (carbonato) 300 mg | TAB/CAP | Tableta o cápsula de 300mg de litio (carbonato). En blíster o tira. Administración: oral | HPSIQ |  |
+|  |  | N05AX: Otros antipsicóticos |  |  |  |  |
+| 407 | N05AX0800 | RISPERIDONA 1 mg | TAB | Tableta recubierta de 1mg de Risperidona. En blíster o tira. Administración: oral | HPSIQ |  |
+| 408 | N05AX0801 | RISPERIDONA 3 mg | TAB | Tableta recubierta de 3mg de Risperidona. En blíster o tira. Administración: oral | HPSIQ |  |
+|  |  | N05B: ANSIOLÍTICOS N05BA: Derivados de la benzodiazepina |  |  |  |  |
+| 409 | N05BA01 | DIAZEPAN 5mg/ml | AMP | Solución inyectable de 5mg/ml de Diazepam en ampolla protegida de la luz de 2ml. Vía de administración: IM,IV | UAPS CIS P HB HG HESP I HPSIQ | En el caso de UAPS, CIS y HPISQ, es de uso exclusivo para equipo de emergencia. |
+| 410 | N05BA06 | LORAZEPAM 2mg | TAB | Tableta ranurada de 2mg de Lorazepam. En blíster o tira. Administración: oral | P HB HG HESP HPSIQ | En el caso de P, HB, HR y HG uso para Medicina Interna y Psiquiatría. |
+|  |  | N05C: HIPNÓTICOS Y SEDANTES N05CD: Derivados de la benzodiazepina |  |  |  |  |
+| 411 | N05CD0800 | MIDAZOLAN (clorhidrato) 1mg/ml | AMP | Solución inyectable de Midazolan (clorhidrato) 1mg/ml en ampolla protegida de la luz de 5ml Administración: IV, IM. | HB HG HESP I |  |
+| 412 | N05CD0801 | MIDAZOLAN (clorhidrato) 5mg/ml | VIAL | Solución inyectable de Midazolam (clorhidrato) 5mg/ml, en vial protegido de la luz de 10ml. Administración: IV,IM. | HG HESP I | Uso exclusivo para pacientes en UCI. |
+|  |  | N06: PSICOANALÉPTICOS N06A: ANTIDEPRESIVOS N06AA: Inhibidores no selectivos de la recaptación de monoaminas |  |  |  |  |
+| 413 | N06AA02 | IMIPRAMINA (clorhidrato) 25 mg | TAB | Tableta recubierta de 25mg de Imipramina (clorhidrato). En blíster o tira. Administración: Oral. | P HB HG HESP HPSIQ |  |
+| 414 | N06AA09 | AMITRIPTILINA (clorhidrato) 25 mg | TAB | Tableta ranurada de 25 mg de Amitriptilina (clorhidrato). En blíster o tira. Administración: Oral. | P HB HG HESP HPSIQ |  |
+|  |  | N06AB: Inhibidores selectivos de la recaptación de serotonina |  |  |  |  |
+| 415 | N06AB03 | FLUOXETINA (clorhidrato) 20mg | TAB/CAP | Tableta o cápsula de 20mg de Fluoxetina (clorhidrato). En blíster o tira. Administración: Oral. | HESP HPSIQ | Para uso de reumatología, neurología y Psiquiatria |
+| 416 | N06AB06 | SERTRALINA (clorhidrato) 50 mg | TAB | Tableta recubierta de 50mg de Sertralina (clorhidrato). En blíster, tira O frasco. Administración: oral | HESP HPSIQ |  |
+|  |  | N07: OTRAS DROGAS QUE ACTÚAN SOBRE EL SISTEMA NERVIOSO N07A: PARASIMPATICOMIMÉTICOS N07AA: Inhibidores de la acetilcolinesterasa |  |  |  |  |
+| 417 | N07AA01 | NEOSTIGMINA (metil sulfato) 0.5mg/ml | AMP | Solución inyectable de 0.5mg/ml de Neostigmina (metil sulfato). En ampolla protegida de la luz de 1ml. Administración: IM, IV, SC. | HB HG HESP I |  |
+| 418 | N07AA02 | PIRIDOSTIGMINA (metilbromuro) 60 mg | TAB | Tabletas de 60mg de Piridostigmina (metilbromuro). En blíster, tira, o frasco. Vía de Administración: Oral. | HESP |  |
+|  |  | N07C: PREPARADOS CONTRA EL VÉRTIGO N07CA: Preparados contra el vértigo |  |  |  |  |
+| 419 | N07CA0000 | DIMENHIDRINATO 25mg | SUP | Supositorio con 25 mg de Dimenhidrinato. En alveolos. Administración: rectal | UAPS CIS P HB HG HESP I |  |
+| 420 | N07CA0001 | DIMENHIDRINATO 50mg/ml | AMP/VIAL | Solución inyectable con 50mg/ml de Dimenhidrinato. En ampolla o vial de 1ml, protegido de la luz. Administración: IM, IV. | P HB HG HESP I |  |
+|  |  | P: PRODUCTOS ANTIPARASITARIOS, INSECTICIDAS Y REPELENTES P01: ANTIPROTOZOARIOS P01A: AGENTES CONTRA LA AMEBIASIS Y OTRAS ENFERMEDADES POR PROTOZOARIOS P01AB: Derivados del nitroimidazol |  |  |  |  |
+| 421 | P01AB0100 | METRONIDAZOL (benzoato) 125mg/5ml | FCO | Suspensión oral de Metronidazol (benzoato) 125mg/5ml en frasco resistente a la luz de 100-120ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: oral. | UAPS CIS P HB HG HESP |  |
+
+5
+
+| 422 | P01AB0101 | METRONIDAZOL 500 mg | VIAL/BOL | Solución inyectable de Metronidazol 5mg/ml en Vial o Bolsa de 100ml. Administración: IV | HB HG HESP I |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 423 | P01AB02 | TINIDAZOL 500 mg | TAB | Tableta de 500mg de Tinidazol. En blister o tira. Administración: oral. | UAPS CIS P HB HG HESP I |  |
+|  |  | P01B: ANTIPALÚDICOS P01BA: Aminoquinolinas |  |  |  |  |
+| 424 | P01BA01 | CLOROQUINA (base) 150mg | TAB | Tableta de Cloroquina (sulfato o fosfato) equivalente a 150mg de Cloroquina base. En blíster. Administración: oral. | UAPS CIS P |  |
+| 425 | P01BA02 | HIDROXICLOROQUINA (base) 310mg | TAB | Tableta recubierta de 400mg de Hidroxicloroquina sulfato equivalentes a 310mg de Hidroxicloroquina base. En blíster o tira. Administración: Oral. | HESP | Exclusivo para reumatología. |
+| 426 | P01BA0301 | PRIMAQUINA (fosfato) 15 mg | TAB | Tableta de Primaquina (fosfato) equivalente a 15mg de Primaquina base. En blíster. Administración: oral | UAPS CIS P |  |
+| 427 | P01BA0300 | PRIMAQUINA (fosfato) 5 mg | TAB | Tableta de Primaquina (fosfato) equivalente a 5mg de Primaquina base. En blíster. Administración: oral | UAPS CIS P |  |
+|  |  | P01BC: Metanolquinolinas |  |  |  |  |
+| 428 | P01BC0100 | QUININA (clorhidrato) 300mg | TAB | Tableta de quinina (clorhidrato) 300mg. En blíster. Administración: oral | P HB HG HESP | Medicamento de lista complementaria |
+| 429 | P01BC0101 | QUININA (clorhidrato) 300mg/ml | AMP | Solución inyectable de Quinina (clorhidrato) 300mg/ml, en ampolla de 2ml, resistente a la luz. Administración: IV | HB HG HESP | Medicamento de lista complementaria |
+|  |  | P01BD: Diaminopirimidinas |  |  |  |  |
+| 430 | P01BD01 | PIRIMETAMINA 25 mg | TAB | Tableta de 25 mg de Pirimetamina. En blíster. Administración: oral | HB HG HESP |  |
+| 431 | P01BD51 | SULFADOXINA 500 mg + PIRIMETAMINA 25 mg | TAB | Tableta en combinación a dosis fija de Sulfadoxina 500mg + Pirimetamina 25mg. En blister. Administración: oral | HB HG HESP | Medicamento de lista complementaria |
+|  |  | P01BE: Artemisina y derivados |  |  |  |  |
+| 432 | P01BE03 | ARTESUNATO (anhidro) 60 mg | VIAL | Polvo estéril para reconstituir a solución inyectable de Artesunato (anhidro) 60mg. Incluye una ampolla de 1ml con bicarbonato de sodio 5% (50mg/ml) y una ampolla de 5ml de cloruro de sodio (9mg/ml). Administración: IV. | HB HG HESP | Medicamento de lista complementaria |
+|  |  | P01C: AGENTES CONTRA LA LEISHMANIASIS Y OTRAS TRIPANOSOMIASIS P01CA: Derivados del nitroimidazol |  |  |  |  |
+| 433 | P01CA0201 | BENZNIDAZOL 100 mg | TAB | Tableta de 100mg de Benznidazol. En blíster o frasco. Administración: oral | P HB HG HESP |  |
+| 434 | P01CA0200 | BENZNIDAZOL 12.5 mg | TAB | Tableta de 12.5mg de Benznidazol 12.5mg. En blíster o frasco. Administración: oral | P HB HG HESP |  |
+|  |  | P01CB: Compuestos antimoniales |  |  |  |  |
+| 435 | P01CB01 | ANTIMONIATO DE MEGLUMINA 1.5 g/5ml | AMP | Solución inyectable de 1.5g/5ml de Antimoniato de Meglumina en ampollas de 5ml. Administración: IM | P HB HG HESP |  |
+|  |  | P01CC: Derivados del nitrofurano |  |  |  |  |
+| 436 | P01CC01 | NIFURTIMOX 120 mg | TAB | Tableta de Nifurtimox 120mg, en frasco resistente a la luz con 100 tabletas. Administración: oral | P HB HG HESP |  |
+|  |  | P01CX: Otros agentes contra la leishmaniasis y la tripanosomiasis |  |  |  |  |
+| 437 | P01CX01 | PENTAMIDINA (isetionato) 200mg | TAB | Tableta de Pentamidina (isetionato) 200 o 300mg, en blíster. Administración: oral | HB HG HESP | Medicamento de lista complementaria |
+| 438 | L01XX09 | MILTEFOSINA 10mg | CAP | Cápsula de 10mg de Miltefosina. En blíster. Administración: oral | HB HG HESP | Medicamento de lista complementaria: Uso en tratamiento de Leishmaniasis visceral |
+| 439 | L01XX10 | MILTEFOSINA 50mg | CAP | Cápsula de50mg de Miltefosina. En blíster. Administración: oral | HB HG HESP | Medicamento de lista complementaria: Uso en tratamiento de Leishmaniasis visceral |
+|  |  | P02: ANTIHELMÍNTICOS P02C: ANTINEMÁTODOS P02CA: Derivados del benzimidazol |  |  |  |  |
+| 440 | P02CA0300 | ALBENDAZOL 200 mg | TAB | Tableta masticable de 200mg de Albendazol. En blíster o tira. Vía de administración: oral. | UAPS CIS P HB HG HESP |  |
+| 441 | P02CA0301 | ALBENDAZOL 200 mg/5ml | FCO | Suspensión oral, cada 5ml contiene 200mg de Albendazol, en frasco resistente a la luz de 10ml. Administración: oral. | UAPS CIS P HB HG HESP |  |
+|  |  | P02D: ANTICESTODOS P02DA: Derivados del Ácido Salicilico |  |  |  |  |
+| 442 | P02DA01 | NICLOSAMIDA 500 mg | TAB | Tableta de Niclosamida 500mg en blister o tira. Administración: oral | UAPS CIS P |  |
+|  |  | P03: ECTOPARASITICIDAS, INCLUYE ESCABICIDAS, INSECTICIDAS Y REPELENTES |  |  |  |  |
+|  |  | P03A: ECTOPARASITICIDAS, INCLUYE ESCABICIDAS P03AC: Piretrinas, incluye compuestos sintéticos |  |  |  |  |
+| 443 | P03AC0400 | PERMETRINA 1 % | FCO | Shampoo de Permetrina al 1% en frasco resistente a la luz, de 100 ml. Administración: Tópica | UAPS CIS P HB HG |  |
+| 444 | P03AC0401 | PERMETRINA 5% | TUB | Crema tópica de Permetrina al 5% en tubo de aluminio colapsable de 60g. Administración: Tópica | UAPS CIS P HB HG HESP I |  |
+|  |  | R: SISTEMA RESPIRATORIO R01: PREPARADOS DE USO NASAL R01A: DESCONGESTIVOS Y OTROS PREPARADOS NASALES PARA USO TÓPICO R01AD: Corticosteroides |  |  |  |  |
+| 445 | R01AD01 | BECLOMETASONA (dipropionato) 50mcg/disparo | FCO | Suspensión para pulverización nasal con 50mcg/disparo de Beclometasona (dipropionato) en frasco de polipropileno con válvula dosificadora y un adaptador/aplicador nasal con tapa protectora. Administración: nasal | P HB HG HESP I |  |
+|  |  | R03: AGENTES CONTRA PADECIMIENTOS OBSTRUCTIVOS DE LAS VIAS RESPIRATORIAS R03A: ADRENÉRGICOS INHALATORIOS R03AC: Agonistas selectivos de receptores beta-2 adrenérgicos |  |  |  |  |
+| 446 | R03AC0200 | SALBUTAMOL (sulfato) 100 mcg /disparo | FCO | Suspensión para inhalación de Salbutamol (sulfato) 100mcg/disparo. Envase de alumino presurizado cerrado con válvula dosificadora con 200 dosis, libre de CFC. Administración: Inhalación Oral. | UAPS CIS P HB HG HESP I |  |
+| 447 | R03AC0202 | SALBUTAMOL (sulfato) 5 mg/ml (0.5%) | FCO | Solución para nebulización de Salbutamol (sulfato) 5mg/ml equivalente a 0.5%. Frasco gotero resistente a la luz de 20 ml. Administración: Inhalación por nebulización. | UAPS CIS P HB HG HESP I |  |
+| 448 | R03AC0201 | SALBUTAMOL 2 mg/5ml | FCO | Solución oral. Cada 5ml de solución contienen 2mg de salbutamol (sulfato) (2mg/5ml). Frasco resistente a la luz de 100ml-120 ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: oral. | UAPS CIS P HB HG HESP I |  |
+|  |  | R03B: OTROS AGENTES CONTRA PADECIMIENTOS OBSTRUCTIVOS DE LAS VÍAS RESPIRATORIAS, INHALATORIOS |  |  |  |  |
+|  |  | R03BA: Glucocorticoides |  |  |  |  |
+| 449 | R03BA0100 | BECLOMETASONA (dipropionato 50) mcg/disparo | FCO | Suspensión para inhalación oral de 50mcg/disparo de Beclometasona (dipropionato) con HFA (hidrofluoroalcanos). En envase de aluminio presurizado cerrado con una válvula dosificadora conteniendo 250 dosis. Administración: Inhalación Oral. | P HB HG HESP I |  |
+| 450 | R03BA0101 | BECLOMETASONA (dipropionato) 250 mcg/disparo | FCO | Suspensión para inhalación oral de 250mcg/dosis de Beclometasona (dipropionato) con HFA (hidrofluoroalcanos). En envase de aluminio presurizado cerrado con una válvula dosificadora conteniendo 250 dosis. Administración: Inhalación Oral. | UAPS CIS P HB HG HESP I | En el caso de UAPS y CIS, para continuar tratamiento en pacientes con asma crónica persistente controlada. |
+|  |  | R03BB: Anticolinérgicos |  |  |  |  |
+| 451 | R03BB0101 | IPRATROPIO (bromuro) 250 mcg/ml | FCO | Solución para nebulización con 250mcg/ml de Ipratropio (bromuro). En frasco gotero resistente a la luz de 20ml. Administración: Inhalación por nebulización. | P HB HG HESP I | Dosis: Neonato: 0.25mcg/kg/dosis; Pre-escolar: 0.125mg-0.25 mcg/kg/dosis; Niños:0.25-0.5mcg/kg/dosis; 500mcg en personas mayores de 12 años. |
+| 452 | R03BB0100 | IPRATROPIO (bromuro) 20 mcg/disparo | FCO | Solución o suspensión para inhalación de 20mcg/disparo de Ipratropio (bromuro). Envase de aluminio presurizado cerrado con 10 ml de solución o suspensión más válvula dosificadora. Administración: Inhalación Oral. | P HB HG HESP I |  |
+|  |  | R03D: OTROS AGENTES CONTRA PADECIMIENTOS OBSTRUCTIVOS DE LAS VÍAS RESPIRATORIAS, INHALATORIAS PARA USO SISTÉMICO R03DA: Xantinas |  |  |  |  |
+| 453 | R03DA0400 | TEOFILINA (anhidra) 80mg/15 ml | FCO | Jarabe. Cada 15 ml de jarabe contienen 80mg de teofilina anhidra (80 mg/15 ml). En frasco de 120 ml, protegido de la luz. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: oral. | HB HG HESP | Medicamento de lista complementaria: Uso exclusivo para los servicios de neonatología y maternidad a nivel hospitalario. Para el tratamiento de apnea en recién nacido. |
+| 454 | R03DA0401 | TEOFILINA 250 mg | TAB | Tableta de liberación prolongada de 250mg de teofilina. En blister o Tira. Administración: oral | HESP I | Medicamento de lista complementaria: Uso exclusivo para tratamiento de tercera línea en manejo de asma bronquial. |
+| 455 | R03DA05 | AMINOFILINA 250 mg | AMP | Solución inyectable de 250mg de Aminofilina. Ampolla protegida de la luz de 10ml. Administración: IV | HESP I |  |
+|  |  | R06: ANTIHISTAMÍNICOS PARA USO SISTÉMICO R06A: ANTIHISTAMÍNICOS PARA USO SISTÉMICO R06AA: Aminoalquil éteres |  |  |  |  |
+| 456 | R06AA0201 | DIFENHIDRAMINA (clorhidrato) 10mg/ml | VIAL | Solución inyectable de 10mg/ml de Difenhidramina (clorhidrato). En vial resistente a la luz de 10ml. Administración: IV, IM. | UAPS CIS P HB HG HESP I HPSIQ | En el caso de UAPS, CIS y HPISQ, es de uso exclusivo para equipo de emergencia. |
+| 457 | R06AA0200 | DIFENHIDRAMINA 2.5mg/ml | FCO | Solución oral. Cada ml de solución contiene 2.5mg de Difenhidramina (clorhidrato). En frasco resistente a la luz de 100-120ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: oral | UAPS CIS P HB HG HESP I |  |
+| 458 | R06AA0203 | DIFENHIDRAMINA 50 mg | TAB/CAP | Tableta o cápsula de 50mg de Difenhidramina (clorhidrato). En blister o tira. Administración: oral | UAPS CIS P HB HG HESP I |  |
+|  |  | R06AX: Otros antihistamínicos para uso sistémico |  |  |  |  |
+| 459 | R06AX1300 | LORATADINA 1 mg/ml | FCO | Solución oral. Cada ml contiene 1 mg de Loratadina (1mg/ml). Frasco resistente a la luz en volumen de 100-120ml. Acompañado de medida dosificadora calibrada en escala fraccionada por ml o cc. Administración: Oral. | UAPS CIS P HB HG HESP I |  |
+| 460 | R06AX1301 | LORATADINA 10 mg | TAB | Tableta ranurada de 10mg de Loratadina. En blíster o tira. Administración: Oral | UAPS CIS P HB HG HESP I |  |
+|  |  | R07: OTROS PRODUCTOS PARA EL SISTEMA RESPIRATORIO R07A: OTROS PRODUCTOS PARA EL SISTEMA RESPIRATORIO R07AA: Surfactantes pulmonares |  |  |  |  |
+| 461 | R07AA30 | SURFACTANTE EXOGENO PULMONAR NATURAL 25mg/ml | VIAL | Suspensión intratraqueal con 25 mg de fosfolípidos (derivados de lípidos de pulmón bovino, extracto estandarizado por la adición de dipalmitoil-fosfatidil-colina (colfosceril palmitato), ácido palmitico y tripalmitina); suspendidos en una solución de cloruro de sodio 0.9%.Vial con 8ml de suspensión de surfactante exógeno pulmonar acompañado de adaptador para administración endotraqueal. Administración: Endotraqueal. | HB HG HESP | En el caso de HB y HG, que cuente con la capacidad instalada y el recurso capacitado. |
+|  |  | S: ÓRGANOS DE LOS SENTIDOS S01: OFTALMOLÓGICOS S01A: ANTIINFECCIOSOS S01AA: Antibióticos |  |  |  |  |
+| 462 | S01AA01 | CLORANFENICOL 0.5% | FCO | Solución oftálmica al 0.5% (equivalente a 5mg/ml) de Cloranfenicol. En frasco gotero de 10-15ml resistente a la luz. Administración: Oftálmica | P HB HG HESP |  |
+| 463 | S01AA10 | NATAMICINA 5% | FCO | Solución oftálmica al 5% (equivalente a 50mg/ml) de Natamicina. En frasco gotero de 10-15ml resistente a la luz. Administración: Oftálmica | HG HESP | Uso exclusivo del servicio de oftalmología |
+| 464 | S01AA11 | GENTAMICINA (sulfato) 0.3% | FCO | Solución oftálmica al 0.3% (equivalente a 3mg/ml) de Gentamicina (sulfato). En frasco gotero de 10-15ml resistente a la luz. Administración: Oftálmica | UAPS CIS P HB HG HESP |  |
+| 465 | S01AA12 | TOBRAMICINA 0.3% | FCO | Solución oftálmica al 0.3% (equivalente a 3mg/ml) de Tobramicina. En frasco gotero de 10-15ml resistente a la luz. Administración: Oftálmica | HG HESP | Uso exclusivo del servicio de oftalmología |
+| 466 | S01AA30 | OXITETRACICLINA (clorhidrato) 5mg/g + POLIMIXINA B (sulfato) 10,000UI/g | TUB | Unguento oftálmico de Oxitetraciclina (clorhidrato) equivalente a 5mg/g de Oxitetraciclina base + Polimixina B (sulfato) 10,000UI/g. En tubo de 5g con un adaptador/aplicador. Administración: Oftálmica | UAPS CIS P HB HG HESP |  |
+|  |  | S01AD: Antivirales |  |  |  |  |
+| 467 | S01AD03 | ACICLOVIR 3% | TUB | Ungüento oftálmico al 3% (equivalente a 30mg/ml) de Aciclovir. En tubo de 5g con un adaptador/aplicador. Administración: Oftálmica | UAPS CIS P HB HG HESP I | Uso exclusivo cuando se sospecha conjuntivitis por Herpes. |
+|  |  | S01AE: Fluoroquinolonas |  |  |  |  |
+
+2
+
+| 468 | S01AE07 | MOXIFLOXACINA 0.5% | FCO | Solución oftálmica al 0.5% (equivalente a 5mg/ml) de Moxifloxacina. En frasco gotero de 10-15ml resistente a la luz. Administración: Oftálmica | HG HESP | Uso exclusivo del servicio de oftalmología |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | S01B: AGENTES ANTIINFLAMATORIOS S01BA: Corticosteroides, monodrogas |  |  |  |  |
+| 469 | S01BA07 | FLUOROMETOLONA 0.1% | FCO | Solución oftálmica al 0.1% (equivalente a 1mg/ml) de Fluorometolona. En frasco gotero de 10-15ml resistente a la luz. Administración: Oftálmica | HG HESP | Uso exclusivo del servicio de oftalmología |
+|  |  | S01C: AGENTES ANTIINFLAMATORIOS Y ANTIINFECCIOSOS EN COMBINACIÓN S01CA: Corticosteriodes y antiinfeccioso, en combinación |  |  |  |  |
+| 470 | S01CA08 | METILPREDNISOLONA (acetato) 0.5% | FCO | Solución oftálmica al 0.5% (equivalente a 5mg/ml) de Metilprednisolona (acetato). En frasco gotero de 10-15ml resistente a la luz. Administración: Oftálmica | HG HESP | Uso exclusivo del servicio de oftalmología |
+|  |  | S01E: PREPARADOS CONTRA EL GLAUCOMA Y MIÓTICOS S01EC: Inhibidores de la anhidrasa carbónica |  |  |  |  |
+| 471 | S01EC01 | ACETAZOLAMIDA 250mg | TAB | Tableta ranurada de 250mg de Acetazolamida. En blister o tira. Administración: oral. | HG HESP | Uso exclusivo del servicio de oftalmología |
+|  |  | S01ED: Agentes betabloqueantes |  |  |  |  |
+| 472 | S01ED01 | TIMOLOL (maleato) 0.5% | FCO | Solución oftálmica al 0.5% (equivalente a 5mg/ml) de Timolol (maleato). En frasco gotero resistente a la luz. Administración: Oftálmica | HG HESP | Uso exclusivo del servicio de oftalmología |
+|  |  | S01EE: Análogos de las Prostaglandinas |  |  |  |  |
+| 473 | S01EE01 | LATANOPROST 0.005% | FCO | Solución oftálmica al 0.005% (equivalente a 50mcg/ml) de Latanoprost. En frasco gotero de 10-15ml resistente a la luz. Administración: Oftálmica. | HG HESP | Uso exclusivo del servicio de oftalmología |
+|  |  | S01F: MIDRIÁTICOS Y CICLOPLÉJICOS S01FA: Anticolinérgicos |  |  |  |  |
+| 474 | S01FA01 | ATROPINA 1% | FCO | Solución oftálmica al 1% (equivalente a 10mg/ml) de atropina. En frasco gotero de 10-15ml resistente a la luz. Administración: Oftálmica | HG HESP | Uso exclusivo del servicio de oftalmología |
+| 475 | S01FA06 | TROPICAMIDA 1% | FCO | Solución oftálmica al 1% (equivalente a 10mg/ml) de Tropicamida. En frasco gotero de 10-15ml resistente a la luz. Administración: Oftálmica | HG HESP | Uso exclusivo del servicio de oftalmología |
+|  |  | S01G: DESCONGESTIVOS Y ANTIALÉRGICOS S01GA: Simpaticomiméticos usados como descongestivos |  |  |  |  |
+| 476 | S01GA01 | NAFAZOLINA 0.1% | FCO | Solución oftálmica al 0.1% (equivalente a 1mg/ml) de Nafazolina. En frasco gotero de 10-15ml resistente a la luz. Administración: Oftálmica | HG HESP | Uso exclusivo del servicio de oftalmología |
+|  |  | S01GX: Otros antialérgicos |  |  |  |  |
+| 477 | S01GX07 | AZELASTINA (clorhidrato) 0.05% | FCO | Solución oftálmica al 0.05% (equivalente a 0.5 mg/ml) de azelastina (clorhidrato). En frasco gotero de 10-15ml resistente a la luz. Administración: Oftálmica | HG HESP | Medicamento de lista complementaria: Uso exclusivo del servicio de oftalmología |
+|  |  | S01H: ANESTÉSICOS LOCALES S01HA: Anestésicos locales |  |  |  |  |
+| 478 | S01HA03 | TETRACAINA 0.5% | FCO | Solución oftálmica al 0.5% (equivalente a 5mg/ml) de Tetracaína. En frasco gotero de 10-15ml resistente a la luz. Administración: Oftálmica | HG HESP | Uso exclusivo del servicio de oftalmología |
+|  |  | S01X: OTROS OFTALMOLÓGICOS S01XA: Otros oftalmológicos |  |  |  |  |
+| 479 | S01XA18 | CICLOSPORINA 0.1% | FCO | Solución oftálmica al 0.1% (equivalente a 1mg/ml) de ciclosporina. En frasco gotero de 10-15ml resistente a la luz. Administración: Oftálmica | HG HESP | Uso exclusivo del servicio de oftalmología |
+| 480 | S01XA20 | METILCELULOSA 0.5% | FCO | Solución oftálmica al 0.5% (equivalente a B5mg/ml) de metilcelulosa. En frasco gotero de 10-15ml resistente a la luz. Administración: Oftálmica | HG HESP | Uso exclusivo del servicio de oftalmología |
+|  |  | V: VARIOS V03: TODO EL RESTO DE LOS PRODUCTOS TERAPÉUTICOS V03A: TODO EL RESTO DE LOS PRODUCTOS TERAPÉUTICOS V03AB: Antídotos |  |  |  |  |
+| 481 | V03AB14 | PROTAMINA (sulfato) 10 mg/ml (1000 U.I./ml) | AMP | Solución inyectable de 10mg/ml (equivalente a 1,000UI/ml) de Protamina (sulfato). Ampolla de 5ml. Administración: IV | HB HG HESP I |  |
+| 482 | V03AB15 | NALOXONA (clorhidrato) 0.4 mg/ml | AMP | Solución inyectable de Naloxona (clorhidrato) 0.4mg/ml en ampolla protegida de la luz, de 1ml. Administración: IM, IV, SC | HB HG HESP I HPSIQ | En el caso de HPISQ, es de uso exclusivo para equipo de emergencia. |
+| 483 | V03AB23 | ACETILCISTEÍNA 100mg/ml | AMP | Solución inyectable de 100mg/ml de acetil cisteína en ampolla de 3ml. Administración: parenteral | P HB HG HESP I |  |
+| 484 | V03AB25 | FLUMAZENIL 0.1mg/ml | AMP | Solución inyectable de 0.1mg/ml de Flumazenil, en ampolla de 5ml. Administración: IV | P HB HG HESP I HPSIQ | En el caso de HPISQ, es de uso exclusivo para equipo de emergencia. |
+|  |  | V03AF: Agentes detoxificantes para tratamientos antineoplásicos |  |  |  |  |
+| 485 | V03AF01 | MESNA (mercapto sulfonato de sodio) 100 mg/ml | AMP | Solución inyectable con 100mg/ml de Mesna (equivalente a 400mg/4ml). Ampolla de 4ml. Administración: IV. | HESP |  |
+| 486 | V03AF0300 | FOLINATO DE CALCIO 15 mg (Leucovorina cálcica) | TAB | Tableta de15mg de Folinato de calcio. En blíster. Administración: oral | HESP |  |
+| 487 | V03AF0301 | FOLINATO DE CALCIO 50mg (Leucovorina cálcica) | VIAL | Polvo estéril para reconstituir a solución inyectable o Solución inyectable de Folinato de calcio 50mg. En vial protegido de la luz. Administración: IV, IM | HESP |  |
+|  |  | V04: AGENTES DIAGNÓSTICOS V04C: OTROS AGENTES DIAGNÓSTICOS V04CF: Agentes para el diagnóstico de la tuberculosis |  |  |  |  |
+| 488 | V04CF01 | TUBERCULINA PPD (Derivado Proteico purificado) | VIAL | Solución inyectable de Tuberculina PPD (Derivado Proteico Purificado) 2 Unidades de Tuberculina (UT)/0,1 ml. | HESP I |  |
+|  |  | V07: TODO EL RESTO DE LOS PRODUCTOS NO TERAPÉUTICOS V07A: TODO EL RESTO DE LOS PRODUCTOS NO TERAPÉUTICOS V07AB: Agentes solventes y diluyentes, incluye Soluciones para irrigación |  |  |  |  |
+| 489 | V07AB0000 | AGUA DESTILADA 10 ml | VIAL | Solución inyectable de agua destilada en vial de 10ml. Vía de administración: parenteral | UAPS CIS P HB HG HESP I HPSIQ |  |
+| 490 | V07AB0001 | AGUA DESTILADA 500 ml | VIAL/BOL | Solución inyectable de agua destilada, en bolsa de 500ml. Administración parenteral | P HB HG HESP I |  |
+|  |  | V07AV: Desinfectantes técnicos |  |  |  |  |
+| 491 | V07AV0000 | ÁCIDO TRICLOROACÉTICO 80 al 90% | FCO | Solución para uso externo de ácido tricloroacético al 80 - 90% en frasco. Administración: | P HB HG HESP |  |
+| 492 | V07AV0001 | GEL LUBRICANTE ESTERIL | TUB | Gel lubricante estéril en tubo de 100 g. Administración: tópica. | UAPS CIS P HB HG HESP I HPSIQ |  |
+|  |  | V08: MEDIOS DE CONTRASTE V08A: MEDIOS DE CONTRASTE PARA RAYOS-X, IODADOS V08AB: Medios de contraste para rayos-X de baja osmolaridad, hidrosolubles y nefrotrópicos |  |  |  |  |
+| 493 | V08AB02 | IOHEXOL | VIAL | Solución inyectable. Cada ml de solución inyectable contiene 647-755 mg de lohexol, equivalentes a 300mg/ml-350mg/ml de yodo. En vial de 50-200ml. Administración: parenteral. | HESP I |  |
+| 494 | V08AB04 | IOPAMIDOL | VIAL | Solución inyectable. Cada ml de solución inyectable contiene 612mg de lopamidol, equivalentes a 300mg/ml de yodo. En vial con 20-50ml. Administración: parenteral. | HESP I |  |
+|  |  | V08B: MEDIOS DE CONTRASTE PARA RAYOS-X, NO IODADOS V08BA: Medios de contraste para rayos-X que contienen sulfato de bario |  |  |  |  |
+| 495 | V08BA01 | BARIO (sulfato) + EFERVESCENTE | FCO | Polvo para suspensión de 340g equivalentes a 337.18 g de Bario (sulfato) + sobre de 4g de granulado efervescente compuesto por Bicarbonato de Sodio 2.21g, Ácido Cítrico 1.53g y Simeticona 0.04g. Uso: para series gastroduodenales. | HESP I |  |
+| 496 | V08BA0200 | BARIO (sulfato) | BD | Polvo micronizado para suspensión. Balde de 25 libras. Uso: para fluoroscopia. | HESP I |  |
+| 497 | V08BA0201 | BARIO (sulfato) | VIAL | Polvo para suspensión rectal de 400 hasta 570 g de Bario (sulfato). En Set para colon por enema, con cánula de balón. | HESP I |  |
 
 TERCERO: ORDENAR QUE SURTAN LOS EFECTOS LEGALES CORRESPONDIENTES, LAS MODIFICACIONES EFECTUADAS AL “LISTADO NACIONAL DE MEDICAMENTOS ESENCIALES” DE LA SECRETARIA DE SALUD (ACUERDO MINISTERIAL 300) QUE APARECEN EN EL PRESENTE ACUERDO.
 
@@ -1436,47 +874,7 @@ San Pedro Sula, Cortés, 31 de marzo del 2017.
 
 RENÁN ANTONIO PÉREZ VALLE SECRETARIO ADJUNTO
 
-2 M. 2017 No. 34,327
-
-AVISO DE CANCELACIÓN Y REPOSICIÓN DE TÍTULO VALOR
-
-La infrascrita, Secretaria del Juzgado de Letras Civil de la Sección Judicial de San Pedro Sula, departamento de Cortés, al público en general y para efectos de la Ley establecidos en el artículo 634 párrafo tercero y 640 del Código de Comercio, HACE SABER: Que en este Juzgado en fecha nueve (9) de enero del año dos mil diecisiete (2017) la abogada MAYRA ARGENTINA MEJÍA PARADA en su condición de Apoderada Judicial de la Sociedad Mercantil denominada MERCADERIA MUNDIALES, S. de R. L. de C.V.,1 presentó Solicitud para la Cancelación y Reposición de Títulos Valores consistente en: Un Certificado de Depósito a Plazo fijo número 2802000018 por el valor de Un Millón Veinte Mil Lempiras Exactos (L1,020,000.00) emitido por BANCO HONDUREÑO DEL CAFÉ, S.A., debiendo dicha Institución Bancaria proceder a Cancelar y Reponer el Título Valor antes mencionado.
-
-San Pedro Sula, Cortés 27 de marzo del 2017 RENE ELISABETH MARTÍNEZ RODRÍGUEZ SECRETARIA JUZGADO DE LETRAS CIVIL 2 M. 2017 La EMPRESA NACIONAL DE ARTES GRÁFICAS le ofrece los siguientes Servicios:
-
-LIBROS FOLLETOS TRIFOLIOS FORMAS CONTINUAS AFICHES FACTURAS TARJETAS DE PRESENTACIÓN CARÁTULAS DE ESCRITURAS CALENDARIOS EMPASTES DE LIBROS REVISTAS.
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 2 DE MAYO DEL 2017 No. 34,327 Avance Próxima Edición
-
-\1) ACUERDA: Modificar parcialmente el ordinal PRIMERO ¡Pronto tendremos! del Acuerdo N”040-2017 de fecha 29 de marzo del 2017, A) Suplemento Corte Suprema de Justicia. el cual deberá leerse de la siguiente forma:
-
-CENTROS DE DISTRIBUCIÓN:
-
-LA CEIBA SAN PEDRO SULA CHOLUTECA
-
-La Ceiba, Atlántida, barrio Solares Nuevos, Ave. | Salida a Puerto Cortés, Centro Comercial, “Los | Choluteca, Choluteca, barrio La Esperanza, calle, Colón, edificio Pina, 2a. planta, Aptos. A-8 y A-9, | Castaños”. Teléfono: 25519910. barrio La Esperanza, calle, principal, costado Tel.: 443-4484 Oeste, del Campo AGACH, Tel.: 782-0881 La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus clientes el servicio en versión digital a nivel nacional e internacional en su página web www. lagaceta.hn Para mayor información llamar al Tel.: 2230-1339 o al correo: gacetadigitalhn(Vgmail. com Contamos con:
-
-1. Suscripción por seis meses Lps. 1,000.00
-
-2. Suscripción por 1 año Lps. 2,000.00
-
-3. Servicio de consulta en línea.
-
-El Diario Oficial_La Gaceta circula de lunes a sábado Tels.: 2230-6767, 2230-1120, 2291-0357 y 2291-0359 Suscripciones:
-
-Nombre:
-
-Dirección:
-
-Teléfono:
-
-Empresa:
-
-Dirección Oficina:
-
-Teléfono Oficina:
-
-Remita sus datos a: Empresa Nacional de Artes Gráficas precio unitario: Lps. 15.00 Suscripción Lps. 2,000.00 anual, seis meses Lps. 1,000.00 Empresa Nacional de Artes Gráficas (E.N.A.G.) PBX: 2230-3026. Colonia Miraflores Sur, Centro Cívico Gubernamental EA
+2 M. 2017
 
 ## Fuente
 

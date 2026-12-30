@@ -7,10 +7,10 @@ paginas_seccion_b: 32
 actos: 3
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250924-36950/download"
 url_detalle: "https://enag.gob.hn/index.php/gaceta-digital/2025/septiembre/20250924-36950"
-extraido: "2026-12-28"
-cotejo: "pendiente"
-cotejo_detalle: "Hay texto cuyo encabezado de acto no se reconoció; está completo en «Otros actos». Texto corregido según el PDF: 2 notas de acto, 438 palabras recuperadas. Pendiente: el número o la fecha no se pudieron confirmar con la portada."
-cotejo_fecha: "2026-12-28"
+extraido: "2026-12-30"
+cotejo: "corregida"
+cotejo_detalle: "Número y fecha confirmados a la vista en la portada (imprime «M. 36,950»). Texto corregido según el PDF: 3 notas de acto, 0 palabras recuperadas."
+cotejo_fecha: "2026-12-30"
 ---
 <!-- portal:inicio -->
 # La Gaceta No. 36950 del 2025-09-24
@@ -25,7 +25,7 @@ cotejo_fecha: "2026-12-28"
 
 ## Actos de la Sección A
 
-- [[11 Normativa/Otros actos/2025/Otros actos (Gaceta 36950)|Otros actos]] (A. 1 - 3)
+- [[11 Normativa/Acuerdos/2025/Acuerdo ADUANAS-DE-075-2025 (Gaceta 36950)|ACUERDO NÚMERO: ADUANAS-DE-075-2025]] (A. 1 - 3)
 - [[11 Normativa/Acuerdos/2025/Acuerdo 2514-SE-2025 (Gaceta 36950)|ACUERDO No. 2514-SE-2025]] (A. 4 - 52)
 - [[11 Normativa/Acuerdos/2025/Acuerdo 49-2025 (Gaceta 36950)|CERTIFICACIÓN, ACUERDO No. 49-2025]] (A. 53 - 60)
 

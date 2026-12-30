@@ -6,12 +6,12 @@ titulo: "ACUERDO NÚMERO 1512"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32653
 gaceta_fecha: "2011-10-27"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32653 (2011-10-27) - Renuncia de coordinadora de la UAP +5|La Gaceta 32653]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32653 (2011-10-27) - Renuncia de coordinadora de la UAP +9|La Gaceta 32653]]"
 paginas: "A. 3"
 sumario: "SECRETARÍA DE FINANZASACUERDOS NÚMEROS 1472, 1331, 1487,1512, 1462,1446-2011, 1471-2011,1190,1226 y 1470-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111027-32653/download"
-extraido: "2026-12-28"
-huella: "d4c0497abd0b933a"
+extraido: "2026-12-30"
+huella: "1a43c372ee8d8cb1"
 aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---
 <!-- portal:inicio -->
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Acuerdo |
 | Número | 1512 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32653 (2011-10-27) - Renuncia de coordinadora de la UAP +5\|La Gaceta 32653]] del 2011-10-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32653 (2011-10-27) - Renuncia de coordinadora de la UAP +9\|La Gaceta 32653]] del 2011-10-27 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | SECRETARÍA DE FINANZASACUERDOS NÚMEROS 1472, 1331, 1487,1512, 1462,1446-2011, 1471-2011,1190,1226 y 1470-2011. |
 
@@ -57,8 +57,6 @@ COMUNÍQUESE Y PUBLÍQUESE.
 CARLOS MANUEL BORJAS CASTEJÓN SECRETARIO DE ESTADO, POR LEY CARLOS ROBERTO MIDENCE RIVERA SECRETARIO GENERAL
 
 ACUERDO DE DELEGACIÓN 1459
-
-_______
 
 ## Fuente
 

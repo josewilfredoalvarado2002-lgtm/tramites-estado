@@ -7,10 +7,10 @@ paginas_seccion_b: 28
 actos: 1
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140429-33414/download"
 url_detalle: "https://enag.gob.hn/index.php/gaceta-digital/2014/abril/20140429-33414"
-extraido: "2026-12-28"
-cotejo: "pendiente"
-cotejo_detalle: "Texto corregido según el PDF: 1 notas de acto, 96 palabras recuperadas. Pendiente: el número o la fecha no se pudieron confirmar con la portada; 6 palabras del PDF no quedaron asignadas a ningún acto."
-cotejo_fecha: "2026-12-28"
+extraido: "2026-12-30"
+cotejo: "corregida"
+cotejo_detalle: "La portada dice 33414 del martes 29 de abril de 2014; las páginas interiores imprimen «33,415» y «30 de abril». Texto corregido según el PDF: 1 notas de acto, 14 palabras recuperadas."
+cotejo_fecha: "2026-12-30"
 ---
 <!-- portal:inicio -->
 # La Gaceta No. 33414 del 2014-04-29

@@ -2,10 +2,12 @@
 import os
 import sys
 import unittest
+from unittest import mock
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(AQUI))
 
+from gaceta import extraer as E  # noqa: E402
 from gaceta.listado import parsear_ediciones, tamano_mb, url_mes  # noqa: E402
 
 
@@ -17,11 +19,21 @@ class IndiceDeLaGaceta(unittest.TestCase):
         e = d["ediciones"][0]
         self.assertEqual((e["fecha"], e["numero"]), ("2026-10-01", 37260))
         self.assertEqual(e["descarga"], "https://enag.gob.hn/index.php/gaceta-digital/20261001-37260/download")
+        self.assertEqual(e["ver"], "https://enag.gob.hn/index.php/gaceta-digital/20261001-37260/viewdocument/4912")
         self.assertEqual(e["tamano"], "3.42 MB")
         self.assertEqual(e["fecha_creacion"], "01-10-2026")
         self.assertEqual(e["sumario"][0], "PODER EJECUTIVO")
         self.assertIn("Sección B", e["sumario"][-1])
         self.assertEqual(d["siguientes"], [5, 10])
+
+    def test_bajar_usa_ver_si_descarga_pide_sesion(self):
+        ed = {"descarga": "https://enag.gob.hn/a/download", "ver": "https://enag.gob.hn/a/viewdocument/1"}
+        respuestas = {ed["descarga"]: b"<html>Iniciar sesion</html>", ed["ver"]: b"%PDF-1.7 ..."}
+        with mock.patch.object(E, "pedir", lambda u, **k: respuestas[u]):
+            nueva, pdf = E.bajar(ed, 200)
+            self.assertEqual((nueva["descarga"], pdf[:4]), (ed["ver"], b"%PDF"))
+            with self.assertRaises(ValueError):
+                E.bajar({**ed, "ver": None}, 200)
 
     def test_utilidades(self):
         self.assertEqual(tamano_mb("3.42 MB"), 3.42)

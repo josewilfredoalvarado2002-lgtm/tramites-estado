@@ -10,7 +10,7 @@ gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32636 (2011-10-05) - Reglamento
 paginas: "A. 5"
 sumario: "Acuerdo No. 34-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111005-32636/download"
-extraido: "2026-12-28"
+extraido: "2026-12-30"
 huella: "1bdea34bcfa4162a"
 aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---

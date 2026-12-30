@@ -1676,20 +1676,22 @@
    "version": 2
   },
   "32509": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 5,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2011-05-07",
-   "notas": [],
-   "paginas": 9,
-   "paginas_a": 9,
+   "notas": [
+    "11 Normativa/Acuerdos/2011/Acuerdo 39-2010 (Gaceta 32509).md",
+    "11 Normativa/Acuerdos/2011/Acuerdo 40-2010 (Gaceta 32509).md",
+    "11 Normativa/Acuerdos/2011/Acuerdo 42-2010 (Gaceta 32509).md",
+    "11 Normativa/Acuerdos/2011/Acuerdo 43-2010 (Gaceta 32509).md",
+    "11 Normativa/Acuerdos/2011/Acuerdo 47-2010 (Gaceta 32509).md"
+   ],
+   "paginas": 4,
+   "paginas_a": 4,
    "paginas_sin_texto": 0,
-   "pdf_de_otra": {
-    "fecha": "2011-05-06",
-    "numero": 32508
-   },
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2011/La Gaceta 32509 (2011-05-07) - Enlace repetido del portal.md",
+   "ruta": "11 Normativa/La Gaceta/2011/La Gaceta 32509 (2011-05-07) - Dispensas de edictos matrimoniales (5).md",
    "tamano": "94.49 KB",
    "version": 2
   },
@@ -3464,7 +3466,7 @@
   },
   "32636": {
    "actos": 3,
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2011-10-05",
    "notas": [
@@ -3681,7 +3683,7 @@
   },
   "32649": {
    "actos": 4,
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2011-10-22",
    "notas": [
@@ -3758,16 +3760,20 @@
    "version": 2
   },
   "32653": {
-   "actos": 6,
-   "cotejo": "pendiente",
+   "actos": 10,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2011-10-27",
    "notas": [
     "11 Normativa/Acuerdos/2011/Acuerdo 1472 (Gaceta 32653).md",
+    "11 Normativa/Acuerdos/2011/Acuerdo 1331 (Gaceta 32653).md",
     "11 Normativa/Acuerdos/2011/Acuerdo 1487 (Gaceta 32653).md",
     "11 Normativa/Acuerdos/2011/Acuerdo 1512 (Gaceta 32653).md",
     "11 Normativa/Acuerdos/2011/Acuerdo 1462 (Gaceta 32653).md",
     "11 Normativa/Acuerdos/2011/Acuerdo 1446-2011 (Gaceta 32653).md",
+    "11 Normativa/Acuerdos/2011/Acuerdo 1471-2011 (Gaceta 32653).md",
+    "11 Normativa/Acuerdos/2011/Acuerdo 1190 (Gaceta 32653).md",
+    "11 Normativa/Acuerdos/2011/Acuerdo 1226 (Gaceta 32653).md",
     "11 Normativa/Acuerdos/2011/Acuerdo 1470-2011 (Gaceta 32653).md"
    ],
    "ocr": 2,
@@ -3775,7 +3781,7 @@
    "paginas_a": 8,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2011/La Gaceta 32653 (2011-10-27) - Renuncia de coordinadora de la UAP +5.md",
+   "ruta": "11 Normativa/La Gaceta/2011/La Gaceta 32653 (2011-10-27) - Renuncia de coordinadora de la UAP +9.md",
    "tamano": "2.45 MB",
    "version": 2
   },
@@ -5271,19 +5277,18 @@
   },
   "32736": {
    "actos": 2,
-   "cotejo": "pendiente",
-   "extraido": "2026-11-15",
+   "extraido": "2026-12-30",
    "fecha": "2012-02-01",
    "notas": [
-    "11 Normativa/Acuerdos/2012/Acuerdo 090-2012 (Gaceta 32736).md",
-    "11 Normativa/Acuerdos/2012/Acuerdo 269 (Gaceta 32736).md"
+    "11 Normativa/Acuerdos/2012/Acuerdo 911-2011 (Gaceta 32736).md",
+    "11 Normativa/Acuerdos/2012/Acuerdo 1448-11 (Gaceta 32736).md"
    ],
    "paginas": 4,
    "paginas_a": 4,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2012/La Gaceta 32736 (2012-02-01) - Emisión de bonos 2012 +1.md",
-   "tamano": "139.88 KB",
+   "ruta": "11 Normativa/La Gaceta/2012/La Gaceta 32736 (2012-02-01) - Arrendamiento de terreno para camarón +1.md",
+   "tamano": "141.51 KB",
    "version": 2
   },
   "32737": {
@@ -5640,16 +5645,19 @@
    "version": 2
   },
   "32761": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 2,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
-   "fecha": "2013-03-01",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "fecha": "2012-03-01",
+   "notas": [
+    "11 Normativa/Decretos/2012/Decreto 250-2011 (Gaceta 32761).md",
+    "11 Normativa/Otros actos/2012/Otros actos (Gaceta 32761).md"
+   ],
+   "paginas": 4,
+   "paginas_a": 4,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2013/La Gaceta 32761 (2013-03-01) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2012/La Gaceta 32761 (2012-03-01) - Reparación del puente Selguapa, CA-5 +1.md",
    "tamano": "127.44 KB",
    "version": 2
   },
@@ -6117,6 +6125,23 @@
    "tamano": "122.46 KB",
    "version": 2
   },
+  "32789": {
+   "actos": 2,
+   "cotejo": "corregida",
+   "extraido": "2026-11-15",
+   "fecha": "2012-04-02",
+   "notas": [
+    "11 Normativa/Acuerdos/2012/Acuerdo 090-2012 (Gaceta 32789).md",
+    "11 Normativa/Acuerdos/2012/Acuerdo 269 (Gaceta 32789).md"
+   ],
+   "paginas": 4,
+   "paginas_a": 4,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2012/La Gaceta 32789 (2012-04-02) - Emisión de bonos 2012 +1.md",
+   "tamano": "139.88 KB",
+   "version": 2
+  },
   "32790": {
    "actos": 7,
    "extraido": "2026-11-15",
@@ -6458,16 +6483,21 @@
    "version": 2
   },
   "32809": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 4,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2012-05-02",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Acuerdos/2012/Acuerdo 009-SJDDHH-2012 (Gaceta 32809).md",
+    "11 Normativa/Acuerdos/2012/Acuerdo 010-SJDDHH-2012 (Gaceta 32809).md",
+    "11 Normativa/Acuerdos/2012/Acuerdo 011-SJDDHH-2012 (Gaceta 32809).md",
+    "11 Normativa/Acuerdos/2012/Acuerdo 002-2012 (Gaceta 32809).md"
+   ],
+   "paginas": 16,
+   "paginas_a": 16,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2012/La Gaceta 32809 (2012-05-02) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2012/La Gaceta 32809 (2012-05-02) - Normas de Personal de PRONADERS +3.md",
    "tamano": "174.5 KB",
    "version": 2
   },
@@ -10999,7 +11029,7 @@
   },
   "33071": {
    "actos": 2,
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2013-03-09",
    "notas": [
@@ -14890,16 +14920,20 @@
    "version": 2
   },
   "33305": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 3,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2013-12-16",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Acuerdos/2013/Acuerdo 638-SRH-2013 (Gaceta 33305).md",
+    "11 Normativa/Acuerdos/2013/Acuerdo 758-13 (Gaceta 33305).md",
+    "11 Normativa/Acuerdos/2013/Acuerdo 13-2013 (Gaceta 33305).md"
+   ],
+   "paginas": 100,
+   "paginas_a": 100,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2013/La Gaceta 33305 (2013-12-16) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2013/La Gaceta 33305 (2013-12-16) - Declaratoria de Elecciones Generales 2013 +2.md",
    "tamano": "473.33 KB",
    "version": 2
   },
@@ -15176,16 +15210,20 @@
    "version": 2
   },
   "33322": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 3,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2014-01-07",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Acuerdos/2014/Acuerdo 92-2013 (Gaceta 33322).md",
+    "11 Normativa/Acuerdos/2014/Acuerdo 115-A-2013 (Gaceta 33322).md",
+    "11 Normativa/Acuerdos/2014/Acuerdo 115-B-2013 (Gaceta 33322).md"
+   ],
+   "paginas": 4,
+   "paginas_a": 4,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2014/La Gaceta 33322 (2014-01-07) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2014/La Gaceta 33322 (2014-01-07) - Nombramientos y cancelaciones (3).md",
    "tamano": "152.79 KB",
    "version": 2
   },
@@ -16713,7 +16751,7 @@
   },
   "33414": {
    "actos": 1,
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2014-04-29",
    "notas": [
@@ -17082,7 +17120,7 @@
   },
   "33435": {
    "actos": 2,
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2014-05-24",
    "notas": [
@@ -19455,44 +19493,50 @@
    "version": 2
   },
   "33570": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 1,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2014-11-01",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Otros actos/2014/Otros actos (Gaceta 33570).md"
+   ],
+   "paginas": 20,
+   "paginas_a": 8,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2014/La Gaceta 33570 (2014-11-01) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2014/La Gaceta 33570 (2014-11-01) - Personalidad jurídica de la CCICHCA.md",
    "tamano": "463.29 KB",
    "version": 2
   },
   "33571": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 1,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2014-11-03",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Certificaciones/2014/Certificación (Gaceta 33571).md"
+   ],
+   "paginas": 32,
+   "paginas_a": 4,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2014/La Gaceta 33571 (2014-11-03) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2014/La Gaceta 33571 (2014-11-03) - Personalidad agua El Limón, Yoro.md",
    "tamano": "7.15 MB",
    "version": 2
   },
   "33572": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 1,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2014-11-04",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Certificaciones/2014/Certificación (Gaceta 33572).md"
+   ],
+   "paginas": 28,
+   "paginas_a": 4,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2014/La Gaceta 33572 (2014-11-04) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2014/La Gaceta 33572 (2014-11-04) - Personalidad agua San José, El Negrito.md",
    "tamano": "2.13 MB",
    "version": 2
   },
@@ -21168,21 +21212,20 @@
    "version": 2
   },
   "33668": {
-   "actos": 4,
-   "cotejo": "pendiente",
+   "actos": 3,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2015-02-26",
    "notas": [
-    "11 Normativa/Otros actos/2015/Otros actos (Gaceta 33668).md",
-    "11 Normativa/Acuerdos/2015/Acuerdo 066 (Gaceta 33668).md",
     "11 Normativa/Acuerdos/2015/Acuerdo 063-2015 (Gaceta 33668).md",
+    "11 Normativa/Acuerdos/2015/Acuerdo 066 (Gaceta 33668).md",
     "11 Normativa/Acuerdos/2015/Acuerdo 689-2014 (Gaceta 33668).md"
    ],
    "paginas": 28,
    "paginas_a": 4,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2015/La Gaceta 33668 (2015-02-26) - Delegaciones de Finanzas +3.md",
+   "ruta": "11 Normativa/La Gaceta/2015/La Gaceta 33668 (2015-02-26) - Delegaciones de Finanzas +2.md",
    "tamano": "1.71 MB",
    "version": 2
   },
@@ -22276,16 +22319,24 @@
    "version": 2
   },
   "33744": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 7,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2015-06-01",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Acuerdos/2015/Acuerdo 161-2015 (Gaceta 33744).md",
+    "11 Normativa/Acuerdos/2015/Acuerdo 168-2015 (Gaceta 33744).md",
+    "11 Normativa/Acuerdos/2015/Acuerdo 171-2015 (Gaceta 33744).md",
+    "11 Normativa/Acuerdos/2015/Acuerdo 172-2015 (Gaceta 33744).md",
+    "11 Normativa/Acuerdos/2015/Acuerdo 301-2015 (Gaceta 33744).md",
+    "11 Normativa/Acuerdos/2015/Acuerdo 244-2015 (Gaceta 33744).md",
+    "11 Normativa/Acuerdos/2015/Acuerdo 246 (Gaceta 33744).md"
+   ],
+   "paginas": 20,
+   "paginas_a": 8,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2015/La Gaceta 33744 (2015-06-01) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2015/La Gaceta 33744 (2015-06-01) - Nombramiento de regidores municipales +6.md",
    "tamano": "789.3 KB",
    "version": 2
   },
@@ -23155,16 +23206,18 @@
    "version": 2
   },
   "33797": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 1,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2015-08-01",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Decretos/2015/Decreto 22-2015 (Gaceta 33797).md"
+   ],
+   "paginas": 32,
+   "paginas_a": 4,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2015/La Gaceta 33797 (2015-08-01) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2015/La Gaceta 33797 (2015-08-01) - Reforma Código Procesal Penal, testigos.md",
    "tamano": "532.57 KB",
    "version": 2
   },
@@ -23682,16 +23735,18 @@
    "version": 2
   },
   "33833": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 1,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2015-09-12",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Decretos/2015/Decreto 49-2015 (Gaceta 33833).md"
+   ],
+   "paginas": 56,
+   "paginas_a": 48,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2015/La Gaceta 33833 (2015-09-12) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2015/La Gaceta 33833 (2015-09-12) - Contrato 040-2011 de energía, Trujillo.md",
    "tamano": "846.04 KB",
    "version": 2
   },
@@ -26156,19 +26211,23 @@
    "version": 2
   },
   "33964": {
-   "actos": 1,
-   "cotejo": "pendiente",
+   "actos": 5,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2016-02-19",
    "notas": [
-    "11 Normativa/Otros actos/2016/Otros actos (Gaceta 33964).md"
+    "11 Normativa/Acuerdos/2016/Acuerdo 128-A-2014 (Gaceta 33964).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 317-A-2014 (Gaceta 33964).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 10-2015 (Gaceta 33964).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 649-15 (Gaceta 33964).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 08-2016 (Gaceta 33964).md"
    ],
    "ocr": 4,
    "paginas": 44,
    "paginas_a": 4,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2016/La Gaceta 33964 (2016-02-19) - Conmemoración del Diario La Gaceta.md",
+   "ruta": "11 Normativa/La Gaceta/2016/La Gaceta 33964 (2016-02-19) - Renuncia de Secretario de Gobernación +4.md",
    "tamano": "2.49 MB",
    "version": 2
   },
@@ -28062,19 +28121,35 @@
    "version": 2
   },
   "34070": {
-   "actos": 1,
-   "cotejo": "pendiente",
+   "actos": 17,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2016-06-27",
    "notas": [
-    "11 Normativa/Otros actos/2016/Otros actos (Gaceta 34070).md"
+    "11 Normativa/Acuerdos/2016/Acuerdo 21-2016 (Gaceta 34070).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 22-2016 (Gaceta 34070).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 23-2016 (Gaceta 34070).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 29-D-2016 (Gaceta 34070).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 29-E-2016 (Gaceta 34070).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 29-G-2016 (Gaceta 34070).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 29-H-2016 (Gaceta 34070).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 38-A-2016 (Gaceta 34070).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 38-B-2016 (Gaceta 34070).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 38-C-2016 (Gaceta 34070).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 40-2016 (Gaceta 34070).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 43-2016 (Gaceta 34070).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 205-2016 (Gaceta 34070).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 212-2016 (Gaceta 34070).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 213-2016 (Gaceta 34070).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 214-2016 (Gaceta 34070).md",
+    "11 Normativa/Certificaciones/2016/Certificación (Gaceta 34070).md"
    ],
    "ocr": 18,
    "paginas": 60,
-   "paginas_a": 18,
+   "paginas_a": 12,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2016/La Gaceta 34070 (2016-06-27) - Nombramiento de personal.md",
+   "ruta": "11 Normativa/La Gaceta/2016/La Gaceta 34070 (2016-06-27) - Nombramiento de personal +16.md",
    "tamano": "21.55 MB",
    "version": 2
   },
@@ -28330,11 +28405,11 @@
   },
   "34085": {
    "actos": 2,
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2016-07-14",
    "notas": [
-    "11 Normativa/Otros actos/2016/Otros actos (Gaceta 34085).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo ONCAE-001-2016 (Gaceta 34085).md",
     "11 Normativa/Certificaciones/2016/Certificación (Gaceta 34085).md"
    ],
    "ocr": 4,
@@ -28348,7 +28423,7 @@
   },
   "34086": {
    "actos": 1,
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2016-07-15",
    "notas": [
@@ -28356,7 +28431,7 @@
    ],
    "ocr": 4,
    "paginas": 52,
-   "paginas_a": 5,
+   "paginas_a": 4,
    "paginas_sin_texto": 0,
    "resultado": "ok",
    "ruta": "11 Normativa/La Gaceta/2016/La Gaceta 34086 (2016-07-15) - Cooperación Científica con Uruguay.md",
@@ -28364,19 +28439,20 @@
    "version": 2
   },
   "34087": {
-   "actos": 1,
-   "cotejo": "pendiente",
+   "actos": 2,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2016-07-16",
    "notas": [
-    "11 Normativa/Otros actos/2016/Otros actos (Gaceta 34087).md"
+    "11 Normativa/Acuerdos/2016/Acuerdo 006-2016 (Gaceta 34087).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 934-16 (Gaceta 34087).md"
    ],
    "ocr": 4,
    "paginas": 16,
    "paginas_a": 4,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2016/La Gaceta 34087 (2016-07-16) - Compraventa de inmueble por el Estado.md",
+   "ruta": "11 Normativa/La Gaceta/2016/La Gaceta 34087 (2016-07-16) - Compraventa de inmueble por el Estado +1.md",
    "tamano": "9.66 MB",
    "version": 2
   },
@@ -28397,19 +28473,21 @@
    "version": 2
   },
   "34089": {
-   "actos": 1,
-   "cotejo": "pendiente",
+   "actos": 3,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2016-07-19",
    "notas": [
-    "11 Normativa/Otros actos/2016/Otros actos (Gaceta 34089).md"
+    "11 Normativa/Acuerdos/2016/Acuerdo 263 (Gaceta 34089).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 273 (Gaceta 34089).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 278 (Gaceta 34089).md"
    ],
    "ocr": 4,
    "paginas": 40,
    "paginas_a": 4,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2016/La Gaceta 34089 (2016-07-19) - Delegación en Subsecretaria de Crédito.md",
+   "ruta": "11 Normativa/La Gaceta/2016/La Gaceta 34089 (2016-07-19) - Delegación en Subsecretaria de Crédito +2.md",
    "tamano": "8.51 MB",
    "version": 2
   },
@@ -28585,58 +28663,72 @@
    "version": 2
   },
   "34100": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 1,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2016-08-01",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Decretos/2016/Decreto 40-2016 (Gaceta 34100).md"
+   ],
+   "paginas": 32,
+   "paginas_a": 8,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2016/La Gaceta 34100 (2016-08-01) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2016/La Gaceta 34100 (2016-08-01) - Traspaso de edificio del BCH al Congreso.md",
    "tamano": "869.98 KB",
    "version": 2
   },
   "34101": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 1,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2016-08-02",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Acuerdos/2016/Acuerdo 011-2016 (Gaceta 34101).md"
+   ],
+   "paginas": 36,
+   "paginas_a": 4,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2016/La Gaceta 34101 (2016-08-02) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2016/La Gaceta 34101 (2016-08-02) - Zonas de regularización, Danlí y Yuscarán.md",
    "tamano": "4.64 MB",
    "version": 2
   },
   "34102": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 4,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2016-08-03",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Acuerdos/2016/Acuerdo 232 (Gaceta 34102).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 277-2016 (Gaceta 34102).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 293 (Gaceta 34102).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 288-2016 (Gaceta 34102).md"
+   ],
+   "paginas": 36,
+   "paginas_a": 20,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2016/La Gaceta 34102 (2016-08-03) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2016/La Gaceta 34102 (2016-08-03) - Reglamento Ley de Responsabilidad Fiscal +3.md",
    "tamano": "1.58 MB",
    "version": 2
   },
   "34103": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 4,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2016-08-04",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Acuerdos/2016/Acuerdo 213 (Gaceta 34103).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 216 (Gaceta 34103).md",
+    "11 Normativa/Acuerdos/2016/Acuerdo 264 (Gaceta 34103).md",
+    "11 Normativa/Certificaciones/2016/Certificación (Gaceta 34103).md"
+   ],
+   "paginas": 56,
+   "paginas_a": 4,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2016/La Gaceta 34103 (2016-08-04) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2016/La Gaceta 34103 (2016-08-04) - Autorización de préstamos BCIE y BID +3.md",
    "tamano": "1.17 MB",
    "version": 2
   },
@@ -32110,16 +32202,19 @@
    "version": 2
   },
   "34304": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 2,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2017-03-31",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Acuerdos/2017/Acuerdo 109-2017 (Gaceta 34304).md",
+    "11 Normativa/Acuerdos/2017/Acuerdo 113-2017 (Gaceta 34304).md"
+   ],
+   "paginas": 32,
+   "paginas_a": 8,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2017/La Gaceta 34304 (2017-03-31) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2017/La Gaceta 34304 (2017-03-31) - Arrendamientos de terrenos salinos, SAG (2).md",
    "tamano": "5.59 MB",
    "version": 2
   },
@@ -32232,20 +32327,22 @@
    "version": 2
   },
   "34311": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 5,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2017-04-08",
-   "notas": [],
-   "paginas": 16,
-   "paginas_a": 4,
+   "notas": [
+    "11 Normativa/Acuerdos/2017/Acuerdo 157 (Gaceta 34311).md",
+    "11 Normativa/Acuerdos/2017/Acuerdo 168-2017 (Gaceta 34311).md",
+    "11 Normativa/Acuerdos/2017/Acuerdo 017-2017 (Gaceta 34311).md",
+    "11 Normativa/Acuerdos/2017/Acuerdo 169 (Gaceta 34311).md",
+    "11 Normativa/Acuerdos/2017/Acuerdo 175 (Gaceta 34311).md"
+   ],
+   "paginas": 32,
+   "paginas_a": 16,
    "paginas_sin_texto": 0,
-   "pdf_de_otra": {
-    "fecha": "2017-04-07",
-    "numero": 34310
-   },
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2017/La Gaceta 34311 (2017-04-08) - Enlace repetido del portal.md",
+   "ruta": "11 Normativa/La Gaceta/2017/La Gaceta 34311 (2017-04-08) - Reglamento del Registro de Exonerados +4.md",
    "tamano": "600.44 KB",
    "version": 2
   },
@@ -32306,20 +32403,28 @@
    "version": 2
   },
   "34315": {
+   "actos": 1,
+   "extraido": "2026-12-30",
    "fecha": "2017-04-17",
-   "motivo": "pesa 389.3 MB (límite 200 MB)",
-   "resultado": "omitida",
-   "tamano": "389.3 MB"
+   "notas": [
+    "11 Normativa/Acuerdos/2017/Acuerdo 04-2017 (Gaceta 34315).md"
+   ],
+   "paginas": 344,
+   "paginas_a": 304,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2017/La Gaceta 34315 (2017-04-17) - Declaratoria de elecciones primarias 2017.md",
+   "tamano": "389.3 MB",
+   "version": 2
   },
   "34316": {
-   "actos": 3,
+   "actos": 2,
    "aviso": "la mayoría de las páginas no trae texto (haría falta OCR)",
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2017-04-18",
    "notas": [
-    "11 Normativa/Otros actos/2017/Otros actos (Gaceta 34316).md",
-    "11 Normativa/Acuerdos/2017/Acuerdo 024-2016 (Gaceta 34316).md",
+    "11 Normativa/Acuerdos/2017/Acuerdo 108-2017 (Gaceta 34316).md",
     "11 Normativa/Decretos/2017/Decreto 153-2016 (Gaceta 34316).md"
    ],
    "ocr": 32,
@@ -32327,20 +32432,20 @@
    "paginas_a": 8,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2017/La Gaceta 34316 (2017-04-18) - Pesca artesanal en Laguna de los Micos +2.md",
+   "ruta": "11 Normativa/La Gaceta/2017/La Gaceta 34316 (2017-04-18) - Pesca artesanal en Laguna de los Micos +1.md",
    "tamano": "31.14 MB",
    "version": 2
   },
   "34317": {
    "actos": 3,
    "aviso": "la mayoría de las páginas no trae texto (haría falta OCR)",
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2017-04-19",
    "notas": [
-    "11 Normativa/Otros actos/2017/Otros actos (Gaceta 34317).md",
     "11 Normativa/Acuerdos/2017/Acuerdo 287-2017 (Gaceta 34317).md",
-    "11 Normativa/Acuerdos/2017/Acuerdo 288-2017 (Gaceta 34317).md"
+    "11 Normativa/Acuerdos/2017/Acuerdo 288-2017 (Gaceta 34317).md",
+    "11 Normativa/Acuerdos/2017/Acuerdo 196 (Gaceta 34317).md"
    ],
    "ocr": 40,
    "paginas": 40,
@@ -32354,11 +32459,11 @@
   "34318": {
    "actos": 3,
    "aviso": "la mayoría de las páginas no trae texto (haría falta OCR)",
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2017-04-20",
    "notas": [
-    "11 Normativa/Otros actos/2017/Otros actos (Gaceta 34318).md",
+    "11 Normativa/Acuerdos/2017/Acuerdo 83-2016 (Gaceta 34318).md",
     "11 Normativa/Acuerdos/2017/Acuerdo 2497-2017 (Gaceta 34318).md",
     "11 Normativa/Certificaciones/2017/Certificación (Gaceta 34318).md"
    ],
@@ -32374,7 +32479,7 @@
   "34319": {
    "actos": 2,
    "aviso": "la mayoría de las páginas no trae texto (haría falta OCR)",
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2017-04-21",
    "notas": [
@@ -32391,21 +32496,22 @@
    "version": 2
   },
   "34320": {
-   "actos": 2,
+   "actos": 3,
    "aviso": "la mayoría de las páginas no trae texto (haría falta OCR)",
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2017-04-22",
    "notas": [
-    "11 Normativa/Otros actos/2017/Otros actos (Gaceta 34320).md",
-    "11 Normativa/Acuerdos/2017/Acuerdo 007-2017 (Gaceta 34320).md"
+    "11 Normativa/Acuerdos/2017/Acuerdo 005-2017 (Gaceta 34320).md",
+    "11 Normativa/Acuerdos/2017/Acuerdo 007-2017 (Gaceta 34320).md",
+    "11 Normativa/Acuerdos/2017/Acuerdo 008-2017 (Gaceta 34320).md"
    ],
    "ocr": 24,
    "paginas": 24,
    "paginas_a": 16,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2017/La Gaceta 34320 (2017-04-22) - Zonas de regularización, Trojes +1.md",
+   "ruta": "11 Normativa/La Gaceta/2017/La Gaceta 34320 (2017-04-22) - Zonas de regularización, Trojes +2.md",
    "tamano": "55.46 MB",
    "version": 2
   },
@@ -32425,12 +32531,11 @@
    "version": 2
   },
   "34322": {
-   "actos": 2,
-   "cotejo": "pendiente",
+   "actos": 1,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2017-04-25",
    "notas": [
-    "11 Normativa/Otros actos/2017/Otros actos (Gaceta 34322).md",
     "11 Normativa/Acuerdos/2017/Acuerdo IHTT-001-2017 (Gaceta 34322).md"
    ],
    "ocr": 16,
@@ -32438,19 +32543,19 @@
    "paginas_a": 16,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2017/La Gaceta 34322 (2017-04-25) - Reglamento de Consorcios de Transporte +1.md",
+   "ruta": "11 Normativa/La Gaceta/2017/La Gaceta 34322 (2017-04-25) - Reglamento de Consorcios de Transporte.md",
    "tamano": "13.52 MB",
    "version": 2
   },
   "34323": {
    "actos": 3,
    "aviso": "la mayoría de las páginas no trae texto (haría falta OCR)",
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2017-04-26",
    "notas": [
     "11 Normativa/Acuerdos/2017/Acuerdo 009-B-2017 (Gaceta 34323).md",
-    "11 Normativa/Decretos/2017/Decreto 136-2016 (Gaceta 34323).md",
+    "11 Normativa/Decretos/2017/Decreto 186-2016 (Gaceta 34323).md",
     "11 Normativa/Certificaciones/2017/Certificación (Gaceta 34323).md"
    ],
    "ocr": 48,
@@ -32465,7 +32570,7 @@
   "34324": {
    "actos": 3,
    "aviso": "la mayoría de las páginas no trae texto (haría falta OCR)",
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2017-04-27",
    "notas": [
@@ -32485,11 +32590,11 @@
   "34325": {
    "actos": 4,
    "aviso": "la mayoría de las páginas no trae texto (haría falta OCR)",
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2017-04-28",
    "notas": [
-    "11 Normativa/Otros actos/2017/Otros actos (Gaceta 34325).md",
+    "11 Normativa/Acuerdos/2017/Acuerdo 193-2017 (Gaceta 34325).md",
     "11 Normativa/Acuerdos/2017/Acuerdo 210 (Gaceta 34325).md",
     "11 Normativa/Acuerdos/2017/Acuerdo 007-2017 (Gaceta 34325).md",
     "11 Normativa/Acuerdos/2017/Acuerdo 2399-2017 (Gaceta 34325).md"
@@ -32506,7 +32611,7 @@
   "34326": {
    "actos": 1,
    "aviso": "la mayoría de las páginas no trae texto (haría falta OCR)",
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2017-04-29",
    "notas": [
@@ -32524,7 +32629,7 @@
   "34327": {
    "actos": 1,
    "aviso": "la mayoría de las páginas no trae texto (haría falta OCR)",
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2017-05-02",
    "notas": [
@@ -32542,7 +32647,7 @@
   "34328": {
    "actos": 2,
    "aviso": "la mayoría de las páginas no trae texto (haría falta OCR)",
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2017-05-03",
    "notas": [
@@ -32561,11 +32666,11 @@
   "34329": {
    "actos": 1,
    "aviso": "la mayoría de las páginas no trae texto (haría falta OCR)",
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2017-05-04",
    "notas": [
-    "11 Normativa/Otros actos/2017/Otros actos (Gaceta 34329).md"
+    "11 Normativa/Acuerdos/2017/Acuerdo 04-2017 (Gaceta 34329).md"
    ],
    "ocr": 52,
    "paginas": 52,
@@ -32577,31 +32682,34 @@
    "version": 2
   },
   "34330": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 1,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2017-05-05",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Decretos/2017/Decreto 96-2014 (Gaceta 34330).md"
+   ],
+   "ocr": 56,
+   "paginas": 56,
+   "paginas_a": 12,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2017/La Gaceta 34330 (2017-05-05) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2017/La Gaceta 34330 (2017-05-05) - Reserva Pech Montaña El Carbón.md",
    "tamano": "44.61 MB",
    "version": 2
   },
   "34331": {
    "actos": 1,
    "aviso": "la mayoría de las páginas no trae texto (haría falta OCR)",
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2017-05-06",
    "notas": [
-    "11 Normativa/Otros actos/2017/Otros actos (Gaceta 34331).md"
+    "11 Normativa/Decretos/2017/Decreto PCM-034-2017 (Gaceta 34331).md"
    ],
    "ocr": 48,
    "paginas": 48,
-   "paginas_a": 5,
+   "paginas_a": 4,
    "paginas_sin_texto": 0,
    "resultado": "ok",
    "ruta": "11 Normativa/La Gaceta/2017/La Gaceta 34331 (2017-05-06) - Ratificación de emergencia PCM-069-2016.md",
@@ -32625,15 +32733,16 @@
    "version": 2
   },
   "34333": {
-   "actos": 5,
+   "actos": 6,
    "aviso": "la mayoría de las páginas no trae texto (haría falta OCR)",
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2017-05-09",
    "notas": [
     "11 Normativa/Decretos/2017/Decreto PCM-029-2017 (Gaceta 34333).md",
     "11 Normativa/Decretos/2017/Decreto PCM-030-2017 (Gaceta 34333).md",
     "11 Normativa/Decretos/2017/Decreto PCM-031-2017 (Gaceta 34333).md",
+    "11 Normativa/Acuerdos/2017/Acuerdo 048-2017 (Gaceta 34333).md",
     "11 Normativa/Acuerdos/2017/Acuerdo 049-2017 (Gaceta 34333).md",
     "11 Normativa/Acuerdos/2017/Acuerdo 050-2017 (Gaceta 34333).md"
    ],
@@ -32642,14 +32751,14 @@
    "paginas_a": 16,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2017/La Gaceta 34333 (2017-05-09) - Política Nacional de Empleo 2017-2028 +4.md",
+   "ruta": "11 Normativa/La Gaceta/2017/La Gaceta 34333 (2017-05-09) - Política Nacional de Empleo 2017-2028 +5.md",
    "tamano": "36.34 MB",
    "version": 2
   },
   "34334": {
    "actos": 2,
    "aviso": "la mayoría de las páginas no trae texto (haría falta OCR)",
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2017-05-10",
    "notas": [
@@ -32658,7 +32767,7 @@
    ],
    "ocr": 28,
    "paginas": 28,
-   "paginas_a": 21,
+   "paginas_a": 20,
    "paginas_sin_texto": 0,
    "resultado": "ok",
    "ruta": "11 Normativa/La Gaceta/2017/La Gaceta 34334 (2017-05-10) - Reglamento Notas de Crédito y Devoluciones +1.md",
@@ -32668,13 +32777,13 @@
   "34335": {
    "actos": 3,
    "aviso": "la mayoría de las páginas no trae texto (haría falta OCR)",
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2017-05-11",
    "notas": [
-    "11 Normativa/Otros actos/2017/Otros actos (Gaceta 34335).md",
+    "11 Normativa/Acuerdos/2017/Acuerdo 197-A (Gaceta 34335).md",
     "11 Normativa/Acuerdos/2017/Acuerdo 215 (Gaceta 34335).md",
-    "11 Normativa/Acuerdos/2017/Acuerdo 534-2017 (Gaceta 34335).md"
+    "11 Normativa/Acuerdos/2017/Acuerdo 54-2017 (Gaceta 34335).md"
    ],
    "ocr": 24,
    "paginas": 24,
@@ -32686,29 +32795,30 @@
    "version": 2
   },
   "34336": {
-   "actos": 3,
+   "actos": 4,
    "aviso": "la mayoría de las páginas no trae texto (haría falta OCR)",
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2017-05-12",
    "notas": [
-    "11 Normativa/Otros actos/2017/Otros actos (Gaceta 34336).md",
+    "11 Normativa/Acuerdos/2017/Acuerdo 0141 (Gaceta 34336).md",
     "11 Normativa/Acuerdos/2017/Acuerdo 003-2017 (Gaceta 34336).md",
-    "11 Normativa/Decretos/2017/Decreto 208-2017 (Gaceta 34336).md"
+    "11 Normativa/Decretos/2017/Decreto 208-2017 (Gaceta 34336).md",
+    "11 Normativa/Otros actos/2017/Otros actos (Gaceta 34336).md"
    ],
    "ocr": 20,
    "paginas": 20,
    "paginas_a": 12,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2017/La Gaceta 34336 (2017-05-12) - Transferencia a la Coordinación General +2.md",
+   "ruta": "11 Normativa/La Gaceta/2017/La Gaceta 34336 (2017-05-12) - Transferencia a la Coordinación General +3.md",
    "tamano": "22.32 MB",
    "version": 2
   },
   "34337": {
    "actos": 1,
    "aviso": "la mayoría de las páginas no trae texto (haría falta OCR)",
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2017-05-13",
    "notas": [
@@ -32726,7 +32836,7 @@
   "34338": {
    "actos": 1,
    "aviso": "la mayoría de las páginas no trae texto (haría falta OCR)",
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2017-05-15",
    "notas": [
@@ -32742,16 +32852,22 @@
    "version": 2
   },
   "34339": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 4,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2017-05-16",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Acuerdos/2017/Acuerdo 143-2017 (Gaceta 34339).md",
+    "11 Normativa/Acuerdos/2017/Acuerdo 526-2016 (Gaceta 34339).md",
+    "11 Normativa/Acuerdos/2017/Acuerdo 527-2016 (Gaceta 34339).md",
+    "11 Normativa/Acuerdos/2017/Acuerdo 596-2016 (Gaceta 34339).md"
+   ],
+   "ocr": 40,
+   "paginas": 40,
+   "paginas_a": 4,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2017/La Gaceta 34339 (2017-05-16) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2017/La Gaceta 34339 (2017-05-16) - Readecuación de deudas, granos básicos +3.md",
    "tamano": "46.04 MB",
    "version": 2
   },
@@ -32817,26 +32933,25 @@
    "version": 2
   },
   "34344": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 1,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
-   "fecha": "2017-05-24",
-   "notas": [],
-   "paginas": 24,
+   "fecha": "2017-05-22",
+   "notas": [
+    "11 Normativa/Decretos/2017/Decreto 5-2017 (Gaceta 34344).md"
+   ],
+   "ocr": 20,
+   "paginas": 20,
    "paginas_a": 4,
    "paginas_sin_texto": 0,
-   "pdf_de_otra": {
-    "fecha": "2017-05-24",
-    "numero": 34346
-   },
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2017/La Gaceta 34344 (2017-05-24) - Enlace repetido del portal.md",
+   "ruta": "11 Normativa/La Gaceta/2017/La Gaceta 34344 (2017-05-22) - Fondos de EDUCRÉDITO a su patrimonio.md",
    "tamano": "1.89 MB",
    "version": 2
   },
   "34345": {
    "actos": 2,
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2017-05-23",
    "notas": [
@@ -35658,7 +35773,7 @@
   },
   "34508": {
    "actos": 2,
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2017-12-04",
    "notas": [
@@ -37619,7 +37734,7 @@
   },
   "34628": {
    "actos": 2,
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2018-04-30",
    "notas": [
@@ -37628,7 +37743,7 @@
    ],
    "ocr": 7,
    "paginas": 40,
-   "paginas_a": 13,
+   "paginas_a": 8,
    "paginas_sin_texto": 0,
    "resultado": "ok",
    "ruta": "11 Normativa/La Gaceta/2018/La Gaceta 34628 (2018-04-30) - Reforma Reglamento Directorio del BCH +1.md",
@@ -38766,18 +38881,19 @@
    "version": 2
   },
   "34698": {
-   "actos": 1,
-   "cotejo": "pendiente",
+   "actos": 2,
+   "cotejo": "corregida",
    "extraido": "2026-11-15",
    "fecha": "2018-07-21",
    "notas": [
-    "11 Normativa/Certificaciones/2018/Certificación 111-2018SECRETARÍA (Gaceta 34698).md"
+    "11 Normativa/Resoluciones/2018/Resolución 111-2018 (Gaceta 34698).md",
+    "11 Normativa/Otros actos/2018/Otros actos (Gaceta 34698).md"
    ],
    "paginas": 16,
    "paginas_a": 8,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2018/La Gaceta 34698 (2018-07-21) - Personalidad agua El Ciprés, Lempira.md",
+   "ruta": "11 Normativa/La Gaceta/2018/La Gaceta 34698 (2018-07-21) - Personalidad agua El Ciprés, Lempira +1.md",
    "tamano": "877.19 KB",
    "version": 2
   },
@@ -49673,30 +49789,38 @@
    "version": 2
   },
   "35338": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 2,
+   "cotejo": "corregida",
    "extraido": "2026-11-14",
    "fecha": "2020-08-09",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Decretos/2020/Decreto PCM-077-2020 (Gaceta 35338).md",
+    "11 Normativa/Decretos/2020/Decreto PCM-078-2020 (Gaceta 35338).md"
+   ],
+   "paginas": 16,
+   "paginas_a": 16,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2020/La Gaceta 35338 (2020-08-09) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2020/La Gaceta 35338 (2020-08-09) - Activación del transporte aéreo comercial +1.md",
    "tamano": "1.03 MB",
    "version": 2
   },
   "35339": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 4,
+   "cotejo": "corregida",
    "extraido": "2026-11-14",
    "fecha": "2020-08-10",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Acuerdos/2020/Acuerdo 0205-2020 (Gaceta 35339).md",
+    "11 Normativa/Acuerdos/2020/Acuerdo 255-2020 (Gaceta 35339).md",
+    "11 Normativa/Acuerdos/2020/Acuerdo 261-2020 (Gaceta 35339).md",
+    "11 Normativa/Acuerdos/2020/Acuerdo 265-2020 (Gaceta 35339).md"
+   ],
+   "paginas": 8,
+   "paginas_a": 8,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2020/La Gaceta 35339 (2020-08-10) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2020/La Gaceta 35339 (2020-08-10) - Autorización de préstamos BID y BCIE +3.md",
    "tamano": "541.58 KB",
    "version": 2
   },
@@ -49932,32 +50056,10 @@
    "version": 2
   },
   "35354": {
-   "actos": 0,
-   "cotejo": "pendiente",
-   "extraido": "2026-11-14",
-   "fecha": "2020-08-26",
-   "notas": [],
-   "paginas": 20,
-   "paginas_a": 20,
-   "paginas_sin_texto": 0,
-   "pdf_de_otra": {
-    "fecha": "2020-08-25",
-    "numero": 35353
-   },
-   "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2020/La Gaceta 35354 (2020-08-26) - Enlace repetido del portal.md",
-   "tamano": "1.21 MB",
-   "version": 2
-  },
-  "35355": {
    "actos": 2,
    "cotejo": "corregida",
    "extraido": "2026-11-14",
-   "fecha": "2020-08-27",
-   "impresa": {
-    "fecha": "2020-08-26",
-    "numero": 35354
-   },
+   "fecha": "2020-08-26",
    "notas": [
     "11 Normativa/Decretos/2020/Decreto 5-2020 (Gaceta 35354).md",
     "11 Normativa/Decretos/2020/Decreto 18-2020 (Gaceta 35354).md"
@@ -49970,15 +50072,11 @@
    "tamano": "1.08 MB",
    "version": 2
   },
-  "35356": {
+  "35355": {
    "actos": 6,
    "cotejo": "corregida",
    "extraido": "2026-11-14",
-   "fecha": "2020-08-28",
-   "impresa": {
-    "fecha": "2020-08-27",
-    "numero": 35355
-   },
+   "fecha": "2020-08-27",
    "notas": [
     "11 Normativa/Acuerdos/2020/Acuerdo 70-2020 (Gaceta 35355).md",
     "11 Normativa/Acuerdos/2020/Acuerdo 71-2020 (Gaceta 35355).md",
@@ -49992,6 +50090,24 @@
    "paginas_sin_texto": 0,
    "resultado": "ok",
    "ruta": "11 Normativa/La Gaceta/2020/La Gaceta 35355 (2020-08-27) - Cancelación de Director de INVEST-H +5.md",
+   "tamano": "1.5 MB",
+   "version": 2
+  },
+  "35356": {
+   "actos": 4,
+   "extraido": "2026-12-30",
+   "fecha": "2020-08-28",
+   "notas": [
+    "11 Normativa/Decretos/2020/Decreto PCM-083-2020 (Gaceta 35356).md",
+    "11 Normativa/Acuerdos/2020/Acuerdo 157-2020 (Gaceta 35356).md",
+    "11 Normativa/Acuerdos/2020/Acuerdo 158-2020 (Gaceta 35356).md",
+    "11 Normativa/Acuerdos/2020/Acuerdo 159-2020 (Gaceta 35356).md"
+   ],
+   "paginas": 24,
+   "paginas_a": 16,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2020/La Gaceta 35356 (2020-08-28) - Reforma Decreto Ejecutivo PCM-008-97 +3.md",
    "tamano": "1.5 MB",
    "version": 2
   },
@@ -52001,128 +52117,167 @@
    "version": 2
   },
   "35503": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 5,
+   "cotejo": "corregida",
    "extraido": "2026-11-14",
    "fecha": "2021-02-01",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Acuerdos/2021/Acuerdo 493-A-2020 (Gaceta 35503).md",
+    "11 Normativa/Acuerdos/2021/Acuerdo 18-2021 (Gaceta 35503).md",
+    "11 Normativa/Acuerdos/2021/Acuerdo 001-2021 (Gaceta 35503).md",
+    "11 Normativa/Acuerdos/2021/Acuerdo 002-2021 (Gaceta 35503).md",
+    "11 Normativa/Acuerdos/2021/Acuerdo 045-2021 (Gaceta 35503).md"
+   ],
+   "paginas": 36,
+   "paginas_a": 8,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2021/La Gaceta 35503 (2021-02-01) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2021/La Gaceta 35503 (2021-02-01) - Emisión de Bonos y Letras GDH +4.md",
    "tamano": "1.7 MB",
    "version": 2
   },
   "35504": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 2,
+   "cotejo": "corregida",
    "extraido": "2026-11-14",
    "fecha": "2021-02-02",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Decretos/2021/Decreto 189-2020 (Gaceta 35504).md",
+    "11 Normativa/Acuerdos/2021/Acuerdo 036-2020 (Gaceta 35504).md"
+   ],
+   "paginas": 40,
+   "paginas_a": 20,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2021/La Gaceta 35504 (2021-02-02) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2021/La Gaceta 35504 (2021-02-02) - Reglamento Guardia de Honor Presidencial +1.md",
    "tamano": "2.33 MB",
    "version": 2
   },
   "35505": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 4,
+   "cotejo": "corregida",
    "extraido": "2026-11-14",
    "fecha": "2021-02-03",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Decretos/2021/Decreto PCM-016-2021 (Gaceta 35505).md",
+    "11 Normativa/Decretos/2021/Decreto PCM-018-2021 (Gaceta 35505).md",
+    "11 Normativa/Acuerdos/2021/Acuerdo 131-2020 (Gaceta 35505).md",
+    "11 Normativa/Decretos/2021/Decreto 193-2020 (Gaceta 35505).md"
+   ],
+   "paginas": 56,
+   "paginas_a": 20,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2021/La Gaceta 35505 (2021-02-03) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2021/La Gaceta 35505 (2021-02-03) - Ley de eventos adversos, vacuna COVID-19 +3.md",
    "tamano": "2.06 MB",
    "version": 2
   },
   "35506": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 5,
+   "cotejo": "corregida",
    "extraido": "2026-11-14",
    "fecha": "2021-02-04",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Decretos/2021/Decreto 188-2020 (Gaceta 35506).md",
+    "11 Normativa/Decretos/2021/Decreto 191-2020 (Gaceta 35506).md",
+    "11 Normativa/Acuerdos/2021/Acuerdo SCGG-00004-2021 (Gaceta 35506).md",
+    "11 Normativa/Acuerdos/2021/Acuerdo SCGG-00005-2021 (Gaceta 35506).md",
+    "11 Normativa/Acuerdos/2021/Acuerdo 197-2021 (Gaceta 35506).md"
+   ],
+   "paginas": 56,
+   "paginas_a": 16,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2021/La Gaceta 35506 (2021-02-04) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2021/La Gaceta 35506 (2021-02-04) - Exoneración de multas de licencias 2020 +4.md",
    "tamano": "1.8 MB",
    "version": 2
   },
   "35507": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 4,
+   "cotejo": "corregida",
    "extraido": "2026-11-14",
    "fecha": "2021-02-05",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Acuerdos/2021/Acuerdo 145-2020 (Gaceta 35507).md",
+    "11 Normativa/Acuerdos/2021/Acuerdo 10-A-2021 (Gaceta 35507).md",
+    "11 Normativa/Acuerdos/2021/Acuerdo 22-2021 (Gaceta 35507).md",
+    "11 Normativa/Acuerdos/2021/Acuerdo 0361 (Gaceta 35507).md"
+   ],
+   "paginas": 28,
+   "paginas_a": 8,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2021/La Gaceta 35507 (2021-02-05) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2021/La Gaceta 35507 (2021-02-05) - Prórroga Reglamento Transporte Terrestre +3.md",
    "tamano": "2.41 MB",
    "version": 2
   },
   "35508": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 2,
+   "cotejo": "corregida",
    "extraido": "2026-11-14",
    "fecha": "2021-02-06",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Certificaciones/2021/Certificación (Gaceta 35508).md",
+    "11 Normativa/Acuerdos/2021/Acuerdo 19-2021 (Gaceta 35508).md"
+   ],
+   "paginas": 24,
+   "paginas_a": 8,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2021/La Gaceta 35508 (2021-02-06) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2021/La Gaceta 35508 (2021-02-06) - Personalidad agua El Naranjo, La Paz +1.md",
    "tamano": "817.96 KB",
    "version": 2
   },
   "35509": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 1,
+   "cotejo": "corregida",
    "extraido": "2026-11-14",
    "fecha": "2021-02-07",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Decretos/2021/Decreto PCM-020-2021 (Gaceta 35509).md"
+   ],
+   "paginas": 8,
+   "paginas_a": 8,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2021/La Gaceta 35509 (2021-02-07) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2021/La Gaceta 35509 (2021-02-07) - Prórroga de restricciones, COVID-19.md",
    "tamano": "600.33 KB",
    "version": 2
   },
   "35510": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 2,
+   "cotejo": "corregida",
    "extraido": "2026-11-14",
    "fecha": "2021-02-08",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Acuerdos/2021/Acuerdo 1332-2020 (Gaceta 35510).md",
+    "11 Normativa/Acuerdos/2021/Acuerdo 018-2021 (Gaceta 35510).md"
+   ],
+   "paginas": 76,
+   "paginas_a": 32,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2021/La Gaceta 35510 (2021-02-08) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2021/La Gaceta 35510 (2021-02-08) - Reglamento de Estudiantes del CETEP +1.md",
    "tamano": "2.31 MB",
    "version": 2
   },
   "35511": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 5,
+   "cotejo": "corregida",
    "extraido": "2026-11-14",
    "fecha": "2021-02-09",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Otros actos/2021/Otros actos (Gaceta 35511).md",
+    "11 Normativa/Acuerdos/2021/Acuerdo 0003-2021 (Gaceta 35511).md",
+    "11 Normativa/Acuerdos/2021/Acuerdo 004-2021 (Gaceta 35511).md",
+    "11 Normativa/Acuerdos/2021/Acuerdo 0005-2021 (Gaceta 35511).md",
+    "11 Normativa/Acuerdos/2021/Acuerdo 046-2021 (Gaceta 35511).md"
+   ],
+   "paginas": 24,
+   "paginas_a": 12,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2021/La Gaceta 35511 (2021-02-09) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2021/La Gaceta 35511 (2021-02-09) - Estrategia Nacional de Estufas Mejoradas +4.md",
    "tamano": "1.69 MB",
    "version": 2
   },
@@ -53845,16 +54000,18 @@
    "version": 2
   },
   "35621": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 1,
+   "cotejo": "corregida",
    "extraido": "2026-11-14",
    "fecha": "2021-06-07",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Acuerdos/2021/Acuerdo 05-2021 (Gaceta 35621).md"
+   ],
+   "paginas": 48,
+   "paginas_a": 20,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2021/La Gaceta 35621 (2021-06-07) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2021/La Gaceta 35621 (2021-06-07) - Reforma Reglamento Negociación de Valores.md",
    "tamano": "2.39 MB",
    "version": 2
   },
@@ -55464,16 +55621,20 @@
    "version": 2
   },
   "35717": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 3,
+   "cotejo": "corregida",
    "extraido": "2026-11-14",
    "fecha": "2021-09-13",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Acuerdos/2021/Acuerdo 023-SEN-2021 (Gaceta 35717).md",
+    "11 Normativa/Acuerdos/2021/Acuerdo 027-SEN-2021 (Gaceta 35717).md",
+    "11 Normativa/Acuerdos/2021/Acuerdo CREE-42-2021 (Gaceta 35717).md"
+   ],
+   "paginas": 40,
+   "paginas_a": 28,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2021/La Gaceta 35717 (2021-09-13) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2021/La Gaceta 35717 (2021-09-13) - Tasa de actualización eléctrica, CREE-42 +2.md",
    "tamano": "3.69 MB",
    "version": 2
   },
@@ -55608,16 +55769,21 @@
    "version": 2
   },
   "35726": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 4,
+   "cotejo": "corregida",
    "extraido": "2026-11-14",
    "fecha": "2021-09-23",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Acuerdos/2021/Acuerdo SEDH-006-2021 (Gaceta 35726).md",
+    "11 Normativa/Certificaciones/2021/Certificación (Gaceta 35726).md",
+    "11 Normativa/Acuerdos/2021/Acuerdo SEDH-007-2021 (Gaceta 35726).md",
+    "11 Normativa/Certificaciones/2021/Certificación (Gaceta 35726) 2.md"
+   ],
+   "paginas": 40,
+   "paginas_a": 12,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2021/La Gaceta 35726 (2021-09-23) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2021/La Gaceta 35726 (2021-09-23) - Casos ante la Corte Interamericana, PGR +3.md",
    "tamano": "6.35 MB",
    "version": 2
   },
@@ -57063,16 +57229,18 @@
    "version": 2
   },
   "35816": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 1,
+   "cotejo": "corregida",
    "extraido": "2026-11-14",
    "fecha": "2022-01-07",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Decretos/2022/Decreto 119-2021 (Gaceta 35816).md"
+   ],
+   "paginas": 52,
+   "paginas_a": 36,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2022/La Gaceta 35816 (2022-01-07) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2022/La Gaceta 35816 (2022-01-07) - Convenio de Crédito del BCH y Finanzas.md",
    "tamano": "3.44 MB",
    "version": 2
   },
@@ -59175,16 +59343,20 @@
    "version": 2
   },
   "35938": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 3,
+   "cotejo": "corregida",
    "extraido": "2026-11-14",
    "fecha": "2022-06-01",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Decretos/2022/Decreto PCM-14-2022 (Gaceta 35938).md",
+    "11 Normativa/Decretos/2022/Decreto PCM-15-2022 (Gaceta 35938).md",
+    "11 Normativa/Certificaciones/2022/Certificación (Gaceta 35938).md"
+   ],
+   "paginas": 188,
+   "paginas_a": 160,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2022/La Gaceta 35938 (2022-06-01) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2022/La Gaceta 35938 (2022-06-01) - Marco Macro Fiscal 2023-2026 +2.md",
    "tamano": "5.61 MB",
    "version": 2
   },
@@ -61860,16 +62032,19 @@
    "version": 2
   },
   "36124": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 2,
+   "cotejo": "corregida",
    "extraido": "2026-11-14",
    "fecha": "2023-01-09",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Decretos/2023/Decreto 139-2022 (Gaceta 36124).md",
+    "11 Normativa/Decretos/2023/Decreto 144-2022 (Gaceta 36124).md"
+   ],
+   "paginas": 24,
+   "paginas_a": 8,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2023/La Gaceta 36124 (2023-01-09) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2023/La Gaceta 36124 (2023-01-09) - Festival de las Chimeneas Gigantes +1.md",
    "tamano": "3.08 MB",
    "version": 2
   },
@@ -64196,30 +64371,35 @@
    "version": 2
   },
   "36273": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 2,
+   "cotejo": "corregida",
    "extraido": "2026-11-14",
    "fecha": "2023-07-05",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Decretos/2023/Decreto PCM-33-2023 (Gaceta 36273).md",
+    "11 Normativa/Acuerdos/2023/Acuerdo ADUANAS-DE-045-2023 (Gaceta 36273).md"
+   ],
+   "paginas": 44,
+   "paginas_a": 16,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2023/La Gaceta 36273 (2023-07-05) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2023/La Gaceta 36273 (2023-07-05) - Suspensión de garantías, julio 2023 +1.md",
    "tamano": "4.23 MB",
    "version": 2
   },
   "36274": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 1,
+   "cotejo": "corregida",
    "extraido": "2026-11-14",
    "fecha": "2023-07-06",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Acuerdos/2023/Acuerdo 072-2023 (Gaceta 36274).md"
+   ],
+   "paginas": 40,
+   "paginas_a": 24,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2023/La Gaceta 36274 (2023-07-06) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2023/La Gaceta 36274 (2023-07-06) - Reglamento Interno de Trabajo de Defensa.md",
    "tamano": "2.01 MB",
    "version": 2
   },
@@ -64339,16 +64519,18 @@
    "version": 2
   },
   "36282": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 1,
+   "cotejo": "corregida",
    "extraido": "2026-11-14",
    "fecha": "2023-07-15",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Otros actos/2023/Otros actos (Gaceta 36282).md"
+   ],
+   "paginas": 8,
+   "paginas_a": 4,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2023/La Gaceta 36282 (2023-07-15) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2023/La Gaceta 36282 (2023-07-15) - Reforma Reglamento Ley Orgánica del CICH.md",
    "tamano": "2.68 MB",
    "version": 2
   },
@@ -66246,7 +66428,7 @@
   },
   "36396": {
    "actos": 1,
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-14",
    "fecha": "2023-11-29",
    "notas": [
@@ -75506,11 +75688,11 @@
   },
   "36950": {
    "actos": 3,
-   "cotejo": "pendiente",
+   "cotejo": "corregida",
    "extraido": "2026-11-14",
    "fecha": "2025-09-24",
    "notas": [
-    "11 Normativa/Otros actos/2025/Otros actos (Gaceta 36950).md",
+    "11 Normativa/Acuerdos/2025/Acuerdo ADUANAS-DE-075-2025 (Gaceta 36950).md",
     "11 Normativa/Acuerdos/2025/Acuerdo 2514-SE-2025 (Gaceta 36950).md",
     "11 Normativa/Acuerdos/2025/Acuerdo 49-2025 (Gaceta 36950).md"
    ],
@@ -75613,16 +75795,20 @@
    "version": 2
   },
   "36956": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 3,
+   "cotejo": "corregida",
    "extraido": "2026-11-09",
    "fecha": "2025-10-01",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Acuerdos/2025/Acuerdo 057-2025 (Gaceta 36956).md",
+    "11 Normativa/Acuerdos/2025/Acuerdo SAG-120-2025 (Gaceta 36956).md",
+    "11 Normativa/Acuerdos/2025/Acuerdo SAR-400-2025 (Gaceta 36956).md"
+   ],
+   "paginas": 40,
+   "paginas_a": 8,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2025/La Gaceta 36956 (2025-10-01) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2025/La Gaceta 36956 (2025-10-01) - Plazo Declaración Mensual de Compras ISV +2.md",
    "tamano": "3.56 MB",
    "version": 2
   },
@@ -75866,16 +76052,18 @@
    "version": 2
   },
   "36971": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 1,
+   "cotejo": "corregida",
    "extraido": "2026-11-09",
    "fecha": "2025-10-18",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Decretos/2025/Decreto PCM-035-2025 (Gaceta 36971).md"
+   ],
+   "paginas": 24,
+   "paginas_a": 8,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2025/La Gaceta 36971 (2025-10-18) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2025/La Gaceta 36971 (2025-10-18) - Reforma emergencia PCM-29-2025.md",
    "tamano": "7.29 MB",
    "version": 2
   },
@@ -76422,16 +76610,18 @@
    "version": 2
   },
   "37005": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 1,
+   "cotejo": "corregida",
    "extraido": "2026-11-09",
-   "fecha": "2025-11-29",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "fecha": "2025-11-28",
+   "notas": [
+    "11 Normativa/Otros actos/2025/Otros actos (Gaceta 37005).md"
+   ],
+   "paginas": 32,
+   "paginas_a": 12,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2025/La Gaceta 37005 (2025-11-29) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2025/La Gaceta 37005 (2025-11-28) - Tarifas de Roatan Electric Company.md",
    "tamano": "1.68 MB",
    "version": 2
   },
@@ -76875,30 +77065,38 @@
    "version": 2
   },
   "37033": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 3,
+   "cotejo": "corregida",
    "extraido": "2026-11-09",
    "fecha": "2026-01-02",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Acuerdos/2026/Acuerdo SAR-662-2025 (Gaceta 37033).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 0129-2025 (Gaceta 37033).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 0145-2025 (Gaceta 37033).md"
+   ],
+   "paginas": 32,
+   "paginas_a": 12,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37033 (2026-01-02) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37033 (2026-01-02) - Prórroga de obligaciones tributarias 2025 +2.md",
    "tamano": "3.45 MB",
    "version": 2
   },
   "37034": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 3,
+   "cotejo": "corregida",
    "extraido": "2026-11-09",
    "fecha": "2026-01-03",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Decretos/2026/Decreto PCM-003-2026 (Gaceta 37034).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 0279-2025 (Gaceta 37034).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 0286-2025 (Gaceta 37034).md"
+   ],
+   "paginas": 32,
+   "paginas_a": 12,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37034 (2026-01-03) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37034 (2026-01-03) - Subsidio a la tarifa eléctrica 2026 +2.md",
    "tamano": "3.38 MB",
    "version": 2
   },
@@ -79686,10 +79884,19 @@
    "version": 2
   },
   "37173": {
+   "actos": 1,
+   "extraido": "2026-12-30",
    "fecha": "2026-06-20",
-   "motivo": "pesa 655.62 MB (límite 200 MB)",
-   "resultado": "omitida",
-   "tamano": "655.62 MB"
+   "notas": [
+    "11 Normativa/Decretos/2026/Decreto 51-2026 (Gaceta 37173).md"
+   ],
+   "paginas": 3324,
+   "paginas_a": 3324,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37173 (2026-06-20) - Contratos de obra y supervisión de la SIT.md",
+   "tamano": "655.62 MB",
+   "version": 2
   },
   "37174": {
    "actos": 3,
@@ -79776,10 +79983,19 @@
    "version": 2
   },
   "37179": {
+   "actos": 1,
+   "extraido": "2026-12-30",
    "fecha": "2026-06-27",
-   "motivo": "pesa 1.24 GB (límite 200 MB)",
-   "resultado": "omitida",
-   "tamano": "1.24 GB"
+   "notas": [
+    "11 Normativa/Decretos/2026/Decreto 81-2026 (Gaceta 37179).md"
+   ],
+   "paginas": 2108,
+   "paginas_a": 2108,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37179 (2026-06-27) - Contratos y modificaciones de obra de la SIT.md",
+   "tamano": "1.24 GB",
+   "version": 2
   },
   "37180": {
    "actos": 6,
@@ -80107,10 +80323,23 @@
    "version": 2
   },
   "37197": {
+   "actos": 5,
+   "extraido": "2026-12-30",
    "fecha": "2026-07-18",
-   "motivo": "pesa 288.6 MB (límite 200 MB)",
-   "resultado": "omitida",
-   "tamano": "288.6 MB"
+   "notas": [
+    "11 Normativa/Decretos/2026/Decreto 109-2026 (Gaceta 37197).md",
+    "11 Normativa/Decretos/2026/Decreto 138-2026 (Gaceta 37197).md",
+    "11 Normativa/Decretos/2026/Decreto 139-2026 (Gaceta 37197).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo CREE-60-2026 (Gaceta 37197).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo CREE-61-2026 (Gaceta 37197).md"
+   ],
+   "paginas": 1420,
+   "paginas_a": 1420,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37197 (2026-07-18) - Contratos de SEDECOAS y FHIS +4.md",
+   "tamano": "288.6 MB",
+   "version": 2
   },
   "37198": {
    "actos": 1,
@@ -80751,16 +80980,18 @@
    "version": 2
   },
   "37235": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 1,
+   "cotejo": "corregida",
    "extraido": "2026-11-09",
    "fecha": "2026-09-01",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Acuerdos/2026/Acuerdo CREE-74-2026 (Gaceta 37235).md"
+   ],
+   "paginas": 56,
+   "paginas_a": 24,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37235 (2026-09-01) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37235 (2026-09-01) - Ajuste tarifario Roatan Electric Company.md",
    "tamano": "2.61 MB",
    "version": 2
   },
@@ -81294,10 +81525,19 @@
    "version": 2
   },
   "37267": {
+   "actos": 1,
+   "extraido": "2026-12-30",
    "fecha": "2026-10-10",
-   "motivo": "pesa 1.16 GB (límite 200 MB)",
-   "resultado": "omitida",
-   "tamano": "1.16 GB"
+   "notas": [
+    "11 Normativa/Decretos/2026/Decreto 160-2026 (Gaceta 37267).md"
+   ],
+   "paginas": 4160,
+   "paginas_a": 4160,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37267 (2026-10-10) - Contratos de consultoría y obra del FHIS.md",
+   "tamano": "1.16 GB",
+   "version": 2
   },
   "37268": {
    "actos": 1,
@@ -81447,16 +81687,22 @@
    "version": 2
   },
   "37276": {
-   "actos": 0,
-   "cotejo": "pendiente",
+   "actos": 5,
+   "cotejo": "corregida",
    "extraido": "2026-11-09",
    "fecha": "2026-10-23",
-   "notas": [],
-   "paginas": 1,
-   "paginas_a": 1,
+   "notas": [
+    "11 Normativa/Decretos/2026/Decreto 153-2026 (Gaceta 37276).md",
+    "11 Normativa/Decretos/2026/Decreto 203-2026 (Gaceta 37276).md",
+    "11 Normativa/Otros actos/2026/Otros actos (Gaceta 37276).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 05A-DN-INP-2026 (Gaceta 37276).md",
+    "11 Normativa/Resoluciones/2026/Resolución 029-SG-F-DNINP-2026 (Gaceta 37276).md"
+   ],
+   "paginas": 164,
+   "paginas_a": 124,
    "paginas_sin_texto": 0,
    "resultado": "ok",
-   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37276 (2026-10-23) - Sin texto extraído.md",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37276 (2026-10-23) - Contrato ENEE-EDENISA, 30 MW +4.md",
    "tamano": "6.34 MB",
    "version": 2
   },

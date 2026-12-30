@@ -7,11 +7,11 @@ emisor: "Dirección de Niñez Adolescencia y Familia DINAF"
 gaceta_numero: 34508
 gaceta_fecha: "2017-12-04"
 gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34508 (2017-12-04) - Delegaciones (2)|La Gaceta 34508]]"
-paginas: "A. 3 - 4"
+paginas: "A. 3"
 sumario: "Acuerdo Ejecutivo número. 063-2017; DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA: Acuerdo Ejecutivo No. 79-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171204-34508/download"
-extraido: "2026-11-15"
-huella: "54986e9036362927"
+extraido: "2026-12-30"
+huella: "d8ddb42f5d164e83"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO No. 79-2017
@@ -22,7 +22,7 @@ huella: "54986e9036362927"
 | Número | 79-2017 |
 | Emisor | Dirección de Niñez Adolescencia y Familia DINAF |
 | Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34508 (2017-12-04) - Delegaciones (2)\|La Gaceta 34508]] del 2017-12-04 |
-| Páginas | A. 3 - 4 |
+| Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número. 063-2017; DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA: Acuerdo Ejecutivo No. 79-2017 |
 
 ## Texto
@@ -61,25 +61,7 @@ Directora Ejecutiva
 
 MONICA HIDALGO WELCHEZ
 
-Secretaria General Avance Próxima Edición
-
-\1) ACUERDA: Autorizar las transferencias presupuestarias entre instituciones, las cuales serán reorientados para los siguientes proyectos:
-
-CENTROS DE DISTRIBUCIÓN:
-
-TEGUCIGALPA
-
-Col. Miraflores Sur, Centro Civico Gubernamental, contiguo al Poder Judicial.
-
-SAN PEDRO SULA
-
-Salida a Puerto Cortés, Centro Comercial, “Los Castaños”. Teléfono:
-
-25-52-2699.
-
-La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus clientes el servicio en versión digital a nivel nacional e internacional en su página web www.lagaceta.hn Para mayor información llamar al Tel.: 2230-1339 o al correo: gacetadigitalhn@gmail.com Contamos con:
-
-• Servicio de consulta en línea.
+Secretaria General
 
 ## Fuente
 

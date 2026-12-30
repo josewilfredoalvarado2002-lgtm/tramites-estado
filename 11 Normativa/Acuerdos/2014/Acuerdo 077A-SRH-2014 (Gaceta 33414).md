@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33414 (2014-04-29) - Estudio Ec
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140429-33414/download"
-extraido: "2026-12-28"
-huella: "0b8bc2e7f6d430fb"
+extraido: "2026-12-30"
+huella: "b510a5bd9da31a12"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 077A-SRH-2014
@@ -26,6 +26,8 @@ huella: "0b8bc2e7f6d430fb"
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
+
+Secretaría de Estado en el Despacho de Relaciones Exteriores y Cooperación Internacional LA SECRETARIA DE ESTADO EN EL DESPACHO DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL
 
 CONSIDERANDO: Que la Ley del Servicio Diplomático y Consular de Honduras regula la organización y funcionamiento del Servicio Diplomático y Consular, tanto del Servicio Interno como del Servicio Exterior.
 
@@ -85,9 +87,7 @@ SEGUNDO: El presente Acuerdo deberá publicarse en el Diario Oficial La Gaceta.
 
 Dado en la ciudad de Tegucigalpa, municipio del Distrito Central, a los catorce días del mes de marzo del año dos mil catorce.
 
-COMUNÍQUESE Y PUBLÍQUESE ROBERTO OCHOA MADRID SECRETARIO DE ESTADO, POR LEY ELENA HILSACA DE GARCÍA SECRETARIA GENERAL DIARIO OFICIAL DE LA REPÚBLICA DE HONDURAS DECANO DE LA PRENSA HONDUREÑA PARA MEJOR SEGURIDAD DE SUS PUBLICACIONES LIC. MARTHA ALICIA GARCÍA Gerente General JORGE ALBERTO RICO SALINAS Coordinador y Supervisor EMPRESA NACIONAL DE ARTES GRÁFICAS E.N.A.G.
-
-Colonia Miraflores Teléfono/Fax: Gerencia 2230-4956 Administración: 2230-3026 Planta: 2230-6767 CENTRO CÍVICO GUBERNAMENTAL
+COMUNÍQUESE Y PUBLÍQUESE ROBERTO OCHOA MADRID SECRETARIO DE ESTADO, POR LEY ELENA HILSACA DE GARCÍA SECRETARIA GENERAL
 
 ## Fuente
 

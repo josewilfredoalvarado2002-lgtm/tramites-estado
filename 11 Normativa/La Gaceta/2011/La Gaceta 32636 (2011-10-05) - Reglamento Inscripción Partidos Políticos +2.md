@@ -7,10 +7,10 @@ paginas_seccion_b: 0
 actos: 3
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111005-32636/download"
 url_detalle: "https://enag.gob.hn/index.php/gaceta-digital/2011/octubre/20111005-32636"
-extraido: "2026-12-28"
-cotejo: "pendiente"
-cotejo_detalle: "Texto corregido según el PDF: 3 notas de acto, 539 palabras recuperadas. Pendiente: el sumario anuncia y no aparece: 34-2011; 1 páginas del PDF son imagen y su texto viene de reconocimiento óptico."
-cotejo_fecha: "2026-12-28"
+extraido: "2026-12-30"
+cotejo: "corregida"
+cotejo_detalle: "El sumario anuncia y no aparece: 34-2011 en la Sección A del PDF. 1 páginas del PDF son imagen y su texto viene de reconocimiento óptico. Texto corregido según el PDF: 3 notas de acto, 7 palabras recuperadas."
+cotejo_fecha: "2026-12-30"
 ---
 <!-- portal:inicio -->
 # La Gaceta No. 32636 del 2011-10-05
@@ -28,7 +28,7 @@ cotejo_fecha: "2026-12-28"
 
 - [[11 Normativa/Decretos/2011/Decreto 152-2011 (Gaceta 32636)|DECRETO No. 152-2011]] (A. 1 - 4)
 - [[11 Normativa/Acuerdos/2011/Acuerdo 34 (Gaceta 32636)|ACUERDO No. 34]] (A. 5)
-- [[11 Normativa/Acuerdos/2011/Acuerdo 001-2011 (Gaceta 32636)|ACUERDO No. 001-2011]] (A. 6 - 12)
+- [[11 Normativa/Acuerdos/2011/Acuerdo 001-2011 (Gaceta 32636)|ACUERDO No. 001-2011]] (A. 6 - 11)
 
 La Sección B (Avisos Legales) no se copia.
 

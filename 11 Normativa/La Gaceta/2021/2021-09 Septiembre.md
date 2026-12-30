@@ -15,7 +15,7 @@ tipo: "normativa_mes"
 | 2021-09-26 | [[11 Normativa/La Gaceta/2021/La Gaceta 35729 (2021-09-26) - Prórroga de restricción de derechos\|La Gaceta 35729]] | 1 |
 | 2021-09-25 | [[11 Normativa/La Gaceta/2021/La Gaceta 35728 (2021-09-25) - Reforma Decreto 112-2019, Hospital Escuela +1\|La Gaceta 35728]] | 2 |
 | 2021-09-24 | [[11 Normativa/La Gaceta/2021/La Gaceta 35727 (2021-09-24) - Reglamento Ley Orgánica del TSC +2\|La Gaceta 35727]] | 3 |
-| 2021-09-23 | [[11 Normativa/La Gaceta/2021/La Gaceta 35726 (2021-09-23) - Sin texto extraído\|La Gaceta 35726]] | 0 |
+| 2021-09-23 | [[11 Normativa/La Gaceta/2021/La Gaceta 35726 (2021-09-23) - Casos ante la Corte Interamericana, PGR +3\|La Gaceta 35726]] | 4 |
 | 2021-09-22 | [[11 Normativa/La Gaceta/2021/La Gaceta 35725 (2021-09-22) - Código de Conducta Ética de la DINAF +1\|La Gaceta 35725]] | 2 |
 | 2021-09-21 | [[11 Normativa/La Gaceta/2021/La Gaceta 35724 (2021-09-21) - Supervisión Anillo Periférico-La Vega +1\|La Gaceta 35724]] | 2 |
 | 2021-09-20 | [[11 Normativa/La Gaceta/2021/La Gaceta 35723 (2021-09-20) - Régimen de Carrera de la ARSA\|La Gaceta 35723]] | 1 |
@@ -24,7 +24,7 @@ tipo: "normativa_mes"
 | 2021-09-17 | [[11 Normativa/La Gaceta/2021/La Gaceta 35720 (2021-09-17) - Reforma Decreto Ejecutivo 016-2017 +3\|La Gaceta 35720]] | 4 |
 | 2021-09-16 | [[11 Normativa/La Gaceta/2021/La Gaceta 35719 (2021-09-16) - Ley Extraordinaria de Transporte Terrestre +1\|La Gaceta 35719]] | 2 |
 | 2021-09-14 | [[11 Normativa/La Gaceta/2021/La Gaceta 35718 (2021-09-14) - Resolución COMIECO 449-2021 +2\|La Gaceta 35718]] | 3 |
-| 2021-09-13 | [[11 Normativa/La Gaceta/2021/La Gaceta 35717 (2021-09-13) - Sin texto extraído\|La Gaceta 35717]] | 0 |
+| 2021-09-13 | [[11 Normativa/La Gaceta/2021/La Gaceta 35717 (2021-09-13) - Tasa de actualización eléctrica, CREE-42 +2\|La Gaceta 35717]] | 3 |
 | 2021-09-12 | [[11 Normativa/La Gaceta/2021/La Gaceta 35716 (2021-09-12) - Prórroga de restricción de derechos\|La Gaceta 35716]] | 1 |
 | 2021-09-11 | [[11 Normativa/La Gaceta/2021/La Gaceta 35715 (2021-09-11) - Reglamento Comité de Profesionalización\|La Gaceta 35715]] | 1 |
 | 2021-09-10 | [[11 Normativa/La Gaceta/2021/La Gaceta 35714 (2021-09-10) - Interpretación Decreto 8-2020 +5\|La Gaceta 35714]] | 6 |

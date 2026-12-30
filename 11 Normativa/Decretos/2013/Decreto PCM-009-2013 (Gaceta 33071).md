@@ -10,7 +10,7 @@ gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33071 (2013-03-09) - Emergencia
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130309-33071/download"
-extraido: "2026-12-28"
+extraido: "2026-12-30"
 huella: "cb61a0d411522c15"
 ---
 <!-- portal:inicio -->

@@ -18,7 +18,7 @@ tipo: "normativa_mes"
 | 2025-10-23 | [[11 Normativa/La Gaceta/2025/La Gaceta 36974 (2025-10-23) - Partida a Fundación Hogar Los Ángeles\|La Gaceta 36974]] | 1 |
 | 2025-10-22 | [[11 Normativa/La Gaceta/2025/La Gaceta 36973 (2025-10-22) - Contingente de maíz blanco +2\|La Gaceta 36973]] | 3 |
 | 2025-10-20 | [[11 Normativa/La Gaceta/2025/La Gaceta 36972 (2025-10-20) - Cortes de cerdo, listado de excepciones +2\|La Gaceta 36972]] | 3 |
-| 2025-10-18 | [[11 Normativa/La Gaceta/2025/La Gaceta 36971 (2025-10-18) - Sin texto extraído\|La Gaceta 36971]] | 0 |
+| 2025-10-18 | [[11 Normativa/La Gaceta/2025/La Gaceta 36971 (2025-10-18) - Reforma emergencia PCM-29-2025\|La Gaceta 36971]] | 1 |
 | 2025-10-17 | [[11 Normativa/La Gaceta/2025/La Gaceta 36970 (2025-10-17) - Personalidad jurídica agua El Carpintero\|La Gaceta 36970]] | 1 |
 | 2025-10-16 | [[11 Normativa/La Gaceta/2025/La Gaceta 36969 (2025-10-16) - Normativa de planes de manejo, ICF +6\|La Gaceta 36969]] | 7 |
 | 2025-10-15 | [[11 Normativa/La Gaceta/2025/La Gaceta 36968 (2025-10-15) - Exoneración a la Municipalidad de Danlí +1\|La Gaceta 36968]] | 2 |
@@ -33,5 +33,5 @@ tipo: "normativa_mes"
 | 2025-10-06 | [[11 Normativa/La Gaceta/2025/La Gaceta 36959 (2025-10-06) - Reglamento Ley de Bebidas Energizantes\|La Gaceta 36959]] | 1 |
 | 2025-10-04 | [[11 Normativa/La Gaceta/2025/La Gaceta 36958 (2025-10-04) - Comité de Apoyo de Bonos Temáticos +5\|La Gaceta 36958]] | 6 |
 | 2025-10-02 | [[11 Normativa/La Gaceta/2025/La Gaceta 36957 (2025-10-02) - Nombramiento, Consejo Nacional Inversiones +2\|La Gaceta 36957]] | 5 |
-| 2025-10-01 | [[11 Normativa/La Gaceta/2025/La Gaceta 36956 (2025-10-01) - Sin texto extraído\|La Gaceta 36956]] | 0 |
+| 2025-10-01 | [[11 Normativa/La Gaceta/2025/La Gaceta 36956 (2025-10-01) - Plazo Declaración Mensual de Compras ISV +2\|La Gaceta 36956]] | 3 |
 <!-- portal:fin -->

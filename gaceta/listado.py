@@ -31,6 +31,7 @@ def parsear_ediciones(html: str) -> dict:
         titulo = texto_unico(t.texto()) if t else ""
         m = re.fullmatch(r"(\d{4})(\d{2})(\d{2})\s*-\s*(\d+)", titulo)
         descarga = next((a.get("href") for a in d.buscar(tag="a") if (a.get("href") or "").endswith("/download")), None)
+        ver = next((a.get("href") for a in d.buscar(tag="a") if re.search(r"/viewdocument/\d+$", a.get("href") or "")), None)
         tam = d.primero(clase="sizeinformation")
         fec = d.primero(clase="dateinformation")
         desc = d.primero(clase="edocman-description-details")
@@ -40,6 +41,7 @@ def parsear_ediciones(html: str) -> dict:
             "numero": int(m.group(4)) if m else None,
             "detalle": urllib.parse.urljoin(BASE, t.get("href")) if t is not None else None,
             "descarga": urllib.parse.urljoin(BASE, descarga) if descarga else None,
+            "ver": urllib.parse.urljoin(BASE, ver) if ver else None,
             "tamano": texto_unico(tam.texto()) if tam else None,
             "fecha_creacion": (re.search(r"(\d{2}-\d{2}-\d{4})", fec.texto()) or [None, None])[1] if fec else None,
             "sumario": lineas(desc.texto()) if desc else [],

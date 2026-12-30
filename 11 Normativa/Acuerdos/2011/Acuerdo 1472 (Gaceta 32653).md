@@ -6,12 +6,12 @@ titulo: "ACUERDO NÚMERO 1472"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32653
 gaceta_fecha: "2011-10-27"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32653 (2011-10-27) - Renuncia de coordinadora de la UAP +5|La Gaceta 32653]]"
-paginas: "A. 1 - 2"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32653 (2011-10-27) - Renuncia de coordinadora de la UAP +9|La Gaceta 32653]]"
+paginas: "A. 1"
 sumario: "SECRETARÍA DE FINANZASACUERDOS NÚMEROS 1472, 1331, 1487,1512, 1462,1446-2011, 1471-2011,1190,1226 y 1470-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111027-32653/download"
-extraido: "2026-12-28"
-huella: "fcfa180ae7eb8dee"
+extraido: "2026-12-30"
+huella: "f51bfd3ff3969858"
 aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---
 <!-- portal:inicio -->
@@ -22,8 +22,8 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Acuerdo |
 | Número | 1472 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32653 (2011-10-27) - Renuncia de coordinadora de la UAP +5\|La Gaceta 32653]] del 2011-10-27 |
-| Páginas | A. 1 - 2 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32653 (2011-10-27) - Renuncia de coordinadora de la UAP +9\|La Gaceta 32653]] del 2011-10-27 |
+| Páginas | A. 1 |
 | Según el sumario de La Gaceta | SECRETARÍA DE FINANZASACUERDOS NÚMEROS 1472, 1331, 1487,1512, 1462,1446-2011, 1471-2011,1190,1226 y 1470-2011. |
 
 > [!warning] El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo.
@@ -48,27 +48,7 @@ ARTÍCULO 3°. El presente Acuerdo entrará en vigencia a partir de la fecha y d
 
 COMUNÍQUESE.
 
-PORFIRIO LOBO SOSA WILLIAM CHONG WONG SECRETARIO DE ESTADO EN EL DESPACHO DE FINANZAS _______ ACUERDO NÚMERO: 1331 Tegucigalpa, M.D.C., 1 de septiembre de 2011 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA En uso de las facultades de que está investido, y en aplicación de los Artículos 235 y 245 atribuciones 5 y 11 de la Constitución de la República.
-
-ACUERDA:
-
-#### Artículo 1
-
-ARTÍCULO 1°. NOMBRAR, al ciudadano CARLOS HUMBERTO RAMOS FLORES, en el cargo de Subdirector General de Franquicias Aduaneras, Institución 100, Secretaría de Finanzas, Gerencia Administrativa 001, Gerencia Central, Unidad Ejecutora 001 Secretaría de Estado, Programa 01 Actividades Centrales, Subprograma 00, Proyecto 00, Actividad u Obra 02 Servicios de Secretaría General, Puesto 3086, Grupo y Nivel 00-00 Puesto Excluido, Código de Clase 00101, se le asignará el sueldo presupuestado.
-
-#### Artículo 2
-
-ARTÍCULO 2°. El nombrado tomará posesión de su cargo después de que presente su promesa de Ley y cumpla con la obligación de presentar su Declaración Jurada ante el Tribunal Superior de Cuentas.
-
-#### Artículo 3
-
-ARTÍCULO 3°. El presente Acuerdo entrará en vigencia a partir de la fecha de toma de posesión y deberá ser publicado en el Diario Oficial “La Gaceta”.
-
-COMUNÍQUESE.
-
-PORFIRIO LOBO SOSA
-
-El Secretario de Estado en el Despacho de Finanzas WILLIAM CHONG WONG _______
+PORFIRIO LOBO SOSA WILLIAM CHONG WONG SECRETARIO DE ESTADO EN EL DESPACHO DE FINANZAS
 
 ## Fuente
 

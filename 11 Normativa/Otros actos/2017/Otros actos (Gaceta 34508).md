@@ -10,7 +10,7 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34508 (2017-12-04) - Delegacion
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171204-34508/download"
-extraido: "2026-11-15"
+extraido: "2026-12-30"
 huella: "d85e33758bb05762"
 ---
 <!-- portal:inicio -->

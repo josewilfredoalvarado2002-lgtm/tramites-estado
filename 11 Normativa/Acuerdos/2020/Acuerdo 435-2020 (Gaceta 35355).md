@@ -8,9 +8,9 @@ gaceta_numero: 35355
 gaceta_fecha: "2020-08-27"
 gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35355 (2020-08-27) - Cancelación de Director de INVEST-H +5|La Gaceta 35355]]"
 paginas: "A. 4 - 5"
-sumario: "No consta en la fuente"
-url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200828-35356/download"
-extraido: "2026-12-28"
+sumario: "Acuerdo número-435-2020"
+url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200827-35355/viewdocument/1930"
+extraido: "2026-12-30"
 huella: "0ea324563ee58ff9"
 ---
 <!-- portal:inicio -->
@@ -23,7 +23,7 @@ huella: "0ea324563ee58ff9"
 | Emisor | Secretaría de Finanzas |
 | Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35355 (2020-08-27) - Cancelación de Director de INVEST-H +5\|La Gaceta 35355]] del 2020-08-27 |
 | Páginas | A. 4 - 5 |
-| Según el sumario de La Gaceta | No consta en la fuente |
+| Según el sumario de La Gaceta | Acuerdo número-435-2020 |
 
 ## Texto
 
@@ -71,7 +71,7 @@ ROCÍO IZABEL TÁBORA MORALES SECRETARIA DE ESTADO SECRETARÍA DE FINANZAS MARTH
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 35355 del 2020-08-27, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20200828-35356/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 35355 del 2020-08-27, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20200827-35355/viewdocument/1930. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

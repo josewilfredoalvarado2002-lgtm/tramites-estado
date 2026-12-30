@@ -10,7 +10,7 @@ tipo: "normativa_mes"
 | --- | --- | --- |
 | 2011-10-31 | [[11 Normativa/La Gaceta/2011/La Gaceta 32656 (2011-10-31) - Reconocimiento Nacional al Patriotismo +12\|La Gaceta 32656]] | 13 |
 | 2011-10-29 | [[11 Normativa/La Gaceta/2011/La Gaceta 32655 (2011-10-29) - Precios de los combustibles +5\|La Gaceta 32655]] | 6 |
-| 2011-10-27 | [[11 Normativa/La Gaceta/2011/La Gaceta 32653 (2011-10-27) - Renuncia de coordinadora de la UAP +5\|La Gaceta 32653]] | 6 |
+| 2011-10-27 | [[11 Normativa/La Gaceta/2011/La Gaceta 32653 (2011-10-27) - Renuncia de coordinadora de la UAP +9\|La Gaceta 32653]] | 10 |
 | 2011-10-26 | [[11 Normativa/La Gaceta/2011/La Gaceta 32652 (2011-10-26) - Sustitución temporal de Secretario de Estado +4\|La Gaceta 32652]] | 5 |
 | 2011-10-25 | [[11 Normativa/La Gaceta/2011/La Gaceta 32651 (2011-10-25) - Aprobación Acuerdo Ministerial 1634 Finanzas +5\|La Gaceta 32651]] | 6 |
 | 2011-10-24 | [[11 Normativa/La Gaceta/2011/La Gaceta 32650 (2011-10-24) - Dispensas de edictos matrimoniales +4\|La Gaceta 32650]] | 5 |

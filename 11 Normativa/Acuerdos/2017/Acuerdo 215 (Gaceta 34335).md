@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34335 (2017-05-11) - Fondos par
 paginas: "A. 2 - 4"
 sumario: "Acuerdo numero: 197-A y 215"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170511-34335/download"
-extraido: "2026-12-28"
-huella: "327360c646754680"
+extraido: "2026-12-30"
+huella: "f8e2d399a2868b83"
 aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---
 <!-- portal:inicio -->
@@ -38,7 +38,7 @@ CONSIDERANDO: Que el Artículo 36, numeral 8 de la Ley General de la Administrac
 
 CONSIDERANDO: Que los Secretarios de Estado son colaboradores del Presidente de la Republica en la orientación, coordinación, dirección y supervisión de los órganos y entidades de la administración pública nacional, en el área de su competencia.
 
-CONSIDERANDO: Que el Decreto Legislativo 274-2010 mediante el cual se creó la Dirección General de Bienes Nacionales, en sus artículos 14 y 15, dispuso el traspaso como abono a los fondos aportados por el Estado de todos los valores en efectivo y bienes muebles e inmuebles de la liquidación forzosa de los bancos que se generó en el año referido, así como se facultó a la Secretaría de Estado en el Despacho de Finanzas para dar en venta dichos REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 11 DE MAYO DEL 2017 bienes mediante el procedimiento de subastas públicas, arrendamiento con opción a compra y/o aportaciones a alianzas público privadas por medio de la Dirección General de Bienes Nacionales.
+CONSIDERANDO: Que el Decreto Legislativo 274-2010 mediante el cual se creó la Dirección General de Bienes Nacionales, en sus artículos 14 y 15, dispuso el traspaso como abono a los fondos aportados por el Estado de todos los valores en efectivo y bienes muebles e inmuebles de la liquidación forzosa de los bancos que se generó en el año referido, así como se facultó a la Secretaría de Estado en el Despacho de Finanzas para dar en venta dichos bienes mediante el procedimiento de subastas públicas, arrendamiento con opción a compra y/o aportaciones a alianzas público privadas por medio de la Dirección General de Bienes Nacionales.
 
 CONSIDERANDO: Que mediante Decreto Ejecutivo PCM 047-2015, el Consejo de Secretarios de Estado modificó a la Dirección General de Bienes Nacionales en Dirección Nacional de Bienes del Estado, como un ente desconcentrado de la administración pública dependiente de la Secretaría de Estado en el Despacho de Finanzas, con autoridad a nivel nacional.
 
@@ -48,7 +48,7 @@ CONSIDERANDO: Que mediante los Acuerdos Ejecutivos Nos. 025-2016 y 046-2016, y d
 
 CONSIDERANDO: Que mediante Acuerdo de la Secretaría de Finanzas No. 019 del 25 de enero de 2017, se nombró al mismo ciudadano Felipe Arturo Morales Cárcamo, Director Ejecutivo de la Dirección Nacional de Bienes del Estado.
 
-CONSIDERANDO: Que es de urgente necesidad proceder al cumplimiento de lo establecido en el artículo 15 del Decreto Legislativo 274-2010 y siendo que la Dirección Nacional de Bienes del Estado necesita del apoyo logístico, profesional y presupuestario de la Comisión Liquidadora para cumplimentar la atribución referida, No. 34,335
+CONSIDERANDO: Que es de urgente necesidad proceder al cumplimiento de lo establecido en el artículo 15 del Decreto Legislativo 274-2010 y siendo que la Dirección Nacional de Bienes del Estado necesita del apoyo logístico, profesional y presupuestario de la Comisión Liquidadora para cumplimentar la atribución referida,
 
 POR TANTO:
 
@@ -63,12 +63,6 @@ SEGUNDO: De requerirse más fondos para el cumplimiento de la misión encomendad
 TERCERO: Delegar al Coordinador de la Comisión Liquidadora de la Secretaría de Estado en el Despacho de Finanzas la facultad de firmar los convenios, contratos y actos necesarios para que la Comisión Liquidadora pueda adecuadamente apoyar funcional y financieramente a la Dirección Nacional de Bienes del Estado en el cumplimiento de las atribuciones establecidas en los Artículos 14 y 15 del Decreto Legislativo 274-2010 y cualquier otra que implique la posibilidad de solventar la situación de los bienes del Estado; debiéndose apegar a las Disposiciones Generales del Presupuesto en su Título VIII y a la Ley de Contratación del Estado.
 
 CUARTO: El delegado es responsable de las funciones encomendadas.
-
-A. EEK
-
-No. 34,335 La Gaceta
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 11 DE MAYO DEL 2017
 
 QUINTO: Hacer las transcripciones de Ley.
 

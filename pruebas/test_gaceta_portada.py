@@ -36,7 +36,24 @@ class Lectura(unittest.TestCase):
                           "CONSIDERANDO: Que la Constitución", "CONSIDERANDO: Que de conformidad"])
 
     def test_sin_recuadro_no_se_quita_nada(self):
-        self.assertIsNone(P.primera_pagina(PORTADA[:-2], 792))
+        self.assertIsNone(P.primera_pagina([x for x in PORTADA if x[2] != "SUMARIO"], 792))
+
+    def test_sumario_sin_seccion_b(self):
+        # sin «Desprendible para su comodidad», el recuadro termina en la última página que anuncia
+        lineas = [(1, (104, 404, 690, 415), "VIERNES 4 DE SEPTIEMBRE DEL 2026. NÚM. 37,238"), (2, (478, 459, 614, 487), "SUMARIO"),
+                  (3, (120, 460, 340, 486), "DECRETO No. 51-2026"), (4, (450, 500, 640, 510), "Decreto No. 51-2026"),
+                  (4, (640, 530, 690, 540), "A. 1 - 1500"), (5, (408, 640, 690, 650), "CONSIDERANDO: Que algo."),
+                  (6, (640, 700, 690, 710), "A. 7")]
+        self.assertEqual(P.primera_pagina(lineas, 792).split("\n")[1:], ["DECRETO No. 51-2026", "CONSIDERANDO: Que algo.", "A. 7"])
+
+    def test_portada_leida_de_una_imagen(self):
+        # la banda del número va antes que el primer acto aunque el lector la haya partido
+        lineas = [(9, (60, 470, 330, 480), "ACUERDO No. 128-A-2014"), (1, (300, 440, 640, 450), "DEL 2016. NUM. 33,964"),
+                  (2, (60, 440, 250, 450), "AÑO CXXXVIII TEGUCIGALPA"), (3, (60, 460, 120, 468), "Sección A")]
+        self.assertEqual(P.portada_ocr(lineas, 700).split("\n"), ["DEL 2016. NUM. 33,964", "ACUERDO No. 128-A-2014"])
+
+    def test_paginas_impresas_al_reves(self):
+        self.assertEqual(P.orden_paginas([None, ("A", 3), ("A", 2), ("A", 4), ("B", 2), ("B", 1)]), [0, 2, 1, 3, 4, 5])
 
     def test_bloque_a_la_altura_de_uno_ancho_no_se_pierde(self):
         r = P.columnas([(100, 100, 700, 200, "ancho"), (100, 150, 300, 160, "DECRETO No. 132-2013"), (420, 90, 700, 95, "der"),

@@ -9,7 +9,7 @@ tipo: "normativa_mes"
 | Fecha | Edición | Actos de la Sección A |
 | --- | --- | --- |
 | 2025-11-29 | [[11 Normativa/La Gaceta/2025/La Gaceta 37006 (2025-11-29) - Reglamento Consejos Electorales +1\|La Gaceta 37006]] | 2 |
-| 2025-11-29 | [[11 Normativa/La Gaceta/2025/La Gaceta 37005 (2025-11-29) - Sin texto extraído\|La Gaceta 37005]] | 0 |
+| 2025-11-28 | [[11 Normativa/La Gaceta/2025/La Gaceta 37005 (2025-11-28) - Tarifas de Roatan Electric Company\|La Gaceta 37005]] | 1 |
 | 2025-11-27 | [[11 Normativa/La Gaceta/2025/La Gaceta 37004 (2025-11-27) - Reforma Reglamento Responsabilidad Fiscal +1\|La Gaceta 37004]] | 2 |
 | 2025-11-26 | [[11 Normativa/La Gaceta/2025/La Gaceta 37003 (2025-11-26) - Normas de Personal del PRONADERS\|La Gaceta 37003]] | 1 |
 | 2025-11-25 | [[11 Normativa/La Gaceta/2025/La Gaceta 37002 (2025-11-25) - Atención de Adolescentes Infractores +1\|La Gaceta 37002]] | 2 |

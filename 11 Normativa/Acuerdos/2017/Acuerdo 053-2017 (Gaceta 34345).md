@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34345 (2017-05-23) - Reglamento
 paginas: "A. 8"
 sumario: "Acuerdo No. 053-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170523-34345/download"
-extraido: "2026-12-28"
-huella: "2f189dc01aab6c04"
+extraido: "2026-12-30"
+huella: "5886d295dc260c04"
 aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---
 <!-- portal:inicio -->
@@ -44,7 +44,7 @@ CONSIDERANDO: Que mediante Decreto Ejecutivo 30-2006 de fecha 01 de septiembre d
 
 CONSIDERANDO: Que es necesario facilitar y garantizar el suministro, almacenamiento y distribución de los combustibles derivados del petróleo y a la vez perfeccionar y actualizar el sistema de precios que asegure que todos los habitantes del país paguen precios competitivos.
 
-CONSIDERANDO: Que es necesario ajustar el mecanismo de determinación de precios máximos de venta
+CONSIDERANDO: Que es necesario ajustar el mecanismo de determinación de precios máximos de venta al consumidor final de los combustibles derivados del petróleo con base en la realidad del mercado nacional e internacional.
 
 POR TANTO:
 
@@ -54,7 +54,7 @@ ACUERDA:
 
 PRIMERO: Modificar parcialmente el Artículo 7 literal
 
-b) del Decreto Ejecutivo No. PECM-02-2007 del 13 de enero del año 2007, de la siguiente forma:
+b) del Decreto Ejecutivo No. PCM-02-2007 del 13 de enero del año 2007, de la siguiente forma:
 
 “Artículo 7.- El precio del Consumidor Final: se obtiene sumando al Precio Máximo de Venta al Distribuidor Mayorista, los márgenes de comercialización que corresponden a los miembros de la cadena de suministro, en la forma siguiente: a)...
 

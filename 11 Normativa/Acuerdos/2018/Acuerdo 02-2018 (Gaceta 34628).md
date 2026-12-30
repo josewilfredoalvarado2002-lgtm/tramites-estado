@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34628 (2018-04-30) - Reforma Re
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Nos. 02/2018, 03/2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180430-34628/download"
-extraido: "2026-12-28"
-huella: "4ff99a883c9d2d98"
+extraido: "2026-12-30"
+huella: "c93670270479a63e"
 aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---
 <!-- portal:inicio -->
@@ -66,7 +66,7 @@ d) Las actas emitidas por el Directorio del Banco Central de Honduras que se rel
 
 Atentamente, HUGO DANIEL HERRERA C.
 
-Secretario ________
+Secretario
 
 ## Fuente
 

@@ -14,14 +14,17 @@ CARPETA = "11 Normativa"
 MAYUS = "A-ZÁÉÍÓÚÑÜ"
 
 RE_CAB = re.compile(
-    r"^(?:L?a Gaceta|Secci[óo]n\s+[AB]\s+(?:Acuerdos y Leyes|Avisos Legales)"
-    r"|REP[ÚU]BLICA\s+DE\s+HONDURAS\s*-\s*TEGUCIGALPA.{0,70}No\.\s*[\d,. ]+\S{0,2})$")
-RE_SEC_B = re.compile(r"^Secci[óo]n\s+B\s+Avisos Legales")
+    r"^(?:L?a Gaceta|Secci[óo]n\s*[AB]\s+(?:Acuerdos y Leyes|Avisos Legales)"
+    r"|(?:La Gaceta )?REP[ÚU]BLICA\s+DE\s+HONDURAS\s*-\s*TEGUCIGALPA.{0,70}No\.\s*[\d,. ]+\S{0,4}"
+    # en las páginas escaneadas el número va en otro renglón, o la fecha no se leyó
+    r"|REP[ÚU]BLICA\s+DE\s+HONDURAS\s*-\s*TEGUCIGALPA(?:, ?M[. ]*(?:D[. ]*)?(?:C[., ]*)?(?:La Gaceta)?(?:\d+ ?DE ?[A-Z]+ ?DEL? ?\d*)?)?)$")
+RE_SEC_B = re.compile(r"^Secci[óo]n\s+B\W+Avisos Legales")
 RE_ACTO = re.compile(
-    rf"^(?:CERTIFICACI[ÓO]N,?\s+)?(DECRETO|ACUERDO|RESOLUCI[ÓO]N|CERTIFICACI[ÓO]N)"
+    # «ACUERDO DELEGACIÓN 024-2016» al pie de una firma cita la delegación de quien firma: no es un acto
+    rf"^(?!ACUERDO DELEGACI)(?:CERTIFICACI[ÓO]N,?\s+)?(DECRETO|ACUERDO|RESOLUCI[ÓO]N|CERTIFICACI[ÓO]N)"
     # calificativo: EJECUTIVO, MINISTERIAL, C.G., S.D.N., /SENASA... (palabras completas, nunca NÚMERO)
     rf"((?:[ /](?!N[ÚU]MERO\b|No\b)[{MAYUS}][{MAYUS}.]*(?=[\s/]|$)){{0,3}})\s*[-–]?\s*"
-    rf"(No\.?|N[ÚU]MERO(?:\s+No\.?)?|N[°º]\.?)?[\s.\-–]*"
+    rf"(No\.?|N[ÚU]MERO(?:\s+No\.?|\s?:)?|N[°º]\.?|\#)?[\s.\-–]*"
     # número: 034-2023, SEN-026-2021, PCM 20-2025, PCM- 055-2020, J.D. 001-05-02-2020
     rf"((?:[A-Z][A-Z.]*(?:-\s?|\s)(?=\d))?[A-Z0-9][\w\-/]*(?:\.\d+)?)\s*"
     rf"(?:[.\-]+(?:\s*Sesi[óo]n.*)?)?(?:\s+DEL?\s+[{MAYUS} ]+)?$")
@@ -33,10 +36,13 @@ def numero_acto(m):
     return re.sub(r"(?<=[A-Z.])(?:-\s|\s)(?=\d)", "-", m.group(4)).rstrip(".-")
 
 
+RE_PEGADO = re.compile(r"(?<=\d)(?=[A-ZÁÉÍÓÚ]{4,}|[A-Z][a-z])")      # «111-2018SECRETARÍA»: el portal pegó lo que sigue
+RE_ERRATA = re.compile(r"^FES? DE ERRATAS?\.?$")
 RE_CERT = re.compile(r"^CERTIFICACI[ÓO]N\.?$")
 RE_SUSCRITO = re.compile(r"^(?:El|La)\s+(?:infrascrit|suscrit)[oa]")
 RE_SUM = re.compile(r"(Decreto|Acuerdo|Resoluci[óo]n|Certificaci[óo]n)[\w ]*?\s(?:No\.?|N[úu]mero)\s*([A-Z0-9][\w\-/]*)")
 RE_MARCA = re.compile(r"(?:\d{1,3}[.)]|[a-zñ][.)]|[•●▪■])")
+RE_FILA = re.compile(r"\| .*\|")       # fila de un cuadro leído celda por celda (gaceta/cotejar.py, carpeta de OCR)
 RE_AUTORIDAD = re.compile(rf"^(?:(?:EL|LA|LOS|LAS) [{MAYUS}]{{3,}}|CONSIDERANDO|RESULTA)")
 RE_EMISOR = re.compile(
     r"^(?:Poder|Presidencia|Secretar[íi]a|Instituto|Banco|Comisi[óo]n|Direcci[óo]n|Corte|Tribunal|Ministerio"
@@ -60,28 +66,96 @@ def _compacto(s):
     return re.sub(r"[\s.]+", "", _sin_tildes(s or "")).upper()
 
 
-def limpiar_paginas(paginas):
+RE_SERVICIO = re.compile(r"(?:LIBROS|FOLLETOS|TRIFOLIOS|FORMAS CONTINUAS|AFICHES|FACTURAS|REVISTAS|TARJETAS DE PRESENTACI[ÓO]N"
+                         r"|CAR[ÁA]TULAS DE ESCRITURAS|CALENDARIOS|EMPASTES DE LIBROS|[\s.]+)+")
+
+
+RE_SELLO = re.compile(r"\d{1,2}(?:, ?\d{1,2})* ?[A-Z]{1,2}\.?(?:,? ?(?:y ?)?\d{1,2}(?:(?:, ?| ?y ?)\d{1,2})* ?[A-Z]{1,2}\.)* ?(?:19|20)\d\d\.{0,2}")
+RE_AVISO = re.compile(r"(?:AVISO(?: DE [A-ZÁÉÍÓÚÑ ,]+)?|Aviso de Licitaci[óo]n.{0,40}|JUZGADO DE LETRAS[A-ZÁÉÍÓÚÑ ,]*|CONVOCATORIA"
+                      r"|LICITACI[ÓO]N P[ÚU]BLICA(?: (?:NACIONAL|INTERNACIONAL))?)[.:]?")
+
+
+def quitar_avisos(lin):
+    """Quita los avisos pagados que van al pie de una página de la Sección A, después de la firma de un acto: desde su título
+    («AVISO», «JUZGADO DE LETRAS», «LICITACIÓN PÚBLICA») hasta el sello con las fechas de publicación («12 S. 2015»)."""
+    for k, x in enumerate(lin):
+        if not RE_AVISO.fullmatch(x):
+            continue
+        antes = lin[k - 1] if k else ""
+        if antes and not (RE_CAB.match(antes) or antes == antes.upper() or re.match(r"(?:Secretari|Gerente|Director|Sub|Acuerdo|_)", antes)):
+            continue
+        sellos = [j for j in range(k + 1, len(lin)) if RE_SELLO.fullmatch(lin[j])]
+        if sellos and not any(RE_ACTO.match(y) for y in lin[k:sellos[-1]]):
+            return lin[:k] + [y for y in lin[sellos[-1] + 1:] if not re.fullmatch(r"\d", y)]
+    return lin
+
+
+def quitar_anuncios(lin):
+    """Quita de una página lo que no es parte de ningún acto: la contraportada («Avance / Próxima Edición», que anuncia
+    otra edición), el recuadro de servicios de la ENAG y las solicitudes de marcas que van en páginas sin rótulo de Sección B."""
+    for k, x in enumerate(lin):
+        sigue = " ".join(lin[k:k + 4])
+        if re.fullmatch(r"Avance\.?", x) and (
+                re.match(r"Avance\W+Pr[óo]xima Edici[óo]n", sigue) or any("CENTROS DE DISTRIBUCI" in y for y in lin[k:])):
+            lin = lin[:k]
+            break
+    for k, x in enumerate(lin):
+        m = re.match(r"LA EMPRESA NACIONAL DE ARTES GR[ÁA]FICAS le ofrece los siguientes servicios:", " ".join(lin[k:k + 4]), re.I)
+        if m:
+            fin, largo = k, 0
+            while largo < m.end():
+                largo += len(lin[fin]) + 1
+                fin += 1
+            while fin < len(lin) and RE_SERVICIO.fullmatch(lin[fin]):
+                fin += 1
+            lin = lin[:k] + lin[fin:]
+            break
+    for k, x in enumerate(lin):         # «... no es responsable del contenido de las publicaciones, en todos los casos la misma es fiel...»
+        m = re.match(r"LA EMPRESA NACIONAL DE ARTES GR[ÁA]FICAS no es responsable del contenido de las publicaciones.{0,130}?prop[óo]sito\.?",
+                     " ".join(lin[k:k + 8]), re.I)
+        if m:
+            fin, largo = k, 0
+            while largo < m.end():
+                largo += len(lin[fin]) + 1
+                fin += 1
+            lin = lin[:k] + lin[fin:]
+            break
+    k = next((k for k, x in enumerate(lin) if re.match(r"\W*(?:1\W*)?(?:No\. )?Solicitud: ?[\d-]+", x)
+              and "olicitud de registro de:" in " ".join(lin[k:k + 6])), None)
+    if k is not None and not any(RE_ACTO.match(x) for x in lin[k:]):
+        lin = lin[:k]
+    return quitar_avisos(lin)
+
+
+def limpiar_paginas(paginas, imagenes=()):
     """paginas: lista de textos (uno por página del PDF). Devuelve la lista de renglones de la
-    Sección A como (número de página A, renglón) y un resumen de páginas."""
-    renglones, pag_a, pag_b = [], 0, 0
+    Sección A como (número de página A, renglón) y un resumen de páginas. imagenes: índices de las páginas que
+    solo traen texto en el encabezado; el resumen dice cuáles son de la Sección A."""
+    renglones, pag_a, pag_b, en_imagen = [], 0, 0, []
+    n = next((m.group(1) + m.group(2) for t in paginas[:1] for m in re.finditer(r"NUM\.\s*(\d\d)[,. ]*(\d{3})\b", t)), None)
+    numero = re.compile(rf"No\W+{n[:2]}[,.]{n[2:]}\.?") if n else None  # «No. 34,070» suelto en su renglón: es del encabezado
     for i, texto in enumerate(paginas):
         lin = [re.sub(r"[ \t ]+", " ", x).strip() for x in texto.split("\n")]
         lin = [x for x in lin if x]
-        es_b = i > 0 and (any(RE_SEC_B.match(x) for x in lin) or ("B." in lin and "A." not in lin))
+        es_b = i > 0 and (any(RE_SEC_B.match(x) or RE_SEC_B.match(x + " " + y) for x, y in zip(lin, lin[1:] + [""])) or ("B." in lin and "A." not in lin))
         if es_b:
             pag_b += 1
             continue
         pag_a += 1
+        if i in imagenes:
+            en_imagen.append(pag_a)
         if i == 0:
             lin = _portada(lin)
-        if i == 1:
+        else:
             lin = _recuadro(lin, r"^DIARIO OFICIAL DE LA REP", r"^CENTRO C[ÍI]VICO GUBERNAMENTAL")
         k = next((k for k, x in enumerate(lin) if x.startswith("El Diario Oficial La Gaceta circula")), None)
         if k is not None and any("Suscripciones" in x for x in lin[k:k + 6]):
             lin = lin[:k]  # recuadro de suscripciones de la contraportada
+        if i:
+            lin = quitar_anuncios(lin)
         fuera = set()
         for k, x in enumerate(lin):
-            if RE_CAB.match(x):
+            if RE_CAB.match(x) or (i and numero and numero.fullmatch(x)):
                 fuera.add(k)
             elif x in ("A.", "B."):
                 fuera.add(k)
@@ -89,7 +163,41 @@ def limpiar_paginas(paginas):
                     if 0 <= v < len(lin) and re.fullmatch(r"\d{1,4}", lin[v]):
                         fuera.add(v)
         renglones += [(pag_a, x) for k, x in enumerate(lin) if k not in fuera]
-    return renglones, {"paginas_a": pag_a, "paginas_b": pag_b}
+    return renglones, {"paginas_a": pag_a, "paginas_b": pag_b, **({"en_imagen": en_imagen} if en_imagen else {})}
+
+
+def rangos(numeros):
+    """[1, 2, 3, 7] -> «A. 1 - 3 y A. 7»."""
+    tramos = []
+    for n in sorted(numeros):
+        if tramos and tramos[-1][1] == n - 1:
+            tramos[-1][1] = n
+        else:
+            tramos.append([n, n])
+    t = [f"A. {a}" if a == b else f"A. {a} - {b}" for a, b in tramos]
+    return t[0] if len(t) == 1 else ", ".join(t[:-1]) + " y " + t[-1]
+
+
+def _paginas_texto(n):
+    return "Una página" if n == 1 else f"{n} páginas"
+
+
+def avisar_imagenes(actos, en_imagen):
+    """Pone en cada acto el aviso de las páginas suyas que son una imagen. Devuelve la frase para la edición, o ''."""
+    if not en_imagen:
+        return ""
+    for a in actos:
+        nums = [int(x) for x in re.findall(r"\d+", a["paginas"])]
+        suyas = [n for n in en_imagen if nums and nums[0] <= n <= nums[-1]]
+        if suyas:
+            t = rangos(suyas)
+            t = f" ({t})" if len(t) < 200 else ""
+            propio = (f"{_paginas_texto(len(suyas))} de este acto{t} solo trae{'n' if len(suyas) > 1 else ''} una imagen o un documento "
+                      "escaneado: ese contenido no está copiado aquí y hay que verlo en el PDF.")
+            a["aviso"] = " ".join(x for x in (a.get("aviso"), propio) if x)
+    t = rangos(en_imagen)
+    return (f"{_paginas_texto(len(en_imagen))} de la Sección A" + (f" ({t})" if len(t) < 200 else "")
+            + (" son imágenes" if len(en_imagen) > 1 else " es una imagen") + " y su contenido no está copiado en las notas")
 
 
 def _recuadro(lin, ini, fin):
@@ -128,6 +236,12 @@ def parrafos(lineas):
             out.append(x)
             continue
         p = out[-1]
+        if RE_FILA.fullmatch(x) or p.startswith("| "):
+            if RE_FILA.fullmatch(x) and p.startswith("| "):
+                out[-1] = p + "\n" + x
+            else:
+                out.append(x)
+            continue
         if RE_MARCA.fullmatch(p):  # marcador de lista solo en su renglón
             out[-1] = p + " " + x
             continue
@@ -182,6 +296,23 @@ def _encabezados(renglones, todo):
     return out
 
 
+def sin_membrete(lin):
+    """Renglones de la portada sin el membrete («EMPRESA NACIONAL DE ARTES GRÁFICAS ... DEL 2025. NÚM. 36,950», «Sección A»)."""
+    fin = next((k for k, x in enumerate(lin[:12]) if re.search(r"M\.\s*\d\d[,. ]\s?\d{3}$", x)), -1) + 1
+    while fin < len(lin) and re.fullmatch(r"Secci[óo]n\s+A", lin[fin]):
+        fin += 1
+    return lin[fin:]
+
+
+def _anunciado(num, sumario):
+    """¿Está el número en ese texto del sumario? También cuando la lista solo pone las siglas al principio
+    («Acuerdos CREE Nos. 60-2026, 61-2026» anuncia el «CREE-61-2026»)."""
+    if _compacto(num) in _compacto(sumario):
+        return True
+    m = re.fullmatch(r"([A-Z]{2,})-(\d+-\d{4})", num)
+    return bool(m and re.search(rf"\b{m.group(1)}\b", sumario) and re.search(rf"(?<![\d\-]){m.group(2)}(?!\d)", sumario))
+
+
 def separar_actos(renglones, sumario):
     """Corta la Sección A en actos. Un encabezado cuenta como inicio de acto si su número está en el
     sumario o si lo sigue la autoridad que lo emite (o un CONSIDERANDO)."""
@@ -194,20 +325,27 @@ def separar_actos(renglones, sumario):
         if RE_CERT.match(x) and k + 1 < len(lin) and RE_SUSCRITO.match(lin[k + 1]):
             cortes.append((k, None, ""))
             continue
+        if RE_ERRATA.match(x):          # corrige otra publicación: no es texto del acto que la precede
+            cortes.append((k, None, None))
+            continue
         m = RE_ACTO.match(x)
-        if not m or len(x) > 90 or (not m.group(3) and not RE_NUM_SOLO.fullmatch(numero_acto(m))):
+        if not m or len(x) > 90:
             continue
         num = numero_acto(m)
+        # sin «No.», el número tiene forma de tal («PCM-20-2025») o, si es solo cifras («ACUERDO 0141»), lo anuncia el sumario
+        if not m.group(3) and not RE_NUM_SOLO.fullmatch(num) and not (re.fullmatch(r"\d{3,}", num) and num in todo):
+            continue
         if cortes and cortes[-1][2] == num and k - cortes[-1][0] < 15:
             continue
         cerca = [y for y in lin[k + 1:k + 5]]
-        if _compacto(num) in todo or any(RE_AUTORIDAD.match(y) for y in cerca):
+        if _anunciado(num, " ".join(sumario or [])) or any(RE_AUTORIDAD.match(y) for y in cerca):
             cortes.append((k, m, num))
     actos = []
 
     def emisor_impreso(k):
         for j in range(k - 1, max(k - 5, -1), -1):
-            if RE_ACTO.match(lin[j]) or lin[j][-1] in ".;:,":
+            # «Secretaría de Derechos Humanos, Justicia, / Gobernación y Descentralización»: la coma no corta el nombre
+            if RE_ACTO.match(lin[j]) or lin[j][-1] in ".;:" or lin[j][-1] == "," and j == k - 1:
                 break
             if RE_EMISOR.match(lin[j]) and all(len(y) < 60 for y in lin[j:k]):
                 return j
@@ -217,28 +355,33 @@ def separar_actos(renglones, sumario):
     for k, m, num in cortes:
         j = emisor_impreso(k)
         limites.append((j if j is not None else k, k, m, num))
-    # un encabezado repetido, seguido de una o dos líneas, es la cita del número al pie o un rótulo de página
+    # un encabezado repetido, seguido de una o dos líneas o del cierre del acto («Dado en...»), es la cita del número
+    # al pie o un rótulo de página
     vistos, propios = set(), []
     for n, x in enumerate(limites):
         fin = limites[n + 1][0] if n + 1 < len(limites) else len(lin)
-        if x[3] and x[3] in vistos and len(" ".join(lin[x[1] + 1:fin])) < 200:
+        if x[3] and x[3] in vistos and (len(" ".join(lin[x[1] + 1:fin])) < 200 or lin[x[1] + 1].startswith("Dado en")):
             continue
         vistos.add(x[3])
         propios.append(x)
     limites = propios
     primero = limites[0][0] if limites else len(lin)
+    previo = sin_membrete(lin[:primero])        # si es muy corto para ser un acto, pasa al primero («... CERTIFICA:»)
     if len(" ".join(lin[:primero])) > 300:
+        previo = []
         det = "; ".join(e["detalle"] for e in entradas) if not limites else ""
         ms = RE_SUM.search(det) if len(entradas) == 1 and not limites else None
         tipo, carpeta = TIPOS[_sin_tildes(ms.group(1)).upper()] if ms else ("Otro acto", "Otros actos")
-        actos.append({"tipo": tipo, "carpeta": carpeta, "numero": ms.group(2).rstrip(".-") if ms else "", "titulo": "",
+        actos.append({"tipo": tipo, "carpeta": carpeta, "numero": RE_PEGADO.split(ms.group(2))[0].rstrip(".-") if ms else "", "titulo": "",
                       "emisor": (entradas[0]["emisor"] if entradas and not limites else ""), "sumario": det,
                       "desde": 0, "hasta": primero})
     for n, (ini, k, m, num) in enumerate(limites):
         fin = limites[n + 1][0] if n + 1 < len(limites) else len(lin)
-        tipo, carpeta = TIPOS[_sin_tildes(m.group(1))] if m else TIPOS["CERTIFICACION"]
-        if num:
-            ent = next((e for e in entradas if _compacto(num) in _compacto(e["detalle"])), None)
+        tipo, carpeta = TIPOS[_sin_tildes(m.group(1))] if m else ("Otro acto", "Otros actos") if num is None else TIPOS["CERTIFICACION"]
+        if num is None:
+            num, ent = "", next((e for e in entradas if re.search(r"\bFes? de erratas?\b", e["detalle"], re.I)), None)
+        elif num:
+            ent = next((e for e in entradas if _anunciado(num, e["detalle"])), None)
         else:
             ent = next((e for e in entradas if e["detalle"].startswith("Certificaci")), None)
         emisor = " ".join(lin[ini:k]) if ini < k else (ent["emisor"] if ent else "")
@@ -246,7 +389,9 @@ def separar_actos(renglones, sumario):
                       "sumario": ent["detalle"] if ent else "", "desde": k + 1, "hasta": fin})
     for a in actos:
         tramo = renglones[a["desde"]:a["hasta"]]
-        a["parrafos"] = parrafos([x for _, x in tramo])
+        while tramo and re.fullmatch(r"[_ ]{4,}", tramo[-1][1]):        # raya que separa un acto del siguiente
+            tramo = tramo[:-1]
+        a["parrafos"] = parrafos(previo + [x for _, x in tramo] if a is actos[0] else [x for _, x in tramo])
         pags = [p for p, _ in tramo] or [0]
         a["paginas"] = f"A. {pags[0]}" + (f" - {pags[-1]}" if pags[-1] != pags[0] else "")
         del a["desde"], a["hasta"]
@@ -274,7 +419,7 @@ def alertas(ed, actos, sin_texto=0, identidad=True):
         res.append(f"{sin_texto} páginas sin texto (imagen)")
     if not actos:
         res.append("sin actos identificados")
-    if any(a["tipo"] == "Otro acto" for a in actos):
+    if any(a["tipo"] == "Otro acto" and not a["titulo"] for a in actos):
         res.append("hay texto sin encabezado de acto")
     todo = _compacto(" ".join(f"{a['numero']} {a['titulo']} {' '.join(a['parrafos'])}" for a in actos)).replace("/", "-")
     faltan = [n for n in anunciados(ed.get("sumario")) if _compacto(n).replace("/", "-") not in todo]
@@ -325,9 +470,20 @@ def ruta_acto(ed, a, usadas):
     return ruta
 
 
+def _cuadro(p):
+    """Filas «| a | b |» como tabla de Markdown: todas con las mismas columnas; la primera es el encabezado."""
+    filas = [[c.strip() for c in x.strip()[1:-1].split("|")] for x in p.split("\n")]
+    n = max(len(f) for f in filas)
+    filas = ["| " + " | ".join(f + [""] * (n - len(f))) + " |" for f in filas]
+    return "\n".join([filas[0], "|" + " --- |" * n] + filas[1:]).replace("<", "&lt;")
+
+
 def _cuerpo_texto(pars):
     out = []
     for p in pars:
+        if all(RE_FILA.fullmatch(x) for x in p.split("\n")):
+            out.append(_cuadro(p))
+            continue
         m = RE_ARTICULO.match(p)
         if m:
             out.append(f"#### Artículo {m.group(2)}")

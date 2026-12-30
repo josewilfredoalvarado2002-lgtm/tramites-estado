@@ -6,11 +6,11 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 1487"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32653
 gaceta_fecha: "2011-10-27"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32653 (2011-10-27) - Renuncia de coordinadora de la UAP +5|La Gaceta 32653]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32653 (2011-10-27) - Renuncia de coordinadora de la UAP +9|La Gaceta 32653]]"
 paginas: "A. 2"
 sumario: "SECRETARÍA DE FINANZASACUERDOS NÚMEROS 1472, 1331, 1487,1512, 1462,1446-2011, 1471-2011,1190,1226 y 1470-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111027-32653/download"
-extraido: "2026-12-28"
+extraido: "2026-12-30"
 huella: "aa3d3b7a71ce8cda"
 aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Acuerdo |
 | Número | 1487 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32653 (2011-10-27) - Renuncia de coordinadora de la UAP +5\|La Gaceta 32653]] del 2011-10-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32653 (2011-10-27) - Renuncia de coordinadora de la UAP +9\|La Gaceta 32653]] del 2011-10-27 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | SECRETARÍA DE FINANZASACUERDOS NÚMEROS 1472, 1331, 1487,1512, 1462,1446-2011, 1471-2011,1190,1226 y 1470-2011. |
 
