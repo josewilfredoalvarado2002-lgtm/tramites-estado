@@ -63,7 +63,8 @@ Agregar una entrada en `fuentes.py` con el adaptador que corresponda:
 - `documentos_enlazados` — un documento = un trámite (SEN, CONSUCOOP, AHAC)
 - `calculadora` — páginas con la calculadora de trámites de WordPress: cada bloque «Requisitos: …» es un trámite (ARSA)
 
-Sin adaptador por ahora: AMDC (sus requisitos solo están en videos del aula virtual; no hay texto que copiar).
+- `amdc` (en `amdc.py`) — páginas de la AMDC y la UMAPS: separa los trámites de cada dependencia. Los trámites se escogieron
+  de una lista, así que todos llevan ficha; `area` y `ficha` dicen el área y qué no consta en el sitio.
 
 Con `"js": True` (o el selector que hay que esperar) la página se abre en un navegador.
 

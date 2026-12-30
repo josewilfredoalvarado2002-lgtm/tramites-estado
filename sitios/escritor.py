@@ -128,11 +128,14 @@ class Escritor:
         docs = [d["url"] for d in f.documentos]
         L += ["documentos:"] + [f"  - {q(u)}" for u in docs] if docs else ["documentos: []"]
         L += [f"actualizado_sitio: {q(f.actualizado_fuente)}",
-              f'dominio_verificado: "{self.dominio}"',
+              f'dominio_verificado: "{f.dominio or self.dominio}"',
               f"verificacion_dominio: {q(self.verificacion)}",
               f"extraido: {ahora:%Y-%m-%dT%H:%M}",
               f'huella: "{h}"',
               'estado_sitio: "Vigente"']
+        if self.f.get("area"):
+            falta = f.falta()
+            L += [f'area: "{self.f["area"]}"', f'ficha: "{"Falta: " + ", ".join(falta) if falta else "Completa"}"']
         if comp and comp["nivel"] == "posible":
             L.append(f'posible_equivalente_diger: "[[{comp["diger"]["archivo"]}|{comp["diger"]["titulo"]}]]"')
         L.append("---")
@@ -140,7 +143,7 @@ class Escritor:
 
     def cuerpo(self, f, ahora, comp):
         L = [INICIO, f"# {f.titulo}", "",
-             f"> [!info] Copia del sitio oficial de {self.f['nombre']} (`{self.dominio}`, {self.verificacion}), "
+             f"> [!info] Copia del sitio oficial de {self.f['nombre']} (`{f.dominio or self.dominio}`, {self.verificacion}), "
              "tal como aparece en el sitio. No se resumió, completó ni verificó. El crawler reescribe este bloque "
              "cuando el sitio cambia; tus anotaciones van en Notas propias.", ""]
         if comp and comp["nivel"] == "posible":
@@ -151,13 +154,19 @@ class Escritor:
         L += ["## Cabecera", "", "| Dato | Según el sitio |", "| --- | --- |",
               f"| Institución | {self.f['nombre']} |", f"| Categoría | {f.categoria or 'No consta en el sitio'} |",
               f"| Última actualización que muestra el sitio | {f.actualizado_fuente or 'No consta en el sitio'} |",
-              f"| Calidad de la extracción | {f.calidad().replace('_', ' ')} |", ""]
+              f"| Calidad de la extracción | {f.calidad().replace('_', ' ')} |"]
+        if self.f.get("area"):
+            L.append(f"| No consta en el sitio | {', '.join(f.falta()) or 'Nada de lo que se revisa'} |")
+        L.append("")
+        if f.elegida and not f.tiene_requisitos():
+            L += ["> [!warning] El sitio no publica los requisitos de este trámite: solo enlaza "
+                  "el formulario. Confirmalos con la institución.", ""]
         if any(k.endswith("(según el documento)") or k.endswith("(según el documento oficial)") or " — " in k
                for k in f.secciones):
             L += ["> [!note] Las partes «según el documento» son el texto literal del PDF o Word oficial, "
                   "ordenado bajo el encabezado que le corresponde (para qué se hace, requisitos, costo...). "
                   "Lo que no se pudo ubicar queda en «Otro texto del documento».", ""]
-        for k, v in _ordenadas(f.secciones):
+        for k, v in (f.secciones.items() if f.elegida else _ordenadas(f.secciones)):   # elegida: el orden del sitio
             texto = md(v)
             if reparar.es_seccion_documento(k):
                 texto = reparar.documento(texto, vocabulario(self.boveda))

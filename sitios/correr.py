@@ -10,6 +10,7 @@ import os
 import sys
 
 import adaptadores
+import amdc
 from diger import comparar
 from escritor import Escritor
 from fuentes import FUENTES
@@ -32,7 +33,7 @@ def correr(siglas, destino, limite=None):
         return False
     log(f"{siglas}: dominios verificados {sorted(permitidos)} — {reg['estado']}")
     cli = Cliente(permitidos, js=fuente.get("js", False))
-    ad = getattr(adaptadores, fuente["adaptador"])
+    ad = amdc.amdc if fuente["adaptador"] == "amdc" else getattr(adaptadores, fuente["adaptador"])
     params = dict(fuente["parametros"])
     if limite and fuente["adaptador"] == "descargas_wpdm":
         params["limite"] = limite

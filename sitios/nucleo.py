@@ -91,6 +91,7 @@ class Cliente:
         self.s = requests.Session()
         self.s.headers["User-Agent"] = UA
         self.rechazadas = []
+        self.reintentar_404 = True   # False: un enlace roto no se vuelve a pedir
 
     def permitido(self, url):
         return base(urlparse(url).hostname) in self.permitidos
@@ -117,6 +118,8 @@ class Cliente:
                     time.sleep(self.pausa)
                     return r
                 ultimo = f"HTTP {r.status_code}"
+                if r.status_code == 404 and not self.reintentar_404:
+                    break
             except requests.RequestException as e:
                 ultimo = type(e).__name__
             time.sleep(4 * intento)
@@ -186,6 +189,8 @@ class Ficha:
     secciones: dict = field(default_factory=dict)   # encabezado -> texto, en el orden del sitio
     documentos: list = field(default_factory=list)  # [{nombre, url, texto_extraido}]
     avisos: list = field(default_factory=list)
+    elegida: bool = False      # trámite escogido a mano de la lista del sitio: siempre lleva ficha
+    dominio: str = ""          # si la página está en un dominio secundario oficial
 
     def contenido(self):
         """Lo que se compara entre corridas (sin fechas de extracción)."""
@@ -196,11 +201,30 @@ class Ficha:
     # ---- análisis: para qué se hace, requisitos, formulario
     def para_que(self):
         from estructura import para_que_de_pagina
+        if self.elegida:   # solo la definición que da el sitio («Es la licencia por medio de la cual...»)
+            d = self.secciones.get("Descripción", "")
+            return d if d.startswith("Es ") and not any(a.startswith("La descripción del sitio") for a in self.avisos) else ""
         return para_que_de_pagina(self.secciones, self.titulo)
 
     def tiene_requisitos(self):
         from estructura import tiene_requisitos_pagina
+        if self.elegida and self._lista_en_pagina():
+            return True
         return tiene_requisitos_pagina(self.secciones)
+
+    def _lista_en_pagina(self):
+        """La página del trámite trae una lista (viñetas o números) de al menos dos puntos."""
+        return any(len(re.findall(r"^(?:\d{1,2}[.)-]|- |[a-z]\))", v, re.M)) >= 2 or re.match(r"requisitos", k, re.I) and len(v) > 30
+                   for k, v in self.secciones.items() if " — " not in k and not k.startswith("Información general"))
+
+    def falta(self):
+        """Qué no consta en lo que publica el sitio sobre este trámite."""
+        renglones = [l for v in self.secciones.values() for l in v.split("\n")]
+        monto = any(re.search(r"(\bL\.?\s?|Lps\.?\s?)\d|\d\s?(Lps|lempiras)", l) and
+                    not re.search(r"descuento|(mayor|menor)(es)? (de|a) L", l, re.I) for l in renglones)
+        plazo = any(re.search(r"(tiempo|plazo|t[eé]rmino) (de|estimado|m[aá]ximo)[^.\n]{0,40}(respuesta|entrega|resoluci[oó]n|emisi[oó]n)|"
+                              r"se (entrega|resuelve|emite)[^.\n]{0,40}\d+\s*\)?\s*(d[ií]as|horas)", l, re.I) for l in renglones)
+        return [n for n, hay in (("requisitos", self.tiene_requisitos()), ("costo", monto), ("tiempo de respuesta", plazo)) if not hay]
 
     def solo_formulario(self):
         """Todo lo que hay es un formulario para llenar (o la ficha es de tipo formato)."""
@@ -214,6 +238,8 @@ class Ficha:
     def relevante(self):
         """Se guarda si trae requisitos; si no, solo si explica un trámite y no es un formulario.
         Un documento ilegible se guarda solo si su título dice que es de requisitos."""
+        if self.elegida:
+            return True
         if self.tiene_requisitos():
             return True
         if self.solo_formulario():

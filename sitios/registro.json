@@ -10191,6 +10191,35 @@
      "senal_identidad": false,
      "redirige_a_otro": false,
      "puntos": 1
+    },
+    {
+     "dominio": "umaps.hn",
+     "responde": true,
+     "estado_http": 200,
+     "url_probada": "https://www.umaps.hn/",
+     "url_final": "https://www.umaps.hn/",
+     "dominio_final": "umaps.hn",
+     "titulo": "UMAPS – Tu empresa pública",
+     "cloudflare": false,
+     "identifica": true,
+     "tecnologia": "WordPress",
+     "enlaces_tramites": [
+      {
+       "texto": "Trámites y requisitos",
+       "url": "https://www.umaps.hn/tramites-y-requisitos/"
+      }
+     ],
+     "enlaces_externos": [],
+     "senal_gob": false,
+     "senal_diger": false,
+     "senal_identidad": true,
+     "redirige_a_otro": false,
+     "puntos": 2,
+     "enlazado_por": [
+      "AMDC"
+     ],
+     "senal_enlazado": true,
+     "rol": "secundario oficial"
     }
    ],
    "estado": "verificado (dominio .hn con respaldo oficial)"
