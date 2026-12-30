@@ -24,6 +24,7 @@ tipo: "normativa_mes"
 | 2023-11-15 | [[11 Normativa/La Gaceta/2023/La Gaceta 36384 (2023-11-15) - Tasas por servicios de firma electrónica +2\|La Gaceta 36384]] | 3 |
 | 2023-11-14 | [[11 Normativa/La Gaceta/2023/La Gaceta 36383 (2023-11-14) - Derogación Acuerdo 002-2021, madera de pino +1\|La Gaceta 36383]] | 2 |
 | 2023-11-13 | [[11 Normativa/La Gaceta/2023/La Gaceta 36382 (2023-11-13) - Traslado presupuestario al SANAA +3\|La Gaceta 36382]] | 4 |
+| 2023-11-11 | [[11 Normativa/La Gaceta/2023/La Gaceta 36381 (2023-11-11) - Contrato de la ENEE (2)\|La Gaceta 36381]] | 2 |
 | 2023-11-10 | [[11 Normativa/La Gaceta/2023/La Gaceta 36380 (2023-11-10) - Reforma Reglamento Antecedentes Penales\|La Gaceta 36380]] | 1 |
 | 2023-11-09 | [[11 Normativa/La Gaceta/2023/La Gaceta 36379 (2023-11-09) - Reforma Acuerdo 153-GA-2021, Misión en China\|La Gaceta 36379]] | 1 |
 | 2023-11-08 | [[11 Normativa/La Gaceta/2023/La Gaceta 36378 (2023-11-08) - Reglamento Valores Gubernamentales, ENEE +3\|La Gaceta 36378]] | 4 |

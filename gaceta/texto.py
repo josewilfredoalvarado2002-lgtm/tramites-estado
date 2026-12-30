@@ -14,7 +14,7 @@ CARPETA = "11 Normativa"
 MAYUS = "A-ZÁÉÍÓÚÑÜ"
 
 RE_CAB = re.compile(
-    r"^(?:L?a Gaceta|Secci[óo]n\s*[AB]\s+(?:Acuerdos y Leyes|Avisos Legales)"
+    r"^(?:L?a Gaceta|Secci[óo]n\s*[“\"]A-\d[”\"]|Secci[óo]n\s*[AB]\s+(?:Acuerdos y Leyes|Avisos Legales)"
     r"|(?:La Gaceta )?REP[ÚU]BLICA\s+DE\s+HONDURAS\s*-\s*TEGUCIGALPA.{0,70}No\.\s*[\d,. ]+\S{0,4}"
     # en las páginas escaneadas el número va en otro renglón, o la fecha no se leyó
     r"|REP[ÚU]BLICA\s+DE\s+HONDURAS\s*-\s*TEGUCIGALPA(?:, ?M[. ]*(?:D[. ]*)?(?:C[., ]*)?(?:La Gaceta)?(?:\d+ ?DE ?[A-Z]+ ?DEL? ?\d*)?)?)$")
@@ -28,7 +28,7 @@ RE_ACTO = re.compile(
     # número: 034-2023, SEN-026-2021, PCM 20-2025, PCM- 055-2020, J.D. 001-05-02-2020
     rf"((?:[A-Z][A-Z.]*(?:-\s?|\s)(?=\d))?[A-Z0-9][\w\-/]*(?:\.\d+)?)\s*"
     rf"(?:[.\-]+(?:\s*Sesi[óo]n.*)?)?(?:\s+DEL?\s+[{MAYUS} ]+)?$")
-RE_NUM_SOLO = re.compile(r"(?:[A-Z][A-Z.]*-)?\d\w*[-/][\w\-/]*\d")
+RE_NUM_SOLO = re.compile(r"(?:[A-Z][A-Z.]*-){0,3}\d\w*[-/][\w\-/]*\d")
 
 
 def numero_acto(m):
@@ -328,6 +328,9 @@ def separar_actos(renglones, sumario):
         if RE_ERRATA.match(x):          # corrige otra publicación: no es texto del acto que la precede
             cortes.append((k, None, None))
             continue
+        if x == "CONVOCATORIA" and cortes and cortes[-1][2] is None:      # sigue a la fe de errata y no es parte de ella
+            cortes.append((k, None, None))
+            continue
         m = RE_ACTO.match(x)
         if not m or len(x) > 90:
             continue
@@ -343,7 +346,7 @@ def separar_actos(renglones, sumario):
     actos = []
 
     def emisor_impreso(k):
-        for j in range(k - 1, max(k - 5, -1), -1):
+        for j in range(k - 1, max(k - 6, -1), -1):
             # «Secretaría de Derechos Humanos, Justicia, / Gobernación y Descentralización»: la coma no corta el nombre
             if RE_ACTO.match(lin[j]) or lin[j][-1] in ".;:" or lin[j][-1] == "," and j == k - 1:
                 break
@@ -354,7 +357,12 @@ def separar_actos(renglones, sumario):
     limites = []
     for k, m, num in cortes:
         j = emisor_impreso(k)
-        limites.append((j if j is not None else k, k, m, num))
+        ini = j if j is not None else k
+        for i in range(ini - 1, max(ini - 3, -1), -1):      # «Poder Judicial / Honduras / Corte Suprema de Justicia»
+            if re.fullmatch(r"Poder (?:Judicial|Legislativo|Ejecutivo)", lin[i]) and lin[i + 1:ini] in ([], ["Honduras"]):
+                ini = i
+                break
+        limites.append((ini, k, m, num))
     # un encabezado repetido, seguido de una o dos líneas o del cierre del acto («Dado en...»), es la cita del número
     # al pie o un rótulo de página
     vistos, propios = set(), []
@@ -379,12 +387,13 @@ def separar_actos(renglones, sumario):
         fin = limites[n + 1][0] if n + 1 < len(limites) else len(lin)
         tipo, carpeta = TIPOS[_sin_tildes(m.group(1))] if m else ("Otro acto", "Otros actos") if num is None else TIPOS["CERTIFICACION"]
         if num is None:
-            num, ent = "", next((e for e in entradas if re.search(r"\bFes? de erratas?\b", e["detalle"], re.I)), None)
+            busca = r"\bConvocatoria\b" if lin[k] == "CONVOCATORIA" else r"\bFes? de erratas?\b"
+            num, ent = "", next((e for e in entradas if re.search(busca, e["detalle"], re.I)), None)
         elif num:
             ent = next((e for e in entradas if _anunciado(num, e["detalle"])), None)
         else:
             ent = next((e for e in entradas if e["detalle"].startswith("Certificaci")), None)
-        emisor = " ".join(lin[ini:k]) if ini < k else (ent["emisor"] if ent else "")
+        emisor = " ".join(x for x in lin[ini:k] if x not in ("Poder Judicial", "Honduras") or k - ini < 3) if ini < k else (ent["emisor"] if ent else "")
         actos.append({"tipo": tipo, "carpeta": carpeta, "numero": num, "titulo": lin[k], "emisor": emisor,
                       "sumario": ent["detalle"] if ent else "", "desde": k + 1, "hasta": fin})
     for a in actos:

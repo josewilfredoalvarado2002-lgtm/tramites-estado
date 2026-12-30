@@ -29,7 +29,8 @@ def parsear_ediciones(html: str) -> dict:
     for d in raiz.buscar(clase="edocman-document"):
         t = d.primero(tag="a", clase="edocman-document-title-link")
         titulo = texto_unico(t.texto()) if t else ""
-        m = re.fullmatch(r"(\d{4})(\d{2})(\d{2})\s*-\s*(\d+)", titulo)
+        # «20261001 - 37260»; también «20230303 - 36,170», «20250616 - -36865», «20231111 TOMO I-36381» y solo la fecha
+        m = re.fullmatch(r"(\d{4})(\d{2})(\d{2})(?:\s*TOMO\s+([IVXL]+))?(?:\s*-[\s-]*(\d+(?:,\d{3})?))?", titulo)
         descarga = next((a.get("href") for a in d.buscar(tag="a") if (a.get("href") or "").endswith("/download")), None)
         ver = next((a.get("href") for a in d.buscar(tag="a") if re.search(r"/viewdocument/\d+$", a.get("href") or "")), None)
         tam = d.primero(clase="sizeinformation")
@@ -38,7 +39,8 @@ def parsear_ediciones(html: str) -> dict:
         ediciones.append({
             "titulo": titulo,
             "fecha": f"{m.group(1)}-{m.group(2)}-{m.group(3)}" if m else None,
-            "numero": int(m.group(4)) if m else None,
+            "numero": int(m.group(5).replace(",", "")) if m and m.group(5) else None,
+            "tomo": m.group(4) if m else None,
             "detalle": urllib.parse.urljoin(BASE, t.get("href")) if t is not None else None,
             "descarga": urllib.parse.urljoin(BASE, descarga) if descarga else None,
             "ver": urllib.parse.urljoin(BASE, ver) if ver else None,
