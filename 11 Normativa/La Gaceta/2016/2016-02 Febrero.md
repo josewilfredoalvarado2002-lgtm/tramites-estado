@@ -16,7 +16,7 @@ tipo: "normativa_mes"
 | 2016-02-23 | [[11 Normativa/La Gaceta/2016/La Gaceta 33967 (2016-02-23) - Supervisión carretera Tegucigalpa-Catacamas\|La Gaceta 33967]] | 1 |
 | 2016-02-22 | [[11 Normativa/La Gaceta/2016/La Gaceta 33966 (2016-02-22) - Acuerdo con UNICEF, familiares dependientes +3\|La Gaceta 33966]] | 4 |
 | 2016-02-20 | [[11 Normativa/La Gaceta/2016/La Gaceta 33965 (2016-02-20) - Contingente de maíz blanco 2016 +1\|La Gaceta 33965]] | 2 |
-| 2016-02-19 | [[11 Normativa/La Gaceta/2016/La Gaceta 33964 (2016-02-19) - Conmemoración del Diario La Gaceta\|La Gaceta 33964]] | 1 |
+| 2016-02-19 | [[11 Normativa/La Gaceta/2016/La Gaceta 33964 (2016-02-19) - Renuncia de Secretario de Gobernación +4\|La Gaceta 33964]] | 5 |
 | 2016-02-18 | [[11 Normativa/La Gaceta/2016/La Gaceta 33963 (2016-02-18) - Contrato de energía Río Quilio 1 +2\|La Gaceta 33963]] | 3 |
 | 2016-02-17 | [[11 Normativa/La Gaceta/2016/La Gaceta 33962 (2016-02-17) - Reglamento Ley de Centros de Llamadas +3\|La Gaceta 33962]] | 4 |
 | 2016-02-16 | [[11 Normativa/La Gaceta/2016/La Gaceta 33961 (2016-02-16) - Contrato de energía Río Humuya +1\|La Gaceta 33961]] | 2 |

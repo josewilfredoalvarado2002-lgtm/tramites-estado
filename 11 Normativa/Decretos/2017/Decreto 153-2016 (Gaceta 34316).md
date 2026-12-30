@@ -6,12 +6,12 @@ titulo: "DECRETO No. 153-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34316
 gaceta_fecha: "2017-04-18"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34316 (2017-04-18) - Pesca artesanal en Laguna de los Micos +2|La Gaceta 34316]]"
-paginas: "A. 7 - 8"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34316 (2017-04-18) - Pesca artesanal en Laguna de los Micos +1|La Gaceta 34316]]"
+paginas: "A. 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170418-34316/download"
-extraido: "2026-12-28"
-huella: "b160493f911e48b0"
+extraido: "2026-12-30"
+huella: "a837cdbc7413a2f0"
 aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---
 <!-- portal:inicio -->
@@ -22,8 +22,8 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Decreto |
 | Número | 153-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34316 (2017-04-18) - Pesca artesanal en Laguna de los Micos +2\|La Gaceta 34316]] del 2017-04-18 |
-| Páginas | A. 7 - 8 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34316 (2017-04-18) - Pesca artesanal en Laguna de los Micos +1\|La Gaceta 34316]] del 2017-04-18 |
+| Páginas | A. 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 > [!warning] El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo.
@@ -54,45 +54,13 @@ ARTÍCULO 2.- Autorizar a la Junta Directiva del Congreso Nacional, para que hag
 
 ARTÍCULO 3.- El presente Decreto entra en vigencia a partir del día de su publicación en el Diario Oficial “La Gaceta”.
 
-Dado en la ciudad de Tegucigalpa, municipio del Distrito Central, en el Salón de Sesiones del Congreso Nacional, a No. 34,316 los veintinueve días del mes de noviembre del año dos mil dieciséis.
+Dado en la ciudad de Tegucigalpa, municipio del Distrito Central, en el Salón de Sesiones del Congreso Nacional, a los veintinueve días del mes de noviembre del año dos mil dieciséis.
 
 ANTONIO CÉSAR RIVERA CALLEJAS PRESIDENTE ROMÁN VILLEDA AGUILAR SECRETARIO JOSÉ TOMÁS ZAMBRANO MOLINA SECRETARIO Al Poder Ejecutivo
 
 Por Tanto: Ejecútese.
 
-Tegucigalpa, M.D.C., 21 de diciembre de 2016 JUAN ORLANDO HERNÁNDEZ ALVARADO PRESIDENTE DE LA REPÚBLICA MARÍA DEL CARMEN NASSAR EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 18 DE ABRIL DEL 2017 No. 34,316 Avance Próxima Edición
-
-\1) ACUERDA. Rectificar el Acuerdo Ministerial No. 4359 ¡Pronto tendremos! de fecha 09 de noviembre del 2016, mediante el cual se : - : o autorizó PRIMERO: Integrar la Comisión Especial de A) Suplemento Corte Suprema de Justicia.
-
-Evaluación para la Revisión y Análisis de las ofertas del Proceso de la LICITACION PUBLICA NACIONAL No. 017-2016-85S.
-
-CENTROS DE DISTRIBUCIÓN:
-
-LA CEIBA SAN PEDRO SULA CHOLUTECA
-
-La Ceiba, Atlántida, barrio Solares Nuevos, Ave. | Salida a Puerto Cortés, Centro Comercial, “Los | Choluteca, Choluteca, barrio La Esperanza, calle, Colón, edificio Pina, 2a. planta, Aptos. A-8 y A-9, | Castaños”. Teléfono: 25519910. barrio La Esperanza, calle, principal, costado Tel.: 443-4484 Oeste, del Campo AGACH, Tel.: 782-0881 La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus clientes el servicio en versión digital a nivel nacional e internacional en su página web www. lagaceta.hn Para mayor información llamar al Tel.: 2230-1339 o al correo: gacetadigitalhn(dgmail. com Contamos con:
-
-1. Suscripción por seis meses Lps. 1,000.00
-
-2. Suscripción por 1 año Lps. 2,000.00
-
-3. Servicio de consulta en línea.
-
-El Diario Oficial_La Gaceta circula de lunes a sábado Tels.: 2230-6767, 2230-1120, 2291-0357 y 2291-0359 Suscripciones:
-
-Nombre:
-
-Dirección:
-
-Teléfono:
-
-Empresa:
-
-Dirección Oficina:
-
-Teléfono Oficina:
-
-Remita sus datos a: Empresa Nacional de Artes Gráficas precio unitario: Lps. 15.00 Suscripción Lps. 2,000.00 anual, seis meses Lps. 1,000.00 Empresa Nacional de Artes Gráficas (E.N.A.G.) PBX: 2230-3026. Colonia Miraflores Sur, Centro Cívico Gubernamental = o — ooo
+Tegucigalpa, M.D.C., 21 de diciembre de 2016 JUAN ORLANDO HERNÁNDEZ ALVARADO PRESIDENTE DE LA REPÚBLICA MARÍA DEL CARMEN NASSAR EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL
 
 ## Fuente
 

@@ -2,15 +2,15 @@
 tipo: "gaceta"
 gaceta_numero: 34331
 gaceta_fecha: "2017-05-06"
-paginas_seccion_a: 5
-paginas_seccion_b: 43
+paginas_seccion_a: 4
+paginas_seccion_b: 44
 actos: 1
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170506-34331/download"
 url_detalle: "https://enag.gob.hn/index.php/gaceta-digital/2017/mayo/20170506-34331"
-extraido: "2026-12-28"
-cotejo: "pendiente"
-cotejo_detalle: "Texto corregido según el PDF: 1 notas de acto, 830 palabras recuperadas. Pendiente: hay texto sin encabezado de acto; el sumario anuncia y no aparece: PCM-034-2017; 48 páginas del PDF son imagen y su texto viene de reconocimiento óptico."
-cotejo_fecha: "2026-12-28"
+extraido: "2026-12-30"
+cotejo: "corregida"
+cotejo_detalle: "48 páginas del PDF son imagen y su texto viene de reconocimiento óptico. Texto corregido según el PDF: 1 notas de acto, 94 palabras recuperadas."
+cotejo_fecha: "2026-12-30"
 ---
 <!-- portal:inicio -->
 # La Gaceta No. 34331 del 2017-05-06
@@ -24,7 +24,7 @@ cotejo_fecha: "2026-12-28"
 
 ## Actos de la Sección A
 
-- [[11 Normativa/Otros actos/2017/Otros actos (Gaceta 34331)|Otros actos]] (A. 1 - 5)
+- [[11 Normativa/Decretos/2017/Decreto PCM-034-2017 (Gaceta 34331)|DECRETO EJECUTIVO NÚMERO PCM-034-2017]] (A. 1 - 3)
 
 La Sección B (Avisos Legales) no se copia.
 

@@ -38,13 +38,29 @@ def columnas(bloques, ancho):
     return "\n".join(salida)
 
 
+def _fin_sin_seccion_b(lineas, ancho):
+    """Último renglón del sumario en las ediciones sin Sección B, que no traen «Desprendible para su comodidad»: la última
+    página anunciada («A. 1253 - 1500») de la mitad derecha, sin saltos de más de 60 puntos (90 entre «SUMARIO» y la primera)."""
+    ini = next((b for _, b, t in lineas if re.fullmatch(r"S ?U ?M ?A ?R ?I ?O", t) and b[0] > ancho / 2), None)
+    fin = None
+    if ini is not None:
+        for b, t in sorted(((b, t) for _, b, t in lineas if b[0] > ancho / 2 and b[1] > ini[1]), key=lambda x: x[0][1]):
+            if b[1] - (fin or ini)[3] > (60 if fin else 90):
+                break
+            if re.fullmatch(r"A\.\s*\d+(?:\s*[-–]\s*\d+)?", t) and b[0] > ancho * 0.75:
+                fin = b
+    return fin
+
+
 def recuadro(lineas, ancho):
     """lineas: (bloque, (x0, y0, x1, y1), texto). Devuelve el rectángulo del sumario, desde «SUMARIO» (o «Sección A»)
     hasta «Desprendible para su comodidad» y solo en esa mitad de la página. None si no se ubica con certeza."""
     mitad = ancho / 2
     fin = next((b for _, b, t in lineas if t.startswith("Desprendible para su comodidad")), None)
     if fin is None:
-        return None
+        fin = _fin_sin_seccion_b(lineas, ancho)
+        if fin is None:
+            return None
     derecha = (fin[0] + fin[2]) / 2 >= mitad
 
     def en_lado(b):
@@ -135,14 +151,78 @@ def _palabras(t):
     return Counter(re.findall(r"\w{3,}", t))
 
 
+def numero_pagina(pagina):
+    """(sección, número) que la página lleva impreso al pie, «3 A.»; None si no se distingue."""
+    alto = pagina.rect.height
+    pal = [w for w in pagina.get_text("words") if w[1] > alto * 0.78]
+    res = []
+    for a in pal:
+        if a[4] not in ("A.", "B."):
+            continue
+        for b in pal:
+            if re.fullmatch(r"\d{1,4}", b[4]) and abs((b[1] + b[3]) - (a[1] + a[3])) < 14 and (0 <= b[0] - a[2] < 30 or 0 <= a[0] - b[2] < 30):
+                res.append((a[1], a[4][0], int(b[4])))
+    return max(res)[1:] if res else None
+
+
+def orden_paginas(numeros):
+    """Orden de lectura de las páginas. numeros: lo que da numero_pagina en cada una. Solo intercambia dos páginas
+    seguidas de la Sección A impresas al revés (A. 2 antes que A. 1); en lo demás deja el orden del PDF."""
+    orden, i = list(range(len(numeros))), 0
+    while i + 1 < len(numeros):
+        a, b = numeros[i], numeros[i + 1]
+        if a and b and a[0] == b[0] == "A" and a[1] == b[1] + 1:
+            orden[i], orden[i + 1] = i + 1, i
+            i += 1
+        i += 1
+    return orden
+
+
+def ordenar(doc, ocr=None):
+    """Pone las páginas del documento en su orden de lectura. Devuelve el OCR con los índices nuevos."""
+    orden = orden_paginas([numero_pagina(p) for p in doc])
+    if orden != list(range(len(orden))):
+        doc.select(orden)
+        ocr = {orden.index(i): x for i, x in (ocr or {}).items()}
+    return ocr
+
+
+_ENCABEZADO = re.compile(r"La Gaceta|Secci[óo]n\s+[AB]|Acuerdos y Leyes|Avisos Legales|REP[ÚU]BLICA DE HONDURAS|TEGUCIGALPA,? ?M\. ?D\. ?C\.,?"
+                         r"|\d{1,2} DE [A-Z]+ DEL? ?\d*|N[o.]\.? ?[\d.,]+|\b[AB]\.")
+
+
+def solo_encabezado(doc, ocr=()):
+    """Índices de las páginas cuyo único texto es el encabezado y cuyo contenido es una imagen o un dibujo."""
+    res = set()
+    for i, p in enumerate(doc):
+        t = re.sub(r"\s+", " ", p.get_text())
+        if i in ocr or not t.strip() or len(re.findall(r"\w", _ENCABEZADO.sub("", t))) >= 60:
+            continue
+        if p.get_images() or len(p.get_drawings()) > 20:
+            res.add(i)
+    return res
+
+
+def portada_ocr(lineas, ancho):
+    """Primera página leída de una imagen. El reconocimiento parte la banda «AÑO ... NUM. 34,316» en trozos que quedan
+    mezclados con el inicio del primer acto: aquí la cabecera va siempre antes y termina en el renglón del número."""
+    num = next(((b, t) for _, b, t in lineas if re.search(r"NUM\.\s*[\d,. ]+$", t)), None)
+    r = recuadro(lineas, ancho)
+    if num is None:
+        return por_lineas(lineas, ancho, r)
+    hasta = num[0][3]
+    cuerpo = [(n, b, t) for n, b, t in lineas if (b[1] + b[3]) / 2 > hasta and not re.fullmatch(r"Secci[óo]n\s+A", t)
+              and not (r and re.fullmatch(r"B\.\s*\d+\s*-\s*\d+", t) and b[1] < r[3] + 30)]
+    return num[1] + "\n" + por_lineas(cuerpo, ancho, r)
+
+
 def paginas_documento(doc, ocr=None):
     """Texto de cada página del documento, listo para texto.limpiar_paginas. ocr: {índice de página: renglones} para
     las páginas que son una imagen, con el mismo formato de lineas_pagina."""
     paginas = []
     for i, p in enumerate(doc):
         if ocr and i in ocr:
-            t = primera_pagina(ocr[i], p.rect.width) if i == 0 else None
-            paginas.append(t if t is not None else por_lineas(ocr[i], p.rect.width))
+            paginas.append((portada_ocr if i == 0 else por_lineas)(ocr[i], p.rect.width))
             continue
         t = primera_pagina(lineas_pagina(p), p.rect.width) if i == 0 else None
         if t is None:

@@ -7,11 +7,11 @@ emisor: "Tribunal Superior de Cuentas"
 gaceta_numero: 34337
 gaceta_fecha: "2017-05-13"
 gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34337 (2017-05-13) - Reforma Régimen de Carrera del TSC|La Gaceta 34337]]"
-paginas: "A. 1 - 40"
+paginas: "A. 1 - 39"
 sumario: "Certificación: Acuerdos Administrativos Nos. 001-2017-TSC y 002-2017-TSC"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170513-34337/download"
-extraido: "2026-12-28"
-huella: "f2a2e53c0ecb1c57"
+extraido: "2026-12-30"
+huella: "28337a202765db4c"
 aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---
 <!-- portal:inicio -->
@@ -23,7 +23,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Número | No consta en la fuente |
 | Emisor | Tribunal Superior de Cuentas |
 | Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34337 (2017-05-13) - Reforma Régimen de Carrera del TSC\|La Gaceta 34337]] del 2017-05-13 |
-| Páginas | A. 1 - 40 |
+| Páginas | A. 1 - 39 |
 | Según el sumario de La Gaceta | Certificación: Acuerdos Administrativos Nos. 001-2017-TSC y 002-2017-TSC |
 
 > [!warning] El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo.
@@ -52,7 +52,9 @@ ARTÍCULO 4.- Para la aplicación del presente Régimen se entiende por Funciona
 
 Asistentes de los Miembros del Pleno, Gerente y Subgerente de Coordinación General, Secretario General, Secretario General Adjunto, los Gerentes y Subgerentes de Áreas, Jefes y Subjefes Adjuntos de Área y los cargos que de igual jerarquía, sean creados por el Pleno del Tribunal.
 
-ARTÍCULO $5.- Se exceptúan de la aplicación de este régimen los siguientes:
+#### Artículo 5
+
+ARTÍCULO 5.- Se exceptúan de la aplicación de este régimen los siguientes:
 
 a. Los empleados por contrato;
 
@@ -80,15 +82,15 @@ ARTÍCULO 8.- Para efecto de la aplicación de este Régimen, serán atribucione
 
 4. Diseñar periódicamente, en coordinación con las distintas 2 HA dependencias de la Entidad, el perfil de competencias de los puestos y establecer metodologías de evaluación de dichas competencias.
 
-Planificar, organizar, dirigir y supervisar los procesos de reclutamiento y selección del personal.
+5. Planificar, organizar, dirigir y supervisar los procesos de reclutamiento y selección del personal.
 
-Desarrollar e implementar los programas de inducción para el personal nuevo de la Institución.
+6. Desarrollar e implementar los programas de inducción para el personal nuevo de la Institución.
 
-Coordinar y apoyar los Funcionarios encargados de los procesos de evaluación del rendimiento personal.
+7. Coordinar y apoyar los Funcionarios encargados de los
 
-Llevar los registros actualizados de la información referente al personal de la Institución así como también se llevará información estadística detallada sobre los resultados de los procesos de selección, desglosados por año, de manera que se pueda apreciar en forma integral el número y porcentaje de cargos de todos los empleados y funcionarios al servicios del Tribunal, incluidos los de libre nombramiento y remoción, los cargos permanentes, nombramientos e interinato de emergencia o de cualquier naturaleza, con financiamiento nacional e internacional, con el propósito de llevar un registro de la forma en que fueron cubiertas las vacantes, si fue por exámenes de oposición, nombramientos directos o de cualquier otra naturaleza; cuantos impugnados, cuantos auditados y cuáles fueron los resultados de dichas impugnaciones y auditorías.
+8. Llevar los registros actualizados de la información procesos de evaluación del rendimiento personal. referente al personal de la Institución así como también se llevará información estadística detallada sobre los resultados de los procesos de selección, desglosados por año, de manera que se pueda apreciar en forma integral el número y porcentaje de cargos de todos los empleados y funcionarios al servicios del Tribunal, incluidos los de libre nombramiento y remoción, los cargos permanentes, nombramientos e interinato de emergencia o de cualquier naturaleza, con financiamiento nacional e internacional, con el propósito de llevar un registro de la forma en que fueron cubiertas las vacantes, si fue por exámenes de oposición, nombramientos directos o de cualquier otra naturaleza; cuantos impugnados, cuantos auditados y cuáles fueron los resultados de dichas impugnaciones y auditorías.
 
-Ejercer un buen control administrativo de los recursos humanos, realizando controles adecuados de asistencia, REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 13 DE MAYO DEL 2017 permanencia, vacaciones, licencias y permisos del personal de la Institución.
+9. Ejercer un buen control administrativo de los recursos humanos, realizando controles adecuados de asistencia, permanencia, vacaciones, licencias y permisos del personal de la Institución.
 
 Efectuar el trámite de nombramientos, despidos, renuncias, ascensos, traslados y sanciones disciplinarias del personal de la Institución.
 
@@ -118,8 +120,6 @@ Efectuar el trámite de nombramientos, despidos, renuncias, ascensos, traslados 
 
 22. la Institución.
 
-No. 34,337
-
 23. Coordinar las actividades de capacitación provenientes de la cooperación Internacional o de las relaciones institucionales con órganos similares.
 
 24. Mantener registros acerca de los cursos, instructores, participantes, material didáctico, resultados obtenidos; y llevar archivos de la documentación producida en los eventos de capacitación.
@@ -144,9 +144,9 @@ ARTÍCULO 26 A.- El Pleno del Tribunal podrá ordenar la cancelación del nombra
 
 ARTÍCULO 28.- Para ingresar al Servicio del Tribunal se requiere: a)... b)...
 
-Cc)...
+c) Cc)...
 
-m) Constancia de haber presentado las declaraciones juradas A. EEK No. 34,337 La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 13 DE MAYO DEL 2017 de ingresos, activos y pasivos al Tribunal en los casos que aplique de conformidad a lo establecido en la Ley Orgánica del Tribunal Superior de Cuentas y su respectivo Reglamento General, sin perjuicio de las disposiciones internas emanadas del Pleno sobre esta exigencia.
+m) Constancia de haber presentado las declaraciones juradas de ingresos, activos y pasivos al Tribunal en los casos que aplique de conformidad a lo establecido en la Ley Orgánica del Tribunal Superior de Cuentas y su respectivo Reglamento General, sin perjuicio de las disposiciones internas emanadas del Pleno sobre esta exigencia.
 
 #### Artículo 37
 
@@ -165,8 +165,6 @@ k) Registrar personalmente su asistencia a la Institución por los medios destin
 #### Artículo 51
 
 ARTÍCULO 51.- Cuando el Tribunal haga uso de las facultades excepcionales mencionadas en el Artículo anterior, el personal cancelado tendrá derecho las indemnizaciones conforme a Ley.
-
-4 HA
 
 #### Artículo 52
 
@@ -190,23 +188,25 @@ h) Gozar, después de cada año de servicios, de vacaciones remuneradas por el p
 
 \1) Disfrutar de licencia remunerada por causas justificadas tales como: enfermedad, gravidez, accidentes, duelo, becas de estudio y programas de capacitación;
 
-\3) Percibir los beneficios sociales, tal y como se establece en el presente Régimen;
+j) Percibir los beneficios sociales, tal y como se establece en el presente Régimen;
 
-\5) Percibir viáticos y gastos de viaje cuando tengan que trasladarse fuera de su residencia, para ejecutar labores propias del Tribunal. Los viáticos serán asignados conforme el reglamento respectivo;
+l) Percibir viáticos y gastos de viaje cuando tengan que trasladarse fuera de su residencia, para ejecutar labores propias del Tribunal. Los viáticos serán asignados conforme el reglamento respectivo;
 
 m) Ser tratados por sus superiores con la debida consideración, sin ofensas de palabra u obra que pudieran afectar su dignidad;
 
-Ser seleccionado para optar a becas de estudio, dentro y fuera del país; participar en cursos, seminarios y otras actividades de desarrollo profesional y a menciones o distinciones honoríficas por servicios distinguidos, perseverancia, puntualidad, eficiencia o cualquier otro reconocimiento y de acuerdo a los procedimientos que se establezcan;
+n) Ser seleccionado para optar a becas de estudio, dentro y fuera del país; participar en cursos, seminarios y otras actividades de desarrollo profesional y a menciones o distinciones honoríficas por servicios distinguidos, perseverancia, puntualidad, eficiencia o cualquier otro reconocimiento y de acuerdo a los procedimientos que se establezcan;
 
-Gozar de los beneficios del Instituto Hondureño de Seguridad Social y del Instituto Nacional de Jubilaciones y Pensiones de los Empleados y Funcionarios del Poder Ejecutivo de conformidad a sus leyes;
+o) Gozar de los beneficios del Instituto Hondureño de Seguridad Social y del Instituto Nacional de Jubilaciones y Pensiones de los Empleados y Funcionarios del Poder Ejecutivo de conformidad a sus leyes;
 
 p) Gozar de licencias por enfermedad así: Menores o iguales a tres días, autorizados por el médico del Tribunal, de cuatro días en adelante, las extendidas o ratificadas por el Instituto Hondureño de Seguridad Social;
 
 q) Licencias por prenatal, post-natal y lactancia;
 
-Al pago del tiempo laborado en forma extraordinaria;
+r) Al pago del tiempo laborado en forma extraordinaria;
 
-Al pago de sus derechos laborales al cesar la relación laboral con el Tribunal por motivo de despido justificado así: l.-Vacaciones causadas y las proporcionales;
+s) Al pago de sus derechos laborales al cesar la relación laboral con el Tribunal por motivo de despido justificado así:
+
+1. Vacaciones causadas y las proporcionales;
 
 2.-Décimo tercero mes o aguinaldo proporcional;
 
@@ -216,7 +216,7 @@ Al pago de sus derechos laborales al cesar la relación laboral con el Tribunal 
 
 t) Ser indemnizados en el caso de retirarse del Tribunal por cualquier causa, a excepción de los despidos con causa justificada así:
 
-l. Auxilio de cesantía equivalente a un mes de sueldo por cada año trabajado, hasta un máximo de 15 años, o su valor proporcional cuando no hubiere cumplido el año.
+1. Auxilio de cesantía equivalente a un mes de sueldo por cada año trabajado, hasta un máximo de 15 años, o su valor proporcional cuando no hubiere cumplido el año.
 
 2. Preaviso, equivalente a un mes de sueldo por cada año trabajado hasta un límite de dos años o la proporción cuando no los tuviere completos.
 
@@ -228,7 +228,7 @@ l. Auxilio de cesantía equivalente a un mes de sueldo por cada año trabajado, 
 
 6. Bono por vacaciones causadas y proporcionales; contadas a partir de la fecha de ingreso del empleado.
 
-7. Enel caso de cancelación de mujeres en estado de embarazo, cuando su retiro no sea voluntario, se pagará además lo siguiente:
+7. En el caso de cancelación de mujeres en estado de embarazo, cuando su retiro no sea voluntario, se pagará además lo siguiente:
 
 a) Indemnización de dos meses de sueldo;
 
@@ -236,7 +236,7 @@ b) Indemnización de 180 horas en concepto de lactancia; c)El pago del descanso 
 
 u) Gozar de una hora diaria de 12 ama 1 pm, para la ingesta de sus alimentos.
 
-En el caso de retiro voluntario por parte de los funcionarios y empleados, se deberá solicitar dictamen al Departamento de planificación y Presupuesto acerca de la disponibilidad A. HZ REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 13 DE MAYO DEL 2017 No. 34,337 La Gaceta financiera para este propósito. Quien haya recibido prestaciones laborales del Tribunal no podrá volver a laborar en éste hasta que haya transcurrido un año de su retiro.
+En el caso de retiro voluntario por parte de los funcionarios y empleados, se deberá solicitar dictamen al Departamento de planificación y Presupuesto acerca de la disponibilidad financiera para este propósito. Quien haya recibido prestaciones laborales del Tribunal no podrá volver a laborar en éste hasta que haya transcurrido un año de su retiro.
 
 #### Artículo 59
 
@@ -248,7 +248,11 @@ La solicitud debidamente justificada hasta por seis meses podrá ser autorizada 
 
 ARTÍCULO 73.- Se consideran faltas leves:
 
-a) b)
+a) …
+
+b) …
+
+c) …
 
 h) La acumulación de seis llegadas tardes en un mes, sin perjuicio de la deducción de sueldo, en proporción al tiempo total de llegadas después de la hora de entrada por la mañana y a la hora del almuerzo.
 
@@ -256,27 +260,55 @@ h) La acumulación de seis llegadas tardes en un mes, sin perjuicio de la deducc
 
 ARTÍCULO 74.- Constituyen faltas menos graves:
 
+a) …
+
 b) La reiteración de 3 faltas leves dará lugar la sanción correspondiente a una falta menos grave;
 
-e) La Acumulación de siete a doce llegadas tarde en un mes, sin perjuicio de la deducción del sueldo por el tiempo computado como llegada tardía;
+c) …
 
-A A.
+d) …
+
+e) La Acumulación de siete a doce llegadas tarde en un mes, sin perjuicio de la deducción del sueldo por el tiempo computado como llegada tardía;
 
 #### Artículo 75
 
 ARTÍCULO 75.- Constituyen faltas graves:
 
-La acumulación de más de doce llegadas tardías en un mes tanto al inicio de la jornada como a la hora de almuerzo, sin perjuicio de la deducción del sueldo por el tiempo computado por llegadas tardías;
+a) …
 
-g) h) ))
+b) …
 
-k) 5) El incumplimiento por parte de los funcionarios o empleados de la orden de traslado.
+c) …
 
-Emitida por el Pleno del Tribunal ya sea en la misma Sede Central del Tribunal u otras Sedes Regionales.
+d) …
 
-Incumplimiento del Plan Operativo Anual por negligencia del funcionario o empleado responsable del área.
+e) La acumulación de más de doce llegadas tardías en un mes tanto al inicio de la jornada como a la hora de almuerzo, sin perjuicio de la deducción del sueldo por el tiempo computado por llegadas tardías;
 
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 13 DE MAYO DEL 2017
+f) …
+
+g) …
+
+h) …
+
+i) …
+
+j) …
+
+k) …
+
+l) …
+
+m) …
+
+n) …
+
+o) …
+
+p) El incumplimiento por parte de los funcionarios o empleados de la orden de traslado.
+
+q) Emitida por el Pleno del Tribunal ya sea en la misma Sede Central del Tribunal u otras Sedes Regionales.
+
+r) Incumplimiento del Plan Operativo Anual por negligencia del funcionario o empleado responsable del área.
 
 #### Artículo 76
 
@@ -284,7 +316,7 @@ ARTÍCULO 76.- Las medidas disciplinarias serán de tres tipos:
 
 Leo.
 
-Zo...
+2. Zo...
 
 3.- Suspensión del trabajo sin goce de sueldo desde nueve días calendario hasta cuatro meses, en el caso de faltas graves de conformidad a la gravedad de la falta, la medida que corresponda aplicar sea el despido.
 
@@ -294,7 +326,7 @@ ARTÍCULO 77.- Los empleados y funcionarios del Tribunal podrán ser despedidos 
 
 a) b)
 
-\3) Por Restructuración.
+j) Por Restructuración.
 
 k) Por la suspensión por más de 120 días, a criterio del Pleno Tribunal.
 
@@ -304,7 +336,7 @@ k) Por la suspensión por más de 120 días, a criterio del Pleno Tribunal.
 
 ARTÍCULO 80.- La audiencia de descargos, se celebrará ante el Gerente de Talento Humano o ante el empleado en el cual este delegue dicha función; el Gerente de Asesoría Legal o el empleado en que éste delegue esa función; con la presencia del empleado y de dos testigos, nominados, uno por la institución y otro por el empleado. En ningún caso, el empleado que por delegación deba celebrar dicha audiencia, podrá ser el jefe inmediato con el cual se haya originado el conflicto que dio motivo a los hechos imputados.
 
-Tal audiencia, se verificará dentro de los tres días hábiles No. 34,337 siguientes a la notificación.
+Tal audiencia, se verificará dentro de los tres días hábiles siguientes a la notificación.
 
 #### Artículo 84
 
@@ -328,7 +360,7 @@ La Gerencia de Talento Humano levantará un censo en el mes de noviembre, de los
 
 #### Artículo 108
 
-ARTÍCULO 108.- La suspensión total o parcial de los Funcionarios o Empleados del Tribunal, no implica su terminación ni extingue los derechos y obligaciones que A. MÁ No. 34,337 La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 13 DE MAYO DEL 2017 emanen de los mismos, en cuanto al reintegro al trabajo y continuidad del acuerdo, siendo los términos de la suspensión los ya descritos en el Régimen Disciplinario y los que establezca el Pleno del Tribunal hasta por un máximo de ciento veinte (120) días.
+ARTÍCULO 108.- La suspensión total o parcial de los Funcionarios o Empleados del Tribunal, no implica su terminación ni extingue los derechos y obligaciones que emanen de los mismos, en cuanto al reintegro al trabajo y continuidad del acuerdo, siendo los términos de la suspensión los ya descritos en el Régimen Disciplinario y los que establezca el Pleno del Tribunal hasta por un máximo de ciento veinte (120) días.
 
 La suspensión deberá ser notificada a los empleados y funcionarios afectados en el término de quince (15) días antes de la interrupción de las funciones que desempeñan.
 
@@ -362,15 +394,13 @@ CUARTO: El presente Acuerdo deberá ser publicado en el Diario Oficial LA GACETA
 
 Y para efectos de su publicación en el Diario Oficial La Gaceta, firmo y sello la presente CERTIFICACIÓN, en la ciudad de Tegucigalpa, municipio del Distrito Central, a los veintisiete días del mes de marzo del año dos mil diecisiete.- DOY FE.
 
-ABOG. SANTIAGO ANTONIO REYES PAZ SECRETARIO GENERAL TSC REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 13 DE MAYO DEL 2017 CERTIFICACIÓN El Infrascrito, Secretario General del Tribunal Superior de Cuentas, CERTIFICA: ACUERDO ADMINISTRATIVO No. 002-2017-TSC EL TRIBUNAL SUPERIOR DE CUENTAS:
+ABOG. SANTIAGO ANTONIO REYES PAZ SECRETARIO GENERAL TSC CERTIFICACIÓN El Infrascrito, Secretario General del Tribunal Superior de Cuentas, CERTIFICA: ACUERDO ADMINISTRATIVO No. 002-2017-TSC EL TRIBUNAL SUPERIOR DE CUENTAS:
 
 CONSIDERANDO: El Tribunal Superior de Cuentas como ente rector del sistema de control, tiene dentro de sus atribuciones el establecimiento de un sistema de transparencia en la gestión de los servidores públicos; objetivo vinculado al logro de una Administración pública eficiente, transparente y orientada a resultados, un objetivo específico orientado a estructurar una administración pública eficiente que actúe con honestidad, transparencia y rendición de cuentas y se oriente a la obtención de resultados en beneficio de la sociedad y del desarrollo nacional; y una línea de acción orientada a Fortalecer la Carrera Administrativa, respetando la equidad de género, para dotar a la Administración Pública de personal idóneo que actúe con apego a la ética, transparencia y rendición de cuentas, mediante mecanismos de ingreso, estabilidad, promoción y remuneración por resultados, méritos, idoneidad profesional y ética.
 
 CONSIDERANDO: Que el Régimen Laboral del Tribunal Superior de Cuentas debe asegurar que el personal nombrado o contratado, cumpla con los requerimientos para el desempeño de sus cargos así como con los principios de eficiencia, integridad y eficacia. En tal sentido la estructura organizativa del Ente Rector del Sistema de Control debe estar en correspondencia y justificada en función de lograr que su gestión sea cada día más eficaz y económica.
 
 CONSIDERANDO: Que la aprobación de la Estructura Organizativa, Manual de Funciones y Descripción de Puestos, es una competencia del Pleno de Magistrados del Tribunal Superior de Cuentas.
-
-No. 34,337
 
 POR TANTO:
 
@@ -390,23 +420,25 @@ Encargado de los macroprocesos de toma de decisiones colegiadas, definición de 
 
 Principales Funciones:
 
-l. Emitir las resoluciones que den lugar a responsabilidad administrativa o civil y darles el curso legal correspondiente.
+1. Emitir las resoluciones que den lugar a responsabilidad administrativa o civil y darles el curso legal correspondiente.
 
 2. Remitir al Ministerio Público en los casos en que se detecten indicios de responsabilidad penal.
 
 3. Establecer y definir los lineamientos para la planificación estratégica y desarrollo institucional del TSC.
 
-4. Nombrar, contratar, ascender, suspender y remover el personal con base a lo señalado A. BE No. 34,337 La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 13 DE MAYO DEL 2017 en la Ley, su reglamento y en los reglamentos internos del Tribunal.
+4. Nombrar, contratar, ascender, suspender y remover el personal con base a lo señalado en la Ley, su reglamento y en los reglamentos internos del Tribunal.
 
-Aprobar el plan operativo anual y su correspondienteproyectodepresupuesto, vigilar su cumplimiento y evaluar sus resultados.
+5. Aprobar el plan operativo anual y su
 
-Remitir el proyecto de presupuesto anual del Tribunal a la Secretaría de Finanzas para su aprobación por el Congreso Nacional.
+6. Remitir el proyecto de presupuesto anual del correspondiente proyecto de presupuesto, vigilar su cumplimiento y evaluar sus resultados.
 
-Vigilar el cumplimiento de las recomendaciones efectuadas como resultado de las acciones de control y fiscalización.
+Tribunal a la Secretaría de Finanzas para su aprobación por el Congreso Nacional.
 
-Ordenar la ejecución de auditorías O evaluaciones especiales.
+7. Vigilar el cumplimiento de las recomendaciones efectuadas como resultado de las acciones de control y fiscalización.
 
-Formular proyectos de ley y de reforma jurídica en temas relacionados con el control y fiscalización de los recursos públicos.
+8. Ordenar la ejecución de auditorías O evaluaciones especiales.
+
+9. Formular proyectos de ley y de reforma jurídica en temas relacionados con el control y fiscalización de los recursos públicos.
 
 Celebrar convenios de cooperación con entidades internacionales, entidades del Estado, universidades y centro de estudios superiores.
 
@@ -422,11 +454,9 @@ Vigilar la implementación de la Convención Interamericana contra la Corrupció
 
 13. 14.
 
-Vigilar el cumplimiento de lasresponsabilidades
+Vigilar el cumplimiento de las responsabilidades
 
-15. inherentes a la Secretaría General de la DA A.
-
-Organización Centroamericana y del Caribe, de Entidades (OCCEES).
+15. inherentes a la Secretaría General de la Organización Centroamericana y del Caribe, de Entidades (OCCEES).
 
 Fiscalizadoras Superiores Emitir y aprobar las actualizaciones del
 
@@ -448,21 +478,21 @@ Proponer al Congreso Nacional, terna de candidatos para optar al cargo de Audito
 
 Conceder permiso a sus miembros para ejercer la docencia.
 
-22. Aprobar el informe que se debe presentar al Congreso Nacional sobre la liquidación del Presupuesto General de Ingresos y Egresos de la República.
+22. 23. Aprobar el informe que se debe presentar al Congreso Nacional sobre la liquidación del Presupuesto General de Ingresos y Egresos de la República.
 
-23 Aprobar el informe de actividades que se debe presentar al Congreso Nacional.
+Aprobar el informe de actividades que se debe presentar al Congreso Nacional.
 
 24. Emitir las normas generales de fiscalización interna y externa.
 
 25. Todas las demás funciones que le asigna la Constitución Política y la Ley y el Reglamento de la Ley del Tribunal Superior de Cuentas y
 
-26. demás disposiciones queregulenla organización y funcionamiento del TSC.
+26. demás disposiciones que regulen la organización y funcionamiento del TSC.
 
 Funciones del Presidente del Tribunal Asumir la representación Legal del Tribunal
 
-l. 2.
+1. 2.
 
-Dirigir las sesiones del Pleno La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 13 DE MAYO DEL 2017 No. 34,337
+Dirigir las sesiones del Pleno
 
 3. Preparar, conjuntamente con la Secretaria General, las convocatorias a sesiones y el proyecto de agenda.
 
@@ -484,23 +514,21 @@ Encargado de verificar la efectividad y funcionamiento del control interno de la
 
 Principales Funciones:
 
-l. Elaborar el plan anual de auditoría, para aprobación del pleno.
+1. Elaborar el plan anual de auditoría, para aprobación del pleno.
 
-2. Supervisarel funcionamiento del control interno de la Institución, señalando las debilidades, fallas y riesgos observados.
+2. Supervisar el funcionamiento del control interno de la Institución, señalando las debilidades, fallas y riesgos observados.
 
 3. Realizar análisis periódicos de la ejecución del presupuesto, así como de la contabilidad patrimonial de la Institución.
 
 4. Evaluación objetiva y sistemática de las operaciones financieras, administrativas y de gestión del TSC y preparar el informe correspondiente conteniendo comentarios, conclusiones y recomendaciones.
 
-Preparar estudios, análisis, apreciaciones y recomendaciones sobre los procedimientos y actividades de la administración.
+5. Preparar estudios, análisis, apreciaciones y recomendaciones sobre los procedimientos y actividades de la administración.
 
-:
+6. Verificar la implantación de las medidas y acciones correctivas recomendadas por los informes de la auditoría interna.
 
-Verificar la implantación de las medidas y acciones correctivas recomendadas por los informes de la auditoría interna.
+7. Participar en las sesiones que el Pleno le solicite.
 
-Participar en las sesiones que el Pleno le solicite.
-
-Ejecutar las demás funciones que le sean asignadas en el marco de su competencia.
+8. Ejecutar las demás funciones que le sean asignadas en el marco de su competencia.
 
 1.3. UNIDAD DE GESTIÓN DE PROYECTOS
 
@@ -508,25 +536,19 @@ Encargado del proceso administración y seguimiento de los Proyectos de Inversi�
 
 Principales funciones:
 
-Determinar, en coordinación con las distintas dependencias las necesidades en materia de desarrollo y mejoramiento del Tribunal, así como de gestionar la obtención de recursos para la ejecución de los procesos de modernización, desarrollo y fortalecimiento institucional.
+1. Determinar, en coordinación con las
 
-Asesorar al Pleno en la celebración de convenios para realizar proyectos de inversión en el Tribunal.
+2. Asesorar al Pleno en la celebración de distintas dependencias las necesidades en materia de desarrollo y mejoramiento del Tribunal, así como de gestionar la obtención de recursos para la ejecución de los procesos de modernización, desarrollo y fortalecimiento institucional. convenios para realizar proyectos de inversión en el Tribunal.
 
-Coordinar y administrar los proyectos de inversión con fondos externos.
+3. Coordinar y administrar los proyectos de inversión con fondos externos.
 
-Promover y Fortalecer las relaciones de cooperación con instituciones similares de control y fiscalización superior y con organismos internacionales de financiamiento, proponiendo al pleno alianzas estratégicas, relaciones de cooperación convenios interinstitucionales con otras entidades extranjeras que contribuyan al fortalecimiento del TSC.
+4. Promover y Fortalecer las relaciones de cooperación con instituciones similares de control y fiscalización superior y con organismos internacionales de financiamiento, proponiendo al pleno alianzas estratégicas, relaciones de cooperación convenios interinstitucionales con otras entidades extranjeras que contribuyan al fortalecimiento del TSC.
 
-Elaborar perfiles de proyectos con
+5. Elaborar perfiles de proyectos con base a las necesidades detectadas y presentarlos ante organismos o entidades internacionales o nacionales para gestionar la cooperación para el desarrollo de dichos proyectos.
 
-A. MAL
+6. Elaborar el plan operativo de su dependencia, teniendo en cuenta los lineamientos y objetivos estratégicos fijados por el TSC.
 
-No. 34,337 La Gaceta
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 13 DE MAYO DEL 2017 base a las necesidades detectadas y presentarlos ante organismos o entidades internacionales o nacionales para gestionar la cooperación para el desarrollo de dichos proyectos.
-
-Elaborar el plan operativo de su dependencia, teniendo en cuenta los lineamientos y objetivos estratégicos fijados por el TSC.
-
-Ejecutar las demás funciones que le sean asignadas en el marco de su competencia.
+7. Ejecutar las demás funciones que le sean asignadas en el marco de su competencia.
 
 UNIDAD DE RESPONSABILIDAD ADMINISTRATIVA
 
@@ -534,25 +556,33 @@ UNIDAD DE RESPONSABILIDAD ADMINISTRATIVA
 
 Principales funciones:
 
-Evacuar y proponer recomendación de sanciones en aplicación del artículo 100 de la Ley del Tribunal y responder por los resultados de las mismas. audiencias de Coordinar la realización descargo derivadas de la aplicación de Responsabilidades Administrativas Colaborar con las Gerencias y Jefaturas en la elaboración de las Responsabilidades Administrativas de su competencia.
+1. Evacuar y proponer recomendación de sanciones en aplicación del artículo 100 de la Ley del Tribunal y responder por los resultados de las mismas. audiencias de
 
-Establecer mecanismos de información y coordinación con las Gerencias y Jefaturas que permitan un mejor control y calidad de los informes de Responsabilidades Administrativas Colaborar con las Auditorías Internas de las Instituciones en la elaboración y remisión 12 de Responsabilidades Administrativas de su competencia.
+2. Coordinar la realización descargo derivadas de la aplicación de Responsabilidades Administrativas
 
-Recibir, evaluar y canalizar, los Responsabilidades Administrativas que le competen. informes de Levantar y llevar una base de datos de los funcionarios que se presenten a Audiencias de descargo.
+3. Colaborar con las Gerencias y Jefaturas en la elaboración de las Responsabilidades Administrativas de su competencia. y coordinación con las Gerencias
 
-Elaborar el Plan Operativo y Estratégico de la Dependencia.
+4. Establecer mecanismos de información y Jefaturas que permitan un mejor control y calidad de los informes de Responsabilidades Administrativas
 
-Ejecutar las demás funciones que le sean asignadas en el marco de su competencia.
+5. Colaborar con las Auditorías Internas de las Instituciones en la elaboración y remisión 12 de Responsabilidades Administrativas de su competencia. evaluar y canalizar, los Responsabilidades Administrativas que le competen.
+
+6. Recibir, informes de
+
+7. Levantar y llevar una base de datos de los funcionarios que se presenten a Audiencias de descargo.
+
+8. Elaborar el Plan Operativo y Estratégico de la Dependencia. le sean asignadas en el marco de su
+
+9. Ejecutar las demás funciones que competencia.
 
 1.5 UNIDAD DE INVESTIGACIONES INTERNAS.
 
 1.6
 
-l. Clasificar, dar trámite o archivar denuncias presentadas en contra de funcionarios, empleados del Tribunal; o/y auditores internos de las instituciones.
+1. Clasificar, dar trámite o archivar denuncias presentadas en contra de funcionarios, empleados del Tribunal; o/y auditores internos de las instituciones.
 
-Investigar y documentar toda denuncia de los funcionarios, empleados del Tribunal Superior de Cuentas; y de los auditores internos de las instituciones.
+2. Investigar y documentar toda denuncia de los funcionarios, empleados del Tribunal Superior de Cuentas; y de los auditores internos de las instituciones.
 
-Crear métodos y procedimientos de investigación válidos para examinar denuncias.
+3. Crear métodos y procedimientos de investigación válidos para examinar denuncias.
 
 1.6 UNIDAD DE LUCHA CONTRA LA CORRUPCIÓN YEL ENRIQUECIMIENTO ILÍCITO Encargado de conducir la investigación de funcionarios en base a las declaraciones juradas presentadas.
 
@@ -560,19 +590,23 @@ Principales Funciones:
 
 Seleccionar mediante métodos científicos las declaraciones juradas de aquellos sujetos que
 
-l. presenten riesgo significativo, para ser objeto REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 13 DE MAYO DEL 2017 de verificación, proponer métodos científicos para valorar y determinar confiablemente el enriquecimiento ilícito Verificar la información contenida en las declaraciones juradas presentadas por los servidores públicos y detectar si hay indicios para ser seleccionados e iniciar el proceso de investigación.
+1. presenten riesgo significativo, para ser objeto de verificación, proponer métodos científicos para valorar y determinar confiablemente el enriquecimiento ilícito
 
-Practicar de oficio, por denuncia de particulares, a solicitud de las autoridades o a solicitud del propio funcionario, las investigaciones que correspondan para establecer la existencia o no de enriquecimiento ilícito del servidor público.
+2. Verificar la información contenida en las declaraciones juradas presentadas por los servidores públicos y detectar si hay indicios para ser seleccionados e iniciar el proceso de investigación.
 
-Tramitar y resolver las denuncias que le sean remitidas por la Gerencia de Veeduría Social, que hayan sido formuladas por presunción de enriquecimiento ilícito de servidores públicos. informes de Elaborar presunción de enriquecimiento ilícito y remitirlos a la Gerencia de Evaluación y Control de Calidad.
+3. Practicar de oficio, por denuncia de particulares, a solicitud de las autoridades o a solicitud del propio funcionario, las investigaciones que correspondan para establecer la existencia o no de enriquecimiento ilícito del servidor público. remitidas por la Gerencia de Veeduría Social, que hayan sido formuladas por presunción de enriquecimiento ilícito de servidores públicos. informes de
 
-Diseñar el sistema de selección de expedientes a investigar por nivel de riesgo.
+4. Tramitar y resolver las denuncias que le sean
 
-Sistematizar procedimientos y metodologías de investigación de enriquecimiento ilícito, que permitan en coordinación con otras dependencias, la elaboración y actualización de manuales y guías de procedimientos.
+5. Elaborar presunción de enriquecimiento ilícito y remitirlos a la Gerencia de Evaluación y Control de Calidad. a investigar por nivel de riesgo.
 
-Coordinar con Asesoría Legal, propuestas de mecanismos, dispositivos legales y/o medidas correctivas que faciliten la labor de investigación.
+6. Diseñar el sistema de selección de expedientes
 
-Liderar la elaboración del plan operativo y estratégico de su Departamento.
+7. Sistematizar procedimientos y metodologías
+
+8. Coordinar con Asesoría Legal, propuestas de investigación de enriquecimiento ilícito, que permitan en coordinación con otras dependencias, la elaboración y actualización de manuales y guías de procedimientos. de mecanismos, dispositivos legales y/o medidas correctivas que faciliten la labor de investigación.
+
+9. Liderar la elaboración del plan operativo y estratégico de su Departamento.
 
 Ejecutar las demás funciones que le sean
 
@@ -580,15 +614,15 @@ Ejecutar las demás funciones que le sean
 
 NIVEL EJECUTIVO
 
-2. INCLUYE LAS GERENCIAS CUYA FINALIDAD ES BRINDAR ASESORÍA Y APOYO ADMINISTRATIVO Y LOGÍSTICO GERENCIA DE COORDINACIÓN GENERAL 2.1 No. 34,337 Encargada de coordinar las actividades con órganos operadores de justicia y de verificar conducta ética de funcionarios y empleados del Tribunal y de auditores entidades internos de las sujetas a fiscalización.
+2. INCLUYE LAS GERENCIAS CUYA FINALIDAD ES BRINDAR ASESORÍA Y APOYO ADMINISTRATIVO Y LOGÍSTICO GERENCIA DE COORDINACIÓN GENERAL 2.1 Encargada de coordinar las actividades con órganos operadores de justicia y de verificar conducta ética de funcionarios y empleados del Tribunal y de auditores entidades internos de las sujetas a fiscalización.
 
 Principales Funciones:
 
-Reportar al Pleno, sobre el desarrollo de las actividades institucionales del área de su competencia.
+1. Reportar al Pleno, sobre el desarrollo de las actividades institucionales del área de su competencia.
 
-Elaborar el Plan Operativo y presupuesto de la Gerencia, de acuerdo a los lineamientos y objetivos estratégicos del TSC.
+2. Elaborar el Plan Operativo y presupuesto de la Gerencia, de acuerdo a los lineamientos y objetivos estratégicos del TSC.
 
-Coordinar y Supervisar las Oficinas Regionales del Tribunal.
+3. Coordinar y Supervisar las Oficinas Regionales del Tribunal.
 
 Las demás funciones que le sean asignadas en el
 
@@ -598,23 +632,23 @@ OFICINAS REGIONALES
 
 2.1.1 Oficinas creadas para atender investigaciones y otros trámites inherentes a las funciones de la Secretaria General, en la Zona Norte, Zona Atlántida, Zona Occidental y otras que el TSC llegue a aprobar.
 
-Verificar los bienes patrimoniales que se encuentran localizados en instituciones de la región de su influencia.
+1. Verificar los bienes patrimoniales que se encuentran localizados en instituciones de la región de su influencia.
 
-Ejecutar las investigaciones programadas y colaborar en la realización de aquellas auditorías que requieran información, evitando la movilización personal de la oficina central.
+2. Ejecutar las investigaciones programadas y colaborar en la realización de aquellas auditorías que requieran información, evitando la movilización personal de la oficina central. dependencia
 
-Elaborar el plan operativo y estratégico de la dependencia Representar al Tribunal, como enlace entre las instituciones del sector público que pertenecen a su jurisdicción y el Tribunal Superior de Cuentas.
+3. Elaborar el plan operativo y estratégico de la
 
-No. 34,337 La Gaceta
+4. Representar al Tribunal, como enlace entre las instituciones del sector público que pertenecen a su jurisdicción y el Tribunal Superior de Cuentas.
 
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 13 DE MAYO DEL 2017 Recibirdeclaracionesjuradas delos funcionarios públicos del área de su jurisdicción.
+5. Recibir declaraciones juradas de los funcionarios públicos del área de su jurisdicción.
 
-Solicitar a la oficina central, se realicen investigaciones sobre aquellos casos de corrupción que sean de su conocimiento y pertenezca a su jurisdicción.
+6. Solicitar a la oficina central, se realicen investigaciones sobre aquellos casos de corrupción que sean de su conocimiento y pertenezca a su jurisdicción.
 
-Notificar a petición de la Secretaría General, Informes, Pliegos de Responsabilidad Civil, Administrativa, o cualquier otro documento que se les solicite notificar.
+7. Notificar a petición de la Secretaría General, Informes, Pliegos de Responsabilidad Civil, Administrativa, o cualquier otro documento que se les solicite notificar.
 
-Participar como observador en los procesos de licitación, concurso y subastas que se lleven a cabo en lugares de su jurisdicción, estableciendo cualquier desviación o irregularidad.
+8. Participar como observador en los procesos de licitación, concurso y subastas que se lleven a cabo en lugares de su jurisdicción, estableciendo cualquier desviación o irregularidad.
 
-Atender las solicitudes que le formule la oficina central.
+9. Atender las solicitudes que le formule la oficina central.
 
 GERENCIA DE ASESORÍA LEGAL
 
@@ -622,13 +656,13 @@ GERENCIA DE ASESORÍA LEGAL
 
 Principales Funciones:
 
-Representar a la institución en lo administrativo y judicial, ante las instancias competentes.
+1. Representar a la institución en lo administrativo
 
-Mantener un archivo actualizado de todas las leyes, reglamentos y otras disposiciones relacionadas con las funciones y atribuciones de la Institución.
+2. Mantener un archivo actualizado de todas y judicial, ante las instancias competentes. las leyes, reglamentos y otras disposiciones relacionadas con las funciones y atribuciones de la Institución.
 
-Administrar y actualizar el archivo legal de la Institución.
+3. Administrar y actualizar el archivo legal de la Institución.
 
-Evaluar coordinadamente con la dependencia de sistemas y tecnología de información, el desarrollo e implementación de procedimientos y métodos automatizados para el manejo y gestión de la información jurídica.
+4. Evaluar coordinadamente con la dependencia de sistemas y tecnología de información, el desarrollo e implementación de procedimientos y métodos automatizados para el manejo y gestión de la información jurídica.
 
 Proponer al TSC proyectos de normas legales, reglamentos y disposiciones que involucren el funcionamiento y accionar de la Institución.
 
@@ -636,11 +670,11 @@ Proponer al TSC proyectos de normas legales, reglamentos y disposiciones que inv
 
 6. Elaborar y/o revisar los proyectos de contrato o convenios que deba concertar o firmar la Institución.
 
-Emitirlos Dictámenes Legales correspondientes a las impugnaciones, recursos de reposición, nulidades, prescripciones, solvencia y demás que sean requeridos.
+8. Emitirlos Dictámenes Legales correspondientes a las impugnaciones, recursos de reposición, nulidades, prescripciones, solvencia y demás que sean requeridos.
 
-Brindar asesoría jurídica y orientar alos equipos de auditoría en la correcta aplicación de las normas que regulan el control y fiscalización de los recursos del Estado y las investigaciones patrimoniales.
+9. Brindar asesoría jurídica y orientar a los equipos de auditoría en la correcta aplicación de las normas que regulan el control y fiscalización de los recursos del Estado y las investigaciones patrimoniales.
 
-Emitir dictámenes y colaborar evacuando consultas legales cuando fuese necesario en los procesos de responsabilidad administrativa de servidores de la administración pública, cuando seproduzca el incumplimiento de sus funciones, que se generen pliegos de responsabilidad y que no se traten de Audiencias de Descargo.
+Emitir dictámenes y colaborar evacuando consultas legales cuando fuese necesario en los procesos de responsabilidad administrativa de servidores de la administración pública, cuando se produzca el incumplimiento de sus funciones, que se generen pliegos de responsabilidad y que no se traten de Audiencias de Descargo.
 
 Asesorar jurídicamente a los sujetos pasivos
 
@@ -658,7 +692,7 @@ Seguimiento sobre las Resoluciones enviadas a Procuraduría General de la Repúb
 
 Emitir dictámenes y colaborar evacuando consultas legales cuando fuese necesario en los
 
-15. procesos de responsabilidad administrativa de REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 13 DE MAYO DEL 2017 servidores de la administración pública, cuando se produzca el incumplimiento de sus funciones, que se generen pliegos de responsabilidad y que no se traten de Audiencias de Descargo.
+15. procesos de responsabilidad administrativa de servidores de la administración pública, cuando se produzca el incumplimiento de sus funciones, que se generen pliegos de responsabilidad y que no se traten de Audiencias de Descargo.
 
 Asesorar jurídicamente a los sujetos pasivos y a las unidades de auditorías internas cuando éstos lo soliciten.
 
@@ -682,23 +716,23 @@ SECRETARÍA GENERAL
 
 2.3 Responsable de legalizar la firma del Presidente del Tribunal en toda resolución o actuación requerida, así como todo trámite documentario y archivo Institucional Principales Funciones:
 
-Dar fe de las resoluciones, autos y providencias del Tribunal.
+1. Dar fe de las resoluciones, autos y providencias del Tribunal.
 
-Emitir las certificaciones que le soliciten los entes del Estado y demás personas naturales o jurídicas.
+2. Emitir las certificaciones que le soliciten los entes del Estado y demás personas naturales o jurídicas.
 
-No. 34,337 Recibir los oficios y peticiones que se hagan al Tribunal por parte de otros entes públicos y privados o personas naturales; y darles el traslado a las dependencias correspondientes y responder los mismos hacia su lugar de en procedencia.
+3. Recibir los oficios y peticiones que se hagan al Tribunal por parte de otros entes públicos y privados o personas naturales; y darles el traslado a las dependencias correspondientes y responder los mismos hacia su lugar de procedencia.
 
-Participar en los Plenos resolutivos y administrativos del Tribunal y dar fe con su firma de las actas, resoluciones, autos oO providencias tomadas.
+4. Participar en los Plenos resolutivos y administrativos del Tribunal y dar fe con su firma de las actas, resoluciones, autos o providencias tomadas.
 
-Recibir las impugnaciones que se presenten al Tribunal, evacuar los medios probatorios que en ellos se solicite, remitirlas al área correspondiente y llevar el registro para el control y custodia de los expedientes, velando porque esté debidamente registrado y foliado y darle el seguimiento correspondiente.
+5. Recibir las impugnaciones que se presenten
 
-Autorizar la firma del Presidente del Tribunal en los autos y providencias de mero trámite.
+6. Autorizar la firma del Presidente del Tribunal
 
-Autorizar la firma de los miembros del Tribunal en los autos, providencias y resoluciones que emita el Pleno y razonar los documentos.
+7. Autorizar la firma de los miembros del Tribunal
 
-Notificar a los interesados las providencias y resoluciones que emita el Tribunal, ya sea de manera personal, por tabla de aviso o por publicación.
+8. Notificar a los interesados las providencias al Tribunal, evacuar los medios probatorios que en ellos se solicite, remitirlas al área correspondiente y llevar el registro para el control y custodia de los expedientes, velando porque esté debidamente registrado y foliado y darle el seguimiento correspondiente. en los autos y providencias de mero trámite. en los autos, providencias y resoluciones que emita el Pleno y razonar los documentos. y resoluciones que emita el Tribunal, ya sea de manera personal, por tabla de aviso o por publicación.
 
-Emisión de constancias, certificaciones y otros documentos solicitados por los interesados.
+9. Emisión de constancias, certificaciones y otros documentos solicitados por los interesados.
 
 Remitir a la Fiscalía General de la República, Procuraduría General de la República o instancias judiciales los
 
@@ -732,7 +766,9 @@ Recibir las declaraciones juradas que se deban rendir ante la Institución o del
 
 Unidad responsable de atender y admitir las declaraciones juradas presentadas y dar trámite a las mismas.
 
-Principales Funciones: l.. Revisar y recibir las declaraciones juradas presentadas por todos los funcionarios públicos obligados.
+Principales Funciones:
+
+1. Revisar y recibir las declaraciones juradas presentadas por todos los funcionarios públicos obligados.
 
 2. Proponer acciones o medidas necesarias 16 que faciliten la presentación oportuna de las declaraciones juradas por parte de los funcionarios públicos, tales como recepción en línea o en visitas in situ a las instituciones.
 
@@ -740,23 +776,23 @@ Principales Funciones: l.. Revisar y recibir las declaraciones juradas presentad
 
 Principales Funciones:
 
-l. Administrar y custodiar el archivo de toda la documentación tramitada a través de la Secretaría General y disponer de las acciones para su seguridad y mantenimiento.
+1. Administrar y custodiar el archivo de toda la documentación tramitada a través de la Secretaría General y disponer de las acciones para su seguridad y mantenimiento.
 
 2. Mantener actualizado el sistema de documentación y archivo general de la Institución.
 
-3. Crearun sistema de archivo efectivo que facilite la revisión de la documentación en custodia.
+3. Crear un sistema de archivo efectivo que facilite la revisión de la documentación en custodia.
 
-2.3.3 UNIDAD DEEMISIÓN DEACTAS Y ACUERDOS RESOLUTIVOS
+2.3.3 UNIDAD DE EMISIÓN DE ACTAS Y ACUERDOS RESOLUTIVOS
 
 Unidad responsable de elaborar y tramitar actas y resoluciones sometidas a conocimiento del pleno Principales funciones:
 
-l. Elaborar las actas de los Plenos Resolutivos vistos y votados remitidos por parte de la Secretaría General conforme a los lineamientos establecidos.
+1. Elaborar las actas de los Plenos Resolutivos vistos y votados remitidos por parte de la Secretaría General conforme a los lineamientos establecidos.
 
 2. Trasladar las resoluciones y actas de los Plenos resolutivos a la Secretaría General a fin de ser turnados para su firma.
 
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 13 DE MAYO DEL 2017 Proponer modificaciones 0 ajustes a políticas, normas y procedimientos relacionados.
+3. Proponer modificaciones 0 ajustes a políticas, normas y procedimientos relacionados.
 
-Cualquier otra función que le encargue la Secretaría General.
+4. Cualquier otra función que le encargue la Secretaría General.
 
 GERENCIA DE ADMINISTRACIÓN Y FINANZAS
 
@@ -766,21 +802,25 @@ d) Compras y contrataciones; e) Proveeduría) Bienes; y, 8) Planeación Financie
 
 Principales Funciones:
 
-Gestionar y administrar los recursos financieros del Tribunal acciones Proponer efectivas que garanticen la disponibilidad permanente de recursos y la ejecución de gastos en las actividades programadas, cumpliendo con los principios de eficiencia, eficacia y economía en la gestión de los recursos financieros asignados a la Institución.
+1. Gestionar y administrar los recursos financieros del Tribunal acciones
 
-Preparar el proyecto de presupuesto y remitir a la Dirección de Fiscalización la documentación financiera para ser incluida en el Informe de Rendición de Cuentas del Tribunal Coordinar con los organismos correspondientes la adecuada y oportuna asignación y transferencia de los fondos del presupuesto aprobado.
+2. Proponer efectivas que garanticen la disponibilidad permanente de recursos y la ejecución de gastos en las actividades programadas, cumpliendo con los principios de eficiencia, eficacia y economía en la gestión de los recursos financieros asignados a la Institución.
 
-Velar porque se proporcione a las distintas dependencias de la Institución los recursos financieros y materiales necesarios para el desarrollo de sus actividades.
+3. Preparar el proyecto de presupuesto y remitir a la Dirección de Fiscalización la documentación financiera para ser incluida en el Informe de Rendición de Cuentas del Tribunal
 
-No. 34,337 Coordinar, dirigir, controlar y evaluar las actividades de las unidades de Finanzas y
+4. Coordinar con los organismos correspondientes la adecuada y oportuna asignación y transferencia de los fondos del presupuesto aprobado.
+
+5. Velar porque se proporcione a las distintas dependencias de la Institución los recursos financieros y materiales necesarios para el desarrollo de sus actividades.
+
+Coordinar, dirigir, controlar y evaluar las actividades de las unidades de Finanzas y
 
 6. Administración de Contabilidad, Pagos, Servicios Internos, Compras y Contrataciones, Proveeduría, Administración de Bienes y Planeación Financiera de la institución.
 
-Mantener actualizado los inventarios de bienes, supervisar el manejo y control de los inventarios de bienes, materiales y suministros; y de los seguros de los bienes de la institución.
+7. Mantener actualizado los inventarios de bienes, supervisar el manejo y control de los inventarios de bienes, materiales y suministros; y de los seguros de los bienes de la institución.
 
-Garantizar el oportuno y adecuado soporte de los recursos, materiales, suministros y servicios necesarios para el funcionamiento de las distintas dependencias de la Institución.
+8. Garantizar el oportuno y adecuado soporte de los recursos, materiales, suministros y servicios necesarios para el funcionamiento de las distintas dependencias de la Institución.
 
-Planificar, coordinar y controlar los procesos de compra, registro, uso, almacenamiento, custodia, seguro y descargo de los bienes muebles, inmuebles y de los suministros.
+9. Planificar, coordinar y controlar los procesos de compra, registro, uso, almacenamiento, custodia, seguro y descargo de los bienes muebles, inmuebles y de los suministros.
 
 Verificar, controlar y reportar al Pleno, el saldo de la disponibilidad de caja y de las distintas partidas presupuestarias.
 
@@ -790,11 +830,11 @@ Verificar, controlar y reportar al Pleno, el saldo de la disponibilidad de caja 
 
 12. información y coordinación de manera que permitan un adecuado aprovechamiento de los recursos, faciliten y agilicen los trabajos, complementen esfuerzos y fomenten la cooperación entre las diferentes dependencias.
 
-Integrar el plan operativo de las dependencias a su cargo y elaborar el correspondiente a la Gerencia, teniendo en cuenta los lineamientos y objetivos estratégicos fijados por el TSC.
+13. Integrar el plan operativo de las dependencias a su cargo y elaborar el correspondiente a la Gerencia, teniendo en cuenta los lineamientos y objetivos estratégicos fijados por el TSC.
 
-15. Proponer los indicadores de rendimiento
+Proponer los indicadores de rendimiento
 
-14. que permitan evaluar el desempeño de las A. MJY REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 13 DE MAYO DEL 2017 No. 34,337 La Gaceta dependencias y funcionarios de su Gerencia.
+14. que permitan evaluar el desempeño de las dependencias y funcionarios de su Gerencia.
 
 Mantener la custodia de todas las escrituras públicas, títulos-valores, cauciones y cualquier otro documento legal del Tribunal o de otras instancias que correspondan, según la Ley.
 
@@ -808,19 +848,19 @@ Responsable de gestionar y garantizar la disponibilidad permanente y oportuna de
 
 Principales Funciones:
 
-Preparar Estados Financieros y demás información contable conforme a normas aplicables.
+1. Preparar Estados Financieros y demás información contable conforme a normas aplicables.
 
-Manejar y mantener actualizado el sistema de contabilidad.
+2. Manejar y mantener actualizado el sistema de contabilidad.
 
-Presentar periódicamente losestados financieros de la Institución.
+3. Presentar periódicamente losestados financieros de la Institución.
 
-Coordinar con las Unidades de Planificación Institucional y de Planeación Financiera la formulación del anteproyecto de presupuesto anual de la Institución.
+4. Coordinar con las Unidades de Planificación Institucional y de Planeación Financiera la formulación del anteproyecto de presupuesto anual de la Institución.
 
-Mantener sistemas de control de todos los gastos relacionados con la ejecución presupuestaria, comprobando que cada gasto tenga el debido respaldo presupuestario.
+5. Mantener sistemas de control de todos los gastos relacionados con la ejecución presupuestaria, comprobando que cada gasto tenga el debido respaldo presupuestario.
 
-Realizar periódicamente conciliaciones de las cuentas corrientes y arqueos de caja chica.
+6. Realizar periódicamente conciliaciones de las cuentas corrientes y arqueos de caja chica.
 
-Elaborar el plan operativo de la dependencia a 18 su cargo, teniendo en cuenta los lineamientos y objetivos estratégicos fijados por el TSC.
+7. Elaborar el plan operativo de la dependencia a 18 su cargo, teniendo en cuenta los lineamientos y objetivos estratégicos fijados por el TSC.
 
 8. Ejecutar las demás funciones que le sean asignadas en el marco de su competencia.
 
@@ -830,7 +870,7 @@ Responsable de llevar registro de los pagos, y su desembolso conforme a la progr
 
 Principales Funciones:
 
-l. Preparar la posición de caja diariamente.
+1. Preparar la posición de caja diariamente.
 
 2. Planificar el flujo mensual de caja.
 
@@ -852,7 +892,7 @@ Responsable de brindar oportunamente la logística, mantenimiento y vigilancia d
 
 Principales Funciones:
 
-l. Garantizar el adecuado funcionamiento de las áreas operativas de la Institución, coordinar la administración, mantenimiento y vigilancia de los edificios, instalaciones y áreas perimetrales pertenecientes a la Institución.
+1. Garantizar el adecuado funcionamiento de las áreas operativas de la Institución, coordinar la administración, mantenimiento y vigilancia de los edificios, instalaciones y áreas perimetrales pertenecientes a la Institución.
 
 2. Coordinar la prestación de servicios oportunos de comunicación, electricidad, agua, transporte, aseo y otros necesarios para el normal funcionamiento de las dependencias de la Institución.
 
@@ -870,7 +910,7 @@ Responsable de detectar las necesidades materiales, insumos y equipo de la insti
 
 Principales Funciones:
 
-l. Determinar las necesidades de materiales de consumo y de equipo de las distintas dependencias para la elaboración de un plan anual de adquisiciones.
+1. Determinar las necesidades de materiales de consumo y de equipo de las distintas dependencias para la elaboración de un plan anual de adquisiciones.
 
 2. Llevar un registro actualizado de proveedores y velar porque en los procesos de compra se observen estrictamente las disposiciones legales pertinentes.
 
@@ -880,9 +920,9 @@ l. Determinar las necesidades de materiales de consumo y de equipo de las distin
 
 2.4.5 PROVEEDURÍA
 
-Responsable de larecepción, custodia y la distribución de materiales, conforme a la planificación prevista a las unidades operativas de la Institución Principales Funciones:
+Responsable de la recepción, custodia y la distribución de materiales, conforme a la planificación prevista a las unidades operativas de la Institución Principales Funciones:
 
-l. Recibir, almacenar, custodiar y distribuir los materiales entregados por los proveedores de la Institución.
+1. Recibir, almacenar, custodiar y distribuir los materiales entregados por los proveedores de la Institución.
 
 2. Llevar control actualizado de los bienes, suministros y materiales de la institución bajo su custodia.
 
@@ -898,19 +938,19 @@ Encargado de preparar la planeación financiera, identificando los recursos fina
 
 Principales Funciones:
 
-Presentar acciones o propuestas financieras para cumplir con las metas, definidas en la estrategia fijada por el Tribunal.
+1. Presentar acciones o propuestas financieras para cumplir con las metas, definidas en la estrategia fijada por el Tribunal.
 
-Solicitar los planes operativos integrados de las diferentes Unidades del Tribunal para las adecuaciones presupuestarias.
+2. Solicitar los planes operativos integrados de las diferentes Unidades del Tribunal para las adecuaciones presupuestarias.
 
-Informar a la unidad de administración de pagos, la existencia del renglón presupuestario previsto, antes de efectuar un compromiso o pago.
+3. Informar a la unidad de administración de pagos, la existencia del renglón presupuestario previsto, antes de efectuar un compromiso o pago.
 
-Proporcionar la documentación financiera a la Gerencia de Administración y Finanzas para ser incluida en el Informe de Rendición de Cuentas del Tribunal.
+4. Proporcionar la documentación financiera a la Gerencia de Administración y Finanzas para ser incluida en el Informe de Rendición de Cuentas del Tribunal.
 
-Preparar en coordinación con el área de Finanzas y Contabilidad y Planificación Institucional, la elaboración del anteproyecto de presupuesto anual del Tribunal.
+5. Preparar en coordinación con el área de Finanzas y Contabilidad y Planificación Institucional, la elaboración del anteproyecto de presupuesto anual del Tribunal.
 
-Elaborar el plan operativo de la dependencia a su cargo, teniendo en cuenta los lineamientos y objetivos estratégicos fijados por el TSC.
+6. Elaborar el plan operativo de la dependencia a
 
-Ejecutar las demás funciones que le sean asignadas en el marco de su competencia.
+7. Ejecutar las demás funciones que le sean su cargo, teniendo en cuenta los lineamientos y objetivos estratégicos fijados por el TSC. asignadas en el marco de su competencia.
 
 2.4.7 ADMINISTRACION DE BIENES LOCALES
 
@@ -918,19 +958,21 @@ Encargado de la administración y control de los Bienes Nacionales y del Tribuna
 
 Principales Funciones:
 
-Mantener actualizado el registro de bienes y detectar oportunamente cualquier diferencia Coordinar y controlar el proceso de registro, uso, almacenamiento, custodia, seguro y descargo de los bienes muebles, inmuebles y de los suministros.
+1. Mantener actualizado el registro de bienes y detectar oportunamente cualquier diferencia
+
+2. Coordinar y controlar el proceso de registro, uso, almacenamiento, custodia, seguro y descargo de los bienes muebles, inmuebles y de los suministros.
 
 20 Administrar los bienes patrimoniales adjudicados a la Unidad y verificar la calidad del servicio prestado.
 
-3. Coordinar el proceso de verificación física del mobiliario y equipo asignado al personal del Tribunal Superior de Cuentas, cuando éstos soliciten constancia de solvencia con la institución.
+3. 4. Coordinar el proceso de verificación física del mobiliario y equipo asignado al personal del Tribunal Superior de Cuentas, cuando éstos soliciten constancia de solvencia con la institución.
 
-Actualizar el registro del mobiliario y equipo del Tribunal Superior de Cuentas, verificando las inclusiones, traslados, reparaciones O eliminaciones.
+5. Actualizar el registro del mobiliario y equipo del Tribunal Superior de Cuentas, verificando las inclusiones, traslados, reparaciones O eliminaciones.
 
-Elaborar el informe anual del inventario de bienes del Tribunal Superior de Cuentas para ser enviado a la Oficina de Bienes Nacionales.
+6. Elaborar el informe anual del inventario de bienes del Tribunal Superior de Cuentas para ser enviado a la Oficina de Bienes Nacionales. su cargo, teniendo en cuenta los lineamientos y objetivos estratégicos fijados por el TSC.
 
-Elaborar el plan operativo de la dependencia a su cargo, teniendo en cuenta los lineamientos y objetivos estratégicos fijados por el TSC.
+7. Elaborar el plan operativo de la dependencia a
 
-Ejecutar las demás funciones que le sean asignadas en el marco de su competencia.
+8. Ejecutar las demás funciones que le sean asignadas en el marco de su competencia.
 
 2.5 GERENCIA DE INFORMATICA
 
@@ -938,27 +980,29 @@ Encargada de la supervisión y coordinación la ejecución de actividades relaci
 
 Principales Funciones:
 
-l. — Dirigir y supervisar la formulación del plan estratégico de tecnología de información proponiendo las políticas y normas aplicables, estableciendo prioridades para su ejecución Determinar conjuntamente con las dependencias usuarias las necesidades y prioridades de desarrollo de sistemas de información.
+1. Dirigir y supervisar la formulación del plan estratégico de tecnología de información proponiendo las políticas y normas aplicables, estableciendo prioridades para su ejecución usuarias las necesidades y prioridades de desarrollo de sistemas de información. la factibilidad técnica y económica de automatizar las actividades de la Institución.
 
-Efectuar evaluaciones que permitan determinar la factibilidad técnica y económica de automatizar las actividades de la Institución.
+2. Determinar conjuntamente con las dependencias
 
-Desarrollar el análisis, diseño, programación, pruebas previas, instalación, puesta en marcha, elaboración de manuales y capacitación de los usuarios finales de los sistemas de información.
+3. Efectuar evaluaciones que permitan determinar
 
-Supervisar la implantación de sistemas de información elaborados por empresas externas.
+4. Desarrollar el análisis, diseño, programación, pruebas previas, instalación, puesta en marcha, elaboración de manuales y capacitación de los usuarios finales de los sistemas de información.
 
-Proporcionar mantenimiento preventivo y correctivo a los equipos de cómputo de la Institución.
+5. Supervisar la implantación de sistemas de
 
-Garantizar la seguridad del acceso a las bases de datos de los sistemas de información y la conservación de los datos.
+6. Proporcionar mantenimiento preventivo y información elaborados por empresas externas. correctivo a los equipos de cómputo de la Institución.
 
-Mantenimiento y actualización de los sistemas de información en servicio. Configuración de equipos de cómputo tales como impresoras, escáner y otros.
+7. Garantizar la seguridad del acceso a las bases de datos de los sistemas de información y la conservación de los datos.
 
-Soporte al usuario en la utilización de software de aplicación general y de sistemas de información.
+8. Mantenimiento y actualización de los sistemas de información en servicio. Configuración de equipos de cómputo tales como impresoras, escáner y otros.
+
+9. Soporte al usuario en la utilización de software de aplicación general y de sistemas de información.
 
 Instalación, mantenimiento y ampliación de la red informática institucional.
 
 10. Soporte para el mantenimiento de la página WEB de la Institución.
 
-11. Coordinación con la entidad responsable del SIAFIT para la interconexión con dicho sistema que propicie el intercambio de información en tiempo real.
+11. Coordinación con la entidad responsable del SIAFI para la interconexión con dicho sistema que propicie el intercambio de información en tiempo real.
 
 12. Desarrollar planes que permitan un sistema integrado de interconexión entre el Tribunal y los sujetos pasivos de la ley.
 
@@ -968,7 +1012,7 @@ Elaborar el plan operativo de la Dirección, teniendo en cuenta los lineamientos
 
 Ejecutar las demás funciones que le sean asignadas en el marco de su competencia.
 
-Coordinación con la entidad responsable del SIAFIT para la interconexión con dicho sistema que propicie el intercambio de información en tiempo real.
+Coordinación con la entidad responsable del SIAFI para la interconexión con dicho sistema que propicie el intercambio de información en tiempo real.
 
 15. 16.
 
@@ -986,7 +1030,7 @@ Encargado de la Administración, reclutamiento selección, formación y especial
 
 Principales Funciones:
 
-l. Diseñar los mecanismos adecuados para el reclutamiento, selección y contratación del personal
+1. Diseñar los mecanismos adecuados para el reclutamiento, selección y contratación del personal
 
 2. Proponer un plan de capacitación continua que garantice la formación integral del recurso humano.
 
@@ -994,7 +1038,7 @@ l. Diseñar los mecanismos adecuados para el reclutamiento, selección y contrat
 
 4. Diseñar periódicamente, en coordinación con las distintas dependencias de la entidad, el perfil de competencias de los puestos y establecer metodologías de evaluación de dichas competencias.
 
-S. Planificar, organizar, dirigir y supervisar los procesos de reclutamiento y selección del personal.
+5. Planificar, organizar, dirigir y supervisar los procesos de reclutamiento y selección del personal.
 
 6. Desarrollar e implementar los programas de inducción para el personal nuevo de la Institución.
 
@@ -1002,9 +1046,7 @@ S. Planificar, organizar, dirigir y supervisar los procesos de reclutamiento y s
 
 8. Llevar los registros actualizados de la información referente al personal de la Institución.
 
-No. 34,337 La Gaceta
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 13 DE MAYO DEL 2017 Ejercer un buen control administrativo de los recursos humanos, realizando controles adecuados de asistencia, permanencia, vacaciones, licencias y permisos del personal de la Institución. nombramientos, Efectuar el trámite de
+9. Ejercer un buen control administrativo de los recursos humanos, realizando controles adecuados de asistencia, permanencia, vacaciones, licencias y permisos del personal de la Institución. nombramientos, Efectuar el trámite de
 
 10. despidos, renuncias, ascensos, traslados y sanciones disciplinarias del personal de la institución.
 
@@ -1026,25 +1068,25 @@ Ejecutar las demás funciones que le sean
 
 17. asignadas en el marco de su competencia 2.6.1 FORMACION DE PERSONAL Encargado de diseñar políticas y procedimientos para la formación y especialización del personal del Tribunal.
 
-Principales funciones:
+22 Principales funciones:
 
-Diseñar e implementar estrategias y planes de acción que permitan alcanzar un alto nivel profesional y una formación integral del personal de la Institución.
+1. Diseñar e implementar estrategias y planes de acción que permitan alcanzar un alto nivel profesional y una formación integral del personal de la Institución.
 
-Detectar, en coordinación con las distintas dependencias, las necesidades de formación y especialización del personal de la Institución.
+2. Detectar, en coordinación con las distintas
 
-Preparar con base al diagnóstico de las necesidades el plan anual de capacitación.
+3. Preparar con base al diagnóstico de las
 
-Promover, coordinar y ejecutar los programas de capacitación del personal tanto de la Institución como de las otras entidades del Sector Público y particulares relacionados.
+4. Promover, coordinar y ejecutar los programas de dependencias, las necesidades de formación y especialización del personal de la Institución. necesidades el plan anual de capacitación. capacitación del personal tanto de la Institución como de las otras entidades del Sector Público y particulares relacionados.
 
-Facilitar los medios de capacitación, formación y especialización necesarios para el desarrollo integral del personal en función de las necesidades y prioridades de la Institución.
+5. Facilitar los medios de capacitación, formación y especialización necesarios para el desarrollo integral del personal en función de las necesidades y prioridades de la Institución. provenientes de la cooperación internacional, o de las relaciones institucionales con órganos similares.
 
-Coordinar las actividades de capacitación provenientes de la cooperación internacional, o de las relaciones institucionales con órganos similares.
+6. Coordinar las actividades de capacitación
 
-Mantener registros acerca de los cursos, instructores, participantes, material didáctico, resultados obtenidos; y llevar archivos de la documentación producida en los eventos de capacitación.
+7. Mantener registros acerca de los cursos, instructores, participantes, material didáctico, resultados obtenidos; y llevar archivos de la documentación producida en los eventos de capacitación.
 
-Garantizar que se cumpla la réplica de capacitaciones recibidas por empleados en el país y en el extranjero.
+8. Garantizar que se cumpla la réplica de capacitaciones recibidas por empleados en el país y en el extranjero.
 
-Elaborar contratos de beca para firma de los empleados beneficiados con becas fuera del país.
+9. Elaborar contratos de beca para firma de los empleados beneficiados con becas fuera del país.
 
 Colaborar en el desarrollo, mantenimiento y actualización de la biblioteca, en función de las necesidades de información requeridas para el cumplimiento de los objetivos de la institución.
 
@@ -1058,7 +1100,7 @@ Colaborar en el desarrollo, mantenimiento y actualización de la biblioteca, en 
 
 Encargada de diseñar procedimientos y métodos para el desarrollo óptimo de las funciones de todas las áreas del Tribunal, así como del planeamiento, institucional y de velar por la administración y coordinación de las actividades de la Secretaría Ejecutiva de la OCCEFS Principales Funciones:
 
-l. Diseñar, integrar y ejecutar los planes estratégicos que permitan orientar el desarrollo y fortalecimiento institucional.
+1. Diseñar, integrar y ejecutar los planes estratégicos que permitan orientar el desarrollo y fortalecimiento institucional.
 
 2. Evaluar periódicamente el entorno institucional con la finalidad de proponer al TSC la orientación estratégica de la Institución.
 
@@ -1078,7 +1120,7 @@ Encargado de mejorar permanentemente la eficacia y eficiencia de los procesos de
 
 Principales Funciones:
 
-l. Elaborar y mantener actualizadas las normas, procedimientos, guías y manuales relacionados con las diversas actividades que desarrollan las distintas dependencias de la Institución.
+1. Elaborar y mantener actualizadas las normas, procedimientos, guías y manuales relacionados con las diversas actividades que desarrollan las distintas dependencias de la Institución.
 
 2. Preparar los perfiles básicos necesarios para la ejecución de estudios, consultorías, convenios interinstitucionales, cooperación técnica internacional para el diseño, desarrollo e implantación de nuevos modelos de auditoría, procedimientos, técnicas y otros que permitan obtener un mejor control y fiscalización de los recursos del Estado.
 
@@ -1094,27 +1136,25 @@ l. Elaborar y mantener actualizadas las normas, procedimientos, guías y manuale
 
 Encargado de la planificación institucional conforme a las estrategias nacionales y visión del país.
 
-No. 34,337 La Gaceta
+Principales Funciones:
 
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 13 DE MAYO DEL 2017 Principales Funciones:
+1. Definir los objetivos institucionales conforme al plan y visión de la nación orientar el plan estratégico conforme a los resultados deseados.
 
-Definir los objetivos institucionales conforme al plan y visión de la nación orientar el plan estratégico conforme a los resultados deseados.
+2. Integrar los planes operativos elaborados por las distintas dependencias y con base a los lineamientos definidos por el TSC, elaborar y actualizar el Plan Estratégico de la Institución y presentarlo al Pleno para su aprobación.
 
-Integrar los planes operativos elaborados por las distintas dependencias y con base a los lineamientos definidos por el TSC, elaborar y actualizar el Plan Estratégico de la Institución y presentarlo al Pleno para su aprobación.
+3. Integrar los planes operativos elaborados por las distintas dependencias y preparar el Plan Operativo Anual de la Institución en coordinación con la Gerencia de administración y finanzas y someterlo a la aprobación del Pleno.
 
-Integrar los planes operativos elaborados por las distintas dependencias y preparar el Plan Operativo Anual de la Institución en coordinación con la Gerencia de administración y finanzas y someterlo a la aprobación del Pleno.
+4. Evaluar y actualizar periódicamente, en coordinación con las distintas dependencias, la capacidad y los costos involucrados en la operación de la Institución.
 
-Evaluar y actualizar periódicamente, en coordinación con las distintas dependencias, la capacidad y los costos involucrados en la operación de la Institución.
+5. Evaluar los indicadores de rendimiento o desempeño de cada dependencia.
 
-Evaluar los indicadores de rendimiento o desempeño de cada dependencia.
+6. Evaluar la eficiencia de las acciones de control
 
-Evaluar la eficiencia de las acciones de control desde el punto de vista del costo beneficio.
+7. Recopilar, registrar y procesar datos estadísticos desde el punto de vista del costo beneficio. de la Institución para la toma de decisiones en cuanto a estrategias, políticas, programas, etc. dependencias, el informe de actividades y resultados de la Institución durante el ejercicio anterior para ser presentado al Congreso Nacional.
 
-Recopilar, registrar y procesar datos estadísticos de la Institución para la toma de decisiones en cuanto a estrategias, políticas, programas, etc.
+8. Elaborar, en coordinación con las distintas
 
-Elaborar, en coordinación con las distintas dependencias, el informe de actividades y resultados de la Institución durante el ejercicio anterior para ser presentado al Congreso Nacional.
-
-Elaborar el plan operativo de la dependencia a su cargo, teniendo en cuenta los lineamientos y objetivos estratégicos fijados por el TSC.
+9. Elaborar el plan operativo de la dependencia a su cargo, teniendo en cuenta los lineamientos y objetivos estratégicos fijados por el TSC.
 
 Ejecutar las demás funciones que le sean
 
@@ -1128,21 +1168,23 @@ Encargada de evaluar informes y garantizar el control de calidad de los mismos p
 
 Principales Funciones:
 
-Revisar y aplicar control de calidad en los informes emitidos por las diferentes Gerencias de Auditoría.
+1. Revisar y aplicar control de calidad en los informes emitidos por las diferentes Gerencias de Auditoría.
 
-Asesorar a los Miembros del Pleno en temas de auditoría Gubernamental Elaborar conclusiones y recomendaciones dirigidas al Pleno del Tribunal Superior de Cuentas, basados en los informes de Auditoría emitidos por las Gerencias de Auditorías Sectoriales, de Municipalidades y la Dirección de Auditorías Especiales y Verificación.
+2. Asesorar a los Miembros del Pleno en temas de auditoría Gubernamental
 
-Asesorar y orientar el trabajo de los auditores para mejorar la eficiencia de la aplicación de los procedimientos de auditoría.
+3. Elaborar conclusiones y recomendaciones dirigidas al Pleno del Tribunal Superior de Cuentas, basados en los informes de Auditoría emitidos por las Gerencias de Auditorías Sectoriales, de Municipalidades y la Dirección de Auditorías Especiales y Verificación. para mejorar la eficiencia de la aplicación de los procedimientos de auditoría.
 
-Proponer medidas para el mejoramiento continuo de la organización, estructura y procedimiento de las distintas Gerencias de auditoría.
+4. Asesorar y orientar el trabajo de los auditores
 
-Evaluar el impacto y riesgo de los exámenes de auditoría.
+5. Proponer medidas para el mejoramiento continuo de la organización, estructura y procedimiento de las distintas Gerencias de auditoría.
 
-Proponer correcciones y recomendaciones a los informes emitidos por las diferentes Gerencias de Auditoría.
+6. Evaluar el impacto y riesgo de los exámenes de auditoría.
 
-Uniformar criterio y procedimientos a fin de estandarizar controles.
+7. Proponer correcciones y recomendaciones a los informes emitidos por las diferentes Gerencias de Auditoría.
 
-Orientar el plan de trabajo de la gerencia y alcance en función del riesgo.
+8. Uniformar criterio y procedimientos a fin de estandarizar controles.
+
+9. Orientar el plan de trabajo de la gerencia y alcance en función del riesgo.
 
 Presentar un informe anual ante el Pleno del Tribunal Superior de Cuentas, sobre la gestión
 
@@ -1154,19 +1196,19 @@ Encargado de verificar que unidades de auditoría interna, cumplan su plan de tr
 
 Principales Funciones:
 
-Verificar el cumplimiento de los planes de las unidades de auditoría interna Comprobar que las auditorías o exámenes de auditoría se ejecuten conforme a las normas establecidas por el Tribunal.
+1. Verificar el cumplimiento de los planes
 
-Asesorar a las Unidades de Auditoría Interna del sector público de su competencia sobre los lineamientos a implementar en la ejecución del control interno.
+2. Asesorar a las Unidades de Auditoría Interna de las unidades de auditoría interna Comprobar que las auditorías o exámenes de auditoría se ejecuten conforme a las normas establecidas por el Tribunal. del sector público de su competencia sobre los lineamientos a implementar en la ejecución del control interno.
 
-Supervisar, coordinar, asesorar y evaluar las funciones que desarrollan las Unidades de Auditoría Interna del Sector Público y de otros sujetos pasivos de la ley y realizar el primer control de calidad de los informes y responsabilidades emitidos por dichas Unidades.
+3. Supervisar, coordinar, asesorar y evaluar las funciones que desarrollan las Unidades de Auditoría Interna del Sector Público y de otros sujetos pasivos de la ley y realizar el primer control de calidad de los informes y responsabilidades emitidos por dichas Unidades.
 
-Coordinar con la dependencia correspondiente las actividades de capacitación para los auditores internos.
+4. Coordinar con la dependencia correspondiente las actividades de capacitación para los auditores internos.
 
-Registro y supervisión de las personas naturales o jurídicas, nacionales o extranjeras, dedicadas a las actividades de auditoría, tanto en el caso de las que sean contratadas directamente por las entidades del sector público como las contratadas por el TSC.
+5. Registro y supervisión de las personas naturales o jurídicas, nacionales o extranjeras, dedicadas a las actividades de auditoría, tanto en el caso de las que sean contratadas directamente por las entidades del sector público como las contratadas por el TSC.
 
-Coordinar con Organización y Métodos, la elaboración y actualización de las normas, guías, manuales y procedimientos que deben regir a las auditorías internas y al control interno de las entidades.
+7. Coordinar con Organización y Métodos, la elaboración y actualización de las normas, guías, manuales y procedimientos que deben regir a las auditorías internas y al control interno de las entidades.
 
-Supervisar que las Normas Generales de Auditoría Interna aprobadas por el TSC sean cumplidas por las instituciones.
+8. Supervisar que las Normas Generales de Auditoría Interna aprobadas por el TSC sean cumplidas por las instituciones.
 
 9. Elaborar pliegos de responsabilidad Administrativa al personal de las unidades de Auditoría Interna que incumplan con la Ley y Reglamento del TSC, así como con el Marco Rector de las Unidades de Auditoría Interna; según el procedimiento establecido para la imposición de responsabilidades administrativas.
 
@@ -1180,7 +1222,7 @@ Encargado de dar seguimiento a las recomendaciones de auditoría.
 
 Principales Funciones:
 
-l. Preparar matriz de seguimiento a las recomendaciones de auditoría emitidas
+1. Preparar matriz de seguimiento a las recomendaciones de auditoría emitidas
 
 2. Dar seguimiento y verificar el cumplimiento de resoluciones, medidas y recomendaciones de los informes de auditoría y otros informes emitidos por el TSC en cumplimiento de sus funciones.
 
@@ -1188,7 +1230,7 @@ l. Preparar matriz de seguimiento a las recomendaciones de auditoría emitidas
 
 4. Mantener registros actualizados de la base de datos referente al seguimiento de recomendaciones de auditoría.
 
-5. Coordinar con la Dirección de Asesoría Legal la actualización y aplicación de normas legales que refuercen el A. MZ No. 34,337 La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 13 DE MAYO DEL 2017 cumplimiento de las recomendaciones de los informes de auditoría.
+5. Coordinar con la Dirección de Asesoría Legal la actualización y aplicación de normas legales que refuercen el cumplimiento de las recomendaciones de los informes de auditoría.
 
 6. Recomendar al Pleno la adopción de medidas en caso de incumplimiento en la adopción de las recomendaciones de parte de las entidades fiscalizadas.
 
@@ -1210,13 +1252,13 @@ Principales Funciones:
 
 4. Monitorear y Analizar la información del Tribunal que se divulgue en los medios de prensa, radio y televisión y dar apreciaciones 26 al Presidente y demás Magistrados.
 
-Analizar cualquier información sobre otros aspectos nacionales o internacionales con el objeto de determinar posibles implicaciones para el Tribunal.
+5. Analizar cualquier información sobre otros aspectos nacionales o internacionales con el objeto de determinar posibles implicaciones para el Tribunal.
 
-Asesorar al Presidente y Magistrados en todas las materias referidas a su imagen pública, Tales como: entrevistas, conferencias, discursos y escritos a los medios.
+6. Asesorar al Presidente y Magistrados en todas las materias referidas a su imagen pública, Tales como: entrevistas, conferencias, discursos y escritos a los medios.
 
-Divulgar los trabajos e informes del Tribunal en las diferentes instancias donde tengan interés de conocerlos.
+7. Divulgar los trabajos e informes del Tribunal en las diferentes instancias donde tengan interés de conocerlos.
 
-Elaborar la memoria anual del Tribunal.
+9. Elaborar la memoria anual del Tribunal.
 
 Diseñar la política de apertura del Tribunal al ciudadano y a la sociedad.
 
@@ -1224,15 +1266,13 @@ Diseñar la política de apertura del Tribunal al ciudadano y a la sociedad.
 
 11. Administrar y mantener actualizada la página Web como un medio eficaz y eficiente de información.
 
-12. Coordinar funciones de la oficina de información pública.
-
-13:
+12. 13. Coordinar funciones de la oficina de información pública.
 
 Divulgar las normas, acuerdos y resoluciones emitidas por el Pleno tanto a nivel interno como externo.
 
-14. Administrar la imprenta, la biblioteca y el centro de documentación.
+14. 15. Administrar la imprenta, la biblioteca y el centro de documentación.
 
-LS Administrar el proceso de comunicación y prensa.
+Administrar el proceso de comunicación y prensa.
 
 16. Integrar el plan operativo de las dependencias a su cargo y elaborar el correspondiente a la Dirección, teniendo en cuenta los lineamientos
 
@@ -1250,9 +1290,9 @@ Unidad responsable de coordinar toda acción relacionada con todos los medios de
 
 Principales Funciones:
 
-l. Diseñar estrategias que propendan a formar opinión ante la sociedad de las labores institucionales, así como de socializar y buscar el consenso de la sociedad compartiendo información que integre al Tribunal con ésta.
+1. Diseñar estrategias que propendan a formar opinión ante la sociedad de las labores institucionales, así como de socializar y buscar el consenso de la sociedad compartiendo información que integre al Tribunal con ésta.
 
-2. Monitorear diariamente las noticias conrelación al Tribunal en la prensa, radio y televisión.
+2. Monitorear diariamente las noticias con relación al Tribunal en la prensa, radio y televisión.
 
 3. Coordinar las relaciones con los medios de comunicación.
 
@@ -1280,7 +1320,7 @@ Encargado de emitir los dictámenes técnicos presentados contra las impugnacion
 
 Principales Funciones:
 
-l. Resolver técnicamente las impugnaciones y analizar los medios probatorios presentados por los sujetos de responsabilidad civil o con informe provisional de enriquecimiento ilícito, pronunciándose sobre los argumentos de la impugnación, desvaneciendo o confirmando total o parcialmente los cargos formulados.
+1. Resolver técnicamente las impugnaciones y analizar los medios probatorios presentados por los sujetos de responsabilidad civil o con informe provisional de enriquecimiento ilícito, pronunciándose sobre los argumentos de la impugnación, desvaneciendo o confirmando total o parcialmente los cargos formulados.
 
 2. Elaborar el plan operativo de la Gerencia, teniendo en cuenta los lineamientos y objetivos estratégicos fijados por el TSC.
 
@@ -1296,25 +1336,23 @@ Incluye las Direcciones cuya operatividad está en función de la misión de la 
 
 Principales Funciones:
 
-l. Proponer guías que pro pendan a promover la actuación de los servidores públicos en base a probidad y ética.
+1. Proponer guías que pro pendan a promover la actuación de los servidores públicos en base a probidad y ética.
 
-No. 34,337 La Gaceta
+2. Proponer los planes y programas que fortalezcan
 
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 13 DE MAYO DEL 2017 Proponer los planes y programas que fortalezcan el accionar de la Institución en materia de ética pública e investigación de funcionarios.
+3. Proponer, asesorar y orientar la adopción el accionar de la Institución en materia de ética pública e investigación de funcionarios. de medidas preventivas conducentes al establecimiento de una cultura de transparencia y ética pública en la administración pública. investigaciones referentes a casos de conflictos de intereses.
 
-Proponer, asesorar y orientar la adopción de medidas preventivas conducentes al establecimiento de una cultura de transparencia y ética pública en la administración pública.
+4. Supervisar, asesorar y orientar las
 
-Supervisar, asesorar y orientar las investigaciones referentes a casos de conflictos de intereses.
+5. Integrar el plan operativo de las dependencias
 
-Integrar el plan operativo de las dependencias a su cargo y elaborar el correspondiente a la Gerencia, teniendo en cuenta los lineamientos y objetivos estratégicos fijados por el TSC.
+6. Establecer mecanismos de información y a su cargo y elaborar el correspondiente a la Gerencia, teniendo en cuenta los lineamientos y objetivos estratégicos fijados por el TSC. coordinación, que permitan un adecuado aprovechamiento de los recursos, facilite y agilice los trabajos, complemente esfuerzos y fomente la cooperación entre dependencias de la Institución.
 
-Establecer mecanismos de información y coordinación, que permitan un adecuado aprovechamiento de los recursos, facilite y agilice los trabajos, complemente esfuerzos y fomente la cooperación entre dependencias de la Institución.
+7. Organizar y utilizar los recursos asignados a su Gerencia de manera eficiente, eficaz y económica.
 
-Organizar y utilizar los recursos asignados a su Gerencia de manera eficiente, eficaz y económica.
+8. Formular, orientar y dirigir el sistema de transparencia de la gestión de los servidores públicos.
 
-Formular, orientar y dirigir el sistema de transparencia de la gestión de los servidores públicos.
-
-Coordinar y supervisar la creación y seguimiento de los comités de probidad y ética, en las correspondientes oficinas del sector público.
+9. Coordinar y supervisar la creación y seguimiento de los comités de probidad y ética, en las correspondientes oficinas del sector público.
 
 Realizar investigaciones especiales sobre conflicto de intereses, tanto personales, económicos, financieros, comerciales,
 
@@ -1322,9 +1360,9 @@ Realizar investigaciones especiales sobre conflicto de intereses, tanto personal
 
 Eticas en las Realizar Fiscalizaciones
 
-11. a fin de Instituciones Gubernamentales 28 determinar el cumplimiento de las normas éticas, casos de nepotismo o cualquier otra violación al Código de Conducta Ética Proponer al Pleno las normas de conducta para el correcto, honorable y adecuado cumplimiento de las funciones públicas.
+11. a fin de Instituciones Gubernamentales 28 determinar el cumplimiento de las normas éticas, casos de nepotismo o cualquier otra violación al Código de Conducta Ética el correcto, honorable y adecuado cumplimiento de las funciones públicas.
 
-12, Coordinar las relaciones del TSC, como ente central de Honduras para la ejecución de la Convención Interamericana Contra la Corrupción, en lo que se refiere a su implementación, solicitando la asistencia y Cooperación a que se refiere dicha Convención.
+12. Proponer al Pleno las normas de conducta para Coordinar las relaciones del TSC, como ente central de Honduras para la ejecución de la Convención Interamericana Contra la Corrupción, en lo que se refiere a su implementación, solicitando la asistencia y Cooperación a que se refiere dicha Convención.
 
 13. Ejecutar las demás funciones que le sean
 
@@ -1336,31 +1374,33 @@ PROMOCION DE LA ETICA
 
 Principales Funciones:
 
-Diseñar estrategias que promuevan la ética y valores en el sector público. Promover políticas y normas de conducta inspirados en principios de probidad, valores éticos y morales que orienten la actuación personal y oficial de los servidores públicos.
+1. Diseñar estrategias que promuevan la ética y valores en el sector público. Promover políticas y normas de conducta inspirados en principios de probidad, valores éticos y morales que orienten la actuación personal y oficial de los servidores públicos.
 
-Establecer instancias y mecanismos de concientización y participación de la ciudadanía que contribuyan a promover y fortalecer el sistema de transparencia de la gestión de los servidores públicos.
+2. Establecer instancias y mecanismos de concientización y participación de la ciudadanía que contribuyan a promover y fortalecer el sistema de transparencia de la gestión de los servidores públicos.
 
-Promover la creación de los comités de Probidad y Ética en las correspondientes oficinas del sector público.
+3. Promover la creación de los comités de Probidad y Ética en las correspondientes oficinas del sector público.
 
-Liderar la elaboración del plan operativo y estratégico de la dependencia.
+4. Liderar la elaboración del plan operativo y estratégico de la dependencia.
 
-Crear, mantener y fortalecer sistemas de conducta, ética para el correcto, honorable y adecuado cumplimiento de las funciones REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 13 DE MAYO DEL 2017 públicas y salvaguardar el patrimonio del Estado.
+5. Crear, mantener y fortalecer sistemas de conducta, ética para el correcto, honorable y adecuado cumplimiento de las funciones públicas y salvaguardar el patrimonio del Estado.
 
-Ejecutar las demás funciones que le sean asignadas en el marco de su competencia.
+6. Ejecutar las demás funciones que le sean asignadas en el marco de su competencia.
 
 GESTIÓN DE LA PROBIDAD
 
 3.1.2 Principales Funciones:
 
-Promover medidas tendientes a prevenir conflictos de interés y asegurar la preservación y el uso adecuado de los recursos asignados a los funcionarios públicos.
+1. Promover medidas tendientes a prevenir conflictos de interés y asegurar la preservación y el uso adecuado de los recursos asignados a los funcionarios públicos.
 
-Inducir al personal de las entidades públicas en la adecuada comprensión de sus responsabilidades y las normas éticas que rigen sus actividades.
+2. Inducir al personal de las entidades públicas en la adecuada comprensión de sus responsabilidades y las normas éticas que rigen sus actividades.
 
-Promover la presentación oportuna de las Declaraciones Juradas de los Funcionarios Públicos.
+Declaraciones Juradas de los Funcionarios Públicos.
 
-Implementar sistemas para la declaración de ingresos, activos y pasivos por parte de las personas que desempeñan funciones públicas en los cargos que establece la Ley.
+3. Promover la presentación oportuna de las
 
-Ejecutar las demás funciones que le sean asignadas en el marco de su competencia.
+4. Implementar sistemas para la declaración de ingresos, activos y pasivos por parte de las personas que desempeñan funciones públicas en los cargos que establece la Ley.
+
+5. Ejecutar las demás funciones que le sean asignadas en el marco de su competencia.
 
 GERENCIA DE VERIFICACION Y ANALISIS
 
@@ -1368,31 +1408,31 @@ GERENCIA DE VERIFICACION Y ANALISIS
 
 Principales Funciones:
 
-Verificar el proceso de fiscalización y control de la legalidad y regularidad de los ingresos fiscales, su rentabilidad y el cumplimiento del presupuesto de ingresos de la República por parte de los sujetos pasivos.
+1. Verificar el proceso de fiscalización y control de la legalidad y regularidad de los ingresos fiscales, su rentabilidad y el cumplimiento del presupuesto de ingresos de la República por parte de los sujetos pasivos.
 
-No. 34,337 Verificar la control fiscalización y legalidad y regularidad de las financieras del Estado, asegurando que los fondos provenientes de operaciones de crédito se aplicaron a las finalidades
+Verificar la control fiscalización y legalidad y regularidad de las financieras del Estado, asegurando que los fondos provenientes de operaciones de crédito se aplicaron a las finalidades
 
-2. de la obligaciones previstas en los respectivos Comprobar que los gastos públicos efectuados fueron imputados a la correspondiente partida del presupuesto o a créditos adicionales legalmente acordados. contratos.
+2. de la obligaciones previstas en los respectivos fueron imputados a la correspondiente partida del presupuesto o a créditos adicionales legalmente acordados. contratos.
 
-Preparar y asesorar la elaboración del informe que debe presentar el TSC al Congreso Nacional sobre la rendición de cuentas del Presupuesto General de Ingresos y Egresos de la República.
+3. Comprobar que los gastos públicos efectuados
 
-Verificar la ejecución de la fiscalización y control de los bienes nacionales.
+4. Preparar y asesorar la elaboración del informe que debe presentar el TSC al Congreso Nacional sobre la rendición de cuentas del Presupuesto General de Ingresos y Egresos de la República.
 
-Analizar y evaluar el comportamiento integral de las finanzas públicas y evaluar el grado de cumplimiento de metas de la política fiscal.
+5. Verificar la ejecución de la fiscalización y control de los bienes nacionales.
 
-Proponer reformas que permitan mejorar la gestión de las finanzas públicas y la recaudación fiscal.
+6. Analizar y evaluar el comportamiento integral de las finanzas públicas y evaluar el grado de cumplimiento de metas de la política fiscal.
 
-Proponer y sugerir la inclusión de actividades en los planes operativos de auditoría de otras dependencias del TSC.
+7. Proponer reformas que permitan mejorar la gestión de las finanzas públicas y la recaudación fiscal.
 
-Promover la automatización e implementación y uso de sistemas de información, tales como el Sistema Integrado de Administración Financiera (SIAFD.
+8. Proponer y sugerir la inclusión de actividades en los planes operativos de auditoría de otras dependencias del TSC.
+
+9. Promover la automatización e implementación y uso de sistemas de información, tales como el Sistema Integrado de Administración Financiera (SIAFI.
 
 Establecer mecanismos de información y coordinación, que permitan un adecuado aprovechamiento de los recursos, faciliten y agilicen los trabajos, complementen esfuerzos y fomenten la cooperación entre dependencias de la Institución.
 
 10. Proponer los indicadores de rendimiento que permitan evaluar el desempeño de las
 
 11. dependencias y funcionarios de su Gerencia.
-
-A. MZ
 
 12. Integrar el plan operativo de las dependencias a cargo y elaborar el plan operativo de su Dirección de acuerdo con el plan y lineamientos estratégicos definidos por el TSC.
 
@@ -1404,7 +1444,7 @@ Encargado del proceso de la verificación fiscalización de ingresos de la Repú
 
 Principales Funciones:
 
-l. Verificar el cumplimiento del Presupuesto de Ingresos de la República.
+1. Verificar el cumplimiento del Presupuesto de Ingresos de la República.
 
 2. Proponer mejoras en aspectos técnicos y normativos que permitan una mayor eficiencia de la recaudación fiscal en el ámbito tributario y aduanero.
 
@@ -1420,7 +1460,7 @@ l. Verificar el cumplimiento del Presupuesto de Ingresos de la República.
 
 Encargado del proceso de fiscalización y Evaluación del Presupuesto de la República Principales Funciones:
 
-l. Diseñar y adoptar procedimientos reconocidos internacionalmente para evaluar y verificar la ejecución de los presupuestos.
+1. Diseñar y adoptar procedimientos reconocidos internacionalmente para evaluar y verificar la ejecución de los presupuestos.
 
 30
 
@@ -1438,7 +1478,7 @@ Encargado de la verificación de las operaciones de crédito público.
 
 Principales Funciones:
 
-l. Verificar y garantizar la legalidad y regularidad de las obligaciones financieras del Estado, comprobando que los fondos provenientes de operaciones de crédito se aplicaron a las finalidades previstas en los respectivos contratos.
+1. Verificar y garantizar la legalidad y regularidad de las obligaciones financieras del Estado, comprobando que los fondos provenientes de operaciones de crédito se aplicaron a las finalidades previstas en los respectivos contratos.
 
 2. Preparar el análisis técnico sobre el informe de rendición de cuentas de la gestión de la hacienda pública que presenta la Contaduría General de la República.
 
@@ -1454,7 +1494,7 @@ Encargado de la verificación y control de los bienes nacionales.
 
 Principales Funciones:
 
-l. Preparar programas de manejo y control para la mejor utilización de los bienes nacionales.
+1. Preparar programas de manejo y control para la mejor utilización de los bienes nacionales.
 
 2. Verificar todo lo concerniente a los bienes nacionales que integran el patrimonio de las entidades del Estado.
 
@@ -1476,7 +1516,7 @@ Encargada de supervisar la ejecución de proyectos de infraestructura de las ent
 
 Principales Funciones:
 
-l. Ejecutar supervisión de la ejecución de proyectos de infraestructura financiados con fondos nacionales e internacionales en forma concurrente.
+1. Ejecutar supervisión de la ejecución de proyectos de infraestructura financiados con fondos nacionales e internacionales en forma concurrente.
 
 2. Garantizar que los proyectos de infraestructura se ejecutan conforme a los términos de adjudicación y demás términos contractuales.
 
@@ -1498,21 +1538,21 @@ Encargado de dar seguimiento a los proyectos de Infraestructura ejecutados por l
 
 Principales Funciones:
 
-l. Planificar inspecciones a los proyectos de infraestructura financiados con recursos públicos.
+1. Planificar inspecciones a los proyectos de infraestructura financiados con recursos públicos.
 
-Recomendar la elaboración de pliegos de responsabilidad cuando corresponda, conforme al procedimiento establecido.
+2. Recomendar la elaboración de pliegos de responsabilidad cuando corresponda, conforme al procedimiento establecido.
 
-Verificar que los bienes, obras y servicios contratados corresponden a lo especificado en las bases del contrato.
+3. Verificar que los bienes, obras y servicios contratados corresponden a lo especificado en las bases del contrato.
 
-Verificarlalegalidad, factibilidadyconveniencia de las bases de licitación relacionadas con la ejecución de proyectos.
+4. Verificar la legalidad, factibilidad y conveniencia de las bases de licitación relacionadas con la ejecución de proyectos.
 
-Verificar en forma concurrente, de acuerdo a una planificación previa, la ejecución y supervisión de obras públicas, suministro de bienes O servicios 0 consultorías de las entidades que reciben fondos del Estado.
+5. Verificar en forma concurrente, de acuerdo a una planificación previa, la ejecución y supervisión de obras públicas, suministro de bienes O servicios 0 consultorías de las entidades que reciben fondos del Estado.
 
-Verificar la legalidad y procedencia de las ampliaciones de obra o modificaciones de contrato en los proyectos.
+6. Verificar la legalidad y procedencia de las ampliaciones de obra o modificaciones de contrato en los proyectos.
 
-Realizar la investigación por denuncias que se formulen acerca de irregularidades en la ejecución de proyectos y licitaciones.
+7. Realizar la investigación por denuncias que
 
-Proporcionar asesoría y asistencia técnica a las diferentes dependencias del Tribunal Superior de Cuentas en lo concerniente a sus actividades y emitir el dictamen u opinión respectiva.
+8. Proporcionar asesoría y asistencia técnica a las se formulen acerca de irregularidades en la ejecución de proyectos y licitaciones. diferentes dependencias del Tribunal Superior de Cuentas en lo concerniente a sus actividades y emitir el dictamen u opinión respectiva.
 
 3.4 VEEDURÍA SOCIAL
 
@@ -1520,23 +1560,25 @@ Encargada de viabilizar el mecanismo de control social con la participación de 
 
 Principales Funciones:
 
-Promover la participación ciudadana como veedor social en el control y seguimiento de las denuncias ciudadanas.
+1. Promover la participación ciudadana como veedor social en el control y seguimiento de las denuncias ciudadanas.
 
-32 Promover el sistema de participación ciudadana, estableciendo las acciones que contribuyan a su consolidación y fortalecimiento.
+32
 
-De, Diseñar e implementar los mecanismos de Participación Ciudadana.
+2. Promover el sistema de participación ciudadana, estableciendo las acciones que contribuyan a su consolidación y fortalecimiento.
 
-Proponer mecanismos para estimular la participación de la sociedad civil y de las organizaciones no gubernamentales en los esfuerzos destinados a prevenir la corrupción.
+3. Diseñar e implementar los mecanismos de Participación Ciudadana.
 
-Promover la participación ciudadana en la fiscalización y control de los recursos del Estado.
+4. Proponer mecanismos para estimular la participación de la sociedad civil y de las organizaciones no gubernamentales en los esfuerzos destinados a prevenir la corrupción. fiscalización y control de los recursos del Estado.
 
-Investigar las denuncias y presentar informes respectivos.
+5. Promover la participación ciudadana en la
 
-Proponer los indicadores de rendimiento que permitan evaluar el desempeño de las dependencias y funcionarios de su unidad.
+6. Investigar las denuncias y presentar informes respectivos.
 
-Integrar los planes operativos de las dependencias integrantes y elaborar el plan operativo de su Gerencia de acuerdo con el plan y lineamientos estratégicos definidos por el TSC.
+7. Proponer los indicadores de rendimiento que permitan evaluar el desempeño de las dependencias y funcionarios de su unidad. dependencias integrantes y elaborar el plan operativo de su Gerencia de acuerdo con el plan y lineamientos estratégicos definidos por el TSC.
 
-Supervisar el proceso de administración del sistema de recepción de consultas y denuncias ciudadanas.
+8. Integrar los planes operativos de las
+
+9. Supervisar el proceso de administración del sistema de recepción de consultas y denuncias ciudadanas.
 
 Promover la red nacional de participación ciudadana.
 
@@ -1544,31 +1586,31 @@ Promover la red nacional de participación ciudadana.
 
 11. Integrar el plan operativo de las dependencias a su cargo y elaborar el correspondiente a la Gerencia, teniendo en cuenta los lineamientos y objetivos estratégicos fijados por el TSC.
 
-Ejecutar las demás funciones que le sean
+12. 13. Ejecutar las demás funciones que le sean asignadas en el marco de su competencia.
 
-12. 15. asignadas en el marco de su competencia.
+3.4.1 ATENCIÓN DE DENUNCIAS
 
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 13 DE MAYO DEL 2017 3.4.1 ATENCIÓN DE DENUNCIAS Es responsable de organizar y atender la recepción, registro, evaluación e investigación de las denuncias ciudadanas, desarrollado a través de los procedimientos establecidos.
+Es responsable de organizar y atender la recepción, registro, evaluación e investigación de las denuncias ciudadanas, desarrollado a través de los procedimientos establecidos.
 
 Principales Funciones:
 
-Evaluar, investigar y dar seguimiento a las denuncias ciudadanas, competencia de la entidad.
+1. Evaluar, investigar y dar seguimiento a las denuncias ciudadanas, competencia de la entidad.
 
-Investigar hechos específicos denunciados en las instituciones del Sector Público, y a las personas naturales y jurídicas que manejan, administran o custodian fondos y bienes públicos, a solicitud de los ciudadanos o de instituciones de la sociedad civil.
+2. Investigar hechos específicos denunciados en las instituciones del Sector Público, y a las personas naturales y jurídicas que manejan, administran o custodian fondos y bienes públicos, a solicitud de los ciudadanos o de instituciones de la sociedad civil.
 
-Administrar el sistema de registro y control de denuncias ciudadanas.
+3. Administrar el sistema de registro y control de denuncias ciudadanas.
 
-Preparar informes estadísticos y de análisis sobre las denuncias recibidas y de los resultados obtenidos en los procesos de investigación.
+4. Preparar informes estadísticos y de análisis sobre las denuncias recibidas y de los resultados obtenidos en los procesos de investigación. por la entidad para la vinculación de la ciudadanía con el control fiscal.
 
-Apoyar las estrategias y actividades definidas por la entidad para la vinculación de la ciudadanía con el control fiscal.
+5. Apoyar las estrategias y actividades definidas
 
-Dar seguimiento a los procesos de investigación a que haya lugar como producto de las actuaciones preliminares adelantadas por los equipos de auditoría o por otras dependencias de la Institución.
+6. Dar seguimiento a los procesos de investigación a que haya lugar como producto de las actuaciones preliminares adelantadas por los equipos de auditoría o por otras dependencias de la Institución.
 
-Diseñar y prepararel plan estratégico y operativo de investigaciones y exámenes especiales.
+7. Diseñar y preparar el plan estratégico y operativo de investigaciones y exámenes especiales. investigación para denuncias ciudadanas.
 
-Diseñar e implementar procedimientos de investigación para denuncias ciudadanas.
+8. Diseñar e implementar procedimientos de
 
-Coordinar con entidades afines del Sector No. 34,337 Público que sean fuentes potenciales de información de forma de facilitar el acceso a los mismos.
+9. Coordinar con entidades afines del Sector Público que sean fuentes potenciales de información de forma de facilitar el acceso a los mismos.
 
 Ejecutar las demás funciones que le sean
 
@@ -1578,23 +1620,23 @@ Ejecutar las demás funciones que le sean
 
 A) Desarrollo y Regulación Económica B) Desarrollo Económico, Recursos Naturales, Ambientales y Culturales C) Infraestructura Productiva e Inversiones Principales Funciones:
 
-Planificar en base a riesgo las auditorías que se practicarán a las instituciones sujetas a fiscalización.
+1. Planificar en base a riesgo las auditorías que se practicarán a las instituciones sujetas a fiscalización.
 
-Supervisar la ejecución de auditorías financieras y de cumplimiento legal.
+2. Supervisar la ejecución de auditorías financieras y de cumplimiento legal.
 
-Conducir y Supervisar, la ejecución de auditorías de gestión. Este control podrá ser ejecutado en forma separada, combinada o integral con el de las auditorías financieras.
+3. Conducir y Supervisar, la ejecución de auditorías de gestión. Este control podrá ser ejecutado en forma separada, combinada o integral con el de las auditorías financieras.
 
-Responsables de conducir y practicar auditorías en base a riesgo de las entidades pertenecientes a su Sector.
+4. Responsables de conducir y practicar auditorías en base a riesgo de las entidades pertenecientes a su Sector.
 
-Realizar auditorías financieras y de cumplimiento legal con la finalidad de evaluar A. MES No. 34,337 La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 13 DE MAYO DEL 2017 en forma oportuna, independiente y posterior, las operaciones contables, financieras y administrativas y elaborar el respectivo informe, suscrito por el Jefe Sectorial y por el Gerente de Auditorías del sector.
+5. Realizar auditorías financieras y de cumplimiento legal con la finalidad de evaluar en forma oportuna, independiente y posterior, las operaciones contables, financieras y administrativas y elaborar el respectivo informe, suscrito por el Jefe Sectorial y por el Gerente de Auditorías del sector.
 
-Elaborar y firmar los informes de auditoría presentados por los departamentos de su sector y remitirlos a la gerencia de evaluación y control de calidad para revisión.
+6. Elaborar y firmar los informes de auditoría presentados por los departamentos de su sector y remitirlos a la gerencia de evaluación y control de calidad para revisión.
 
-Realizar auditorías de gestión que permitan evaluar la eficiencia, eficacia y economía y el cumplimiento de los objetivos y metas de las instituciones del Sector.
+7. Realizar auditorías de gestión que permitan evaluar la eficiencia, eficacia y economía y el cumplimiento de los objetivos y metas de las instituciones del Sector.
 
-Elaborar y presentar a la Gerencia el plan operativo anual, incluyendo la lista de recursos necesarios para la ejecución del plan.
+8. Elaborar y presentar a la Gerencia el plan operativo anual, incluyendo la lista de recursos necesarios para la ejecución del plan.
 
-Dirigir y coordinar las auditorías de gestión medio ambiental y responder por los resultados y calidad de los mismos.
+9. Dirigir y coordinar las auditorías de gestión medio ambiental y responder por los resultados y calidad de los mismos.
 
 Revisión de los informes y pliegos de responsabilidad emitidos por las unidades de auditoría interna pertenecientes al sector.
 
@@ -1626,25 +1668,25 @@ Ejecutar las demás funciones que le sean
 
 GERENCIA DE AUDITORÍA SECTORIAL, GOBERNABILIDAD E INCLUSIÓN SOCIAL, PREVENCIÓN Y SEGURIDAD NACIONAL Y 3.6 COOPERACIÓN INTERNACIONAL Responsable de conducir las auditorías financieras, de cumplimiento y de gestión que serán realizadas por los departamentos de los sectores bajo su competencia:
 
-A) Gobernabilidad, Seguridad y Defensa B) Desarrollo, Inclusión Social y Prevención C) Auditorías en Apoyo a Organismos Internacionales REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 13 DE MAYO DEL 2017 Principales Funciones:
+A) Gobernabilidad, Seguridad y Defensa B) Desarrollo, Inclusión Social y Prevención C) Auditorías en Apoyo a Organismos Internacionales Principales Funciones:
 
-Planificar en base a riesgo las auditorías que se practicarán a las instituciones sujetas a fiscalización.
+1. Planificar en base a riesgo las auditorías que se practicarán a las instituciones sujetas a fiscalización.
 
-Supervisar la ejecución de auditorías financieras y de cumplimiento legal.
+2. Supervisar la ejecución de auditorías financieras y de cumplimiento legal.
 
-Conducir y Supervisar, la ejecución de auditorías de gestión. Este control podrá ser ejecutado en forma separada, combinada o integral con el de las auditorías financieras.
+3. Conducir y Supervisar, la ejecución de
 
-Responsables de conducir y practicar auditorías en base a riesgo de las entidades pertenecientes a su Sector.
+4. Responsables de conducir y practicar auditorías
 
-Realizar auditorías financieras y de cumplimiento legal con la finalidad de evaluar en forma oportuna, independiente y posterior, las operaciones contables, financieras y administrativas y elaborar el respectivo informe, suscrito por el Jefe Sectorial y por el Gerente de Auditorías del sector.
+5. Realizar auditorías financieras y de auditorías de gestión. Este control podrá ser ejecutado en forma separada, combinada o integral con el de las auditorías financieras. en base a riesgo de las entidades pertenecientes a su Sector. cumplimiento legal con la finalidad de evaluar en forma oportuna, independiente y posterior, las operaciones contables, financieras y administrativas y elaborar el respectivo informe, suscrito por el Jefe Sectorial y por el Gerente de Auditorías del sector.
 
-Elaborar y firmar los informes de auditoría presentados por los departamentos de su sector y remitirlos a la gerencia de evaluación y control de calidad para revisión.
+6. Elaborar y firmar los informes de auditoría presentados por los departamentos de su sector y remitirlos a la gerencia de evaluación y control de calidad para revisión.
 
-Realizar auditorías de gestión que permitan evaluar la eficiencia, eficacia y economía y el cumplimiento de los objetivos y metas de las instituciones del Sector.
+7. Realizar auditorías de gestión que permitan evaluar la eficiencia, eficacia y economía y el cumplimiento de los objetivos y metas de las instituciones del Sector.
 
-Elaborar y presentar a la Gerencia el plan operativo anual, incluyendo la lista de recursos necesarios para la ejecución del plan.
+8. Elaborar y presentar a la Gerencia el plan operativo anual, incluyendo la lista de recursos necesarios para la ejecución del plan.
 
-No. 34,337 Dirigir y coordinar las auditorías de gestión medio ambiental y responder por los resultados
+Dirigir y coordinar las auditorías de gestión medio ambiental y responder por los resultados
 
 9. y calidad de los mismos.
 
@@ -1672,17 +1714,15 @@ Proponer al Pleno las políticas, planes, programas y prioridades que deben esta
 
 16. para el control y fiscalización de cada sector.
 
-A. EZ
-
-17. Darseguimiento al cumplimiento de las Normas de Auditoría aprobadas por el Tribunal, por parte de las instituciones obligadas a ello.
+17. Dar seguimiento al cumplimiento de las Normas de Auditoría aprobadas por el Tribunal, por parte de las instituciones obligadas a ello.
 
 18. Ejecutar las demás funciones que le sean asignadas en el marco de su competencia.
 
-37 GERENCIA DE AUDITORÍA SECTOR MUNICIPAL auditorías Responsable de conducir las financieras, de cumplimiento y de gestión que serán realizadas por su sector.
+3.7 GERENCIA DE AUDITORÍA SECTOR MUNICIPAL auditorías Responsable de conducir las financieras, de cumplimiento y de gestión que serán realizadas por su sector.
 
 Principales funciones:
 
-l. Planificar en base a riesgo las auditorías a practicar en su sector.
+1. Planificar en base a riesgo las auditorías a practicar en su sector.
 
 2. Conducir y planificar auditorías financieras y de cumplimiento legal a los gobiernos locales firmados por el jefe del departamento y Gerente del sector.
 
@@ -1704,7 +1744,7 @@ l. Planificar en base a riesgo las auditorías a practicar en su sector.
 
 Principales Funciones:
 
-l. Verificar el cumplimiento de los planes de auditoría de las unidades de auditoría interna de las alcaldías municipales.
+1. Verificar el cumplimiento de los planes de auditoría de las unidades de auditoría interna de las alcaldías municipales.
 
 2. Orientar a las Unidades de Auditoría Interna del Sector público de su competencia sobre los lineamientos a implementar en la ejecución del control interno.
 
@@ -1712,15 +1752,15 @@ l. Verificar el cumplimiento de los planes de auditoría de las unidades de audi
 
 Preparar el informe consolidado sobre las Unidades de Auditoría Interna Municipal a fin de apreciar el nivel de confiabilidad y calificación de cada unidad evaluada en el ejercicio fiscal y remitirlo para integrarse al Informe de Rendición de Cuentas del TSC.
 
-4. Coordinar con la dependencia correspondiente las actividades de capacitación para los auditores internos de las municipalidades.
+4. 5. Coordinar con la dependencia correspondiente las actividades de capacitación para los auditores internos de las municipalidades. supervisión de las personas naturales o jurídicas, nacionales o extranjeras, dedicada a las actividades de auditoría, tanto en el caso de las que sean contratadas directamente por las Municipalidades como las contratadas por el TSC.
 
-Calificación, registro, de ser el caso, y supervisión de las personas naturales o jurídicas, nacionales o extranjeras, dedicada a las actividades de auditoría, tanto en el caso de las que sean contratadas directamente por las Municipalidades como las contratadas por el TSC.
+6. Calificación, registro, de ser el caso, y
 
-Coordinarconel Departamento de Organización y Métodos, la elaboración y actualización de las normas, guías, manuales y procedimientos que deben regir a las auditorías internas y al control interno de las entidades.
+7. Coordinar con el Departamento de Organización y Métodos, la elaboración y actualización de las normas, guías, manuales y procedimientos que deben regir a las auditorías internas y al control interno de las entidades.
 
-Supervisar que las Normas Generales de Auditoría Interna aprobadas por el TSC sean cumplidas por las municipalidades.
+8. Supervisar que las Normas Generales de Auditoría Interna aprobadas por el TSC sean cumplidas por las municipalidades.
 
-Ejecutar las demás funciones que le sean asignadas en el marco de su competencia.
+9. Ejecutar las demás funciones que le sean asignadas en el marco de su competencia.
 
 VERIFICACION DE RECOMENDACIONES DE
 
@@ -1732,37 +1772,41 @@ Encargado del seguimiento de recomendaciones auditoría de las unidades de de au
 
 Principales Funciones:
 
-Preparar matriz de recomendaciones a evaluar.
+1. Preparar matriz de recomendaciones a evaluar.
 
-Realizar el seguimiento y verificar el cumplimiento de resoluciones, medidas y recomendaciones de los informes de auditoría u otros informes emitidos por el TSC en cumplimiento de sus funciones a las municipalidades, aplicando el Sistema de Seguimiento de Recomendaciones (SISERA).
+2. Realizar el seguimiento y verificar el cumplimiento de resoluciones, medidas y recomendaciones de los informes de auditoría u otros informes emitidos por el TSC en cumplimiento de sus funciones a las municipalidades, aplicando el Sistema de Seguimiento de Recomendaciones (SISERA). cómputo, el desarrollo e implantación de procedimientos y métodos automatizados para el manejo de la información referente a las recomendaciones de auditoría municipal.
 
-Evaluar, en coordinación con la gerencia de cómputo, el desarrollo e implantación de procedimientos y métodos automatizados para el manejo de la información referente a las recomendaciones de auditoría municipal.
+3. Evaluar, en coordinación con la gerencia de
 
-Mantener los registros actualizados de la base de datos referente al seguimiento de recomendaciones de auditoría del sector municipal.
+4. Mantener los registros actualizados de la base de datos referente al seguimiento de recomendaciones de auditoría del sector municipal.
 
-Coordinar con la Gerencia de Asesoría Legal, la actualización y aplicación de normas legales que refuercen el cumplimiento de las recomendaciones de los informes de auditoría del sector municipal.
+5. Coordinar con la Gerencia de Asesoría Legal, la actualización y aplicación de normas legales que refuercen el cumplimiento de las recomendaciones de los informes de auditoría del sector municipal.
 
-Recomendar al Pleno la adopción de medidas en caso de incumplimiento de las recomendaciones de parte de las municipalidades.
+6. Recomendar al Pleno la adopción de medidas en caso de incumplimiento de las recomendaciones de parte de las municipalidades.
 
-Ejecutar las demás funciones que le sean asignadas en el marco de su competencia.
+7. Ejecutar las demás funciones que le sean asignadas en el marco de su competencia.
 
 3.8.2 ENTREGA DE CUENTAS MUNICIPALES
 
-Encargado del proceso de fiscalización y Evaluación de Presupuestos y Cuentas de las alcaldías municipales. le sean asignadas en el marco de su Principales Funciones:
+Encargado del proceso de fiscalización y Evaluación de Presupuestos y Cuentas de las alcaldías municipales.
 
-Verificar el informe de rendición de cuentas presentado por las diversas municipalidades del país.
+Principales Funciones:
 
-Elaborar y actualizar la base de datos para el control de la información pertinente a las municipalidades.
+1. Verificar el informe de rendición de cuentas presentado por las diversas municipalidades del país.
 
-Realizar la revisión del informe de Rendición de Cuentas de Municipalidades y Mancomunidades y desarrollar el análisis económico, presupuestario y dictamen técnico relacionado con las cifras expresadas en dicho informe.
+2. Elaborar y actualizar la base de datos para el control de la información pertinente a las municipalidades.
 
-Preparar y socializar los lineamientos pertinentes al llenado de formularios de rendición de cuentas.
+3. Realizar la revisión del informe de Rendición de Cuentas de Municipalidades y Mancomunidades y desarrollar el análisis económico, presupuestario y dictamen técnico relacionado con las cifras expresadas en dicho informe.
 
-Generar información que pueda ser utilizado para proponer actividades que se incluyan en los planes operativos de otras dependencias del TSC.
+4. Preparar y socializar los lineamientos pertinentes al llenado de formularios de rendición de cuentas.
 
-Impulsar la automatización de las operaciones de la dependencia a través del uso de tecnologías de información y del SIAFL Elaborar el plan operativo y estratégico de la dependencia.
+5. Generar información que pueda ser utilizado para proponer actividades que se incluyan en los planes operativos de otras dependencias del TSC.
 
-Ejecutar las demás funciones que 38 competencia.
+6. Impulsar la automatización de las operaciones de la dependencia a través del uso de tecnologías de información y del SIAFI
+
+7. Elaborar el plan operativo y estratégico de la dependencia.
+
+8. Ejecutar las demás funciones que 38 le sean asignadas en el marco de su competencia.
 
 SEGUNDO: En consideración a lo anterior, APRUEBA El MANUAL DESCRIPTIVO DE PUESTOS del Tribunal Superior de Cuentas, el cual se encuentra en concordancia a la ESTRUCTURA ORGANIZATIVA contenida en el Artículo precedente.
 
@@ -1774,39 +1818,7 @@ QUINTO: El presente Acuerdo deberá ser publicado en el Diario Oficial LA GACETA
 
 Y para efectos de su publicación en el Diario Oficial La Gaceta, firmo y sello la presente CERTIFICACIÓN, en la ciudad de Tegucigalpa, municipio del Distrito Central, a los veintisiete días del mes de marzo del año dos mil diecisiete.- DOY FE.
 
-ABOG. SANTIAGO ANTONIO REYES PAZ SECRETARIO GENERAL TSC FINOS IO VMOIIOE TAO TAI TINO ZIMIO VOLS REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 13 DE MAYO DEL 2017 No. 34,337 Avance Próxima Edición
-
-\1) RESUELVE. Autorizar en base a la Resolución ¡Pronto tendremos! Administrativa SAG número 753-2017 emitida por la A) Suplemento Corte Suprema de Justicia.
-
-Secretaría de Estado en los Despachos de Agricultura y Ganadería SAG.
-
-CENTROS DE DISTRIBUCIÓN:
-
-LA CEIBA SAN PEDRO SULA CHOLUTECA
-
-La Ceiba, Atlántida, barrio Solares Nuevos, Ave. | Salida a Puerto Cortés, Centro Comercial, “Los | Choluteca, Choluteca, barrio La Esperanza, calle, Colón, edificio Pina, 2a. planta, Aptos. A-8 y A-9, | Castaños”. Teléfono: 25519910. barrio La Esperanza, calle, principal, costado Tel.: 443-4484 Oeste, del Campo AGACH, Tel.: 782-0881 La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus clientes el servicio en versión digital a nivel nacional e internacional en su página web www. lagaceta.hn Para mayor información llamar al Tel.: 2230-1339 o al correo: gacetadigitalhn(Vgmail. com Contamos con:
-
-1. Suscripción por seis meses Lps. 1,000.00
-
-2. Suscripción por 1 año Lps. 2,000.00
-
-3. Servicio de consulta en línea.
-
-El Diario Oficial_La Gaceta circula de lunes a sábado Tels.: 2230-6767, 2230-1120, 2291-0357 y 2291-0359 Suscripciones:
-
-Nombre:
-
-Dirección:
-
-Teléfono:
-
-Empresa:
-
-Dirección Oficina:
-
-Teléfono Oficina:
-
-Remita sus datos a: Empresa Nacional de Artes Gráficas precio unitario: Lps. 15.00 Suscripción Lps. 2,000.00 anual, seis meses Lps. 1,000.00 Empresa Nacional de Artes Gráficas (E.N.A.G.) PBX: 2230-3026. Colonia Miraflores Sur, Centro Cívico Gubernamental == . oo
+ABOG. SANTIAGO ANTONIO REYES PAZ SECRETARIO GENERAL TSC ESTRUCTURA ORGANIZACIONAL DEL TRIBUNAL SUPERIOR DE CUENTAS [En esta página el original trae un organigrama en imagen, que no se transcribe. Consultarlo en el PDF oficial.]
 
 ## Fuente
 

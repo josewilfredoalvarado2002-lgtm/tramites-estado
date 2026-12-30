@@ -10,7 +10,7 @@ gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36396 (2023-11-29) - Reforma No
 paginas: "A. 1 - 8"
 sumario: "Acuerdos Números J.D. 001-15-06-2023, J.D. 001-16-03-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231129-36396/download"
-extraido: "2026-12-28"
+extraido: "2026-12-30"
 huella: "7598a64c18e143a7"
 ---
 <!-- portal:inicio -->

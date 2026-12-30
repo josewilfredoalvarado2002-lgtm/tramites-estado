@@ -1,0 +1,62 @@
+---
+tipo: "norma"
+tipo_acto: "Acuerdo"
+numero: "171-2015"
+titulo: "ACUERDO No. 171-2015"
+emisor: "Secretaría de Derechos Humanos, Justicia, Gobernación y Descentralización"
+gaceta_numero: 33744
+gaceta_fecha: "2015-06-01"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33744 (2015-06-01) - Nombramiento de regidores municipales +6|La Gaceta 33744]]"
+paginas: "A. 3 - 4"
+sumario: "Acuerdos Nos.: 161-2015, 168-2015, 171-2015, 172-2015, 301-2015."
+url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150601-33744/viewdocument/3437"
+extraido: "2026-12-30"
+huella: "4ca2dbb5fd8147eb"
+---
+<!-- portal:inicio -->
+# ACUERDO No. 171-2015
+
+| Dato | Valor |
+| --- | --- |
+| Tipo de acto | Acuerdo |
+| Número | 171-2015 |
+| Emisor | Secretaría de Derechos Humanos, Justicia, Gobernación y Descentralización |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33744 (2015-06-01) - Nombramiento de regidores municipales +6\|La Gaceta 33744]] del 2015-06-01 |
+| Páginas | A. 3 - 4 |
+| Según el sumario de La Gaceta | Acuerdos Nos.: 161-2015, 168-2015, 171-2015, 172-2015, 301-2015. |
+
+## Texto
+
+Tegucigalpa, M.D.C., 11 de marzo de 2015.
+
+CONSIDERANDO: Que en la República de Honduras con fecha veinticuatro de noviembre del dos mil catorce, se practicaron Elecciones Generales para elegir al Presidente de la República, Diputados al Congreso Nacional y Miembros de las Corporaciones Municipales.
+
+CONSIDERANDO: Que de conformidad al resultado de las elecciones generales practicadas, fue electo el ciudadano ERICK FRANCISCO VALLECILLO AGUIRRE, con número de Identidad 1312-1988-00049, como Regidor Quinto, de la Corporación Municipal del municipio de La Virtud, Departamento de Lempira.
+
+CONSIDERANDO: Que el Partido Libertad y Refundación (LIBRE), a través del señor JOSE MANUEL ZELAYA ROSALES, en su condición de Coordinador General del partido Libertad y Refundación (LIBRE), hace constar que el Coordinador departamental del municipio de San Lorenzo, acordó realizar el trámite de solicitud ante esta Secretaría de Estado mediante solicitud V-11122014-1894, de fecha once de diciembre de dos mil catorce, para nombrar al ciudadano JOSE SILVESTRE CARABANTE BONILLA, con Identidad No. 3312-1984-00016, como Regidor Quinto de la Corporación Municipal del municipio de La Virtud, departamento de Lempira, en sustitución del ciudadano ERICK FRANCISCO VALLECILLO AGUIRRE, quien presentó renuncia irrevocable al cargo a partir de 1 de abril de dos mil catorce, según constan a folio
+
+(13) trece del expediente de mérito.
+
+CONSIDERANDO: Que el señor Secretario de Estado en los Despachos de Derechos Humanos, Justicia, Gobernación y Descentralización, mediante Acuerdo Ministerial No. 423-2014 de fecha 14 de febrero de 2014, delegó en la ciudadana, KARLA EUGENIA CUEVA AGUILAR, Subsecretaria de Estado en el Despacho de Derechos Humanos y Justicia, la facultad de resolver los asuntos que se conozcan en única instancia y los recursos administrativos por medio de los cuales se impugnan sus propios actos o de sus inferiores jerárquicos en la correspondiente instancia.
+
+POR TANTO: EL SEÑOR SECRETARIO DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACION Y DESCENTRALIZACION, en uso de las facultades de que está investido y en aplicación del Artículo primero literal b) del Decreto Ejecutivo 002-2002 de fecha 28 de enero de 2002.
+
+Por el cual, el señor Presidente de la República, le delega competencia al señor Secretario de Estado del Ramo, para la emisión de este acto administrativo de conformidad con los artículos 4 y 5 de la Ley de Procedimiento Administrativo y 16 de la Ley General de la Administración Pública, 33 párrafo segundo y 34 del Reglamento de la Ley de Municipalidades.
+
+ACUERDA:
+
+PRIMERO: Nombrar al ciudadano JOSE SILVESTRE CARABANTE BONILLA, con Identidad No. 3312-1984-00016, como Regidor Quinto de la Corporación Municipal del municipio de La Virtud, departamento de Lempira, en sustitución del ciudadano ERICK FRANCISCO VALLECILLO AGUIRRE, quien presentó renuncia irrevocable al cargo a partir del 1 de abril de dos mil catorce, según constan a folio (13) del expediente de mérito.
+
+SEGUNDO: Instruir al señor Gobernador Departamental de Lempira, para que proceda a la juramentación correspondiente.
+
+TERCERO: El presente Acuerdo entrará en vigencia a partir de esta misma fecha y deberá ser publicado en el Diario Oficial LA GACETA. COMUNÍQUESE.
+
+KARLA EUGENIA CUEVA AGUILAR SUBSECRETARIA DE ESTADO EN EL DESPACHO DE DERECHOS HUMANOS Y JUSTICIA RICARDO ALFREDO MONTES NAJERA SECRETARIO GENERAL
+
+## Fuente
+
+Texto extraído del PDF de La Gaceta No. 33744 del 2015-06-01, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20150601-33744/viewdocument/3437. Copia de consulta; el texto oficial es el del PDF.
+<!-- portal:fin -->
+
+## Notas propias
+

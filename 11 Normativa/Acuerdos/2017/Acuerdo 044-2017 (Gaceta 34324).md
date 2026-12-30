@@ -7,11 +7,11 @@ emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34324
 gaceta_fecha: "2017-04-27"
 gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34324 (2017-04-27) - Gastos de representación de la AHAC +2|La Gaceta 34324]]"
-paginas: "A. 1 - 4"
+paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 044-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170427-34324/download"
-extraido: "2026-12-28"
-huella: "9e10d33fb249aefd"
+extraido: "2026-12-30"
+huella: "08fdbc25598b2eec"
 aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---
 <!-- portal:inicio -->
@@ -23,7 +23,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Número | 044-2017 |
 | Emisor | Secretaría de Desarrollo Económico |
 | Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34324 (2017-04-27) - Gastos de representación de la AHAC +2\|La Gaceta 34324]] del 2017-04-27 |
-| Páginas | A. 1 - 4 |
+| Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 044-2017 |
 
 > [!warning] El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo.
@@ -40,7 +40,7 @@ CONSIDERANDO: Que de conformidad con el Decreto No. 41-89 del 7 de abril de 1989
 
 CONSIDERANDO: Que mediante Acuerdo Ejecutivo 018-2006 del 3 de febrero del 2006, se delegó a la Secretaría de Estado de Industria y Comercio, actualmente Secretaría de Desarrollo Económico, la potestad de revisar la estructura de precios de los combustibles derivados del petróleo y fijar los precios máximos de venta de dichos productos indispensables para las actividades económicas del país con el Sistema de Precios Paridad de Importación.
 
-CONSIDERANDO: Que el Decreto Ejecutivo PCM-02-2007 de fecha 13 de enero del 2007, establece el Sistema de Precios Paridad de Importación como el No. 34,324 MENE! REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 27 DE ABRIL DEL 2017 mecanismo automático para determinar los precios de venta al consumidor final de los combustibles derivados del petróleo y en su artículo 10 autoriza a la Secretaria de Industria y Comercio, actualmente Secretaria de Desarrollo Económico, revisar y modificar cada una de las variables del Sistema de Precios Paridad de Importación cuando lo considere oportuno o conveniente.
+CONSIDERANDO: Que el Decreto Ejecutivo PCM-02-2007 de fecha 13 de enero del 2007, establece el Sistema de Precios Paridad de Importación como el mecanismo automático para determinar los precios de venta al consumidor final de los combustibles derivados del petróleo y en su artículo 10 autoriza a la Secretaria de Industria y Comercio, actualmente Secretaria de Desarrollo Económico, revisar y modificar cada una de las variables del Sistema de Precios Paridad de Importación cuando lo considere oportuno o conveniente.
 
 CONSIDERANDO: Que mediante Decreto Ejecutivo 30-2006 de fecha 01 de septiembre de 2006 se declaran los derivados del petróleo productos estratégicos y esenciales para la seguridad nacional, así como vitales para el desarrollo económico y social del país.
 
@@ -58,8 +58,6 @@ POR TANTO:
 
 En aplicación del artículo 245, numerales 11 y 30 y demás aplicables de la Constitución de la República; artículo ocho el Decreto No. 94 de fecha 28 de abril de 1983, y Decreto Número 41-89 del 7 de abril de 1989, Artículo 10 del Decreto Ejecutivo número PCM-02-2007 de fecha 13 de enero del 2007 y Artículo 1 del Acuerdo Ejecutivo No. 016-2008 del 09 de abril del año 2008.
 
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 27 DE ABRIL DEL 2017
-
 ACUERDA:
 
 PRIMERO: Modificar las variables del Sistema de Precios Paridad de Importación establecido en el Decreto Ejecutivo No. PCM-02-2007 del 13 de enero del año 2007, de la siguiente forma:
@@ -74,23 +72,25 @@ PRIMERO: Modificar las variables del Sistema de Precios Paridad de Importación 
 
 (d) ...
 
-(1) ...
+(e) …
 
-(8) ...
+(f) ...
 
-(h) O.
+(g) ...
 
-0...
+(h) …
 
-(k) ...
+(i) …
 
-WM...
+(j) …
 
-(m)...
+(k) …
 
-(n) Renovación Parque de Cilindros:
+(l) …
 
-Con el único objeto de renovar el parque de cilindros de Gas Licuado de Petróleo en las presentaciones de cilindros de hasta 25 libras, cumpliendo con la normativa No. 34,324 nacional y los Reglamentos Técnicos Centroamericanos, al calcular el precio final de la estructura vigente para los meses de abril y mayo de 2017: se mantendrá el precio final de la estructura vigente al 01 de marzo de 2017 y la diferencia resultante entre estas dos cantidades determinará el valor al aporte para la Renovación del Parque de Cilindros, el cual será retenido por los envasadores de Gas Licuado de Petróleo y depositado en una cuenta exclusiva a este efecto, debiendo comprobar, mediante las correspondientes facturas de venta y cualquier otro documento solicitado por la Secretaría de Desarrollo Económico a través de la Comisión Administradora de Petróleo, el monto retenido.
+(m) … (n) Renovación Parque de Cilindros:
+
+Con el único objeto de renovar el parque de cilindros de Gas Licuado de Petróleo en las presentaciones de cilindros de hasta 25 libras, cumpliendo con la normativa nacional y los Reglamentos Técnicos Centroamericanos, al calcular el precio final de la estructura vigente para los meses de abril y mayo de 2017: se mantendrá el precio final de la estructura vigente al 01 de marzo de 2017 y la diferencia resultante entre estas dos cantidades determinará el valor al aporte para la Renovación del Parque de Cilindros, el cual será retenido por los envasadores de Gas Licuado de Petróleo y depositado en una cuenta exclusiva a este efecto, debiendo comprobar, mediante las correspondientes facturas de venta y cualquier otro documento solicitado por la Secretaría de Desarrollo Económico a través de la Comisión Administradora de Petróleo, el monto retenido.
 
 SEGUNDO: El Presente Acuerdo entrará en vigencia a partir de su publicación en el Diario Oficial “LA GACETA”.
 
@@ -98,7 +98,7 @@ COMUNÍQUESE Y PUBLÍQUESE.
 
 ARNALDO CASTILLO
 
-Secretario de Estado en el Despacho de Desarrollo Económico y Coordinador del Gabinete Sectorial de Desarrollo Económico DUNIA GRISEL FUENTEZ CÁRCAMO Secretaria General No. 34,324 MENE! REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 27 DE ABRIL DEL 2017
+Secretario de Estado en el Despacho de Desarrollo Económico y Coordinador del Gabinete Sectorial de Desarrollo Económico DUNIA GRISEL FUENTEZ CÁRCAMO Secretaria General
 
 ## Fuente
 

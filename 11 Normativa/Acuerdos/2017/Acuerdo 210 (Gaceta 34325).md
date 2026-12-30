@@ -7,11 +7,11 @@ emisor: "Secretaría de Finanzas"
 gaceta_numero: 34325
 gaceta_fecha: "2017-04-28"
 gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34325 (2017-04-28) - Cese de Subdirector General de la Policía +3|La Gaceta 34325]]"
-paginas: "A. 3 - 5"
+paginas: "A. 3 - 4"
 sumario: "Acuerdos números 193-2017, 210"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170428-34325/download"
-extraido: "2026-12-28"
-huella: "e2854b0a9ead4e18"
+extraido: "2026-12-30"
+huella: "4fa3efbf92e077b9"
 aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---
 <!-- portal:inicio -->
@@ -23,7 +23,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Número | 210 |
 | Emisor | Secretaría de Finanzas |
 | Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34325 (2017-04-28) - Cese de Subdirector General de la Policía +3\|La Gaceta 34325]] del 2017-04-28 |
-| Páginas | A. 3 - 5 |
+| Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos números 193-2017, 210 |
 
 > [!warning] El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo.
@@ -38,12 +38,6 @@ CONSIDERANDO: Que los citados funcionarios les corresponde el conocimiento y res
 
 CONSIDERANDO: Que corresponde a los Secretarios de Estado, emitir Acuerdos y Resoluciones en los asuntos de su competencia y en aquellos que les delegue el Presidente de la República y que la firma de esos actos será autorizado por el Secretario General respectivo.
 
-A. EEK
-
-No. 34,325 MENTE
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 28 DE ABRIL DEL 2017
-
 CONSIDERANDO: Que la delegación de funciones se entiende posible siempre y cuando se dirija de manera rauda, económica y eficiente a satisfacer el interés general y que, en definitiva, resulte en una simplificación de los procesos que se llevan a cabo en la Administración Pública.
 
 CONSIDERANDO: Que el Licenciado WILFREDO RAFAEL CERRATO RODRÍGUEZ, Secretario de Estado en el Despacho de Finanzas, estará ausente de sus funciones durante el periodo comprendido del 26 al 28 de abril de 2017, por viaje oficial a la ciudad de Antigua Guatemala, con el propósito de participar en la LVII Reunión Ordinaria de la Asamblea de Gobernadores del Banco Centroamericano de Integración Económica (BCIE).
@@ -54,7 +48,7 @@ En uso de las facultades de que está investido y en aplicación de los Artícul
 
 ACUERDA:
 
-PRIMERO: DELEGAR en la Licenciada ROCÍO IZABELTÁBORAMORALES, Subsecretaria de Crédito 4 HA e Inversión Pública, las funciones del Secretario de Estado en el Despacho de Finanzas, para que en ausencia del Titular de la misma, asuma las funciones, atribuciones y deberes correspondientes al cargo, durante el periodo comprendido del miércoles 26 al viernes 28 de abril de 2017.
+PRIMERO: DELEGAR en la Licenciada ROCÍO IZABEL TÁBORA MORALES, Subsecretaria de Crédito e Inversión Pública, las funciones del Secretario de Estado en el Despacho de Finanzas, para que en ausencia del Titular de la misma, asuma las funciones, atribuciones y deberes correspondientes al cargo, durante el periodo comprendido del miércoles 26 al viernes 28 de abril de 2017.
 
 SEGUNDO: La delegada es responsable de las funciones encomendadas.
 
@@ -64,7 +58,7 @@ CUARTO: El presente Acuerdo es de ejecución inmediata y deberá publicarse en e
 
 COMUNÍQUESE Y PUBLÍQUESE:
 
-WILFREDO RAFAEL CERRATO RODRÍGUEZ SECRETARIO DE ESTADO CÉSAR VIRGILIO ALCERRO GÚNERA SECRETARIO GENERAL REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 28 DE ABRIL DEL 2017
+WILFREDO RAFAEL CERRATO RODRÍGUEZ SECRETARIO DE ESTADO CÉSAR VIRGILIO ALCERRO GÚNERA SECRETARIO GENERAL
 
 ## Fuente
 

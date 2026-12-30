@@ -7,10 +7,10 @@ paginas_seccion_b: 28
 actos: 1
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180711-34689/download"
 url_detalle: "https://enag.gob.hn/index.php/gaceta-digital/2018/julio/20180711-34689"
-extraido: "2026-12-28"
+extraido: "2026-12-30"
 cotejo: "corregida"
-cotejo_detalle: "Texto corregido según el PDF: 1 notas de acto, 29 palabras recuperadas."
-cotejo_fecha: "2026-12-28"
+cotejo_detalle: "Texto corregido según el PDF: 1 notas de acto, 0 palabras recuperadas."
+cotejo_fecha: "2026-12-30"
 ---
 <!-- portal:inicio -->
 # La Gaceta No. 34689 del 2018-07-11

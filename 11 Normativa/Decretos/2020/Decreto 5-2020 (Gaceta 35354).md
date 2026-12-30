@@ -8,9 +8,9 @@ gaceta_numero: 35354
 gaceta_fecha: "2020-08-26"
 gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35354 (2020-08-26) - Amnistía a Centros Educativos +1|La Gaceta 35354]]"
 paginas: "A. 1 - 9"
-sumario: "Acuerdo número-435-2020"
-url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200827-35355/download"
-extraido: "2026-12-28"
+sumario: "Decretos Nos. 5-2020, 18-2020"
+url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200826-35354/viewdocument/1929"
+extraido: "2026-12-30"
 huella: "ca6fda5f8aed8d8c"
 ---
 <!-- portal:inicio -->
@@ -23,7 +23,7 @@ huella: "ca6fda5f8aed8d8c"
 | Emisor | Poder Legislativo |
 | Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35354 (2020-08-26) - Amnistía a Centros Educativos +1\|La Gaceta 35354]] del 2020-08-26 |
 | Páginas | A. 1 - 9 |
-| Según el sumario de La Gaceta | Acuerdo número-435-2020 |
+| Según el sumario de La Gaceta | Decretos Nos. 5-2020, 18-2020 |
 
 ## Texto
 
@@ -99,7 +99,7 @@ JUAN ORLANDO HERNÁNDEZ ALVARADO PRESIDENTE DE LA REPÚBLICA EL SECRETARIO DE ES
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 35354 del 2020-08-26, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20200827-35355/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 35354 del 2020-08-26, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20200826-35354/viewdocument/1929. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

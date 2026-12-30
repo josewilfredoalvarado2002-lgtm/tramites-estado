@@ -10,7 +10,7 @@ gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32649 (2011-10-22) - Reglamento
 paginas: "A. 11"
 sumario: "Acuerdos Nos.: 030-2011 y 37."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111022-32649/download"
-extraido: "2026-12-28"
+extraido: "2026-12-30"
 huella: "fc976fa87a2f03b2"
 aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---

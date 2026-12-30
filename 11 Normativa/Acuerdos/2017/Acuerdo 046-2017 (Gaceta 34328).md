@@ -7,11 +7,11 @@ emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34328
 gaceta_fecha: "2017-05-03"
 gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34328 (2017-05-03) - Reglamento Inscripción de Candidatos +1|La Gaceta 34328]]"
-paginas: "A. 1 - 4"
+paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 046-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170503-34328/download"
-extraido: "2026-12-28"
-huella: "c72213d1ca307a3c"
+extraido: "2026-12-30"
+huella: "43432b6384ea0480"
 aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---
 <!-- portal:inicio -->
@@ -23,7 +23,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Número | 046-2017 |
 | Emisor | Secretaría de Desarrollo Económico |
 | Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34328 (2017-05-03) - Reglamento Inscripción de Candidatos +1\|La Gaceta 34328]] del 2017-05-03 |
-| Páginas | A. 1 - 4 |
+| Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 046-2017 |
 
 > [!warning] El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo.
@@ -48,10 +48,6 @@ CONSIDERANDO: Que es necesario facilitar y garantizar el suministro, almacenamie
 
 CONSIDERANDO: Que es necesario ajustar el mecanismo de determinación de precios máximos de venta al consumidor final de los combustibles derivados del petróleo con base en la realidad del mercado nacional e internacional.
 
-No. 34,328 La Gaceta
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 3 DE MAYO DEL 2017
-
 CONSIDERANDO: Que en fecha uno de abril del 2017, la Secretaría de Estado en el Despacho de Desarrollo Económico emitió el Acuerdo N*. 040-2017 y en atención a los requisitos del mercado, es necesario realizar una modificación al mismo.
 
 POR TANTO:
@@ -60,11 +56,11 @@ En aplicación del artículo 245, numerales 11 y 30 y demás aplicables de la Co
 
 ACUERDA:
 
-PRIMERO: Modificarparcialmente el ordinal PRIMERO del Acuerdo N*”. 040-2017 de fecha 29 de marzo del 2017, el cual deberá leerse de la siguiente forma:
+PRIMERO: Modificar parcialmente el ordinal PRIMERO del Acuerdo N*”. 040-2017 de fecha 29 de marzo del 2017, el cual deberá leerse de la siguiente forma:
 
 “PRIMERO: Modificar parcialmente el Artículo 7 literal
 
-b) del Decreto Ejecutivo No. PECM-02-2007 del 13 de enero del año 2007, de la siguiente forma:
+b) del Decreto Ejecutivo No. PCM-02-2007 del 13 de enero del año 2007, de la siguiente forma:
 
 “Artículo 7.- El precio del Consumidor Final: se obtiene sumando al Precio Máximo de Venta al Distribuidor Mayorista, los márgenes de comercialización que corresponden a los miembros de la cadena de suministro, en la forma siguiente: a)...
 
@@ -86,7 +82,7 @@ COMUNÍQUESE Y PUBLÍQUESE.
 
 ARNALDO CASTILLO
 
-Secretario de Estado en el Despacho de Desarrollo Económico y Coordinador del Gabinete Sectorial de Desarrollo Económico DUNIA GRISEL FUENTEZ CÁRCAMO Secretaria General La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 3 DE MAYO DEL 2017 No. 34,328 AR Supremo Electoral REGLAMENTO DE INSCRIPCIÓN — DE CANDIDATAS Y CANDIDATOS DE LOS PARTIDOS POLÍTICOS QUE PARTICIPARÁN EN ELECCIONES GENERALES 2017 No. 34,328 La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 3 DE MAYO DEL 2017
+Secretario de Estado en el Despacho de Desarrollo Económico y Coordinador del Gabinete Sectorial de Desarrollo Económico DUNIA GRISEL FUENTEZ CÁRCAMO Secretaria General [Esta página es la portadilla del reglamento del Acuerdo 05-2017, con el logotipo del Tribunal Supremo Electoral: verla en el PDF.]
 
 ## Fuente
 

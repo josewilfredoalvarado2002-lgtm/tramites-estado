@@ -7,11 +7,11 @@ emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32649
 gaceta_fecha: "2011-10-22"
 gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32649 (2011-10-22) - Reglamento de Viáticos y Gastos de Viaje +3|La Gaceta 32649]]"
-paginas: "A. 11 - 12"
+paginas: "A. 11"
 sumario: "Acuerdos Nos.: 030-2011 y 37."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111022-32649/download"
-extraido: "2026-12-28"
-huella: "5d4d8da24bed68bb"
+extraido: "2026-12-30"
+huella: "3961e0b0b0b0231f"
 aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---
 <!-- portal:inicio -->
@@ -23,7 +23,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Número | 37 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
 | Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32649 (2011-10-22) - Reglamento de Viáticos y Gastos de Viaje +3\|La Gaceta 32649]] del 2011-10-22 |
-| Páginas | A. 11 - 12 |
+| Páginas | A. 11 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 030-2011 y 37. |
 
 > [!warning] El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo.
@@ -53,18 +53,6 @@ SEGUNDO: El presente Acuerdo es efectivo a partir de su fecha y deberá publicar
 PUBLÍQUESE.
 
 SR. RUBÉN RAUDALES RUBIO GOBERNADOR DEPARTAMENTAL DE LA PAZ
-
-Avance Próxima Edición Suplementos
-
-\1) Acuerda: La publicación de Edictos para contraer Matrimonio Civil.
-
-¡Pronto tendremos! A) Suplemento Corte Suprema de Justicia.
-
-CENTROS DE DISTRIBUCIÓN:
-
-LA CEIBA SAN PEDRO SULA CHOLUTECA
-
-La Ceiba, Atlántida Barrio El Centro Choluteca, Choluteca barrio Solares Nuevos, Ave. Colón, 5a. calle, 6 y 7 avenida, 1/2 cuadra arriba barrio La Esperanza, calle edificio Pina, 2a. Planta, Aptos. de Farmacia SIMÁN. Tel.: 550-8813 principal, costado Oeste A-8 y A-9 del Campo AGACH Tel.: 443-4484 Tel.: 782-0881
 
 ## Fuente
 

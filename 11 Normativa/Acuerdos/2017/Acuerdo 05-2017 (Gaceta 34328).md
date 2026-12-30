@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34328 (2017-05-03) - Reglamento
 paginas: "A. 4 - 8"
 sumario: "Acuerdo No. 05-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170503-34328/download"
-extraido: "2026-12-28"
-huella: "ef78d09a50207ee7"
+extraido: "2026-12-30"
+huella: "5ea09e0dd627772a"
 aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---
 <!-- portal:inicio -->
@@ -42,8 +42,6 @@ CONSIDERANDO (4): Que corresponde a este Tribunal todo lo relacionado con los ac
 
 CONSIDERANDO (5): Que es necesario emitir disposiciones reglamentarias para la inscripción de candidatas y candidatos a cargos de elección popular de los partidos políticos legalmente inscritos que no participaron en las Elecciones Primarias 2017.
 
-4 HA
-
 POR TANTO:
 
 El pleno del Tribunal Supremo Electoral, en uso de sus facultades y en aplicación a los artículos 47, 51, 198, 199,238, 240, 321, 323 de la Constitución de la República; 1, 2, 9, 15 numerales 1), 3), 5), 16); y, 19), 98, 99, 100, 101, 105-A, 138 y 197 de la Ley Electoral y de las Organizaciones Políticas; y los Acuerdos aprobados por el Tribunal Supremo Electoral No. 001-2016 de fecha 5 de julio de 2016 y publicado en el Diario Oficial La Gaceta el 11 de julio de 2016; No. 003-2016, publicado en el Diario Oficial La Gaceta No. 34,134 el 9 de septiembre de 2016.
@@ -66,7 +64,7 @@ Artículo 2. CRONOGRAMA. El Cronograma es el calendario de actividades o tareas 
 
 #### Artículo 3
 
-Artículo 3. LISTADOS A CARGOS DE ELECCIÓN POPULAR. La inscripción de candidatas y candidatos que participarán en las Elecciones Generales deberá estar REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 3 DE MAYO DEL 2017 de conformidad al listado de cargos de Elección Popular, aprobado por el Tribunal Supremo Electoral y publicado en el Diario Oficial la Gaceta No. 34,082 de fecha 11 de julio de 2016.
+Artículo 3. LISTADOS A CARGOS DE ELECCIÓN POPULAR. La inscripción de candidatas y candidatos que participarán en las Elecciones Generales deberá estar de conformidad al listado de cargos de Elección Popular, aprobado por el Tribunal Supremo Electoral y publicado en el Diario Oficial la Gaceta No. 34,082 de fecha 11 de julio de 2016.
 
 #### Artículo 4
 
@@ -90,7 +88,9 @@ Artículo 8. APLICACIÓN DEL PRESENTE REGLAMENTO. Las normas del presente reglam
 
 SECCIÓN ÚNICA DE LA COMPETENCIA DEL TRIBUNAL SUPREMO ELECTORAL
 
-Artículo9. AMBITODECOMPETENCIADELTRIBUNAL SUPREMO ELECTORAL. Corresponde al Tribunal Supremo Electoral, desde su convocatoria hasta la declaratoria dirigir, No. 34,328 controlar y supervisar el proceso de elecciones generales de los partidos políticos, para la escogencia de sus candidatas y candidatos a cargos de elección popular.
+#### Artículo 9
+
+Artículo 9. AMBITO DE COMPETENCIA DEL TRIBUNAL SUPREMO ELECTORAL. Corresponde al Tribunal Supremo Electoral, desde su convocatoria hasta la declaratoria dirigir, controlar y supervisar el proceso de elecciones generales de los partidos políticos, para la escogencia de sus candidatas y candidatos a cargos de elección popular.
 
 #### Artículo 10
 
@@ -104,7 +104,7 @@ Artículo 10. ATRIBUCIONES DEL TRIBUNAL SUPREMO ELECTORAL. Son atribuciones del 
 
 4. Determinar mediante sorteo en presencia de las o los representantes debidamente acreditados por cada partido político, alianza o candidatura independiente ante el Tribunal Supremo Electoral, el orden en que figurarán los mismos en las papeletas electorales de cada partido político participante, en todos los niveles electivos.
 
-CAPÍTULO Il
+CAPÍTULO II
 
 SECCIÓN PRIMERA PROCEDIMIENTO PARA CUBRIR LAS VACANTES DE LAS Y LOS CANDIDATOS QUE PARTICIPARON EN PRIMARIAS
 
@@ -112,17 +112,11 @@ SECCIÓN PRIMERA PROCEDIMIENTO PARA CUBRIR LAS VACANTES DE LAS Y LOS CANDIDATOS 
 
 Artículo 11. NOTIFICACIÓN DE VACANTES. El Tribunal Supremo Electoral, a más tardar el 15 de mayo de 2017, hará de conocimiento de los Partidos Políticos que participaron en Elecciones Primarias 2017, de las vacantes, por renuncia, muerte o inhabilitación, de los candidatos que resultaron electos, según la Declaratoria efectuada en el Diario Oficial La Gaceta No. 34,315 de fecha 17 de abril de 2017, a efecto de que en un plazo de diez (10) días calendarios, cubran las vacantes.
 
-A. HZ
-
-No. 34,328 La Gaceta
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 3 DE MAYO DEL 2017
-
 #### Artículo 12
 
 Artículo 12. PROCEDIMIENTO PARA CUBRIR
 
-VACANTES DE CANDIDATOS ELECTOS ENPRIMARIAS.
+VACANTES DE CANDIDATOS ELECTOS EN PRIMARIAS.
 
 Celebradas las Elecciones Primarias, los candidatos a Diputados propietarios serán sustituidos por sus respectivos suplentes y la vacante de un candidato a Alcalde, será sustituido por el candidato a Vicealcalde; todas las demás vacantes serán cubiertas por el o la candidata propuestos por la Organización Política a que pertenecen.
 
@@ -148,11 +142,9 @@ En los formatos debidamente autorizados por el Tribunal Supremo Electoral, los p
 
 a) La fórmula presidencial completa.
 
-A A.
-
 b) La nómina completa de candidatas y candidatos al Parlamento Centroamericano, propietarias o propietarios con sus respectivos suplentes.
 
-c) Parael Congreso Nacional, deberán presentar la nómina completa de candidatas y candidatos a diputadas y diputados, en por lo menos 10 departamentos de Honduras, propietarias o propietarios con sus respectivos suplentes.
+c) Para el Congreso Nacional, deberán presentar la nómina completa de candidatas y candidatos a diputadas y diputados, en por lo menos 10 departamentos de Honduras, propietarias o propietarios con sus respectivos suplentes.
 
 d) La Nómina completa de candidatas y candidatos a miembros de las Corporaciones Municipales, en por lo menos 150 municipios de Honduras.
 
@@ -167,8 +159,6 @@ La improcedencia de la solicitud de inscripción por el no cumplimiento de todos
 Artículo 17. SOLICITUD DE INSCRIPCIÓN DE CANDIDATAS Y CANDIDATOS A CARGOS DE ELECCIÓN POPULAR DE LOS PARTIDOS POLÍTICOS. La solicitud deberá presentarse ante el Tribunal Supremo Electoral, debiendo acompañar en versión impresa y en formato digital de acuerdo al programa que al efecto aprobó el Tribunal Supremo Electoral, los requisitos descritos en el artículo anterior, así como los siguientes:
 
 1. Nombre del partido político, así como la insignia, emblema que lo distingue y la fotografía de la candidata o candidato a la Presidencia de la República y Designados.
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 3 DE MAYO DEL 2017
 
 2. Certificación del Acuerdo de la escogencia de sus candidatos, de conformidad a lo que establecen sus estatutos.
 
@@ -188,13 +178,11 @@ SECCION TERCERA INSCRIPCIÓN DE CANDIDATAS Y CANDIDATOS DE LOS PARTIDOS POLITICO
 
 Artículo 18. PROCEDIMIENTO POR EL TRIBUNAL SUPREMO ELECTORAL PARA LA RECEPCIÓN DE LA DOCUMENTACIÓN. Una vez que el Tribunal Supremo Electoral haya recibido de cada partido político, la documentación se procederá a:
 
-l. Revisar si se presentó en tiempo y forma el escrito de la solicitud de inscripción al Tribunal Supremo Electoral y si cumple con los requisitos establecidos en la Ley Electoral y de las Organizaciones Políticas y este Reglamento.
+1. Revisar si se presentó en tiempo y forma el escrito de la solicitud de inscripción al Tribunal Supremo Electoral y si cumple con los requisitos establecidos en la Ley Electoral y de las Organizaciones Políticas y este Reglamento.
 
 2. Revisar si acompañan la Certificación del Acuerdo para la escogencia de sus candidatos, de conformidad a lo que establecen sus estatutos.
 
 3. Levantar el inventario físico de los formatos verificando que cumplan con:
-
-No. 34,328
 
 a) La fórmula presidencial completa.
 
@@ -206,7 +194,7 @@ d) Las nóminas completas de candidatas y candidatos a miembros de las Corporaci
 
 e) Verificar el contenido de la información digital y que la misma esté conforme al programa autorizado por el Tribunal Supremo Electoral.
 
-Artículo 19, ACTA DE INVENTARIO. Una vezlevantado el inventario, el Tribunal Supremo Electoral, elaborará el acta de la documentación recibida, copia de la cual deberá ser entregada al apoderado legal del partido político.
+Artículo 19, ACTA DE INVENTARIO. Una vez levantado el inventario, el Tribunal Supremo Electoral, elaborará el acta de la documentación recibida, copia de la cual deberá ser entregada al apoderado legal del partido político.
 
 #### Artículo 20
 
@@ -222,13 +210,7 @@ Artículo 21. COTEJO, VERIFICACIÓN Y TRANSCRIPCIÓN DE NÓMINAS. El Tribunal Su
 
 2. Si las candidatas y candidatos postulados incurren en alguna o más causales de inhabilidad y/o incompatibilidad.
 
-A. MÁ
-
-No. 34,328 La Gaceta
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 3 DE MAYO DEL 2017
-
-3. Si la Fórmula Presidencial y las nóminas de candidatas y candidatos al Parlamento Centroamericano, Congreso Nacional y Corporaciones Municipales, cumplen con lo establecido en el REGLAMENTO DE APLICACIÓN DELPRINCIPIO DEPARIDADYDELMECANISMO DEALTERNANCIA EN LA PARTICIPACIÓN POLÍTICA DE MUJERES Y HOMBRES EN LOS PROCESOS ELECTORALES.
+3. Si la Fórmula Presidencial y las nóminas de candidatas y candidatos al Parlamento Centroamericano, Congreso Nacional y Corporaciones Municipales, cumplen con lo establecido en el REGLAMENTO DE APLICACIÓN DEL PRINCIPIO DE PARIDAD Y DEL MECANISMO DE ALTERNANCIA EN LA PARTICIPACIÓN POLÍTICA DE MUJERES Y HOMBRES EN LOS PROCESOS ELECTORALES.
 
 4. Si las candidatas y candidatos aparecen propuestos en el mismo o diferente cargo en el mismo partido político o en diferentes partidos políticos, alianzas o candidaturas independientes.
 

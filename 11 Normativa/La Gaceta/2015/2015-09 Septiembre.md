@@ -22,7 +22,7 @@ tipo: "normativa_mes"
 | 2015-09-17 | [[11 Normativa/La Gaceta/2015/La Gaceta 33836 (2015-09-17) - Participación en la gestión educativa +1\|La Gaceta 33836]] | 2 |
 | 2015-09-16 | [[11 Normativa/La Gaceta/2015/La Gaceta 33835 (2015-09-16) - Ley Limitación de Telecom. en Penales\|La Gaceta 33835]] | 1 |
 | 2015-09-14 | [[11 Normativa/La Gaceta/2015/La Gaceta 33834 (2015-09-14) - Ley de Sistemas de Pago y Liquidación +8\|La Gaceta 33834]] | 9 |
-| 2015-09-12 | [[11 Normativa/La Gaceta/2015/La Gaceta 33833 (2015-09-12) - Sin texto extraído\|La Gaceta 33833]] | 0 |
+| 2015-09-12 | [[11 Normativa/La Gaceta/2015/La Gaceta 33833 (2015-09-12) - Contrato 040-2011 de energía, Trujillo\|La Gaceta 33833]] | 1 |
 | 2015-09-11 | [[11 Normativa/La Gaceta/2015/La Gaceta 33832 (2015-09-11) - Reglamento del CEDIJ +3\|La Gaceta 33832]] | 4 |
 | 2015-09-10 | [[11 Normativa/La Gaceta/2015/La Gaceta 33831 (2015-09-10) - Reglamento de Agencias de Empleo Privadas\|La Gaceta 33831]] | 1 |
 | 2015-09-09 | [[11 Normativa/La Gaceta/2015/La Gaceta 33830 (2015-09-09) - Reforma Decreto PCM-003-2014 +1\|La Gaceta 33830]] | 2 |

@@ -80,6 +80,108 @@ class Encabezados(unittest.TestCase):
             reng = [(1, x), (1, "EL CONGRESO NACIONAL,"), (1, "CONSIDERANDO: Que algo. " * 20)]
             self.assertEqual(T.separar_actos(reng, [])[0]["tipo"], "Otro acto", x)
 
+    def test_numero_con_dos_puntos_y_con_numeral(self):
+        for x, n in (("ACUERDO NÚMERO: 197-A", "197-A"), ("ACUERDO INHGEOMIN # 04/2017", "04/2017")):
+            self.assertEqual(T.separar_actos([(1, x), (1, "EL SECRETARIO DE ESTADO"), (1, "ACUERDA:")], [])[0]["numero"], n)
+
+    def test_solo_cifras_cuenta_si_lo_anuncia_el_sumario(self):
+        reng = [(1, "ACUERDO 0141"), (1, "20 de abril del 2017"), (1, "EL SECRETARIO DE ESTADO"), (1, "CONSIDERANDO: Que algo. " * 20)]
+        self.assertEqual(T.separar_actos(reng, ["SECRETARIA DE INFRAESTRUCTURA Acuerdo 0141"])[0]["numero"], "0141")
+        self.assertEqual(T.separar_actos(reng, [])[0]["tipo"], "Otro acto")
+
+    def test_la_delegacion_de_quien_firma_no_es_un_acto(self):
+        reng = [(1, "ACUERDO No. 108-2017"), (1, "EL SECRETARIO DE ESTADO"), (1, "ACUERDA:"), (2, "SECRETARIO GENERAL INTERINO"),
+                (2, "ACUERDO DELEGACIÓN 024-2016"), (3, "EL CONGRESO NACIONAL,")]
+        self.assertEqual([a["numero"] for a in T.separar_actos(reng, [])], ["108-2017"])
+
+    def test_lo_que_precede_al_primer_encabezado_no_se_pierde(self):
+        reng = [(1, "EMPRESA NACIONAL DE ARTES GRÁFICAS"), (1, "SÁBADO 21 DE JULIO DEL 2018. NUM. 34,698"), (1, "Sección A"),
+                (1, "El Infrascrito, Secretario General, CERTIFICA:"), (1, "RESOLUCIÓN No. 111-2018"), (1, "LA SECRETARÍA DE ESTADO")]
+        a = T.separar_actos(reng, [])[0]
+        self.assertEqual(a["parrafos"][0], "El Infrascrito, Secretario General, CERTIFICA:")
+
+    def test_la_fe_de_errata_no_es_parte_del_acto_anterior(self):
+        r = [(17, x) for x in ("DECRETO EJECUTIVO No. 208-2017", "EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA", "CONSIDERANDO: Que procede.",
+                               "FE DE ERRATA", "En La Gaceta número 34,335 se omitieron tres Considerandos del Acuerdo Ejecutivo No. 54-2017.")]
+        a = T.separar_actos(r, ["Decreto Ejecutivo No. 208-2017"])
+        self.assertEqual([(x["tipo"], x["numero"], x["titulo"]) for x in a], [("Decreto", "208-2017", "DECRETO EJECUTIVO No. 208-2017"), ("Otro acto", "", "FE DE ERRATA")])
+        self.assertNotIn("34,335", " ".join(a[0]["parrafos"]))
+
+    def test_encabezado_repetido_en_la_hoja_de_firmas(self):
+        r = [(1, "DECRETO No. 81-2026"), (1, "EL CONGRESO NACIONAL,"), (1, "CONSIDERANDO: Que procede. " * 10), (2108, "DECRETO No.81-2026"),
+             (2108, "Dado en la ciudad de Tegucigalpa, en el Salón de Sesiones del Congreso Nacional. " * 4)]
+        a = T.separar_actos(r, ["Decreto No. 81-2026"])
+        self.assertEqual([x["paginas"] for x in a], ["A. 1 - 2108"])
+
+    def test_siglas_solo_al_principio_de_la_lista(self):
+        s = ["COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA CREE Acuerdos CREE Nos. 60-2026, 61-2026"]
+        r = [(1, "ACUERDO CREE-60-2026"), (1, "Comisión Reguladora"), (1, "Texto del primero."), (2, "ACUERDO CREE-61-2026"),
+             (2, "Comisión Reguladora"), (2, "Texto del segundo.")]
+        self.assertEqual([x["numero"] for x in T.separar_actos(r, s)], ["CREE-60-2026", "CREE-61-2026"])
+
+    def test_emisor_en_dos_renglones_con_coma(self):
+        r = [(1, "ACUERDO No. 21-2016"), (1, "EL SECRETARIO DE ESTADO"), (1, "Texto del primero."), (1, "Secretario General"),
+             (1, "________"), (1, "Secretaría de Derechos"), (1, "Humanos, Justicia,"), (1, "Gobernación y"), (1, "Descentralización"), (1, "ACUERDO No. 22-2016"),
+             (1, "EL SECRETARIO DE ESTADO"), (1, "Texto del segundo.")]
+        a = T.separar_actos(r, [])
+        self.assertEqual(a[1]["emisor"], "Secretaría de Derechos Humanos, Justicia, Gobernación y Descentralización")
+        self.assertEqual(" ".join(a[0]["parrafos"]), "EL SECRETARIO DE ESTADO Texto del primero. Secretario General")
+
+    def test_quita_el_descargo_de_la_enag(self):
+        lin = ["JOSÉ ANTONIO GALDAMES", "LA EMPRESA NACIONAL DE ARTES GRÁFICAS", "No es responsable del contenido de las", "publicaciones, en todos los casos la misma es fiel",
+               "con el original que recibimos para el", "propósito."]
+        self.assertEqual(T.quitar_anuncios(lin), lin[:1])
+        self.assertEqual(T.quitar_anuncios(lin + ["ACUERDO No. 5-2015"]), [lin[0], "ACUERDO No. 5-2015"])
+
+    def test_cuadro(self):
+        p = T.parrafos(["se aprueba el cuadro", "| No | Monto |", "| 1 | 40.00 |", "Total |", "| 2 |"])
+        self.assertEqual(p, ["se aprueba el cuadro", "| No | Monto |\n| 1 | 40.00 |", "Total |", "| 2 |"])
+        self.assertIn("| No | Monto |\n| --- | --- |\n| 1 | 40.00 |", T._cuerpo_texto(p))
+
+    def test_paginas_en_imagen(self):
+        actos = [{"paginas": "A. 1 - 2"}, {"paginas": "A. 3 - 9"}]
+        self.assertIn("(A. 3 - 5 y A. 7)", T.avisar_imagenes(actos, [3, 4, 5, 7]))
+        self.assertNotIn("aviso", actos[0])
+        self.assertIn("no está copiado", actos[1]["aviso"])
+        self.assertEqual(T.avisar_imagenes(actos, None), "")
+
+    def test_quita_anuncios(self):
+        acto = ["SEGUNDO: Hacer las transcripciones de ley.", "COMUNÍQUESE:"]
+        servicios = ["La EMPRESA NACIONAL DE", "ARTES GRÁFICAS le ofrece los", "siguientes servicios:", "LIBROS", "REVISTAS."]
+        marca = ["1/ Solicitud: 41583-2011", "2/ Fecha de presentación: 13-Dic.-2011", "3/ Solicitud de registro de: MARCA DE SERVICIO", "A.- TITULAR"]
+        self.assertEqual(T.quitar_anuncios(acto + servicios), acto)
+        self.assertEqual(T.quitar_anuncios(servicios + acto), acto)
+        self.assertEqual(T.quitar_anuncios(acto + marca), acto)
+        self.assertEqual(T.quitar_anuncios(acto + ["Avance", "Próxima Edición", "Suplementos", "1) Acuerda: Que el período"]), acto)
+        self.assertEqual(T.quitar_anuncios(acto + ["Avance", "1) Acuerda:", "CENTROS DE DISTRIBUCIÓN:"]), acto)
+        # si después de la marca viene un acto, no se corta; «Avance» como título de un cuadro tampoco
+        self.assertEqual(T.quitar_anuncios(marca + ["ACUERDO No. 12-2012"] + acto), marca + ["ACUERDO No. 12-2012"] + acto)
+        self.assertEqual(T.quitar_anuncios(["Avance", "Físico y financiero"] + acto), ["Avance", "Físico y financiero"] + acto)
+
+    def test_quita_avisos_al_pie(self):
+        acto = ["mil quince.", "CARLOS RODRÍGUEZ", "SECRETARIO ADJUNTO"]
+        aviso = ["JUZGADO DE LETRAS CIVIL", "AVISO", "El infrascrito, Secretario, hace saber:", "12 S. 2015"]
+        self.assertEqual(T.quitar_avisos(acto + aviso), acto)
+        self.assertEqual(T.quitar_avisos(acto + aviso[:-1] + ["1, 15 F. y 1 M. 2012", "_______"]), acto + ["_______"])
+        # sin sello, con un acto en medio o a mitad de una frase, no se toca
+        for lin in (acto + aviso[:-1], acto + aviso[:-1] + ["ACUERDO No. 12-2012"] + aviso[-1:], ["según resolvió el", "JUZGADO DE LETRAS CIVIL", "en su fallo", "12 S. 2015"]):
+            self.assertEqual(T.quitar_avisos(lin), lin)
+
+    def test_aviso_que_ocupa_toda_la_pagina(self):
+        cab = "REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 21 DE ABRIL DEL 2017 No. 34,319"
+        aviso = ["Aviso de Licitación Pública Internacional", "La Empresa Nacional Portuaria invita a las empresas", "Gerente General", "21 A. 2017", "2"]
+        self.assertEqual(T.quitar_avisos([cab] + aviso), [cab])
+        for sello in ("24 A. 10y25 M. 2017..", "15 J. 2016.", "2 M. 2017"):
+            self.assertTrue(T.RE_SELLO.fullmatch(sello), sello)
+        for texto in ("5 de mayo de 2017", "Acta 2 de 2017", "2017"):
+            self.assertFalse(T.RE_SELLO.fullmatch(texto), texto)
+
+    def test_encabezado_de_pagina_partido(self):
+        cab = ["REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 27 DE JUNIO DEL 2016", "No. 34,070", "SecciónA Acuerdos y Leyes",
+               "La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D.C., 4DE MAYO DEL 2017 No. 34,329", "REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C.,"]
+        reng, _ = T.limpiar_paginas(["LUNES 27 DE JUNIO DEL 2016. NUM. 34,070\nTexto uno", "\n".join(cab + ["publicado en La Gaceta", "No. 33,403", "Texto dos"])])
+        self.assertEqual([x for _, x in reng], ["Texto uno", "publicado en La Gaceta", "No. 33,403", "Texto dos"])
+
     def test_indices_en_arbol(self):
         n = T.notas_indice([("2026-10-02", 37261, "11 Normativa/La Gaceta/2026/La Gaceta 37261 (2026-10-02).md", 4)])
         self.assertEqual(sorted(n), ["11 Normativa/La Gaceta/2026/2026-10 Octubre.md", "11 Normativa/La Gaceta/La Gaceta 2026.md",

@@ -7,10 +7,10 @@ paginas_seccion_b: 16
 actos: 2
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140524-33435/download"
 url_detalle: "https://enag.gob.hn/index.php/gaceta-digital/2014/mayo/20140524-33435"
-extraido: "2026-12-28"
-cotejo: "pendiente"
-cotejo_detalle: "Texto corregido según el PDF: 2 notas de acto, 0 palabras recuperadas. Pendiente: 3 páginas del PDF son imagen y su texto viene de reconocimiento óptico."
-cotejo_fecha: "2026-12-28"
+extraido: "2026-12-30"
+cotejo: "corregida"
+cotejo_detalle: "3 páginas del PDF son imagen y su texto viene de reconocimiento óptico. Texto corregido según el PDF: 2 notas de acto, 9 palabras recuperadas."
+cotejo_fecha: "2026-12-30"
 ---
 <!-- portal:inicio -->
 # La Gaceta No. 33435 del 2014-05-24

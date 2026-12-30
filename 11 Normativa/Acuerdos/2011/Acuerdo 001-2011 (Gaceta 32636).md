@@ -7,11 +7,11 @@ emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 32636
 gaceta_fecha: "2011-10-05"
 gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32636 (2011-10-05) - Reglamento Inscripción Partidos Políticos +2|La Gaceta 32636]]"
-paginas: "A. 6 - 12"
+paginas: "A. 6 - 11"
 sumario: "Acuerdo No. 001-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111005-32636/download"
-extraido: "2026-12-28"
-huella: "10a3dacfd0374596"
+extraido: "2026-12-30"
+huella: "cc7fb8e6692cfa2e"
 aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---
 <!-- portal:inicio -->
@@ -23,7 +23,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Número | 001-2011 |
 | Emisor | Tribunal Supremo Electoral |
 | Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32636 (2011-10-05) - Reglamento Inscripción Partidos Políticos +2\|La Gaceta 32636]] del 2011-10-05 |
-| Páginas | A. 6 - 12 |
+| Páginas | A. 6 - 11 |
 | Según el sumario de La Gaceta | Acuerdo No. 001-2011. |
 
 > [!warning] El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo.
@@ -294,17 +294,7 @@ Artículo 27.- El presente reglamento entrará en vigencia de inmediato y deber�
 
 Dado en la ciudad de Comayagüela, municipio del Distrito Central, en el Salón de Sesiones del Tribunal Supremo Electoral, a los veintiséis días del mes de septiembre de dos mil once.
 
-ENRIQUE ORTEZ SEQUEIRA MAGISTRADO PRESIDENTE DAVID MATAMOROS BATSON MAGISTRADO PROPIETARIO SAÚL ESCOBAR MAGISTRADO PROPIETARIO ALEJANDRO MARTÍNEZ QUEZADA SECRETARIO GENERAL Avance Próxima Edición Suplementos
-
-\1) Decreta: Aprobar en todas y cada una de sus partes el ACUERDO No. 00000558, enviado por el Poder Ejecutivo a través de la Secretaría de Estado en los Despechos de Obras Públicas, Transporte y Vivienda (SOPTRAVI).
-
-¡Pronto tendremos! A) Suplemento Corte Suprema de Justicia.
-
-CENTROS DE DISTRIBUCIÓN:
-
-LA CEIBA SAN PEDRO SULA CHOLUTECA
-
-La Ceiba, Atlántida Barrio El Centro Choluteca, Choluteca barrio Solares Nuevos, Ave. Colón, 5a. calle, 6 y 7 avenida, 1/2 cuadra arriba barrio La Esperanza, calle edificio Pina, 2a. Planta, Aptos. de Farmacia SIMÁN. Tel.: 550-8813 principal, costado Oeste A-8 y A-9 del Campo AGACH Tel.: 443-4484 Tel.: 782-0881
+ENRIQUE ORTEZ SEQUEIRA MAGISTRADO PRESIDENTE DAVID MATAMOROS BATSON MAGISTRADO PROPIETARIO SAÚL ESCOBAR MAGISTRADO PROPIETARIO ALEJANDRO MARTÍNEZ QUEZADA SECRETARIO GENERAL
 
 ## Fuente
 

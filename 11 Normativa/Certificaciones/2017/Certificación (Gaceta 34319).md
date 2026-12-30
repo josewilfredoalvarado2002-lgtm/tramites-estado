@@ -10,7 +10,7 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34319 (2017-04-21) - Reglamento
 paginas: "A. 1"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170421-34319/download"
-extraido: "2026-12-28"
+extraido: "2026-12-30"
 huella: "7a1ada04bcd89500"
 aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---

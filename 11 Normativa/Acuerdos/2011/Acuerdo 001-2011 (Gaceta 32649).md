@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32649 (2011-10-22) - Reglamento
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 001-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111022-32649/download"
-extraido: "2026-12-28"
-huella: "ed656f789e356e1b"
+extraido: "2026-12-30"
+huella: "d74294b704551859"
 aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---
 <!-- portal:inicio -->
@@ -210,35 +210,39 @@ Largo: Más de treinta (30) días.
 
 • Los contratista y el personal que eventualmente preste sus servicios a la Superintendencia de Alianza Público Privada, se ubicarán en la categoría más afín.
 
-SecciónA Acuerdos y Leyes
-
-REPUBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 22 DE OCTUBRE DEL 2011
-
 6. Zonas Geográficas Fuera del País.
 
-No. 32,649 Europa, Canadá, Estados Unidos de Norteamérica, México, Suramérica y El Caribe.
+Zona I: Europa, Canadá, Estados Unidos de Norteamérica, México, Suramérica y El Caribe.
 
-Zonal:
-
-Zonall: Centroamérica, Panamá y Belice.
+Zona II: Centroamérica, Panamá y Belice.
 
 Zona III: Resto del mundo.
 
-SUPERINTENDENCIA DE ALIANZA PÚBLICO PRIVADA TABLA! VIÁTICOS POR DÍA PARA MISIONES FUERA DEL PAÍS (En Dólares) Zona l Zona II Zona II Canadá, Estados Unidos de Norteamérica, Categoría | Funcionarios y Empleados Europa, México | Centroamérica | Resto del Sudamérica y Panamá y Mundo El Caribe Belice I Superintendente. 600.00 500.00 600.00 TI Secretaría General, Asesor Legal, Auditor Interno, Jefe Administración. 350.00 300.00 450.00 1001 Unidad Técnica, Jefe Fiscalización. 225.00 200.00 350.00 IV Auxiliares de Fiscalización, Secretarias. 180.00 150.00 300.00 V Motoristas, Conserjes. — — — .« Cálculos establecidos de acuerdo a estudios de costo de vida y análisis de tablas y viáticos de otras instituciones de la República de Honduras.
+SUPERINTENDENCIA DE ALIANZA PÚBLICO PRIVADA TABLA II VIÁTICOS POR DÍA PARA MISIONES FUERA DEL PAÍS (En Dólares)
 
-* Los contratista y el personal que eventualmente preste sus servicios a la Superintendencia de Alianza Público Privada se ubicarán en la categoría más afín.
+| Categoría | Funcionarios y Empleados | Zona I: Canadá, Estados Unidos de Norteamérica, Europa, México, Sudamérica y El Caribe | Zona II: Centroamérica, Panamá y Belice | Zona III: Resto del Mundo |
+| --- | --- | --- | --- | --- |
+| I | Superintendente. | 600.00 | 500.00 | 600.00 |
+| II | Secretaría General, Asesor Legal, Auditor Interno, Jefe Administración. | 350.00 | 300.00 | 450.00 |
+| III | Unidad Técnica, Jefe Fiscalización. | 225.00 | 200.00 | 350.00 |
+| IV | Auxiliares de Fiscalización, Secretarias. | 180.00 | 150.00 | 300.00 |
+| V | Motoristas, Conserjes. | — | — | — |
+
+• Cálculos establecidos de acuerdo a estudios de costo de vida y análisis de tablas y viáticos de otras instituciones de la República de Honduras.
+
+• Los contratista y el personal que eventualmente preste sus servicios a la Superintendencia de Alianza Público Privada se ubicarán en la categoría más afín.
 
 7. Períodos de la Misión.
 
 Los viáticos se pagarán de acuerdo al tiempo de duración de la gira según la Tabla I y se clasifican en:
 
-» Período Corto: De uno (1) hasta treinta (30) días.
+• Período Corto: De uno (1) hasta treinta (30) días.
 
-» Período Largo: Más de treinta (30) días.
+• Período Largo: Más de treinta (30) días.
 
 Se prohíbe el fraccionamiento del tiempo de duración de las misiones con el propósito de eludir la correcta aplicación de la tabla de viáticos; así mismo, cuando por razones de fuerza mayor debidamente comprobadas, sea necesario ampliar o reducir el tiempo de duración de la misión esto será posible previa justificación y aprobación de la autoridad competente, la Superintendencia de Alianza Público Privada, podrá solicitar constancias de estadía a las instituciones o personas visitadas cuando así lo considere necesario.
 
-Autorización sobre Viáticos y Gastos de Viaje Reembolsables.
+8. Autorización sobre Viáticos y Gastos de Viaje Reembolsables.
 
 Los viajes serán autorizados de acuerdo con el siguiente ordenamiento:
 

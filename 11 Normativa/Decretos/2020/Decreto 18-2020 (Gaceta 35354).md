@@ -7,11 +7,11 @@ emisor: "Poder Legislativo"
 gaceta_numero: 35354
 gaceta_fecha: "2020-08-26"
 gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35354 (2020-08-26) - Amnistía a Centros Educativos +1|La Gaceta 35354]]"
-paginas: "A. 10 - 12"
-sumario: "No consta en la fuente"
-url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200827-35355/download"
-extraido: "2026-12-28"
-huella: "59b40bcbe761aeb1"
+paginas: "A. 10 - 11"
+sumario: "Decretos Nos. 5-2020, 18-2020"
+url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200826-35354/viewdocument/1929"
+extraido: "2026-12-30"
+huella: "a419ca929d2f40c4"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 18-2020
@@ -22,8 +22,8 @@ huella: "59b40bcbe761aeb1"
 | Número | 18-2020 |
 | Emisor | Poder Legislativo |
 | Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35354 (2020-08-26) - Amnistía a Centros Educativos +1\|La Gaceta 35354]] del 2020-08-26 |
-| Páginas | A. 10 - 12 |
-| Según el sumario de La Gaceta | No consta en la fuente |
+| Páginas | A. 10 - 11 |
+| Según el sumario de La Gaceta | Decretos Nos. 5-2020, 18-2020 |
 
 ## Texto
 
@@ -61,29 +61,11 @@ Por Tanto: Ejecútese.
 
 Tegucigalpa, M.D.C., 25 de marzo de 2020.
 
-JUAN ORLANDO HERNÁNDEZ ALVARADO PRESIDENTE DE LA REPÚBLICA EL SECRETARIO DE ESTADO EN EL DESPACHO DE EDUCACIÓN ARNALDO BUESO HERNÁNDEZ Avance Próxima Edición
-
-\1) ACUERDA: PRIMERO: Cancelar por renuncia al Ciudadano MARCO ANTONIO BOGRAN CORRALES del cargo de Director Ejecutivo de Inversión Estratégica de Honduras, INVEST-H, a quien se le riden las gracas por los servicios prestados.
-
-CENTROS DE DISTRIBUCIÓN:
-
-TEGUCIGALPA
-
-Col. Miraflores Sur, Centro Cívico Gubernamental, contiguo al Poder Judicial.
-
-SAN PEDRO SULA
-
-Salida a Puerto Cortés, Centro Comercial, “Los Castaños”, Teléfono:
-
-2552-2699.
-
-La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus clientes el servicio en versión digital a nivel nacional e internacional en su página web www.lagaceta.hn Para mayor información llamar al Tel.: 2230-1339 o al correo: gacetadigitalhn@gmail.com Contamos con:
-
-• Servicio de consulta en línea.
+JUAN ORLANDO HERNÁNDEZ ALVARADO PRESIDENTE DE LA REPÚBLICA EL SECRETARIO DE ESTADO EN EL DESPACHO DE EDUCACIÓN ARNALDO BUESO HERNÁNDEZ
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 35354 del 2020-08-26, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20200827-35355/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 35354 del 2020-08-26, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20200826-35354/viewdocument/1929. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

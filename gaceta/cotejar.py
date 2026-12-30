@@ -1,12 +1,14 @@
 """Cotejo de ediciones ya cargadas contra su PDF. Vuelve a leer cada PDF, compara con las notas del repositorio y las
 corrige solo donde el PDF lo confirma. No descarga nada: los PDF se dan en una carpeta, con el número del portal por nombre.
 
-Uso:  python3 -m gaceta.cotejar --pdf CARPETA [--ocr CARPETA] [--escribir] [--informe informe.json]
+Uso:  python3 -m gaceta.cotejar --pdf CARPETA [--ocr CARPETA] [--enlaces enlaces.json] [--escribir] [--informe informe.json]
 Sin --escribir solo informa. La carpeta de OCR trae N_i.json: [[bloque, [x0, y0, x1, y1], texto], ...] de la página i.
+--enlaces trae {número: {"url", "fecha"}} de las ediciones cuyo PDF se bajó con un enlace del portal distinto del anotado.
 
 Reglas:
   - Una nota cuyo texto solo cambiaría en espacios o guiones de corte se deja como está.
   - Si una edición perdería texto respecto de lo que ya tenía, no se toca y queda «pendiente».
+  - estado/portadas.json trae el número y la fecha de las portadas que hubo que mirar a ojo, con lo que se vio.
   - Lo que cambia de nombre se anota en estado/movidas.json para que el puente mueva la nota de la bóveda.
 """
 import argparse
@@ -28,8 +30,11 @@ from . import texto as T
 MOVIDAS = "estado/movidas.json"
 AVISO_OCR = ("El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de "
              "lectura: cotejalo con el PDF antes de citarlo.")
+PORTADAS = "estado/portadas.json"
 _voc = frozenset()
 _hechas = {}
+_enlaces = {}
+_portadas = {}
 
 
 def leer(rel):
@@ -49,8 +54,9 @@ def edicion(numero, reg):
     nota = leer(reg["ruta"])
     s = nota.split("## Sumario según el portal de la ENAG\n\n")[1].split("\n\n## ")[0]
     sumario = [re.sub(rf"^([{T.MAYUS} ,.\-()]+?): (?=[{T.MAYUS}][a-záéíóúñ])", r"\1", x[2:]) for x in s.split("\n") if x.startswith("- ")]
-    return {"numero": numero, "fecha": reg["fecha"], "descarga": propiedad(nota, "url_pdf"),
-            "detalle": propiedad(nota, "url_detalle"), "sumario": sumario}
+    url, nuevo = propiedad(nota, "url_pdf"), _enlaces.get(str(numero)) or {}
+    return {"numero": numero, "fecha": nuevo.get("fecha") or reg["fecha"], "descarga": nuevo.get("url") or url, "url_previa": url,
+            "detalle": nuevo.get("detalle") or propiedad(nota, "url_detalle"), "sumario": sumario}
 
 
 def palabras(t):
@@ -120,22 +126,30 @@ def cotejar(arg):
                 lineas = [(b, tuple(c), t) for b, c, t in json.load(fh)]
             if sum(len(t) for _, _, t in lineas) >= 50:
                 ocr[i] = lineas
+    ocr = P.ordenar(doc, ocr)
     paginas = P.paginas_documento(doc, ocr)
-    impresa = P.identidad_impresa(["\n".join(t for _, _, t in ocr[i]) if i in ocr else p.get_text() for i, p in enumerate(doc)])
+    vista = _portadas.get(str(numero))
+    impresa = {k: vista[k] for k in ("numero", "fecha")} if vista else \
+        P.identidad_impresa(["\n".join(t for _, _, t in ocr[i]) if i in ocr else p.get_text() for i, p in enumerate(doc)])
     sin_texto = sum(1 for x in paginas if len(x.strip()) < 50)
     viejas = {r: leer(r) for r in reg.get("notas") or []}
     antes = sum((palabras(cuerpo(x)) for x in viejas.values()), Counter())
     ed2, nuevo, confirmada = E.identificar(ed, impresa, _hechas)
-    renglones, resumen = T.limpiar_paginas(paginas)
+    renglones, resumen = T.limpiar_paginas(paginas, P.solo_encabezado(doc, ocr))
     actos = [] if "pdf_de_otra" in nuevo else T.separar_actos(renglones, ed["sumario"])
     if ocr:
         for a in actos:
             a["aviso"] = AVISO_OCR
     avisos = T.alertas(ed, actos, sin_texto, confirmada) + numeracion(doc)
+    frase = T.avisar_imagenes(actos, resumen.get("en_imagen"))
+    if frase:
+        avisos.append(frase)
     if ocr:
         avisos.append(f"{len(ocr)} páginas del PDF son imagen y su texto viene de reconocimiento óptico")
     if not confirmada and impresa["numero"] and impresa["numero"] != numero:
         avisos.append(f"la portada imprime el número {impresa['numero']}")
+    if vista and vista.get("detalle"):
+        ed2 = {**ed2, "cotejo_detalle": " ".join(x for x in (ed2.get("cotejo_detalle"), vista["detalle"]) if x)}
     if "pdf_de_otra" in nuevo:
         avisos = [f"el enlace del portal abre el PDF de la edición {impresa['numero']} del {impresa['fecha']}"]
     notas, usadas, rutas = {}, set(), []
@@ -146,9 +160,9 @@ def cotejar(arg):
     despues = sum((palabras(cuerpo(x)) for x in notas.values()), Counter())
     letras = [sum(len(_solo_letras(cuerpo(x))) for x in g.values()) for g in (viejas, notas)]
     fuera = omitido(doc, paginas, ocr)
-    leido = " ".join(x for _, x in renglones)
+    leido = " ".join(T.sin_membrete([x for _, x in renglones]))
     en_notas = _solo_letras(" ".join(f"{a['emisor']} {a['titulo']} {cuerpo(notas[r])}" for a, r in zip(actos, rutas)))
-    resto = {w: n for w, n in (palabras(leido) - despues).items() if w not in en_notas}
+    resto = {w: n for w, n in (palabras(leido) - despues).items() if w.strip("_") and w not in en_notas}
     res = {"numero": numero, "impresa": impresa, "reg": nuevo, "avisos": avisos, "paginas": len(doc), "resumen": resumen,
            "sin_texto": sin_texto, "ocr": len(ocr), "ganadas": sum((despues - antes).values()),
            "perdidas": sum((antes - despues).values()), "letras": letras, "letras_leidas": [len(_solo_letras(leido)), len(en_notas)],
@@ -189,7 +203,9 @@ def identidad(arg):
     ruta_pdf, dir_ocr = arg
     import pymupdf
     numero, textos = os.path.basename(ruta_pdf)[:-4], []
-    for i, p in enumerate(pymupdf.open(ruta_pdf)):
+    doc = pymupdf.open(ruta_pdf)
+    for i in P.orden_paginas([P.numero_pagina(p) for p in doc]):
+        p = doc[i]
         t, f = p.get_text(), os.path.join(dir_ocr or "", f"{numero}_{i}.json")
         if len(t.strip()) < 50 and dir_ocr and os.path.exists(f):
             with open(f, encoding="utf-8") as fh:
@@ -211,12 +227,14 @@ def cambio_real(vieja, nueva):
 def dictamen(res):
     """(estado, detalle) de la edición según el cotejo. Pendiente es solo lo que el PDF no permite confirmar."""
     pend, notas = [], []
-    completo = not res["sin_texto"] and not res["ocr"] and res["omitidas_actos"] + res["omitidas_lector"] <= 5
+    completo = not res["sin_texto"] and res["omitidas_actos"] + res["omitidas_lector"] <= 5
     for a in res["avisos"]:
         if a.startswith("el sumario anuncia") and completo:
             notas.append(a[0].upper() + a[1:] + " en la Sección A del PDF")
         elif a.startswith("hay texto sin encabezado") and completo:
             notas.append("Hay texto cuyo encabezado de acto no se reconoció; está completo en «Otros actos»")
+        elif a.endswith(("no está copiado en las notas", "viene de reconocimiento óptico")):      # cada nota lo advierte en su texto
+            notas.append(a)
         elif a.startswith("sin actos") and completo and res["letras_leidas"][0] < 100:
             notas.append("La Sección A del PDF no trae texto de actos")
         else:
@@ -265,7 +283,7 @@ def aplicar(resultados, hoy):
     for res, ed, ed2, actos, rutas, notas, viejas in sorted(resultados, key=lambda x: x[0]["numero"]):
         clave = str(res["numero"])
         reg = hechas[clave]
-        res["identidad"] = ed2.get("cotejo_detalle", "") if "impresa" in res["reg"] else ""
+        res["identidad"], url = ed2.get("cotejo_detalle", ""), ed["url_previa"]
         otra = "pdf_de_otra" in res["reg"]
         # si todas las palabras del PDF quedaron en las notas, lo que falta respecto de antes eran encabezados repetidos
         fuera = res["omitidas_actos"] + res["omitidas_lector"]
@@ -295,21 +313,24 @@ def aplicar(resultados, hoy):
                 raise ValueError(f"dos notas con la misma ruta: {r}")
             escribir[r] = x
         if nueva_ruta != reg["ruta"]:
-            pares.append((reg["ruta"], reg["fecha"], nueva_ruta, ed["descarga"]))
+            pares.append((reg["ruta"], reg["fecha"], nueva_ruta, url))
         mapa = emparejar(viejas, notas)
         if ed2["fecha"][:7] != reg["fecha"][:7]:      # en la bóveda los actos van por mes: cambian de carpeta sin cambiar de nombre
-            pares += [(x, reg["fecha"], x, ed["descarga"]) for x in viejas if x in notas]
-        pares += [(de, reg["fecha"], a, ed["descarga"]) for de, a in mapa.items()]
+            pares += [(x, reg["fecha"], x, url) for x in viejas if x in notas]
+        pares += [(de, reg["fecha"], a, url) for de, a in mapa.items()]
         if otra:
-            de_otra.append((res, reg["fecha"], ed["descarga"], viejas))
+            de_otra.append((res, reg["fecha"], url, viejas))
         informe.append({k: v for k, v in res.items() if k not in ("reg", "resumen", "letras")} | {
             "fecha": reg["fecha"], "url": ed["descarga"], "ruta_antes": reg["ruta"], "ruta": nueva_ruta,
             "actos_antes": list(viejas), "actos": rutas, "nombres": mapa})
-        nuevo = {**reg, **res["reg"], "ruta": nueva_ruta, "notas": rutas, "actos": len(rutas), "cotejo": res["estado"]}
+        antes = {k: v for k, v in reg.items() if k not in ("impresa", "pdf_de_otra")}
+        nuevo = {**antes, **res["reg"], "fecha": ed["fecha"], "ruta": nueva_ruta, "notas": rutas, "actos": len(rutas), "cotejo": res["estado"]}
         if not res["conservada"]:
             nuevo.update({"paginas": res["paginas"], "paginas_a": res["resumen"]["paginas_a"], "paginas_sin_texto": res["sin_texto"]})
         if res["ocr"]:
             nuevo["ocr"] = res["ocr"]
+        if ed["descarga"] != url:
+            nuevo["url_previa"] = url       # la nota de la bóveda todavía trae ese enlace: lo usa nombres.py y lo quita
         hechas[clave] = nuevo
     # las notas de una edición cuyo enlace abría el PDF de otra pasan a las de esa otra edición
     for res, fecha, url, viejas in de_otra:
@@ -349,7 +370,8 @@ def indices(hechas):
 def preparar(identidades=()):
     """identidades: lo que devuelve identidad() de cada PDF. Hace falta conocerlas todas antes de cotejar, porque varias
     ediciones seguidas pueden tener el número corrido."""
-    global _voc, _hechas
+    global _voc, _hechas, _portadas
+    _portadas = E.cargar(os.path.join(E.RAIZ, PORTADAS), {})
     _hechas = E.cargar(E.ESTADO, {})["ediciones"]
     for numero, i in identidades:
         r = _hechas[numero]
@@ -364,7 +386,9 @@ def main():
     ap.add_argument("--ocr", default="")
     ap.add_argument("--escribir", action="store_true")
     ap.add_argument("--informe", default="")
+    ap.add_argument("--enlaces", default="")
     args = ap.parse_args()
+    _enlaces.update(E.cargar(args.enlaces, {}) if args.enlaces else {})
     hoy = dt.datetime.now(ZoneInfo("America/Tegucigalpa")).date().isoformat()
     pdfs = sorted(glob.glob(os.path.join(args.pdf, "*.pdf")))
     with Pool() as p:

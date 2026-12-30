@@ -10,7 +10,7 @@ tipo: "normativa_mes"
 | --- | --- | --- |
 | 2015-02-28 | [[11 Normativa/La Gaceta/2015/La Gaceta 33670 (2015-02-28) - Gasto de funcionamiento de Danlí +1\|La Gaceta 33670]] | 2 |
 | 2015-02-27 | [[11 Normativa/La Gaceta/2015/La Gaceta 33669 (2015-02-27) - Condecoraciones a médicos +1\|La Gaceta 33669]] | 2 |
-| 2015-02-26 | [[11 Normativa/La Gaceta/2015/La Gaceta 33668 (2015-02-26) - Delegaciones de Finanzas +3\|La Gaceta 33668]] | 4 |
+| 2015-02-26 | [[11 Normativa/La Gaceta/2015/La Gaceta 33668 (2015-02-26) - Delegaciones de Finanzas +2\|La Gaceta 33668]] | 3 |
 | 2015-02-25 | [[11 Normativa/La Gaceta/2015/La Gaceta 33667 (2015-02-25) - Delegación en asambleas de accionistas +1\|La Gaceta 33667]] | 2 |
 | 2015-02-24 | [[11 Normativa/La Gaceta/2015/La Gaceta 33666 (2015-02-24) - Cancelación de Director del INA\|La Gaceta 33666]] | 1 |
 | 2015-02-23 | [[11 Normativa/La Gaceta/2015/La Gaceta 33665 (2015-02-23) - Logotipo de la Marina Mercante\|La Gaceta 33665]] | 1 |

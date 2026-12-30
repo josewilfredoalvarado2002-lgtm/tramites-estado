@@ -32,5 +32,5 @@ tipo: "normativa_mes"
 | 2026-09-04 | [[11 Normativa/La Gaceta/2026/La Gaceta 37238 (2026-09-04) - Reglamento Crédito Solidario\|La Gaceta 37238]] | 1 |
 | 2026-09-03 | [[11 Normativa/La Gaceta/2026/La Gaceta 37237 (2026-09-03) - Reforma Presupuesto General 2026 +2\|La Gaceta 37237]] | 3 |
 | 2026-09-02 | [[11 Normativa/La Gaceta/2026/La Gaceta 37236 (2026-09-02) - Estructura orgánica de la SIT\|La Gaceta 37236]] | 1 |
-| 2026-09-01 | [[11 Normativa/La Gaceta/2026/La Gaceta 37235 (2026-09-01) - Sin texto extraído\|La Gaceta 37235]] | 0 |
+| 2026-09-01 | [[11 Normativa/La Gaceta/2026/La Gaceta 37235 (2026-09-01) - Ajuste tarifario Roatan Electric Company\|La Gaceta 37235]] | 1 |
 <!-- portal:fin -->

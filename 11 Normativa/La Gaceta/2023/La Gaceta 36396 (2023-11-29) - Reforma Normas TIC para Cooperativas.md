@@ -7,10 +7,10 @@ paginas_seccion_b: 28
 actos: 1
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231129-36396/download"
 url_detalle: "https://enag.gob.hn/index.php/gaceta-digital/2023/noviembre/20231129-36396"
-extraido: "2026-12-28"
-cotejo: "pendiente"
-cotejo_detalle: "Hay texto cuyo encabezado de acto no se reconoció; está completo en «Otros actos». Texto corregido según el PDF: 1 notas de acto, 4 palabras recuperadas. Pendiente: el número o la fecha no se pudieron confirmar con la portada."
-cotejo_fecha: "2026-12-28"
+extraido: "2026-12-30"
+cotejo: "corregida"
+cotejo_detalle: "La portada dice «martes 29 de noviembre del 2023»; ese día fue miércoles. Hay texto cuyo encabezado de acto no se reconoció; está completo en «Otros actos». Texto corregido según el PDF: 1 notas de acto, 0 palabras recuperadas."
+cotejo_fecha: "2026-12-30"
 ---
 <!-- portal:inicio -->
 # La Gaceta No. 36396 del 2023-11-29

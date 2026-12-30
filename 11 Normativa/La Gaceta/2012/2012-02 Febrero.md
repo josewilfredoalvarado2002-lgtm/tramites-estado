@@ -25,5 +25,5 @@ tipo: "normativa_mes"
 | 2012-02-07 | [[11 Normativa/La Gaceta/2012/La Gaceta 32741 (2012-02-07) - Personalidad jurídica Lomas del Guijarro\|La Gaceta 32741]] | 1 |
 | 2012-02-06 | [[11 Normativa/La Gaceta/2012/La Gaceta 32740 (2012-02-06) - Contratación directa para Defensa\|La Gaceta 32740]] | 1 |
 | 2012-02-02 | [[11 Normativa/La Gaceta/2012/La Gaceta 32737 (2012-02-02) - Zarpe de la flota pesquera industrial\|La Gaceta 32737]] | 1 |
-| 2012-02-01 | [[11 Normativa/La Gaceta/2012/La Gaceta 32736 (2012-02-01) - Emisión de bonos 2012 +1\|La Gaceta 32736]] | 2 |
+| 2012-02-01 | [[11 Normativa/La Gaceta/2012/La Gaceta 32736 (2012-02-01) - Arrendamiento de terreno para camarón +1\|La Gaceta 32736]] | 2 |
 <!-- portal:fin -->

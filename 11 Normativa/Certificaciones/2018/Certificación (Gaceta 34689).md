@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Certificación"
 numero: "No consta en la fuente"
 titulo: "CERTIFICACIÓN"
-emisor: "No consta en la fuente"
+emisor: "Secretaría de Derechos Humanos, Justicia, Gobernación y Descentralización"
 gaceta_numero: 34689
 gaceta_fecha: "2018-07-11"
 gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34689 (2018-07-11) - Personalidad agua San Jerónimo, Intibucá|La Gaceta 34689]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180711-34689/download"
-extraido: "2026-12-28"
-huella: "8d3d6ea203c22748"
+extraido: "2026-12-30"
+huella: "632a575f7b8d8963"
 ---
 <!-- portal:inicio -->
 # CERTIFICACIÓN
@@ -20,7 +20,7 @@ huella: "8d3d6ea203c22748"
 | --- | --- |
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
-| Emisor | No consta en la fuente |
+| Emisor | Secretaría de Derechos Humanos, Justicia, Gobernación y Descentralización |
 | Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34689 (2018-07-11) - Personalidad agua San Jerónimo, Intibucá\|La Gaceta 34689]] del 2018-07-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
@@ -97,57 +97,9 @@ CAPÍTULO IV DE LOS ÓRGANOS Y ATRIBUCIONES DE CADA ÓRGANO
 
 #### Artículo 10
 
-ARTÍCULO 10.- La dirección, administración, operación y mantenimiento en el ámbito de todo el sistema estará a cargo de: a.- Asamblea de Usuarios. b.- Junta Directiva. c.- Comités de Apoyo. del sistema. d.- Con donaciones, herencias, legados, préstamos, derechos y privilegios que reciban de personas naturales o jurídicas.
+ARTÍCULO 10.- La dirección, administración, operación y mantenimiento en el ámbito de todo el sistema estará a cargo de: a.- Asamblea de Usuarios. b.- Junta Directiva. c.- Comités de Apoyo.
 
-#### Artículo 25
-
-ARTÍCULO 25.- Los recursos económicos de la Junta Administradora se emplearán exclusivamente para el uso, operación, mantenimiento, mejoramiento y ampliación del sistema.
-
-CAPÍTULO VI DE LA DISOLUCIÓN Y LIQUIDACIÓN
-
-#### Artículo 26
-
-ARTÍCULO 26.- Causas de disolución: a.- Por Sentencia Judicial. b.- Por resolución del Poder Ejecutivo. c.- Por cambiar de objetivos para los cuales se constituyó. d.- Por cualquier causa que haga imposible la continuidad de la Junta Administradora de Agua. La decisión de disolver la Junta Administradora de Agua se resolverá en Asamblea Extraordinaria convocada para este efecto y será aprobada por la mayoría absoluta de sus miembros debidamente inscritos. Una vez disuelta la Asociación se procederá a la liquidación, debiendo cumplir con todas las obligaciones que se hayan contraído con terceras personas y el remanente, en caso de que quedare serán donados exclusivamente a organizaciones filantrópicas, siempre y cuando éstas no sean de carácter lucrativo, que señale la Asamblea de Usuarios, cumpliendo asimismo con lo estipulado en el Código Civil para su disolución y liquidación. Por acuerdo de las 2/3 partes de sus miembros.
-
-CAPÍTULO VII DISPOSICIONES GENERALES
-
-#### Artículo 27
-
-ARTÍCULO 27.- El ejercicio financiero de la Junta de Agua y Saneamiento coincidirá con el año fiscal del Gobierno de la República.
-
-#### Artículo 28
-
-ARTÍCULO 28.- Los programas, proyectos o actividades que la Junta ejecute no irán en detrimento ni entorpecerán las que el Estado realice, por el contrario llevarán el propósito de complementarlos de común acuerdo por disposición de este último.
-
-SEGUNDO: La JUNTA ADMINISTRADORA DE AGUA POTABLE Y SANEAMIENTO DE LA COMUNIDAD DE SAN JERONIMO, presentará anualmente ante la Secretaría de Estado en los Despachos de Derechos Humanos, Justicia, Gobernación y Descentralización, a través de la Unidad de Registro y Seguimiento de Asociaciones Civiles (URSAC), los estados financieros auditados que reflejen los ingresos, egresos y todo movimiento económico y contable, indicando su patrimonio actual, así como las modificaciones y variaciones del mismo, incluyendo herencias, legados y donaciones a través de un sistema contable legalizado.
-
-Las herencias, legados y donaciones provenientes del extranjero, se sujetarán a la normativa jurídica imperante en el país, aplicable según sea el caso, a través de los Órganos Estatales constituidos para verificar la transparencia de los mismos.
-
-TERCERO: La JUNTA ADMINISTRADORA DE AGUA POTABLE Y SANEAMIENTO DE LA COMUNIDAD DE SAN JERONIMO, se inscribirá en la Secretaría de Estado en los Despachos de Derechos Humanos, Justicia, Gobernación y Descentralización, indicando nombre completo, dirección exacta, así como los nombres de sus representantes y demás integrantes de la Junta Directiva; asimismo, se sujetará a las disposiciones que dentro su marco jurídico le corresponden a esta Secretaría de Estado, a través del respectivo órgano interno verificando el cumplimiento de los objetivos para los cuales fue constituida.
-
-CUARTO: La JUNTA ADMINISTRADORA DE AGUA
-
-POTABLE Y SANEAMIENTO DE LA COMUNIDAD DE
-
-SAN JERONIMO, se somete a las disposiciones legales y políticas establecidas por la Secretaría de Estado y los demás entes contralores del Estado, facilitando cuanto documento sea requerido para garantizar la transparencia de la administración, quedando obligada, además, a presentar informes periódicos anuales de las actividades que realicen con instituciones u organismos con los que se relacionen en el ejercicio de sus objetivos y fines para lo cual fue autorizada.
-
-QUINTO: La disolución y liquidación de la JUNTA ADMINISTRADORA DE AGUA POTABLE Y SANEAMIENTO DE LA COMUNIDAD DE SAN JERONIMO, se hará de conformidad a sus estatutos y las leyes vigentes en el país, de la que una vez canceladas las obligaciones contraídas, el excedente pasará a formar parte de una organización legalmente constituida en Honduras, que reúna objetivos similares o una de beneficencia.
-
-Dicho trámite se hará bajo la supervisión de esta Secretaría de Estado, a efecto de garantizar el cumplimiento de las obligaciones y transparencia del remanente de los bienes a que hace referencia el párrafo primero de este mismo artículo.
-
-SEXTO: Los presentes Estatutos entrarán en vigencia luego de ser aprobados por el Poder Ejecutivo, publicados en el Diario Oficial LA GACETA, con las limitaciones establecidas en la Constitución de la República y las Leyes; sus reformas o modificaciones se someterán al mismo procedimiento de su aprobación.
-
-SÉPTIMO: La presente resolución deberá inscribirse en el Registro Especial del Instituto de la Propiedad de conformidad con el artículo 28 de la Ley de Propiedad.
-
-OCTAVO: Instruir a la Secretaría General para que de Oficio proceda a remitir el expediente a la Unidad de Registro y Seguimiento de Asociaciones Civiles (U.R.S.A.C.) para que emita la correspondiente inscripción.
-
-NOVENO: De oficio procédase a emitir la certificación de la presente resolución, a razón de ser entregada a la JUNTA ADMINISTRADORA DE AGUA POTABLE Y SANEAMIENTO DE LA COMUNIDAD DE SAN JERONIMO, cuya petición se hará a través de la Junta Directiva para ser proporcionado en forma gratuita, dando cumplimiento con el Artículo 18, párrafo segundo de la Ley Marco del Sector Agua Potable y Saneamiento.
-
-NOTIFÍQUESE. CLARISA EVELIN MORALES REYES, SUBSECRETARIA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN Y DESCENTRALIZACIÓN. RICARDO ALFREDO MONTES NAJERA, SECRETARIO GENERAL.
-
-Extendida en la ciudad de Tegucigalpa, municipio del Distrito Central, a los veintitrés días del mes de noviembre de dos mil diecisiete.
-
-RICARDO ALFREDO MONTES NÁJERA SECRETARIO GENERAL DE LA ASAMBLEA DE USUARIOS
+DE LA ASAMBLEA DE USUARIOS
 
 #### Artículo 11
 
@@ -209,7 +161,57 @@ CAPÍTULO V DEL PATRIMONIO
 
 #### Artículo 24
 
-ARTÍCULO 24.- Los recursos económicos de la Junta Administradora podrán constituirse: a.- Con la tarifa mensual de agua, venta de derecho a pegue, multas; así como los intereses capitalizados. b.- Con bienes muebles o inmuebles y trabajos que aportan los abonados. c.- Con las instalaciones y obras físicas
+ARTÍCULO 24.- Los recursos económicos de la Junta Administradora podrán constituirse: a.- Con la tarifa mensual de agua, venta de derecho a pegue, multas; así como los intereses capitalizados. b.- Con bienes muebles o inmuebles y trabajos que aportan los abonados. c.- Con las instalaciones y obras físicas del sistema. d.- Con donaciones, herencias, legados, préstamos, derechos y privilegios que reciban de personas naturales o jurídicas.
+
+#### Artículo 25
+
+ARTÍCULO 25.- Los recursos económicos de la Junta Administradora se emplearán exclusivamente para el uso, operación, mantenimiento, mejoramiento y ampliación del sistema.
+
+CAPÍTULO VI DE LA DISOLUCIÓN Y LIQUIDACIÓN
+
+#### Artículo 26
+
+ARTÍCULO 26.- Causas de disolución: a.- Por Sentencia Judicial. b.- Por resolución del Poder Ejecutivo. c.- Por cambiar de objetivos para los cuales se constituyó. d.- Por cualquier causa que haga imposible la continuidad de la Junta Administradora de Agua. La decisión de disolver la Junta Administradora de Agua se resolverá en Asamblea Extraordinaria convocada para este efecto y será aprobada por la mayoría absoluta de sus miembros debidamente inscritos. Una vez disuelta la Asociación se procederá a la liquidación, debiendo cumplir con todas las obligaciones que se hayan contraído con terceras personas y el remanente, en caso de que quedare serán donados exclusivamente a organizaciones filantrópicas, siempre y cuando éstas no sean de carácter lucrativo, que señale la Asamblea de Usuarios, cumpliendo asimismo con lo estipulado en el Código Civil para su disolución y liquidación. Por acuerdo de las 2/3 partes de sus miembros.
+
+CAPÍTULO VII DISPOSICIONES GENERALES
+
+#### Artículo 27
+
+ARTÍCULO 27.- El ejercicio financiero de la Junta de Agua y Saneamiento coincidirá con el año fiscal del Gobierno de la República.
+
+#### Artículo 28
+
+ARTÍCULO 28.- Los programas, proyectos o actividades que la Junta ejecute no irán en detrimento ni entorpecerán las que el Estado realice, por el contrario llevarán el propósito de complementarlos de común acuerdo por disposición de este último.
+
+SEGUNDO: La JUNTA ADMINISTRADORA DE AGUA POTABLE Y SANEAMIENTO DE LA COMUNIDAD DE SAN JERONIMO, presentará anualmente ante la Secretaría de Estado en los Despachos de Derechos Humanos, Justicia, Gobernación y Descentralización, a través de la Unidad de Registro y Seguimiento de Asociaciones Civiles (URSAC), los estados financieros auditados que reflejen los ingresos, egresos y todo movimiento económico y contable, indicando su patrimonio actual, así como las modificaciones y variaciones del mismo, incluyendo herencias, legados y donaciones a través de un sistema contable legalizado.
+
+Las herencias, legados y donaciones provenientes del extranjero, se sujetarán a la normativa jurídica imperante en el país, aplicable según sea el caso, a través de los Órganos Estatales constituidos para verificar la transparencia de los mismos.
+
+TERCERO: La JUNTA ADMINISTRADORA DE AGUA POTABLE Y SANEAMIENTO DE LA COMUNIDAD DE SAN JERONIMO, se inscribirá en la Secretaría de Estado en los Despachos de Derechos Humanos, Justicia, Gobernación y Descentralización, indicando nombre completo, dirección exacta, así como los nombres de sus representantes y demás integrantes de la Junta Directiva; asimismo, se sujetará a las disposiciones que dentro su marco jurídico le corresponden a esta Secretaría de Estado, a través del respectivo órgano interno verificando el cumplimiento de los objetivos para los cuales fue constituida.
+
+CUARTO: La JUNTA ADMINISTRADORA DE AGUA
+
+POTABLE Y SANEAMIENTO DE LA COMUNIDAD DE
+
+SAN JERONIMO, se somete a las disposiciones legales y políticas establecidas por la Secretaría de Estado y los demás entes contralores del Estado, facilitando cuanto documento sea requerido para garantizar la transparencia de la administración, quedando obligada, además, a presentar informes periódicos anuales de las actividades que realicen con instituciones u organismos con los que se relacionen en el ejercicio de sus objetivos y fines para lo cual fue autorizada.
+
+QUINTO: La disolución y liquidación de la JUNTA ADMINISTRADORA DE AGUA POTABLE Y SANEAMIENTO DE LA COMUNIDAD DE SAN JERONIMO, se hará de conformidad a sus estatutos y las leyes vigentes en el país, de la que una vez canceladas las obligaciones contraídas, el excedente pasará a formar parte de una organización legalmente constituida en Honduras, que reúna objetivos similares o una de beneficencia.
+
+Dicho trámite se hará bajo la supervisión de esta Secretaría de Estado, a efecto de garantizar el cumplimiento de las obligaciones y transparencia del remanente de los bienes a que hace referencia el párrafo primero de este mismo artículo.
+
+SEXTO: Los presentes Estatutos entrarán en vigencia luego de ser aprobados por el Poder Ejecutivo, publicados en el Diario Oficial LA GACETA, con las limitaciones establecidas en la Constitución de la República y las Leyes; sus reformas o modificaciones se someterán al mismo procedimiento de su aprobación.
+
+SÉPTIMO: La presente resolución deberá inscribirse en el Registro Especial del Instituto de la Propiedad de conformidad con el artículo 28 de la Ley de Propiedad.
+
+OCTAVO: Instruir a la Secretaría General para que de Oficio proceda a remitir el expediente a la Unidad de Registro y Seguimiento de Asociaciones Civiles (U.R.S.A.C.) para que emita la correspondiente inscripción.
+
+NOVENO: De oficio procédase a emitir la certificación de la presente resolución, a razón de ser entregada a la JUNTA ADMINISTRADORA DE AGUA POTABLE Y SANEAMIENTO DE LA COMUNIDAD DE SAN JERONIMO, cuya petición se hará a través de la Junta Directiva para ser proporcionado en forma gratuita, dando cumplimiento con el Artículo 18, párrafo segundo de la Ley Marco del Sector Agua Potable y Saneamiento.
+
+NOTIFÍQUESE. CLARISA EVELIN MORALES REYES, SUBSECRETARIA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN Y DESCENTRALIZACIÓN. RICARDO ALFREDO MONTES NAJERA, SECRETARIO GENERAL.
+
+Extendida en la ciudad de Tegucigalpa, municipio del Distrito Central, a los veintitrés días del mes de noviembre de dos mil diecisiete.
+
+RICARDO ALFREDO MONTES NÁJERA SECRETARIO GENERAL
 
 ## Fuente
 

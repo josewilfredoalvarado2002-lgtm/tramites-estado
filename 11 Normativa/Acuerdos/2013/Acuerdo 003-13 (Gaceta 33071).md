@@ -7,11 +7,12 @@ emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33071
 gaceta_fecha: "2013-03-09"
 gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33071 (2013-03-09) - Emergencia en centros del IHNFA +1|La Gaceta 33071]]"
-paginas: "A. 7 - 16"
+paginas: "A. 7 - 15"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130309-33071/download"
-extraido: "2026-11-15"
-huella: "f082f358a35077f8"
+extraido: "2026-12-30"
+huella: "40df281cc5f4647e"
+aviso_texto: "4 páginas de este acto (A. 11 - 14) solo traen una imagen o un documento escaneado: ese contenido no está copiado aquí y hay que verlo en el PDF."
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 003-13
@@ -22,8 +23,10 @@ huella: "f082f358a35077f8"
 | Número | 003-13 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
 | Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33071 (2013-03-09) - Emergencia en centros del IHNFA +1\|La Gaceta 33071]] del 2013-03-09 |
-| Páginas | A. 7 - 16 |
+| Páginas | A. 7 - 15 |
 | Según el sumario de La Gaceta | No consta en la fuente |
+
+> [!warning] 4 páginas de este acto (A. 11 - 14) solo traen una imagen o un documento escaneado: ese contenido no está copiado aquí y hay que verlo en el PDF.
 
 ## Texto
 
@@ -237,19 +240,7 @@ TERCERO: Hacer las transcripciones de Ley.
 
 COMUNIQUESE:
 
-Jacobo José Regalado Weizemblut Secretario de Estado en los Despachos de Agricultura y Ganadería Salvador Polanco Rosa Secretario General Avance s ot n e m elp u S n óicid E a m ix ó r P
-
-\1) Decreta: Autorizar a la Secretaría de Estado en el Despacho de Finanzas, calificar como elegibles, aquellos contratos celebrados por el Estado de Honduras, que se encuentren parcialmente ejecutados o en proceso de ejecución y que pudieran generar perjuicios económicos al Estado, debido a los reclamos económicos, de los Contratistas por intereses o daños y perjuicios.
-
-¡Pronto tendremos! A) Suplemento Corte Suprema de Justicia.
-
-CENTROS DE DISTRIBUCIÓN:
-
-LA CEIBA SAN PEDRO SULA CHOLUTECA
-
-La Ceiba, Atlántida, Salida a Puerto Cortés, Centro Comercial Choluteca, Choluteca, barrio Solares Nuevos, Ave. Colón, “Los Castaños”. barrio La Esperanza, calle edificio Pina, 2a. planta, Aptos.
-
-Teléfono: 25519910. principal, costado Oeste A-8 y A-9 del Campo AGACH Tel.: 443-4484 Tel.: 782-0881
+Jacobo José Regalado Weizemblut Secretario de Estado en los Despachos de Agricultura y Ganadería Salvador Polanco Rosa Secretario General
 
 ## Fuente
 

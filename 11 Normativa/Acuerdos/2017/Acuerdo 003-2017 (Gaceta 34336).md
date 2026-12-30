@@ -6,12 +6,12 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 003-2017"
 emisor: "Secretaría de Coordinación General de Gobierno"
 gaceta_numero: 34336
 gaceta_fecha: "2017-05-12"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34336 (2017-05-12) - Transferencia a la Coordinación General +2|La Gaceta 34336]]"
-paginas: "A. 4 - 5"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34336 (2017-05-12) - Transferencia a la Coordinación General +3|La Gaceta 34336]]"
+paginas: "A. 4"
 sumario: "Acuerdo 0141 SECRETARIA DE COORDINACION DEGOBIERNO Acuerdo Ejecutivo número 003-2017 SECRETARIA DE FINANZAS"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170512-34336/download"
-extraido: "2026-12-28"
-huella: "38315b454511dc40"
+extraido: "2026-12-30"
+huella: "f98fd044f5bd3f3b"
 aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---
 <!-- portal:inicio -->
@@ -22,8 +22,8 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Acuerdo |
 | Número | 003-2017 |
 | Emisor | Secretaría de Coordinación General de Gobierno |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34336 (2017-05-12) - Transferencia a la Coordinación General +2\|La Gaceta 34336]] del 2017-05-12 |
-| Páginas | A. 4 - 5 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34336 (2017-05-12) - Transferencia a la Coordinación General +3\|La Gaceta 34336]] del 2017-05-12 |
+| Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo 0141 SECRETARIA DE COORDINACION DEGOBIERNO Acuerdo Ejecutivo número 003-2017 SECRETARIA DE FINANZAS |
 
 > [!warning] El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo.
@@ -38,13 +38,11 @@ CONSIDERANDO: Que el Gobierno de la República ejecuta sus políticas en el sect
 
 CONSIDERANDO: Que la Secretaría de Estado en el Despacho de Salud (SESAL) y la Secretaría de Estado en el Despacho de Defensa Nacional (SEDENA), suscribieron el Convenio de Cooperación y Gestión para la prestación de Servicios de Salud de Segundo Nivel, en el Hospital Puerto Lempira, departamento de Gracias a Dios, a los 27 días del mes de febrero de 2017.
 
-CONSIDERANDO: Que se dejó establecido que para la ejecución del convenio, el Presupuesto del hospital se ejecutaría a través de los diferentes objetos de gasto consignados en la estructura programática presupuestaria de la Secretaría de Estado en el Despacho de Salud (SESAL) a través del Sistema Integrado de Administración Financiera (SIAFD), hecho que por las características demográficas de la zona donde se prestan los servicios, no permitió la oportuna utilización de los recursos por parte de la Secretaría de Estado en el Despacho de Defensa Nacional (SEDENA).
+CONSIDERANDO: Que se dejó establecido que para la ejecución del convenio, el Presupuesto del hospital se ejecutaría a través de los diferentes objetos de gasto consignados en la estructura programática presupuestaria de la Secretaría de Estado en el Despacho de Salud (SESAL) a través del Sistema Integrado de Administración Financiera (SIAFI), hecho que por las características demográficas de la zona donde se prestan los servicios, no permitió la oportuna utilización de los recursos por parte de la Secretaría de Estado en el Despacho de Defensa Nacional (SEDENA).
 
 CONSIDERANDO: Que el artículo 37 de las disposiciones generales del Presupuesto de Ingresos y Egresos de la República establece que el Banco Central de Honduras no efectuará ningún débito en las cuentas a nombre de la Tesorería General de la República y de la Secretaría de Estado en el Despacho de Finanzas que no tengan la autorización expresa de Finanzas, excepto lo acordado en convenios y/o contratos suscritos con anterioridad a esta disposición por lo que se hace necesario utilizar un mecanismo más ágil de ejecución presupuestaria, para lograr una debida implementación de convenio de gestión suscrito entre ambas Secretarías de Estado, a efectos de poder alcanzar los objetivos planteados en dicho convenio, para mejorar las condiciones de salud de la población beneficiaria.
 
 CONSIDERANDO: Que el artículo 37 de la Ley Orgánica del Presupuesto establece que las transferencias entre asignaciones presupuestarias aprobadas para cada ejercicio fiscal deberán ser aprobadas por el Presidente de la República cuando se trate de la autorización de fondos presupuestarios entre Secretarías de Estado.
-
-4 HA
 
 POR TANTO;
 
@@ -74,7 +72,7 @@ Dado en Casa Presidencial, en la ciudad de Tegucigalpa, municipio del Distrito C
 
 COMUNÍQUESE Y PUBLÍQUESE.
 
-JORGE RAMÓN HERNÁNDEZ ALCERRO SECRETARIO COORDINADOR GENERAL DE GOBIERNO Acuerdo de Delegación 031-2015 del 25 de noviembre de 2015 DELIA FRANCISCA RIVAS LOBO SECRETARIA DE ESTADO EN EL DESPACHO DE SALUD REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 12 DE MAYO DEL 2017
+JORGE RAMÓN HERNÁNDEZ ALCERRO SECRETARIO COORDINADOR GENERAL DE GOBIERNO Acuerdo de Delegación 031-2015 del 25 de noviembre de 2015 DELIA FRANCISCA RIVAS LOBO SECRETARIA DE ESTADO EN EL DESPACHO DE SALUD
 
 ## Fuente
 

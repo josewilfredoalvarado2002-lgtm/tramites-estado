@@ -5,6 +5,7 @@ import shutil
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
@@ -71,6 +72,23 @@ class Cotejo(unittest.TestCase):
         i = self.aplicar(self.resultado(100, [acto("100-2012", f"{LARGO} propio100 recuperado")], ganadas=1))
         self.assertEqual(i[100]["estado"], "corregida")
         self.assertIn("recuperado", C.leer(self.hechas["100"]["notas"][0]))
+
+    def test_leida_por_reconocimiento_optico(self):
+        aviso = "4 páginas del PDF son imagen y su texto viene de reconocimiento óptico"
+        i = self.aplicar(self.resultado(100, [acto("100-2012", f"{LARGO} propio100 recuperado")], ganadas=1, ocr=4, avisos=[aviso]))
+        self.assertEqual(i[100]["estado"], "corregida")
+        self.assertIn(aviso, i[100]["detalle"])
+        self.assertEqual(self.hechas_ahora()["100"]["ocr"], 4)
+
+    def test_enlace_nuevo_se_empareja_con_el_que_tiene_la_boveda(self):
+        with mock.patch.dict(C._enlaces, {"100": {"url": "https://ejemplo/ver/100"}}):
+            r = self.resultado(100, [acto("555-2012", f"{LARGO} propio100")])
+            self.aplicar(r)
+        self.assertIn("https://ejemplo/ver/100", C.leer(self.hechas_ahora()["100"]["ruta"]))
+        self.assertEqual({m["url"] for m in json.loads(C.leer(C.MOVIDAS))}, {"https://ejemplo/100"})
+
+    def hechas_ahora(self):
+        return json.loads(C.leer("estado/gaceta.json"))["ediciones"]
 
     def test_si_pierde_texto_no_se_toca(self):
         antes = C.leer(self.hechas["100"]["notas"][0])

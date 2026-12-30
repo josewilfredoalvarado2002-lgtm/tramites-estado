@@ -7,11 +7,11 @@ emisor: "No consta en la fuente"
 gaceta_numero: 34345
 gaceta_fecha: "2017-05-23"
 gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34345 (2017-05-23) - Reglamento de vehículos de la DICTA +1|La Gaceta 34345]]"
-paginas: "A. 1 - 8"
+paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170523-34345/download"
-extraido: "2026-12-28"
-huella: "589e6c52a83da354"
+extraido: "2026-12-30"
+huella: "8f81866b732da8e9"
 aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---
 <!-- portal:inicio -->
@@ -23,7 +23,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
 | Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34345 (2017-05-23) - Reglamento de vehículos de la DICTA +1\|La Gaceta 34345]] del 2017-05-23 |
-| Páginas | A. 1 - 8 |
+| Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 > [!warning] El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo.
@@ -36,19 +36,21 @@ Tomando en consideración la cantidad actual de vehículos y los que a futuro DI
 
 Por lo tanto, se emite el reglamento referido, consistente en lo siguiente:
 
-L Normas para el control y mantenimiento de vehículos.
+1. Normas para el control y mantenimiento de vehículos.
 
-Lineamientos para uso de combustible y lubricantes De la subasta de Vehículos Disposiciones generales IL IV.
+Lineamientos para uso de combustible y lubricantes Disposiciones generales IL
+
+III. De la subasta de Vehículos IV.
 
 Este Reglamento será aplicable en las oficinas centrales y oficinas Regionales, Estaciones Experimentales y Proyectos de DICTA con la autorización de la Dirección Ejecutiva.
 
-NORMAS PARA EL CONTROL Y MANTENIMIENTO DE VEHÍCULOS
+1. NORMAS PARA EL CONTROL Y MANTENIMIENTO DE VEHÍCULOS
 
 A. De la Adquisición, Seguro, Entrega y Control de Vehículos.
 
 #### Artículo 1
 
-Artículo 1. De la Adquisición de Vehículos La adquisición del vehículo se iniciará cuando las oficinas solicitantes definan sus necesidades en sus anteproyectos de presupuesto, los cuales son sometidos para aprobación de la Dirección Ejecutiva en primera instancia y de las instancias superiores de acuerdo con los procedimientos para la Formulación y Aprobación del Presupuesto. En consecuencia una vez aprobado en el Presupuesto la adquisición del vehículo, la Unidad de Administración y Finanzas licitará previo a la solicitud aprobada por la Dirección Ejecutiva, la adquisición de los vehículos conforme se define en la Ley de Contratación del Estado y en los procedimientos específicos para las Licitaciones Públicas o Privadas, de acuerdo a la Ley. En caso que la adquisición de vehículos se derive de No. 34,345 La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 23 DE MAYO DEL 2017 presupuestos de cooperación externa, estas adquisiciones se regirán conforme a lo establecido en el convenio o cartas de entendimiento firmadas.
+Artículo 1. De la Adquisición de Vehículos La adquisición del vehículo se iniciará cuando las oficinas solicitantes definan sus necesidades en sus anteproyectos de presupuesto, los cuales son sometidos para aprobación de la Dirección Ejecutiva en primera instancia y de las instancias superiores de acuerdo con los procedimientos para la Formulación y Aprobación del Presupuesto. En consecuencia una vez aprobado en el Presupuesto la adquisición del vehículo, la Unidad de Administración y Finanzas licitará previo a la solicitud aprobada por la Dirección Ejecutiva, la adquisición de los vehículos conforme se define en la Ley de Contratación del Estado y en los procedimientos específicos para las Licitaciones Públicas o Privadas, de acuerdo a la Ley. En caso que la adquisición de vehículos se derive de presupuestos de cooperación externa, estas adquisiciones se regirán conforme a lo establecido en el convenio o cartas de entendimiento firmadas.
 
 #### Artículo 2
 
@@ -116,19 +118,19 @@ Artículo 6. La unidad de Administración y Finanzas establecerá estándares pa
 
 - Estándar para mantenimiento así:
 
-La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 23 DE MAYO DEL 2017 No. 34,345 = Cada 5,000 kilómetros o cada 3 meses: Cambio de aceite de motor, platinos, condensador, limpiar chisperos, chequeo rutinario y valor en Lempiras "= Cada 10,000 kilómetros o cada seis meses:
+* Cada 5,000 kilómetros o cada 3 meses: Cambio de aceite de motor, platinos, condensador, limpiar chisperos, chequeo rutinario y valor en Lempiras * Cada 10,000 kilómetros o cada seis meses:
 
-Cambio de filtro de aceite, calibración de válvulas, empaque para tapa de válvulas, juego de empaques y ajuste de carburador, cambio de chisperos y valor en Lempiras "= Cada 20,000 kilómetros cada 12 meses:
+Cambio de filtro de aceite, calibración de válvulas, empaque para tapa de válvulas, juego de empaques y ajuste de carburador, cambio de chisperos y valor en Lempiras * Cada 20,000 kilómetros cada 12 meses:
 
-Cambio de aceite de caja y diferencial, cambio de líquido de frenos, cambio de refrigerante, alineación y balanceo, engrase de balineras, ajuste de carrocería, chasis y valor en Lempiras "= Cada 30,000 kilómetros o cada 18 meses:
+Cambio de aceite de caja y diferencial, cambio de líquido de frenos, cambio de refrigerante, alineación y balanceo, engrase de balineras, ajuste de carrocería, chasis y valor en Lempiras * Cada 30,000 kilómetros o cada 18 meses:
 
-Cambio de cables de bujías, cambio de banda del ventilador, cambio de mangueras del radiador, cambio de fricciones y valor en Lempiras "= Cada 40,000 kilómetros o cada 24 meses:
+Cambio de cables de bujías, cambio de banda del ventilador, cambio de mangueras del radiador, cambio de fricciones y valor en Lempiras * Cada 40,000 kilómetros o cada 24 meses:
 
-Cambio de amortiguadores, cambio de brazo de dirección, revisión de alternador, limpieza, cambio de carbones y valor en Lempiras "= Cada 50,000 kilómetros o cada 30 meses:
+Cambio de amortiguadores, cambio de brazo de dirección, revisión de alternador, limpieza, cambio de carbones y valor en Lempiras * Cada 50,000 kilómetros o cada 30 meses:
 
-Cambio de empaque de frenos y valor en Lempiras "= Cada 60,000 kilómetros o cada 36 meses:
+Cambio de empaque de frenos y valor en Lempiras * Cada 60,000 kilómetros o cada 36 meses:
 
-Cambio de rótulas y valor en Lempiras "= Cada 80,000 kilómetros o cada 48 meses:
+Cambio de rótulas y valor en Lempiras * Cada 80,000 kilómetros o cada 48 meses:
 
 Descarbonado o esmerilado de válvulas y valor en Lempiras B. Del Uso y Mantenimiento de Vehículos.
 
@@ -200,7 +202,7 @@ a) En cuanto a mantenimiento:
 
 b) Conducir eficientemente el vehículo sobre la base de las características del mismo y los principios básicos de seguridad vial, leyes de tránsito y condiciones de seguro del vehículo.
 
-Verificar el trabajo que sobre mantenimiento preventivo (cambio de aceite, engrase, lavados, etc.) se hagan a A. EEK No. 34,345 La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 23 DE MAYO DEL 2017 los vehículos en las estaciones de servicio.
+Verificar el trabajo que sobre mantenimiento preventivo (cambio de aceite, engrase, lavados, etc.) se hagan a los vehículos en las estaciones de servicio.
 
 d) Verificar que las reparaciones realizadas al vehículo en los talleres contratados al efecto, hayan sido efectuadas con honestidad.
 
@@ -228,7 +230,7 @@ Contratar talleres mecánicos especializados que reúnan los siguientes requisit
 
 - Solvencia económica.
 
-- Dereconocido prestigio.
+- De reconocido prestigio.
 
 - Que dén garantía de servicio y honestidad en el servicio oportuno al cliente.
 
@@ -244,9 +246,9 @@ Contratar talleres mecánicos especializados que reúnan los siguientes requisit
 
 Por lo tanto, en las situaciones que se ameriten, para contar con este tipo de talleres se convocarán a concurso, especificando la cantidad de vehículos que serán atendidos y las condiciones para precalificar al proceso de contratación.
 
-La contratación de los talleres (en caso de requerirlo) se 4 HA realizará con base en las regulaciones gubernamentales y en los procedimientos establecidos por DICTA, al efecto en el Sistema de Compras y Suministros.
+La contratación de los talleres (en caso de requerirlo) se realizará con base en las regulaciones gubernamentales y en los procedimientos establecidos por DICTA, al efecto en el Sistema de Compras y Suministros.
 
-Para la reparación del vehículo, el taller contratado elaborará un diagnóstico indicando en éstelas deficiencias encontradas y las reparaciones que serán necesarias y el valor estimado de los repuestos y de la mano de obra.
+Para la reparación del vehículo, el taller contratado elaborará un diagnóstico indicando en éste las deficiencias encontradas y las reparaciones que serán necesarias y el valor estimado de los repuestos y de la mano de obra.
 
 La compra de los repuestos lo realizará DICTA a través de la Oficina de Compras y la misma hará las entregas al taller previa devolución de las piezas que serán objeto de cambio. Las piezas inservibles serán reclamadas sólo para efecto de comprobación de que la reposición del repuesto nuevo fue realizada, sin embargo este repuesto ya inservible deberá ser utilizado de forma reciclable para ornato, destruido o botado, se exceptúan las llantas que estén en regular estado que por lotes grandes pueden llegar a ser objeto de subasta.
 
@@ -272,7 +274,7 @@ Todos los vehículos asignados, se depositarán en el estacionamiento destinado 
 
 Artículo 15. De la solicitud de vehículos para giras de trabajo.
 
-Los vehículos de la flota vehicular serán autorizados por la Dirección Ejecutiva y posteriormente se entregará dicha autorización firmadaa la Unidad de Administración y Finanzas con tres días de anticipación, por lo tanto el encargado del Pool de Vehículos o flota vehicular hará el compromiso en su libro de control para que el vehículo quede comprometido REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 23 DE MAYO DEL 2017 para esa gira. No será necesaria una reservación de vehículos para mandados dentro de la localidad.
+Los vehículos de la flota vehicular serán autorizados por la Dirección Ejecutiva y posteriormente se entregará dicha autorización firmada a la Unidad de Administración y Finanzas con tres días de anticipación, por lo tanto el encargado del Pool de Vehículos o flota vehicular hará el compromiso en su libro de control para que el vehículo quede comprometido para esa gira. No será necesaria una reservación de vehículos para mandados dentro de la localidad.
 
 En el caso de las Oficinas Regionales, quien autoriza el uso de vehículos es el Jefe Regional de DICTA en cada región.
 
@@ -284,7 +286,7 @@ Artículo 16. De la devolución de los vehículos al regreso de la gira de traba
 
 Aquellos vehículos que en la hoja de control del viajero no se reportaran con ningún servicio de taller, serán dados como disponibles para una nueva gira de trabajo, por lo tanto, pueden comprometerse a partir de la fecha en que regresan del viaje.
 
-TI. NORMAS PARA EL USO DE COMBUSTIBLE Y LUBRICANTES
+II. NORMAS PARA EL USO DE COMBUSTIBLE Y LUBRICANTES
 
 #### Artículo 17
 
@@ -292,7 +294,7 @@ Artículo 17. Del consumo de combustible y lubricantes.
 
 Para el consumo de combustible y lubricantes en Tegucigalpa, tanto para circulación en el área urbana así como para el inicio de las giras fuera de la ciudad, se utilizará el procedimiento establecido para el consumo de combustible bajo la modalidad de abastecimiento en la estación de servicio contratada y para el resto de la gira los viajeros podrán solicitar reembolso en su liquidación de viáticos; por el concepto de consumo de combustibles y lubricantes, los que deberán ser dados de acuerdo al vehículo que se utilizará y al kilometraje estimado a recorrer en toda la gira.
 
-Posteriormente y al regreso de la gira, el viajero hará la correspondiente liquidación presentando las facturas que por consumo de combustible y lubricantes se hicieron al vehículo. Estas facturas serán dadas a nombre de DICTA y No. 34,345 en ellas se anotará el número de registro, placa del vehículo y el kilometraje que se registró en el marcador al momento de proporcionarle combustible o lubricante al vehículo, datos que también se describirán en la hoja de control del viajero.
+Posteriormente y al regreso de la gira, el viajero hará la correspondiente liquidación presentando las facturas que por consumo de combustible y lubricantes se hicieron al vehículo. Estas facturas serán dadas a nombre de DICTA y en ellas se anotará el número de registro, placa del vehículo y el kilometraje que se registró en el marcador al momento de proporcionarle combustible o lubricante al vehículo, datos que también se describirán en la hoja de control del viajero.
 
 #### Artículo 18
 
@@ -308,7 +310,7 @@ Artículo 20. Otros lineamientos para uso de combustible de las oficinas central
 
 a) Para el suministro de combustible de los vehículos del Proyecto, se debe elaborar una solicitud de combustible, que debe ir firmada así:
 
-- — Enfirma de autorizado, la persona que delegue el Coordinador Regional de la DICTA para firmar la autorización de suministro de combustible
+- — En firma de autorizado, la persona que delegue el Coordinador Regional de la DICTA para firmar la autorización de suministro de combustible
 
 - — En firma de recibido, la persona o motorista que solicita el combustible y que es quien va a llevar el vehículo a la gasolinera.
 
@@ -326,19 +328,13 @@ d) La factura la debe llenar el bombero o persona que despacha en la gasolinera 
 
 e) Detallar correctamente en la factura la cantidad suministrada y el precio correcto, con todos los decimales que cuadren con el valor total de la compra.
 
-A. HZ
-
-No. 34,345 La Gaceta
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 23 DE MAYO DEL 2017
-
 f) Cada cheque emitido debe respaldarse con una liquidación por el valor de ese cheque, al momento de tener agotado el anticipo, no esperen más de 5 días para liquidar ese fondo.
 
 g) Las facturas, deben llenarse con nombre de cliente DICTA seguido de la oficina Regional o Proyecto específico. Ejemplo: DICTA/Regional Litoral Atlántico, DICTA/Proyecto Catie-Fontagro, DICTA/ Regional Comayagua, DICTA/Proyecto Papa Sana, Dicta/Regional Lempa, DICTA/CEDA
 
 h) Las facturas deben llevar sello de cancelado o sello de la empresa que brinda el servicio de suministro de combustible.
 
-La correlación de las facturas debe coincidir con el día que solicitan el suministro de combustible, por ende coincidir con el día que se entrega la solicitud de combustible.
+i) La correlación de las facturas debe coincidir con el día que solicitan el suministro de combustible, por ende coincidir con el día que se entrega la solicitud de combustible.
 
 J) Las facturas deben estar elaboradas con factura comercial, no se aceptarán los vouchers de caja, además el suministro de combustible no paga Impuesto y en algunos casos en los cuales adquieren lubricantes, este valor si paga el impuesto, pero este impuesto no se lo deben calcular a la compra total de combustible.
 
@@ -346,7 +342,7 @@ Si es posible mejor pedir factura por separado cuando sea lubricante.
 
 k) Se solicita elaborar el requerimiento de lubricantes que va a necesitar cada proyecto, para adquirirlo y entregarlo a cada proyecto, con formato para control de mantenimiento de vehículos.
 
-\5) Para la presentación de las liquidaciones considerar lo siguiente:
+l) Para la presentación de las liquidaciones considerar lo siguiente:
 
 - Presentación de reporte de resumen de consumo de combustible de acuerdo al formato que se maneja en la DICTA y que en cada Regional tienen copia del Formato.
 
@@ -360,7 +356,7 @@ k) Se solicita elaborar el requerimiento de lubricantes que va a necesitar cada 
 
 m) Las solicitudes de anticipo para combustible, se solicitan una vez al inicio del año y se deben presentar reportes de gastos al agotar el fondo; pueden notificar a la Administración que se vaya elaborando nuevo desembolso al tener ejecutado o gastado el 75% del fondo anticipado y adjuntar copia del reporte (sin facturas, esas las envían al liquidar el primer fondo) para ir avanzando en los trámites.
 
-n) Almomento de solicitar los anticipos para combustible, la solicitud debe acompañarse por el Plan de Actividades a realizar en ese período y la estimación de los traslados con el promedio de combustible a utilizar.
+n) Al momento de solicitar los anticipos para combustible, la solicitud debe acompañarse por el Plan de Actividades a realizar en ese período y la estimación de los traslados con el promedio de combustible a utilizar.
 
 Se solicita que manejen reporte de traslados en una Bitácora y que mantengan el tacómetro o medidor de kilometraje en buen estado.
 
@@ -370,15 +366,15 @@ p) Se liquida el fondo total asignado al inicio de año, con el total de factura
 
 q) La liquidación es igual al total del cheque emitido, ya sea con documentos o con comprobante de depósito por el sobrante.
 
-NI. DELA SUBASTA DE VEHÍCULOS
+III. DE LA SUBASTA DE VEHÍCULOS
 
 #### Artículo 20
 
-Artículo 20. De acuerdo con el tipo de trabajo que realizan los vehículos de las Oficinas Centrales de DICTA y en especial los asignados a los Programas de Generación y Transferencia de Tecnología, se ha estimado un promedio de vida útil del vehículo en 5 años; por lo tanto, antes de que los vehículos generen altos costos por mantenimiento y/o reparación, después de este período, excepto en casos excepcionales, se procederá a la subasta de los vehículos, de acuerdo con las normas establecidas para tal propósito en las regulaciones gubernamentales y en los procedimientos específicos que DICTA establezca al REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 23 DE MAYO DEL 2017 efecto, siempre y cuando haya presupuesto asignado para la adquisición de unevos lotes de vehículos.
+Artículo 20. De acuerdo con el tipo de trabajo que realizan los vehículos de las Oficinas Centrales de DICTA y en especial los asignados a los Programas de Generación y Transferencia de Tecnología, se ha estimado un promedio de vida útil del vehículo en 5 años; por lo tanto, antes de que los vehículos generen altos costos por mantenimiento y/o reparación, después de este período, excepto en casos excepcionales, se procederá a la subasta de los vehículos, de acuerdo con las normas establecidas para tal propósito en las regulaciones gubernamentales y en los procedimientos específicos que DICTA establezca al efecto, siempre y cuando haya presupuesto asignado para la adquisición de unevos lotes de vehículos.
 
 Caso contrario se seguirá usando el equipo de transporte disponible para cumplimiento del POA en la entidad, al no obtener aprobaciones de financiamiento para adquisición de equipo de transporte, mediante presupuesto de la Secretaría de Finanzas.
 
-¡NA DE LAS DISPOSICIONES GENERALES
+IV. DE LAS DISPOSICIONES GENERALES
 
 #### Artículo 21
 
@@ -402,7 +398,7 @@ Artículo 25. Para los vehículos que se utilizarán en giras de trabajo fuera d
 
 #### Artículo 26
 
-Artículo 26. Los daños causados al vehículo, por negligencia del motorista o conductor, se clasificarán en leves y graves. Se No. 34,345 considerarán como faltas leves los extravíos de accesorios y equipo opcional del vehículo, rayones, abolladuras y otros de menor grado; por faltas graves se considerarán los choques violentos, volcamientos, fundiciones de motor, daños comprobados a terceros, u otras de grado mayor.
+Artículo 26. Los daños causados al vehículo, por negligencia del motorista o conductor, se clasificarán en leves y graves. Se considerarán como faltas leves los extravíos de accesorios y equipo opcional del vehículo, rayones, abolladuras y otros de menor grado; por faltas graves se considerarán los choques violentos, volcamientos, fundiciones de motor, daños comprobados a terceros, u otras de grado mayor.
 
 Para sancionar sobre estos aspectos, las faltas leves y graves serán penadas previa investigación, por el Comité de Sanciones, el que estará integrado por un representante de Dirección Ejecutiva, un representante de Unidad de Administración y Finanzas, el Jefe de la oficina Regional en caso de ocasionarse el daño en una de las regiones a nivel nacional, el jefe de la Unidad de Recursos Humanos y el jefe inmediato superior del motorista o conductor.
 
@@ -416,11 +412,9 @@ Artículo 28. Se designa a la Unidad de Administración y Finanzas para que impl
 
 Art. 29. Aplicación En un principio, este Reglamento será aplicable en las oficinas centrales en forma estricta, y en las oficinas Regionales, Estaciones Experimentales y Proyectos de DICTA se implementará con las particularidades de firmas de Vo. Bo. de los Jefes Regionales o sus designados por tener jefaturas delegadas de la Dirección Ejecutiva.
 
-Se firma el presente Reglamento en la ciudad de Tegucigalpa, alos 06 días del mes de Febrero de 2017, quedando en vigencia a partir de la fecha, pudiéndose modificar en cualquiera de sus cláusulas con la autorización de la máxima autoridad de la institución.
+Se firma el presente Reglamento en la ciudad de Tegucigalpa, a los 06 días del mes de Febrero de 2017, quedando en vigencia a partir de la fecha, pudiéndose modificar en cualquiera de sus cláusulas con la autorización de la máxima autoridad de la institución.
 
-FRANCISCO JEOVANY PÉREZ VALENZUELA DIRECTOR EJECUTIVO DICTA A. MÁ No. 34,345 MNEcIUdE! al consumidor final de los combustibles derivados del petróleo con base en la realidad del mercado nacional e internacional.
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 23 DE MAYO DEL 2017
+FRANCISCO JEOVANY PÉREZ VALENZUELA DIRECTOR EJECUTIVO DICTA
 
 ## Fuente
 

@@ -7,11 +7,11 @@ emisor: "NIVERSIDAD NACIONAL AUTÓNOMA DE HONDURAS, UNAH"
 gaceta_numero: 34319
 gaceta_fecha: "2017-04-21"
 gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34319 (2017-04-21) - Reglamento Junta de Dirección Universitaria +1|La Gaceta 34319]]"
-paginas: "A. 1 - 24"
+paginas: "A. 1 - 21"
 sumario: "Acuerdo número 02-2017-JDU-UNAH"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170421-34319/download"
-extraido: "2026-12-28"
-huella: "6949372437b54cc9"
+extraido: "2026-12-30"
+huella: "17041bd5d27d58cc"
 aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---
 <!-- portal:inicio -->
@@ -23,24 +23,20 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Número | 02-2017-JDU-UNAH |
 | Emisor | NIVERSIDAD NACIONAL AUTÓNOMA DE HONDURAS, UNAH |
 | Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34319 (2017-04-21) - Reglamento Junta de Dirección Universitaria +1\|La Gaceta 34319]] del 2017-04-21 |
-| Páginas | A. 1 - 24 |
+| Páginas | A. 1 - 21 |
 | Según el sumario de La Gaceta | Acuerdo número 02-2017-JDU-UNAH |
 
 > [!warning] El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo.
 
 ## Texto
 
-UNIVERSIDAD NACIONAL AUTÓNOMA DE HONDURAS (UNAH).- JUNTA DE DIRECCIÓN UNI VERSITARIA (JDU).- Trinidad Reyes” Tegucigalpa, Municipio del Distrito Ciudad Universitaria “José Central, a los tres días del mes de abril del año dos mil diesiciete.
+UNIVERSIDAD NACIONAL AUTÓNOMA DE HONDURAS (UNAH).- JUNTA DE DIRECCIÓN UNIVERSITARIA (JDU).- Ciudad Universitaria “José Trinidad Reyes” Tegucigalpa, Municipio del Distrito Central, a los tres días del mes de abril del año dos mil diesiciete.
 
 CONSIDERANDO 1: Que la Universidad Nacional Autónoma de Honduras (UNAH), como institución autónoma y descentralizada del Estado, con un marco jurídico que responde a una reforma universitaria, con apego a los principios constitucionales contenidos en los artículos 160 y 161, tiene la exclusividad de organizar, dirigir y desarrollar la educación superior y profesional del país, criterio que en los artículos 2 numeral 4, 15 numeral 23 de la Ley Orgánica de la UNAH, es expresado cuando señalan que el uso responsable de la autonomía le permite a la UNAH emitir, en el ámbito de competencia de cada órgano, las normas reglamentarias o estatutarias que sean necesarias para aplicar la Ley.
 
 CONSIDERANDO 2: Que la Junta de Dirección Universitaria es el órgano administrativo principal de la UNAH, responsable de la planificación, organización, control administrativo y seguimiento de los resultados operativos de esta institución, cuenta con un reglamento interno, normativa que carece de regulación integral y adecuada de sus funciones con algunos órganos de acuerdo con lo establecido en la Ley Orgánica de la UNAH y su Reglamento General.
 
-CONSIDERANDO 3: Que las funciones de la Junta de Dirección Universitaria se interrelacionan con las del Consejo Universitario, la Rectoría, de los órganos ejecutivos y académicos, de control, cuerpos auxiliares y demás órganos y unidades académico-administrativas de la UNAH, y, por consiguiente, es imprescindible disponer de lareglamentación adecuada mediante la cual se fijen los alcances de las disposiciones legales que regulan las funciones de la Junta de Dirección Universitaria, sin menoscabar las funciones legales de los demás órganos.
-
-No. 34,319 La Gaceta
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 21 DE ABRIL DEL 2017
+CONSIDERANDO 3: Que las funciones de la Junta de Dirección Universitaria se interrelacionan con las del Consejo Universitario, la Rectoría, de los órganos ejecutivos y académicos, de control, cuerpos auxiliares y demás órganos y unidades académico-administrativas de la UNAH, y, por consiguiente, es imprescindible disponer de la reglamentación adecuada mediante la cual se fijen los alcances de las disposiciones legales que regulan las funciones de la Junta de Dirección Universitaria, sin menoscabar las funciones legales de los demás órganos.
 
 CONSIDERANDO 4: Que la reglamentación de las funciones de la JDU debe desarrollar con precisión cada una de las atribuciones conferidas por la Ley Orgánica de la UNAH, en función de los objetivos y finalidad de la misma y los de la UNAH.
 
@@ -58,8 +54,6 @@ POR TANTO:
 
 La Junta de Dirección Universitaria en el ejercicio de la potestad reglamentaria que le reconoce el Artículo 11 y numeral 23 del Artículo 15 de la Ley Orgánica de la UNAH, en relación con las demás normas pertinentes contenidas en ésta y demás leyes vigentes de la UNAH y del país.
 
-2 HA
-
 ACUERDA:
 
 PRIMERO: Aprobar el siguiente
@@ -70,77 +64,71 @@ TÍTULO I DISPOSICIONES GENERALES
 
 CAPÍTULO I ÁMBITO DE APLICACIÓN. JERARQUÍA
 
-TÍTULO H ORGANIZACIÓN
+TÍTULO II ORGANIZACIÓN
 
 CAPÍTULO I INTEGRACIÓN
 
-CAPÍTULO Il
+CAPÍTULO II ORGANIZACIÓN
 
-ORGANIZACIÓN
+CAPÍTULO III FUNCIONES DEL PLENO
 
-CAPÍTULO II FUNCIONES DEL PLENO
-
-CAPÍTULO IV FUNCIONES DEL PRESIDENCIA DE LA JUNTA DE DIRECCIÓN UNIVERSITARIA REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 21 DE ABRIL DEL 2017
+CAPÍTULO IV FUNCIONES DEL PRESIDENCIA DE LA JUNTA DE DIRECCIÓN UNIVERSITARIA
 
 CAPÍTULO V FUNCIONES DEL SECRETARÍA DE LA JUNTA DE DIRECCÓN UNIVERSITARIA
 
 CAPÍTULO VI DEBERES Y DERECHOS DE LOS MIEMBROS
 
-SECCIÓN 1 DEBERES
+SECCIÓN I DEBERES
 
 SECCIÓN II DERECHOS
 
-SECCIÓN II PROHIBICIONES
+SECCIÓN III PROHIBICIONES
 
 CAPÍTULO VII DE LAS SESIONES, MOCIONES, DECISIONES Y RECONSIDERACIONES
 
-SECCIÓN 1 DE LAS SESIONES Y MOCIONES
+SECCIÓN I DE LAS SESIONES Y MOCIONES
 
 SECCIÓN II DECISIONES
 
-SECCIÓN II RECONSIDERACIONES
+SECCIÓN III RECONSIDERACIONES
 
-CAPÍTULO VII REGIMEN DISCIPLINARIO
+CAPÍTULO VIII REGIMEN DISCIPLINARIO
 
 CAPÍTULO IX REGIMEN DISCIPLINARIO INTERNO
 
 CAPÍTULO X PÉRDIDA DE LA CONDICIÓN DE MIEMBRO DE LA JUNTA DE DIRECCIÓN UNIVERSITARIA
 
-TÍTULO HI FUNCIONES DE LA JDU
+TÍTULO III FUNCIONES DE LA JDU
 
 CAPÍTULO I FUNCIONES DE LA AUTORIDAD NOMINADORA
 
-SECCIÓN 1 AUTORIDAD NOMINADORA
-
-No. 34,319
+SECCIÓN I AUTORIDAD NOMINADORA
 
 SECCIÓN II REVOCACIÓN DE NOMBRAMIENTOS
 
-SECCIÓN INM FALTAS
+SECCIÓN III FALTAS
 
 SECCIÓN IV PROCEDIMIENTO DISCIPLINARIO
 
 SECCIÓN V SANCIONES
 
-CAPÍTULO Il
+CAPÍTULO II FUNCIONES DE DIRECCIÓN
 
-FUNCIONES DE DIRECCIÓN
-
-SECCIÓN 1 REGLAS GENERALES
+SECCIÓN I REGLAS GENERALES
 
 SECCIÓN II FUNCIONES DE ORGANIZACIÓN INTERNA
 
-SECCIÓN INM FUNCIONES DE PLANIFICACIÓN Y PRESUPUESTO
+SECCIÓN III FUNCIONES DE PLANIFICACIÓN Y PRESUPUESTO
 
 SECCIÓN IV FUNCIONES SOBRE EVALUACIÓN DE RESULTADOS
 
 SECCIÓN V FUNCIONES DE TRANSPARENCIA Y RENDICIÓN DE CUENTAS
 
-CAPÍTULO II EJERCICIO DE LA POTESTAD REGLAMENTARIA
+CAPÍTULO III EJERCICIO DE LA POTESTAD REGLAMENTARIA
 
 CAPÍTULO IV DE LAS RESOLUCIONES Y LOS RECURSOS
 
-SECCIÓN 1
+SECCIÓN I
 
 RESOLUCIONES
 
@@ -149,10 +137,6 @@ SECCIÓN II RECURSOS
 TÍTULO IV DISPOSICIONES GENERALES DE PROCEDIMIENTOS ADMINISTRATIVOS
 
 CAPÍTULO I REGLAS DE SOLUCIÓN
-
-No. 34,319 La Gaceta
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 21 DE ABRIL DEL 2017
 
 TÍTULO V PROCEDIMIENTO DE REVISIÓN REFORMAS Y DEROGATORIA DEL REGLAMENTO
 
@@ -184,15 +168,11 @@ ARTÍCULO 4. Los reglamentos y demás actos que emitan los órganos y unidades, 
 
 ARTÍCULO 5. Para los efectos de este Reglamento, se entenderán como órganos cuyos titulares nombra la JDU, los que se identifican en los numerales 1 y 3 del Artículo 15 de la LOUNAH.
 
-4 HA
-
 #### Artículo 6
 
 ARTÍCULO 6. Los conflictos que se susciten en los supuestos previstos en los artículos 3 y 4 de este Reglamento, se resolverán de acuerdo con las disposiciones del Artículo 8 de la Ley General de la Administración Pública (LGAP).
 
-TÍTULO Il
-
-ORGANIZACIÓN
+TÍTULO II ORGANIZACIÓN
 
 CAPÍTULO I INTEGRACIÓN
 
@@ -206,9 +186,7 @@ ARTÍCULO 8. El procedimiento escalonado, establecido por la LOUNAH, será aplic
 
 (4) miembros por un periodo de cuatro (4) años y tres (3) miembros por un periodo de dos (2) años. Al finalizar los respectivos periodos y en los sucesivos, todo miembro será electo por un periodo de cuatro (4) años.
 
-CAPÍTULO Il
-
-ORGANIZACIÓN INTERNA
+CAPÍTULO II ORGANIZACIÓN INTERNA
 
 #### Artículo 9
 
@@ -220,7 +198,7 @@ ARTÍCULO 10. Las ausencias de los miembros deben justificarse por escrito: impr
 
 #### Artículo 11
 
-ARTÍCULO 11. La ausencia del Presidente no podrá exceder de dos meses consecutivos o tres meses alternos; en cuyo caso el quórum de los miembros nombrará interinamente a su sustituto para la conducción de las sesiones. Si excediere REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 21 DE ABRIL DEL 2017 este plazo sin ser justificado, la JDU nombrará un nuevo Presidente y la ausencia será notificada oficialmente al Consejo Universitario a través de la Secretaría. Si fuere seleccionado como Presidente Interino o permanente el Secretario, éste deberá ser sustituido por el Pro-Secretario o en su defecto cualquier otro miembro de la JDU.
+ARTÍCULO 11. La ausencia del Presidente no podrá exceder de dos meses consecutivos o tres meses alternos; en cuyo caso el quórum de los miembros nombrará interinamente a su sustituto para la conducción de las sesiones. Si excediere este plazo sin ser justificado, la JDU nombrará un nuevo Presidente y la ausencia será notificada oficialmente al Consejo Universitario a través de la Secretaría. Si fuere seleccionado como Presidente Interino o permanente el Secretario, éste deberá ser sustituido por el Pro-Secretario o en su defecto cualquier otro miembro de la JDU.
 
 #### Artículo 12
 
@@ -245,8 +223,6 @@ ARTÍCULO 15. Los miembros de la JDU deberán tener disponibilidad de trabajo en
 #### Artículo 16
 
 ARTÍCULO 16. La Junta de Dirección Universitaria se reunirá en Sesión Ordinaria cada quince (15) días y en forma extraordinaria por convocatoria del Presidente, a través del Secretario, de la mayoría simple de sus miembros o del Consejo Universitario.
-
-No. 34,319
 
 CAPÍTULO II FUNCIONES DEL PLENO
 
@@ -280,10 +256,6 @@ ARTÍCULO 20. Negociar en coordinación con la Rectoría los compromisos financi
 
 Entiéndase por negociar cualquier compromiso financiero, sea de índole laboral, académico, administrativo, de inversión u otros que por su naturaleza estén relacionados con el quehacer universitario.
 
-No. 34,319 La Gaceta
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 21 DE ABRIL DEL 2017
-
 #### Artículo 21
 
 ARTÍCULO 21. La Junta de Dirección Universitaria formula políticas en el ámbito de su competencia, para lograr que la UNAH garantice calidad en los servicios que presta.
@@ -302,9 +274,9 @@ ARTÍCULO 24. La JDU recibirá de la Secretaría General y del Consejo Universit
 
 CAPÍTULO IV FUNCIONES DE LA PRESIDENCIA DE LA JUNTA DE DIRECCIÓN UNIVERSITARIA
 
-#### Artículo 235
+#### Artículo 25
 
-ARTÍCULO 235. Son Funciones de la Presidencia de la Junta de Dirección Universitaria las siguientes:
+ARTÍCULO 25. Son Funciones de la Presidencia de la Junta de Dirección Universitaria las siguientes:
 
 a) Ostentar la representación de la Junta de Dirección Universitaria, asegurar el respeto de la ley, reglamentos y demás disposiciones que se emitan en el cumplimiento de sus atribuciones.
 
@@ -314,7 +286,7 @@ c) Suscribir junto con el Secretario los acuerdos y resoluciones, que deberán s
 
 d) Presentar al Ministerio Público y dar seguimiento de las denuncias que formalice el Comisionado Universitario a la JDU, para que se realicen las investigaciones que legalmente correspondan.
 
-e) Canalizar a la Comisión correspondiente los informes A A. que mensualmente está obligado a enviar el Auditor Interno de la UNAH, la Comisión de Control de Gestión y demás órganos unipersonales y colegiados, para conocer y resolver según proceda.
+e) Canalizar a la Comisión correspondiente los informes que mensualmente está obligado a enviar el Auditor Interno de la UNAH, la Comisión de Control de Gestión y demás órganos unipersonales y colegiados, para conocer y resolver según proceda.
 
 f) Conocer y trasladar al pleno de la JDU, la renuncia o remoción de los miembros de la Comisión de Control de Gestión, del Auditor Interno y demás funcionarios que le corresponde nombrar de conformidad con la Ley Orgánica de la UNAH.
 
@@ -340,7 +312,7 @@ f) Enviar las notas, comunicados, oficios u otros que fueren ordenados en la ses
 
 g) Llevar el registro y custodiar los archivos, de las direcciones de los miembros de la JDU, así mismo el registro actualizado y demás detalles necesarios de las autoridades que constituyen el Consejo Universitario y de todas las comunicaciones emitidas y recibidas por el Órgano.
 
-h) Extender las certificaciones de los acuerdos o resoluciones REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 21 DE ABRIL DEL 2017 aprobados por la JDU a los miembros de la JDU que lo solicitare, o extender certificaciones a solicitud de un tercero que tuviese interés en algún hecho. La autorización para extender las certificaciones deberán estar aprobadas por la Presidencia.
+h) Extender las certificaciones de los acuerdos o resoluciones aprobados por la JDU a los miembros de la JDU que lo solicitare, o extender certificaciones a solicitud de un tercero que tuviese interés en algún hecho. La autorización para extender las certificaciones deberán estar aprobadas por la Presidencia.
 
 i) Solicitar al Consejo General de la Carrera Docente (CGCD) la verificación requerida por la ley en cuanto al cumplimiento de los requisitos que deben reunir los candidatos a Rector, Vicerrectores, Decanos de Facultades, Directores de Centros Universitarios y Regionales, Director de Educación Superior y Representantes de la UNAH ante el Consejo de Educación Superior. A tal efecto, la Secretaría de la Junta de Dirección Universitaria, remitirá a dicho Consejo el listado de los solicitantes por cada cargo y sus hojas de vida con documentación que los respalda.
 
@@ -360,7 +332,7 @@ SECCIÓN I DEBERES
 
 ARTÍCULO 27. Son deberes de los miembros de la Junta de Dirección Universitaria:
 
-a) Asistir puntualmente a las sesiones ordinarias aprobadas por el pleno de la JDU en el calendario anual de sesiones, así como a las sesiones extraordinarias, No. 34,319 reuniones de trabajo a las que fuere convocado y a las que le correspondan según las comisiones que integre.
+a) Asistir puntualmente a las sesiones ordinarias aprobadas por el pleno de la JDU en el calendario anual de sesiones, así como a las sesiones extraordinarias, reuniones de trabajo a las que fuere convocado y a las que le correspondan según las comisiones que integre.
 
 b) Participar activamente en las reuniones proponiendo ideas o soluciones para la toma de decisiones.
 
@@ -374,11 +346,11 @@ f) Defender permanentemente los intereses de la Universidad.
 
 g) Comportarse en su vida pública y privada con la dignidad y el decoro que requiere el cargo que desempeña, poniendo en alto los ideales de la UNAH.
 
-h) Velar entodo momento porque se aplique correctamente la Ley Orgánica de la UNAH y se tomen cuantos acuerdos sean necesarios para contribuir con la consecución de la reforma integral de la Universidad Nacional Autónoma de Honduras.
+h) Velar en todo momento porque se aplique correctamente la Ley Orgánica de la UNAH y se tomen cuantos acuerdos sean necesarios para contribuir con la consecución de la reforma integral de la Universidad Nacional Autónoma de Honduras.
 
 i) Llamar al orden a cualquier miembro en el uso de la palabra cuando se salga del tema de discusión por tiempo mayor del razonable (de tres a cinco minutos), conforme a las normas parlamentarias.
 
-SECCIÓN HU DERECHOS
+SECCIÓN II DERECHOS
 
 #### Artículo 28
 
@@ -390,19 +362,19 @@ b) Presentar y secundar mociones, iniciativas reglamentarias, separarse de una m
 
 c) Recibir un tratamiento acorde con la dignidad inherente a la persona humana.
 
-d) Gozar de la precedencia correspondiente como A. MÁ No. 34,319 La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 21 DE ABRIL DEL 2017 miembro de la Junta de Dirección Universitaria en las ceremonias o actos oficiales que realice la UNAH.
+d) Gozar de la precedencia correspondiente como miembro de la Junta de Dirección Universitaria en las ceremonias o actos oficiales que realice la UNAH.
 
-Presentar excusa por escrito ante la Junta de Dirección Universitaria, por medio de la Presidencia o de la Secretaría, cuando por circunstancias de fuerza mayor o caso fortuito, le sea imposible asistir a alguna sesión para la que ha sido convocado.
+e) Presentar excusa por escrito ante la Junta de Dirección Universitaria, por medio de la Presidencia o de la Secretaría, cuando por circunstancias de fuerza mayor o caso fortuito, le sea imposible asistir a alguna sesión para la que ha sido convocado.
 
-Solicitar que se invite a la Junta de Dirección Universitaria a personas naturales y jurídicas que tengan interés en el desarrollo de actividades universitarias, culturales, científicas, de intercambio o de acercamiento a los intereses generales de la sociedad hondureña.
+f) Solicitar que se invite a la Junta de Dirección Universitaria a personas naturales y jurídicas que tengan interés en el desarrollo de actividades universitarias, culturales, científicas, de intercambio o de acercamiento a los intereses generales de la sociedad hondureña.
 
 g) Seguir el desarrollo de cualquier actividad que vaya en beneficio o proyección de la UNAH, ya sea por iniciativa propia o en colaboración con entes sociales que tengan intereses similares a los de la UNAH.
 
 h) A que se le proporcione las facilidades tecnológicas, materiales y de recurso humano para el cumplimiento de las tareas encomendadas.
 
-Devengar un salario adecuado a las funciones desempeñadas, responsabilidades y a su jerarquía, de acuerdo a lo establecido en el Manual de Puestos y Salarios.
+i) Devengar un salario adecuado a las funciones desempeñadas, responsabilidades y a su jerarquía, de acuerdo a lo establecido en el Manual de Puestos y Salarios.
 
-SECCIÓN HI PROHIBICIONES
+SECCIÓN III PROHIBICIONES
 
 #### Artículo 29
 
@@ -412,33 +384,31 @@ a) Faltar sin un motivo justo o razonable, a las sesiones o actividades programa
 
 b) Presentarse a las sesiones con frecuentes retrasos; en estado de embriaguez o bajo la influencia de drogas estupefacientes o en cualquiera otra condición análoga o con falta de decoro en su persona.
 
-Portar cualquier clase de armas durante la realización de las actividades de la JDU.
+c) Portar cualquier clase de armas durante la realización de las actividades de la JDU.
 
-Dejar de realizar una comisión o actividad encomendada sin motivo justificado.
+d) Dejar de realizar una comisión o actividad encomendada sin motivo justificado.
 
-Promover suspensiones intempestivas de trabajo en cualquiera de las actividades de la Universidad, sin ningún motivo legal.
+e) Promover suspensiones intempestivas de trabajo en cualquiera de las actividades de la Universidad, sin ningún motivo legal.
 
-Promover en los miembros de la JDU, cualquier suspensión de la actividad que conlleve a la inasistencia a las sesiones u obstaculización de las demás actuaciones de la Junta.
+f) Promover en los miembros de la JDU, cualquier suspensión de la actividad que conlleve a la inasistencia a las sesiones u obstaculización de las demás actuaciones de la Junta.
 
 g) Hacer durante el ejercicio de su cargo en la JDU, propaganda política partidarista.
 
 h) Cometer fraude, deslealtad, o abuso de confianza en las gestiones o servicios que le fueren encomendados, o que perjudiquen a la UNAH, a docentes, trabajadores o a terceros con quienes la UNAH tenga relaciones en razón de su giro.
 
-Incurrir durante el desempeño de su cargo o representación en faltas de deshonestidad y actos de violencia, intimidación, injurias, calumnias o atentar contra las autoridades universitarias; miembros de la Junta o el Consejo Universitario o terceras personas que tengan relación con la UNAH.
+i) Incurrir durante el desempeño de su cargo o representación en faltas de deshonestidad y actos de violencia, intimidación, injurias, calumnias o atentar contra las autoridades universitarias; miembros de la Junta o el Consejo Universitario o terceras personas que tengan relación con la UNAH.
 
-Aceptar o solicitar, directa o indirectamente, cualquier beneficio proveniente de personas naturales o jurídicas que tengan conflictos de intereses con la UNAH.
+j) Aceptar o solicitar, directa o indirectamente, cualquier beneficio proveniente de personas naturales o jurídicas que tengan conflictos de intereses con la UNAH.
 
 Dispensar o iniciar la dispensa del pago de los servicios a particulares o el aporte que deben ofrecer los estudiantes en aplicación del Plan de Arbitrios; la condonación o compensación de deudas, transferir valores de una cuenta a otra, requisitos y otros similares, si no es con autorización previa por escrito de la autoridad competente.
 
-J)
-
-k) 5) Revelar o usar la información recabada en la Junta de Dirección Universitaria o en la UNAH, no autorizada, dentro y fuera del ámbito institucional.
+k) l) Revelar o usar la información recabada en la Junta de Dirección Universitaria o en la UNAH, no autorizada, dentro y fuera del ámbito institucional.
 
 m) Fungir directa o indirectamente como propietario, socio, funcionario, titular, administrador, agente, comisionista distribuidor o representante, por sio a través de un familiar u otra persona que actúe en su nombre, de ningún abastecedor de bienes y servicios si él juega algún rol en la selección de los proveedores o ser consultor o socio de firmas contratadas por la UNAH.
 
-Hostigar o impedir a otros miembros que denuncien legítimamente anomalías en la UNAH.
+n) Hostigar o impedir a otros miembros que denuncien legítimamente anomalías en la UNAH.
 
-Realizar acusaciones falsas o maliciosas; el hacerlo lo sujetará a sanciones disciplinarias o responsabilidades legales ulteriores.
+o) Realizar acusaciones falsas o maliciosas; el hacerlo lo sujetará a sanciones disciplinarias o responsabilidades legales ulteriores.
 
 p) Tener acceso sin autorización a equipos, programas y bases de datos, registros o archivos, alterarlos o interferirlos.
 
@@ -494,10 +464,6 @@ Concluido el debate, se someterá el asunto a votación. Los votos podrán ser a
 
 Quedan prohibidas las abstenciones. De igual manera se prohíbe abandonar el salón de sesiones cuando haya dado inicio a la votación.
 
-No. 34,319 La Gaceta
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 21 DE ABRIL DEL 2017
-
 SECCIÓN II DECISIONES
 
 #### Artículo 38
@@ -528,15 +494,13 @@ ARTÍCULO 42. La Junta de Dirección Universitaria resolverá como se dispone en
 
 ARTÍCULO 43. La Rectoría de conformidad con la Ley Orgánica de la UNAH, es el órgano de ejecución de los acuerdos y resoluciones de la Junta de Dirección Universitaria.
 
-SECCIÓN HI RECONSIDERACIONES
+SECCIÓN III RECONSIDERACIONES
 
 #### Artículo 44
 
 ARTÍCULO 44. Los acuerdos y resoluciones que emita la JDU podrán ser reconsiderados por escrito en la siguiente sesión, antes de la aprobación del Acta.
 
 El Presidente preguntará a los directores claramente si tienen alguna reconsideración. El Director interesado fundamentará su reconsideración para ser analizada y sometida a votación.
-
-JA A.
 
 #### Artículo 45
 
@@ -548,7 +512,7 @@ En caso de ser denegado el recurso, el Secretario de la Junta de Dirección Univ
 
 ARTÍCULO 46. Cuando por la interposición de demanda o recurso presentado ante autoridad judicial o administrativa competente, se suspendiere la aplicación del acuerdo emitido por la JDU, y en definitiva la demanda fuere desestimada, en recurso declarado sin lugar o finalizado con sobreseimiento, la JDU podrá, si así lo estima conveniente, por medio del Abogado General de la UNAH, instar el resarcimiento del daño y del perjuicio causado por el demandante o recurrente.
 
-CAPÍTULO VIH REGIMEN DISCIPLINARIO INTERNO
+CAPÍTULO VIII REGIMEN DISCIPLINARIO INTERNO
 
 #### Artículo 47
 
@@ -568,15 +532,13 @@ CAPÍTULO XI PÉRDIDA DE LA CONDICIÓN DE MIEMBRO DE LA JUNTA
 
 ARTÍCULO 48. Son causas de pérdida de la condición de representante:
 
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 21 DE ABRIL DEL 2017
-
 a) La anulación de nombramiento que le concede el derecho de asiento en la Junta de Dirección Universitaria.
 
 b) La condena con pena firme de inhabilitación absoluta, principal o accesoria, especial o general para desempeñar cargo público dictado por la autoridad competente.
 
 c) Fallecimiento del Director o Directora.
 
-d) Lapérdida de los requisitos generales de elegibilidad establecidos en la legislación correspondiente.
+d) La pérdida de los requisitos generales de elegibilidad establecidos en la legislación correspondiente.
 
 e) La extinción del plazo para el cual fue nombrado o revocatoria del mandato conforme al Reglamento.
 
@@ -584,11 +546,11 @@ f) La expulsión definitiva del miembro por el Consejo Universitario.
 
 g) La renuncia al cargo de Director de la JDU ante el Consejo Universitario.
 
-TÍTULO HI FUNCIONES DE LA JDU
+TÍTULO III FUNCIONES DE LA JDU
 
 CAPÍTULO I FUNCIONES DE AUTORIDAD NOMINADORA
 
-SECCIÓN 1 AUTORIDAD NOMINADORA
+SECCIÓN I AUTORIDAD NOMINADORA
 
 #### Artículo 49
 
@@ -602,11 +564,11 @@ ARTÍCULO 50. Todo nombramiento estará precedido del concurso respectivo. Los n
 
 #### Artículo 51
 
-ARTÍCULO 51. En caso fortuito, derenuncia oremoción del funcionario nombrado se aplicará lo establecido en el No. 34,319 Reglamento General de la Ley Orgánica en su Artículo 19 segundo párrafo.
+ARTÍCULO 51. En caso fortuito, de renuncia o remoción del funcionario nombrado se aplicará lo establecido en el Reglamento General de la Ley Orgánica en su Artículo 19 segundo párrafo.
 
-#### Artículo 32
+#### Artículo 52
 
-ARTÍCULO 32. Las ausencias de los nombrados por la JDU que excedan de una semana serán notificadas a la JDU. La CCG y la Auditoría Interna, deberán presentar su solicitud de permiso directamente a la JDU. En el último año de su periodo, los permisos no podrán exceder de un mes.
+ARTÍCULO 52. Las ausencias de los nombrados por la JDU que excedan de una semana serán notificadas a la JDU. La CCG y la Auditoría Interna, deberán presentar su solicitud de permiso directamente a la JDU. En el último año de su periodo, los permisos no podrán exceder de un mes.
 
 En estos casos, serán sustituidos por el tiempo que dure el permiso de conformidad a lo que establece la Ley.
 
@@ -636,13 +598,7 @@ Al entrar en vigencia o eficacia la ley o el acuerdo suprimiendo el órgano, la 
 
 ARTÍCULO 57. Cuando se incurra en alguna de las faltas que señala la LOUNAH y este reglamento, el funcionario nombrado por la JDU, será despedido mediante el procedimiento disciplinario que se regula en este reglamento.
 
-A. ML
-
-No. 34,319 La Gaceta
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 21 DE ABRIL DEL 2017
-
-SECCIÓN HI FALTAS
+SECCIÓN III FALTAS
 
 #### Artículo 58
 
@@ -650,7 +606,7 @@ ARTÍCULO 58. Las faltas en que incurren los funcionarios nombrados por la JDU e
 
 #### Artículo 59
 
-ARTÍCULO 59. Las faltas por las que se podrá sancionar alos funcionarios señalados en el artículo anterior, se tipifican como menos graves y graves.
+ARTÍCULO 59. Las faltas por las que se podrá sancionar a los funcionarios señalados en el artículo anterior, se tipifican como menos graves y graves.
 
 #### Artículo 60
 
@@ -686,8 +642,6 @@ c) Ausencia sin destino conocido por más de sesenta
 
 d) Inhabilitación por quiebra fraudulenta.
 
-A A.
-
 e) Aceptación de un cargo público remunerado.
 
 f) Abandono del cargo por más de tres (3) días en el término de un mes, sin causa justificada.
@@ -696,13 +650,13 @@ g) Negarse a cumplir órdenes legales emitidas por los órganos superiores, sin 
 
 h) Haber incurrido en actos ilegales, inmorales o antiéticos, debidamente comprobados.
 
-\1) Por incumplimientos grave de la planificación y ejecución presupuestaria sin la debida justificación.
+i) Por incumplimientos grave de la planificación y ejecución presupuestaria sin la debida justificación.
 
-J) Negarse a la supervisión sobre transparencia y rendición de cuentas y/o no enviar los informes respectivos durante el año fiscal que corresponda; y,
+j) Negarse a la supervisión sobre transparencia y rendición de cuentas y/o no enviar los informes respectivos durante el año fiscal que corresponda; y,
 
 k) Las demás previstas en la LOUNAH, en otras normativas de la UNAH y del país.
 
-SECCIÓN HI PROCEDIMIENTO DISCIPLINARIO
+SECCIÓN III PROCEDIMIENTO DISCIPLINARIO
 
 #### Artículo 62
 
@@ -721,8 +675,6 @@ ARTÍCULO 64. La JDU procederá de oficio ante la unidad competente para que se 
 ARTÍCULO 65. levantado por la JDU, apoyada de los órganos competentes y El expediente disciplinario será de aquellos a los que solicite intervención.
 
 Se iniciará este expediente, con la decisión de la JDU de instruir el procedimiento. En el proveído que emita debe indicar si se inicia de oficio o a instancia de parte y ordenar que los antecedentes y evidencias se incorporen al expediente.
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 21 DE ABRIL DEL 2017
 
 #### Artículo 66
 
@@ -758,23 +710,19 @@ ARTÍCULO 70. Cuando se tratare de faltas graves, la sanción consistirá en el 
 
 Si a consecuencia de la falta cometida por el funcionario, se irrogaren daños y perjuicios económicos a la UNAH, la JDU instruirá a las autoridades por escrito para que procedan a reclamarle judicialmente los mismos.
 
-No. 34,319
+CAPÍTULO II FUNCIONES DE DIRECCIÓN
 
-CAPÍTULO Il
-
-FUNCIONES DE DIRECCIÓN
-
-SECCIÓN 1 REGLAS GENERALES
+SECCIÓN I REGLAS GENERALES
 
 #### Artículo 71
 
 ARTÍCULO 71. En su condición de órgano administrativo principal de la UNAH, a la JDU le corresponde la planificación, organización, control administrativo y seguimiento de los resultados operativos de la UNAH.
 
-Lo anterior se entiende, como la responsabilidad de diseñar, definir y proponer las políticas dela UNA H enrelación con la dirección, coordinación, ejecución, supervisión, control y evaluación de la organización, funcionamiento, transparencia, rendición de cuentas, procesos de negociación de cooperación externa e interna y de compromisos financieros, establecer la organización y reestructuración interna, calidad de los servicios universitarios, programas de autogestión, uso de los espacios físicos de la UNAH y demás que señale la LOUNAH y los reglamentos internos.
+Lo anterior se entiende, como la responsabilidad de diseñar, definir y proponer las políticas de la UNA H en relación con la dirección, coordinación, ejecución, supervisión, control y evaluación de la organización, funcionamiento, transparencia, rendición de cuentas, procesos de negociación de cooperación externa e interna y de compromisos financieros, establecer la organización y reestructuración interna, calidad de los servicios universitarios, programas de autogestión, uso de los espacios físicos de la UNAH y demás que señale la LOUNAH y los reglamentos internos.
 
 #### Artículo 72
 
-ARTÍCULO 72. La JDU vigilará que el diseño, aprobación y aplicación de las normas académicas y los servicios académicos prestados por la UNAH sean estrictamentelaicos yrespondanalrequerimiento de contribuir a la transformación de la sociedad hondureña, mediante la investigación científica, humanística y tecnológica, la difusión general de la cultura y el estudio crítico de los problemas sociales, apegándose a los principios de la democracia, a los sentimientos hondureñistas, principios y tendencias del mundo científico contemporáneo y vinculándose con las metas y objetivos del proceso de desarrollo económico y social del país.
+ARTÍCULO 72. La JDU vigilará que el diseño, aprobación y aplicación de las normas académicas y los servicios académicos prestados por la UNAH sean estrictamente laicos y respondan al requerimiento de contribuir a la transformación de la sociedad hondureña, mediante la investigación científica, humanística y tecnológica, la difusión general de la cultura y el estudio crítico de los problemas sociales, apegándose a los principios de la democracia, a los sentimientos hondureñistas, principios y tendencias del mundo científico contemporáneo y vinculándose con las metas y objetivos del proceso de desarrollo económico y social del país.
 
 #### Artículo 73
 
@@ -784,7 +732,7 @@ SECCIÓN II FUNCIONES DE ORGANIZACIÓN INTERNA
 
 #### Artículo 74
 
-ARTÍCULO 74. Para la creación, modificación y supresión de unidades universitarias y campos del conocimiento, A. ME No. 34,319 La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 21 DE ABRIL DEL 2017 la Junta de Dirección Universitaria, presentará al Consejo Universitario dictamen, que tomará en cuenta:
+ARTÍCULO 74. Para la creación, modificación y supresión de unidades universitarias y campos del conocimiento, la Junta de Dirección Universitaria, presentará al Consejo Universitario dictamen, que tomará en cuenta:
 
 1. La solicitud de mérito recibida por la Secretaría, será conocida en la sesión plenaria ordinaria de la JDU y la Presidencia la trasladará a la Comisión de Asuntos Académicos, Programáticos y de Recursos Materiales de la JDU, que conoce y analiza la solicitud en mención con los documentos que la acompañan.
 
@@ -794,7 +742,7 @@ ARTÍCULO 74. Para la creación, modificación y supresión de unidades universi
 
 4. La opinión razonada de la Secretaría Ejecutiva de Administración y Finanzas,
 
-5. Oíral respectivo Decano, Director, Jefe de Departamento o Coordinador de Carrera, previa aprobación de la Resolución o Acuerdo,
+5. Oír al respectivo Decano, Director, Jefe de Departamento o Coordinador de Carrera, previa aprobación de la Resolución o Acuerdo,
 
 6. Cualquier otro que sea necesario de la Unidad Técnica competente, escuchando previamente, de manera obligatoria a la unidad proponente.
 
@@ -808,7 +756,7 @@ ARTÍCULO 75. La Junta de Dirección Universitaria como órgano responsable de l
 
 ARTÍCULO 76. La JDU, para aprobar una estructura organizativa interna de una unidad académica-administrativa 14 EM requiere se acompañe a la solicitud de aprobación de los documentos originales y en digital siguientes:
 
-l. La solicitud de mérito recibida por la Secretaría, será conocida en la sesión plenaria ordinaria de la JDU y la Presidencia la trasladará a la Comisión de Asuntos Académicos, Programáticos y de Recursos Materiales de la JDU, que en coordinación con la Comisión de Asuntos Financieros Económicos, Administrativos y de Presupuesto; que conoce y analiza la solicitud en mención con los documentos que la acompañan.
+1. La solicitud de mérito recibida por la Secretaría, será conocida en la sesión plenaria ordinaria de la JDU y la Presidencia la trasladará a la Comisión de Asuntos Académicos, Programáticos y de Recursos Materiales de la JDU, que en coordinación con la Comisión de Asuntos Financieros Económicos, Administrativos y de Presupuesto; que conoce y analiza la solicitud en mención con los documentos que la acompañan.
 
 2. Opinión razonada de la Secretaría Ejecutiva de Administración y Finanzas que certifique que la propuesta de estructura organizativa, cuenta con el soporte económico o recursos para su funcionamiento, incluyendo el objeto del gasto de donde se obtendrán los recursos conforme a las Normas Generales de Ejecución y Evaluación del Presupuesto General de Ingresos y Egresos de la UNAH y de conformidad con la Ley Orgánica de la UNAH.
 
@@ -822,11 +770,11 @@ l. La solicitud de mérito recibida por la Secretaría, será conocida en la ses
 
 ARTÍCULO 77. La Junta de Dirección Universitaria para la elaboración del Plan de Arbitrios, que aprobará el Consejo Universitario, seguirá los principios y criterios que establezca el Consejo Universitario.
 
-SECCIÓN HI FUNCIONES DE PLANIFICACIÓN Y PRESUPUESTO
+SECCIÓN III FUNCIONES DE PLANIFICACIÓN Y PRESUPUESTO
 
 #### Artículo 78
 
-ARTÍCULO 78. La JDU, en coordinación con la Rectoría, nombrará una comision de seguimiento, para REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 21 DE ABRIL DEL 2017 corroborar que la asignacion constitucional asignada a la UNAH no sea menor al 6% del presupuesto del Estado.
+ARTÍCULO 78. La JDU, en coordinación con la Rectoría, nombrará una comision de seguimiento, para corroborar que la asignacion constitucional asignada a la UNAH no sea menor al 6% del presupuesto del Estado.
 
 Asimismo, instruirá anualmente a las unidades ejecutoras de la UNAH para que elaboren el POA-Presupuesto en tiempo y forma.
 
@@ -846,7 +794,7 @@ ARTÍCULO 80. La JDU en coordinación con la Rectoría, en cumplimiento a las bu
 
 #### Artículo 81
 
-ARTÍCULO 81. El presupuesto se elaborará siguiendo los criterios, reglas, técnicas y estructura establecidos por los órganos competentes de la UNAH, con apego a las leyes No. 34,319 vigentes que regulan la materia, lo que será garantizado por la Comisión de Control de Gestión.
+ARTÍCULO 81. El presupuesto se elaborará siguiendo los criterios, reglas, técnicas y estructura establecidos por los órganos competentes de la UNAH, con apego a las leyes vigentes que regulan la materia, lo que será garantizado por la Comisión de Control de Gestión.
 
 #### Artículo 82
 
@@ -868,7 +816,9 @@ ARTÍCULO 83. Los titulares de las unidades ejecutoras que tengan retrasos sin j
 
 ARTÍCULO 86. Aprobado por el CU, el POAPresupuesto será remitido a las instancias universitarias para su ejecución.
 
-ARTÍCULO $87. La JDU vigilará que el Plan Operativo Anual, sea remitido al Poder Ejecutivo con apego a lo dispuesto en la Constitución de la República, la Ley General de la Administración Pública y la Ley Orgánica del Presupuesto.
+#### Artículo 87
+
+ARTÍCULO 87. La JDU vigilará que el Plan Operativo Anual, sea remitido al Poder Ejecutivo con apego a lo dispuesto en la Constitución de la República, la Ley General de la Administración Pública y la Ley Orgánica del Presupuesto.
 
 Igualmente, el presupuesto, debidamente desglosado, será remitido al Poder Legislativo, por medio de la Secretaría de Estado en el Despacho de Finanzas, dentro de los primeros quince (15) días del mes de septiembre.
 
@@ -876,7 +826,7 @@ SECCIÓN IV FUNCIONES SOBRE LA EVALUACIÓN DE RESULTADOS
 
 #### Artículo 88
 
-ARTÍCULO 88. La CCG, una vez recibido el POAPresupuesto aprobado por el Consejo Universitario, en el marco de las atribuciones conferidas en la LOUNAH, A. ME No. 34,319 La Gaceta REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 21 DE ABRIL DEL 2017 vigilará que se cumpla estrictamente la ejecución del POAPresupuesto aprobado a las unidades ejecutoras y remitirá informes a la JDU, que deberán contener los resultados de la gestión administrativa-financiera universitaria que incluya lo siguiente:
+ARTÍCULO 88. La CCG, una vez recibido el POAPresupuesto aprobado por el Consejo Universitario, en el marco de las atribuciones conferidas en la LOUNAH, vigilará que se cumpla estrictamente la ejecución del POAPresupuesto aprobado a las unidades ejecutoras y remitirá informes a la JDU, que deberán contener los resultados de la gestión administrativa-financiera universitaria que incluya lo siguiente:
 
 a) Las actividades realizadas durante el período del informe, clasificadas por programas y proyectos en función del tiempo requerido para su ejecución;
 
@@ -904,7 +854,7 @@ ARTÍCULO 91. La JDU elaborará e implementará los lineamientos de los informes
 
 #### Artículo 92
 
-ARTÍCULO 92. La evaluación de la ejecución de resultados trimestrales de las unidades ejecutoras, se aprobará con una calificación mínima de ochenta por ciento (80%). Cuando la unidad obtenga una calificación menor a este porcentaje, la JDU llamará para proponer de manera 16 Hom coordinada un proceso de plan de mejora, enfocado a redireccionar los objetivos, las actividades y los recursos en función de las metas establecidas en su POA -Presupuesto.
+ARTÍCULO 92. La evaluación de la ejecución de resultados trimestrales de las unidades ejecutoras, se aprobará con una calificación mínima de ochenta por ciento (80%). Cuando la unidad obtenga una calificación menor a este porcentaje, la JDU llamará para proponer de manera coordinada un proceso de plan de mejora, enfocado a redireccionar los objetivos, las actividades y los recursos en función de las metas establecidas en su POA -Presupuesto.
 
 Si al finalizar el año, la calificación no supera el noventa por ciento (90%), para los titulares responsables de los órganos evaluados, constituye falta menos grave y podrá ser sujeto de sanción como prescribe este Reglamento.
 
@@ -931,8 +881,6 @@ a) Por racionalidad, la capacidad de utilizar Óptimamente los recursos disponib
 b) Por productividad, la relación entre los resultados obtenidos y el tiempo y los recursos utilizados para obtenerlos.
 
 c) Por eficiencia, la idoneidad de optar, entre varios medios igualmente idóneos, por aquellos que menores costos generen y que aseguren la realización práctica del efecto que se persigue;
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 21 DE ABRIL DEL 2017
 
 d) Por legalidad, el deber de ejercer ineludiblemente las competencias que expresamente confiere la ley, apegándose estrictamente a lo que ésta disponga;
 
@@ -968,7 +916,7 @@ e) Los programas de autogestión de universitarias.
 
 ARTÍCULO 101. De la supervisión practicada durante el año fiscal respectivo, la JDU establecerá categorías de transparencia y rendición de cuentas que serán reconocidas anualmente a los órganos, cuyos titulares nombre la JDU.
 
-No. 34,319 Para ubicar estos órganos en las diferentes categorías, la JDU se auxiliará de la Comisión de Control de Gestión y de Auditoría Interna y de las auditorías externas, utilizando los informes que éstos provean.
+Para ubicar estos órganos en las diferentes categorías, la JDU se auxiliará de la Comisión de Control de Gestión y de Auditoría Interna y de las auditorías externas, utilizando los informes que éstos provean.
 
 Realizada la adjudicación de categorías, se hará de conocimiento público.
 
@@ -998,12 +946,6 @@ ARTÍCULO 106. La información a que se refiere esta Sección y el Artículo 50 
 
 ARTÍCULO 107. La JDU, por medio de la Comisión de Control de Gestión, elaborará los siguientes informes:
 
-A. HJY
-
-No. 34,319 La Gaceta
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 21 DE ABRIL DEL 2017
-
 a) Un informe detallado de los resultados líquidos de las actividades financieras de su ejercicio económico anterior; y,
 
 b) Un informe sobre el progreso físico y financiero de todos los programas y proyectos en ejecución.
@@ -1014,7 +956,7 @@ Estos informes, una vez de conocimiento de la Junta de Dirección Universitaria,
 
 ARTÍCULO 108. Para la elaboración del Plan de Arbitrios, la JDU seguirá los principios y criterios del Consejo Universitario, previstos en el Artículo 28, literal g), del Reglamento General de la LOUNAH, tomando en cuenta las propuestas técnicas presentadas por la Comisión de Control de Gestión.
 
-CAPÍTULO HI EJERCICIO DE LA POTESTAD REGLAMENTARIA
+CAPÍTULO III EJERCICIO DE LA POTESTAD REGLAMENTARIA
 
 #### Artículo 109
 
@@ -1058,8 +1000,6 @@ ARTÍCULO 115. Los reglamentos emitidos por la JDU se aprobarán con el voto fav
 
 La derogación de un reglamento se aprobará mediante dos debates y con el voto favorable de las dos terceras (2/3) partes del total de los miembros de la JDU; en el caso de las reformas o ampliación se requerirá el voto favorable de las dos terceras (2/3) partes del total de sus miembros, en un solo debate.
 
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 21 DE ABRIL DEL 2017
-
 #### Artículo 116
 
 ARTÍCULO 116. Los reglamentos emitidos por la JDU entrarán en vigencia a partir de su publicación en el Diario Oficial La Gaceta, salvo que, en el acuerdo de su emisión, se estableciera otro plazo.
@@ -1082,15 +1022,13 @@ ARTÍCULO 118. Cuando un órgano no resuelva las peticiones sometidas a su conoc
 
 Para que proceda la solicitud, debe acreditarse que el escrito de petición fue admitido y que no se ha proferido la resolución definitiva, pese al transcurso del plazo legal para dictarla, salvo que el órgano inferior hubiere dictado oportunamente providencia declarando que por causas excepcionales debidamente justificadas y consignadas en dicha providencia, no se ha emitido. Para resolver la petición no importará la etapa en que se encuentre el procedimiento.
 
-La JDU decidirá sobre la admisión de la petición y consecuentemente la comunicará al órgano inferior. Si No. 34,319 procediera la peticion, la JDU ordenará al organo inferior que se abstenga inmediatamente de seguir el procedimiento y que eleve el expediente a la JDU.
+La JDU decidirá sobre la admisión de la petición y consecuentemente la comunicará al órgano inferior. Si procediera la peticion, la JDU ordenará al organo inferior que se abstenga inmediatamente de seguir el procedimiento y que eleve el expediente a la JDU.
 
 La JDU continuará con el procedimiento en la etapa en que se encuentre el mismo. En ningún caso, podrá retroceder a la etapa inicial del procedimiento. Sin embargo, podrá anularse lo actuado, de oficio o a instancia de parte, cuando los supuestos de nulidad fuesen de los que reconoce el Artículo 34 de la Ley de Procedimiento Administrativo, pero apegándose a lo dispuesto en este reglamento.
 
 Las resoluciones emitidas en estos casos, serán imputables directamente a la JDU y contra ésta sólo procederá el recurso de reposición.
 
-SECCIÓN Il
-
-RECURSOS
+SECCIÓN II RECURSOS
 
 #### Artículo 119
 
@@ -1115,10 +1053,6 @@ b) En razones vinculadas a la oportunidad o conveniencia del acto impugnado, cua
 #### Artículo 122
 
 ARTÍCULO 122. Para los efectos de la letra a), del artículo anterior, se entenderá lo siguiente:
-
-No. 34,319 La Gaceta
-
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 21 DE ABRIL DEL 2017
 
 a) Por exceso de poder: la alteración de los hechos, la falta de conexión lógica entre la motivación y la parte dispositiva del acto, la contradicción no justificada del acto con otro anteriormente dictado y cualquier otro vicio inherente al objeto o contenido del acto; y,
 
@@ -1146,8 +1080,6 @@ b) Confirmar, reformar o derogar, total o parcialmente, el acto de carácter gen
 
 Cuando se confirme, reforme o derogue, total o parcialmente, un acto de carácter general, la resolución emitida entrará en vigencia después de la notificación al interesado.
 
-UN A.
-
 #### Artículo 126
 
 ARTÍCULO 126. Las resoluciones por las cuales se concluya el procedimiento del recurso, agotarán la vía administrativa.
@@ -1172,7 +1104,7 @@ ARTÍCULO 129. Los conflictos que se susciten entre los órganos cuyo nombramien
 
 a) El que se considere competente de conocer un expediente que actualmente conozca otro órgano, lo hará saber así a la JDU y ésta despues de su análisis, si lo considera pertinente, ordenará que se remita el expediente a la instancia que corresponda y, dentro de los diez días siguientes a la recepción oficial del mismo, el órgano competente resolverá lo que en derecho corresponda.
 
-b) El que se considere incompetente para conocer de un expediente incoado en su respectiva Instancia, dictará providencia elevando a la JDU el expediente y el respectivo informe, sustentando su posición, REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 21 DE ABRIL DEL 2017 dentro de los tres (3) días siguientes a la emisión de la providencia.
+b) El que se considere incompetente para conocer de un expediente incoado en su respectiva Instancia, dictará providencia elevando a la JDU el expediente y el respectivo informe, sustentando su posición, dentro de los tres (3) días siguientes a la emisión de la providencia.
 
 La JDU resolverá dentro de los ocho (8) días siguientes a la recepción oficial del expediente.
 
@@ -1202,7 +1134,7 @@ CAPÍTULO I DISPOSICIONES FINALES
 
 #### Artículo 134
 
-ARTÍCULO 134. Los programas de autogestión de las unidades de la UNAH y el uso de los espacios físicos No. 34,319 y ambientales en los campus universitarios, serán objeto de reglamentos especiales.
+ARTÍCULO 134. Los programas de autogestión de las unidades de la UNAH y el uso de los espacios físicos y ambientales en los campus universitarios, serán objeto de reglamentos especiales.
 
 #### Artículo 135
 
@@ -1228,55 +1160,7 @@ Y MANDA: Que la Secretaría de la Junta de Dirección Universitaria transcriba e
 
 Y para su publicación en el Diario Oficial “La Gaceta”, se extiende la presente CERTIFICACIÓN en Tegucigalpa, municipio del Distrito Central, Ciudad Universitaria “José Trinidad Reyes”, a los siete días de mes de abril de dos mil diecisiete.
 
-Licenciado José Manuel Torres Calderón Director Secretario Junta de Dirección Universitaria REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 21 DE ABRIL DEL 2017 No. 34,319 Aviso de Licitación Pública Internacional República de Honduras EMPRESA NACIONAL PORTUARIA "ARRENDAMIENTO DE DOS (2) EMBARCACIONES MARINAS TIPO REMOLCADOR PARA LOS SERVICIOS DE ATRAQUE Y DESATRAQUE DE BUQUES EN PUERTO CORTÉS, OMOA Y TELA”.
-
-LPI-01/2017
-
-1. La Empresa Nacional Portuaria (ENP) invita a las empresas interesadas en participar en la Licitación Pública Internacional No. 01/2017 a presentar ofertas selladas para el "ARRENDAMIENTO DE DOS EMBARCACIONES MARINAS TIPO REMOLCADOR PARA EL SERVICIO DE ATRAQUE Y DESATRAQUE DE BUQUES EN PUERTO CORTES, OMOA Y TELA"
-
-2. El financiamiento para la realización del presente proceso proviene exclusivamente de fondos propios de la ENP.
-
-3. La licitación se efectuará conforme a los procedimientos de Licitación Pública Internacional (LPI) establecidos en la Ley de Contratación del Estado y su Reglamento.
-
-4. Los interesados podrán adquirir los documentos de la presente licitación, mediante solicitud escrita en la Unidad de Adquisiciones, ubicada en el Edificio Administrativo de la Empresa Nacional Portuaria en Puerto Cortés o en la Oficina de Enlace en el tercer piso del edificio El Faro, una cuadra antes de Hospital Medical Center, colonia Las Minitas, Tegucigalpa, M.D.C., de lunes a viernes de 7:00 A.M. a 4:00 P.M. y viernes de 7:00 A.M. a 3:00 P.M., previo pago de L.1,000.00 (UN MIL LEMPIRAS EXACTOS), no reembolsables. Los documentos de la licitación también podrán ser examinados en el Sistema de Información de Contratación y Adquisiciones del Estado de Honduras, "HonduCompras", (www.honducompras.gob.hn), Sin embargo, únicamente se aceptarán ofertas de los interesados que hayan adquirido el documento base.
-
-5. Las ofertas deberán presentarse en la siguiente dirección: Sala de Juntas de la Gerencia General de la Empresa Nacional Portuaria, en San Pedro Sula, 4 nivel del edificio Banco del País, 1 calle, 8 avenida, Barrio El Benque, departamento de Cortés, a más tardar el 30 de mayo de 2017 a la 9:00 A.M., Las ofertas que se reciban fuera de plazo serán rechazadas.
-
-Seguidamente las ofertas se abrirán en presencia de los representantes de los Oferentes que deseen asistir en la dirección indicada. Todas las ofertas deberán estar acompañadas de una Garantía de Mantenimiento de la Oferta por un porcentaje equivalente al 2% de la oferta presentada.
-
-Puerto Cortés, departamento de Cortés, 07 de abril de 2017.
-
-ING. LEO YAMIR V. CASTELLÓN HIREZI
-
-Gerente General 21 A. 2017 2 Aviso de Licitación Pública Nacional República de Honduras EMPRESA NACIONAL PORTUARIA LICITACIÓN PÚBLICA NACIONAL No. 03/2017, PARA EL "SUMINISTRO E INSTALACIÓN DE DEFENSAS EN DOLPHIN DE ATRAQUE DEL MUELLE 1-A (MELAZA) Y MUELLE DE CABOTAJE DE PUERTO CORTÉS" La Empresa Nacional Portuaria (ENP) invita a las empresas interesadas en participar en la Licitación Pública Nacional (LPN) No. 03/2017 a presentar ofertas selladas para el “SUMINISTRO DE INSTALACIÓN DE DEFENSAS EN DOLPHIN DE ATRAQUE DEL MUELLE 1-A (MELAZA) Y MUELLE DE CABOTAJE DE PUERTO CORTÉS”.
-
-El financiamiento para la realización del presente proceso proviene exclusivamente de fondos propios de la ENP.
-
-La licitación se efectuará conforme a los procedimientos de Licitación Pública Nacional (LPN) establecidos en la Ley de Contratación del Estado y su Reglamento.
-
-Los interesados podrán adquirir los documentos de la presente licitación, mediante solicitud escrita en la Unidad de Adquisiciones, ubicada en el Edificio Administrativo de la Empresa Nacional Portuaria en Puerto Cortés o en la Oficina de Enlace en el tercer piso del edificio El Faro, una cuadra antes de Hospital Medical Center, colonia Las Minitas, Tegucigalpa, M.D.C., previo pago de L.1,000.00 (Un mil Lempiras exactos), de 7:00 A.M. a 4.00 P.M., de lunes a jueves y viernes de 7 A.M. 3.00 P.M. Los documentos de la licitación también podrán ser además examinados en el Sistema Nacional de Compras y Contrataciones “HonduCompras”, (www.honducompras.gob.hn).
-
-Las ofertas deberán presentarse en la siguiente dirección: Sala de Juntas de la Gerencia General de la Empresa Nacional Portuaria, en San Pedro Sula, 4 nivel del edificio Banco del País, 1 calle, 8 avenida, Barrio El Benque, departamento de Cortés, a más tardar el 30 de mayo de 2017 a la 1:00 P.M., las ofertas que se reciban fuera de plazo serán rechazadas.
-
-Seguidamente las ofertas se abrirán en presencia de los representantes de los oferentes que desean asistir en la dirección, fecha y hora arriba indicada. Todas las ofertas deberán estar acompañadas una garantía de mantenimiento por un porcentaje igual o mayor al 2% de la oferta económica presentada.
-
-Únicamente se aceptarán ofertas de las empresas que hayan adquirido el documento de la presente licitación.
-
-5. Puerto Cortés, departamento de Cortés, 07 de abril de 2017 ING. LEO YAMIR V. CASTELLON HIREZI GERENTE GENERAL 21 A. 2017 o AM Aviso de Licitación Pública República de Honduras EMPRESA NACIONAL PORTUARIA “REHABILITACIÓN DE TECHO DEL EDIFICIO DE LA SUPERINTENDENCIA DE PUERTO CASTILLA” LPN. No. 04/2017 La Empresa Nacional Portuaria, invita a las empresas debidamente precalificadas en el ramo de Edificación y Obras Civiles, interesadas en participar en la Licitación Pública Nacional No. 04/2017 a presentar ofertas selladas para el Proyecto “Rehabilitación de Techo del Edificio de la Superintendencia de Puerto Castilla”.
-
-El financiamiento para la realización del presente proceso proviene exclusivamente de fondos propios de la ENP.
-
-La licitación se efectuará conforme a los procedimientos de Licitación Pública Nacional (LPN). establecidos en la Ley de Contratación del Estado y su Reglamento.
-
-Los interesados podrán adquirir los documentos de la presente licitación, mediante solicitud escrita en la Unidad de Adquisiciones, ubicada en el Edificio Administrativo de la Empresa Nacional Portuaria en Puerto Cortés o en las Oficinas de Enlace en el tercer piso del edificio El Faro, una cuadra antes del Hospital Medical Center, colonia Las Minitas, Tegucigalpa, M.D.C., a partir de la fecha y en horario de 7:00 A.M. a 4:00 P.M., de lunes a jueves y el día viernes de 7:00 A.M. a 3:00 P.M., previo pago de L.1,000.00 (UN MIL LEMPIRAS EXACTOS), no reembolsables. Los documentos de la licitación también podrán ser examinados en el Sistema de Información de Contratación y Adquisiciones del Estado de Honduras, “Honducompras”, (www.honducompras.gob.hn).
-
-Los participantes deberán realizar una visita al sitio del proyecto, siendo el punto de reunión las oficinas de la Superintendencia de la E.N.P. en el Puerto Castilla, el día 5 de mayo de 2017, a las 10:00 A.M.
-
-Las ofertas deberán presentarse en la siguiente dirección: Sala de Juntas de Licitaciones de la Empresa Nacional Portuaria, ubicadas en el cuarto nivel del edificio Banco del País, en Primera calle, 8 Avenida, Barrio El Benque, San Pedro Sula, departamento de Cortés, a más tardar el día 18 de mayo de 2017, a las 10:00 A.M. Las ofertas que se reciban fuera de plazo serán rechazadas, seguidamente al acto de Recepción, las ofertas se abrirán en presencia de los representantes de los Oferentes que deseen asistir en la dirección indicada. Todas las ofertas deberán estar acompañadas de una Garantía y/o Fianza de Mantenimiento de la oferta por un monto equivalente al dos por ciento (2%).
-
-Únicamente se aceptarán ofertas de las empresas que hayan adquirido el documento de la presente licitación.
-
-Puerto Cortés, departamento de Cortés, 07 de abril de 2017 ING. LEO YAMIR CASTELLÓN HIREZI Gerente General 21 A. 2017 2
+Licenciado José Manuel Torres Calderón Director Secretario Junta de Dirección Universitaria
 
 ## Fuente
 

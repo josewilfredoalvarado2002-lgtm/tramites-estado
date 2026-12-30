@@ -20,7 +20,7 @@ from . import nombres as N
 from . import reparar as R
 from . import texto as T
 from .listado import MESES, parsear_ediciones, tamano_mb, url_mes
-from .portada import identidad_documento, paginas_documento
+from .portada import identidad_documento, ordenar, paginas_documento, solo_encabezado
 from .sonda import pedir
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -58,6 +58,16 @@ def borrar_anteriores(previo, nuevas):
         ruta = os.path.join(RAIZ, *rel.split("/"))
         if rel.startswith(T.CARPETA + "/") and ".." not in rel and os.path.isfile(ruta):
             os.remove(ruta)
+
+
+def enlace_anotado(previo):
+    """El url_pdf que trae la nota ya escrita de la edición: el puente reconoce por él la nota de la bóveda."""
+    try:
+        with open(os.path.join(RAIZ, *previo["ruta"].split("/")), encoding="utf-8") as f:
+            m = re.search(r'^url_pdf: "(.*)"$', f.read(), re.M)
+        return m.group(1) if m else None
+    except (TypeError, KeyError, OSError):
+        return None
 
 
 def ediciones_del_mes(anio, mes):
@@ -98,15 +108,18 @@ def identificar(ed, impresa, hechas):
     return nueva, {"impresa": impresa}, True
 
 
-def armar(ed, paginas, impresa, sin_texto, cfg, hoy, hechas):
+def armar(ed, paginas, impresa, sin_texto, cfg, hoy, hechas, imagenes=()):
     """Notas de una edición: ({ruta: contenido}, ruta de la edición, registro)."""
     ed, reg, confirmada = identificar(ed, impresa, hechas)
-    renglones, resumen = T.limpiar_paginas(paginas)
+    renglones, resumen = T.limpiar_paginas(paginas, imagenes)
     actos = [] if "pdf_de_otra" in reg else T.separar_actos(renglones, ed.get("sumario"))
     avisos = T.alertas(ed, actos, sin_texto, confirmada)
     if "pdf_de_otra" in reg:
         avisos = [f"el enlace del portal abre el PDF de la edición {impresa['numero']} del {impresa['fecha']}"]
     detalle = [ed["cotejo_detalle"]] if ed.get("cotejo_detalle") else []
+    frase = T.avisar_imagenes(actos, resumen.get("en_imagen"))
+    if frase:
+        detalle.append(frase + ".")
     if avisos:
         detalle.append("Pendiente: " + "; ".join(avisos) + ".")
     ed = {**ed, "cotejo": "pendiente" if avisos else ed.get("cotejo") or "sin alertas", "cotejo_detalle": " ".join(detalle)}
@@ -124,6 +137,17 @@ def armar(ed, paginas, impresa, sin_texto, cfg, hoy, hechas):
     return notas, ruta_ed, reg
 
 
+def bajar(ed, limite_mb):
+    """(edición, PDF). En algunas ediciones el botón «Descarga» pide iniciar sesión y responde con esa página en vez del
+    PDF, pero el botón «Ver», abierto a cualquier visitante, sí lo entrega: entonces la nota enlaza ese."""
+    for enlace in (ed["descarga"], ed.get("ver")):
+        if enlace:
+            pdf = pedir(enlace, binario=True, limite_mb=limite_mb)
+            if pdf[:1024].lstrip().startswith(b"%PDF"):
+                return {**ed, "descarga": enlace}, pdf
+    raise ValueError("el portal no entregó un PDF")
+
+
 def procesar(ed, cfg, hoy, previo=None, hechas=None):
     """Devuelve el registro de la edición para el estado."""
     reg = {"fecha": ed["fecha"], "tamano": ed["tamano"]}
@@ -134,16 +158,20 @@ def procesar(ed, cfg, hoy, previo=None, hechas=None):
         import pymupdf as fitz
     except ImportError:
         import fitz
-    pdf = pedir(ed["descarga"], binario=True, limite_mb=cfg["max_mb"] + 10)
+    ed, pdf = bajar(ed, cfg["max_mb"] + 10)
     doc = fitz.open(stream=pdf, filetype="pdf")
+    ordenar(doc)
     paginas = paginas_documento(doc)
     sin_texto = sum(1 for x in paginas if len(x.strip()) < 50)
-    notas, _, datos = armar(ed, paginas, identidad_documento(doc), sin_texto, cfg, hoy, hechas or {})
+    notas, _, datos = armar(ed, paginas, identidad_documento(doc), sin_texto, cfg, hoy, hechas or {}, solo_encabezado(doc))
+    url = enlace_anotado(previo)
     for ruta, contenido in notas.items():
         escribir(ruta, contenido)
     borrar_anteriores(previo or {}, datos["notas"])
     if (previo or {}).get("ruta") not in (None, datos["ruta"]):
         datos["ruta_previa"] = previo["ruta"]   # la quita nombres.py, que le pone el tema a la nueva
+        if url and url != ed["descarga"]:
+            datos["url_previa"] = url
     return {**reg, **datos}
 
 

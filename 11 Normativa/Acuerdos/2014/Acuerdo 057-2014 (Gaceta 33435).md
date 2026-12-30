@@ -10,7 +10,7 @@ gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33435 (2014-05-24) - Renuncias 
 paginas: "A. 2 - 4"
 sumario: "Acuerdo Número 057-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140524-33435/download"
-extraido: "2026-12-28"
+extraido: "2026-12-30"
 huella: "f3104d0f47f564ea"
 aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---

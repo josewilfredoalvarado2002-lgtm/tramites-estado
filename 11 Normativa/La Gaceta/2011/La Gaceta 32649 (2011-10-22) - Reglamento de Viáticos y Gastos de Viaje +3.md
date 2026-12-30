@@ -7,10 +7,10 @@ paginas_seccion_b: 0
 actos: 4
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111022-32649/download"
 url_detalle: "https://enag.gob.hn/index.php/gaceta-digital/2011/octubre/20111022-32649"
-extraido: "2026-12-28"
-cotejo: "pendiente"
-cotejo_detalle: "Texto corregido según el PDF: 4 notas de acto, 366 palabras recuperadas. Pendiente: 1 páginas del PDF son imagen y su texto viene de reconocimiento óptico."
-cotejo_fecha: "2026-12-28"
+extraido: "2026-12-30"
+cotejo: "corregida"
+cotejo_detalle: "1 páginas del PDF son imagen y su texto viene de reconocimiento óptico. Texto corregido según el PDF: 4 notas de acto, 4 palabras recuperadas."
+cotejo_fecha: "2026-12-30"
 ---
 <!-- portal:inicio -->
 # La Gaceta No. 32649 del 2011-10-22
@@ -28,7 +28,7 @@ cotejo_fecha: "2026-12-28"
 - [[11 Normativa/Acuerdos/2011/Acuerdo 001-2011 (Gaceta 32649)|ACUERDO 001-2011]] (A. 1 - 8)
 - [[11 Normativa/Decretos/2011/Decreto 190-2011 (Gaceta 32649)|DECRETO No. 190-2011]] (A. 8 - 10)
 - [[11 Normativa/Acuerdos/2011/Acuerdo 030-2011 (Gaceta 32649)|ACUERDO No. 030-2011]] (A. 11)
-- [[11 Normativa/Acuerdos/2011/Acuerdo 37 (Gaceta 32649)|ACUERDO No. 37]] (A. 11 - 12)
+- [[11 Normativa/Acuerdos/2011/Acuerdo 37 (Gaceta 32649)|ACUERDO No. 37]] (A. 11)
 
 La Sección B (Avisos Legales) no se copia.
 

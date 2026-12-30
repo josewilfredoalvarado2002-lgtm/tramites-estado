@@ -20,7 +20,7 @@ tipo: "normativa_mes"
 | 2013-12-19 | [[11 Normativa/La Gaceta/2013/La Gaceta 33308 (2013-12-19) - Delegación en Control de Franquicias\|La Gaceta 33308]] | 1 |
 | 2013-12-18 | [[11 Normativa/La Gaceta/2013/La Gaceta 33307 (2013-12-18) - Personalidad Iglesia El Rostro de Dios\|La Gaceta 33307]] | 1 |
 | 2013-12-17 | [[11 Normativa/La Gaceta/2013/La Gaceta 33306 (2013-12-17) - Delegación en Recursos Humanos, licencias\|La Gaceta 33306]] | 1 |
-| 2013-12-16 | [[11 Normativa/La Gaceta/2013/La Gaceta 33305 (2013-12-16) - Sin texto extraído\|La Gaceta 33305]] | 0 |
+| 2013-12-16 | [[11 Normativa/La Gaceta/2013/La Gaceta 33305 (2013-12-16) - Declaratoria de Elecciones Generales 2013 +2\|La Gaceta 33305]] | 3 |
 | 2013-12-14 | [[11 Normativa/La Gaceta/2013/La Gaceta 33304 (2013-12-14) - Precio de tronconaje o canon del ICF\|La Gaceta 33304]] | 1 |
 | 2013-12-13 | [[11 Normativa/La Gaceta/2013/La Gaceta 33303 (2013-12-13) - Uso de donación de Taiwán a Bomberos +1\|La Gaceta 33303]] | 2 |
 | 2013-12-12 | [[11 Normativa/La Gaceta/2013/La Gaceta 33302 (2013-12-12) - Ley de Lactancia Materna +1\|La Gaceta 33302]] | 2 |

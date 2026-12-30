@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34323 (2017-04-26) - Préstamo 
 paginas: "A. 34 - 36"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170426-34323/download"
-extraido: "2026-12-28"
-huella: "938e778a8a485889"
+extraido: "2026-12-30"
+huella: "eaf3a05ff781e7e8"
 aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---
 <!-- portal:inicio -->
@@ -40,8 +40,6 @@ RESULTA: Que el peticionario acompañó a su solicitud los documentos correspond
 
 RESULTA: Que a la solicitud se le dio el trámite de ley habiéndose mandado oír a la Unidad de Servicios Legales de esta Secretaría de Estado quien emitió dictamen favorable No.U.S.L. 479-2017 de fecha veintisiete de marzo del dos mil diecisiete.
 
-REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 26 DE ABRIL DEL 2017
-
 CONSIDERANDO: Que la Organización No Gubernamental de Desarrollo denominada, CENTRO PARA LA SOSTENIBILIDAD COMUNITARIA DE HONDURAS (CESCOH), se crea como Organización Civil, independiente de los gobiernos locales, de carácter privado y de interés público, apolítica, sin fines de lucro cuyos objetivos contribuyen desarrollo humanitario e integral de la población, entre otros; asimismo sus disposiciones estatutarias no contrarían las leyes del país, el orden público, la moral y las buenas costumbres.
 
 CONSIDERANDO: La presente Resolución no le da validez a cualquier disposición contenida en los Estatutos, que sea contraria a la Constitución de la República y a las Leyes.
@@ -51,8 +49,6 @@ CONSIDERANDO: Que el Presidente de la República emitió el Decreto Ejecutivo No
 POR TANTO: EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACION Y DESCENTRALIZACIÓN, en uso de sus atribuciones y de conformidad con los Artículos 245 numeral 40) de la Constitución de la República; 56 y 58 del Código Civil, 1, 2, 5, 7 de la Ley Especial de Fomento para las Organizaciones No Gubernamentales de Desarrollo ONGD y 5,7, 8,9, 12, 16, 19, 20, 21, 22 y demás aplicables Reglamento de la Ley Especial de ONGD; 29 numeral 2), 116 y 120 de la Ley General de la Administración Pública y 23,24, 25 y 83 de la Ley de Procedimiento Administrativo.
 
 Acuerdo Ejecutivo No. 46-2014 y Acuerdo Ministerial Número 410-2016.
-
-No. 34,323
 
 RESUELVE:
 
@@ -74,23 +70,19 @@ SEGUNDO: La para el Desarrollo denominada: CENTRO PARA LA SOSTENIBILIDAD COMUNIT
 
 TERCERO: La Organización No Gubernamental para el Desarrollo denominada, CENTRO PARA LA SOSTENIBILIDAD COMUNITARIA DE HONDURAS (CESCOH), está obligada a solicitar ante los entes estatales competentes, los permisos o licencias necesarios para el cumplimiento de sus objetivos.
 
-CUARTO: La Organización No Gubernamental para el Desarrollo denominada, CENTRO PARA LA A. EZ REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 26 DE ABRIL DEL 2017 SOSTENIBILIDAD COMUNITARIA DE HONDURAS (CESCOH), queda sujeta al cumplimiento de las obligaciones emanadas de la Ley Especial de Fomento para las Organizaciones No Gubernamentales de Desarrollo (ONGD) y su Reglamento.
+CUARTO: La Organización No Gubernamental para el Desarrollo denominada, CENTRO PARA LA SOSTENIBILIDAD COMUNITARIA DE HONDURAS (CESCOH), queda sujeta al cumplimiento de las obligaciones emanadas de la Ley Especial de Fomento para las Organizaciones No Gubernamentales de Desarrollo (ONGD) y su Reglamento.
 
 QUINTO: Las reformas o modificaciones de los Estatutos de organización se someterán al mismo procedimiento de su aprobación y serán registradas en la Secretaría de Estado en los Despachos de Derechos Humanos, Justicia, Gobernación y Descentralización.
 
 SEXTO: La presente Resolución deberá inscribirse en el Registro Especial del Instituto de la Propiedad de conformidad con el artículo 28 de la Ley de Propiedad.
 
-SÉPTIMO: Instruir a la Secretaría General para que de Oficio proceda a remitir el expediente a la Unidad de Registro y Seguimiento de Asociaciones Civiles (U. R. S. A. C. ) para No. 34,323 que proceda a la inscripción de la organización en el registro correspondiente.
+SÉPTIMO: Instruir a la Secretaría General para que de Oficio proceda a remitir el expediente a la Unidad de Registro y Seguimiento de Asociaciones Civiles (U. R. S. A. C. ) para que proceda a la inscripción de la organización en el registro correspondiente.
 
 OCTAVO: La legalidad y veracidad de los documentos no es responsabilidad de esta Secretaría de Estado sino del peticionario.- NOTIFÍQUESE. (F) CLARISA EVELIN MORALES REYES, SUBSECRETARIA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN Y DESCENTRALIZACIÓN. (F) RICARDO ALFREDO MONTES NAJERA, SECRETARIO GENERAL”.
 
 Extendida en la ciudad de Tegucigalpa, municipio del Distrito Central a los veintiuno días del mes de abril de dos mil diecisiete.
 
 RICARDO ALFREDO MONTES NÁJERA SECRETARIO GENERAL
-
-La EMPRESA NACIONAL DE ARTES GRÁFICAS le ofrece los siguientes servicios:
-
-LIBROS FOLLETOS TRIFOLIOS FORMAS CONTINUAS AFICHES FACTURAS TARJETAS DE PRESENTACIÓN CARÁTULAS DE ESCRITURAS CALENDARIOS EMPASTES DE LIBROS REVISTAS.
 
 ## Fuente
 

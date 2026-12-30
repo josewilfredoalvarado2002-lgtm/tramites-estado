@@ -65,7 +65,7 @@ def nombrar(hechas):
     for clave, r in hechas.items():
         if r.get("resultado") != "ok":
             continue
-        previa = r.pop("ruta_previa", None)
+        previa, url_previa = r.pop("ruta_previa", None), r.pop("url_previa", None)
         i = r.get("impresa") or {"numero": int(clave), "fecha": r["fecha"]}
         propio = "" if "pdf_de_otra" in r else nombre(temas.get(clave), r.get("notas") or [])
         nueva = T.ruta_edicion({**i, "nombre": propio}, "pdf_de_otra" in r)
@@ -79,7 +79,7 @@ def nombrar(hechas):
         if nueva in notas:
             raise ValueError(f"dos ediciones con el mismo nombre: {nueva}")
         notas[nueva] = leer(r["ruta"])
-        url = C.propiedad(notas[nueva], "url_pdf")
+        url = url_previa or C.propiedad(notas[nueva], "url_pdf")
         for de in {r["ruta"], previa} - {None, nueva}:
             pares.append((de, i["fecha"], nueva, url))
             viejas.append(de)

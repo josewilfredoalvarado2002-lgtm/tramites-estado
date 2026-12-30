@@ -7,11 +7,11 @@ emisor: "Secretaría de Seguridad"
 gaceta_numero: 34325
 gaceta_fecha: "2017-04-28"
 gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34325 (2017-04-28) - Cese de Subdirector General de la Policía +3|La Gaceta 34325]]"
-paginas: "A. 5 - 6"
+paginas: "A. 5"
 sumario: "Acuerdo Ejecutivo 007-2017 Acuerdo número 2399-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170428-34325/download"
-extraido: "2026-12-28"
-huella: "4f71409cd70f9fba"
+extraido: "2026-12-30"
+huella: "6efea6d1cf2e5867"
 aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---
 <!-- portal:inicio -->
@@ -23,7 +23,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Número | 007-2017 |
 | Emisor | Secretaría de Seguridad |
 | Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34325 (2017-04-28) - Cese de Subdirector General de la Policía +3\|La Gaceta 34325]] del 2017-04-28 |
-| Páginas | A. 5 - 6 |
+| Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 007-2017 Acuerdo número 2399-2017 |
 
 > [!warning] El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo.
@@ -32,15 +32,13 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 
 EL PRESIDENTE DE LA REPÚBLICA
 
-CONSIDERANDO: Que conforme lo establece el artículo 245 de la Constitución de la República, el Presidente de la República tiene a su cargo la administración general del Estado, siendo una de sus atribuciones la de nombrar y separar libremente a los Secretarios y Subsecretarios de Estado y alos demás funcionarios y empleados cuyo nombramiento no este atribuido a otras autoridades.
+CONSIDERANDO: Que conforme lo establece el artículo 245 de la Constitución de la República, el Presidente de la República tiene a su cargo la administración general del Estado, siendo una de sus atribuciones la de nombrar y separar libremente a los Secretarios y Subsecretarios de Estado y a los demás funcionarios y empleados cuyo nombramiento no este atribuido a otras autoridades.
 
 CONSIDERANDO: Que el artículo 1 de la Ley Orgánica de la Policía Nacional de Honduras dispone: “Esta Ley tiene por objeto regular la organización y funcionamiento de la Policía Nacional de Honduras, la que en adelante se identificará como “Policía Nacional”, estará integrada a la Administración Pública y dirigida por el Presidente de la República, quien ejercerá su coordinación y administración por medio de la Secretaría de Estado en el Despacho de Seguridad”.
 
 CONSIDERANDO: Que el artículo 4 numeral 4) de la referida Ley establece: “Sin perjuicio de las atribuciones que le confiere la Ley, corresponde al (la) titular de la Secretaría de Estado en el Despacho de Seguridad: 1)... 4) Proponer al Presidente de la República el nombramiento y remoción del Director(a) y el (la) Subdirector(a) General de la Policía Nacional, de acuerdo a la Ley.
 
 CONSIDERANDO: Que en aplicación de lo anterior, se propone la remoción del Subdirector General de la Policía Nacional, Comisionado General de Policía Héctor Iván Mejía Velásquez, quien pasará a otra asignación.
-
-No. 34,325
 
 POR TANTO:
 
@@ -62,7 +60,7 @@ Secretario de Estado de la Secretaría de la Presidencia Por Delegación del Pre
 
 JULIÁN PACHECO TINOCO
 
-Secretario de Estado en el Despacho de Seguridad A. HZ No. 34,325 MENTE REPÚBLICA DE HONDURAS - TEGUCIGALPA, M. D. C., 28 DE ABRIL DEL 2017
+Secretario de Estado en el Despacho de Seguridad
 
 ## Fuente
 
