@@ -70,7 +70,41 @@ def enlace_anotado(previo):
         return None
 
 
-def ediciones_del_mes(anio, mes):
+def numerar(ed, limite_mb):
+    """La misma edición con el número que imprime su portada: a veces el portal la titula solo con la fecha."""
+    try:
+        import pymupdf as fitz
+    except ImportError:
+        import fitz
+    try:
+        doc = fitz.open(stream=bajar(ed, limite_mb)[1], filetype="pdf")
+        ordenar(doc)
+        impresa = identidad_documento(doc)
+    except Exception as e:  # noqa: BLE001
+        impresa = {"numero": None, "fecha": f"{type(e).__name__}: {e}"}
+    if impresa["numero"] and impresa["fecha"] == ed["fecha"]:
+        return {**ed, "numero": impresa["numero"]}
+    print(f"AVISO edición sin número en el portal: {ed['titulo']} (la portada dice {impresa['numero']}, {impresa['fecha']})", flush=True)
+    return ed
+
+
+def reunir(eds, hechas, limite_mb):
+    """Una entrada por edición: numera las que el portal dejó sin número y junta los tomos de una misma edición."""
+    fechas = {(r.get("impresa") or r).get("fecha") for r in hechas.values()}
+    eds = [numerar(e, limite_mb) if not e["numero"] and e["fecha"] and e["descarga"] and e["fecha"] not in fechas else e for e in eds]
+    unicas, orden = {}, ("I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X")
+    for e in eds:
+        if not (e["numero"] and e["descarga"] and e["fecha"]):
+            continue
+        otra = unicas.get(e["numero"])
+        if otra and e.get("tomo") in orden and otra.get("tomo") in orden:
+            tomos = sorted((otra.get("tomos") or [otra]) + [e], key=lambda x: orden.index(x["tomo"]))
+            e = {**tomos[0], "tomos": tomos}
+        unicas[e["numero"]] = e
+    return sorted(unicas.values(), key=lambda e: (e["fecha"], e["numero"]), reverse=True)
+
+
+def ediciones_del_mes(anio, mes, hechas=None, limite_mb=200):
     """Todas las ediciones del mes (todas las páginas del listado). None si el mes no existe."""
     try:
         datos = parsear_ediciones(pedir(url_mes(anio, mes)))
@@ -88,8 +122,7 @@ def ediciones_del_mes(anio, mes):
         d = parsear_ediciones(pedir(url_mes(anio, mes, ini)))
         eds += d["ediciones"]
         pendientes += [x for x in d["siguientes"] if x not in vistos]
-    unicas = {e["numero"]: e for e in eds if e["numero"] and e["descarga"] and e["fecha"]}
-    return sorted(unicas.values(), key=lambda e: (e["fecha"], e["numero"]), reverse=True)
+    return reunir(eds, hechas or {}, limite_mb)
 
 
 def identificar(ed, impresa, hechas):
@@ -160,6 +193,10 @@ def procesar(ed, cfg, hoy, previo=None, hechas=None):
         import fitz
     ed, pdf = bajar(ed, cfg["max_mb"] + 10)
     doc = fitz.open(stream=pdf, filetype="pdf")
+    for tomo in (ed.get("tomos") or [])[1:]:
+        doc.insert_pdf(fitz.open(stream=bajar(tomo, cfg["max_mb"] + 10)[1], filetype="pdf"))
+    if ed.get("tomos"):
+        ed = {**ed, "cotejo_detalle": f"El portal la publica en {len(ed['tomos'])} tomos; esta nota los reúne y enlaza el primero."}
     ordenar(doc)
     paginas = paginas_documento(doc)
     sin_texto = sum(1 for x in paginas if len(x.strip()) < 50)
@@ -221,7 +258,7 @@ def main():
         if clave in completos and not solo:
             continue
         try:
-            eds = ediciones_del_mes(anio, MESES[mes - 1])
+            eds = ediciones_del_mes(anio, MESES[mes - 1], hechas, cfg["max_mb"] + 10)
         except Exception as e:  # noqa: BLE001
             print(f"AVISO no se pudo leer el listado de {clave}: {type(e).__name__}: {e}", flush=True)
             errores += 1

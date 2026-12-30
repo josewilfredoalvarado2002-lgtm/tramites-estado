@@ -11,6 +11,7 @@ tipo: "normativa_anio"
 - [[11 Normativa/La Gaceta/2022/2022-10 Octubre|Octubre de 2022]] (23 ediciones)
 - [[11 Normativa/La Gaceta/2022/2022-09 Septiembre|Septiembre de 2022]] (25 ediciones)
 - [[11 Normativa/La Gaceta/2022/2022-08 Agosto|Agosto de 2022]] (27 ediciones)
+- [[11 Normativa/La Gaceta/2022/2022-07 Julio|Julio de 2022]] (25 ediciones)
 - [[11 Normativa/La Gaceta/2022/2022-06 Junio|Junio de 2022]] (26 ediciones)
 - [[11 Normativa/La Gaceta/2022/2022-05 Mayo|Mayo de 2022]] (26 ediciones)
 - [[11 Normativa/La Gaceta/2022/2022-04 Abril|Abril de 2022]] (24 ediciones)

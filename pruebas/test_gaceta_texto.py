@@ -107,6 +107,24 @@ class Encabezados(unittest.TestCase):
         self.assertEqual([(x["tipo"], x["numero"], x["titulo"]) for x in a], [("Decreto", "208-2017", "DECRETO EJECUTIVO No. 208-2017"), ("Otro acto", "", "FE DE ERRATA")])
         self.assertNotIn("34,335", " ".join(a[0]["parrafos"]))
 
+    def test_la_convocatoria_que_sigue_a_la_fe_de_errata_es_otro_acto(self):
+        r = [(12, x) for x in ("FE DE ERRATA", "En la Edición No. 35,980 se agregó un numeral repetido.", "PRIMER SECRETARIO", "Congreso Nacional",
+                               "República de Honduras", "CONVOCATORIA", "Dando cumplimiento al Decreto No. 74-2022, se convoca.")]
+        a = T.separar_actos(r, ["CONGRESO NACIONALFe de ErrataConvocatoria"])
+        self.assertEqual([x["titulo"] for x in a], ["FE DE ERRATA", "CONVOCATORIA"])
+        self.assertNotIn("convoca", " ".join(a[0]["parrafos"]))
+
+    def test_numero_con_varias_siglas(self):
+        r = [(1, "ACUERDO-DDM-COPECO-001-2022"), (1, "Secretaría de Estado en uso de sus facultades."), (1, "CONSIDERANDO: Que procede.")]
+        self.assertEqual([x["numero"] for x in T.separar_actos(r, [])], ["DDM-COPECO-001-2022"])
+
+    def test_membrete_del_siguiente_emisor_no_queda_al_pie_del_acto(self):
+        r = [(7, x) for x in ("ACUERDO STSS-277-2022", "LA SECRETARIA DE ESTADO", "ACUERDA: Nombrar.", "SECRETARIA GENERAL", "Poder Judicial",
+                              "Honduras", "Corte Suprema de Justicia", "ACUERDO CSJ-3-2022", "REGLAMENTO", "CONSIDERANDO: Que procede.")]
+        a = T.separar_actos(r, [])
+        self.assertTrue(a[0]["parrafos"][-1].endswith("SECRETARIA GENERAL"))
+        self.assertEqual(a[1]["emisor"], "Corte Suprema de Justicia")
+
     def test_encabezado_repetido_en_la_hoja_de_firmas(self):
         r = [(1, "DECRETO No. 81-2026"), (1, "EL CONGRESO NACIONAL,"), (1, "CONSIDERANDO: Que procede. " * 10), (2108, "DECRETO No.81-2026"),
              (2108, "Dado en la ciudad de Tegucigalpa, en el Salón de Sesiones del Congreso Nacional. " * 4)]
