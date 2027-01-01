@@ -8,6 +8,8 @@ tipo: "normativa_mes"
 
 | Fecha | Edición | Actos de la Sección A |
 | --- | --- | --- |
+| 2026-12-31 | [[11 Normativa/La Gaceta/2026/La Gaceta 37334 (2026-12-31) - Tema por revisar\|La Gaceta 37334]] | 6 |
+| 2026-12-30 | [[11 Normativa/La Gaceta/2026/La Gaceta 37333 (2026-12-30) - Tema por revisar\|La Gaceta 37333]] | 5 |
 | 2026-12-29 | [[11 Normativa/La Gaceta/2026/La Gaceta 37332 (2026-12-29) - Tema por revisar\|La Gaceta 37332]] | 3 |
 | 2026-12-28 | [[11 Normativa/La Gaceta/2026/La Gaceta 37331 (2026-12-28) - Subsidio a gasolina y diésel +18\|La Gaceta 37331]] | 19 |
 | 2026-12-26 | [[11 Normativa/La Gaceta/2026/La Gaceta 37330 (2026-12-26) - Compra de vehículo, Dolores Merendón +1\|La Gaceta 37330]] | 2 |

@@ -83200,6 +83200,45 @@
    "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37332 (2026-12-29) - Tema por revisar.md",
    "tamano": "2.91 MB",
    "version": 2
+  },
+  "37333": {
+   "actos": 5,
+   "extraido": "2027-01-01",
+   "fecha": "2026-12-30",
+   "notas": [
+    "11 Normativa/Decretos/2026/Decreto 317-2026 (Gaceta 37333).md",
+    "11 Normativa/Decretos/2026/Decreto 035-2026 (Gaceta 37333).md",
+    "11 Normativa/Decretos/2026/Decreto 036-2026 (Gaceta 37333).md",
+    "11 Normativa/Decretos/2026/Decreto 037-2026 (Gaceta 37333).md",
+    "11 Normativa/Decretos/2026/Decreto 038-2026 (Gaceta 37333).md"
+   ],
+   "paginas": 56,
+   "paginas_a": 32,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37333 (2026-12-30) - Tema por revisar.md",
+   "tamano": "2.54 MB",
+   "version": 2
+  },
+  "37334": {
+   "actos": 6,
+   "extraido": "2027-01-01",
+   "fecha": "2026-12-31",
+   "notas": [
+    "11 Normativa/Acuerdos/2026/Acuerdo CREE-137-2026 (Gaceta 37334).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo CREE-139-2026 (Gaceta 37334).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo CREE-141-2026 (Gaceta 37334).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo CREE-145-2026 (Gaceta 37334).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo CREE-146-2026 (Gaceta 37334).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo CREE-147-2026 (Gaceta 37334).md"
+   ],
+   "paginas": 80,
+   "paginas_a": 64,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37334 (2026-12-31) - Tema por revisar.md",
+   "tamano": "2.75 MB",
+   "version": 2
   }
  },
  "meses_completos": [
@@ -83391,8 +83430,9 @@
   "2026-07",
   "2026-08",
   "2026-09",
-  "2026-10"
+  "2026-10",
+  "2026-11"
  ],
- "ultima_corrida": "2026-12-31 10:35",
+ "ultima_corrida": "2027-01-01 10:50",
  "version": 1
 }
