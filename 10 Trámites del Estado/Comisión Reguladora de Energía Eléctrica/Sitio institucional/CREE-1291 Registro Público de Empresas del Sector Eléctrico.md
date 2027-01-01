@@ -13,11 +13,11 @@ tiene_requisitos: true
 url_ficha: "https://www.cree.gob.hn/registro-publico-de-empresas-del-sector-electrico/"
 documentos:
   - "https://www.cree.gob.hn/wp-content/uploads/2019/02/Formulario-de-Inscripción-y-Actualización-para-Empresa-Generadora-2026.docx"
-actualizado_sitio: "No consta en el sitio"
+actualizado_sitio: "2026-12-15"
 dominio_verificado: "cree.gob.hn"
 verificacion_dominio: "verificado (GI)"
-extraido: 2026-12-16T15:57
-huella: "ba74c28c28b932d114bf449e04eb4da6368ed817360a670f385b3e0e3439d0e4"
+extraido: 2027-01-01T15:10
+huella: "4931b9a77bd159d91687e77d7923b97d79023fb682ee180b9ed03d203a236f01"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -31,7 +31,7 @@ estado_sitio: "Vigente"
 | --- | --- |
 | Institución | Comisión Reguladora de Energía Eléctrica |
 | Categoría | No consta en el sitio |
-| Última actualización que muestra el sitio | No consta en el sitio |
+| Última actualización que muestra el sitio | 2026-12-15 |
 | Calidad de la extracción | completo |
 
 > [!note] Las partes «según el documento» son el texto literal del PDF o Word oficial, ordenado bajo el encabezado que le corresponde (para qué se hace, requisitos, costo...). Lo que no se pudo ubicar queda en «Otro texto del documento».
@@ -670,7 +670,7 @@ DOCUMENTACIÓN ESPECÍFICA
 ## Fuente
 
 - Ficha: https://www.cree.gob.hn/registro-publico-de-empresas-del-sector-electrico/
-- Fecha y hora de extracción: 2026-12-16 15:57 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2027-01-01 15:10 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

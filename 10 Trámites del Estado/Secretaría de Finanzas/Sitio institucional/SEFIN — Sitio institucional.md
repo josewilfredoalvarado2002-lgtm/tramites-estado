@@ -2,7 +2,7 @@
 tipo: "indice_sitio_institucional"
 institucion: "Secretaría de Finanzas"
 dominio_verificado: "sefin.gob.hn"
-actualizado: 2026-12-16T15:54
+actualizado: 2027-01-01T15:01
 ---
 # SEFIN — Sitio institucional
 

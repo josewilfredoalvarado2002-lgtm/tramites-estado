@@ -2,7 +2,7 @@
 tipo: "indice_sitio_institucional"
 institucion: "Dirección General de la Marina Mercante"
 dominio_verificado: "marinamercante.gob.hn"
-actualizado: 2026-12-16T15:59
+actualizado: 2027-01-01T15:12
 ---
 # DGMM — Sitio institucional
 

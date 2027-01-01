@@ -16,8 +16,8 @@ documentos:
 actualizado_sitio: "2026-02-16"
 dominio_verificado: "amdc.hn"
 verificacion_dominio: "verificado (dominio .hn con respaldo oficial) (IE)"
-extraido: 2026-12-30T02:28
-huella: "e3ee4a3ecf42af8f21655005a8d8d143a1ad0794a98ec66ac420de65a360703c"
+extraido: 2027-01-01T15:28
+huella: "52862e6ecbbc5013e6064c89a44f2cc2560c878d1f1f98535838ecc8fd64989c"
 estado_sitio: "Vigente"
 area: "Municipal"
 ficha: "Falta: costo, tiempo de respuesta"
@@ -73,7 +73,7 @@ solicitud ante la UGA. Cuando el tipo de proyecto lo requiera de acuerdo al crit
 AVISO DE INGRESO
 
 Se publicará en un diario de mayor circulación de la ciudad un aviso de ingreso en un cuarto de página que contendrá el siguiente formato. Mismo que deberá ser adjuntando al momento de ingreso de la documentación.
-Yo ______________________________________(Nombre del propietario del proyecto o representante legal del mismo ), actuando en mi condición de ______________( propietario o representante legal ) e n cumplimiento a ley y para efectos de la misma, hago de público conocimiento que en el plazo máximo de 05 (cinco) días a partir de la fecha presentare ante la Unidad de Gestión Ambiental (UGA) de la Alcaldía Municipal del Distrito Central solicitud de __________________( Dependiendo del proyecto ya sea Ampliación o Rem odelación) ambiental para viabilizar el proyecto denominado ____________________ (nombre del proyecto a ingresar ante la UGA) ubicado en ______________________________(Ubicación exacta de la Colonia, municipalidad).
+Yo ______________________________________(Nombre del propietario del proyecto o representante legal del mismo), actuando en mi condición de ______________(propietario o representante legal) en cumplimiento a ley y para efectos de la misma, hago de público conocimiento que en el plazo máximo de 05 (cinco) días a partir de la fecha presentare ante la Unidad de Gestión Ambiental (UGA) de la Alcaldía Municipal del Distrito Central solicitud de __________________( Dependiendo del proyecto ya sea Ampliación o Remodelación) ambiental para viabilizar el proyecto denominado ____________________ (nombre del proyecto a ingresar ante la UGA) ubicado en ______________________________(Ubicación exacta de la Colonia, municipalidad).
 __________________________________________ (Lugar y fecha de publicación).
 
 Nombre del Solicitante.
@@ -84,7 +84,7 @@ Formato para las Solicitudes De Ampliación y/o Remodelación de Licencia Ambien
 SE SOLICITA CONSTANCIA DE AMPLIACION Y/O REMODELACION AMBIENTAL;
 SE ACOMPAÑAN DOCUMENTOS. _ SE OTORGA PODER.
 Gerente de la Unidad De Gestión Ambiental de la Alcaldía Municipal del Distrito Central.
-Yo _________________________________________ el nombre y apellidos, estado profesión u oficio y domicilio del solicitante o de su representante, en cuyo caso deberá presentar el documento que acredite su representación. - actuando en su condición de _____________________________________ de las personas natural o jurídicas con domicilio ____________________________________ carácter que acredito. Con la carta poder a mi favor debidamente autenticado otorgado por el____________________________.- con todo respet o comparezco ante usted solicitando se extienda la respectiva Ampliación y/o Remodelación de Licencia
+Yo _________________________________________ el nombre y apellidos, estado profesión u oficio y domicilio del solicitante o de su representante, en cuyo caso deberá presentar el documento que acredite su representación.- actuando en su condición de _____________________________________ de las personas natural o jurídicas con domicilio ____________________________________ carácter que acredito. Con la carta poder a mi favor debidamente autenticado otorgado por el____________________________.- con todo respeto comparezco ante usted solicitando se extienda la respectiva Ampliación y/o Remodelación de Licencia
 Ambiental para el desarrollo del proyecto denominado; __________________________ cita en el lugar ____________________________ como requisito legal para la realización de las actividades del mismo. (Hecho y razones) el cual tendrá un monto de inversión de ___
 Por lo cual adjunto la siguiente documentación:
 1_________________________________________________________________
@@ -94,7 +94,7 @@ Por lo cual adjunto la siguiente documentación:
 
 Fundamento de derecho
 Sirven de fundamento de derecho a la presente solicitud, los artículos 80 de la constitución de la republica art. 54, 56, 57, 60, 61, 62 y 150 de la ley de Procedimientos
-Administrativos; artículos 13 numeral 7, 14 numeral 6, 25 numeral 6, 7, 11,18, y 20 de la ley de Municipalidades; decreto 181 -2007, artículos 1, 3, 4, 47, 48, 49, 53 y 79 del Reglamento para los Procesos de Evaluación, Control y gestión Ambiental de la AMDC.
+Administrativos; artículos 13 numeral 7, 14 numeral 6, 25 numeral 6, 7, 11,18, y 20 de la ley de Municipalidades; decreto 181-2007, artículos 1, 3, 4, 47, 48, 49, 53 y 79 del Reglamento para los Procesos de Evaluación, Control y gestión Ambiental de la AMDC.
 
 Petición
 Por lo anteriormente expuesto al Gerente de la Unidad de Gestión Ambiental pido:
@@ -108,7 +108,15 @@ Tegucigalpa Municipio del Distrito Central a los ___________________________ del
 ## Fuente
 
 - Ficha: https://amdc.hn/gerencia-de-gestion-ambiental/
-- Fecha y hora de extracción: 2026-12-30 02:28 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2027-01-01 15:28 (hora de Honduras, UTC-6)
+
+<!-- normas:inicio -->
+## Normas citadas
+
+> [!info] Decretos, acuerdos y resoluciones que menciona el texto de arriba, buscados por número entre los actos de La Gaceta que están en la bóveda (publicados desde 2011). «Posible» quiere decir que el número coincide pero no se pudo confirmar que lo haya emitido esta institución: revisalo antes de usarlo.
+
+- Decreto 181-2007 → anterior a 2011: no está en la colección de La Gaceta de la bóveda
+<!-- normas:fin -->
 <!-- portal:fin -->
 
 ## Notas propias

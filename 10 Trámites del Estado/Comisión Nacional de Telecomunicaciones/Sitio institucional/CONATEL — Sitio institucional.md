@@ -2,7 +2,7 @@
 tipo: "indice_sitio_institucional"
 institucion: "Comisión Nacional de Telecomunicaciones"
 dominio_verificado: "conatel.gob.hn"
-actualizado: 2026-12-16T15:56
+actualizado: 2027-01-01T15:03
 ---
 # CONATEL — Sitio institucional
 

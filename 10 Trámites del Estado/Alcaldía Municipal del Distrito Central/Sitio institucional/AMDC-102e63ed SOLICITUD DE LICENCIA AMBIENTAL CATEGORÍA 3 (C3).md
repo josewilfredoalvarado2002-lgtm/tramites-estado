@@ -16,8 +16,8 @@ documentos:
 actualizado_sitio: "2026-02-16"
 dominio_verificado: "amdc.hn"
 verificacion_dominio: "verificado (dominio .hn con respaldo oficial) (IE)"
-extraido: 2026-12-30T02:28
-huella: "b3805ec8a6027eedb7a9de23f03b5a2c1ad33a6e3eabe6c12bcec9d5e19a4495"
+extraido: 2027-01-01T15:28
+huella: "f9c9d0eaa047316b8eb8973e42620c7410dd2b3973a0c90acac3556baf57836c"
 estado_sitio: "Vigente"
 area: "Municipal"
 ficha: "Falta: costo, tiempo de respuesta"
@@ -54,7 +54,7 @@ REQUISITOS PROYECTOS CATEGORÍA 3
  Plano de ubicación del proyecto (zonas urbanas) para zonas rurales se requiere la ubicación del proyecto en mapa 1:50,000 o en cualquier otro medio grafico que nos muestre las características del entorno del proyecto.
  Documento de constitución de sociedad, de comerciante individual o personalidad jurídica.
  Documento que acredite la representación procesal.
- Título de propiedad del lugar donde se va a desarrollar el proyecto debidamente timbrado y registrado, en caso de arrendamiento presentar copia de con trato de arrendamiento debidamente registrado.
+ Título de propiedad del lugar donde se va a desarrollar el proyecto debidamente timbrado y registrado, en caso de arrendamiento presentar copia de contrato de arrendamiento debidamente registrado.
  Constancia de compatibilidad ambiental extendida por la Autoridad Competente de la AMDC.
  Solvencia Municipal (en caso de ser empresa solvencia extendida por la Gerencia de Control
 Financiero).
@@ -67,10 +67,10 @@ Financiero).
 
 a) De ser necesario el corte de árbol deberá presentar solicitud ante el Departamento de Patrimonio Natural de la UGA. Cuando el tipo de proyecto lo requiera de acuerdo al criterio técnico de la UGA, el proponente del proyecto deberá presentar un plan facultativo de Operaciones, realizado por un profesional en ciencias forestales, o afín con experiencia en elaboración de inventarios.
 b) En caso que el proyecto posea una altura superior a los 30 metros desde el nivel de suelo deberá presentar aprobación por parte de la Dirección General de Aeronáutica Civil.
-c) Cuando el proyecto se ubica en una zona U -R (Urbano -Rural) y se quiera realizar un proyecto de una zonificación diferente, se deberá obtener una constancia de rezonificación emitida por la Honorable Corporación Municipal del Distrito Central.
+c) Cuando el proyecto se ubica en una zona U-R (Urbano-Rural) y se quiera realizar un proyecto de una zonificación diferente, se deberá obtener una constancia de rezonificación emitida por la Honorable Corporación Municipal del Distrito Central.
 d) En caso que el proyecto sea abastecido mediante pozos, deberá presentar constancia de aprobación por el Servicio Autónomo Nacional de Acueductos y Alcantarillados.
 e) Si el proyecto utilizara planta de tratamiento u otro sistema previo a la descarga final en los cuerpos de agua o alcantarillado sanitario, presentar constancia de aprobación por Servicio
-Autónomo Nacional de Acueductos y Alcant arillados o la Secretaria de Salud según corresponda.
+Autónomo Nacional de Acueductos y Alcantarillados o la Secretaria de Salud según corresponda.
 f) Para proyectos de Estaciones de Servicio de productos derivados del petróleo, deberá presentar Transcripción emitida por la Autoridad Competente, concerniente a aprobación de permiso de instalación de estación de servicio.
 g) En caso de que el proyecto se ubique en una zona de vulnerabilidad ambiental (Pendiente escarpada, cercano a rio o quebrada, cercano a zona de riesgo) o construcción de edificios, deberá presentar informe de Zona de riesgos de la Gerencia de Evaluación de Riesgos de la AMDC o COPECO.
 h) En caso que el proyecto se ubique cerca de alguna subcuenca del Distrito Central presentar informe técnico extendido por el Departamento de Cuencas Hidrográficas del SANAA.
@@ -81,7 +81,7 @@ AVISO DE INGRESO
 
 Se publicará en un diario de mayor circulación de la ciudad un aviso de ingreso en un cuarto de página que contendrá el siguiente formato. Mismo que deberá ser adjuntando al momento de ingreso de la documentación.
 
-Yo ______________________________________(Nombre del propietario del proyecto o representante legal del mismo), actuando en mi condición de ______________(propietario o representante legal) en cumplimiento a ley y para efectos de la misma, hago de público conocimiento que en el plazo máximo de 05 (cinco) días a partir de la fecha presentare ante la Unidad de Gest ión Ambiental (UGA) de la Alcaldía Municipal del Distrito Central solicitud de __________________Licencia ambiental Categoría 3 para viabilizar el proyecto denominado ____________________ (nombre del proyecto a ingresar ante la UGA) ubicado en ______________________________(Ubicación exacta de la Colonia, municipalidad).
+Yo ______________________________________(Nombre del propietario del proyecto o representante legal del mismo), actuando en mi condición de ______________(propietario o representante legal) en cumplimiento a ley y para efectos de la misma, hago de público conocimiento que en el plazo máximo de 05 (cinco) días a partir de la fecha presentare ante la Unidad de Gestión Ambiental (UGA) de la Alcaldía Municipal del Distrito Central solicitud de __________________Licencia ambiental Categoría 3 para viabilizar el proyecto denominado ____________________ (nombre del proyecto a ingresar ante la UGA) ubicado en ______________________________(Ubicación exacta de la Colonia, municipalidad).
 __________________________________________ (Lugar y fecha de publicación).
 
 Nombre del Solicitante.
@@ -93,7 +93,7 @@ DOCUMENTOS. _SE OTORGA PODER.
 
 Gerente de la Unidad De Gestión Ambiental de la Alcaldía Municipal del Distrito Central.
 
-Yo el nombre y apellidos, estado profesión u oficio y domicilio del solicitante o de su representante, en cuyo caso deberá presentar el documento que acredite su representación. - actuando en su condición de de las personas natural o jurídicas con domicilio carácter que acredito .
+Yo el nombre y apellidos, estado profesión u oficio y domicilio del solicitante o de su representante, en cuyo caso deberá presentar el documento que acredite su representación. - actuando en su condición de de las personas natural o jurídicas con domicilio carácter que acredito.
 Con la carta poder a mi favor debidamente autenticado otorgado por el . - con todo respeto comparezco ante usted solicitando se extienda la respectiva Licencia Ambiental
 Categoría 3 para el desarrollo del proyecto denominado; cita en el lugar_____________ como requisito legal para la realización de las actividades del mismo. (Hecho y razones), el cual tendrá un monto de inversión de ____________________________________
 
@@ -105,7 +105,7 @@ Por lo cual adjunto la siguiente documentación:
 
 Fundamento de derecho
 
-Sirven de fundamento de derecho a la presente solicitud, los artículos 80 de la constitución de la republica art. 54, 56, 57, 60, 61, 62 y 150 de la ley de Procedimientos Administrativos; artículos 13 numeral 7, 14 numeral 6, 25 numeral 6, 7, 11,18, y 20 de la ley de M unicipalidades; decreto 181-2007, artículos 1, 3, 4, 47, 48, 49, 53 y 77 del Reglamento para los Procesos de Evaluación, Control y gestión
+Sirven de fundamento de derecho a la presente solicitud, los artículos 80 de la constitución de la republica art. 54, 56, 57, 60, 61, 62 y 150 de la ley de Procedimientos Administrativos; artículos 13 numeral 7, 14 numeral 6, 25 numeral 6, 7, 11,18, y 20 de la ley de Municipalidades; decreto 181-2007, artículos 1, 3, 4, 47, 48, 49, 53 y 77 del Reglamento para los Procesos de Evaluación, Control y gestión
 Ambiental de la AMDC.
 
 Petición
@@ -123,7 +123,7 @@ Tegucigalpa Municipio del Distrito Central a los del mes del año .
 ## Fuente
 
 - Ficha: https://amdc.hn/gerencia-de-gestion-ambiental/
-- Fecha y hora de extracción: 2026-12-30 02:28 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2027-01-01 15:28 (hora de Honduras, UTC-6)
 
 <!-- normas:inicio -->
 ## Normas citadas

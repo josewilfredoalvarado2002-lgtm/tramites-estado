@@ -12,12 +12,12 @@ para_que: "Descripción del poder de representación*: Teléfono*: Correo electr
 tiene_requisitos: true
 url_ficha: "https://www.cree.gob.hn/autorizacion-y-registro-de-consumidores-calificados/"
 documentos:
-  - "https://cree.gob.hn/wp-content/uploads/2019/02/Formulario-de-clasificación-e-inscripción-en-el-Registro-de-Consumidores-Calificados-09122020.docx"
-actualizado_sitio: "No consta en el sitio"
+  - "https://www.cree.gob.hn/wp-content/uploads/2019/02/Formulario-de-clasificación-e-inscripción-en-el-Registro-de-Consumidores-Calificados-09122020.docx"
+actualizado_sitio: "2022-11-22"
 dominio_verificado: "cree.gob.hn"
 verificacion_dominio: "verificado (GI)"
-extraido: 2026-11-14T00:38
-huella: "e7a2bfc0bf46532fd27d46c097a8da6f96fe24815f448ad381714b7560027982"
+extraido: 2027-01-01T15:10
+huella: "5ef86fbf0ef8821a58ee3dd4474f2fb3de378d8d6f64273babc739f5f0c4abf3"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -31,7 +31,7 @@ estado_sitio: "Vigente"
 | --- | --- |
 | Institución | Comisión Reguladora de Energía Eléctrica |
 | Categoría | No consta en el sitio |
-| Última actualización que muestra el sitio | No consta en el sitio |
+| Última actualización que muestra el sitio | 2022-11-22 |
 | Calidad de la extracción | completo |
 
 > [!note] Las partes «según el documento» son el texto literal del PDF o Word oficial, ordenado bajo el encabezado que le corresponde (para qué se hace, requisitos, costo...). Lo que no se pudo ubicar queda en «Otro texto del documento».
@@ -368,15 +368,17 @@ Documentación específica
 Constancias
 Constancias de Registro de Consumidores Calificados
 Idioma »
+- <
+- <
 
 ## Documentos
 
-- [Formulario de inscripción para Consumidor Calificado](https://cree.gob.hn/wp-content/uploads/2019/02/Formulario-de-clasificación-e-inscripción-en-el-Registro-de-Consumidores-Calificados-09122020.docx)
+- [Formulario de inscripción para Consumidor Calificado](https://www.cree.gob.hn/wp-content/uploads/2019/02/Formulario-de-clasificación-e-inscripción-en-el-Registro-de-Consumidores-Calificados-09122020.docx)
 
 ## Fuente
 
 - Ficha: https://www.cree.gob.hn/autorizacion-y-registro-de-consumidores-calificados/
-- Fecha y hora de extracción: 2026-11-14 00:38 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2027-01-01 15:10 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

@@ -2,7 +2,7 @@
 tipo: "indice_sitio_institucional"
 institucion: "Oficina Normativa de Contratación y Adquisiciones del Estado"
 dominio_verificado: "oncae.gob.hn"
-actualizado: 2026-12-16T15:33
+actualizado: 2027-01-01T14:39
 ---
 # ONCAE — Sitio institucional
 

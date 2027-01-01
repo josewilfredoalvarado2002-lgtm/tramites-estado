@@ -2,7 +2,7 @@
 tipo: "indice_sitio_institucional"
 institucion: "Universidad Nacional Autónoma de Honduras"
 dominio_verificado: "unah.edu.hn"
-actualizado: 2026-12-16T16:09
+actualizado: 2027-01-01T15:24
 ---
 # UNAH — Sitio institucional
 

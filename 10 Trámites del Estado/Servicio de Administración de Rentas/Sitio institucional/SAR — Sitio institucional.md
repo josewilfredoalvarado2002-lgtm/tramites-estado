@@ -2,7 +2,7 @@
 tipo: "indice_sitio_institucional"
 institucion: "Servicio de Administración de Rentas"
 dominio_verificado: "sar.gob.hn"
-actualizado: 2026-12-16T15:33
+actualizado: 2027-01-01T14:39
 ---
 # SAR — Sitio institucional
 

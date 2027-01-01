@@ -2,7 +2,7 @@
 tipo: "indice_sitio_institucional"
 institucion: "Agencia de Regulación Sanitaria"
 dominio_verificado: "arsa.gob.hn"
-actualizado: 2026-12-16T16:11
+actualizado: 2027-01-01T15:26
 ---
 # ARSA — Sitio institucional
 

@@ -2,6 +2,12 @@
 
 Cada corrida agrega una entrada arriba.
 
+## 2027-01-01 14:39
+
+**Actualizadas (1)**
+
+- [[10 Trámites del Estado/Oficina Normativa de Contratación y Adquisiciones del Estado/Sitio institucional/ONCAE-579 Requisitos legales y fiscales para registrarse como proveedor del Estado|Requisitos legales y fiscales para registrarse como proveedor del Estado]]
+
 ## 2026-12-16 15:33
 
 Sin cambios en el sitio.

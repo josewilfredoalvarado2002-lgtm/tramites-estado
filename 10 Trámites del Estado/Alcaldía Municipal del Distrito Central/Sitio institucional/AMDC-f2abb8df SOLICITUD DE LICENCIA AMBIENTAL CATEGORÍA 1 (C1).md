@@ -16,8 +16,8 @@ documentos:
 actualizado_sitio: "2026-02-16"
 dominio_verificado: "amdc.hn"
 verificacion_dominio: "verificado (dominio .hn con respaldo oficial) (IE)"
-extraido: 2026-12-30T02:28
-huella: "222ed6fefd83cb1b6c3f0e1232b155b47f79da3667bcccf2466362af54e05e7b"
+extraido: 2027-01-01T15:28
+huella: "81ce2ae51b274a10070a0922cb11767c5ce58937686a0a70d12b695c763a1e9f"
 estado_sitio: "Vigente"
 area: "Municipal"
 ficha: "Falta: costo, tiempo de respuesta"
@@ -48,7 +48,7 @@ REQUISITOS PROYECTOS CATEGORÍA 1
 
  Publicar en diario de mayor Circulación un Aviso de Ingreso del Proyecto ante la Unidad de Gestión Ambiental de la AMDC, para que cualquier persona natural o jurídica pueda proceder a presentar denuncia o queja ante la UGA en el tiempo que se estime el trámite.
  El escrito de la solicitud deberá ser presentado por un apoderado legal (Formato C1).
- Presentar Instrumento técnico de evaluación ambiental elaborado por un P restador de Servicios Ambiental (PSA). Adjuntar, así mismo dicho instrumento técnico en formato digital.
+ Presentar Instrumento técnico de evaluación ambiental elaborado por un Prestador de Servicios Ambiental (PSA). Adjuntar, así mismo dicho instrumento técnico en formato digital.
  Constancia de DECA/MIAMBIENTE de inscripción o reinscripción del PSA o copia de carnet de PSA.
  Plano de ubicación del proyecto (zonas urbanas) para zonas rurales se requiere la ubicación del proyecto en mapa 1:50,000 o en cualquier otro medio grafico que nos muestre las características del entorno del proyecto.
  Plano en planta constructiva, por nivel si aplicase, plano en planta que refleje el terreno y el área a construir, fachadas autorizadas por un Ing. civil o arquitecto con sello y firma correspondiente. Todos deberán ser de tamaño tabloide.
@@ -60,18 +60,18 @@ REQUISITOS PROYECTOS CATEGORÍA 1
  Dictamen de factibilidad de prestación de servicios básicos SANAA, para los proyectos del Sector industria, vivienda y otros que a criterio técnico requieran.
  Factibilidad de prestación de servicio de la ENEE a criterio técnico de la UGA de acuerdo a la magnitud y tipo del proyecto.
  Declaración jurada del proponente en que asegure que toda la información presentada es verdadera.
- Solvencia Municipal de perso na natural (en caso de ser empresa solvencia extendida por la Gerencia de Control Financiero).
+ Solvencia Municipal de persona natural (en caso de ser empresa solvencia extendida por la Gerencia de Control Financiero).
  Presupuesto desglosado del proyecto, firmado y sellado por el profesional responsable.
  Otros que solicite la UGA a criterio legal y/o técnico, entre ellos:
-a) De ser necesario el corte de árbol deberá presentar solicitud ante el Departamento de Patrimonio Natural de la UGA. Cuando el tipo de proyecto lo requiera de acuerdo al criterio técnico de la UGA, el proponente del proyecto deberá presentar un plan facultativ o de Operaciones, realizado por un profesional en ciencias forestales, o a fin con experiencia en elaboración de inventarios.
+a) De ser necesario el corte de árbol deberá presentar solicitud ante el Departamento de Patrimonio Natural de la UGA. Cuando el tipo de proyecto lo requiera de acuerdo al criterio técnico de la UGA, el proponente del proyecto deberá presentar un plan facultativo de Operaciones, realizado por un profesional en ciencias forestales, o a fin con experiencia en elaboración de inventarios.
 b) En caso que el proyecto posea una altura superior a los 30 metros desde el nivel de suelo deberá presentar aprobación por parte de la Agencia Hondureña de Aeronáutica Civil.
-c) Si el proyecto se ubica en una zona U -R (Urbano-Rural) y se quiera realizar un proyecto de una zonificación diferente, se deberá obtener una constancia de rezonificación emitida por la Autoridad Municipal competente.
+c) Si el proyecto se ubica en una zona U-R (Urbano-Rural) y se quiera realizar un proyecto de una zonificación diferente, se deberá obtener una constancia de rezonificación emitida por la Autoridad Municipal competente.
 d) Si el proyecto será abastecido mediante pozos, deberá presentar constancia de aprobación por el Servicio Autónomo Nacional de Acueductos y Alcantarillados.
 e) Si el proyecto utilizara planta de tratamiento u otro sistema previo a la descarga final en los cuerpos de agua o alcantarillado sanitario, presentar constancia de aprobación por Servicio
 Autónomo Nacional de Acueductos y Alcantarillados o la Secretaria de Salud según corresponda.
 f) Para proyectos de Bombas de Patio de productos derivados del petróleo, deberá presentar
 Transcripción emitida por el Instituto Hondureño de Transporte Terrestre, concerniente a aprobación de permiso de instalación de estación de servicio.
-g) En caso de que el proyecto se ubique en una zona de vulnerabilidad ambiental (Pendient e escarpada, cercano a rio o quebrada, cercano a zona de riesgo) o construcción de edificios, deberá presentar informe de Zona de riesgos de la Gerencia de Evaluación de Riesgos de la AMDC o COPECO.
+g) En caso de que el proyecto se ubique en una zona de vulnerabilidad ambiental (Pendiente escarpada, cercano a rio o quebrada, cercano a zona de riesgo) o construcción de edificios, deberá presentar informe de Zona de riesgos de la Gerencia de Evaluación de Riesgos de la AMDC o COPECO.
 
 h) En caso de ser cercano alguna subcuenca del Distrito Central presentar informe técnico extendido por el Departamento de Cuencas Hidrográficas del SANAA.
 i) Constancias de Parques Nacionales, AMITIGRA e Instituto de Conservación Forestal autenticadas, en caso de ser un proyecto a desarrollarse en El Picacho, El Hatillo y zonas aledañas
@@ -103,7 +103,7 @@ Por lo cual adjunto la siguiente documentación:
 
 Fundamento de derecho
 
-Sirven de fundamento de derecho a la presente solicitud, los artículos 80 de la constitución de la republica art. 54, 56, 57, 60, 61, 62 y 150 de la ley de Procedimientos Administrativos; artículos 13 numeral 7, 14 numeral 6, 25 numeral 6, 7, 11,18, y 20 de la ley de M unicipalidades; decreto 181-2007, artículos 1, 3, 4, 47, 48, 49, 53 y 76 del Reglamento para los Procesos de Evaluación, Control y gestión
+Sirven de fundamento de derecho a la presente solicitud, los artículos 80 de la constitución de la republica art. 54, 56, 57, 60, 61, 62 y 150 de la ley de Procedimientos Administrativos; artículos 13 numeral 7, 14 numeral 6, 25 numeral 6, 7, 11,18, y 20 de la ley de Municipalidades; decreto 181-2007, artículos 1, 3, 4, 47, 48, 49, 53 y 76 del Reglamento para los Procesos de Evaluación, Control y gestión
 Ambiental de la AMDC.
 
 Petición
@@ -121,7 +121,7 @@ Tegucigalpa Municipio del Distrito Central a los del mes del año .
 ## Fuente
 
 - Ficha: https://amdc.hn/gerencia-de-gestion-ambiental/
-- Fecha y hora de extracción: 2026-12-30 02:28 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2027-01-01 15:28 (hora de Honduras, UTC-6)
 
 <!-- normas:inicio -->
 ## Normas citadas

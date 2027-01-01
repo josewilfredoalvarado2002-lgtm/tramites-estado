@@ -16,8 +16,8 @@ documentos:
 actualizado_sitio: "2026-02-16"
 dominio_verificado: "amdc.hn"
 verificacion_dominio: "verificado (dominio .hn con respaldo oficial) (IE)"
-extraido: 2026-12-30T02:28
-huella: "06d9afa723c464815f44db4f11896b0ebdc47878d2e9fcfc982a9f8ae6e70c7b"
+extraido: 2027-01-01T15:28
+huella: "2aa83b4c2e2e2e39c784e42fa6e37a743d527e7387718232960e57b7d1262ab8"
 estado_sitio: "Vigente"
 area: "Municipal"
 ficha: "Falta: costo, tiempo de respuesta"
@@ -63,7 +63,7 @@ hallazgo.
 SE SOLICITA RENOVACION DE LICENCIA AMBIENTAL CATEGORIA 1, 2, 3; SE ACOMPAÑAN DOCUMENTOS. _ SE OTORGA PODER.
 
 Gerente de la Unidad De Gestión Ambiental de la Alcaldía Municipal del Distrito Central. Yo
-_________________________________________ el nombre y apellidos, estado profesión u oficio y domicilio del solicitante o de su representante, en cuyo caso deberá presentar el documento que acredite su representación. - actuando en su condición de ____________________________________ de las personas natural o jurídicas con domicilio ____________________________________ carácter que acredito. Con la carta poder a mi favor debidamente autenticado otorgado por el ____________________________.- con todo respeto comparezco ante usted solicitando se extienda la respectiva renovación de Licencia Ambiental del proyecto denominado;
+_________________________________________ el nombre y apellidos, estado profesión u oficio y domicilio del solicitante o de su representante, en cuyo caso deberá presentar el documento que acredite su representación.- actuando en su condición de ____________________________________ de las personas natural o jurídicas con domicilio ____________________________________ carácter que acredito. Con la carta poder a mi favor debidamente autenticado otorgado por el ____________________________.- con todo respeto comparezco ante usted solicitando se extienda la respectiva renovación de Licencia Ambiental del proyecto denominado;
 __________________________ cita en el lugar____________________________ como requisito legal para la realización de las actividades del mismo. (Hecho y razones) el cual tendrá un monto de inversión de ___________________.
 
 Por lo cual adjunto la siguiente documentación:
@@ -90,7 +90,7 @@ _____________________________________________ del año _______.
 ## Fuente
 
 - Ficha: https://amdc.hn/gerencia-de-gestion-ambiental/
-- Fecha y hora de extracción: 2026-12-30 02:28 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2027-01-01 15:28 (hora de Honduras, UTC-6)
 
 <!-- normas:inicio -->
 ## Normas citadas

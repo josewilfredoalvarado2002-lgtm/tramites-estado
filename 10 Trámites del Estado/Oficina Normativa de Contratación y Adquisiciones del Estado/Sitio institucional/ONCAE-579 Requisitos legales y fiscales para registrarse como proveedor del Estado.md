@@ -28,7 +28,7 @@ documentos:
   - "https://oncae.gob.hn/wp-content/uploads/2026/02/F-3RP-CARTA-PODER-1.docx"
   - "https://oncae.gob.hn/wp-content/uploads/2026/02/F-4RP-COMPOSICION-SOCIAL-DE-LA-EMPRESA-ACTUALIZADO-1.docx"
   - "https://oncae.gob.hn/wp-content/uploads/2026/02/F-5RP-DECLARACION-JURADA-1.docx"
-  - "https://oncae.gob.hn/wp-content/uploads/2026/02/REQUISITOS-PARA-LA-INSCRIPCION-EN-EL-REGISTRO-DE-PROVEEDORES-Y-CONTRATISTAS-DEL-ESTADO-SOCIEDAD-MERCANTIL-NACIONAL.docx"
+  - "https://oncae.gob.hn/wp-content/uploads/2026/12/REQUISITOS-PARA-LA-INSCRIPCION-EN-EL-REGISTRO-DE-PROVEEDORES-Y-CONTRATISTAS-DEL-ESTADO-SOCIEDAD-MERCANTIL-NACIONAL.docx"
   - "https://oncae.gob.hn/wp-content/uploads/2026/02/F-1RP-SOLICITUD-DE-INSCRIPCION-1.docx"
   - "https://oncae.gob.hn/wp-content/uploads/2026/02/F-2RP-ONG-ACTUALIZADO.docx"
   - "https://oncae.gob.hn/wp-content/uploads/2026/02/F-3RP-CARTA-PODER-ACTUALIZADO-1.docx"
@@ -47,8 +47,8 @@ documentos:
 actualizado_sitio: "No consta en el sitio"
 dominio_verificado: "oncae.gob.hn"
 verificacion_dominio: "verificado (GIE)"
-extraido: 2026-11-14T00:15
-huella: "f2dbd0a428fa40b6a0e5777ac651b0ae93fd1d581dc94eaab4a7ed74e3edf097"
+extraido: 2027-01-01T14:39
+huella: "0b4a9086f0eebdb9e95afae75492e3a81de0f037d784010568c28d2a8424db27"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -656,7 +656,7 @@ Así mismo declaro que daré seguimiento a la solicitud de inscripción a travé
 -20955013970000
 FUNDAMENTOS DE DERECHO: Artículos 80 de la Constitución de la República; 56, 60, 61 y 62 de la Ley de Procedimientos Administrativo; 34, 36 y 37 de la Ley de Contratación del Estado y 23, 24, 33, 34, 35, 36, 54`, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64 y 69 del Reglamento de la Ley de Contratación del Estado.
 
-P E T I C I O N
+PETICION
 Al Director(a), reiterándole mi respeto PIDO: Admitir la presente solicitud con los documentos acompañados, extenderme la debida constancia de encontrarse en trámite la solicitud y me comprometo a finalizar el trámite que en Ley Corresponde; y se me extienda en definitiva la Certificación de Inscripción en el Registro de Proveedores y contratistas del Estado.
 
 Tegucigalpa M.D.C. _____ de_______________________ 20___
@@ -792,7 +792,7 @@ Categoría
 - [Formulario F-3RP](https://oncae.gob.hn/wp-content/uploads/2026/02/F-3RP-CARTA-PODER-1.docx) — no se leyó (límite por página)
 - [Formulario F-4RP](https://oncae.gob.hn/wp-content/uploads/2026/02/F-4RP-COMPOSICION-SOCIAL-DE-LA-EMPRESA-ACTUALIZADO-1.docx) — no se leyó (límite por página)
 - [Formulario F-5RP](https://oncae.gob.hn/wp-content/uploads/2026/02/F-5RP-DECLARACION-JURADA-1.docx) — no se leyó (límite por página)
-- [REQUISITOS Y RECOMENDACIONES SOCIEDAD MERCANTIL](https://oncae.gob.hn/wp-content/uploads/2026/02/REQUISITOS-PARA-LA-INSCRIPCION-EN-EL-REGISTRO-DE-PROVEEDORES-Y-CONTRATISTAS-DEL-ESTADO-SOCIEDAD-MERCANTIL-NACIONAL.docx) — no se leyó (límite por página)
+- [REQUISITOS Y RECOMENDACIONES SOCIEDAD MERCANTIL](https://oncae.gob.hn/wp-content/uploads/2026/12/REQUISITOS-PARA-LA-INSCRIPCION-EN-EL-REGISTRO-DE-PROVEEDORES-Y-CONTRATISTAS-DEL-ESTADO-SOCIEDAD-MERCANTIL-NACIONAL.docx) — no se leyó (límite por página)
 - [Formulario F-1RP](https://oncae.gob.hn/wp-content/uploads/2026/02/F-1RP-SOLICITUD-DE-INSCRIPCION-1.docx) — no se leyó (límite por página)
 - [Formulario F-2RP](https://oncae.gob.hn/wp-content/uploads/2026/02/F-2RP-ONG-ACTUALIZADO.docx) — no se leyó (límite por página)
 - [Formulario F-3RP](https://oncae.gob.hn/wp-content/uploads/2026/02/F-3RP-CARTA-PODER-ACTUALIZADO-1.docx) — no se leyó (límite por página)
@@ -812,7 +812,7 @@ Categoría
 ## Fuente
 
 - Ficha: https://oncae.gob.hn/como-ser-proveedor/requisitos-para-certificarse-como-proveedor-del-estado/
-- Fecha y hora de extracción: 2026-11-14 00:15 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2027-01-01 14:39 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

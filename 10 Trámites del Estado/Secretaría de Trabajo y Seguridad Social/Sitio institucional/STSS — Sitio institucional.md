@@ -2,7 +2,7 @@
 tipo: "indice_sitio_institucional"
 institucion: "Secretaría de Trabajo y Seguridad Social"
 dominio_verificado: "trabajo.gob.hn"
-actualizado: 2026-12-16T16:09
+actualizado: 2027-01-01T15:24
 ---
 # STSS — Sitio institucional
 

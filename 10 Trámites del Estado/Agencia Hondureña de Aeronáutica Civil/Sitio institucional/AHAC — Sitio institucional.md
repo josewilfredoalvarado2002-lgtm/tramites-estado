@@ -2,7 +2,7 @@
 tipo: "indice_sitio_institucional"
 institucion: "Agencia Hondureña de Aeronáutica Civil"
 dominio_verificado: "ahac.gob.hn"
-actualizado: 2026-12-16T16:11
+actualizado: 2027-01-01T15:26
 ---
 # AHAC — Sitio institucional
 

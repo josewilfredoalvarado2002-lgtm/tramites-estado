@@ -16,8 +16,8 @@ documentos:
 actualizado_sitio: "2026-02-16"
 dominio_verificado: "amdc.hn"
 verificacion_dominio: "verificado (dominio .hn con respaldo oficial) (IE)"
-extraido: 2026-12-30T02:28
-huella: "8f1bbb38bb3890630bcbea8553782a8ff09811b848a4442c2fe280fe39b2ec98"
+extraido: 2027-01-01T15:28
+huella: "ab2cb4aa47d1c026d27fa5df80cbfb350d4db44781254572170e34741f06f3e4"
 estado_sitio: "Vigente"
 area: "Municipal"
 ficha: "Falta: costo, tiempo de respuesta"
@@ -51,12 +51,12 @@ Constancia de antropología e historia (En caso de estar dentro del casco histó
 Copia de planos de Construcción (Plano general, plano de cada nivel, cortes y fachadas) de la actividad a realizar donde refleje el área total del terreno y área de construcción firmado y sellado por Ingeniero o Arquitecto.
 Copia de Plano de distribución en caso de ser operación de negocio, firmada y sellada por Ingeniero o Arquitecto.
 Memoria técnica descriptiva (donde se refleje el área total, área de uso de suelo, área de construcción, las actividades a desarrollar en el terreno con sus materiales) firmada y sellada por el encargado o propietario. Pasos a seguir en el reverso de la página.
-Constancias de Parques Nacionales, AMITIGRA e Instituto de Conservación Forest al originales y/o copias cotejadas con su original, en caso de ser construcción en la Picacho, Hatillo y zonas aledañas.
+Constancias de Parques Nacionales, AMITIGRA e Instituto de Conservación Forestal originales y/o copias cotejadas con su original, en caso de ser construcción en la Picacho, Hatillo y zonas aledañas.
 En caso de ser cercano alguna subcuenca del Distrito Central presentar informe técnico extendido por el Departamento de Cuencas Hidrográficas del SANAA.
 Informe de Zona de Riesgo emitido por la Gerencia de Evaluación de Riesgos o COPECO, si su obra está cercana a cuerpos de agua superficiales o área de riesgo.
 Y otros que la UGA requiera.
 
-Así mismo declaro BAJO JURAMENTO que la informaci ón y documentación proporcionada anteriormente es verídica y me someto a las acciones que esta gerencia pueda implementar para la comprobación de los mismos. (Toda la documentación se debe presentar en folder tamaño oficio con fastner en el orden descrito).
+Así mismo declaro BAJO JURAMENTO que la información y documentación proporcionada anteriormente es verídica y me someto a las acciones que esta gerencia pueda implementar para la comprobación de los mismos. (Toda la documentación se debe presentar en folder tamaño oficio con fastner en el orden descrito).
 
 ____________________________________
 FIRMA DEL SOLICITANTE
@@ -114,7 +114,7 @@ Nombre del encargado de la inspección__________________________________________
 ## Fuente
 
 - Ficha: https://amdc.hn/gerencia-de-gestion-ambiental/
-- Fecha y hora de extracción: 2026-12-30 02:28 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2027-01-01 15:28 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

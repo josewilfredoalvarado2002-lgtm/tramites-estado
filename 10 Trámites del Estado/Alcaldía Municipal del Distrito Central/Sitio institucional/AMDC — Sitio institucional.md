@@ -2,7 +2,7 @@
 tipo: "indice_sitio_institucional"
 institucion: "Alcaldía Municipal del Distrito Central"
 dominio_verificado: "amdc.hn"
-actualizado: 2026-12-30T02:28
+actualizado: 2027-01-01T15:28
 ---
 # AMDC — Sitio institucional
 

@@ -16,8 +16,8 @@ documentos:
 actualizado_sitio: "2026-02-16"
 dominio_verificado: "amdc.hn"
 verificacion_dominio: "verificado (dominio .hn con respaldo oficial) (IE)"
-extraido: 2026-12-30T02:28
-huella: "b48928123748baa6583dd27de36fd86f0699364cc4d7516844eae4bba8d7146d"
+extraido: 2027-01-01T15:28
+huella: "2ddd95d0595dd10d65227776fd1de4b9202769c653fab29f0367cc8814493e21"
 estado_sitio: "Vigente"
 area: "Municipal"
 ficha: "Falta: costo, tiempo de respuesta"
@@ -44,7 +44,7 @@ ficha: "Falta: costo, tiempo de respuesta"
 Documentación a presentar por el solicitante ***:
 Copia del instrumento de evaluación ambiental presentado ante MIAMBIENTE.
 Plano en Planta Constructiva, Plano en Planta que refleje el terreno y el área a construir, fachadas autorizados por un Ing. Civil con sello y firma correspondiente.
-Plano de ubicación del proyecto si es en zona urbana. Para zona rurales se requiere la ubi cación del proyecto en mapa 1:50,000 o en cualquier otro medio grafico que muestre las características del entorno del proyecto
+Plano de ubicación del proyecto si es en zona urbana. Para zona rurales se requiere la ubicación del proyecto en mapa 1:50,000 o en cualquier otro medio grafico que muestre las características del entorno del proyecto
 Declaración jurada del proponente donde asegura que toda la información presentada es verdadera, debidamente autenticada.
 Constancia de compatibilidad ambiental extendida por la Gerencia de Control de la Construcción o Autoridad Competente de la AMDC.
 Solvencia Municipal
@@ -53,7 +53,7 @@ Las fotocopias de escritura o cualquier otro tipo de documento deberá presentar
 ## Costo (según el documento) — Descargar Formulario CEP
 
 Monto de Inversión del Proyecto
-En caso de que el proyecto se ubique en una zona de vulnerabilidad ambiental (Pendiente escarpada, cercano a rio o quebrada, cercano a zona de riesgo) o construcción de edificios, deberá presentar informe de Zona de riesgos de la Gerencia d e Evaluación de Riesgos de la AMDC o COPECO.
+En caso de que el proyecto se ubique en una zona de vulnerabilidad ambiental (Pendiente escarpada, cercano a rio o quebrada, cercano a zona de riesgo) o construcción de edificios, deberá presentar informe de Zona de riesgos de la Gerencia de Evaluación de Riesgos de la AMDC o COPECO.
 
 Así mismo declaro BAJO JURAMENTO que la información y documentación proporcionada anteriormente es verídica y me someto a las acciones que esta gerencia pueda implementar para la comprobación de los mismos. (Toda la documentación se debe presentar en folder tamaño oficio con fastner en el orden descrito).
 
@@ -99,7 +99,7 @@ Nombre del encargado de la inspección__________________________________________
 ## Fuente
 
 - Ficha: https://amdc.hn/gerencia-de-gestion-ambiental/
-- Fecha y hora de extracción: 2026-12-30 02:28 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2027-01-01 15:28 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias
